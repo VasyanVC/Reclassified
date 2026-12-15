@@ -73,6 +73,20 @@ The personal profile separates application settings. Other Windows users with ac
 
 Reclassified builds on [Project Nativ](https://github.com/TheLostPantheon/nativ). See [SDL](https://www.libsdl.org/) and [Vulkan](https://www.vulkan.org/) for the host technologies. This documentation repository distributes no runtime or third-party game content.
 
+<details>
+<summary>Explore Project Nativ by topic</summary>
+
+| Question | Nativ documentation |
+| --- | --- |
+| How does Vita code become a native program? | [Architecture](https://github.com/TheLostPantheon/nativ/blob/main/docs/architecture.md) |
+| What provides the services a game expects from the console? | [Runtime](https://github.com/TheLostPantheon/nativ/blob/main/docs/runtime.md) |
+| How does the compiler translate graphics programs? | [Shader compiler](https://github.com/TheLostPantheon/nativ/blob/main/docs/shader-compiler.md) |
+| How does Nativ check its results? | [Verification](https://github.com/TheLostPantheon/nativ/blob/main/docs/verification.md) |
+
+These guides follow Nativ’s main branch. For the specific builds and editions tested here, see [Reclassified test history](../CHANGELOG.md#test-results).
+
+</details>
+
 ## Glossary
 
 | Term | Meaning in this project |
