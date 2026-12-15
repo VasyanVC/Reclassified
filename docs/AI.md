@@ -10,9 +10,19 @@
 | --- | --- | --- |
 | [GLM](https://docs.z.ai/guides/overview/overview) | Explored the project structure, mapped dependencies between modules and drafted code changes. | [Z.ai · @zai-org](https://github.com/zai-org) |
 | [DeepSeek](https://www.deepseek.com/) | Helped read existing code, compare possible implementations and investigate causes of bugs. | [DeepSeek · @deepseek-ai](https://github.com/deepseek-ai) |
-| [Codex](https://openai.com/codex/) | Generated and integrated code, ran project build scripts, examined logs and tested the interface. | [OpenAI · @openai](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+| [Codex](https://openai.com/codex/) | Generated and integrated code, ran project build scripts, examined logs and tested the interface. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
 The table identifies the tools documented in the launcher’s **Information** panel. Individual GLM and DeepSeek model versions were not recorded for every task. The links identify the providers and the Codex project. They do not imply a partnership or endorsement.
+
+## Where to find a contribution
+
+| Looking for | Start here |
+| --- | --- |
+| Who wrote a specific change | Open the [commit history](https://github.com/VasyanVC/Reclassified/commits/main/) and select the change to see its author and any linked co-authors. |
+| Who developed the recompiler | See [Project Nativ and its contributors](Projects.md#project-nativ-contributors) for the upstream work behind the port. |
+| Which tools helped with a change | Check the pull request’s **Sources and AI assistance** section for the tool, affected files and verification steps. |
+
+A provider profile identifies the organization behind a tool. A commit credit identifies work on a particular change. The [full credits](Projects.md#credits) also cover research and upstream work that happened outside this repository.
 
 ## What runs on your PC
 
