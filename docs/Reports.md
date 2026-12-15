@@ -56,6 +56,18 @@ Choose an area to see the most recently updated issues first. These filters use 
 
 Keep one issue per symptom. If an update coincided with a driver or settings change, mention both. Never risk saves or reinstall an older build solely to complete a report.
 
+<details><summary>📆 Example of a regression with a gap in testing</summary>
+
+| Build | Observation |
+| --- | --- |
+| A | The HUD preset loaded correctly. |
+| B | Not tested. |
+| C | The same preset loaded with a missing element. |
+
+Enter **A** as the last working build and **C** as the earliest failing build you tested. The change could have happened in B or C. If you only know the dates, give those instead. Keep the saved preset private.
+
+</details>
+
 **Writing offline?** Choose your [edition and version](Setup.md#choose-your-copy), expand **Copy a bug report for this version** and copy the block into a private note. When back online, search for the symptom before submitting. No Actions access is needed.
 
 ## What to include

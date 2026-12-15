@@ -43,6 +43,16 @@ body:
     description: Identify the build or approximate date. Leave untested versions out of this claim.
   validations:
     required: true
+- type: dropdown
+  id: interval
+  attributes:
+    label: How much of the build range did you test?
+    description: Use existing observations only. No additional testing is required.
+    options:
+    - The two builds were consecutive
+    - Some builds in between were not tested
+    - I only know approximate dates
+    - Unknown
 - type: textarea
   id: environment
   attributes:
