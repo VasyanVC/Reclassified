@@ -40,4 +40,4 @@ All eight combinations passed package checks. A recorded test reached Operation 
 
 Reclassified is an independent project. This repository contains no game files, firmware, keys or translated game executable. Activision and Sony are not affiliated with the project.
 
-[How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Security](SECURITY.md)
+[How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

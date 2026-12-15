@@ -1,0 +1,3 @@
+# Count executable documentation tools and Actions definitions in Languages.
+.github/*.py -linguist-vendored linguist-detectable
+.github/workflows/*.yml -linguist-vendored linguist-detectable

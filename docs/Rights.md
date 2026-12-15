@@ -20,7 +20,13 @@ Reclassified is an independent, noncommercial project maintained by [VasyanVC](h
 
 **Upstream software.** The launcher lists [Project Nativ](https://github.com/TheLostPantheon/nativ) under GNU GPL version 2 or later. Consult the [notice index](Notices.md) and the [original license texts](NOTICES.txt). Any future release that distributes covered binaries needs a review of corresponding source obligations, modifications and required notices.
 
-**Project materials.** No single license has been assigned to this entire documentation bundle. The upstream GPL notice does not set the terms for every document, logo or third-party asset here. See [GitHub’s guidance on repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+### Repository license
+
+The [GNU General Public License, version 3 only](../LICENSE) (SPDX `GPL-3.0-only`) applies to Reclassified’s original documentation automation in `.github/*.py` and `.github/workflows/*.yml`. This includes the documentation checks, setup checklist generator, benchmark comparison and label tools. The GitHub Languages bar describes this automation.
+
+You may run and modify these tools privately. When distributing covered copies, retain the notices and license, identify modifications and follow GPLv3’s corresponding source requirements. The license permits commercial use.
+
+This grant excludes guide text, data tables, form templates, logos, cover art and third-party material. It does not license the game, firmware, launcher or port. Third-party components and actions retain their own terms. See the [component notices](Notices.md).
 
 **AI-assisted contributions.** Record sources and describe material tool assistance. A generated suggestion still needs review for provenance, accuracy and license compatibility. See the [AI disclosure](AI.md).
 
