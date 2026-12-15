@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/cover.svg" width="100%" alt="Reclassified"></p>
+<p align="center"><a href="https://github.com/TheLostPantheon/nativ"><img src="docs/cover.svg" width="100%" alt="Reclassified is built on Project Nativ. Open TheLostPantheon/nativ on GitHub."></a></p>
 
 <p align="center"><strong>Reclassified</strong> brings <strong>Call of Duty: Black Ops Declassified</strong> from PlayStation Vita to Windows through static recompilation.</p>
 
