@@ -28,7 +28,7 @@
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
 | Do I need a new build, game patch or firmware? | [Identify the update and protect your saves](docs/Installation.md#updates) |
 | Can I keep the setup steps offline? | [Get the checklist and a blank report](docs/Setup.md#build-a-single-checklist) |
-| How do I move to another PC? | [Transfer and verification checklist](docs/Profiles.md) |
+| How do I move to another PC? | [Transfer a player](docs/Profiles.md#move-to-another-pc) · [Check the ZIP](docs/Profiles.md#check-the-zip-before-import) · [Verify progress](docs/Profiles.md#verify-the-transfer) |
 | Will a reset remove my HUD layout? | [Compare reset options](docs/Profiles.md#before-you-reset) |
 | Where are my saves and trophies? | [Profiles and backups](docs/Profiles.md) |
 | How do I change the overlay binding? | [In-game overlay](docs/PLAYER.md#in-game-overlay) |

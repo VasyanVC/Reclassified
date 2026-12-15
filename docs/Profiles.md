@@ -30,8 +30,33 @@
 ### On the destination PC
 
 1. Confirm the [Windows requirements](Installation.md#requirements). Prepare the matching game edition, patch if used and system software. If the destination already has progress, back up those profiles first.
-2. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
+2. [Check the transferred ZIP](#check-the-zip-before-import) if you have the original. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
 3. Select the imported profile. Confirm the edition before pressing Play and complete any pending preparation.
+
+### Check the ZIP before import
+
+<details>
+<summary>Did the file change between PCs? Compare the two copies without opening them.</summary>
+
+Compare the original export with the copy you transferred. Two separate exports can differ even when the player has made no progress.
+
+1. On the original PC, open PowerShell in the folder containing the export. Replace `Profile.zip` with the actual filename.
+2. Run the same command on the destination PC in the folder containing the transferred copy.
+3. Compare the full results privately. The command reads the file without extracting it or sending it anywhere.
+
+```powershell
+(Get-FileHash -LiteralPath '.\Profile.zip' -Algorithm SHA256 -ErrorAction Stop).Hash
+```
+
+| Result | Next step |
+| --- | --- |
+| Both values match | The file contents match. Confirm you chose the right player's export, then [verify the imported progress](#verify-the-transfer). |
+| Values differ | Stop before importing. Keep the original and copy it again under a new name. Compare the new copy with the original. |
+| No result or an error | Check the filename and folder and wait for the transfer to finish. A missing result tells you nothing about file integrity. |
+
+A match cannot tell you whether the original export was complete or came from a trusted source. If the launcher rejects a matching copy, [check the archive requirements](#if-the-archive-is-rejected). In a report, share only **matched**, **differed** or **not checked**. Keep the ZIP, filenames, paths and hashes private.
+
+</details>
 
 ## Verify the transfer
 
@@ -49,7 +74,7 @@ Use the original PC as a reference. Keep it intact until all relevant checks pas
 
 The manifest records the format version, title ID, profile name, sizes and SHA-256 hashes. The importer checks required files and rejects duplicate or unexpected entries. Checksums cannot establish who created an archive.
 
-Keep the rejected copy separate. If the original is intact, export again to a different file and retry with that copy. Avoid editing the manifest. Record the first error in your own words if the failure persists.
+Keep the rejected copy separate. [Compare it with the original ZIP](#check-the-zip-before-import) before exporting again. If both copies match and the original player still has the expected progress, make a fresh export under a different name. Leave the manifest intact. Record the first error in your own words if the failure persists.
 
 ## Before you reset
 

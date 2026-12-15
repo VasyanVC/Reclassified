@@ -9,6 +9,7 @@ body:
   attributes:
     value: Stop before saving over a slot, resetting or repeating an import. One incident is enough. Keep your original
       and backups separate. Use text only. Omit names, paths, saves, screenshots, archives, logs and game files.
+      [Check a transferred ZIP locally](https://github.com/VasyanVC/Reclassified/blob/main/docs/Profiles.md#check-the-zip-before-import) if both copies are available.
 - type: dropdown
   id: record
   attributes:
@@ -76,6 +77,17 @@ body:
     - Unknown
   validations:
     required: true
+- type: dropdown
+  id: transfer_check
+  attributes:
+    label: Did the transferred ZIP match the original export?
+    description: Optional for transfers. Compare copies of the same export only. Keep both hashes private.
+    options:
+    - Matched
+    - Differed
+    - Not checked
+  validations:
+    required: false
 - type: textarea
   id: observed
   attributes:
