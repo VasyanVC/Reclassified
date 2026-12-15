@@ -77,6 +77,17 @@ body:
       language. Omit serial numbers and personal names.
   validations:
     required: true
+- type: dropdown
+  id: output_change
+  attributes:
+    label: Did the playback device change?
+    description: If you switched devices, name both types above. Do not include personal device names.
+    options:
+    - Same output throughout
+    - Changed before starting the game
+    - Changed during gameplay or a movie
+    - Device disconnected or reconnected
+    - Unknown
 - type: textarea
   id: comparison
   attributes:

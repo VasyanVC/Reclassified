@@ -167,6 +167,16 @@ Start with a button you already use. Check whether it responds in the launcher a
 
 Keep playback at a comfortable level. Describe the first change you noticed. No recording is needed.
 
+<details><summary>🎧 Sound disappeared after switching devices</summary>
+
+Check which output Windows selected. Note whether other applications still play through it and whether the change happened before or after **Play**. If the launcher preview and the game use different outputs, describe each separately.
+
+*Example* · “I switched from speakers to a Bluetooth headset during a movie. Other apps used the headset. The movie went silent, but the next menu had sound.”
+
+[Report an audio issue](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Check audio settings](docs/PLAYER.md#sound-and-timing)
+
+</details>
+
 | Observation | Check before reporting |
 | --- | --- |
 | Dialogue is silent but music plays | Check master and dialogue levels separately. Identify the selected game language and title ID. |
