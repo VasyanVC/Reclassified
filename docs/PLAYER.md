@@ -36,6 +36,14 @@ Select **Off** to hide the monitor. The panel position and scale belong to the p
 
 ### Graphics and performance
 
+| If you change… | Keep this fixed | Watch for… |
+| --- | --- | --- |
+| 🖥️ Window size | Render scale | Clipped menus or a HUD that moves relative to the edges |
+| 🔍 Render resolution | Window size and camera position | Detail in the 3D scene and changes in frame time |
+| 🎛️ Overlay width | Window size and render scale | Text wrapping inside the overlay |
+
+For a [graphics report](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml), give both the output size in pixels and the render scale. A screenshot's dimensions alone cannot tell us the internal rendering resolution.
+
 [Check a blurry scene or clipped HUD](../SUPPORT.md#visual-checks) · [Compare two runs](Comparison.md#compare-two-runs)
 
 Set the size of the performance readout to 75–150%. This setting is independent of the overlay width. To compare frame times, repeat a route twice after shader preparation with the same power mode and VSync. Lower render resolution one step and repeat before changing anti-aliasing.

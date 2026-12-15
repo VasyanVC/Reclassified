@@ -54,7 +54,8 @@ body:
   id: system
   attributes:
     label: Build and graphics environment
-    description: Include Windows version, GPU, driver, output resolution, render scale, display mode and any relevant setting.
+    description: Include the build, Windows version, GPU, driver, display mode, and any relevant settings. List output resolution and render scale separately.
+    placeholder: "Example display settings: 1920 × 1080 window, 2× render scale. Use Unknown for values you cannot see."
   validations:
     required: true
 - type: textarea
