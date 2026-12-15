@@ -39,6 +39,8 @@ Select a version in the [edition checklist](Setup.md#choose-your-copy) for repor
 
 ## How to read the results
 
+[Compare all editions and versions](Setup.md#choose-your-copy) · [Choose a test stage](Community.md#which-test-stage-should-i-choose)
+
 **Package verified** means the local build and its packaged runtime matched the expected edition selection. **Mission observed** means a recorded test reached gameplay for that exact combination. An empty mission record means unknown coverage. Completing the full campaign is a separate test.
 
 [Test another build of this edition](Comparison.md) · [See the recorded test history](../CHANGELOG.md)

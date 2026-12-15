@@ -111,17 +111,33 @@ def export_kit(row, source):
     )
 
 
+def coverage_table():
+    """Keep the version links and the evidence shown beside them in sync."""
+    by_edition = {}
+    stages = {"No mission record": "📦 Package", "Operation 1 observed": "🎮 Mission"}
+    for code, version, region, _, _, package, evidence, _ in rows:
+        if package != "Package verified" or evidence not in stages:
+            raise ValueError(f"Review coverage labels for {code} {version}")
+        anchor = code.lower() + "-" + version.replace(".", "")
+        by_edition.setdefault((code, region), {})[version] = f"[{stages[evidence]}](#{anchor})"
+    result = ["| Title ID | Edition | Base 1.00 | Updated 1.02 |", "| --- | --- | --- |"]
+    for (code, region), versions in by_edition.items():
+        result.append(f"| [{code}](Editions.md#{code.lower()}) | {region} | {versions['1.00']} | {versions['1.02']} |")
+    return result
+
+
 def guide():
     parts = [
         "# First launch by edition", "",
         "<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>", "",
         "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "## Choose your copy", "",
-        "Match the title ID before selecting a version. The launcher language does not determine the language of the game.", "",
-        "| Title ID | Edition | Base | Updated |", "| --- | --- | --- | --- |",
+        "Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
+        *coverage_table(), "",
+        "📦 **Package** · Package check passed. Mission coverage is unknown.<br>",
+        "🎮 **Mission** · Package check passed and a test reached gameplay. Full campaign completion remains unverified.", "",
+        "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
     ]
-    for code, _, region, *_ in rows[::2]:
-        parts.append(f"| {code} | {region} | [1.00](#{code.lower()}-100) | [1.02](#{code.lower()}-102) |")
     parts.extend(["", "## Import methods", ""])
     for source, note in sources.items():
         parts.append(f"- **{source}** — {note}")

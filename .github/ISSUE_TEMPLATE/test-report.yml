@@ -6,6 +6,7 @@ body:
   attributes:
     value: Check that the issue title matches the edition and version below. Add the scene or action. Only share results you
       may disclose. Keep all private data, saves, game files, firmware, keys and logs out of the report.
+      [Which test stage should I choose?](https://github.com/VasyanVC/Reclassified/blob/main/docs/Community.md#which-test-stage-should-i-choose)
 - type: input
   id: version
   attributes:
@@ -36,6 +37,7 @@ body:
   id: stage
   attributes:
     label: Furthest point observed
+    description: Choose the last stage you personally reached. If you stopped by choice, say where in the scene description.
     options:
     - Launcher or setup only
     - Title screen or menus

@@ -6,14 +6,19 @@
 
 ## Choose your copy
 
-Match the title ID before selecting a version. The launcher language does not determine the language of the game.
+Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.
 
-| Title ID | Edition | Base | Updated |
-| --- | --- | --- | --- |
-| PCSB00232 | Russia and Poland | [1.00](#pcsb00232-100) | [1.02](#pcsb00232-102) |
-| PCSE00097 | United States | [1.00](#pcse00097-100) | [1.02](#pcse00097-102) |
-| PCSB00213 | Europe | [1.00](#pcsb00213-100) | [1.02](#pcsb00213-102) |
-| PCSG00135 | Japan | [1.00](#pcsg00135-100) | [1.02](#pcsg00135-102) |
+| Title ID | Edition | Base 1.00 | Updated 1.02 |
+| --- | --- | --- |
+| [PCSB00232](Editions.md#pcsb00232) | Russia and Poland | [📦 Package](#pcsb00232-100) | [🎮 Mission](#pcsb00232-102) |
+| [PCSE00097](Editions.md#pcse00097) | United States | [📦 Package](#pcse00097-100) | [📦 Package](#pcse00097-102) |
+| [PCSB00213](Editions.md#pcsb00213) | Europe | [📦 Package](#pcsb00213-100) | [📦 Package](#pcsb00213-102) |
+| [PCSG00135](Editions.md#pcsg00135) | Japan | [📦 Package](#pcsg00135-100) | [📦 Package](#pcsg00135-102) |
+
+📦 **Package** · Package check passed. Mission coverage is unknown.<br>
+🎮 **Mission** · Package check passed and a test reached gameplay. Full campaign completion remains unverified.
+
+<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>
 
 ## Import methods
 

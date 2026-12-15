@@ -28,9 +28,26 @@ If a question is answered, mark the helpful reply as the answer in Q&A. If an id
 
 ## Share a compatibility result
 
+**[Browse test results](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+sort%3Aupdated-desc)** · [Check recorded coverage](Setup.md#choose-your-copy) · [See the test history](../CHANGELOG.md#test-results)
+
 Pick your edition and version in the [setup guide](Setup.md#choose-your-copy). Check for an existing report first. Select **Share a test result** to record a successful session or a partial check. Confirm the title ID and version in the form and finish the suggested title with the scene or action.
 
-A launcher that opens, a title screen that renders and a playable mission are different observations. Record the furthest point you actually reached. If a defect already has a thread, [reply there](Reports.md#copy-a-follow-up-comment). To report a new failure, use the [bug forms](../SUPPORT.md#choose-an-issue-form). Community observations do not automatically change the [verified compatibility table](Compatibility.csv).
+### Which test stage should I choose?
+
+Choose the furthest point you personally observed. A short test is useful even if you stopped by choice.
+
+| What you confirmed | Select in the form |
+| --- | --- |
+| The launcher opened or checked the files | **Launcher or setup only** |
+| The game's own title screen or menu appeared | **Title screen or menus** |
+| You could control the character in a mission or mode | **Mission or mode entered** |
+| You reached the end of one mission or mode | **Mission or mode completed** |
+| You finished the entire campaign on this edition and version | **Full campaign completed** |
+| You checked a separate feature, such as a profile transfer | **Other check** |
+
+*Example* · “I entered Operation 1, moved around and paused. I ended the session there.” Choose **Mission or mode entered** and state where you stopped.
+
+If a defect already has a thread, [reply there](Reports.md#copy-a-follow-up-comment). To report a new failure, use the [bug forms](../SUPPORT.md#choose-an-issue-form). Community observations do not automatically change the [verified compatibility table](Compatibility.csv).
 
 ## Report template
 
