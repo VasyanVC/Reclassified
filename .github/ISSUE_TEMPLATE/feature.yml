@@ -50,6 +50,7 @@ body:
   id: context
   attributes:
     label: Related discussions or alternatives
+    placeholder: "Optional public link, what the example does well, and what should stay unchanged in Reclassified."
     description: Link a related issue or a public example from another project. Describe which behavior would help and any trade-offs.
   validations:
     required: false

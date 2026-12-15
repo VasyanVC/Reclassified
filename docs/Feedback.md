@@ -42,6 +42,21 @@ A change visible in a development build may not exist in the build you have. If 
 2. If a matching proposal exists, add a reaction or explain a use case that the thread has not covered. Subscribe for updates. Comment count measures discussion, not priority.
 3. Otherwise, [open one feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml). Describe the task, where it becomes difficult and one way to verify a solution. No medical history or personal data is needed.
 
+<details><summary>♿ Suggest an accessibility improvement</summary>
+
+Describe the task in terms of what the player needs to see, hear, or do. You can leave out personal or medical details.
+
+| Instead of… | Give a testable example |
+| --- | --- |
+| “Add larger text.” | “Let me enlarge dialogue subtitles without scaling the minimap.” |
+| “Improve button prompts.” | “Show the assigned button next to the hold indicator, even when I switch controllers.” |
+
+A public example from another project is optional. Link directly to the relevant section, explain which behavior helps, and say what should stay unchanged. No screenshots or copied assets are needed.
+
+[Search accessibility requests](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Aaccessibility+sort%3Aupdated-desc) · [Propose a change](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)
+
+</details>
+
 **Example proposal · Preview longer HUD labels before saving**
 
 - **Task** — Arrange a HUD layout that works across two interface languages.
