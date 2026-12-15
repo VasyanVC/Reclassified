@@ -120,7 +120,7 @@ def coverage_table():
             raise ValueError(f"Review coverage labels for {code} {version}")
         anchor = code.lower() + "-" + version.replace(".", "")
         by_edition.setdefault((code, region), {})[version] = f"[{stages[evidence]}](#{anchor})"
-    result = ["| Title ID | Edition | Base 1.00 | Updated 1.02 |", "| --- | --- | --- |"]
+    result = ["| Title ID | Edition | Base 1.00 | Updated 1.02 |", "| --- | --- | --- | --- |"]
     for (code, region), versions in by_edition.items():
         result.append(f"| [{code}](Editions.md#{code.lower()}) | {region} | {versions['1.00']} | {versions['1.02']} |")
     return result

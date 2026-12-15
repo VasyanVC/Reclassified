@@ -8,6 +8,12 @@ docs={p:p.read_text(encoding='utf-8-sig') for p in root.rglob('*.md') if '.git' 
 errors=[]
 refs=0
 for page,text in docs.items():
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        if i and re.fullmatch(r'\|[ |:-]+\|', line) and '-' in line:
+            header = lines[i - 1].replace(r'\|', '')
+            if header.count('|') != line.count('|'):
+                errors.append((page.name, f'table header and divider differ at line {i + 1}'))
     for ref in re.findall(r'(?:\]\(|(?:href|src)=")([^")]+)', text):
         if ref.startswith('https://'):
             continue

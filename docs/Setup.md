@@ -9,7 +9,7 @@
 Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.
 
 | Title ID | Edition | Base 1.00 | Updated 1.02 |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [PCSB00232](Editions.md#pcsb00232) | Russia and Poland | [📦 Package](#pcsb00232-100) | [🎮 Mission](#pcsb00232-102) |
 | [PCSE00097](Editions.md#pcse00097) | United States | [📦 Package](#pcse00097-100) | [📦 Package](#pcse00097-102) |
 | [PCSB00213](Editions.md#pcsb00213) | Europe | [📦 Package](#pcsb00213-100) | [📦 Package](#pcsb00213-102) |
