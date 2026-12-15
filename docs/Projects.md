@@ -34,7 +34,24 @@ These references describe other implementations. Listing a project here does not
 
 [Return to the README](../README.md#start-here) · [Read the technical guide](TECHNOLOGY.md)
 
-<details><summary><strong>🔎 Other projects studied during development</strong></summary><p><b>Projects reviewed and how they differ</b></p><p><strong>Static recompilation.</strong> The documentation for <a href="https://github.com/N64Recomp/N64Recomp">N64Recomp</a>, <a href="https://github.com/hedge-dev/XenonRecomp">XenonRecomp</a>, <a href="https://github.com/hedge-dev/XenosRecomp">XenosRecomp</a>, <a href="https://github.com/RexGlue/rexglue-sdk">ReXGlue</a> and <a href="https://github.com/andrewrk/jamulator">jamulator</a> illustrates different approaches to translating machine code, processing shaders and running programs across platforms and data formats.</p><p><strong>User-supplied data.</strong> <a href="https://github.com/Zelda64Recomp/Zelda64Recomp">Zelda64Recomp</a>, <a href="https://github.com/Hedge-dev/UnleashedRecomp">UnleashedRecomp</a> and <a href="https://github.com/HarbourMasters/Shipwright">Ship of Harkinian</a> explain the requirement to provide a compatible game. <a href="https://github.com/OpenMW/openmw">OpenMW</a> and <a href="https://github.com/scummvm/scummvm">ScummVM</a> describe how users supply game data. These are useful setup documentation examples. Each distribution needs its own inventory.</p><p><strong>Meaning of these references.</strong> Reviewing documentation does not imply code incorporation, partnership or transfer of another project’s license to Reclassified. Actual dependencies are credited separately. A project’s asset exclusions describe its own package only.</p><p><b>Recompilers and SDKs reviewed</b></p><p><strong><a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> and <a href="https://github.com/sp00nznet/vitarecomp">VitaRecomp</a>.</strong> This version builds on Project Nativ. The separate sp00nznet/vitarecomp project describes binary analysis, <a href="https://www.arm.com/">ARM</a> to C translation and runtime libraries. Similar tool names in different repositories do not establish file provenance. Attribution follows the source actually used.</p><p><strong><a href="https://github.com/RexGlue/rexglue-sdk">ReXGlue SDK</a> and <a href="https://github.com/zonehammer/conan-recomp">Conan Recompiled</a>.</strong> ReXGlue documents tooling and runtime support for <a href="https://www.xbox.com/">Xbox 360</a> projects and credits <a href="https://github.com/xenia-project/xenia">Xenia</a>. Conan Recompiled describes translating PowerPC to C++ for Windows x64 and distinguishes its code license from dependency licenses. These projects were reviewed as architecture and attribution examples.</p><p><strong><a href="https://github.com/vitasdk">VitaSDK</a> and supporting libraries.</strong> Headers, function identifiers and sample programs serve distinct purposes. Project Nativ credits the VitaSDK identifier database for mapping numeric IDs to names. This does not confer rights in the vendor’s system software implementation.</p></details>
+<details><summary><strong>🔎 Other projects studied during development</strong></summary>
+
+#### Projects reviewed and how they differ
+
+<p><strong>Static recompilation.</strong> The documentation for <a href="https://github.com/N64Recomp/N64Recomp">N64Recomp</a>, <a href="https://github.com/hedge-dev/XenonRecomp">XenonRecomp</a>, <a href="https://github.com/hedge-dev/XenosRecomp">XenosRecomp</a>, <a href="https://github.com/RexGlue/rexglue-sdk">ReXGlue</a> and <a href="https://github.com/andrewrk/jamulator">jamulator</a> illustrates different approaches to translating machine code, processing shaders and running programs across platforms and data formats.</p>
+
+<p><strong>User-supplied data.</strong> <a href="https://github.com/Zelda64Recomp/Zelda64Recomp">Zelda64Recomp</a>, <a href="https://github.com/Hedge-dev/UnleashedRecomp">UnleashedRecomp</a> and <a href="https://github.com/HarbourMasters/Shipwright">Ship of Harkinian</a> explain the requirement to provide a compatible game. <a href="https://github.com/OpenMW/openmw">OpenMW</a> and <a href="https://github.com/scummvm/scummvm">ScummVM</a> describe how users supply game data. These are useful setup documentation examples. Each distribution needs its own inventory.</p>
+
+<p><strong>Meaning of these references.</strong> Reviewing documentation does not imply code incorporation, partnership or transfer of another project’s license to Reclassified. Actual dependencies are credited separately. A project’s asset exclusions describe its own package only.</p>
+
+#### Recompilers and SDKs reviewed
+
+<p><strong><a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> and <a href="https://github.com/sp00nznet/vitarecomp">VitaRecomp</a>.</strong> This version builds on Project Nativ. The separate sp00nznet/vitarecomp project describes binary analysis, <a href="https://www.arm.com/">ARM</a> to C translation and runtime libraries. Similar tool names in different repositories do not establish file provenance. Attribution follows the source actually used.</p>
+
+<p><strong><a href="https://github.com/RexGlue/rexglue-sdk">ReXGlue SDK</a> and <a href="https://github.com/zonehammer/conan-recomp">Conan Recompiled</a>.</strong> ReXGlue documents tooling and runtime support for <a href="https://www.xbox.com/">Xbox 360</a> projects and credits <a href="https://github.com/xenia-project/xenia">Xenia</a>. Conan Recompiled describes translating PowerPC to C++ for Windows x64 and distinguishes its code license from dependency licenses. These projects were reviewed as architecture and attribution examples.</p>
+
+<p><strong><a href="https://github.com/vitasdk">VitaSDK</a> and supporting libraries.</strong> Headers, function identifiers and sample programs serve distinct purposes. Project Nativ credits the VitaSDK identifier database for mapping numeric IDs to names. This does not confer rights in the vendor’s system software implementation.</p>
+</details>
 
 ## Credits
 
@@ -74,7 +91,56 @@ The first three links track this repository’s documentation. An upstream chang
 
 ### Project background
 
-<details><summary><strong>👥 Development roles in the author’s own words</strong></summary><p><a href="https://github.com/VasyanVC">VasyanVC</a></p><p><strong>Project Creator</strong> — I define the project vision and decide which original features to preserve on PC.</p><p><strong>Game Producer</strong> — I plan milestones, prioritize player feedback and decide which changes go into each update.</p><p><strong>Visual Designer</strong> — I design the visual identity, logos, typography and window animations.</p><p><strong>UI/UX Designer</strong> — I design navigation, search and responsive settings layouts.</p><p><strong>UI Programmer</strong> — I implement panel transitions, controller focus navigation and persistent settings.</p><p><strong>Launcher Developer</strong> — I build onboarding, edition verification, the database and profile migration.</p><p><strong>Tools Engineer</strong> — I develop tools for comparing frames, checking assets and diagnosing builds.</p><p><strong>HUD Programmer</strong> — I build the HUD editor and tune scaling, anchoring and alignment for counters, prompts and button icons.</p><p><strong>PC Port Engineer</strong> — I integrate the Project Nativ runtime with the launcher and adapt game startup to Windows x64.</p><p><strong>Graphics Programmer</strong> — I implement render resolution controls, field of view settings and before-and-after previews.</p><p><strong>Rendering Engineer</strong> — I check Vulkan frame output, shadow rendering and HUD composition at different resolutions.</p><p><strong>Technical Artist</strong> — I compare lighting, color and brightness against original gameplay recordings and tune gamma and shadow detail.</p><p><strong>Shader Programmer</strong> — I adapt image processing in shaders and check anti-aliasing, sharpening and color correction in motion.</p><p><strong>Performance Engineer</strong> — I analyze frame times, optimize shader preparation and configure performance monitoring.</p><p><strong>Input Programmer</strong> — I implement mouse, keyboard and controller input, rebinding and vibration.</p><p><strong>Gameplay Programmer</strong> — I implement stance controls, training options and built-in gameplay modifiers.</p><p><strong>Systems Designer</strong> — I define how practice settings affect progression and which results persist in the player profile.</p><p><strong>Audio Programmer</strong> — I implement separate volume controls for dialogue, music and effects and add audio previews to the menu.</p><p><strong>Localization Specialist</strong> — I localize launcher text and check how it fits in menus and prompts.</p><p><strong>Technical Writer</strong> — I write setup and profile recovery guides, settings descriptions and licensing notes.</p><p><strong>QA Tester</strong> — I test Operations, Time Trials and Hostiles. I reproduce reported issues and verify fixes.</p><p><strong>QA Automation Engineer</strong> — I automate launcher tests across languages and window sizes and replay recorded frames for regression checks.</p><p><strong>Build Engineer</strong> — I build the Windows x64 runtime and launcher and verify package contents and file hashes.</p></details>
+<details><summary><strong>👥 Development roles in the author’s own words</strong></summary>
+
+<p><a href="https://github.com/VasyanVC">VasyanVC</a></p>
+
+<p><strong>Project Creator</strong> — I define the project vision and decide which original features to preserve on PC.</p>
+
+<p><strong>Game Producer</strong> — I plan milestones, prioritize player feedback and decide which changes go into each update.</p>
+
+<p><strong>Visual Designer</strong> — I design the visual identity, logos, typography and window animations.</p>
+
+<p><strong>UI/UX Designer</strong> — I design navigation, search and responsive settings layouts.</p>
+
+<p><strong>UI Programmer</strong> — I implement panel transitions, controller focus navigation and persistent settings.</p>
+
+<p><strong>Launcher Developer</strong> — I build onboarding, edition verification, the database and profile migration.</p>
+
+<p><strong>Tools Engineer</strong> — I develop tools for comparing frames, checking assets and diagnosing builds.</p>
+
+<p><strong>HUD Programmer</strong> — I build the HUD editor and tune scaling, anchoring and alignment for counters, prompts and button icons.</p>
+
+<p><strong>PC Port Engineer</strong> — I integrate the Project Nativ runtime with the launcher and adapt game startup to Windows x64.</p>
+
+<p><strong>Graphics Programmer</strong> — I implement render resolution controls, field of view settings and before-and-after previews.</p>
+
+<p><strong>Rendering Engineer</strong> — I check Vulkan frame output, shadow rendering and HUD composition at different resolutions.</p>
+
+<p><strong>Technical Artist</strong> — I compare lighting, color and brightness against original gameplay recordings and tune gamma and shadow detail.</p>
+
+<p><strong>Shader Programmer</strong> — I adapt image processing in shaders and check anti-aliasing, sharpening and color correction in motion.</p>
+
+<p><strong>Performance Engineer</strong> — I analyze frame times, optimize shader preparation and configure performance monitoring.</p>
+
+<p><strong>Input Programmer</strong> — I implement mouse, keyboard and controller input, rebinding and vibration.</p>
+
+<p><strong>Gameplay Programmer</strong> — I implement stance controls, training options and built-in gameplay modifiers.</p>
+
+<p><strong>Systems Designer</strong> — I define how practice settings affect progression and which results persist in the player profile.</p>
+
+<p><strong>Audio Programmer</strong> — I implement separate volume controls for dialogue, music and effects and add audio previews to the menu.</p>
+
+<p><strong>Localization Specialist</strong> — I localize launcher text and check how it fits in menus and prompts.</p>
+
+<p><strong>Technical Writer</strong> — I write setup and profile recovery guides, settings descriptions and licensing notes.</p>
+
+<p><strong>QA Tester</strong> — I test Operations, Time Trials and Hostiles. I reproduce reported issues and verify fixes.</p>
+
+<p><strong>QA Automation Engineer</strong> — I automate launcher tests across languages and window sizes and replay recorded frames for regression checks.</p>
+
+<p><strong>Build Engineer</strong> — I build the Windows x64 runtime and launcher and verify package contents and file hashes.</p>
+</details>
 
 The author trained in economics and finance and works on preserving access to games across platforms. Project work includes shader tuning, interface design, localization, quality assurance and automated build checks. The original PS Vita game is © 2012 Activision Publishing, Inc.
 
@@ -88,7 +154,36 @@ The author trained in economics and finance and works on preserving access to ga
 
 [License texts and component notices](NOTICES.txt)
 
-<details><summary><strong>🧭 Project goals, maintenance and voluntary support</strong></summary><p><b>Project goals and free distribution</b></p><p><strong>Purpose.</strong> Use the launcher to prepare files, select a profile and start the game with saved settings. Create separate profiles for players who share a PC but want their own saves and controls.</p><p><strong>Distribution terms.</strong> Each component’s license governs its use, modification and distribution. The decision to distribute Reclassified at no charge places no additional restrictions on rights granted under those licenses.</p><p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified">Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Renaming another title cannot change those hashes. Mismatches block launch.</p><p><b>Project maintenance and updates</b></p><p><strong>Author’s role.</strong> <a href="https://github.com/VasyanVC">VasyanVC</a> maintains the game-specific adaptation, launcher interface and Windows settings integration. Reclassified builds on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>. Each project makes its own release decisions.</p><p><strong>Version differences.</strong> Controls, HUD layout, graphics options and data preparation may differ from the original game and other Project Nativ builds. Instructions for other builds may refer to different folders, commands or configuration formats.</p><p><strong>Release process.</strong> The Reclassified author selects changes, checks compatibility and decides when to publish. Upstream changes are not automatically incorporated. Before upgrading, compare the version in the header, read release notes and export your profile. Launcher updates and game patches are distributed separately.</p><p><b>Voluntary support for the author</b></p><p><strong>Purpose.</strong> If the author begins accepting contributions, you will be able to support development, testing and releases directly or through a third-party service.</p><p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p><p><strong>Payments.</strong> The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p></details>
+<details><summary><strong>🧭 Project goals, maintenance and voluntary support</strong></summary>
+
+#### Project goals and distribution
+
+<p><strong>Purpose.</strong> Use the launcher to prepare files, select a profile and start the game with saved settings. Create separate profiles for players who share a PC but want their own saves and controls.</p>
+
+<p><strong>Distribution terms.</strong> Each component’s license governs its use, modification and distribution. The decision to distribute Reclassified at no charge places no additional restrictions on rights granted under those licenses.</p>
+
+<p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified">Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Renaming another title cannot change those hashes. Mismatches block launch.</p>
+
+#### Project maintenance and updates
+
+<p><strong>Author’s role.</strong> <a href="https://github.com/VasyanVC">VasyanVC</a> maintains the game-specific adaptation, launcher interface and Windows settings integration. Reclassified builds on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>. Each project makes its own release decisions.</p>
+
+<p><strong>Version differences.</strong> Controls, HUD layout, graphics options and data preparation may differ from the original game and other Project Nativ builds. Instructions for other builds may refer to different folders, commands or configuration formats.</p>
+
+<p><strong>Release process.</strong> The Reclassified author selects changes, checks compatibility and decides when to publish. Upstream changes are not automatically incorporated. Before upgrading, compare the version in the header, read release notes and export your profile. Launcher updates and game patches are distributed separately.</p>
+
+#### Voluntary support for the author
+
+<p><strong>Purpose.</strong> If the author begins accepting contributions, you will be able to support development, testing and releases directly or through a third-party service.</p>
+
+<p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p>
+
+<p><strong>Payments.</strong> The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p>
+</details>
 
 
 [Full wordmark](reclassified-wordmark.svg) · [Short mark](reclassified-app-icon.svg) · [Back to start](../README.md#start-here)
+
+---
+
+<sub>[↑ Back to 🧩 Project reference](README.md#project-reference) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

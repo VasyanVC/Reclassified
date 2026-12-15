@@ -32,6 +32,8 @@ The launcher does not send your inputs, profiles, saves or trophy records to the
 
 ## How to read test claims
 
+[📦 Package checks](Editions.md#how-to-read-the-results) · [🎮 Gameplay milestones](Community.md#which-test-stage-should-i-choose) · [📊 Measured performance](Performance.md#choose-a-test)
+
 A suggestion from a model is a starting point for a change. The project records separate evidence for different questions.
 
 | Question | Evidence |
@@ -49,7 +51,18 @@ When a version is unknown, name the tool and leave the version unspecified. If a
 
 [Rights and distribution](Rights.md) · [Developer credits](Projects.md#credits) · [Start here](../README.md#start-here)
 
-<details><summary><strong>📝 Development notes from the launcher</strong></summary><p><b>AI development tools</b></p><p><strong><a href="https://docs.z.ai/guides/overview/overview">GLM</a> (<a href="https://z.ai/">Z.ai</a>).</strong> The author used GLM models to explore the project structure, understand module dependencies and draft code changes.</p><p><strong><a href="https://www.deepseek.com/">DeepSeek</a>.</strong> Assisted with reading existing code, comparing implementation options and investigating potential causes of errors. Specific GLM and DeepSeek model versions are not documented per task.</p><p><strong><a href="https://openai.com/codex/">Codex</a> (<a href="https://openai.com/">OpenAI</a>).</strong> The author used Codex to generate and integrate code, run build scripts, inspect logs and test the interface. Project tools perform compilation. The author decides which changes to include.</p><p><strong>Data and access.</strong> Playing requires no AI models, API keys or accounts with these services. The launcher does not send them controller input, profiles, saves or statistics. Provider terms govern the author’s use of development tools. Naming a provider implies no role in publishing or endorsing this project.</p></details>
+<details><summary><strong>📝 Development notes from the launcher</strong></summary>
+
+#### AI development tools
+
+<p><strong><a href="https://docs.z.ai/guides/overview/overview">GLM</a> (<a href="https://z.ai/">Z.ai</a>).</strong> The author used GLM models to explore the project structure, understand module dependencies and draft code changes.</p>
+
+<p><strong><a href="https://www.deepseek.com/">DeepSeek</a>.</strong> Assisted with reading existing code, comparing implementation options and investigating potential causes of errors. Specific GLM and DeepSeek model versions are not documented per task.</p>
+
+<p><strong><a href="https://openai.com/codex/">Codex</a> (<a href="https://openai.com/">OpenAI</a>).</strong> The author used Codex to generate and integrate code, run build scripts, inspect logs and test the interface. Project tools perform compilation. The author decides which changes to include.</p>
+
+<p><strong>Data and access.</strong> Playing requires no AI models, API keys or accounts with these services. The launcher does not send them controller input, profiles, saves or statistics. Provider terms govern the author’s use of development tools. Naming a provider implies no role in publishing or endorsing this project.</p>
+</details>
 
 ---
 

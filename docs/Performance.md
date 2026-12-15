@@ -2,7 +2,17 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
-**[Match your hardware](Installation.md#compare-your-pc)** · [🔋 Radeon on battery](#radeon-campaign) · [🔌 Radeon on AC](#plugged-in-retests) · [💻 GeForce](#operation-1)
+## Choose a test
+
+| Test | What it shows | Scope |
+| --- | --- | --- |
+| 🔋 [Radeon on battery](#radeon-campaign) | Frame times at mission entry | Ten missions, one baseline |
+| 🔌 [Radeon on AC power](#plugged-in-retests) | Variation between runs | Missions 1 and 7 |
+| 🔁 [Repeatability](#mission-7-repeatability) | Whether lower memory use persisted | Mission 7, three runs |
+| 💡 [Lighting comparison](#mission-1-lighting-test) | Average and slow frames after a rendering change | Mission 1, two pairs |
+| 💻 [GeForce RTX 4060 Laptop GPU](#operation-1) | Frame rates at two settings presets | Historical Operation 1 test |
+
+*Start by [matching your hardware](Installation.md#compare-your-pc). Results from different GPUs, power modes, and builds are not directly comparable.*
 
 <sub>[Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)</sub>
 
@@ -73,6 +83,21 @@ Each run sampled 240 consecutive frames at the start of Mission 7 with scripted 
 **What changed?** The two final runs averaged **15.53 FPS** together. Both missed the 16.67 ms frame budget for 60 FPS. The lower memory use in the first run did not carry over to the repeat. The camera ended at a different angle on the repeat, so these results do not establish a general speedup.
 
 [How to compare builds](Comparison.md#compare-two-runs) · [Battery test chart](#radeon-campaign)
+
+## Mission 1 lighting test
+
+**December 15, 2026 · Windows x64 · PCSB00232** · Ryzen 5 7535HS · integrated Radeon · Vulkan FIFO · 2× render scale · SMAA level 2
+
+Each run sampled 240 frames at the start of the first mission. The graphics settings and input sequence stayed the same. The number of draw calls varied slightly. The second pair ran in reverse order, with the updated build first.
+
+| GPU fence tracing | Average FPS | Mean frame time | p95 frame time | p99 frame time |
+| --- | ---: | ---: | ---: | ---: |
+| On | 13.69 → 15.19 | 73.07 → 65.85 ms | 95.61 → 75.58 ms | 108.80 → 93.44 ms |
+| Off | 14.32 → 15.24 | 69.85 → 65.60 ms | 83.70 → 88.15 ms | 104.59 → 98.40 ms |
+
+**Read each row from baseline to updated build.** Lower frame times are better. The average improved in both pairs, but with tracing off, the 95th percentile rose by 4.45 ms. Neither updated run produced a frame within the 16.67 ms budget for 60 FPS.
+
+<sub>The 15.24 FPS result with tracing off and the [ten-mission battery average](#radeon-campaign) round to the same value. They come from different tests.</sub>
 
 ## Operation 1
 
@@ -156,3 +181,7 @@ Record title ID, patch, build, driver, resolution, cap, VSync and power mode. Wa
 ---
 
 [Start here](../README.md#start-here) · [Compare graphics settings](PLAYER.md#graphics-and-performance) · [Share measurements](Community.md)
+
+---
+
+<sub>[↑ Back to 📊 Testing](README.md#testing) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

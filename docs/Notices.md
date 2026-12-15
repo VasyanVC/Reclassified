@@ -4,6 +4,8 @@
 
 Select a component to open its notice in the [original file](NOTICES.txt). The notices appear in the same order as in the launcher. A listing identifies a component used in development. It does not mean the ZIP includes that component. [Check which license applies](Rights.md#repository-license).
 
+**Looking for a license?** [Project Nativ](#recompilation) · [Fonts](#fonts) · [Build tools](#compiler-and-build-tools) · [Windows launcher](#windows-launcher) · [Graphics](#platform-and-graphics)
+
 ## Recompilation
 
 - [Project Nativ · GNU GPL v2+](NOTICES.txt#L28)

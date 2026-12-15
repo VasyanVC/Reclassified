@@ -108,6 +108,9 @@ The launcher can display English while the game stays in Japanese. The interface
 
 ## Switching editions
 
+> [!TIP]
+> [Back up the active profile](Profiles.md#on-the-original-pc) before changing editions. A shared language does not make updates interchangeable.
+
 Back up the active profile before switching. Select the new title ID, verify the files, then check shader readiness. Use separate profiles for independent saves. Keep source packages and profile backups private.
 
 [Start here](../README.md#start-here) · [Why there are six executables](#reading-the-table)
@@ -119,3 +122,7 @@ Look for your title ID and game version together. An update can change executabl
 **Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. All four title IDs support both versions. Use the update for your exact title ID.
 
 [Return to compatibility](../README.md#compatibility)
+
+---
+
+<sub>[↑ Back to 🎮 First launch](README.md#first-launch) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

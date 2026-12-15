@@ -64,7 +64,7 @@ Separate recorded frame times from minimum requirements and other missions.
 
 **To verify** · Performance
 
-Repeat the same route after shader warm-up. Measure the 99th percentile frame time, 1% low FPS, and memory use.
+Repeat the same route after shader warm-up. Measure the 99th percentile frame time, 1% low FPS, and memory use. Use [the same scene and test conditions](Comparison.md#compare-two-runs) for each run.
 
 [Evidence and context](Performance.md) · [Related task 3](#3-compare-operation-1-benchmarks)
 
@@ -141,3 +141,7 @@ Verify licenses, source obligations, private data and provenance for each file. 
 ---
 
 [Start here](../README.md#start-here) · [Test results](../CHANGELOG.md#test-results) · [Test history](../CHANGELOG.md)
+
+---
+
+<sub>[↑ Back to 🧩 Project reference](README.md#project-reference) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

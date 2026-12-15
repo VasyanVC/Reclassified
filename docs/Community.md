@@ -54,6 +54,8 @@ If a defect already has a thread, [reply there](Reports.md#copy-a-follow-up-comm
 
 ## Report template
 
+**Choose the right format.** Use this draft for observations. For a measured comparison, [record both runs](Comparison.md#compare-two-runs). For private information, follow the [security policy](../SECURITY.md).
+
 Copy the text, remove irrelevant lines and review it before sharing.
 
 ```text
@@ -71,3 +73,7 @@ Exclude game files, updates, keys, firmware, memory dumps, translated code, save
 ---
 
 [Start here](../README.md#start-here) · [Contribution guidelines](../CONTRIBUTING.md) · [Security policy](../SECURITY.md)
+
+---
+
+<sub>[↑ Back to 🛟 Troubleshooting](README.md#troubleshooting) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

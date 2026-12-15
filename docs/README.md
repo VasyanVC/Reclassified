@@ -2,7 +2,14 @@
 
 <sub>[Reclassified](../README.md) › Guides</sub>
 
-**First visit?** Check [build availability](../SUPPORT.md#faq), [platform support](Installation.md#platforms), and the [port roadmap](ROADMAP.md#platform-sequence). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
+> [!NOTE]
+> **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal Windows x64 build. [What can I download?](../SUPPORT.md#faq)
+
+| Where are you starting? | Next step |
+| --- | --- |
+| 🗺️ I want to know when I can play | [Platform status](Installation.md#platforms) · [Port sequence](ROADMAP.md#platform-sequence) · [Test history](../CHANGELOG.md) |
+| 🎮 I have access to the Windows build | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
+| 🐞 I ran into a problem | [Find the symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Check existing reports](Reports.md#find-an-existing-report) · [Choose a form](../SUPPORT.md#choose-an-issue-form) |
 
 [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
 
@@ -45,7 +52,7 @@
 | Question | Evidence | Try it yourself |
 | --- | --- | --- |
 | **Which editions were checked?** | [Compatibility records](Compatibility.csv) · [How to read them](Editions.md#how-to-read-the-results) | [Share a test result](Community.md#share-a-compatibility-result) |
-| **How fast did it run?** | [Battery](Performance.md#radeon-campaign) · [Plugged in](Performance.md#plugged-in-retests) · [Repeatability](Performance.md#mission-7-repeatability) · [Frame data](Campaign.csv) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
+| **How fast did it run?** | [Test results by scenario](Performance.md#choose-a-test) · [Frame data](Campaign.csv) · [Frame-time chart](Campaign.svg) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
 | **What changed?** | [Test history](../CHANGELOG.md) · [Changes to verify](Feedback.md#recent-improvements-to-verify) | [Check for a regression](Comparison.md#when-a-build-regresses) |
 
 ## Project reference
@@ -55,4 +62,4 @@
 - **People and tools** · [Credits](Projects.md#credits) · [Related projects](Projects.md#how-other-projects-approach-the-problem) · [AI disclosure](AI.md)
 - **Distribution** · [Rights and licenses](Rights.md) · [Component notices](Notices.md) · [Local data and network access](TECHNOLOGY.md#local-data-and-network-access)
 
-<sub>[↑ Back to first launch](#first-launch) · [Repository overview](../README.md#start-here)</sub>
+<sub>[↑ Back to first launch](#first-launch) · [Report a documentation issue](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · [Repository overview](../README.md#start-here)</sub>

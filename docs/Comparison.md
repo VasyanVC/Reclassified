@@ -2,6 +2,8 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
+[📊 Pick a recorded test](Performance.md#choose-a-test) · [🧮 Calculate on GitHub](#calculate-on-github) · [🐞 Report a regression](#when-a-build-regresses)
+
 ## Compare two runs
 
 In the [battery test](Performance.md#radeon-campaign), only Mission_01 has results for both builds. The [plugged-in retests](Performance.md#plugged-in-retests) cover missions 1 and 7. Compare runs of the same mission using the same power source. The [Mission 7 repeatability test](Performance.md#mission-7-repeatability) has its own baseline.
@@ -36,6 +38,8 @@ Without write access, use [Performance comparison](https://github.com/VasyanVC/R
 
 ## Read the numbers
 
+**Example from [Mission 1](Performance.md#mission-1-lighting-test).** With tracing off, average FPS rose from 14.32 to 15.24 while p95 frame time increased from 83.70 to 88.15 ms. More frames per second on average can still mean longer waits for some frames.
+
 Subtract A from B. A GPU reading of 13.87% followed by 13.93% changes by **+0.06 percentage points**. A higher p99 frame time means slower frames near the tail. A higher 1% low usually indicates smoother delivery. At a 60 FPS cap, compare both metrics even when the average stays near 60.
 
 Use the same CPU denominator throughout. A process using one full logical core reads 100% in a per-core tool and about 8.33% of a 12-thread machine. Enter machine-wide percentages for comparisons. Leave missing metrics blank.
@@ -59,3 +63,6 @@ Remove private paths and account names. Never attach game content, firmware, key
 
 [Recorded measurements](Performance.md) · [Test history](../CHANGELOG.md) · [Support](../SUPPORT.md)
 
+---
+
+<sub>[↑ Back to 📊 Testing](README.md#testing) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

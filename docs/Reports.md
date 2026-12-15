@@ -60,6 +60,8 @@ Keep one issue per symptom. If an update coincided with a driver or settings cha
 
 ## What to include
 
+**For a performance issue**, [identify the test scenario](Performance.md#choose-a-test) and mention the GPU, power source, scene, and sample length. If the problem happened only once, describe what you saw. A benchmark is optional.
+
 | Symptom | Most useful observation |
 | --- | --- |
 | [Controller or keyboard](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Check input](../SUPPORT.md#controller-checks). Include the connection, any remapper and where the input works. |
@@ -118,3 +120,7 @@ Keep the issue number and subscribe to the thread. When a new build is available
 If the tracker is unavailable, keep a [local report draft](Community.md#report-template). The word “private” in a build description does not make an issue confidential.
 
 [Known test coverage](../CHANGELOG.md#test-results) · [Profile backups](Profiles.md#move-to-another-pc) · [Return to the README](../README.md#start-here)
+
+---
+
+<sub>[↑ Back to 🛟 Troubleshooting](README.md#troubleshooting) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>
