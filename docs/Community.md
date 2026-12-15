@@ -2,17 +2,17 @@
 
 [Reclassified](../README.md) / [Support](../SUPPORT.md) / Reports
 
-Use [Support](../SUPPORT.md) to check existing guides first. This repository preview has no live forum or public game download. The category links below require GitHub Discussions to be enabled.
+Check [Support](../SUPPORT.md#troubleshoot-by-symptom) first. Use [Discussions](https://github.com/VasyanVC/Reclassified/discussions) for questions and ideas, or [Issues](../SUPPORT.md#choose-an-issue-form) for a specific bug or feature request.
 
 ## Choose a channel
 
 | What you want to do | Where to go | What to include |
 | --- | --- | --- |
-| Get help with setup or a profile | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | A single question, the guide you used and the last step that worked |
-| Compare possible improvements | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | The player need, alternatives and a trade-off |
-| Share a HUD layout, settings or a measurement | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Settings in text, the scene, the result and any limitation |
-| Describe a failure or regression | [Issues](../SUPPORT.md#choose-an-issue-form) | The first failure, expected behavior and affected build if known |
-| Propose a specific change | [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | A concrete outcome and a way to verify it |
+| 💬 Get help with setup or a profile | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | A single question, the guide you used and the last step that worked |
+| 💡 Compare possible improvements | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | The player need, alternatives and a trade-off |
+| 📊 Share a HUD layout, settings or a measurement | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Settings in text, the scene, the result and any limitation |
+| 🐞 Describe a failure or regression | [Issues](../SUPPORT.md#choose-an-issue-form) | The first failure, expected behavior and affected build if known |
+| 🛠️ Propose a specific change | [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | A concrete outcome and a way to verify it |
 
 If a question is answered, mark the helpful reply as the answer in Q&A. If an idea becomes a concrete request, link the original discussion from one issue. For a suspected defect, add new evidence to the existing issue where possible. Follow the [security policy](../SECURITY.md) for private concerns.
 

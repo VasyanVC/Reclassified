@@ -22,7 +22,8 @@ def report_links(code, version):
     tracker = 'https://github.com/VasyanVC/Reclassified/issues'
     pair = f"{code} {version}"
     query = urlencode({"q": f'is:issue "{code}" "{version}"'})
-    links = [f"[Find existing reports]({tracker}?{query})"]
+    edition = urlencode({"q": f'is:issue "{code}" sort:updated-desc'})
+    links = [f"Find reports · [This version]({tracker}?{query}) · [All versions]({tracker}?{edition})"]
     for form, prefix, label in [
         ("bug", "Bug", "Report a bug"),
         ("test-report", "Test", "Share a test result"),

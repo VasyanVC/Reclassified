@@ -74,6 +74,18 @@ for form in (root/".github/ISSUE_TEMPLATE").glob("*.yml"):
         if target not in {slug(title) for title in headings}:
             errors.append((form.name, "missing guide section " + target))
 
+# Every numbered task must appear in exactly one matching status row.
+roadmap = docs[root/'docs/ROADMAP.md']
+summary = roadmap.partition('## Current build')[0]
+tasks = re.findall(r'^### (\d+ .+)\n\n\*\*(.+?)\*\* · ', roadmap, re.M)
+listed = []
+for line in summary.splitlines():
+    if line.startswith('| ') and '**' in line:
+        status = line.split('**')[1]
+        listed.extend((anchor, status) for anchor in re.findall(r'\]\(#([^)]+)\)', line))
+if not tasks or sorted(listed) != sorted((slug(title), status) for title, status in tasks):
+    errors.append(('docs/ROADMAP.md', 'task links or statuses differ from summary'))
+
 # Every guide must remain reachable through ordinary repository links.
 seen_pages = set()
 pending = [root/'README.md']

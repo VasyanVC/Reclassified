@@ -11,10 +11,10 @@
 
 | I want to… | Go to |
 | --- | --- |
-| **Set up the game** | [Choose my edition](#compatibility) · [Install and launch](docs/Installation.md) |
-| **Customize play** | [Player guide](docs/PLAYER.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
-| **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
-| **Follow development** | [Test history](CHANGELOG.md) · [Roadmap](docs/ROADMAP.md) · [Contribute](CONTRIBUTING.md) |
+| 🎮 **Set up the game** | [Choose my edition](#compatibility) · [Install and launch](docs/Installation.md) |
+| 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
+| 🛟 **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
+| 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
 
 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
 

@@ -57,7 +57,7 @@ Compare each value with the same filename in the run summary. Letter case does n
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.00**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
 [Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -95,7 +95,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.02**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
 [Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -133,7 +133,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.00**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
 [Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -171,7 +171,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.02**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
 [Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -209,7 +209,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.00**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
 [Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -247,7 +247,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.02**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
 [Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -285,7 +285,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.00**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
 [Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -323,7 +323,7 @@ Review your notes before copying them into the issue form.
 4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.02**, prepare shaders and review any steps beneath **Play**.
 
-[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
+Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
 [Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 

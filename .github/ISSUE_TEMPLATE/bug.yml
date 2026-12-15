@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Search open and closed issues first. One occurrence is enough to report.
+        [Search open and closed issues](https://github.com/VasyanVC/Reclassified/blob/main/docs/Reports.md#find-an-existing-report) first. One occurrence is enough to report.
         Do not repeat anything that could damage a save. Keep game files, profiles, firmware, keys, dumps, personal paths and raw logs private.
         For a security concern, stop here and follow the repository security policy.
   - type: dropdown

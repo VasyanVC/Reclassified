@@ -14,7 +14,7 @@
 
 ## Find an existing report
 
-Search by the shortest distinctive symptom, then add a title ID or menu name. Search across versions too. Reports can be useful before anyone has assigned a label.
+Start with the shortest distinctive symptom or menu name. In the [edition checklists](Setup.md#choose-your-copy), **This version** searches for your title ID and patch together. **All versions** keeps the title ID and drops the patch. Both searches include closed issues and work without labels.
 
 <details><summary>Browse reports by area</summary>
 
@@ -77,6 +77,8 @@ Keep one issue per symptom. If an update coincided with a driver or settings cha
 Add your own build, title ID and game version in the form. Use **Unknown** if the launcher cannot open. Never share game content, firmware, keys, saves, memory dumps, account details or unedited logs.
 
 ## Check a reported fix
+
+[Open bugs with a linked pull request](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc) show proposed changes. Check whether the pull request was merged and which build includes it before retesting.
 
 Start with [reports closed as completed](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc). Read the closing comment and check which build contains the change. A closed issue alone does not establish that the fix is in your copy.
 

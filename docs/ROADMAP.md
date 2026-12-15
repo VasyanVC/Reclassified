@@ -2,11 +2,19 @@
 
 [Reclassified](../README.md#start-here) / Follow development
 
-Windows x64 is the current development platform. Linux and Apple Silicon are planned before the original Nintendo Switch. No release dates are set. These are local tracking numbers, not GitHub issues.
+Windows x64 is the current development platform. Linux and Apple Silicon are planned before the original Nintendo Switch. No release dates are set. The numbers below match the draft cards in GitHub Projects.
+
+[📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
+
+| Status | What it means | Jump to a task |
+| --- | --- | --- |
+| ✅ **Verified** | The named check has recorded results. | [Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
+| 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Playthroughs](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
+| 🗓️ **Planned** | A platform is under consideration. | [Linux](#7-evaluate-linux-x86-64) · [macOS](#8-evaluate-macos-on-apple-silicon) · [Nintendo Switch](#9-assess-the-original-nintendo-switch) |
+
+The table above is available to repository readers even if they cannot open the private project.
 
 [Suggest an improvement](Feedback.md#suggest-an-improvement) · [Open proposals](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Most discussed proposals](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
-
-[Verified results](../CHANGELOG.md#test-results) · [Desktop ports](#desktop-ports) · [Release review](#before-release)
 
 ## Current build
 
