@@ -12,7 +12,7 @@
 | [DeepSeek](https://www.deepseek.com/) | Helped read existing code, compare possible implementations and investigate causes of bugs. | [DeepSeek · @deepseek-ai](https://github.com/deepseek-ai) |
 | [Codex](https://openai.com/codex/) | Generated and integrated code, ran project build scripts, examined logs and tested the interface. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
-The table identifies the tools documented in the launcher’s **Information** panel. Individual GLM and DeepSeek model versions were not recorded for every task. The links identify the providers and the Codex project. They do not imply a partnership or endorsement.
+The table identifies the tools documented in the launcher’s **Information** panel. The exact versions of GLM and DeepSeek were not recorded for every task. The links identify the providers and the Codex project. They do not imply a partnership or endorsement.
 
 ## Where to find a contribution
 

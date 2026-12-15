@@ -1,5 +1,5 @@
 name: Saves and profiles
-description: Report missing progress, local trophies, profile changes or a failed transfer.
+description: Report lost progress, missing local trophies, unexpected profile changes, or a failed transfer.
 title: '[Progress] '
 labels:
 - bug

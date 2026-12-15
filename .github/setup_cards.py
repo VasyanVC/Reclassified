@@ -11,9 +11,9 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
     rows = list(csv.reader(stream))[1:]
 
 sources = {
-    "Folder": "Choose the game directory directly containing `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
-    "PKG": "Use Package for a supported PKG. Import the base before any separate update. There is no need to wrap the PKG in a ZIP.",
-    "Archive": "For ZIP, 7z or RAR, install 7-Zip. Use one edition, at most 50,000 entries and 8 GiB unpacked. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.",
+    "Folder": "Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
+    "PKG": "Select Package to import a supported PKG file. Import the base game before installing a separate update. There is no need to wrap the PKG in a ZIP.",
+    "Archive": "For ZIP, 7z or RAR, install 7-Zip. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.",
 }
 
 
@@ -38,7 +38,7 @@ def space_note(source, raw):
     if not raw:
         return ""
     if source != "Archive" or not re.fullmatch(r"[1-9][0-9]{0,18}", raw):
-        raise ValueError("For Archive, enter uncompressed bytes as positive whole digits without separators. Otherwise leave the size blank.")
+        raise ValueError("For Archive, enter the uncompressed size in bytes as a positive integer without separators. Otherwise, leave the size blank.")
     size = int(raw)
     if size > 8 * 1024**3:
         return ("**Archive exceeds 8 GiB unpacked.** More free space cannot raise the import limit. "
@@ -60,16 +60,16 @@ def card(row, source=None, space=""):
         *([space, ""] if space else []),
         f"**Required game files** · {files}", "",
         f"**Evidence** · {package}. " + (
-            "Operation 1 observed. The session does not establish campaign completion." if evidence == "Operation 1 observed"
+            "The test reached Operation 1. It did not verify the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
         ), "",
         f"1. In the internal Windows launcher, create or select a local profile. Choose **{code}** in Game setup before selecting files.",
         f"2. Import your own legally purchased **{code} 1.00** base game. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
         f"3. Add the **{code} 1.02** update. " + (
-            "A shared executable still requires your edition’s own update files." if group == "Shared update"
+            "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
             else "Use the US update for this edition."
-        ) if updated else "3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.",
-        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.",
+        ) if updated else "3. To run version 1.00, leave the update unselected.",
+        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
         f"5. Choose the game language and press **Check**. Confirm **{code} {version}**, prepare shaders and review any steps beneath **Play**.",
         "",
     ]
@@ -83,10 +83,10 @@ def card(row, source=None, space=""):
 
 def incident(row):
     return "\n".join([
-        f"[Bug] {row[0]} {row[1]} — add a short symptom", "",
+        f"[Bug] {row[0]} {row[1]} — briefly describe the problem", "",
         "Build or approximate date:", "Scene or menu and last action:",
         "Expected result:", "Actual result:", "Frequency or number of attempts:",
-        "Windows, device and driver if relevant:", "Earlier working build, if known:", "",
+        "Windows version, device, and driver (if relevant):", "Earlier working build, if known:", "",
         "One occurrence is enough. Never repeat a step that risks your saves.",
         "Omit account names, private paths, profiles, logs, game files and firmware.",
         "Review your notes before copying them into the issue form.", "",
@@ -154,7 +154,7 @@ def guide():
         "Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
         "📦 **Package** · Package check passed. Mission coverage is unknown.<br>",
-        "🎮 **Mission** · Package check passed and a test reached gameplay. Full campaign completion remains unverified.", "",
+        "🎮 **Mission** · The package passed verification, and a tester reached gameplay. A full playthrough has yet to be verified.", "",
         "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
     ]
     parts.extend(["", "## Import methods", ""])

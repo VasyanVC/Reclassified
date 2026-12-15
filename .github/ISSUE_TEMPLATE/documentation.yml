@@ -1,6 +1,6 @@
 labels: ["documentation"]
 name: Documentation feedback
-description: Report a broken link, unclear instructions, missing credit or incorrect compatibility entry.
+description: Report a broken link, unclear instructions, missing attribution, or an incorrect compatibility entry.
 title: "[Docs] "
 body:
   - type: markdown

@@ -1,6 +1,6 @@
 ## Documentation change
 
-Which page changed and what should readers understand now?
+Which page did you change? What should readers understand after reading it?
 
 ## Related report
 

@@ -14,7 +14,7 @@ Check [Support](../SUPPORT.md#troubleshoot-by-symptom) first. Use [Discussions](
 | 🐞 Describe a failure or regression | [Issues](../SUPPORT.md#choose-an-issue-form) | The first failure, expected behavior and affected build if known |
 | 🛠️ Propose a specific change | [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | A concrete outcome and a way to verify it |
 
-If a question is answered, mark the helpful reply as the answer in Q&A. If an idea becomes a concrete request, link the original discussion from one issue. For a suspected defect, add new evidence to the existing issue where possible. Follow the [security policy](../SECURITY.md) for private concerns.
+In Q&A, mark the reply that solved your problem as the answer. If an idea becomes a concrete request, open a single issue and link back to the discussion. For a suspected defect, add new evidence to the existing issue where possible. Follow the [security policy](../SECURITY.md) for private concerns.
 
 ## Examples
 

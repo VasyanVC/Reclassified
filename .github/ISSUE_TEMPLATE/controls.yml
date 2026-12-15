@@ -2,7 +2,7 @@ labels:
 - bug
 - input
 name: Controls and device report
-description: Report detection, input mapping, prompts or controller feedback.
+description: Report problems with device detection, input mapping, button prompts, or controller feedback.
 title: '[Input] '
 body:
 - type: markdown

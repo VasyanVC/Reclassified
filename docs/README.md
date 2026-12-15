@@ -10,10 +10,10 @@
 
 | I have… | Start here | Then check |
 | --- | --- | --- |
-| **A PS Vita copy** | [Requirements](Installation.md#requirements) · [Identify the title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
+| **A PS Vita copy** | [Requirements](Installation.md#requirements) · [Find your title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
 | **A folder, PKG or archive** | [Choose an import method](Setup.md#import-methods) | [Checklist by edition and version](Setup.md#choose-your-copy) |
 | **An update file** | [Game patch or system software?](Installation.md#updates) | [Verify the official PUP](Installation.md#4-set-up-system-software) |
-| **An existing profile** | [Move to another PC](Profiles.md#move-to-another-pc) | [Compare the ZIPs](Profiles.md#check-the-zip-before-import) · [Verify progress](Profiles.md#verify-the-transfer) |
+| **An existing profile** | [Move to another PC](Profiles.md#move-to-another-pc) | [Compare the ZIP files](Profiles.md#check-the-zip-before-import) · [Verify progress](Profiles.md#verify-the-transfer) |
 
 <sub>Working offline? [Prepare a personal checklist](Setup.md#build-a-single-checklist) while connected. The workflow uses your selections and never needs your game files.</sub>
 

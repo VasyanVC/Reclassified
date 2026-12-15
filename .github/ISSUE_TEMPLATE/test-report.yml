@@ -1,5 +1,5 @@
 name: Private build test report
-description: Share the furthest point reached in an authorized test, including successful runs.
+description: Tell us how far you got in an authorized test, even if everything worked.
 title: '[Test] '
 body:
 - type: markdown

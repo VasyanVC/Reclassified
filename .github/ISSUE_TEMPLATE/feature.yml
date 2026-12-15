@@ -1,7 +1,7 @@
 labels:
 - enhancement
 name: Feature request
-description: Describe a player need or an accessibility improvement.
+description: Describe a problem players face or suggest an accessibility improvement.
 title: '[Feature] '
 body:
 - type: markdown

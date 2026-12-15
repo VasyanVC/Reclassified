@@ -14,7 +14,7 @@ body:
   id: options
   attributes:
     label: What approaches should we consider?
-    description: Give one possible solution and an alternative or trade-off.
+    description: Suggest a solution and describe an alternative or a trade-off.
   validations:
     required: true
 - type: textarea

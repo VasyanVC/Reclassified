@@ -39,7 +39,7 @@
 
 ## Choose an issue form
 
-On GitHub, search **Issues** by title ID and symptom first. Select **New issue** and choose the matching form by name. If Issues is unavailable, keep a local draft. Do not post private information.
+On GitHub, search **Issues** by title ID and symptom first. Select **New issue** and choose the matching form by name. If you cannot access Issues, keep a local draft. Do not post private information.
 
 | What happened? | Form | What helps most |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ Start with a button you already use. Check whether it responds in the launcher a
 | Motion is missing | Report motion separately from ordinary buttons. A controller can expose buttons through a mapping layer without exposing its sensors. |
 | Only one connection works | If you already use both USB and Bluetooth, compare the same action on the same build and profile. Leave untested connections blank in your notes. |
 
-**Example** · “DualSense over USB. The same button works in the launcher and in the game. With the window focused, the action works but I feel no vibration. Bluetooth untested.”
+**Example** · “DualSense over USB. The same button works in the launcher and in the game. With the window focused, the action works, but I feel no vibration. I haven’t tested Bluetooth.”
 
 </details>
 
@@ -192,7 +192,7 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 ## FAQ
 
 **Can I download it or build from source?**  
-This repository contains documentation and project resources. No playable build, installation package or complete source build is available here. The project is independently developed and intended to be free. No release date has been announced.
+This repository contains documentation and project resources. It does not include a playable build, an installer, or the full source code. Reclassified is an independent, non-commercial project. No release date has been announced.
 
 **Can I run it on my device?**<br>
 The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS and Nintendo Switch. To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).

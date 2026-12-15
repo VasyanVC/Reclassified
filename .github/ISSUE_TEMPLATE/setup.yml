@@ -96,7 +96,7 @@ body:
   id: message
   attributes:
     label: Short error text
-    description: Paraphrase the message or remove user names and paths. Never attach game files, firmware, keys or complete
+    description: Paraphrase the message or remove usernames and paths. Never attach game files, firmware, keys or complete
       logs.
   validations:
     required: false

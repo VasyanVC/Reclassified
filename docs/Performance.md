@@ -6,7 +6,7 @@
 
 <sub>[Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)</sub>
 
-**How much stays in memory?** On one Windows laptop the visible launcher and its browser processes used 388.5 MiB at home. During play the browser processes closed. The remaining launcher shell used 24.8–25.9 MiB, excluding the game and helper. [See the process breakdown](#launcher-measurements).
+**How much memory does the launcher use?** On one Windows laptop, the launcher and its browser processes used 388.5 MiB while the home screen was open. The browser processes closed during gameplay. The remaining launcher shell used 24.8–25.9 MiB, excluding the game and helper. [See the process breakdown](#launcher-measurements).
 
 **Did a new build change how the game runs?** [Compare the same scene twice](Comparison.md) and record the last build that worked. A single slow frame is worth investigating, but it does not identify a regression.
 
@@ -16,7 +16,7 @@ December 15, 2026 · PCSB00232 · Windows laptop on battery · Ryzen 5 7535HS ·
 
 **15.24 FPS** across 2,400 frames · **65.61 ms** per frame · **6 frames** within the 16.67 ms target.
 
-The updated build missed the 60 FPS target in every sampled mission on average. These are brief samples at ten mission entrances. They do not establish that the missions can be completed. The [earlier Operation 1 test](#operation-1) used a different graphics processor and sampling window.
+The updated build averaged less than 60 FPS in every mission tested. The measurements cover only the first few moments of ten missions. They do not establish that the missions can be completed. The [earlier Operation 1 test](#operation-1) used a different graphics processor and sampling window.
 
 ![Mean and 99th percentile frame times. Mean intervals range from 56.7 to 80.6 ms.](Campaign.svg)
 

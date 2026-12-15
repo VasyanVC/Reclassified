@@ -10,7 +10,7 @@
 
 [System software compatibility](Installation.md#4-set-up-system-software) · Use the unmodified official Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
 
-The rows below describe the December 15, 2026 internal Windows build. They do not represent confirmed open GitHub bugs. The [live tracker](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) and [test history](../CHANGELOG.md) answer different questions.
+The table lists known limitations and gaps in testing for the internal Windows build from December 15, 2026. Some entries may have no corresponding GitHub issue. The [live tracker](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) and [test history](../CHANGELOG.md) answer different questions.
 
 | Area | What is known | What would help |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ A change visible in a development build may not exist in the build you have. If 
 
 1. Check the [settings index](Settings.csv), [roadmap](ROADMAP.md) and [previous proposals](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Aenhancement). A setting may already exist under another name.
 2. If a matching proposal exists, add a reaction or explain a use case that the thread has not covered. Subscribe for updates. Comment count measures discussion, not priority.
-3. Otherwise [open one feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml). Describe the task, where it becomes difficult and one way to verify a solution. No medical history or personal data is needed.
+3. Otherwise, [open one feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml). Describe the task, where it becomes difficult and one way to verify a solution. No medical history or personal data is needed.
 
 **Example proposal · Preview longer HUD labels before saving**
 

@@ -14,7 +14,7 @@ body:
   id: setup
   attributes:
     label: What did you change?
-    description: List the relevant values, mode, display resolution or device. For measurements include the build, title ID,
+    description: List the relevant values, mode, display resolution or device. For measurements, include the build, title ID,
       driver and frame cap.
   validations:
     required: true
@@ -22,7 +22,7 @@ body:
   id: result
   attributes:
     label: What did you observe?
-    description: Give the result, any drawback and how to repeat it. Separate measurements from personal preference.
+    description: Describe the result, any drawbacks, and how to repeat the test. Separate measurements from personal preference.
   validations:
     required: true
 - type: textarea

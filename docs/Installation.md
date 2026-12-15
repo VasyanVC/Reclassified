@@ -26,7 +26,7 @@
 
 ### Compare your PC
 
-The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two graphics processors. **Check which GPU ran the game** before comparing frame rates.
+The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two graphics processors. **Check which GPU the game used** before comparing frame rates.
 
 | Your setup | Closest reference | What to check |
 | --- | --- | --- |

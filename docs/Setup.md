@@ -16,15 +16,15 @@ Match your title ID and select the cell under your game version to open its chec
 | [PCSG00135](Editions.md#pcsg00135) | Japan | [📦 Package](#pcsg00135-100) | [📦 Package](#pcsg00135-102) |
 
 📦 **Package** · Package check passed. Mission coverage is unknown.<br>
-🎮 **Mission** · Package check passed and a test reached gameplay. Full campaign completion remains unverified.
+🎮 **Mission** · The package passed verification, and a tester reached gameplay. A full playthrough has yet to be verified.
 
 <sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>
 
 ## Import methods
 
-- **Folder** — Choose the game directory directly containing `sce_sys`. Preserve its structure. Keep the patch in a separate directory.
-- **PKG** — Use Package for a supported PKG. Import the base before any separate update. There is no need to wrap the PKG in a ZIP.
-- **Archive** — For ZIP, 7z or RAR, install 7-Zip. Use one edition, at most 50,000 entries and 8 GiB unpacked. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.
+- **Folder** — Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.
+- **PKG** — Select Package to import a supported PKG file. Import the base game before installing a separate update. There is no need to wrap the PKG in a ZIP.
+- **Archive** — For ZIP, 7z or RAR, install 7-Zip. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.
 
 A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).
 
@@ -60,8 +60,8 @@ Compare each value with the same filename in the run summary. Letter case does n
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
-3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. To run version 1.00, leave the update unselected.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.00**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
@@ -71,14 +71,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSB00232 1.00 — add a short symptom
+[Bug] PCSB00232 1.00 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -94,12 +94,12 @@ Review your notes before copying them into the issue form.
 
 **Required game files** · PCSB00232 base and PCSB00232 patch
 
-**Evidence** · Package verified. Operation 1 observed. The session does not establish campaign completion.
+**Evidence** · Package verified. The test reached Operation 1. It did not verify the full campaign.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
-3. Add the **PCSB00232 1.02** update. A shared executable still requires your edition’s own update files.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. Add the **PCSB00232 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.02**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
@@ -109,14 +109,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSB00232 1.02 — add a short symptom
+[Bug] PCSB00232 1.02 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -136,8 +136,8 @@ Review your notes before copying them into the issue form.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
-3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. To run version 1.00, leave the update unselected.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.00**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
@@ -147,14 +147,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSE00097 1.00 — add a short symptom
+[Bug] PCSE00097 1.00 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -175,7 +175,7 @@ Review your notes before copying them into the issue form.
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSE00097 1.02** update. Use the US update for this edition.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.02**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
@@ -185,14 +185,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSE00097 1.02 — add a short symptom
+[Bug] PCSE00097 1.02 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -212,8 +212,8 @@ Review your notes before copying them into the issue form.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
-3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. To run version 1.00, leave the update unselected.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.00**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
@@ -223,14 +223,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSB00213 1.00 — add a short symptom
+[Bug] PCSB00213 1.00 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -250,8 +250,8 @@ Review your notes before copying them into the issue form.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
-3. Add the **PCSB00213 1.02** update. A shared executable still requires your edition’s own update files.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. Add the **PCSB00213 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.02**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
@@ -261,14 +261,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSB00213 1.02 — add a short symptom
+[Bug] PCSB00213 1.02 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -288,8 +288,8 @@ Review your notes before copying them into the issue form.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
-3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. To run version 1.00, leave the update unselected.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.00**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
@@ -299,14 +299,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSG00135 1.00 — add a short symptom
+[Bug] PCSG00135 1.00 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.
@@ -326,8 +326,8 @@ Review your notes before copying them into the issue form.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
-3. Add the **PCSG00135 1.02** update. A shared executable still requires your edition’s own update files.
-4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
+3. Add the **PCSG00135 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.02**, prepare shaders and review any steps beneath **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
@@ -337,14 +337,14 @@ Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q
 <details><summary>Copy a bug report for this version</summary>
 
 ```text
-[Bug] PCSG00135 1.02 — add a short symptom
+[Bug] PCSG00135 1.02 — briefly describe the problem
 
 Build or approximate date:
 Scene or menu and last action:
 Expected result:
 Actual result:
 Frequency or number of attempts:
-Windows, device and driver if relevant:
+Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
 One occurrence is enough. Never repeat a step that risks your saves.

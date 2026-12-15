@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Windows x64 is the current development platform. Linux and Apple Silicon are planned before the original Nintendo Switch. No release dates are set. The numbers below match the draft cards in GitHub Projects.
+Windows x64 is the current development platform. The plan is to evaluate Linux and macOS on Apple Silicon before the original Nintendo Switch. No release dates are set. The numbers below match the draft cards in GitHub Projects.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
 

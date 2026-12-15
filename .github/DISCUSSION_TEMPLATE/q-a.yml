@@ -21,6 +21,6 @@ body:
   id: version
   attributes:
     label: Build and edition
-    description: If relevant, include the build, title ID and game version. A question about the documentation needs no build.
+    description: If relevant, include the build, title ID and game version. You can omit the build number for questions about the documentation.
   validations:
     required: false

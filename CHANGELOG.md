@@ -54,4 +54,4 @@
 - **Trophies** — confirmed that a bronze trophy earned during offline play remained after restarting.
 - **Practice** — 14 scripted sessions produced evidence for seven of eight tested effects. The ally protection effect was not confirmed.
 
-These entries describe private builds. They are not download announcements.
+This log records changes to internal builds. No public build is available yet.

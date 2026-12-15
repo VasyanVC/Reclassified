@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
-**A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not repeat a destructive step to get stronger evidence.
+**A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not risk losing data to reproduce a bug.
 
 [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Choose a specialist form](../SUPPORT.md#choose-an-issue-form) · [Private security guidance](../SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 ## Find an existing report
 
-Start with the shortest distinctive symptom or menu name. In the [edition checklists](Setup.md#choose-your-copy), **This version** searches for your title ID and patch together. **All versions** keeps the title ID and drops the patch. Both searches include closed issues and work without labels.
+Search for a distinctive symptom or the name of the affected menu. In the [edition checklists](Setup.md#choose-your-copy), **This version** searches for your title ID and patch together. Choose **All versions** to search by title ID alone. Both searches include closed issues and work without labels.
 
 <details><summary>Browse reports by area</summary>
 

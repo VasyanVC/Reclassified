@@ -6,7 +6,7 @@
 
 ## Launch diagram
 
-The developer translates the game code and builds the Windows executable ahead of time. On your PC, the launcher selects the runtime by title ID and version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original Sony file. This build accepts version 3.74 only, using the unmodified Sony PUP. Graphics preparation happens on your PC.
+The developer translates the game code and builds the Windows executable ahead of time. The launcher selects a runtime that matches your title ID and game version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original Sony file. This build accepts Sony’s unmodified PUP for version 3.74 only. The launcher prepares the graphics pipelines on your PC.
 
 ```mermaid
 flowchart TD

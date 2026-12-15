@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="docs/cover.svg" width="100%" alt="Reclassified project on GitHub"></a></p>
 
-<p align="center"><strong>Reclassified</strong> is a free, unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>It uses static recompilation to bring the original PlayStation Vita version of <strong>Call of Duty: Black Ops Declassified</strong> to multiple platforms.</p>
+<p align="center"><strong>Reclassified</strong> is an unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>It uses static recompilation to bring the original PlayStation Vita version of <strong>Call of Duty: Black Ops Declassified</strong> to multiple platforms.</p>
 
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
@@ -24,19 +24,14 @@
 
 🖥️ **[Windows x64](docs/Installation.md#requirements)** · Internal build · 8 GB RAM · Vulkan · WebView2
 
-<details>
-<summary><strong>Platform status</strong> · Windows, Linux, macOS and Nintendo Switch</summary>
-
-| Platform | Status | What has been tested or planned |
+| Platform | Status | Test results and plans |
 | --- | --- | --- |
-| 🪟 **Windows x64** | Internal build | [Windows 11 tests](docs/Performance.md#operation-1) used 16 GB of RAM. [Testing at 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| 🪟 **Windows x64** | Internal build | [Tests on Windows 11](docs/Performance.md#operation-1) used 16 GB of RAM. [Testing with 8 GB of RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
 | 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
 | 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
-| 🎮 **Nintendo Switch** | Planned | The [original Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) will be evaluated after the desktop ports. |
+| 🎮 **Nintendo Switch** | Planned | Evaluation of the [original Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) is planned after the desktop ports. |
 
 <sub>There are no release dates yet. [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
-
-</details>
 
 **Choose your edition** · Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). Select **1.00** for the base game or **1.02** for the base game plus its [matching update](docs/Installation.md#updates).
 
@@ -47,7 +42,7 @@
 | PCSB00213 | English, German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
-✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs remain unverified.*
+✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 with **PCSB00232 1.02**. *No one has verified a full playthrough yet.*
 
 <sub>[Edition details](docs/Editions.md) · [Compatibility table](docs/Compatibility.csv) · [Benchmarks](docs/Performance.md)</sub>
 
@@ -56,13 +51,13 @@
 | Feature | What you can do |
 | --- | --- |
 | 🎮 **[Controls](docs/PLAYER.md#controls)** | Remap keyboard, mouse and controller actions. Choose your own [overlay shortcut](docs/PLAYER.md#in-game-overlay) to adjust settings during a mission. |
-| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Set render resolution independently of window size, compare frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
+| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Adjust the rendering resolution independently of the window size, compare frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
 | 🏆 **[Profiles](docs/Profiles.md)** | Share one installation while keeping saves, preferences and progress toward [34 local trophies](docs/Profiles.md#local-trophies) separate. |
 
 <sub>PlayStation trophy sync and official online services are unavailable.</sub>
 
 ## About the project
 
-Built on [Project Nativ](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
+Reclassified uses [Project Nativ](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
 
 [How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

@@ -6,7 +6,7 @@
 
 Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.
 
-Give the page and heading, describe the problem and suggest a correction. For compatibility questions, include only the title ID and version. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
+Link to the affected section, explain the problem, and suggest a correction. For compatibility questions, include only the title ID and version. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
 
 For a documentation pull request, use relative links, keep the summary and roadmap in sync and check the README on a phone and desktop. Keep observed results separate from planned support.
 

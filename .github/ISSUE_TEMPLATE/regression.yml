@@ -1,5 +1,5 @@
 name: Regression after an update
-description: Something worked in an earlier build and now fails. Numbers are optional.
+description: Report a feature that worked in an earlier build but now fails. Measurements are optional.
 title: '[Regression] '
 labels:
 - bug
