@@ -9,6 +9,7 @@ body:
   attributes:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware,
       keys, saves or unredacted logs.
+      [Check double inputs and changing prompts](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#double-inputs-and-changing-prompts).
 - type: dropdown
   id: area
   attributes:
@@ -22,7 +23,7 @@ body:
     - Overlay shortcut
     - Vibration
     - Motion input
-    - Duplicate input
+    - Duplicate input or overlapping actions
     - Other input
   validations:
     required: true

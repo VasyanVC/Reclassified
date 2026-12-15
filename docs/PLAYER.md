@@ -54,7 +54,7 @@ Compare the same moment before and after a small audio offset adjustment. Check 
 
 ## Controls
 
-[Check detection, bindings and prompts](../SUPPORT.md#input-checks) · [What was tested](#controls-in-the-test-build)
+[Check detection, bindings and prompts](../SUPPORT.md#input-checks) · [Double inputs or changing prompts](../SUPPORT.md#double-inputs-and-changing-prompts) · [What was tested](#controls-in-the-test-build)
 
 | Input | Behavior |
 | --- | --- |

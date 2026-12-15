@@ -76,6 +76,33 @@ For a wrong symbol with a working action, use **Controls and device report**. Fo
 
 [Control settings](docs/PLAYER.md#controls) · [Verified devices](docs/PLAYER.md#controls-in-the-test-build) · [Settings index](docs/Settings.csv)
 
+### Double inputs and changing prompts
+
+In a menu with several rows, tap a direction once and release it. Keep the window in focus and leave the mouse still. Watch the selection and the button symbols separately.
+
+| What you see | Next check |
+| --- | --- |
+| The selection moves twice | Repeat with a single keyboard tap in the same menu. Note which device repeats and whether it happens in the launcher, the game or both. |
+| One press triggers two different actions | In [Controls](docs/PLAYER.md#controls), compare the two assignments in the active profile. If you use a remapper, check whether it also sends a keyboard key. |
+| The selection moves once, but the symbols switch | In **Auto**, try the keyboard and controller in turn. A change after switching devices is expected. Note whether the symbols switch back while the other device is idle. |
+| The action works but the symbol stays wrong | Compare the selected symbol layout with the prompt. Leave the working binding in place. |
+
+[Search input reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Ainput+sort%3Aupdated-desc) · [Report a controls problem](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
+<details><summary>Copy a short comparison into an issue or follow-up</summary>
+
+```text
+Build and menu or scene:
+Device, connection and mapping software:
+One tap on the controller:
+One tap on the keyboard:
+Symbols before and after:
+```
+
+Use “untested” for a comparison you could not make. Omit profile names and device IDs.
+
+</details>
+
 ### Controller checks
 
 **Search previous reports** · [DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [Vibration](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
