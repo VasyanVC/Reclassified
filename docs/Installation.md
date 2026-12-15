@@ -2,7 +2,8 @@
 
 [Reclassified](../README.md#start-here) / Set up the game
 
-This describes the internal Windows launcher. The documentation ZIP contains no installer. You need one supported base game, its matching update if desired, and PS Vita system software 3.74.
+> [!IMPORTANT]
+> This guide covers the internal Windows launcher. The documentation ZIP contains no installer. You need your own supported base game and PS Vita system software 3.74. If you use an update, match its title ID to the base game.
 
 [Get a checklist for your edition](Setup.md) · [Choose an import method](Setup.md#import-methods) · [Report a setup issue](../SUPPORT.md#setup-reports)
 

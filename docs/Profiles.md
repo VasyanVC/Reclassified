@@ -2,7 +2,8 @@
 
 [Reclassified](../README.md) / [Player guide](PLAYER.md) / Profiles
 
-**If progress appears to be missing, stop before resetting, deleting or importing anything.** Check the selected player and title ID. Preserve an existing backup separately. Never overwrite your only known good copy to test a suspected bug.
+> [!WARNING]
+> **Missing progress?** Check the selected player and title ID before resetting, deleting or importing anything. Keep your last working backup separate. Never overwrite it to reproduce a bug.
 
 [Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
 
