@@ -23,6 +23,7 @@ Controls,Auto keyboard gamepad switching,Controls,Use Auto for prompts that foll
 Controls,skip countdown,On-screen prompt,Hold the assigned button until the ring fills. Releasing it cancels the countdown.
 Sound,volume music effects dialogue,Sound,Check master volume first and then adjust the individual channels.
 Sound,voice movie dialogue,Sound,Compare speech in gameplay with a movie. A premixed soundtrack can behave differently.
+Sound,audio delay correction sync offset early late,Sound → Audio delay correction,Increase for early sound or decrease for late sound. Compare the same moment on the same output.
 Profiles,backup saves transfer,Profile export,Export each player's ZIP separately. Keep the game and firmware outside the backup.
 Profiles,statistics missing progress,Active profile,Check the selected player before comparing records across sessions.
 Trophies,filter grade earned status,Trophies,Check both filters and the active profile before treating an entry as missing.

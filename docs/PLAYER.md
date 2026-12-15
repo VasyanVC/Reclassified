@@ -48,7 +48,19 @@ The star adds a favorite. The eye controls visibility. An enabled prompt still n
 
 Use the master level for the whole mix. Adjust dialogue, effects and music independently. New profiles start at 100% master volume. The launcher preserves an existing profile’s saved value. If only one scene sounds different, check whether it is a movie with a premixed soundtrack.
 
-Compare the same moment before and after a small audio offset adjustment. Check again if you change the output device. The menu voice sample follows the launcher language. In-game dialogue depends on the selected edition.
+The menu voice sample follows the launcher language. In-game dialogue depends on the selected edition.
+
+#### Audio delay correction
+
+Use **Sound → Audio delay correction** for a consistent timing gap. The launcher offers −100 to +100 ms in 1 ms steps. At **0 ms** the game still adjusts timing automatically.
+
+| What you notice | What to try |
+| --- | --- |
+| You hear the sound before the matching movement | Increase the value to delay the sound. |
+| You see the movement before you hear the sound | Decrease the value to reduce the added delay. |
+| The gap grows, or sound breaks up | Leave the value unchanged and [check for drift or dropouts](../SUPPORT.md#sound-and-movies). |
+
+Note the original value. Try a small change, select **Save** in the launcher and repeat the same moment on the same output. Restore the original value if it does not help. Check again after switching between speakers and headphones.
 
 [Check sound and timing](../SUPPORT.md#sound-and-movies) · [Report a playback problem](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml)
 

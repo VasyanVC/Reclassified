@@ -143,7 +143,9 @@ Keep playback at a comfortable level. Describe the first change you noticed. No 
 | Dialogue is silent but music plays | Check master and dialogue levels separately. Identify the selected game language and title ID. |
 | A menu sample differs from a mission | The voice preview uses the launcher language. Game dialogue depends on the edition. For incorrect text, use [language feedback](docs/Feedback.md#report-a-language-problem). |
 | Only a movie sounds different | A soundtrack can be premixed. Note whether gameplay audio is normal before and after the movie. |
-| Timing changes after switching outputs | State which output was active, whether sound was early or late and whether the offset changed. |
+| Sound is consistently early or late | Try [Audio delay correction](docs/PLAYER.md#audio-delay-correction). If this started after switching outputs, record the output type and the original value in ms. |
+| A movie starts in sync and drifts | Compare the start and end of the same movie. Note when the gap first becomes obvious and whether it persists when gameplay resumes. |
+| Sound crackles or cuts out | Keep the delay unchanged. Note whether speech, music and effects break up together. Check whether the picture also stutters at that moment using the [frame pacing view](docs/PLAYER.md#graphics-and-performance). |
 
 [Find open playback reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) · [Audio settings](docs/PLAYER.md#sound-and-timing) · [File a playback report](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml)
 
