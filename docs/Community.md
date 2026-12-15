@@ -1,0 +1,52 @@
+# Questions and reports
+
+[Reclassified](../README.md) / [Support](../SUPPORT.md) / Reports
+
+Use [Support](../SUPPORT.md) to check existing guides first. This repository preview has no live forum or public game download. The category links below require GitHub Discussions to be enabled.
+
+## Choose a channel
+
+| What you want to do | Where to go | What to include |
+| --- | --- | --- |
+| Get help with setup or a profile | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | A single question, the guide you used and the last step that worked |
+| Compare possible improvements | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | The player need, alternatives and a trade-off |
+| Share a HUD layout, settings or a measurement | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Settings in text, the scene, the result and any limitation |
+| Describe a failure or regression | [Issues](../SUPPORT.md#choose-an-issue-form) | The first failure, expected behavior and affected build if known |
+| Propose a specific change | [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | A concrete outcome and a way to verify it |
+
+If a question is answered, mark the helpful reply as the answer in Q&A. If an idea becomes a concrete request, link the original discussion from one issue. For a suspected defect, add new evidence to the existing issue where possible. Follow the [security policy](../SECURITY.md) for private concerns.
+
+## Examples
+
+**Q&A** · “How do I keep my HUD preset when moving to another PC?” Mention whether you exported the profile and selected the same edition. [Check the transfer guide](Profiles.md) before posting. Keep the ZIP private.
+
+**Ideas** · “Which changes should a layout preview highlight?” Explain the task and compare options before asking for a specific implementation.
+
+**Show and tell** · “I compared Compact and Frame pacing in the same scene.” List the two configurations, display scale and what remained readable. For a performance result, follow the [comparison method](Comparison.md). A short test on one machine does not predict every system.
+
+[Check open proposals](Feedback.md#suggest-an-improvement) · [Report a bug](Reports.md) · [Language feedback](Feedback.md#report-a-language-problem)
+
+## Share a compatibility result
+
+Pick your edition and version in the [setup guide](Setup.md#choose-your-copy). Check for an existing report first. Select **Share a test result** to record a successful session or a partial check. Confirm the title ID and version in the form and finish the suggested title with the scene or action.
+
+A launcher that opens, a title screen that renders and a playable mission are different observations. Record the furthest point you actually reached. If a defect already has a thread, [reply there](Reports.md#copy-a-follow-up-comment). To report a new failure, use the [bug forms](../SUPPORT.md#choose-an-issue-form). Community observations do not automatically change the [verified compatibility table](Compatibility.csv).
+
+## Report template
+
+Copy the text, remove irrelevant lines and review it before sharing.
+
+```text
+Build and title ID / version
+OS, CPU, GPU, RAM, driver
+Scene, controls and settings
+Last actions or steps to reproduce
+Expected and actual result
+Repeat count, FPS and frame time
+```
+
+Exclude game files, updates, keys, firmware, memory dumps, translated code, save archives and personal paths. Check the corners of screenshots for notifications and account names.
+
+---
+
+[Start here](../README.md#start-here) · [Contribution guidelines](../CONTRIBUTING.md) · [Security policy](../SECURITY.md)

@@ -1,0 +1,26 @@
+body:
+- type: markdown
+  attributes:
+    value: Ask one clear question. Search existing answers first. If you have lost progress, protect the original data before
+      doing more tests. Write in English. Keep profiles, private paths, game files, firmware, keys and raw logs out of posts.
+- type: textarea
+  id: goal
+  attributes:
+    label: What are you trying to do?
+    description: Name the screen, edition or task. Use the title for a short question.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Where did you get stuck?
+    description: Identify the last successful step, the guide you read and what you expected next.
+  validations:
+    required: true
+- type: textarea
+  id: version
+  attributes:
+    label: Build and edition
+    description: If relevant, include the build, title ID and game version. A question about the documentation needs no build.
+  validations:
+    required: false

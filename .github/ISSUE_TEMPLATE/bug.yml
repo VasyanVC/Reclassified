@@ -1,0 +1,93 @@
+name: Report a bug
+description: Report a crash, freeze, lost progress, sound problem or other unexpected behavior.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search open and closed issues first. One occurrence is enough to report.
+        Do not repeat anything that could damage a save. Keep game files, profiles, firmware, keys, dumps, personal paths and raw logs private.
+        For a security concern, stop here and follow the repository security policy.
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: What went wrong?
+      options:
+        - Crash or unexpected exit
+        - Freeze or unresponsive window
+        - Gameplay or mission progression
+        - Saves, profiles or missing progress
+        - Trophies or statistics
+        - Audio, dialogue or video
+        - Launcher or overlay
+        - Other unexpected behavior
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build identifier
+      description: Enter the version or revision if visible. Use Unknown if the application cannot open.
+      placeholder: Version, revision or Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Title ID
+      options:
+        - PCSB00232
+        - PCSE00097
+        - PCSB00213
+        - PCSG00135
+        - Unknown or not applicable
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Game version
+      options:
+        - "1.00"
+        - "1.02"
+        - Unknown or not applicable
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often has this happened?
+      options:
+        - Once or unsafe to repeat
+        - Sometimes
+        - Every attempt
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened just before the bug?
+      description: Give the scene or menu and last actions you remember. No exact reproduction is required.
+      placeholder: "1. Open …\n2. Select …\n3. Return to …"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what you expected and what changed. For a freeze, say whether audio or input continued.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: System and settings
+      description: Include Windows version, GPU, driver, RAM and relevant settings if known. Omit machine and account names.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional evidence
+      description: A short redacted error message, last working build or a related issue number can help. Do not upload archives or raw logs.
+

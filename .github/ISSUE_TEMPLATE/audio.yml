@@ -1,0 +1,86 @@
+labels:
+- bug
+- audio-video
+name: Audio and movie playback
+description: Report missing sound, distortion, dropouts or a timing problem in a scene or movie.
+title: '[Audio] '
+body:
+- type: markdown
+  attributes:
+    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
+      or unredacted logs.
+- type: dropdown
+  id: area
+  attributes:
+    label: Where did you hear the problem?
+    options:
+    - Menu or voice preview
+    - Mission dialogue
+    - Music or effects
+    - Movie playback
+    - All sound
+    - Other or unknown
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    description: Check your copy before reporting.
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: patch
+  attributes:
+    label: Game version
+    description: Select the version that showed the issue.
+    options:
+    - '1.00'
+    - '1.02'
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: symptom
+  attributes:
+    label: Symptom
+    options:
+    - Missing sound
+    - Crackling, distortion or dropouts
+    - Unexpected volume change
+    - Audio arrives early
+    - Audio arrives late
+    - Movie stalls or skips
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: scene
+  attributes:
+    label: Scene and steps
+    description: Name the menu, mission or movie, the action just before the change and what you expected. Mention whether
+      it happened once or repeatedly.
+  validations:
+    required: true
+- type: textarea
+  id: system
+  attributes:
+    label: Build and playback setup
+    description: Give the build, Windows version, output type and game language if known. For menu previews include the launcher
+      language. Omit serial numbers and personal names.
+  validations:
+    required: true
+- type: textarea
+  id: comparison
+  attributes:
+    label: What still works?
+    description: If known, compare dialogue, music and effects. Mention any output switch or audio offset change. Do not upload
+      audio, video, game files or raw logs.
+  validations:
+    required: false

@@ -1,0 +1,85 @@
+labels:
+- bug
+- setup
+name: Game setup and first launch
+description: Report an import, firmware check, shader preparation or startup problem.
+title: '[Setup] '
+body:
+- type: markdown
+  attributes:
+    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
+      or unredacted logs.
+- type: dropdown
+  id: area
+  attributes:
+    label: First unsuccessful step
+    description: Select the earliest step that did not finish.
+    options:
+    - Base import
+    - Patch import
+    - System software check
+    - Game file verification
+    - Shader preparation
+    - Play or first window
+    - Return to launcher
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    description: Check your copy before reporting.
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: patch
+  attributes:
+    label: Game version
+    description: Select the version that showed the issue.
+    options:
+    - '1.00'
+    - '1.02'
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: source
+  attributes:
+    label: Import source
+    options:
+    - Folder
+    - PKG
+    - ZIP
+    - 7z
+    - RAR
+    - Not applicable
+  validations:
+    required: true
+- type: textarea
+  id: system
+  attributes:
+    label: Test environment
+    description: Launcher build, Windows version, GPU and driver. For archives, include free temporary and library space.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: What happened?
+    description: Describe the last successful step, the next action and the result. Include the status below Play if relevant.
+  validations:
+    required: true
+- type: textarea
+  id: message
+  attributes:
+    label: Short error text
+    description: Paraphrase the message or remove user names and paths. Never attach game files, firmware, keys or complete
+      logs.
+  validations:
+    required: false

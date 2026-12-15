@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+- name: Ask a question or discuss an idea
+  url: https://github.com/VasyanVC/Reclassified/blob/HEAD/docs/Community.md
+  about: Choose a discussion category or find an existing answer.
+- name: Protect a save or move a profile
+  url: https://github.com/VasyanVC/Reclassified/blob/HEAD/docs/Profiles.md
+  about: Check what a profile contains before resetting or importing data.

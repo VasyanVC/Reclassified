@@ -1,0 +1,18 @@
+changelog:
+  categories:
+  - title: Bug fixes
+    labels:
+    - bug
+  - title: Player improvements
+    labels:
+    - enhancement
+  - title: Player guides
+    labels:
+    - documentation
+  - title: Compatibility and measurements
+    labels:
+    - compatibility
+    - performance
+  - title: Other changes
+    labels:
+    - '*'

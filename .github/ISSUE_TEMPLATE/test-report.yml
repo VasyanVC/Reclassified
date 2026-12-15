@@ -1,0 +1,67 @@
+name: Private build test report
+description: Share the furthest point reached in an authorized test, including successful runs.
+title: '[Test] '
+body:
+- type: markdown
+  attributes:
+    value: Check that the issue title matches the edition and version below. Add the scene or action. Only share results you
+      may disclose. Keep all private data, saves, game files, firmware, keys and logs out of the report.
+- type: input
+  id: version
+  attributes:
+    label: Build identifier
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+  validations:
+    required: true
+- type: dropdown
+  id: game-version
+  attributes:
+    label: Game version
+    options:
+    - '1.00'
+    - '1.02'
+  validations:
+    required: true
+- type: dropdown
+  id: stage
+  attributes:
+    label: Furthest point observed
+    options:
+    - Launcher or setup only
+    - Title screen or menus
+    - Mission or mode entered
+    - Mission or mode completed
+    - Full campaign completed
+    - Other check
+  validations:
+    required: true
+- type: textarea
+  id: hardware
+  attributes:
+    label: OS, CPU, GPU, RAM, driver and settings
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Scene, steps and observed result
+    description: Name the mission or menu and the last action you verified. Describe what you could not check. Do not infer
+      completion of other missions.
+  validations:
+    required: true
+- type: textarea
+  id: timing
+  attributes:
+    label: Repetitions, scene and frame times if relevant
+labels:
+- compatibility

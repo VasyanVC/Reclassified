@@ -1,0 +1,123 @@
+labels:
+- bug
+- input
+name: Controls and device report
+description: Report detection, input mapping, prompts or controller feedback.
+title: '[Input] '
+body:
+- type: markdown
+  attributes:
+    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware,
+      keys, saves or unredacted logs.
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected area
+    description: Choose the closest match.
+    options:
+    - Device detection
+    - Binding or remapping
+    - Button prompts
+    - Switching input devices
+    - Overlay shortcut
+    - Vibration
+    - Motion input
+    - Duplicate input
+    - Other input
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    description: Check your copy before reporting.
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: patch
+  attributes:
+    label: Game version
+    description: Select the version that showed the issue.
+    options:
+    - '1.00'
+    - '1.02'
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: connection
+  attributes:
+    label: Connection
+    options:
+    - USB cable
+    - Bluetooth
+    - Wireless receiver
+    - Built-in device
+    - Other or unknown
+    description: Choose the connection used during the problem. A device name can include Wireless even over USB.
+  validations:
+    required: true
+- type: dropdown
+  id: mapping
+  attributes:
+    label: Input mapping
+    options:
+    - No known remapper
+    - Steam Input
+    - Other remapper or virtual device
+    - Multiple layers
+    - Unknown
+    description: Report the active setup. You do not need to install or disable anything.
+  validations:
+    required: true
+- type: dropdown
+  id: detection
+  attributes:
+    label: Where does input work?
+    options:
+    - Launcher and game
+    - Launcher only
+    - Game only
+    - Neither
+    - Not checked or unable to launch
+    description: Choose where an ordinary button or key responds, even if a separate feature fails.
+  validations:
+    required: true
+- type: textarea
+  id: device
+  attributes:
+    label: Device and system
+    description: Give the model, Windows version and project build if known. Omit serial numbers, device IDs and
+      account names.
+  validations:
+    required: true
+- type: textarea
+  id: binding
+  attributes:
+    label: Input and assigned action
+    description: Include the active mode, symbol layout and assigned action. For motion or vibration, describe
+      the setting and whether the game had focus.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Steps and result
+    description: Describe one scene, the expected response and what happened. Separate the action, displayed symbol
+      and physical feedback. One observation is enough.
+  validations:
+    required: true
+- type: textarea
+  id: repeat
+  attributes:
+    label: Repeat check
+    description: Optional. If already tested, name the one change and its result. Do not remove drivers, reset
+      a profile or repeat uncomfortable feedback.
+  validations:
+    required: false

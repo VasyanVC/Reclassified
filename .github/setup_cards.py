@@ -1,0 +1,162 @@
+"""Build the edition checklist from published metadata, without reading player files."""
+import csv
+import re
+from urllib.parse import urlencode
+import os
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as stream:
+    rows = list(csv.reader(stream))[1:]
+
+sources = {
+    "Folder": "Choose the game directory directly containing `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
+    "PKG": "Use Package for a supported PKG. Import the base before any separate update. There is no need to wrap the PKG in a ZIP.",
+    "Archive": "For ZIP, 7z or RAR, install 7-Zip. Use one edition, at most 50,000 entries and 8 GiB unpacked. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.",
+}
+
+
+def report_links(code, version):
+    """Offer the same edition context in Markdown and manual workflow summaries."""
+    tracker = 'https://github.com/VasyanVC/Reclassified/issues'
+    pair = f"{code} {version}"
+    query = urlencode({"q": f'is:issue "{code}" "{version}"'})
+    links = [f"[Find existing reports]({tracker}?{query})"]
+    for form, prefix, label in [
+        ("bug", "Bug", "Report a bug"),
+        ("test-report", "Test", "Share a test result"),
+    ]:
+        params = urlencode({"template": form + ".yml", "title": f"[{prefix}] {pair} — "})
+        links.append(f"[{label}]({tracker}/new?{params})")
+    return " · ".join(links)
+
+
+def card(row, source=None):
+    code, version, region, languages, files, package, evidence, group = row
+    updated = version == "1.02"
+    result = [
+        f"## {code} {version}", "",
+        f"**{region}** · {languages}", "",
+        f"**Required game files** · {files}", "",
+        f"**Evidence** · {package}. " + (
+            "Operation 1 observed. The session does not establish campaign completion." if evidence == "Operation 1 observed"
+            else "Gameplay for this combination remains unconfirmed."
+        ), "",
+        f"1. In the internal Windows launcher, create or select a local profile. Choose **{code}** in Game setup before selecting files.",
+        f"2. Import your **{code} 1.00** base. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
+        f"3. Add the **{code} 1.02** update. " + (
+            "A shared executable still requires your edition’s own update files." if group == "Shared update"
+            else "Use the US update for this edition."
+        ) if updated else "3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.",
+        "4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.",
+        f"5. Choose the game language and press **Check**. Confirm **{code} {version}**, prepare shaders and review any steps beneath **Play**.",
+        "",
+    ]
+    result.extend([report_links(code, version), ""])
+    if not source:
+        result.extend([f"[Edition details](Editions.md#{code.lower()}) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)", ""])
+        result.extend(["<details><summary>Copy a bug report for this version</summary>", "",
+                       "```text", incident(row).rstrip(), "```", "", "</details>", ""])
+    return "\n".join(result)
+
+
+def incident(row):
+    return "\n".join([
+        f"[Bug] {row[0]} {row[1]} — add a short symptom", "",
+        "Build or approximate date:", "Scene or menu and last action:",
+        "Expected result:", "Actual result:", "Frequency or number of attempts:",
+        "Windows, device and driver if relevant:", "Earlier working build, if known:", "",
+        "One occurrence is enough. Never repeat a step that risks your saves.",
+        "Omit account names, private paths, profiles, logs, game files and firmware.",
+        "Review your notes before copying them into the issue form.", "",
+    ])
+
+
+def kit_files(row, source):
+    import hashlib
+    steps = re.sub(r"^\d+\. ", "- [ ] ", card(row, source), flags=re.MULTILINE)
+    text = (
+        "# Reclassified · First launch\n\nInternal Windows build · Documentation only\n\n"
+        f"Import format · {source}\n\n" + steps +
+        "\n## Before changing anything\n\n"
+        "- [ ] Keep a private backup of each existing profile.\n"
+        "- [ ] Check the selected edition and player before starting a session.\n"
+        "- [ ] Confirm one save, a HUD preset and trophy progress before retiring the old copy.\n\n"
+        "Search Settings.csv for a control. Use Bug-report.txt for private notes. "
+        "If a matching issue exists, add a comment there. Links to GitHub require a connection.\n"
+    )
+    files = {
+        "Checklist.md": text.encode("utf-8"),
+        "Bug-report.txt": incident(row).encode("utf-8"),
+        "Settings.csv": (root / "docs/Settings.csv").read_bytes(),
+    }
+    manifest = "".join(f"{hashlib.sha256(data).hexdigest()}  {name}\n" for name, data in files.items())
+    files["SHA256SUMS.txt"] = manifest.encode("ascii")
+    return files
+
+
+def export_kit(row, source):
+    folder = root / "setup-kit"
+    folder.mkdir(exist_ok=False)
+    files = kit_files(row, source)
+    for name, data in files.items():
+        (folder / name).write_bytes(data)
+    return (
+        "\n### Offline checklist\n\n"
+        "After the run succeeds, download the **Reclassified-setup** artifact from this run. "
+        "Check the extracted files against these SHA-256 values before editing.\n\n"
+        "```text\n" + files["SHA256SUMS.txt"].decode("ascii") + "```\n"
+    )
+
+
+def guide():
+    parts = [
+        "# First launch by edition", "",
+        "[Reclassified](../README.md) / [Installation](Installation.md) / Edition checklists", "",
+        "**Internal Windows build.** No public game executable is available. These checklists use your own copy and system software. Keep all files on your PC.", "",
+        "## Choose your copy", "",
+        "Match the title ID before selecting a version. The launcher language does not determine the language of the game.", "",
+        "| Title ID | Edition | Base | Updated |", "| --- | --- | --- | --- |",
+    ]
+    for code, _, region, *_ in rows[::2]:
+        parts.append(f"| {code} | {region} | [1.00](#{code.lower()}-100) | [1.02](#{code.lower()}-102) |")
+    parts.extend(["", "## Import methods", ""])
+    for source, note in sources.items():
+        parts.append(f"- **{source}** — {note}")
+    parts.extend(["", "A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).", "",
+                  "## Build a single checklist", "",
+                  "With write access and Actions enabled, select **Actions → Prepare a setup checklist → Run workflow** on the default branch. Select the title ID, version and source format. Open the run summary for your checklist. The workflow accepts only these three choices. It cannot inspect your files or install the game. The checklists below need no workflow access.", ""])
+    parts.extend(["**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).", ""])
+    parts.extend(["<details><summary>Download and verify the offline files</summary>", "",
+                  "When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.", "",
+                  "Extract the ZIP. Open **Checklist.md** in a text editor, search **Settings.csv** for a setting and keep **Bug-report.txt** for your own notes. Check the files before editing them. In PowerShell, from the extracted directory, run the following command.", "",
+                  "```powershell", "Get-FileHash -Algorithm SHA256 -LiteralPath .\\Checklist.md, .\\Bug-report.txt, .\\Settings.csv", "```", "",
+                  "Compare each value with the same filename in the run summary. Letter case does not matter. The local **SHA256SUMS.txt** is a convenience copy. A match checks file integrity only. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.", "",
+                  "</details>", ""])
+    parts.extend(card(row) for row in rows)
+    return "\n".join(parts)
+
+
+if __name__ == "__main__":
+    page = root / "docs/Setup.md"
+    if sys.argv[1:] == ["--write"]:
+        page.write_text(guide(), encoding="utf-8", newline="\n")
+    elif sys.argv[1:] == ["--check"]:
+        if page.read_text(encoding="utf-8") != guide():
+            sys.exit("Refresh the checklists with python3 -I .github/setup_cards.py --write")
+    elif sys.argv[1:] in ([], ["--pack"]):
+        edition = os.environ.get("TITLE_ID")
+        version = os.environ.get("GAME_VERSION")
+        source = os.environ.get("SOURCE_FORMAT")
+        row = next((r for r in rows if r[:2] == [edition, version]), None)
+        if not row or source not in sources:
+            sys.exit("Choose a supported edition, game version and import format.")
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
+            output.write("**Internal Windows build.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source))
+            if sys.argv[1:] == ["--pack"]:
+                output.write(export_kit(row, source))
+    else:
+        sys.exit("Use --write, --check or --pack.")
+
+

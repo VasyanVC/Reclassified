@@ -1,0 +1,33 @@
+name: Performance comparison
+description: Compare two measurements. For a feature that stopped working, choose Regression after an update.
+title: '[Comparison] '
+body:
+- type: markdown
+  attributes:
+    value: Remove private paths and account details. Do not upload game files, firmware, keys, saves or dumps.
+- type: textarea
+  id: environment
+  attributes:
+    label: Title ID, patch, hardware, OS and driver
+  validations:
+    required: true
+- type: textarea
+  id: runs
+  attributes:
+    label: Run A and run B with build identifiers
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps, expected result and observed change
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Measurements, repetitions and process scope
+  validations:
+    required: true
+labels:
+- performance

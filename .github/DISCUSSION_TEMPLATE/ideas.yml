@@ -1,0 +1,26 @@
+body:
+- type: markdown
+  attributes:
+    value: Explore a possible improvement here. If you already have a specific request, search existing feature issues before
+      opening one. Write in English. Keep profiles, private paths, game files, firmware, keys and raw logs out of posts.
+- type: textarea
+  id: situation
+  attributes:
+    label: Which task could work better?
+    description: Describe when the problem occurs and who would benefit.
+  validations:
+    required: true
+- type: textarea
+  id: options
+  attributes:
+    label: What approaches should we consider?
+    description: Give one possible solution and an alternative or trade-off.
+  validations:
+    required: true
+- type: textarea
+  id: test
+  attributes:
+    label: How could someone try the idea?
+    description: Suggest a short check or a question for other players.
+  validations:
+    required: false

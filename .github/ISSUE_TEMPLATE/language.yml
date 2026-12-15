@@ -1,0 +1,87 @@
+name: Language or text issue
+description: Report incorrect wording, a language fallback or missing characters.
+title: '[Language] '
+labels:
+- bug
+- language
+body:
+- type: markdown
+  attributes:
+    value: Write in English. Describe the affected control without quoting game dialogue. Do not upload game files, screenshots
+      containing accounts or private paths. For an additional language, choose Feature request.
+- type: dropdown
+  id: surface
+  attributes:
+    label: Affected area
+    options:
+    - Launcher
+    - In-game overlay
+    - Trophy notification
+    - Skip prompt
+    - Game menus or subtitles
+    - Dialogue or movies
+    - Other
+  validations:
+    required: true
+- type: dropdown
+  id: symptom
+  attributes:
+    label: What changed?
+    options:
+    - Wrong language or fallback
+    - Missing characters
+    - Unclear or incorrect wording
+    - Language resets after restart
+    - Other
+  validations:
+    required: true
+- type: dropdown
+  id: ui
+  attributes:
+    label: Selected launcher language
+    options:
+    - English
+    - Russian
+    - German
+    - French
+    - Spanish
+    - Italian
+    - Polish
+    - Japanese
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+    - Not applicable or unknown
+  validations:
+    required: true
+- type: textarea
+  id: location
+  attributes:
+    label: Build and location
+    description: Include the build, menu path and the action immediately before the problem. For game content add the game
+      version and selected game language.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Expected and actual result
+    description: Explain the intended meaning and what appeared instead. Mention whether the setting persisted after restart.
+  validations:
+    required: true
+- type: textarea
+  id: suggestion
+  attributes:
+    label: Suggested correction
+    description: Optional. Describe a clearer meaning in English. Leave private information out.
+  validations:
+    required: false

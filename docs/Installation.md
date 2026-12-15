@@ -1,0 +1,136 @@
+# From your PS Vita copy to first launch
+
+[Reclassified](../README.md#start-here) / Set up the game
+
+This describes the internal Windows launcher. The documentation ZIP contains no installer. You need one supported base game, its matching update if desired, and PS Vita system software 3.74.
+
+[Get a checklist for your edition](Setup.md) · [Choose an import method](Setup.md#import-methods) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+[Requirements](#requirements) · [First launch](#first-launch) · [Import](#3-import-the-game) · [System software](#4-set-up-system-software) · [Next launch](#starting-a-second-session)
+
+[Offline checklist and file verification](Setup.md#build-a-single-checklist)
+
+## Requirements
+
+The Windows build requires **8 GB of system RAM**. Video memory is separate. Frame rates at the minimum have not been measured.
+
+The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and a GeForce RTX 4060 Laptop GPU with 8 GB of VRAM. A four-core, eight-thread PC with 8 GB of RAM and 4 GB of VRAM is a future test target.
+
+| Item | Current development setup |
+| --- | --- |
+| System | Windows x64. The launcher guide recommends an up-to-date Windows 11 installation. |
+| Launcher | Microsoft Edge WebView2 Runtime |
+| Graphics | Vulkan through SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
+| Game | Your own matching PS Vita edition at 1.00. The matching 1.02 update is optional. |
+| System software | PS Vita system software 3.74, supplied separately |
+| Import | A game directory or standalone PKG. [ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [7z](https://www.7-zip.org/7z.html) and [RAR](https://www.rarlab.com/) handling uses a local installation of 7-Zip. |
+
+### Platforms
+
+| Platform | Availability |
+| --- | --- |
+| **Windows x64** | Current development build. Windows 11 is recommended. Windows 10 22H2 is a compatibility target. |
+| **Linux x86‑64** | Planned. First tests are intended for Ubuntu 24.04 LTS with Vulkan. Wine and Proton remain unverified. |
+| **macOS · Apple Silicon** | Planned. The first target is an M1 Mac with Metal. Intel Macs are outside the current plan. |
+| **Nintendo Switch** | Planned after desktop ports for the original Switch. Using Nintendo button prompts on PC does not require a console build. |
+
+<details><summary><strong>Windows specifications and frame times</strong></summary><p><b>Platforms and system requirements</b></p><p>The current build runs on Windows x64. Linux x86‑64, macOS on Apple Silicon and the original <a href="https://www.nintendo.com/us/gaming-systems/switch/">Nintendo Switch</a> are planned. The console version will follow desktop work.</p><p>Each system needs its own launcher and runtime. Check OS, architecture and version on <a href="https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases">GitHub Releases</a> before downloading.</p><p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p><p><b>Windows hardware guide</b></p><p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/">Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Opening the menu only tests the shell.</p><p>PC minimum is 8 GB of system RAM, separate from VRAM. Frame rates at this minimum are unverified.</p><p>Project test laptop: Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM and NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p><p>A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p><p>Allow space for the extracted game, update, system software, shader cache and profiles. During import the archive and extracted files can coexist.</p><p><b>Performance and frame time</b></p><p>Start at 30 FPS with a modest render resolution. A frame has about 33.3 ms at 30 FPS or 16.7 ms at 60 FPS. Average FPS can hide stalls.</p><p>Choose Frame pacing in Monitoring. Repeat the same route twice after shader preparation with identical power, resolution and VSync settings.</p><p>If frames drop, lower render resolution one step. Test antialiasing separately. If neither helps, restore quality and check background work and power mode.</p></details>
+
+<details><summary><strong>Plans for Linux, Apple Silicon and Nintendo Switch</strong></summary><p><b>Linux test plan</b></p><p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle">Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/">Vulkan</a> driver. Other distributions need separate testing.</p><p>The plan is to retain <a href="https://github.com/libsdl-org/SDL">SDL3</a> and Vulkan. Test <a href="https://docs.mesa3d.org/">Mesa</a> and vendor drivers separately for shaders, audio, input and frame pacing.</p><p>The launcher window, profile paths and file locks need porting. Wine and Proton are unverified here.</p><p><b>macOS and Apple Silicon</b></p><p>First test target: <a href="https://support.apple.com/en-us/111883">MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282">macOS Sequoia 15</a>. Compare 8 and 16 GB of unified memory, starting at 16 GB. The oldest supported OS is undecided.</p><p>Apple processors need an ARM64 build. We plan to target <a href="https://developer.apple.com/metal/">Metal</a> and translate <a href="https://www.khronos.org/spir/">SPIR-V</a> shaders to Metal Shading Language. Leave Windows shader caches behind.</p><p>CPU and GPU share memory. Tests will cover texture uploads, memory pressure and sustained frame pacing. Intel Macs are outside the current plan.</p><p><b>Original Nintendo Switch</b></p><p>The original <a href="https://www.nintendo.com/us/gaming-systems/switch/">Nintendo Switch</a> is on the roadmap. No console build is available yet. System software, storage and frame rate targets will be set after testing.</p><p>Memory limits, graphics and input need evaluation, followed by handheld and TV mode tests. Compatibility remains unknown.</p><p>Portable Console selects PC button prompts. With Joy-Con or a Pro Controller attached to a PC, use the PC build.</p></details>
+
+## First launch
+
+1. **Create a profile.** Select an avatar and interface language. The name needs 10–24 characters, an uppercase Latin letter, a digit and one of `! ? . _ -`. The setup wizard saves changes as you go.
+2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
+3. **Open Game setup.** Select your game and system software in either order. Pick an available language and choose **Check**.
+4. **Prepare shaders.** Run compilation after verification. A driver update or cache reset can cause some work to repeat.
+5. **Confirm the active profile and edition.** Look beneath **Play** for any outstanding preparation step.
+
+### Choose your starting point
+
+<details><summary>I have a folder, a PKG or an archive</summary>
+
+Select the base game first. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Archives can contain one edition with one base and at most one matching update. [Check the layout and limits](#3-import-the-game).
+
+</details>
+
+<details><summary>I have a backup or only an update</summary>
+
+Keep a Content Manager backup for recovery. The launcher cannot import it directly. A 1.02 update also needs a 1.00 base with the same title ID. [Identify the edition](Editions.md) · [Review the copy requirements](#2-make-a-private-copy).
+
+</details>
+
+<details><summary>I have the game but still need Vita system software</summary>
+
+In Game setup, use **Download** or select your own PUP. The launcher checks version 3.74 separately from the game update. [Check file size and SHA-256](#4-set-up-system-software).
+
+</details>
+
+## 1. Identify your copy
+
+[Compare title IDs and game languages](Editions.md)
+
+Check the title ID on the card or in the installed application metadata. Use the same ID for both folders. The base is 1.00 and the supported optional update is 1.02. A patch alone cannot start the game. Choose the edition by ID before choosing a language. PCSB00213 and PCSB00232 have different language sets despite both being European releases.
+
+## 2. Make a private copy
+
+Use only a copy you own and an export method permitted for your system and location. Keep a separate save backup.
+
+- **Console backup.** On a system with Content Manager Assistant already available, connect your Vita to the PC, open Content Manager → Copy Content → PS Vita System to PC → Applications, select the game if listed and copy it. Check Sony’s [application transfer](https://manuals.playstation.net/document/en/psvita/cm/app_pc.html) and [backup instructions](https://manuals.playstation.net/document/en/psvita/cm/backup_pc.html). This is a recovery copy. A Content Manager backup is not a supported launcher import.
+- **Folder dump.** If your Vita already provides authorized access to readable game files, locate the title folder under `gro0:app` for a card or `ux0:app` for an installed game. Copy the complete folder to a new directory on the PC, preserving filenames and hierarchy. Copy the matching folder from `ux0:patch` separately if the update is installed. Check the transfer completed before disconnecting. See the [Vita3K quickstart](https://vita3k.org/quickstart) for the Vita directory layout. Its installer formats differ from this launcher.
+- **Existing package.** If you already have a compatible PKG from an authorized source, choose it directly. The launcher does not acquire the game, updates or missing licenses. Encrypted backups, incomplete copies and modified executables can fail verification. Renaming them or putting them into a ZIP will not make them compatible.
+
+Example for the US edition. Select each folder that directly contains `sce_sys`. Keep your originals outside the writable library.
+
+```text
+Base/PCSE00097/
+  sce_sys/param.sfo
+  eboot.bin
+  build.psa
+  …
+Update/PCSE00097/
+  sce_sys/param.sfo
+  …
+```
+
+## 3. Import the game
+
+Create a local profile. Open Game setup and choose Folder or Package. Import the base before a separate update. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. A local metadata check identifies the game and version. Passing this check does not guarantee that the executable or every resource will match.
+
+ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. The importer accepts one edition with at most one base and one update, 50,000 entries and 8 GiB uncompressed. Duplicate paths and encrypted archive entries are rejected. Extract nested archives separately. Allow room for the unpacked content plus 256 MiB on the temporary drive, as well as room for the destination library. A single PKG does not require an archive wrapper.
+
+## 4. Set up system software
+
+Open the system software row in Game setup. Choose **Download** to request the update from the [PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) or select a local PUP. Availability depends on Sony. If the current download differs from 3.74, the launcher rejects it. A firmware download does not install a game patch.
+
+For this build the expected size is **133,834,240 bytes**. Both paths check SHA-256. To inspect your own file in PowerShell, run the following from the directory containing it and substitute its actual name.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
+```
+
+SHA-256 · `6EF6DC8DA6DB026F28647713E473486D770087A605C52A8D751BFCA7478386CF`
+
+## 5. Verify and play
+
+Select the game language and press **Check**. Verify the base, optional patch and firmware indicators. Prepare shaders, return to the main menu and check the profile before pressing **Play**. The steps beneath Play show remaining work. Database identifies the source and prepared files. Switching editions or updating a graphics driver can require a cache refresh.
+
+Keep your game, PUP, saves and profile exports private. A successful hash check establishes file identity only. Before sharing a screenshot or report, remove personal paths and notifications.
+
+---
+
+[Start here](../README.md#start-here) · [First launch](#first-launch) · [Configure controls](PLAYER.md#controls)
+
+[Game setup and first launch](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
+
+### Starting a second session
+
+Select the profile by name and avatar. Check the edition under Game setup and use Play. Reuse prepared files for other profiles on this PC. After a driver update or a rendering-scale change, check whether shader preparation is requested again.
+
+**If Play is unavailable**, read the pending step directly below it. Use Game setup → Database to locate the source package or prepared directory. The Information search can find topics such as profiles, shaders and HUD without opening a browser.
+
+<details><summary><strong>PC setup, profiles and the main menu</strong></summary><p><b>Windows 11, Windows 10 and PC setup</b></p><p><strong>Recommended system.</strong> Use an official, licensed and activated <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64 installation with current updates. Home or Pro is suitable for personal PCs. The launcher requires no <a href="https://www.microsoft.com/microsoft-365">Microsoft 365</a> subscription and neither asks for a Windows key nor manages activation.</p><p><strong><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> compatibility.</strong> Standard support for Windows 10 Home and Pro ended on October 14, 2025. LTSC releases and extended security updates have separate schedules. Compatibility depends on OS build, drivers and system components. Not every Windows 10 release has been tested.</p><p><strong>Interface and game.</strong> Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/">Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p><p><b>First launch and personalization</b></p><p>On first use or when adding a profile, use the pencil to pick an avatar and choose a menu language. The name needs 10–24 characters, an uppercase Latin letter, a digit and one of ! ? . _ -.</p><p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p><p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Create profile opens the main menu.</p><p>The first profile is required. To discard an additional profile, select Cancel below the progress bar and confirm after two seconds. You will return to your previous profile.</p><p><b>Main menu and launch sequence</b></p><p><strong>Getting started.</strong> Select a profile in the main menu. If Play is unavailable, check the entries beneath it. Verify the game and system software first, then prepare shaders. Display, graphics, controls, HUD and sound can be configured before starting a mission.</p><p><strong>Saving changes.</strong> Standard settings apply as you edit. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p><p><strong>Links and availability.</strong> The QR code and link at the bottom of the main menu open the <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> repository. Those at the top of the launcher help page open the <a href="https://github.com/VasyanVC">Reclassified author</a>’s profile. Modifications and Native Sync are not yet available.</p></details>
+
+<details><summary><strong>Packages, archives and temporary files</strong></summary><p><b>Your game and system software</b></p><p><strong>Source files.</strong> In Game setup, choose a folder or package from your own copy. Where permitted by law and your license, you may make a local image (dump) of your copy. Match the region and update version. Packages from different editions may be incompatible.</p><p><strong>System software.</strong> System software is required separately. Follow the provider’s terms when obtaining and using it. See the system software section for PUP installation instructions.</p><p><strong>Verification.</strong> After import, run the file check. Ready indicates technical compatibility checks, which cannot establish provenance or grant rights. The database shows where the source and prepared data reside.</p><p><strong>Saves.</strong> Start with a new profile or import your own archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p><p><b>Game setup and version checks</b></p><p><strong>Getting started.</strong> Choose a game folder or package and system software in either order. One 1.00 edition is enough. Update 1.02 is optional. Select a language and click Check.</p><p><strong>Regional editions.</strong> PCSE00097 (US), PCSB00213 (Europe), PCSB00232 (Russia and Poland) and PCSG00135 (Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p><p><strong>Changing editions.</strong> In Game setup, select an installed edition and choose Check. The selection is saved in the active profile. The US edition offers English. Check shader readiness after switching. Use separate profiles to keep progress independent.</p><p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, 7z and RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p><p><strong>If verification fails.</strong> Check that the folder is accessible, that the drive has free space and that the package version matches. Back up progress before importing again. Avoid mixing in files from someone else’s installation.</p><p><b>Importing ZIP, 7z, RAR and PKG</b></p><p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, 7z and RAR this version calls the Windows installation of <a href="https://www.7-zip.org/">7-Zip</a> at %ProgramFiles%/7-Zip/7z.exe. A standalone PKG can be selected directly without first putting it into a ZIP.</p><p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. Extract any inner ZIP containing the game separately first.</p><p><strong>Manual extraction.</strong> Open your own archive in 7-Zip, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p><p><b>Import limits and temporary files</b></p><p><strong>Before extraction.</strong> The importer checks the entry list. It rejects encrypted entries, links, duplicate paths and paths escaping the extraction folder. This archive importer accepts at most 50,000 entries and 8 GiB of total uncompressed data.</p><p><strong>Free space.</strong> The temporary drive needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the Windows temporary drive even when the library is on another disk.</p><p><strong>After extraction.</strong> Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p></details>
+
+<details><summary><strong>System software, languages and storage</strong></summary><p><b>Downloading and installing system software</b></p><p><strong>Two installation methods.</strong> Select a local .pup or choose Download. Both paths require <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/">PlayStation Vita</a> system software 3.74 and verify size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> against known values. Mismatches are rejected.</p><p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier.</p><p><strong>Separate updates.</strong> System software and game updates serve different purposes. Installing one does not update the other. The system download does not retrieve levels, saves or the game update.</p><p><b>Launcher language, game language and region</b></p><p><strong>Launcher language.</strong> The main window language selector changes launcher labels and messages. All eight languages also apply to the skip prompt and trophy notifications. This choice cannot convert in-game text, speech or video.</p><p><strong>Game language.</strong> The launcher checks the selection against the languages detected in the installation. If a language is missing, check your edition and files. The selector does not download translations or supply missing voice recordings.</p><p><strong>Region and transfers.</strong> Regions distinguish editions. Keep a backup before moving saves between editions. A shared language does not guarantee that another version accepts your progress or update.</p><p><b>Storage, working files and backups</b></p><p><strong>File locations.</strong> Open Game setup → Database. Choose an installed edition to locate the source package, extracted files, media, assets, system software, profile, launcher and diagnostics. Show selects a file. Open enters a folder. Entries depend on available data.</p><p><strong>Disk writes.</strong> Import, extraction, preparation, settings changes and gameplay create or update local files. Keep independent copies of the original image and system update. Treat the library as working storage.</p><p><strong>Before moving files.</strong> Exit the game and let file operations finish. Export the profiles you need separately. After moving, verify library detection, profile loading and progress before discarding old copies.</p></details>

@@ -1,0 +1,9 @@
+Title ID,Version,Edition,Game languages,Required game files,Package,Gameplay evidence,Runtime group
+PCSB00232,1.00,Russia and Poland,"Russian, Polish",PCSB00232 base,Package verified,No mission record,PCSB00232
+PCSB00232,1.02,Russia and Poland,"Russian, Polish",PCSB00232 base and PCSB00232 patch,Package verified,Operation 1 observed,Shared update
+PCSE00097,1.00,United States,English (US),PCSE00097 base,Package verified,No mission record,PCSE00097
+PCSE00097,1.02,United States,English (US),PCSE00097 base and PCSE00097 patch,Package verified,No mission record,US update
+PCSB00213,1.00,Europe,"English (UK), German, French, Italian, Spanish",PCSB00213 base,Package verified,No mission record,PCSB00213
+PCSB00213,1.02,Europe,"English (UK), German, French, Italian, Spanish",PCSB00213 base and PCSB00213 patch,Package verified,No mission record,Shared update
+PCSG00135,1.00,Japan,Japanese,PCSG00135 base,Package verified,No mission record,PCSG00135
+PCSG00135,1.02,Japan,Japanese,PCSG00135 base and PCSG00135 patch,Package verified,No mission record,Shared update

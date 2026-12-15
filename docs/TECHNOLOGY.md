@@ -1,0 +1,114 @@
+# From PS Vita to Windows
+
+[Reclassified](../README.md#about-the-project) / Technical guide
+
+[Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
+
+## Launch diagram
+
+The developer translates the game code and builds the Windows executable ahead of time. On your PC, the launcher selects the runtime by title ID and version. System software has its own check. Graphics preparation happens on your PC.
+
+```mermaid
+flowchart TD
+    subgraph Dev["Developer build"]
+        A["Translate Vita code to C"] --> B["Compile for Windows x64"]
+    end
+    subgraph PC["Player setup"]
+        C["Check game and patch"] --> D["Select matching runtime"]
+        D --> E["Verify Vita software 3.74"]
+        E --> F["Prepare graphics pipelines"]
+        F --> G["Start with local profile"]
+    end
+    B --> C
+```
+
+[Check your edition](Setup.md) · [Read the stages as a table](#follow-one-launch) · [Shader preparation](#shader-preparation)
+
+## Follow one launch
+
+| Stage | What happens | What to check |
+| --- | --- | --- |
+| Developer build | Game instructions are translated ahead of time and compiled with the runtime. | [Build components](Projects.md#what-reclassified-uses) |
+| Edition selection | The launcher pairs the title ID and version with one of six packaged runtimes. | [Eight supported combinations](Editions.md) |
+| Local preparation | Game files and system software are verified separately. | [Import and firmware](Installation.md) |
+| Graphics preparation | The selected graphics settings determine which pipelines need to be ready. | [Shader cache](#shader-preparation) |
+| Gameplay | The runtime services game calls and submits graphics work. | [Frame times and memory](Performance.md) |
+
+A player preparing shaders is not recompiling the CPU program. That translation already happened when the developer built the executable. This repository does not include that executable or a source build kit.
+
+## Before play
+
+1. **Input selection.** A title ID and version identify the game executable used for a particular test.
+2. **Static translation.** The toolchain translates ARM and Thumb code into C ahead of time.
+3. **Host compilation.** A compiler produces native Windows x64 code. Packaging checks compare the result with the executable in the test package.
+
+## During play
+
+| Component | Responsibility |
+| --- | --- |
+| Runtime | Provides the Vita services the translated program calls |
+| Graphics layer | Maps Vita GXM graphics work to the host GPU through SDL3 GPU and Vulkan |
+| Desktop launcher | Selects a profile and manages local settings |
+| In-game menu | Exposes settings in the running session and shares them with the launcher |
+
+A successful compile tests the translation and toolchain. A package check tests the file that would be launched. A mission session exercises the runtime, input and rendering together. Each result answers a different question.
+
+## Shader preparation
+
+Project Nativ translates supported GXP programs to SPIR-V. A graphics pipeline combines shaders with the rendering state needed for a draw. The launcher checks prepared variants for the selected game and render settings. A driver or cache change can still make a first visit to a scene slower.
+
+## Local data and network access
+
+| Action | Data flow |
+| --- | --- |
+| Search Information or view your profile | The WebView2 interface reads local content. |
+| Play offline | The active profile stores settings, saves and local records on the PC. |
+| Check for updates | If a release repository is configured, the launcher queries GitHub and compares versions locally. |
+| Open an external guide | The system browser connects to the selected site. |
+| Export a profile | The launcher writes an unencrypted ZIP to the chosen destination. |
+
+The personal profile separates application settings. Other Windows users with access to the underlying files may be able to read them.
+
+## Credits and scope
+
+Reclassified builds on [Project Nativ](https://github.com/TheLostPantheon/nativ). See [SDL](https://www.libsdl.org/) and [Vulkan](https://www.vulkan.org/) for the host technologies. This documentation repository distributes no runtime or third-party game content.
+
+## Glossary
+
+| Term | Meaning in this project |
+| --- | --- |
+| AOT | Ahead-of-time translation and compilation of the game code before launch. |
+| ARM and Thumb | Instruction sets used by the original CPU program. |
+| ABI | The calling rules that determine how functions receive arguments and return results. |
+| HLE | High-level emulation of a system service needed by the translated program. |
+| GXM | The Vita graphics interface used to submit rendering work. |
+| GXP | The Vita GPU program format handled by the translation path. |
+| SPIR-V | An intermediate representation for shader programs used with Vulkan. |
+| Title ID | A regional identifier such as PCSE00097. It stays the same across matching game updates. |
+| PKG and PUP | A game or patch package and a system software update, respectively. |
+
+---
+
+[Start here](../README.md#start-here) · [Benchmark results](Performance.md) · [Component notices](NOTICES.txt)
+
+## About Reclassified
+
+Project Nativ translates its ARM and Thumb instructions into C ahead of time. A native compiler then builds the PC executable. At launch, Reclassified matches the selected edition to its runtime, checks the files and loads your profile. You can play locally without installing a separate Vita emulator or creating an online account.
+
+**What changes on PC.** [VasyanVC](https://github.com/VasyanVC) integrated the runtime with a desktop launcher and an in-game overlay. Use one installation for several players, each with their own saves, controls, HUD and trophy history. Switch from mouse to controller, move a HUD element, or compare the frame time before and after a graphics change. You can check the same profile when you return to the launcher.
+
+<details><summary><strong>From Vita to PC</strong></summary><p><b>What changed since PlayStation Vita</b></p><p>The Vita game uses its display, buttons and touch surfaces. On PC, prompts follow your input and bindings.</p><p>Profiles store preferences. The overlay exposes live settings. HUD scale, field of view and grading affect presentation. Missions depend on your game version.</p><p><b>Before your first launch</b></p><p>Create a profile and open Game setup. Match the region code to your copy before choosing the game language.</p><p>Check game files and system software separately. Fix the failed item, repeat the check and review shader readiness.</p></details>
+
+## Original game
+
+[Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) was released for PlayStation Vita in 2012. Its short missions were designed for handheld play. **Operations** contains ten missions, **Time Trials** offers five timed challenges and **Hostiles** tests how long you can withstand successive waves. The original also featured multiplayer.
+
+Reclassified focuses on local play. Official servers, online account sign-in and PlayStation trophy synchronization are not implemented. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
+
+## Launcher reference
+
+<details><summary><strong>From ARM instructions to a rendered frame</strong></summary><p><b>Static recompilation step by step</b></p><p>Analysis identifies functions, branches and <a href="https://www.arm.com/">ARM</a> or Thumb mode for each instruction.</p><p>Generated C models registers, flags and branches. It does not recover the authors’ comments or variable names.</p><p>A host compiler builds the C code and runtime for x64 ahead of launch. GPU shader preparation is separate.</p><p><b>Memory, system calls and compatibility</b></p><p>The runtime maps guest addresses and follows the ABI for arguments and results.</p><p>Translated modules and high-level emulation (HLE) provide services such as file access.</p><p>The build targets one game. Another executable may change addresses, branches and imports.</p><p><b>From draw call to frame</b></p><p>Game logic submits GXM commands. Shaders process vertices and pixel colors.</p><p>Check cache status after GPU or driver changes. Shader preparation is separate from saves.</p></details>
+
+<details><summary><strong>ARM translation, shader preparation and cache</strong></summary><p><b>Reverse engineering and static recompilation</b></p><p>Reverse engineering studies how a program interacts with its runtime. Controller support, for instance, depends on when the game reads input, the order of button states and the range of axis values.</p><p>Decompilation expresses machine instructions in a higher-level language. Original names, comments and project structure may be lost. Reclassified does not require, edit or ship the developer’s original source files.</p><p>Reclassified translates <a href="https://www.arm.com/">ARM</a> instructions to C and builds for x64 ahead of time. The resulting code implements game logic. Reproduction, adaptation and distribution rights must be assessed separately even if the package omits the original source project.</p><p>A general console emulator targets multiple programs. This runtime reproduces selected system services for one game. The launcher checks supported editions, prepares local files and passes profile settings. Renaming a different game folder cannot make it compatible.</p><p><b>How Reclassified works</b></p><p><strong><a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.</strong> <a href="https://github.com/TheLostPantheon">TheLostPantheon</a> and the Project Nativ contributors developed the static recompiler and runtime.</p><p><strong>Recompilation.</strong> At build time, the recompiler translates <a href="https://www.arm.com/">ARM</a> instructions into C source. A compiler turns that source into a Windows x64 executable. The translation does not repeat at each launch.</p><p><strong>Local preparation.</strong> The launcher checks and unpacks selected data, prepares the library and applies the active profile. It creates working files, configuration and caches. Levels, textures and sound still depend on your game data.</p><p><strong>At runtime.</strong> The runtime handles system calls, input and sound. The PC version uses <a href="https://github.com/libsdl-org/SDL">SDL3</a> and the <a href="https://www.vulkan.org/">Vulkan</a> graphics API. Preparing shaders reduces work during rendering. Performance varies with the GPU, driver and resolution.</p><p><b>Shaders, cache and launch readiness</b></p><p><strong>Purpose.</strong> Shaders describe operations used by the GPU to render the picture. Preparation handles known variants ahead of time to reduce work when a scene first appears. This is separate from translating CPU instructions.</p><p><strong>Readiness check.</strong> After verifying the game and system software, run shader compilation. The launcher checks the preparation result and writes a local completion record. Wait for Play to become available. An interrupted operation may need another run.</p><p><strong>First-run delays.</strong> Even after preparation, the driver may need to process some scenes on first use, especially after an update or cache reset.</p><p><b>How shader compilation works</b></p><p><strong>GPU programs.</strong> For supported GXP programs, <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> translates graphics instructions to <a href="https://www.khronos.org/spir/">SPIR-V</a>. On Windows the <a href="https://www.vulkan.org/">Vulkan®</a> backend accepts this intermediate representation. Built-in image processing programs and shaders derived from game resources have different origins.</p><p><strong>Preparing pipelines.</strong> Drawing an object takes shaders and compatible render state. These form a graphics pipeline. The launcher prebuilds known combinations. The driver can reuse earlier compilation work on later runs.</p><p><strong>What Shaders ready means.</strong> The check compares known modules with successful builds, accounting separately for variants skipped at the selected scale. It checks pipeline completion, errors and the local warm.txt record. Readiness refers to this check for a particular configuration.</p><p><strong>When to prepare again.</strong> Readiness records information about the executables, shader list and rendering scale. Some local entries include file paths, sizes and modification times. Drivers can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness record.</p></details>
+
+<details><summary><strong>Build tools, fonts and component versions</strong></summary><p><b>Code provenance and development tools</b></p><p><strong>Windows build.</strong> <a href="https://www.python.org/">Python</a> and <a href="https://learn.microsoft.com/powershell/">PowerShell</a> scripts coordinate preparation and builds. <a href="https://llvm.org/">LLVM</a> and <a href="https://clang.llvm.org/">Clang</a> from <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> compile native code. The <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> shell uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET 8</a> and <a href="https://learn.microsoft.com/dotnet/desktop/winforms/">Windows Forms</a>. <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a> renders the local <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> interface.</p><p><strong>Graphics and media.</strong> The project uses <a href="https://github.com/libsdl-org/SDL">SDL3</a> and <a href="https://www.vulkan.org/">Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> draws on published shader code and lookup tables. <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a> media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> coefficients from vgmstream. Actual package contents depend on platform and build.</p><p><strong>Sources and notices.</strong> Upstream THIRD_PARTY.md records contributions derived from <a href="https://github.com/Vita3K/Vita3K">Vita3K</a>, the <a href="https://github.com/vitasdk">VitaSDK</a> identifier database and supporting libraries. SDL uses the <a href="https://www.zlib.net/">zlib</a> license and LibAtrac9 uses <a href="https://opensource.org/license/mit">MIT</a>. Consult each component for the applicable version, conditions and notice text.</p><p><b>Launcher, HUD and button typography</b></p><p><strong><a href="https://fonts.google.com/specimen/Onest">Onest</a>.</strong> The main interface uses the variable Onest typeface embedded in the launcher. Some overlays use the same family. Key labels use a glyph set prepared from Onest. © 2021 The Onest Project Authors. <a href="https://openfontlicense.org/open-font-license-official-text/">SIL Open Font License 1.1</a>.</p><p><strong>System fonts.</strong> Edition identifiers and some numeric readouts use monospaced fonts including <a href="https://learn.microsoft.com/en-us/typography/font-list/consolas">Consolas</a> when available. The interface fallback list includes <a href="https://learn.microsoft.com/en-us/typography/font-list/segoe-ui">Segoe UI</a> and a generic sans serif. Windows can supply missing glyphs. Referencing an installed family does not grant redistribution rights in the font file.</p><p><strong><a href="https://github.com/googlefonts/roboto-classic">Roboto Condensed</a> and <a href="https://github.com/Outfitio/Outfit-Fonts">Outfit</a>.</strong> The source tree contains Latin and Cyrillic Roboto Condensed for native UI and Outfit among the brand assets. Presence in the tree does not imply use in every view. © 2011 The Roboto Project Authors. © 2021 The Outfit Project Authors. Both carry SIL Open Font License 1.1.</p><p><strong>Original game interface.</strong> For some HUD samples the build tool reads outlines and advances from the game’s fonts.gfx resource under the internal name Helvetica Medium Condensed. This is a separate source outside the launcher’s open font licenses. Use and publication of these samples require separate review.</p><p><b>Component versions and terms</b></p><p><strong>Build tools.</strong> The <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> toolchain contains LLVM/Clang, <a href="https://www.python.org/">Python 3.14</a> and <a href="https://github.com/libffi/libffi">libffi</a>. Their development package notices are included here, including <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> with <a href="https://llvm.org/">LLVM</a> exceptions. Running the built application requires no separate installation of these development tools.</p><p><strong>Windows shell.</strong> The x64 build uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">Microsoft .NET</a> 8.0.34 and <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge WebView2</a> SDK 1.0.4370.26. The SDK connects the shell to the interface. The installed <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> updates separately and may have a different version. Build package notices and licenses appear at the end of this guide.</p><p><strong><a href="https://www.7-zip.org/">7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>.</strong> The reference notice covers the external 7-Zip 26.05 archiver. Most code uses the <a href="https://www.gnu.org/licenses/lgpl-2.1.html">GNU LGPL</a>, with some parts under <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause</a>. The unRAR restriction applies to portions of the code, including a restriction on developing a compatible RAR compressor. Consult the installed version’s License.txt if different.</p><p><strong>Images, compression and audio.</strong> The source tree includes <a href="https://github.com/nothings/stb">stb_image</a> and stb_image_write for image I/O with <a href="https://opensource.org/license/mit">MIT</a> and public domain alternatives. The <a href="https://www.zlib.net/">zlib</a> 1.3.1 notice gives Jean-loup Gailly and Mark Adler’s terms. The <a href="https://github.com/vgmstream/vgmstream">HE-VAG</a> coefficients from vgmstream are used under <a href="https://opensource.org/license/isc-license-txt">ISC</a>.</p></details>

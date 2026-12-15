@@ -1,0 +1,61 @@
+# Performance and regression testing
+
+[Reclassified](../README.md) / [Performance](Performance.md) / Comparison guide
+
+## Compare two runs
+
+[See a measured example](Performance.md#radeon-campaign). Only Mission_01 has results from both builds. Comparing different levels changes the workload.
+
+Use the same [edition and patch](Editions.md), scene, camera position and input sequence. Change one variable. For a build comparison keep the same graphics settings. For a settings comparison keep the same build.
+
+| Question | Run A | Run B | Record |
+| --- | --- | --- | --- |
+| Does opening the overlay add load? | Title screen, panel closed | Same screen, Trophies open | CPU, GPU and resident memory for the same processes |
+| Does navigation affect the launcher? | Home, visible | Switch tabs at a steady pace | Shell and all WebView2 processes |
+| Did a mission get less smooth? | Earlier build | Newer build | Average FPS, 1% low and p99 frame time |
+| Did an input stop responding? | Working build | Suspected build | Profile settings, device, assigned action and observed result |
+
+### Repeat the check
+
+1. Back up your profile before switching builds. Use a disposable profile for tests that could change progress. Keep your backups private.
+2. Write down the build, title ID, game version, driver, resolution, scale, frame cap, VSync and power mode. Keep the window visible.
+3. Allow shader preparation to finish. Run the route once to warm up. For a first-run issue, record that first pass separately.
+4. Alternate A, B, A, B with equal sampling windows. For the [overlay test](Performance.md#overlay-cost), skip the first four seconds after each toggle and sample about twelve seconds.
+5. Keep each result. If the spread between repeats exceeds the apparent change, describe the variation. Avoid a general speed claim.
+
+## Calculate on GitHub
+
+With write access and Actions enabled, open **Actions → Compare two runs → Run workflow**. The workflow must exist on the default branch. Select a trusted branch. This calculation uses supplied numbers only. It never runs the game.
+
+1. Enter one or more pairs. Each field takes A, a space, then B. Use a decimal point and omit units. Leave unmeasured rows blank. Workflow inputs and logs may be visible to others.
+2. For the [title-screen example](Performance.md#overlay-cost), enter <code>13.87 13.93</code> under GPU and <code>811.7 813.3</code> under resident memory.
+3. Open the completed run and read **Summary**. The example gives **+0.06 pp** and **+1.6 MiB** from the displayed figures. No issue or comment is posted automatically.
+4. With your own data, choose **Draft a comparison** or **Draft a regression** in the summary. GitHub opens an editable form with the measurements in the results field. Confirm the units, add build identifiers and repetition counts, then review the report before submitting. If the field is empty, copy the table from the summary. Never submit the example as a new observation.
+
+Without write access, use [Performance comparison](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) or [Regression after an update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) directly. [Choose a form](../SUPPORT.md#choose-an-issue-form) · [Manual calculation](#read-the-numbers).
+
+## Read the numbers
+
+Subtract A from B. A GPU reading of 13.87% followed by 13.93% changes by **+0.06 percentage points**. A higher p99 frame time means slower frames near the tail. A higher 1% low usually indicates smoother delivery. At a 60 FPS cap, compare both metrics even when the average stays near 60.
+
+Use the same CPU denominator throughout. A process using one full logical core reads 100% in a per-core tool and about 8.33% of a 12-thread machine. Enter machine-wide percentages for comparisons. Leave missing metrics blank.
+
+## When a build regresses
+
+A regression is behavior that worked before and fails now. Record the last working build you actually tested and the earliest failing build you tested. If there are untested versions in between, say so. If you have only one build, [report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+
+**Example** — An input worked on build A and stopped on build D. If B and C were never tested, report A as the last working build you tried and D as the earliest failure you observed. Leave the cause open. No downgrade or repeat of a risky step is necessary.
+
+[Search open regressions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Submit a regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Check a reported fix](Reports.md#check-a-reported-fix)
+
+| Report field | Include |
+| --- | --- |
+| Environment | Title ID, patch, OS, CPU, GPU, RAM, driver and power mode |
+| A and B | Build identifiers, the single change and any untested gap |
+| Steps | Scene, settings, actions, expected and actual behavior |
+| Evidence | For a functional bug, describe the first visible change. For a benchmark, include repetitions, units, sampling duration and process scope. |
+
+Remove private paths and account names. Never attach game content, firmware, keys, saves or memory dumps.
+
+[Recorded measurements](Performance.md) · [Test history](../CHANGELOG.md) · [Support](../SUPPORT.md)
+

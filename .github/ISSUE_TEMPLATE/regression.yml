@@ -1,0 +1,71 @@
+name: Regression after an update
+description: Something worked in an earlier build and now fails. Numbers are optional.
+title: '[Regression] '
+labels:
+- bug
+- regression
+body:
+- type: markdown
+  attributes:
+    value: 'Search for an existing report first. Report what you already observed. Do not reinstall older builds or repeat
+      anything that could damage progress just to complete this form.
+
+      Keep saves, game content, firmware, private paths, keys and full logs out of the report.
+
+      '
+- type: dropdown
+  id: area
+  attributes:
+    label: What changed?
+    options:
+    - Launch or import
+    - Gameplay or stability
+    - Saves, profiles or trophies
+    - Graphics, HUD or overlay
+    - Performance or frame pacing
+    - Audio or movies
+    - Input or controller behavior
+    - Language or text
+    - Other
+  validations:
+    required: true
+- type: input
+  id: working
+  attributes:
+    label: Last working build you tested
+    description: Give the version or revision. If unknown, describe when it last worked.
+  validations:
+    required: true
+- type: input
+  id: failing
+  attributes:
+    label: Earliest failing build you tested
+    description: Identify the build or approximate date. Leave untested versions out of this claim.
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Edition and environment
+    description: Title ID, game version, Windows version and relevant hardware. Mention any driver, profile, settings or game
+      update changes.
+  validations:
+    required: true
+- type: textarea
+  id: behavior
+  attributes:
+    label: What worked before and what happens now?
+    description: Name the scene or screen, last action and first visible difference. One occurrence is enough.
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Optional measurements
+    description: For a performance report include repeated observations and units. Identify A and B. Omit measurements for
+      other defects.
+- type: textarea
+  id: related
+  attributes:
+    label: Earlier reports or untested builds
+    description: Link an earlier issue if the problem returned. Mention any gap between tested versions.

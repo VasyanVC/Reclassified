@@ -1,0 +1,72 @@
+# Documentation feedback
+
+[Overview](README.md) · [Test history](CHANGELOG.md)
+
+Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.
+
+Give the page and heading, describe the problem and suggest a correction. For compatibility questions, include only the title ID and version. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
+
+For a documentation pull request, use relative links, keep the summary and roadmap in sync and check the README on a phone and desktop. Keep observed results separate from planned support.
+
+## Confirm a bug without writing code
+
+Start with [open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you have authorized access to a build, check the original report for the exact edition, version and scene. Skip any step that risks data loss. Reply to the original thread with one of these outcomes.
+
+| Outcome | What to add |
+| --- | --- |
+| Observed | Build, title ID, game version, attempts and first visible difference |
+| Not observed | Same details plus any differences in settings or hardware |
+| Unable to test | Mention a blocker only if you can clarify the report |
+
+One unsuccessful attempt does not establish a fix. For changes to the documentation or a future patch, reference the issue number in the pull request. [Reporting guide](docs/Reports.md).
+
+## Triage reports and suggestions
+
+Use **bug** for unexpected behavior, **enhancement** for new capabilities and **documentation** for guides. Check [all issues](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) before merging duplicates. A proposal with many comments is not automatically scheduled. When a fix lands, record the affected build and test conditions in the [test history](CHANGELOG.md).
+
+GitHub groups merged pull requests by their own labels for generated release notes. Apply the relevant label to the pull request as well as the issue. If a change spans categories, use the primary user impact. Keep private test results separate from public release claims.
+
+## Prepare the issue filters
+
+GitHub only applies labels that already exist. On the default branch, a maintainer can open **Actions → Prepare issue labels → Run workflow** and leave **Preview** selected. The summary lists existing and missing labels. Preview has read access only.
+
+Choose **Create missing** in a separate manual run to add missing labels. This mode needs permission to write issues. It never renames, recolors or removes existing labels and does not change older issues. If a run stops partway through, preview again before retrying. No workflow runs on a player submission.
+
+If Actions is unavailable, create the missing names manually from the [label list](.github/labels.py). Without these labels, players can still search the [tracker by title or symptom](docs/Reports.md#find-an-existing-report).
+
+## Check a documentation change
+
+Open the pull request’s **Checks** tab and inspect **Documentation checks**. The job checks relative paths, headings and component notice targets. Maintainers can also run it from **Actions** on the default branch. A passing check cannot confirm gameplay, external websites or license terms.
+
+## Maintain the searchable tables
+
+Keep [Compatibility.csv](docs/Compatibility.csv) in README edition order with the base version first. Update the [edition guide](docs/Editions.md) alongside each evidence change. A successful package check alone does not add a mission record. The documentation workflow compares the eight rows against the guides and checks the six runtime groups.
+
+For [Settings.csv](docs/Settings.csv), use one task per row. Include the terms a player might search for, the menu and one concrete action. Quote fields containing commas. The workflow rejects duplicate keys, incomplete rows and spreadsheet formula prefixes. Verify the actual setting in the launcher before changing its description.
+
+## Keep setup instructions in sync
+
+The [eight checklists](docs/Setup.md) come from the compatibility table and the [checklist generator](.github/setup_cards.py). After reviewing a change to the source records, run the following from the repository root and include the updated guide in the same pull request.
+
+```sh
+python3 -I .github/setup_cards.py --write
+python3 -I .github/setup_cards.py --check
+```
+
+The documentation job rejects an outdated guide. A separate [manual workflow](.github/workflows/setup.yml) prepares one summary and a documentation artifact from three choices. The artifact contains exactly four files and requests seven days of retention. Its SHA-256 values apply to the unedited files inside the ZIP. Neither job needs a game, firmware or user profile.
+
+## Discussion forms
+
+The [community guide](docs/Community.md) links to three GitHub Discussions categories. To activate the forms, enable Discussions with **Q&A** in the question and answer format and **Ideas** and **Show and tell** as open discussions. Their URL slugs must match the template filenames on the default branch. The templates do not create categories.
+
+If the repository name or category slugs change, update the links and the issue chooser together. The documentation check verifies local targets. Confirm the live forms in GitHub after publication.
+
+## Community
+
+[Report formats](docs/Community.md) · [Benchmark methodology](docs/Performance.md)
+
+Use the documentation form for text and link changes. The test form is for reproducible observations by testers with access to the named build. Public binaries are unavailable. Keep all personal and game data out of reports.
+
+## Sources and AI assistance
+
+Credit any material you reused and link to its source and terms. If AI helped, name the tool, identify the affected files and describe what you checked yourself. Include any untested steps. Omit private prompts, credentials and game data. See [contribution guidance](docs/AI.md#contributing-with-ai).

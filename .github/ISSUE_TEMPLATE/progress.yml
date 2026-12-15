@@ -1,0 +1,93 @@
+name: Saves and profiles
+description: Report missing progress, local trophies, profile changes or a failed transfer.
+title: '[Progress] '
+labels:
+- bug
+- progress
+body:
+- type: markdown
+  attributes:
+    value: Stop before saving over a slot, resetting or repeating an import. One incident is enough. Keep your original
+      and backups separate. Use text only. Omit names, paths, saves, screenshots, archives, logs and game files.
+- type: dropdown
+  id: record
+  attributes:
+    label: What changed?
+    options:
+    - Save or checkpoint
+    - Player profile
+    - Local trophies
+    - Statistics or play time
+    - HUD preset or settings
+    - Multiple records
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: event
+  attributes:
+    label: When did you notice it?
+    options:
+    - After restarting
+    - After switching players
+    - After a profile export or import
+    - After a build or game update
+    - After a reset
+    - After an interruption
+    - During play
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    description: Check your copy before reporting.
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: patch
+  attributes:
+    label: Game version
+    description: Select the version that showed the issue.
+    options:
+    - '1.00'
+    - '1.02'
+    - Unknown
+  validations:
+    required: true
+- type: dropdown
+  id: scope
+  attributes:
+    label: What is still visible?
+    options:
+    - Other records look intact
+    - Only older progress appears
+    - The player is missing
+    - The profile cannot be opened
+    - Import stopped with an error
+    - Not checked
+    - Unknown
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: Last known progress and current result
+    description: Describe the last recognizable checkpoint, count or preset and what you see now. Include any error
+      in your own words. No reproduction needed.
+  validations:
+    required: true
+- type: textarea
+  id: version
+  attributes:
+    label: Launcher build or approximate date
+    description: Include the previous build if known. Write Unknown if you cannot check safely.
+  validations:
+    required: true

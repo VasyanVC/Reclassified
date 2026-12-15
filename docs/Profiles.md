@@ -1,0 +1,118 @@
+# Profiles, saves and trophies
+
+[Reclassified](../README.md) / [Player guide](PLAYER.md) / Profiles
+
+**If progress appears to be missing, stop before resetting, deleting or importing anything.** Check the selected player and title ID. Preserve an existing backup separately. Never overwrite your only known good copy to test a suspected bug.
+
+[Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
+
+[Offline practice](#offline-practice-and-local-records) · [Local trophies](#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics)
+
+## Which files do I need?
+
+| Item | How to move it | What to expect |
+| --- | --- | --- |
+| Local player | Export the selected profile as a private ZIP | The export can include saves, settings, HUD presets, play time, statistics and local trophies. |
+| Game and optional update | Prepare [your edition](Setup.md) separately | Match the title ID and version used on the original PC. A game ZIP and a profile ZIP have different purposes. |
+| PS Vita system software | Use [Game setup](Installation.md#4-set-up-system-software) on the destination | The profile does not include the firmware installer. |
+| Graphics preparation | Check shader readiness on the destination PC | A changed graphics driver or edition can require a cache refresh. |
+
+## Move to another PC
+
+### On the original PC
+
+1. Finish the current session and return to the launcher. Confirm the selected player, title ID and game version.
+2. Note one save you can recognize, one HUD preset and the earned trophy count. Keep the notes private.
+3. Export that profile to a new ZIP. Use a distinct file for each player. Keep one copy away from the destination library.
+4. Treat the archive as personal data. It is **unencrypted** and may include the player name. Transfer it privately. Do not upload it to GitHub Issues, Discussions or Actions.
+
+### On the destination PC
+
+1. Confirm the [Windows requirements](Installation.md#requirements). Prepare the matching game edition, patch if used and system software. If the destination already has progress, back up those profiles first.
+2. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
+3. Select the imported profile. Confirm the edition before pressing Play and complete any pending preparation.
+
+## Verify the transfer
+
+Use the original PC as a reference. Keep it intact until all relevant checks pass.
+
+| Check | Compare | If something differs |
+| --- | --- | --- |
+| Identity | Active player and title ID | Select the expected profile before changing files. |
+| Progress | A familiar save or checkpoint | Stop before creating a replacement save. Check the original edition and version. |
+| Layout | Your saved HUD preset in the same mode | Compare the same mode and scene in the [HUD editor](PLAYER.md#hud-editor). |
+| Trophies | Earned count and one known entry | Check the grade and status filters. Local records belong to the selected player. |
+| Preferences | Volume, display mode and one input binding | Check the selected device and whether the change was saved. |
+
+### If the archive is rejected
+
+The manifest records the format version, title ID, profile name, sizes and SHA-256 hashes. The importer checks required files and rejects duplicate or unexpected entries. Checksums cannot establish who created an archive.
+
+Keep the rejected copy separate. If the original is intact, export again to a different file and retry with that copy. Avoid editing the manifest. Record the first error in your own words if the failure persists.
+
+## Before you reset
+
+| Action | Scope | What to do first |
+| --- | --- | --- |
+| Restore a setting | The selected settings panel | Use this for graphics, audio or input changes. Record the current value. |
+| Reset progress | Saves, local trophies, play time, counters and modifier snapshots | Export the active player first. Launcher preferences and HUD layouts remain separate. |
+| Delete a profile | The entire selected local player | Verify an independent backup. The launcher requires another profile before the last one can be removed. |
+
+Earlier exports are separate files. A progress reset will not update them. Keep the copy made before the reset.
+
+## Missing progress
+
+**Pause before the next write.** If the game is still saving, let it finish. Keep the original PC and any earlier export intact. Skip any check that could replace data.
+
+| What looks wrong | Check without writing a new save |
+| --- | --- |
+| A checkpoint looks older | Compare the selected player, title ID and game version with your last session. Avoid starting a new game in that slot. |
+| A transfer stopped | Keep the rejected ZIP unchanged. Note whether the failure occurred before or after player selection. [Review the transfer checklist](#verify-the-transfer). |
+| The trophy count differs | Clear the grade and status filters. Compare the total earned with the number visible in the list. [Review local trophies](#local-trophies). |
+| A HUD layout changed | Check which player and preset are selected. Keep the previous preset until you know which one loaded. |
+
+[Search open reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) · [Report a save or profile issue](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
+
+<details><summary>Example of a report that needs no attachments</summary>
+
+> After importing a profile on a second PC, the same checkpoint appears on both machines. The original shows 12 earned trophies and the imported player shows 9 with both filters cleared. I stopped before starting another session. The original export is intact.
+
+Include only what you already observed. A report cannot restore a save.
+
+</details>
+
+A blank timestamp can mean no time was recorded. Older saves can predate a counter. [Read about missing statistics](PLAYER.md#understanding-missing-statistics) before concluding that a record disappeared.
+
+For a **question**, use [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) when available.
+
+Include the launcher build, title ID, game version, last successful step and the type of record affected. Leave out player names, private paths, exports, saves, keys and complete logs.
+
+[Community guide](Community.md) · [Reporting guide](Reports.md) · [Return to the README](Profiles.md)
+
+## Progress and trophies
+
+Open **Game setup → Database** to locate files for an installed edition. Choose **Show** for a file or **Open** for a folder.
+
+### Offline practice and local records
+
+The launcher separates temporary practice sessions from actions that edit a profile. Combat modifiers use a temporary save. Direct edits to mission access, results or trophies can persist. A local trophy reflects the current profile and does not prove an unmodified playthrough.
+
+### Local trophies
+
+A trophy card showing **3 / 5** needs two more steps. Check the lock to see whether it has been earned. Platinum tracks the other 33 trophies. The arrow under a locked trophy opens its guide.
+
+[Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [PlayStationTrophies](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
+
+The 34 Vita trophies include 18 bronze, 11 silver, four gold and one platinum. Reclassified keeps a separate record for every local player. Open **Trophies**, filter by grade or earned status, then select an entry for its requirements. A notification appears in the launcher language. Where a timestamp is available, the launcher displays it in your Windows time zone.
+
+To check progress after a transfer, switch to the imported profile and clear both filters. A missing date stays blank. Manually edited records can affect the list. Reclassified does not submit these records to PlayStation Network.
+
+## Launcher reference
+
+<details><summary><strong>Reading trophy progress and comparing sessions</strong></summary><p><b>Trophy progress and guides</b></p><p>Trophies lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the list without deleting records.</p><p>The card tracks the objective. For example, 3 / 5 means two steps remain. Check the lock for award status. Platinum counts the other 33 trophies.</p><p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a>.</p><p><b>When results differ</b></p><p>Missing bindings or trophies? Check profile, region and layout. Back up before import or reset.</p><p>Repeat the scene after shader preparation. Record resolution, cap and whether the slowdown recurs.</p></details>
+
+<details><summary><strong>Exports, resets and statistics</strong></summary><p><b>Profiles, archives and reset</b></p><p><strong>Active profile.</strong> Check the name and avatar before launch. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p><p><strong>Export and import.</strong> Export writes a profile ZIP. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are available afterwards.</p><p><strong>Reset and deletion.</strong> Progress reset concerns game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. Create another profile before deleting your last one.</p><p><b>Inside a profile archive</b></p><p><strong>File selection.</strong> Export collects the portable files defined by the profile format. They can include saves, local trophies, settings, HUD presets and statistics. The profile archive does not transfer the game library or system software installer.</p><p><strong>Import checks.</strong> The ZIP contains a manifest with format version, title ID, profile name, sizes and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Import checks the structure, required entries and consistency with the manifest. Duplicate and unexpected entries are rejected.</p><p><strong>Archive privacy.</strong> Hashes can detect differences from the manifest. They do not authenticate the creator or hide contents. The exported ZIP is unencrypted. Check access to the destination and its backups before transferring a profile.</p><p><b>What resetting progress does</b></p><p><strong>Affected data.</strong> Reset covers saves, trophy records, local cheat snapshots, play time and combat counters for the active profile. Confirm the selected player first.</p><p><strong>Retained data.</strong> Launcher configuration and HUD layout files are outside the progress reset list. Use the individual settings panels to restore graphics, sound or controls.</p><p><strong>Remaining data.</strong> Reset can move previous records into an internal profile backup directory. It is not a secure disk erasure function. Separately exported archives also remain at their chosen destinations.</p><p><b>Play time and statistics</b></p><p><strong>Launch history.</strong> The launcher shows total play time and the first and most recent recorded launches. Time played on another device or before tracking began may be missing.</p><p><strong>Combined totals.</strong> Combat statistics combine recorded events across modes, including eliminations, headshots, equipment events and movement. A breakdown and a total can refer to the same events. Do not add them together.</p><p><strong>Limits.</strong> Some values require new gameplay events. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p></details>
+
+<details><summary><strong>Trophy dates and external guides</strong></summary><p><b>Trophy collection and status</b></p><p><strong>Collection.</strong> Open Trophies for the active profile. Filter by status and grade. If an entry seems missing, check the filters and profile first.</p><p><strong>Local records.</strong> Unlock status and timestamps reflect the current profile. Cheat actions can change the list. A local trophy cannot establish unmodified completion and is not synchronized to an official account.</p><p>Expand Trophies in your profile and select All trophies under the grades. The orange number on the right is the goal. The left number turns orange when you reach it.</p><p><b>Reading trophy dates and play time</b></p><p><strong>Earned date.</strong> The launcher displays the stored trophy timestamp in the Windows local time zone. The Russian interface uses Russian short date and time formats, while English uses US formats. Changing time zones can move the displayed date by a day, particularly around midnight.</p><p><strong>Missing dates.</strong> An invalid or missing timestamp leaves the date blank. The launcher does not substitute today’s date, the profile import date or a guide’s publication date. A trophy can have an earned status without an exact date.</p><p><strong>Duration.</strong> The counter shows seconds below one minute, then minutes and seconds. From one hour it shows hours and whole minutes. A dash means no valid value is available. The interval between first and last launch includes breaks and does not measure playing time.</p><p><strong>Using a guide.</strong> Match the trophy name and requirement to the launcher entry. For a console guide, identify the action and look up its current binding in Controls. A broken link does not change the local trophy status.</p><p><b>Trophy links and third-party guides</b></p><p><strong>Where the buttons lead.</strong> The Russian interface links to the trophy list and individual entries on <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a> (stratege.ru). The English interface links to the <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/">PlayStationTrophies</a> guide (www.playstationtrophies.org). For a specific trophy the browser may jump to its name in the guide.</p><p><strong>Placement terms.</strong> These links are provided for reference. The <a href="https://github.com/VasyanVC">Reclassified author</a> has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p><p><strong>What the link includes.</strong> The launcher opens the address in the system browser only on your action. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p><p><strong>External site policies.</strong> After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. Reclassified does not control publications, advertising, availability or the accuracy of advice.</p></details>
+
+<details><summary><strong>Practice, progress and planned mods</strong></summary><p><b>Cheats, training and progress changes</b></p><p><strong>Gameplay.</strong> Combat modifiers use a temporary save. Progress from that session does not transfer to your main save. Skipping cutscenes alone does not start a practice session.</p><p><strong>Results.</strong> Level, mission access, stars, scores, times and trophies are saved in the selected profile. Check the active profile before confirming. Use a separate one for experiments.</p><p><strong>Resetting a result.</strong> When previous values were saved before activation, reset uses those values. Without a snapshot, the selected result may return to its default. Restoring a snapshot may replace a more recent result. Export a backup first.</p><p><strong>Training.</strong> Always offer training restores the invitation each time you enter the relevant menu. Turning it off restores normal behavior. Repeating training does not require wiping your profile.</p><p><b>How local modifiers are applied</b></p><p><strong>No recoil or spread.</strong> Removes recoil and spread in offline practice for hip fire and aimed shots. Turn it off and relaunch to restore normal behavior.</p><p><strong>Operations.</strong> Invulnerable allies protects friendly characters from normal damage in campaign missions. Scripted events may still remove characters. Skip videos bypasses all ten Operations videos. In-game sequences and results remain visible.</p><p><strong>Toggles.</strong> The launcher records gameplay modifier values in profile settings. At launch the runtime uses those settings to change game behavior. The effect can depend on the mode and whether the scene uses the relevant mechanic.</p><p><strong>Returning to normal play.</strong> Disable gameplay toggles first. Review results and restore individual records or use an earlier export as needed. Profile operations are not intended to modify official online service records.</p><p><b>Modifications and optimization</b></p><p><strong>Available today.</strong> Graphics settings, the HUD editor and built-in gameplay modifiers work independently of the planned Modifications menu. Select a profile and use the relevant settings panel. This menu cannot install third-party add-ons yet.</p><p><strong>What settings change.</strong> Profile settings control how the runtime processes frames and positions the HUD. Shader preparation creates a local cache. Changing gamma, HUD scale or anti-aliasing does not require the launcher to overwrite the game files you supplied.</p><p><strong>Plans for author-created mods.</strong> I intend to offer my mods free of charge, with no contribution required. I plan to store add-ons separately and apply changes at launch while preserving the original files supplied by the user. Package formats, activation steps and compatible versions will be documented before release.</p><p><strong>Compatibility and progress.</strong> Performance gains vary by scene, hardware and driver. Back up your profile before experimenting. Turning off a setting does not undo recorded results, save changes or awarded trophies.</p><p>Participation in development and testing is voluntary. I plan no sales, paid activation, subscriptions or donor privileges for my add-ons. Releasing a third-party add-on in the project’s name requires separate approval from the author.</p></details>

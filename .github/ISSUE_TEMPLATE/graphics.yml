@@ -1,0 +1,76 @@
+labels:
+- bug
+- graphics
+name: Graphics or HUD defect
+description: Report a visual problem in a specific scene or menu.
+title: '[Graphics] '
+body:
+- type: markdown
+  attributes:
+    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
+      or unredacted logs.
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected area
+    description: Choose the closest match.
+    options:
+    - Scene rendering
+    - Lighting or shadows
+    - Textures
+    - HUD placement
+    - Overlay or text
+    - Movies
+    - Other visual issue
+  validations:
+    required: true
+- type: dropdown
+  id: edition
+  attributes:
+    label: Title ID
+    description: Check your copy before reporting.
+    options:
+    - PCSB00232
+    - PCSE00097
+    - PCSB00213
+    - PCSG00135
+  validations:
+    required: true
+- type: dropdown
+  id: patch
+  attributes:
+    label: Game version
+    description: Select the version that showed the issue.
+    options:
+    - '1.00'
+    - '1.02'
+  validations:
+    required: true
+- type: textarea
+  id: system
+  attributes:
+    label: Build and graphics environment
+    description: Include Windows version, GPU, driver, output resolution, render scale, display mode and any relevant setting.
+  validations:
+    required: true
+- type: textarea
+  id: scene
+  attributes:
+    label: Scene and steps
+    description: Name the mission or menu. Describe how to reach the same view and how often the issue occurs.
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: Expected and actual result
+    description: Describe what changes on screen. For layout problems include aspect ratio, HUD scale and language.
+  validations:
+    required: true
+- type: textarea
+  id: repeat
+  attributes:
+    label: Control test
+    description: If tested, describe the result with default settings or a previous build. Keep the same scene.
+  validations:
+    required: false

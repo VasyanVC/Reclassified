@@ -1,0 +1,348 @@
+# First launch by edition
+
+[Reclassified](../README.md) / [Installation](Installation.md) / Edition checklists
+
+**Internal Windows build.** No public game executable is available. These checklists use your own copy and system software. Keep all files on your PC.
+
+## Choose your copy
+
+Match the title ID before selecting a version. The launcher language does not determine the language of the game.
+
+| Title ID | Edition | Base | Updated |
+| --- | --- | --- | --- |
+| PCSB00232 | Russia and Poland | [1.00](#pcsb00232-100) | [1.02](#pcsb00232-102) |
+| PCSE00097 | United States | [1.00](#pcse00097-100) | [1.02](#pcse00097-102) |
+| PCSB00213 | Europe | [1.00](#pcsb00213-100) | [1.02](#pcsb00213-102) |
+| PCSG00135 | Japan | [1.00](#pcsg00135-100) | [1.02](#pcsg00135-102) |
+
+## Import methods
+
+- **Folder** — Choose the game directory directly containing `sce_sys`. Preserve its structure. Keep the patch in a separate directory.
+- **PKG** — Use Package for a supported PKG. Import the base before any separate update. There is no need to wrap the PKG in a ZIP.
+- **Archive** — For ZIP, 7z or RAR, install 7-Zip. Use one edition, at most 50,000 entries and 8 GiB unpacked. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.
+
+A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).
+
+## Build a single checklist
+
+With write access and Actions enabled, select **Actions → Prepare a setup checklist → Run workflow** on the default branch. Select the title ID, version and source format. Open the run summary for your checklist. The workflow accepts only these three choices. It cannot inspect your files or install the game. The checklists below need no workflow access.
+
+**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).
+
+<details><summary>Download and verify the offline files</summary>
+
+When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.
+
+Extract the ZIP. Open **Checklist.md** in a text editor, search **Settings.csv** for a setting and keep **Bug-report.txt** for your own notes. Check the files before editing them. In PowerShell, from the extracted directory, run the following command.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\Settings.csv
+```
+
+Compare each value with the same filename in the run summary. Letter case does not matter. The local **SHA256SUMS.txt** is a convenience copy. A match checks file integrity only. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.
+
+</details>
+
+## PCSB00232 1.00
+
+**Russia and Poland** · Russian, Polish
+
+**Required game files** · PCSB00232 base
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
+2. Import your **PCSB00232 1.00** base. [Choose an import method](#import-methods).
+3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSB00232 1.00**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
+
+[Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSB00232 1.00 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSB00232 1.02
+
+**Russia and Poland** · Russian, Polish
+
+**Required game files** · PCSB00232 base and PCSB00232 patch
+
+**Evidence** · Package verified. Operation 1 observed. The session does not establish campaign completion.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
+2. Import your **PCSB00232 1.00** base. [Choose an import method](#import-methods).
+3. Add the **PCSB00232 1.02** update. A shared executable still requires your edition’s own update files.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSB00232 1.02**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
+
+[Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSB00232 1.02 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSE00097 1.00
+
+**United States** · English (US)
+
+**Required game files** · PCSE00097 base
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
+2. Import your **PCSE00097 1.00** base. [Choose an import method](#import-methods).
+3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSE00097 1.00**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
+
+[Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSE00097 1.00 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSE00097 1.02
+
+**United States** · English (US)
+
+**Required game files** · PCSE00097 base and PCSE00097 patch
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
+2. Import your **PCSE00097 1.00** base. [Choose an import method](#import-methods).
+3. Add the **PCSE00097 1.02** update. Use the US update for this edition.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSE00097 1.02**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
+
+[Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSE00097 1.02 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSB00213 1.00
+
+**Europe** · English (UK), German, French, Italian, Spanish
+
+**Required game files** · PCSB00213 base
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
+2. Import your **PCSB00213 1.00** base. [Choose an import method](#import-methods).
+3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSB00213 1.00**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
+
+[Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSB00213 1.00 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSB00213 1.02
+
+**Europe** · English (UK), German, French, Italian, Spanish
+
+**Required game files** · PCSB00213 base and PCSB00213 patch
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
+2. Import your **PCSB00213 1.00** base. [Choose an import method](#import-methods).
+3. Add the **PCSB00213 1.02** update. A shared executable still requires your edition’s own update files.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSB00213 1.02**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
+
+[Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSB00213 1.02 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSG00135 1.00
+
+**Japan** · Japanese
+
+**Required game files** · PCSG00135 base
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
+2. Import your **PCSG00135 1.00** base. [Choose an import method](#import-methods).
+3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSG00135 1.00**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
+
+[Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSG00135 1.00 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>
+
+## PCSG00135 1.02
+
+**Japan** · Japanese
+
+**Required game files** · PCSG00135 base and PCSG00135 patch
+
+**Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
+
+1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
+2. Import your **PCSG00135 1.00** base. [Choose an import method](#import-methods).
+3. Add the **PCSG00135 1.02** update. A shared executable still requires your edition’s own update files.
+4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+5. Choose the game language and press **Check**. Confirm **PCSG00135 1.02**, prepare shaders and review any steps beneath **Play**.
+
+[Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
+
+[Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+
+<details><summary>Copy a bug report for this version</summary>
+
+```text
+[Bug] PCSG00135 1.02 — add a short symptom
+
+Build or approximate date:
+Scene or menu and last action:
+Expected result:
+Actual result:
+Frequency or number of attempts:
+Windows, device and driver if relevant:
+Earlier working build, if known:
+
+One occurrence is enough. Never repeat a step that risks your saves.
+Omit account names, private paths, profiles, logs, game files and firmware.
+Review your notes before copying them into the issue form.
+```
+
+</details>

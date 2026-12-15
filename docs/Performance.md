@@ -1,0 +1,123 @@
+# Performance and resource use
+
+[Reclassified](../README.md#compatibility) / Performance
+
+[Radeon campaign](#radeon-campaign) · [Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)
+
+**How much stays in memory?** On one Windows laptop the visible launcher and its browser processes used 388.5 MiB at home. During play the browser processes closed. The remaining launcher shell used 24.8–25.9 MiB, excluding the game and helper. [See the process breakdown](#launcher-measurements).
+
+**Did a new build change how the game runs?** [Compare the same scene twice](Comparison.md) and record the last build that worked. A single slow frame is worth investigating, but it does not identify a regression.
+
+## Radeon campaign
+
+December 15, 2026 · PCSB00232 · Windows laptop on battery · Ryzen 5 7535HS · integrated AMD Radeon Graphics · Vulkan · 1920 × 1080
+
+**15.24 FPS** across 2,400 frames · **65.61 ms** per frame · **6 frames** within the 16.67 ms target.
+
+The updated build missed the 60 FPS target in every sampled mission on average. These are brief samples at ten mission entrances. They do not establish that the missions can be completed. The [earlier Operation 1 test](#operation-1) used a different graphics processor and sampling window.
+
+![Mean and 99th percentile frame times. Mean intervals range from 56.7 to 80.6 ms.](Campaign.svg)
+
+[Explore all 11 samples](Campaign.csv) · [Compare your own runs](Comparison.md#compare-two-runs)
+
+**Reading the chart.** Each dot shows the average interval. The white mark shows p99, the time by which 99% of frames completed. Level IDs follow the capture order. A longer line means slower frames stand out more from the average.
+
+<details>
+<summary>Find one mission or compare the two builds</summary>
+
+Open the CSV on GitHub and filter for <code>Mission_01</code>. Select a row number to share that measurement. Filter for <code>Updated</code> to exclude the baseline.
+
+Only the first mission has a baseline. Its average moved from 12.391 to 12.411 FPS while p99 rose from 116.735 to 118.321 ms. One run per build with slightly different workloads cannot establish a speedup or a regression.
+
+</details>
+
+<details>
+<summary>Test conditions and measurement limits</summary>
+
+- The executable SHA-256 prefixes are <code>2e8afce3</code> (baseline) and <code>acc91ec3</code> (updated). Both ran directly with an isolated profile, muted audio, skipped movies and networking disabled.
+- Both used FIFO presentation, 2× render scale, SMAA level 2 and 16× anisotropic filtering. FSR and frame generation were off.
+- Each entry covers frames 2201–2440. The window ends before a later retry screen on the first route. Each new game frame counts once. Overall FPS divides the frame count by total elapsed time.
+- The CSV includes the frame count within budget, GPU 3D utilization and process resident memory in MiB. GPU utilization alone cannot identify the cost of a specific effect.
+
+</details>
+
+## Operation 1
+
+Historical Windows test, December 6, 2026. Build 40124763, 2× render scale, FIFO presentation, 60 FPS target. The test covered 42 runs across 18 settings combinations. Each run measured frames 2201–2800, giving 25,200 frames overall. The comparison below selects the two endpoints. The recorded project laptop has a Ryzen 5 7535HS, RTX 4060 Laptop GPU with 8 GB VRAM, 16 GB RAM and Windows 11 Pro. No 8 GB system benchmark is available.
+
+Each cell is the median of the individual run results. The 1% low reflects slow frames. Within a run, p99 is the time by which 99% of frames completed. RSS measures resident process memory. System CPU includes other processes. These figures are for the game scene, not the standalone launcher.
+
+| Scene settings | Runs | FPS | 1% low | p99 ms | System CPU | GPU 3D | RSS MiB | Dedicated GPU MiB |
+|---|---|---|---|---|---|---|---|---|
+| Highest | 5 | 60.00 | 52.38 | 17.90 | 10.38% | 36.62% | 921.16 | 794.18 |
+| Lowest | 3 | 59.90 | 40.48 | 19.20 | 10.06% | 33.48% | 937.67 | 822.61 |
+
+The highest setting ranged from 57.41 to 60.00 FPS across five runs. Its weakest 1% low was 16.02 FPS. The two presets had different sample counts and were capped. This does not show that higher quality is faster.
+
+## Overlay cost
+
+### Repeated title-screen test
+
+December 15, 2026 · PCSB00232 1.02 · updated Windows build · 960 × 544 · FIFO · muted audio · AC power. On the Ryzen 5 7535HS laptop, the tester alternated between the title screen and the Trophies panel twice. Each state averages two windows of about 12 seconds. Sampling skipped four seconds after each toggle.
+
+| Game and console helper | CPU | GPU | Working set | Private commit |
+| --- | --- | --- | --- | --- |
+| Overlay closed | 2.89% | 13.87% | 811.7 MiB | 1306.9 MiB |
+| Trophies open | 3.05% | 13.93% | 813.3 MiB | 1308.2 MiB |
+
+CPU here is a share of the machine’s total capacity. Using the displayed rounded values, opening the panel added 0.16 CPU percentage points, 0.06 GPU points and 1.6 MiB of resident memory. The original measurements before rounding give 0.15 points, 0.06 points and 1.5 MiB respectively. This is a static menu test. It cannot predict mission FPS or battery life.
+
+### Earlier single pass
+
+December 15, 2026 · One before-and-after run at 960×544 with audio muted. Each state was sampled for five seconds. The open panel displayed trophies on the same title screen. CPU is measured for the whole game process, with **one logical core equal to 100%**. The earlier scene benchmark uses whole-system CPU.
+
+| State | CPU before | CPU after | RSS before (MiB) | RSS after (MiB) |
+| --- | --- | --- | --- | --- |
+| Closed | 29.1% | 35.6% | 822.2 | 814.5 |
+| Open | 46.9% | 34.4% | 862.0 | 817.7 |
+| Closed again | 35.0% | 27.5% | 853.4 | 817.7 |
+
+The open-panel sample used less resident memory in the second run. The first closed-panel CPU reading went up while the final one went down. This short pair cannot establish a typical CPU saving, frame-rate change or battery benefit.
+
+## Launcher measurements
+
+### What stays active after Play
+
+| State | Processes counted | Resident memory | CPU | GPU |
+| --- | --- | --- | --- | --- |
+| Visible home | Shell and six WebView2 processes | 388.5 MiB | 0.36% | 0.07% |
+| Animated tab changes | Same seven processes | 486.0 MiB | 2.54% | 3.56% |
+| Minimized after navigation | Same seven processes | 206.5 MiB | 0.03% | 0.00% |
+| Playing | Shell alone, 12 samples | 24.8–25.9 MiB | — | — |
+| Offline practice | Shell alone, 11 samples | 16.4–17.6 MiB | — | — |
+
+The first three rows are single sampling windows. Navigation switched among Sound, Trophies, Controls and Display. In a separate launch test, the browser processes exited after handoff. The last two rows exclude the game and its helper. A dash means no value is reported. Working sets can include shared pages. These figures are unsuitable for estimating minimum system RAM by addition.
+
+### Help content
+
+Loading four help images on demand reduced the launcher entry document from 4,107,148 to 3,489,252 bytes. In seven isolated WebView2 samples using the same locale, median time to construct the help content went from 25.5 to 10.6 ms. These measurements exclude painting and do not measure total launcher startup. The full license texts remain searchable.
+
+A later package reduced the entry document again to 3,235,749 bytes by leaving out unused demonstration frames. The earlier timing measurements do not apply to that change.
+
+## Local storage
+
+Logical file sizes in MiB, from one development library on December 15. Rows can include working data and overlapping content. The large PCSB00232 working tree is specific to this library. These values are not download sizes or minimum disk requirements.
+
+| Edition | Base | Patch | Prepared with update |
+|---|---|---|---|
+| PCSB00213 | 2286.6 | 425.1 | 2425.8 |
+| PCSB00232 | 3629.1 | 363.4 | 6410.3 |
+| PCSE00097 | 2239.6 | 380.2 | 2378.6 |
+| PCSG00135 | 2201.8 | 345.8 | 2341.5 |
+
+The private preview manifest covers 135 files totaling 936.0 MiB across multiple runtimes and tools. Keep extra room for the original archive, temporary extraction, firmware, shader caches and backups. Hard links can reduce physical usage. Do not sum these columns to estimate the size of one release.
+
+## Network and repeatable tests
+
+Prepared local play requires no dedicated Reclassified server. Firmware retrieval uses Sony, configured release checks use GitHub and external trophy guides open in the browser. The game runs on your PC. There is no measured hosting budget or supported online matchmaking service.
+
+Record title ID, patch, build, driver, resolution, cap, VSync and power mode. Warm the shaders and repeat one route twice. At 30 FPS a frame has 33.3 ms, at 60 FPS about 16.7 ms. Change only one setting per comparison. Use the reporting form in the community guide.
+
+---
+
+[Start here](../README.md#start-here) · [Compare graphics settings](PLAYER.md#graphics-and-performance) · [Share measurements](Community.md)

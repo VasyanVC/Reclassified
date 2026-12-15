@@ -1,0 +1,54 @@
+labels:
+- enhancement
+name: Feature request
+description: Describe a player need or an accessibility improvement.
+title: '[Feature] '
+body:
+- type: markdown
+  attributes:
+    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
+      or unredacted logs.
+- type: dropdown
+  id: area
+  attributes:
+    label: Area
+    description: Check the existing roadmap first.
+    options:
+    - Accessibility
+    - Controls and input
+    - Graphics or HUD
+    - Audio and captions
+    - Profiles and trophies
+    - Game setup
+    - Language support
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: What are you trying to do?
+    description: Describe the task, where it happens and which controls or settings you use.
+  validations:
+    required: true
+- type: textarea
+  id: barrier
+  attributes:
+    label: What gets in the way?
+    description: Describe the current behavior and any workaround you have tried. No medical or personal details are needed.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: How would you verify the improvement?
+    description: Give one observable result. For example, a player can read subtitles at their chosen scale after restarting.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Related discussions or alternatives
+    description: Link any related issue or roadmap section. Explain any trade-offs.
+  validations:
+    required: false

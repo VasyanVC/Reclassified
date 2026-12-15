@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="438" viewBox="0 0 680 438" role="img">
+<title>Radeon campaign entry times in milliseconds, updated build</title>
+<rect width="680" height="438" rx="14" fill="#101419"/>
+<g font-family="Arial,sans-serif" font-size="17" fill="#edf1f6">
+<text x="20" y="31" font-weight="bold">Frame time · ms</text>
+<text x="664" y="31" text-anchor="end" fill="#b9c5d1">Lower is better</text>
+<text x="20" y="65">Level</text><text x="590" y="65" text-anchor="end" fill="#ff923e">Mean</text>
+<text x="658" y="65" text-anchor="end">P99</text>
+<path d="M89.0 78V392" stroke="#39414c"/><text x="89.0" y="65" text-anchor="middle" fill="#b9c5d1">0</text>
+<path d="M221.0 78V392" stroke="#39414c"/><text x="221.0" y="65" text-anchor="middle" fill="#b9c5d1">40</text>
+<path d="M353.0 78V392" stroke="#39414c"/><text x="353.0" y="65" text-anchor="middle" fill="#b9c5d1">80</text>
+<path d="M485.0 78V392" stroke="#39414c"/><text x="485.0" y="65" text-anchor="middle" fill="#b9c5d1">120</text>
+<path d="M144 78V395" stroke="#6ce2bc" stroke-width="2" stroke-dasharray="4 4"/><text x="144" y="421" text-anchor="middle" fill="#6ce2bc">60 FPS · 16.67 ms</text>
+<text x="30" y="99">01</text>
+<path d="M354.88 93H479.46" stroke="#8895a4" stroke-width="3"/>
+<circle cx="354.88" cy="93" r="6" fill="#ff923e"/><path d="M479.46 86v14" stroke="white" stroke-width="4"/>
+<text x="590" y="99" text-anchor="end" fill="#ff923e">80.6</text>
+<text x="658" y="99" text-anchor="end">118.3</text>
+<text x="30" y="131">11</text>
+<path d="M293.43 125H489.75" stroke="#8895a4" stroke-width="3"/>
+<circle cx="293.43" cy="125" r="6" fill="#ff923e"/><path d="M489.75 118v14" stroke="white" stroke-width="4"/>
+<text x="590" y="131" text-anchor="end" fill="#ff923e">61.9</text>
+<text x="658" y="131" text-anchor="end">121.4</text>
+<text x="30" y="163">06</text>
+<path d="M275.97 157H284.07" stroke="#8895a4" stroke-width="3"/>
+<circle cx="275.97" cy="157" r="6" fill="#ff923e"/><path d="M284.07 150v14" stroke="white" stroke-width="4"/>
+<text x="590" y="163" text-anchor="end" fill="#ff923e">56.7</text>
+<text x="658" y="163" text-anchor="end">59.1</text>
+<text x="30" y="195">15</text>
+<path d="M299.75 189H309.37" stroke="#8895a4" stroke-width="3"/>
+<circle cx="299.75" cy="189" r="6" fill="#ff923e"/><path d="M309.37 182v14" stroke="white" stroke-width="4"/>
+<text x="590" y="195" text-anchor="end" fill="#ff923e">63.9</text>
+<text x="658" y="195" text-anchor="end">66.8</text>
+<text x="30" y="227">02</text>
+<path d="M306.09 221H328.22" stroke="#8895a4" stroke-width="3"/>
+<circle cx="306.09" cy="221" r="6" fill="#ff923e"/><path d="M328.22 214v14" stroke="white" stroke-width="4"/>
+<text x="590" y="227" text-anchor="end" fill="#ff923e">65.8</text>
+<text x="658" y="227" text-anchor="end">72.5</text>
+<text x="30" y="259">05</text>
+<path d="M288.53 253H432.69" stroke="#8895a4" stroke-width="3"/>
+<circle cx="288.53" cy="253" r="6" fill="#ff923e"/><path d="M432.69 246v14" stroke="white" stroke-width="4"/>
+<text x="590" y="259" text-anchor="end" fill="#ff923e">60.5</text>
+<text x="658" y="259" text-anchor="end">104.1</text>
+<text x="30" y="291">13</text>
+<path d="M304.53 285H389.58" stroke="#8895a4" stroke-width="3"/>
+<circle cx="304.53" cy="285" r="6" fill="#ff923e"/><path d="M389.58 278v14" stroke="white" stroke-width="4"/>
+<text x="590" y="291" text-anchor="end" fill="#ff923e">65.3</text>
+<text x="658" y="291" text-anchor="end">91.1</text>
+<text x="30" y="323">07</text>
+<path d="M305.26 317H377.74" stroke="#8895a4" stroke-width="3"/>
+<circle cx="305.26" cy="317" r="6" fill="#ff923e"/><path d="M377.74 310v14" stroke="white" stroke-width="4"/>
+<text x="590" y="323" text-anchor="end" fill="#ff923e">65.5</text>
+<text x="658" y="323" text-anchor="end">87.5</text>
+<text x="30" y="355">04</text>
+<path d="M292.49 349H316.36" stroke="#8895a4" stroke-width="3"/>
+<circle cx="292.49" cy="349" r="6" fill="#ff923e"/><path d="M316.36 342v14" stroke="white" stroke-width="4"/>
+<text x="590" y="355" text-anchor="end" fill="#ff923e">61.7</text>
+<text x="658" y="355" text-anchor="end">68.9</text>
+<text x="30" y="387">16</text>
+<path d="M334.31 381H344.55" stroke="#8895a4" stroke-width="3"/>
+<circle cx="334.31" cy="381" r="6" fill="#ff923e"/><path d="M344.55 374v14" stroke="white" stroke-width="4"/>
+<text x="590" y="387" text-anchor="end" fill="#ff923e">74.3</text>
+<text x="658" y="387" text-anchor="end">77.4</text>
+</g></svg>

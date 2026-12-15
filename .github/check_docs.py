@@ -1,0 +1,78 @@
+from pathlib import Path
+import re
+from urllib.parse import unquote
+root=Path(__file__).resolve().parents[1]
+def slug(name):
+    return re.sub(r'[^\w -]','',name.lower()).replace(' ','-')
+docs={p:p.read_text(encoding='utf-8-sig') for p in root.rglob('*.md') if '.git' not in p.parts}
+errors=[]
+refs=0
+for page,text in docs.items():
+    for ref in re.findall(r'(?:\]\(|(?:href|src)=")([^")]+)', text):
+        if ref.startswith('https://'):
+            continue
+        file,_,anchor=unquote(ref).partition('#')
+        dest=(page.parent/file).resolve() if file else page
+        if not dest.is_relative_to(root) or not dest.is_file():
+            errors.append((page.name,ref))
+        elif anchor and dest.suffix=='.txt':
+            lines=dest.read_text(encoding="utf-8-sig").splitlines()
+            if not re.fullmatch(r'L[1-9][0-9]*',anchor) or int(anchor[1:])>len(lines) or not lines[int(anchor[1:])-1].startswith('=== '):
+                errors.append((page.name,ref))
+        elif anchor and anchor not in {slug(t) for t in re.findall(r'^#{1,6} (.+)$',docs.get(dest,''),re.M)}:
+            errors.append((page.name,ref))
+        refs+=1
+for f in ['README.md','docs/ROADMAP.md','SECURITY.md','SUPPORT.md']:
+    if root/f not in docs:errors.append(('Missing',f))
+# Validate future issue destinations without contacting the unpublished repository.
+from urllib.parse import urlsplit, parse_qs
+tracker = "https://github.com/VasyanVC/Reclassified/issues"
+templates = {f.name for f in (root/'.github/ISSUE_TEMPLATE').glob('*.yml') if f.name != 'config.yml'}
+seen = set()
+for page, content in docs.items():
+    for ref in re.findall(r'\]\((https://github\.com/[^ )]+/issues[^ )]*)\)',content):
+        if not ref.lower().startswith(tracker.lower()):
+            continue
+        url = urlsplit(ref)
+        args = parse_qs(url.query)
+        if ref.startswith(tracker+'/new?') and set(args) in ({'template'}, {'template','title'}) and len(args['template'])==1 and args['template'][0] in templates:
+            if 'title' in args:
+                prefix = {'bug.yml':'Bug','test-report.yml':'Test'}.get(args['template'][0])
+                if not prefix or len(args['title'])!=1 or not re.fullmatch(r'\['+prefix+r'\] PCS[BEG][0-9]{5} 1\.0[02] — ',args['title'][0]):
+                    errors.append((page.name,ref))
+            if page == root/'SUPPORT.md':
+                seen.add(args['template'][0])
+        elif ref.startswith(tracker+'?') and set(args)=={'q'} and len(args['q'])==1 and 'is:issue' in args['q'][0].split():
+            continue
+        else:
+            errors.append((page.name,ref))
+if templates != seen:
+    errors.append(('Missing form links in SUPPORT.md',sorted(templates-seen)))
+# Category pages are hosted by GitHub. Verify the matching local templates.
+categories = {f.stem for f in (root/'.github/DISCUSSION_TEMPLATE').glob('*.yml')}
+for name in ['docs/Community.md']:
+    linked = set(re.findall(r'https://github\.com/VasyanVC/Reclassified/discussions/categories/([a-z0-9-]+)',docs.get(root/name,'')))
+    if linked != categories or not linked:
+        errors.append((name,'discussion categories differ from templates'))
+chooser = (root/'.github/ISSUE_TEMPLATE/config.yml').read_text(encoding='utf8')
+targets = re.findall(r'^\s*url: https://github\.com/VasyanVC/Reclassified/blob/HEAD/(\S+)',chooser,re.M)
+if not targets or any((root/name).resolve() not in docs for name in targets):
+    errors.append(('Issue chooser','missing help page'))
+# Every guide must remain reachable through ordinary repository links.
+seen_pages = set()
+pending = [root/'README.md']
+while pending:
+    page = pending.pop()
+    if page in seen_pages:
+        continue
+    seen_pages.add(page)
+    for path in re.findall(r'\]\(([^)#]+)',docs[page]):
+        if path.startswith('https://'):
+            continue
+        target = (page.parent/path).resolve()
+        if target in docs and target not in seen_pages:
+            pending.append(target)
+for page in set(docs)-seen_pages:
+    errors.append((page.name,'unreachable from README'))
+if errors:raise SystemExit(str(errors))
+print('Checked',refs,'local references in',len(docs),'Markdown files')

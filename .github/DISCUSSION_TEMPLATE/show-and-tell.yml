@@ -1,0 +1,34 @@
+body:
+- type: markdown
+  attributes:
+    value: Share settings or a repeatable comparison in text. Disclose only test results you are authorized to share. Write
+      in English. Keep profiles, private paths, game files, firmware, keys and raw logs out of posts.
+- type: textarea
+  id: goal
+  attributes:
+    label: What did you try?
+    description: Name the scene or menu and what you wanted to improve.
+  validations:
+    required: true
+- type: textarea
+  id: setup
+  attributes:
+    label: What did you change?
+    description: List the relevant values, mode, display resolution or device. For measurements include the build, title ID,
+      driver and frame cap.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: What did you observe?
+    description: Give the result, any drawback and how to repeat it. Separate measurements from personal preference.
+  validations:
+    required: true
+- type: textarea
+  id: limits
+  attributes:
+    label: What remains untested?
+    description: Mention other devices, scenes or editions you did not check.
+  validations:
+    required: false
