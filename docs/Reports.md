@@ -4,7 +4,7 @@
 
 **A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not risk losing data to reproduce a bug.
 
-[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Choose a specialist form](../SUPPORT.md#choose-an-issue-form) · [Private security guidance](../SECURITY.md)
+[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Choose a report form](../SUPPORT.md#choose-an-issue-form) · [Private security guidance](../SECURITY.md)
 
 [Check known limits](Feedback.md#known-limits-and-test-gaps) · [Report incorrect text](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Propose a change](Feedback.md#suggest-an-improvement)
 
@@ -45,6 +45,8 @@ Choose an area to see the most recently updated issues first. These filters use 
 - **Same problem, still open.** Add a comment with the build, edition and one detail the thread lacks. Use **Subscribe** to follow updates.
 - **Closed report.** Read the closing comment. A closure can mean a duplicate, a decision or a fix. If a later build brings it back, [report a regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) and reference the earlier issue.
 - **No match.** Use one issue per problem. A crash and a separate audio fault belong in different reports.
+
+<sub>Testing a build without reporting a defect? [Find results by test stage](Community.md#which-test-stage-should-i-choose) or [share your observations](Community.md#share-a-compatibility-result).</sub>
 
 ## Did it work before?
 

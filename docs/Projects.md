@@ -2,6 +2,8 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
+[🧩 Component notices](Notices.md) · [📜 Licensing](Rights.md) · [👥 Credits](#credits) · [AI assistance](AI.md)
+
 ## What Reclassified uses
 
 | Project | Role |

@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md) › Guides</sub>
 
-**First visit?** Check [build availability](../SUPPORT.md#faq), [platform support](Installation.md#platforms), and the [port roadmap](ROADMAP.md#desktop-ports). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
+**First visit?** Check [build availability](../SUPPORT.md#faq), [platform support](Installation.md#platforms), and the [port roadmap](ROADMAP.md#platform-sequence). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
 
 [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
 
@@ -45,7 +45,7 @@
 | Question | Evidence | Try it yourself |
 | --- | --- | --- |
 | **Which editions were checked?** | [Compatibility records](Compatibility.csv) · [How to read them](Editions.md#how-to-read-the-results) | [Share a test result](Community.md#share-a-compatibility-result) |
-| **How fast did it run?** | [Battery](Performance.md#radeon-campaign) · [Plugged in](Performance.md#plugged-in-retests) · [Frame data](Campaign.csv) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
+| **How fast did it run?** | [Battery](Performance.md#radeon-campaign) · [Plugged in](Performance.md#plugged-in-retests) · [Repeatability](Performance.md#mission-7-repeatability) · [Frame data](Campaign.csv) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
 | **What changed?** | [Test history](../CHANGELOG.md) · [Changes to verify](Feedback.md#recent-improvements-to-verify) | [Check for a regression](Comparison.md#when-a-build-regresses) |
 
 ## Project reference

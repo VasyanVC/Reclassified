@@ -5,7 +5,7 @@
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
 > [!IMPORTANT]
-> **No public build yet.** Windows x64 is in internal testing. [Other platforms are planned](#compatibility). The ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
+> **No public build yet.** Only the Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
 >
 > **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
@@ -22,18 +22,18 @@
 
 ## Compatibility
 
-🖥️ **[Windows x64](docs/Installation.md#requirements)** · Internal build · 8 GB RAM · Vulkan · WebView2
+🖥️ **[Windows requirements](docs/Installation.md#requirements)** · 8 GB of RAM · Vulkan · WebView2
 
 | Platform | Status | Test results and plans |
 | --- | --- | --- |
-| 🪟 **Windows x64** | Internal build | [Tests on Windows 11](docs/Performance.md#operation-1) used 16 GB of RAM. [Testing with 8 GB of RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| 🪟 **Windows x64** | Internal build | [Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
 | 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
 | 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
 | 🎮 **Nintendo Switch** | Planned | We plan to evaluate the [original Nintendo Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after completing the Linux and macOS ports. |
-| 📱 **Android** | Planned | The [Android port](docs/ROADMAP.md#11-plan-the-android-port) is planned after the Nintendo Switch port. |
-| 🎮 **Wii U** | Tentative | We may consider a [Wii U port](docs/ROADMAP.md#after-android) after Android. No decision has been made. |
+| 📱 **Android** | Planned | Work on [Android](docs/ROADMAP.md#11-plan-the-android-port) is planned after the Nintendo Switch port. |
+| 🎮 **Wii U** | Tentative | A [Wii U port](docs/ROADMAP.md#after-android) is a possibility after Android. |
 
-<sub>There are no release dates yet. [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
+<sub>No release dates have been announced. [Development sequence](docs/ROADMAP.md#platform-sequence) · [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
 
 **Choose your edition** · Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). Select **1.00** for the base game or **1.02** for the base game plus its [matching update](docs/Installation.md#updates).
 
@@ -44,7 +44,7 @@
 | PCSB00213 | English, German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
-✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 with **PCSB00232 1.02**. *No one has verified a full playthrough yet.*
+✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 with **PCSB00232 1.02**. *Full playthroughs remain unverified.*
 
 <sub>[Edition details](docs/Editions.md) · [Compatibility table](docs/Compatibility.csv) · [Benchmarks](docs/Performance.md)</sub>
 
@@ -60,6 +60,6 @@
 
 ## About the project
 
-Reclassified uses [Project Nativ](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
+Reclassified uses [Project Nativ](https://github.com/TheLostPantheon/nativ). The developer [recompiles the game code ahead of time](docs/TECHNOLOGY.md#launch-diagram). At launch, your title ID and game version determine which runtime to use. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
 
 [How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

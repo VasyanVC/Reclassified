@@ -1,7 +1,7 @@
 body:
 - type: markdown
   attributes:
-    value: Explore a possible improvement here. If you already have a specific request, search existing feature issues before
+    value: For platform ideas, check the [roadmap](https://github.com/VasyanVC/Reclassified/blob/main/docs/ROADMAP.md#platform-sequence) first. If you already have a specific request, search existing feature issues before
       opening one. Write in English. Keep profiles, private paths, game files, firmware, keys and raw logs out of posts.
 - type: textarea
   id: situation

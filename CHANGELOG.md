@@ -9,7 +9,7 @@
 ## Test results
 
 - **Firmware checks** · The launcher rechecks a selected file before installation. [Verified releases](docs/Installation.md#4-set-up-system-software) require an unmodified official Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
-- **Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) show faster samples on mission 7 and mixed results on mission 1.
+- **Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
 
 **Private development build · Windows x64 · Test snapshot of December 15, 2026**
 

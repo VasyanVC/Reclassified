@@ -22,7 +22,7 @@ The updated build averaged less than 60 FPS in every mission tested. The measure
 
 [Explore all 11 samples](Campaign.csv) · [Compare your own runs](Comparison.md#compare-two-runs)
 
-**Reading the chart.** Each dot shows the average interval. The white mark shows p99, the time by which 99% of frames completed. Level IDs follow the capture order. A longer line means slower frames stand out more from the average.
+**Reading the chart.** Each dot shows the average interval. The white mark shows p99, the frame time at or below which 99% of the samples fell. Level IDs follow the capture order. A longer line means slower frames stand out more from the average.
 
 <details>
 <summary>Find one mission or compare the two builds</summary>
@@ -56,11 +56,29 @@ December 15, 2026 · PCSB00232 · Ryzen 5 7535HS · integrated Radeon · AC powe
 
 [Compare your own runs](Comparison.md#compare-two-runs) · [Report a regression](Reports.md#did-it-work-before)
 
+### Mission 7 repeatability
+
+**December 15, 2026 · Separate AC power test** · PCSB00232 · Ryzen 5 7535HS · integrated Radeon · Vulkan
+
+Each run sampled 240 consecutive frames at the start of Mission 7 with scripted input and a warm shader cache. These runs used a separate baseline. Compare the three columns below with each other, not with the earlier mission samples.
+
+| Metric | Baseline | Final build | Same build, repeated |
+| --- | ---: | ---: | ---: |
+| 🎞️ Average FPS | 15.35 | 15.55 | 15.51 |
+| Mean frame time | 65.16 ms | 64.31 ms | 64.48 ms |
+| 99th percentile frame time | 71.94 ms | 67.92 ms | 67.42 ms |
+| GPU 3D utilization | 99.25% | 99.04% | 98.93% |
+| Process working set | 2,707 MiB | 2,559 MiB | 2,716 MiB |
+
+**What changed?** The two final runs averaged **15.53 FPS** together. Both missed the 16.67 ms frame budget for 60 FPS. The lower memory use in the first run did not carry over to the repeat. The camera ended at a different angle on the repeat, so these results do not establish a general speedup.
+
+[How to compare builds](Comparison.md#compare-two-runs) · [Battery test chart](#radeon-campaign)
+
 ## Operation 1
 
 Historical Windows test, December 6, 2026. Build 40124763, 2× render scale, FIFO presentation, 60 FPS target. The test covered 42 runs across 18 settings combinations. Each run measured frames 2201–2800, giving 25,200 frames overall. The comparison below selects the two endpoints. The recorded project laptop has a Ryzen 5 7535HS, RTX 4060 Laptop GPU with 8 GB VRAM, 16 GB RAM and Windows 11 Pro. No 8 GB system benchmark is available.
 
-Each cell is the median of the individual run results. The 1% low reflects slow frames. Within a run, p99 is the time by which 99% of frames completed. RSS measures resident process memory. System CPU includes other processes. These figures are for the game scene, not the standalone launcher.
+Each cell is the median of the individual run results. The 1% low reflects slow frames. Within a run, p99 is the frame time at or below which 99% of the samples fell. RSS measures resident process memory. System CPU includes other processes. These figures are for the game scene, not the standalone launcher.
 
 | Scene settings | Runs | FPS | 1% low | p99 ms | System CPU | GPU 3D | RSS MiB | Dedicated GPU MiB |
 |---|---|---|---|---|---|---|---|---|

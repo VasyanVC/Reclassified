@@ -8,6 +8,7 @@ Check [Support](../SUPPORT.md#troubleshoot-by-symptom) first. Use [Discussions](
 
 | What you want to do | Where to go | What to include |
 | --- | --- | --- |
+| 🗺️ Ask about a future port | [Platform roadmap](ROADMAP.md#platform-sequence) | Check the status first. For a new idea, describe what you want to do on that device. |
 | 💬 Get help with setup or a profile | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | A single question, the guide you used and the last step that worked |
 | 💡 Compare possible improvements | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | The player need, alternatives and a trade-off |
 | 📊 Share a HUD layout, settings or a measurement | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Settings in text, the scene, the result and any limitation |

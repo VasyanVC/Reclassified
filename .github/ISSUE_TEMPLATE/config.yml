@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+- name: Find the right report form
+  url: https://github.com/VasyanVC/Reclassified/blob/HEAD/SUPPORT.md#troubleshoot-by-symptom
+  about: Start with the symptom, check known limitations, and choose a report form.
 - name: Ask a question or discuss an idea
   url: https://github.com/VasyanVC/Reclassified/blob/HEAD/docs/Community.md
   about: Choose a discussion category or find an existing answer.

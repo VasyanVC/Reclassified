@@ -6,7 +6,7 @@ title: '[Feature] '
 body:
 - type: markdown
   attributes:
-    value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
+    value: Check the [platform roadmap](https://github.com/VasyanVC/Reclassified/blob/main/docs/ROADMAP.md#platform-sequence) and search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
       or unredacted logs.
 - type: dropdown
   id: area
@@ -21,6 +21,7 @@ body:
     - Profiles and trophies
     - Game setup
     - Language support
+    - Platform support
     - Other
   validations:
     required: true
@@ -49,6 +50,6 @@ body:
   id: context
   attributes:
     label: Related discussions or alternatives
-    description: Link any related issue or roadmap section. Explain any trade-offs.
+    description: Link a related issue or a public example from another project. Describe which behavior would help and any trade-offs.
   validations:
     required: false

@@ -46,6 +46,8 @@ Select a version in the [edition checklist](Setup.md#choose-your-copy) for repor
 
 ## How to read the results
 
+These checks apply to the internal Windows build. A title ID identifies an edition of the game, not a supported host platform. [Check platform status](Installation.md#platforms).
+
 [Compare all editions and versions](Setup.md#choose-your-copy) · [Find reports by test stage](Community.md#which-test-stage-should-i-choose)
 
 **Package verified** means the local build and its packaged runtime matched the expected edition selection. **Mission observed** means a recorded test reached gameplay for that exact combination. An empty mission record means unknown coverage. Completing the full campaign is a separate test.

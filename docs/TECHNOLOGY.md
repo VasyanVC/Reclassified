@@ -4,6 +4,8 @@
 
 [Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
 
+<sub>This page describes the internal Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
+
 ## Launch diagram
 
 The developer translates the game code and builds the Windows executable ahead of time. The launcher selects a runtime that matches your title ID and game version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original Sony file. This build accepts Sony’s unmodified PUP for version 3.74 only. The launcher prepares the graphics pipelines on your PC.

@@ -2,6 +2,8 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
 
+<sub>These settings apply to the internal Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
+
 [Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
 
 [Settings index](Settings.csv) · Try **frame pacing**, **sharpening**, **visibility** or **gamepad** to find the relevant control and a way to check the result.

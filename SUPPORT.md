@@ -105,7 +105,7 @@ In a menu with several rows, tap a direction once and release it. Keep the windo
 | The selection moves once, but the symbols switch | In **Auto**, try the keyboard and controller in turn. A change after switching devices is expected. Note whether the symbols switch back while the other device is idle. |
 | The action works but the symbol stays wrong | Compare the selected symbol layout with the prompt. Leave the working binding in place. |
 
-[Search input reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Ainput+sort%3Aupdated-desc) · [Report a controls problem](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+[Search input reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Ainput+sort%3Aupdated-desc) · [Report an input problem](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
 
 <details><summary>Copy a short comparison into an issue or follow-up</summary>
 
@@ -142,7 +142,7 @@ Start with a button you already use. Check whether it responds in the launcher a
 
 </details>
 
-[Report a controls problem](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) · [Share a successful test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)
+[Report an input problem](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) · [Share a successful test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)
 
 ## Sound and movies
 
@@ -195,7 +195,7 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 This repository contains documentation and project resources. It does not include a playable build, an installer, or the full source code. Reclassified is an independent, non-commercial project. No release date has been announced.
 
 **Can I run it on my device?**<br>
-The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS, Nintendo Switch, and Android. A Wii U port is only a possibility after Android. To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
+The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS, Nintendo Switch, and Android. A Wii U port is only a possibility after Android. [See the development sequence](docs/ROADMAP.md#platform-sequence). To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
 
 **Can I use Reclassified with another PS Vita game?**<br>
 Reclassified runs only *Call of Duty: Black Ops Declassified*. Check the [supported editions](docs/Editions.md) for this game. For other titles, see [Project Nativ](https://github.com/TheLostPantheon/nativ).

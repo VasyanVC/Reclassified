@@ -14,6 +14,8 @@ The table lists known limitations and gaps in testing for the internal Windows b
 
 | Area | What is known | What would help |
 | --- | --- | --- |
+| 🖥️ Platform availability | Only Windows x64 is in internal testing. [Planned ports](ROADMAP.md#platform-sequence) have no release dates. Wii U is tentative. | For platform suggestions, [describe your use case](#suggest-an-improvement). |
+| 📊 Frame rate | The integrated Radeon missed the 60 FPS target in the [Mission 7 retest](Performance.md#mission-7-repeatability). | Include your GPU, power source, render scale, and scene in a [comparison](Comparison.md). |
 | Game languages | The edition determines dialogue and movies. The launcher language controls its own interface, trophy notifications and the skip prompt. | [Check your title ID](Editions.md). [Report incorrect text](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) if a supported selection displays the wrong language. |
 | Overlay shortcut | The toggle accepts a keyboard key or controller button. Mouse buttons and stick axes cannot toggle it. | [Report a binding that fails](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) or [request another input type](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml). |
 | Statistics | A missing timestamp or an old save without a recorded counter can leave a blank value. | [Review missing statistics](PLAYER.md#understanding-missing-statistics). If a previously recorded value disappears, preserve the original save. |

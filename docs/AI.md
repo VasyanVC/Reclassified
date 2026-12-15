@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**Reclassified was developed with AI assistance.** [VasyanVC](https://github.com/VasyanVC) used GLM, DeepSeek and OpenAI Codex for engineering work, including code generation. The maintainer decides which changes to integrate and what to publish.
+**Reclassified was developed with AI assistance.** [VasyanVC](https://github.com/VasyanVC) used GLM, DeepSeek and OpenAI Codex for engineering work, including code generation. The maintainer reviews changes and decides what to publish. See [how to credit AI assistance](#contributing-with-ai) and [what the repository license covers](Rights.md#repository-license).
 
 ## Tools and responsibilities
 

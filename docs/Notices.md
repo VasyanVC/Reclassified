@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Select a component to open its notice in the [original file](NOTICES.txt). The notices appear in the same order as in the launcher. It does not imply that each component ships in the documentation ZIP or that one license covers the project.
+Select a component to open its notice in the [original file](NOTICES.txt). The notices appear in the same order as in the launcher. A listing identifies a component used in development. It does not mean the ZIP includes that component. [Check which license applies](Rights.md#repository-license).
 
 ## Recompilation
 

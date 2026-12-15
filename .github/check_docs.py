@@ -62,7 +62,7 @@ for name in ['docs/Community.md']:
         errors.append((name,'discussion categories differ from templates'))
 chooser = (root/'.github/ISSUE_TEMPLATE/config.yml').read_text(encoding='utf8')
 targets = re.findall(r'^\s*url: https://github\.com/VasyanVC/Reclassified/blob/HEAD/(\S+)',chooser,re.M)
-if not targets or any((root/name).resolve() not in docs for name in targets):
+if not targets or any((root/name.split('#', 1)[0]).resolve() not in docs for name in targets):
     errors.append(('Issue chooser','missing help page'))
 # Keep the minimum distinct from the version accepted by the current launcher.
 for name in ("README.md", "SUPPORT.md", "docs/Editions.md", "docs/Installation.md",
@@ -74,7 +74,7 @@ for name in ("README.md", "SUPPORT.md", "docs/Editions.md", "docs/Installation.m
 for name in ("README.md", "SUPPORT.md", "docs/Installation.md", "docs/Editions.md", "docs/Setup.md"):
     if "legally purchased" not in docs[root/name]:
         errors.append((name, "check original game requirement"))
-for form in (root/".github/ISSUE_TEMPLATE").glob("*.yml"):
+for form in (root/".github").glob("*TEMPLATE/*.yml"):
     for file, target in re.findall(r'/Reclassified/blob/(?:main|HEAD)/([-\w./]+\.md)#([-\w]+)',form.read_text(encoding="utf8")):
         headings = re.findall(r"^#{1,6} (.+)$", docs.get(root/file, ""), re.M)
         if target not in {slug(title) for title in headings}:
@@ -91,6 +91,44 @@ for line in summary.splitlines():
         listed.extend((anchor, status) for anchor in re.findall(r'\]\(#([^)]+)\)', line))
 if not tasks or sorted(listed) != sorted((slug(title), status) for title, status in tasks):
     errors.append(('docs/ROADMAP.md', 'task links or statuses differ from summary'))
+
+# Cross-check the visible platform table, installation guide, and roadmap.
+platforms = {
+    'Windows x64': ('Internal build', 'Current development build', None),
+    'Linux x86-64': ('Planned', 'Planned', '7'),
+    'macOS': ('Planned', 'Planned', '8'),
+    'Nintendo Switch': ('Planned', 'after completing the Linux and macOS ports', '9'),
+    'Android': ('Planned', 'Planned after Nintendo Switch', '11'),
+    'Wii U': ('Tentative', 'Tentative', 'after-android'),
+}
+def platform_rows(name, section):
+    block = docs[root/name].partition('## ' + section + '\n')[2].split('\n## ', 1)[0]
+    rows = {}
+    for line in block.replace('‑', '-').splitlines():
+        if not line.startswith('| '):
+            continue
+        cells = [part.strip() for part in line.strip('|').split('|')]
+        match = re.search(r'\*\*([^*]+)\*\*', cells[0])
+        if match:
+            platform = match[1].split(' · ')[0]
+            if platform in platforms:
+                if platform in rows:
+                    errors.append((name, 'duplicate platform', platform))
+                rows[platform] = cells[1:]
+    return rows
+
+overview = platform_rows('README.md', 'Compatibility')
+guide = platform_rows('docs/Installation.md', 'Platforms')
+for platform, (status, phrase, task) in platforms.items():
+    row = overview.get(platform, [])
+    if len(row) != 2 or row[0] != status or phrase not in ' '.join(guide.get(platform, [])):
+        errors.append(('Platform status', platform))
+    if task:
+        anchor = next((slug(t) for t, s in tasks if t.split()[0] == task and s == status), task)
+        if 'docs/ROADMAP.md#' + anchor + ')' not in ' '.join(row):
+            errors.append(('Platform roadmap link', platform))
+if '**Tentative** · Wii U' not in roadmap.partition('## After Android')[2].split('\n## ', 1)[0]:
+    errors.append(('Roadmap', 'review tentative Wii U status'))
 
 # Keep the guide index reachable in both directions, including generated checklists.
 index = root / 'docs/README.md'

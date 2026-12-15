@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Windows x64 is the current development platform. We plan to evaluate the original Nintendo Switch after completing the ports to Linux and macOS on Apple Silicon. Android is planned after Nintendo Switch. No release dates are set. Task numbers match the draft cards in GitHub Projects. They do not indicate release order.
+**Windows x64 is the only platform in internal testing.** No release dates have been announced. Task numbers match the cards in GitHub Projects and do not indicate release order.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
 
@@ -14,7 +14,21 @@ Windows x64 is the current development platform. We plan to evaluate the origina
 
 💭 **Tentative** · [Wii U](#after-android) is a possibility after Android. No work is scheduled.
 
-The table above is available to repository readers even if they cannot open the private project.
+## Platform sequence
+
+```mermaid
+flowchart TD
+    W["Windows x64 · Internal testing"] --> L["Linux x86-64"]
+    W --> M["macOS · Apple Silicon"]
+    L --> S["Original Nintendo Switch"]
+    M --> S
+    S --> A["Android"]
+    A -.-> U["Wii U · Tentative"]
+```
+
+Linux and macOS are the next targets. Once both desktop ports are complete, we plan to evaluate the original Nintendo Switch. Android comes next. The dotted line marks a possibility, not a scheduled release.
+
+<sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 
 [Suggest an improvement](Feedback.md#suggest-an-improvement) · [Open proposals](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Most discussed proposals](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
 
@@ -50,7 +64,7 @@ Separate recorded frame times from minimum requirements and other missions.
 
 **To verify** · Performance
 
-Repeat the same route after shader warm-up. Measure p99, 1% lows and memory use.
+Repeat the same route after shader warm-up. Measure the 99th percentile frame time, 1% low FPS, and memory use.
 
 [Evidence and context](Performance.md) · [Related task 3](#3-compare-operation-1-benchmarks)
 
@@ -84,7 +98,7 @@ Start with Ubuntu 24.04 LTS. Check Vulkan, profile paths and input.
 
 **Planned** · Platforms
 
-Test ARM64 and Metal on M1. Minimum OS and release timing remain open.
+Test the ARM64 build with Metal on an M1 Mac. The minimum macOS version has yet to be determined.
 
 [Evidence and context](Installation.md#platforms)
 
