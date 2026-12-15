@@ -40,13 +40,13 @@ Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and 
 
 ## Search the test records
 
-Open [Compatibility.csv](Compatibility.csv). Search for **English** to compare the US and UK language options, **1.02** for updated editions or **Operation 1** for the recorded mission. The runtime group identifies the executable used by the package. Editions marked **Shared update** still require their own region's patch.
+Open [Compatibility.csv](Compatibility.csv). Search for **English** to find both editions that include English, **1.02** for updated editions or **Operation 1** for the recorded mission. The runtime group identifies the executable used by the package. Editions marked **Shared update** still require their own region's patch.
 
 Select a version in the [edition checklist](Setup.md#choose-your-copy) for report links specific to your copy. To reference a table row, select its number on GitHub and copy the address. Include the title ID and version too, since rows can move.
 
 ## How to read the results
 
-[Compare all editions and versions](Setup.md#choose-your-copy) · [Choose a test stage](Community.md#which-test-stage-should-i-choose)
+[Compare all editions and versions](Setup.md#choose-your-copy) · [Find reports by test stage](Community.md#which-test-stage-should-i-choose)
 
 **Package verified** means the local build and its packaged runtime matched the expected edition selection. **Mission observed** means a recorded test reached gameplay for that exact combination. An empty mission record means unknown coverage. Completing the full campaign is a separate test.
 

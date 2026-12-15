@@ -36,14 +36,16 @@ Pick your edition and version in the [setup guide](Setup.md#choose-your-copy). C
 
 Choose the furthest point you personally observed. A short test is useful even if you stopped by choice.
 
-| What you confirmed | Select in the form |
-| --- | --- |
-| The launcher opened or checked the files | **Launcher or setup only** |
-| The game's own title screen or menu appeared | **Title screen or menus** |
-| You could control the character in a mission or mode | **Mission or mode entered** |
-| You reached the end of one mission or mode | **Mission or mode completed** |
-| You finished the entire campaign on this edition and version | **Full campaign completed** |
-| You checked a separate feature, such as a profile transfer | **Other check** |
+| What you confirmed | Select in the form | Reports |
+| --- | --- | --- |
+| The launcher opened or checked the files | **Launcher or setup only** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Launcher+or+setup+only%22+sort%3Aupdated-desc) |
+| The game's own title screen or menu appeared | **Title screen or menus** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Title+screen+or+menus%22+sort%3Aupdated-desc) |
+| You could control the character in a mission or mode | **Mission or mode entered** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+entered%22+sort%3Aupdated-desc) |
+| You reached the end of one mission or mode | **Mission or mode completed** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+completed%22+sort%3Aupdated-desc) |
+| You finished the entire campaign on this edition and version | **Full campaign completed** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
+| You checked a separate feature, such as a profile transfer | **Other check** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
+
+<sub>Each search looks for the stage name in open and closed compatibility reports. Add your title ID and version (for example, <code>PCSB00232 1.02</code>) to narrow the results. An empty search means no matching reports were found.</sub>
 
 *Example* · “I entered Operation 1, moved around and paused. I ended the session there.” Choose **Mission or mode entered** and state where you stopped.
 
@@ -57,6 +59,7 @@ Copy the text, remove irrelevant lines and review it before sharing.
 Build and title ID / version
 OS, CPU, GPU, RAM, driver
 Scene, controls and settings
+Furthest stage reached and why the test ended
 Last actions or steps to reproduce
 Expected and actual result
 Repeat count, FPS and frame time

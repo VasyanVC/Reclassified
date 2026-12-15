@@ -47,6 +47,17 @@ body:
     - Other check
   validations:
     required: true
+- type: dropdown
+  id: end_reason
+  attributes:
+    label: Why did the test end?
+    description: If you encountered a problem, describe the last successful action below. You do not need to repeat the test.
+    options:
+    - Finished the planned check
+    - Stopped by choice before finishing
+    - Could not progress in the game
+    - The application froze or closed unexpectedly
+    - Other or unknown
 - type: textarea
   id: hardware
   attributes:
