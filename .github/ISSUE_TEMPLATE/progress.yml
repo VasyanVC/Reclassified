@@ -92,7 +92,7 @@ body:
   id: observed
   attributes:
     label: Last known progress and current result
-    description: Describe the last recognizable checkpoint, count or preset and what you see now. Include any error
+    description: Distinguish the last scene you saw from the last checkpoint you know was saved. For other records, compare the previous count or preset with the current one. Describe any error
       in your own words. No reproduction needed.
   validations:
     required: true

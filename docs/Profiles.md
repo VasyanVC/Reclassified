@@ -20,6 +20,20 @@
 | PS Vita system software | Use [Game setup](Installation.md#4-set-up-system-software) on the destination | The profile does not include the firmware installer. |
 | Graphics preparation | Check shader readiness on the destination PC | A changed graphics driver or edition can require a cache refresh. |
 
+<details><summary>💾 Will importing a profile resume the exact moment I exported it?</summary>
+
+A profile ZIP is a backup of stored data. It does not capture the running game. Compare the last **saved checkpoint** with the checkpoint on the destination PC. The last scene you saw may have been later.
+
+| What you remember | What to compare |
+| --- | --- |
+| A scene you reached | The last checkpoint you know was saved |
+| A trophy notification | The entry in the same player's [local trophy list](#local-trophies) |
+| A HUD change | The saved preset for the same mode and scene |
+
+If a previously saved checkpoint is missing, [protect the original profile](#missing-progress) before continuing. Do not replay a mission to prove the loss.
+
+</details>
+
 ## Move to another PC
 
 ### On the original PC
