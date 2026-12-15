@@ -45,6 +45,19 @@ These references describe other implementations. A listing here implies no share
 
 VasyanVC maintains Reclassified and makes release decisions. The last three entries are development tools. Playing requires no AI account or API key. [How AI was used](AI.md#tools-and-responsibilities)
 
+<details><summary>Explore the work behind these credits</summary>
+
+| What changed? | GitHub history |
+| --- | --- |
+| Project overview and status | [README revisions](https://github.com/VasyanVC/Reclassified/commits/main/README.md) |
+| Measured results | [Performance guide revisions](https://github.com/VasyanVC/Reclassified/commits/main/docs/Performance.md) |
+| Authorship and acknowledgments | [Credit revisions](https://github.com/VasyanVC/Reclassified/commits/main/docs/Projects.md) |
+| Upstream recompiler and runtime | [Nativ commits](https://github.com/TheLostPantheon/nativ/commits/main/) |
+
+The first three links track this repository’s documentation. An upstream change may take time to reach a Reclassified build.
+
+</details>
+
 ### Project Nativ contributors
 
 [TheLostPantheon](https://github.com/TheLostPantheon) develops Nativ. Its [contributor list](https://github.com/TheLostPantheon/nativ/blob/main/CONTRIBUTORS.md) also credits the following people for code, research or ideas used upstream.
