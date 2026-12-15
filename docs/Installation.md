@@ -7,7 +7,7 @@
 
 [Get a checklist for your edition](Setup.md) · [Choose an import method](Setup.md#import-methods) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
-[Requirements](#requirements) · [First launch](#first-launch) · [Import](#3-import-the-game) · [System software](#4-set-up-system-software) · [Next launch](#starting-a-second-session)
+[Requirements](#requirements) · [First launch](#first-launch) · [Import](#3-import-the-game) · [System software](#4-set-up-system-software) · [Next launch](#starting-a-second-session) · [Updates](#updates)
 
 [Offline checklist and file verification](Setup.md#build-a-single-checklist)
 
@@ -129,6 +129,41 @@ Keep your game, PUP, saves and profile exports private. A successful hash check 
 Select the profile by name and avatar. Check the edition under Game setup and use Play. Reuse prepared files for other profiles on this PC. After a driver update or a rendering-scale change, check whether shader preparation is requested again.
 
 **If Play is unavailable**, read the pending step directly below it. Use Game setup → Database to locate the source package or prepared directory. The Information search can find topics such as profiles, shaders and HUD without opening a browser.
+
+## Updates
+
+**Which version are you looking at?** The launcher header shows the Reclassified build. Game setup shows the game version and checks PS Vita system software separately. For example, seeing **3.74** alongside **1.00** is normal if you play without the optional patch.
+
+| What changed | What to check |
+| --- | --- |
+| Reclassified build | Compare the header with the build notes. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
+| Game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
+| PS Vita system software · 3.74 | Use [Game setup → System software](#4-set-up-system-software). A successful check leaves the game version unchanged. |
+| Graphics driver | Check shader readiness below **Play**. If preparation is pending, let it finish before [comparing performance](Comparison.md#compare-two-runs). |
+
+<details>
+<summary>Before and after changing a build</summary>
+
+**Before** · Finish the session and return to the launcher. Keep the previous export intact and save the new one under a different name. Profile ZIPs contain personal data and are unencrypted. Keep them private.
+
+**After** · Confirm the active player, title ID and game version. Use the [profile checklist](Profiles.md#verify-the-transfer) to compare a familiar checkpoint, a HUD preset and the earned trophy count. If progress looks wrong, [pause before writing a new save](Profiles.md#missing-progress).
+
+Copy this block into a private note to compare two sessions.
+
+```text
+Launcher build before / after
+Title ID and game version before / after
+System software check
+Driver version and shader readiness
+Checkpoint, HUD preset and trophy count
+First difference noticed
+```
+
+</details>
+
+**Something stopped working?** If the same action worked on a previous build, [report a regression](Reports.md#did-it-work-before). If setup never finished, [identify the first blocked step](../SUPPORT.md#setup-reports). You can report an observation without reinstalling an older build.
+
+## Launcher reference
 
 <details><summary><strong>PC setup, profiles and the main menu</strong></summary><p><b>Windows 11, Windows 10 and PC setup</b></p><p><strong>Recommended system.</strong> Use an official, licensed and activated <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64 installation with current updates. Home or Pro is suitable for personal PCs. The launcher requires no <a href="https://www.microsoft.com/microsoft-365">Microsoft 365</a> subscription and neither asks for a Windows key nor manages activation.</p><p><strong><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> compatibility.</strong> Standard support for Windows 10 Home and Pro ended on October 14, 2025. LTSC releases and extended security updates have separate schedules. Compatibility depends on OS build, drivers and system components. Not every Windows 10 release has been tested.</p><p><strong>Interface and game.</strong> Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/">Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p><p><b>First launch and personalization</b></p><p>On first use or when adding a profile, use the pencil to pick an avatar and choose a menu language. The name needs 10–24 characters, an uppercase Latin letter, a digit and one of ! ? . _ -.</p><p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p><p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Create profile opens the main menu.</p><p>The first profile is required. To discard an additional profile, select Cancel below the progress bar and confirm after two seconds. You will return to your previous profile.</p><p><b>Main menu and launch sequence</b></p><p><strong>Getting started.</strong> Select a profile in the main menu. If Play is unavailable, check the entries beneath it. Verify the game and system software first, then prepare shaders. Display, graphics, controls, HUD and sound can be configured before starting a mission.</p><p><strong>Saving changes.</strong> Standard settings apply as you edit. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p><p><strong>Links and availability.</strong> The QR code and link at the bottom of the main menu open the <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> repository. Those at the top of the launcher help page open the <a href="https://github.com/VasyanVC">Reclassified author</a>’s profile. Modifications and Native Sync are not yet available.</p></details>
 

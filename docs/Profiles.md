@@ -5,7 +5,7 @@
 > [!WARNING]
 > **Missing progress?** Check the selected player and title ID before resetting, deleting or importing anything. Keep your last working backup separate. Never overwrite it to reproduce a bug.
 
-[Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
+[Switch builds](Installation.md#updates) · [Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
 
 [Offline practice](#offline-practice-and-local-records) · [Local trophies](#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics)
 
