@@ -24,7 +24,7 @@ for page,text in docs.items():
         refs+=1
 for f in ['README.md','docs/ROADMAP.md','SECURITY.md','SUPPORT.md']:
     if root/f not in docs:errors.append(('Missing',f))
-# Validate future issue destinations without contacting the unpublished repository.
+# Validate issue destinations without making network requests.
 from urllib.parse import urlsplit, parse_qs
 tracker = "https://github.com/VasyanVC/Reclassified/issues"
 templates = {f.name for f in (root/'.github/ISSUE_TEMPLATE').glob('*.yml') if f.name != 'config.yml'}
@@ -58,6 +58,22 @@ chooser = (root/'.github/ISSUE_TEMPLATE/config.yml').read_text(encoding='utf8')
 targets = re.findall(r'^\s*url: https://github\.com/VasyanVC/Reclassified/blob/HEAD/(\S+)',chooser,re.M)
 if not targets or any((root/name).resolve() not in docs for name in targets):
     errors.append(('Issue chooser','missing help page'))
+# Keep the minimum distinct from the version accepted by the current launcher.
+for name in ("README.md", "SUPPORT.md", "docs/Editions.md", "docs/Installation.md",
+             "docs/Setup.md", "docs/Settings.csv", "docs/Rights.md", "docs/Feedback.md",
+             "docs/TECHNOLOGY.md", ".github/ISSUE_TEMPLATE/setup.yml"):
+    text = (root/name).read_text(encoding="utf8").lower().replace("*", "")
+    if not all(term in text for term in ("3.74 or later", "3.74 only", "unmodified")):
+        errors.append((name, "check firmware target, accepted version and originality"))
+for name in ("README.md", "SUPPORT.md", "docs/Installation.md", "docs/Editions.md", "docs/Setup.md"):
+    if "legally purchased" not in docs[root/name]:
+        errors.append((name, "check original game requirement"))
+for form in (root/".github/ISSUE_TEMPLATE").glob("*.yml"):
+    for file, target in re.findall(r'/Reclassified/blob/(?:main|HEAD)/([-\w./]+\.md)#([-\w]+)',form.read_text(encoding="utf8")):
+        headings = re.findall(r"^#{1,6} (.+)$", docs.get(root/file, ""), re.M)
+        if target not in {slug(title) for title in headings}:
+            errors.append((form.name, "missing guide section " + target))
+
 # Every guide must remain reachable through ordinary repository links.
 seen_pages = set()
 pending = [root/'README.md']

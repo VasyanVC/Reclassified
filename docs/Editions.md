@@ -2,7 +2,7 @@
 
 [Reclassified](../README.md) / [Compatibility](../README.md#compatibility) / Editions
 
-Match the title ID on the card or in the application metadata. Choose one base game at version 1.00. For version 1.02, add the update with the same ID. Both paths require PS Vita system software 3.74.
+Match the title ID on the card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version 1.02, add the update with the same ID. Both paths require [official, unmodified PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
 
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 

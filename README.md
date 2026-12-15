@@ -5,7 +5,7 @@
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
 > **In development · No public build yet.** The repository ZIP contains documentation and project resources only.<br>
-> **Game and firmware not included.** You need [your own original PS Vita copy](docs/Installation.md#1-identify-your-copy) and [official PS Vita system software 3.74](docs/Installation.md#4-set-up-system-software).
+> **Game and firmware not included.** Bring [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy). [Official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software) · verified versions **3.74 or later** (currently **3.74 only**).
 
 ## Start here
 
@@ -41,6 +41,6 @@ All eight combinations passed package checks. A recorded test reached Operation 
 
 ## About the project
 
-Built on the [Project Nativ SDK](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
+Built on [Project Nativ](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
 
 [How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

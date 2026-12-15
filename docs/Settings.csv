@@ -28,5 +28,5 @@ Profiles,statistics missing progress,Active profile,Check the selected player be
 Trophies,filter grade earned status,Trophies,Check both filters and the active profile before treating an entry as missing.
 Trophies,progress locked guide,Trophies,Read the counter and lock together. Use the arrow on a locked entry to open its guide.
 Game setup,title ID update patch,Game setup,Match the 1.02 patch to the title ID of the 1.00 base.
-Game setup,firmware 3.74 PUP,Game setup,Use Download or select a local PUP. Check the system software separately from game files.
+Game setup,firmware 3.74 PUP,Game setup,Use Download or select an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
 Game setup,shaders Play unavailable,Game setup,Run Check and finish shader preparation. Read the remaining steps beneath Play.

@@ -9,7 +9,7 @@ Reclassified is an independent, noncommercial project maintained by [VasyanVC](h
 | Material | Where it belongs | Before sharing |
 | --- | --- | --- |
 | Repository ZIP | Documentation, project branding, notices, templates and documentation checks | Review ownership and terms for each item you plan to reuse. |
-| Original game, updates and Vita system software | Supplied separately by the player | Keep these files, keys and personal backups out of public reports and downloads. |
+| Original game, updates and Vita system software | Use your own legally purchased copy and [official, unmodified PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only. | Keep these files, keys and personal backups out of public reports and downloads. |
 | Working copies and shader caches | Local preparation and testing | Exclude working directories from contributions. |
 | Internal development build | Private testing of translated code and integrated media | No public executable is available. Review the code, visuals, sound and licenses separately before any release. |
 | Third-party components | Governed by their own notices | Check the version and license of the component actually used, including modifications. |

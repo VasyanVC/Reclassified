@@ -49,6 +49,8 @@ If a graphics defect is also a regression, submit one regression report and incl
 
 ## Setup reports
 
+Use your own legally purchased game and [official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only. If a PUP fails verification, report the version and whether the file size and SHA-256 matched. Keep the file private.
+
 Start with the [checklist for your edition](docs/Setup.md). Report the first step that failed, even if the final symptom is an unavailable Play button.
 
 | Stage | Useful details |

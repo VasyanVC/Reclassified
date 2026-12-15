@@ -2,7 +2,7 @@
 
 [Reclassified](../README.md#compatibility) / Performance
 
-[Radeon campaign](#radeon-campaign) · [Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)
+[Battery](#radeon-campaign) · [Plugged in](#plugged-in-retests) · [Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)
 
 **How much stays in memory?** On one Windows laptop the visible launcher and its browser processes used 388.5 MiB at home. During play the browser processes closed. The remaining launcher shell used 24.8–25.9 MiB, excluding the game and helper. [See the process breakdown](#launcher-measurements).
 
@@ -27,7 +27,7 @@ The updated build missed the 60 FPS target in every sampled mission on average. 
 
 Open the CSV on GitHub and filter for <code>Mission_01</code>. Select a row number to share that measurement. Filter for <code>Updated</code> to exclude the baseline.
 
-Only the first mission has a baseline. Its average moved from 12.391 to 12.411 FPS while p99 rose from 116.735 to 118.321 ms. One run per build with slightly different workloads cannot establish a speedup or a regression.
+Only the first mission has a baseline in this battery test. Its average moved from 12.391 to 12.411 FPS while p99 rose from 116.735 to 118.321 ms. One run per build with slightly different workloads cannot establish a speedup or a regression.
 
 </details>
 
@@ -40,6 +40,19 @@ Only the first mission has a baseline. Its average moved from 12.391 to 12.411 F
 - The CSV includes the frame count within budget, GPU 3D utilization and process resident memory in MiB. GPU utilization alone cannot identify the cost of a specific effect.
 
 </details>
+
+## Plugged-in retests
+
+December 15, 2026 · PCSB00232 · Ryzen 5 7535HS · integrated Radeon · AC power · 2× render scale · SMAA level 2 · 1920 × 1080 window. Each run sampled 240 frames. Compare across a row. The [battery samples](#radeon-campaign) used a separate baseline.
+
+| Mission | Baseline FPS | Updated FPS | Repeat FPS | Within 16.67 ms across all three runs |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 11.98 | 11.84 | 14.93 | 0 of 720 |
+| 7 | 14.55 | 17.12 | 17.61 | 3 of 720 |
+
+**Mission 7** ran faster in both updated samples. **Mission 1** had different combat and camera movement. Its first updated run had a worse p95 frame time (118.38 ms versus 100.25 ms). Neither route sustained 60 FPS. These short tests cannot predict performance across the campaign or battery life.
+
+[Compare your own runs](Comparison.md#compare-two-runs) · [Report a regression](Reports.md#did-it-work-before)
 
 ## Operation 1
 

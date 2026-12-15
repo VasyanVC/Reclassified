@@ -2,7 +2,7 @@
 
 [Reclassified](../README.md) / [Installation](Installation.md) / Edition checklists
 
-**Internal Windows build.** No public game executable is available. These checklists use your own copy and system software. Keep all files on your PC.
+**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.
 
 ## Choose your copy
 
@@ -52,9 +52,9 @@ Compare each value with the same filename in the run summary. Letter case does n
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
-2. Import your **PCSB00232 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.00**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
@@ -90,9 +90,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Operation 1 observed. The session does not establish campaign completion.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00232** in Game setup before selecting files.
-2. Import your **PCSB00232 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00232 1.02** update. A shared executable still requires your edition’s own update files.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00232 1.02**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
@@ -128,9 +128,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
-2. Import your **PCSE00097 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.00**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
@@ -166,9 +166,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSE00097** in Game setup before selecting files.
-2. Import your **PCSE00097 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSE00097 1.02** update. Use the US update for this edition.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSE00097 1.02**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
@@ -204,9 +204,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
-2. Import your **PCSB00213 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.00**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
@@ -242,9 +242,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSB00213** in Game setup before selecting files.
-2. Import your **PCSB00213 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00213 1.02** update. A shared executable still requires your edition’s own update files.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSB00213 1.02**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
@@ -280,9 +280,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
-2. Import your **PCSG00135 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.00**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
@@ -318,9 +318,9 @@ Review your notes before copying them into the issue form.
 **Evidence** · Package verified. Gameplay for this combination remains unconfirmed.
 
 1. In the internal Windows launcher, create or select a local profile. Choose **PCSG00135** in Game setup before selecting files.
-2. Import your **PCSG00135 1.00** base. [Choose an import method](#import-methods).
+2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSG00135 1.02** update. A shared executable still requires your edition’s own update files.
-4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.
+4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.
 5. Choose the game language and press **Check**. Confirm **PCSG00135 1.02**, prepare shaders and review any steps beneath **Play**.
 
 [Find existing reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)

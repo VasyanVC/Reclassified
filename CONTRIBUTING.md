@@ -36,7 +36,7 @@ If Actions is unavailable, create the missing names manually from the [label lis
 
 ## Check a documentation change
 
-Open the pull request’s **Checks** tab and inspect **Documentation checks**. The job checks relative paths, headings and component notice targets. Maintainers can also run it from **Actions** on the default branch. A passing check cannot confirm gameplay, external websites or license terms.
+Open the pull request’s **Checks** tab and inspect **Documentation checks**. The job checks relative paths, headings and component notice targets. It also checks the stated firmware requirements, issue form links and all 24 offline setup kits with their SHA-256 manifests. Maintainers can also run it from **Actions** on the default branch. A passing check cannot confirm gameplay, external websites or license terms.
 
 ## Maintain the searchable tables
 

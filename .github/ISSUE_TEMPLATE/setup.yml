@@ -8,7 +8,9 @@ body:
 - type: markdown
   attributes:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
-      or unredacted logs.
+      or unredacted logs. Use your own legally purchased game and official PS Vita system software.
+      Use an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
+      [Verify the PUP](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
 - type: dropdown
   id: area
   attributes:
@@ -68,6 +70,20 @@ body:
     description: Launcher build, Windows version, GPU and driver. For archives, include free temporary and library space.
   validations:
     required: true
+- type: dropdown
+  id: firmware_check
+  attributes:
+    label: System software check
+    description: If this step failed, select the source and result. Keep the PUP and its path private.
+    options:
+    - Download from Sony failed
+    - Download completed but verification failed
+    - Local PUP rejected when selected
+    - Local PUP rejected during installation
+    - Verification passed
+    - Not tested or unknown
+  validations:
+    required: false
 - type: textarea
   id: steps
   attributes:

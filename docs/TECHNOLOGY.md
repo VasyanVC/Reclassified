@@ -6,7 +6,7 @@
 
 ## Launch diagram
 
-The developer translates the game code and builds the Windows executable ahead of time. On your PC, the launcher selects the runtime by title ID and version. System software has its own check. Graphics preparation happens on your PC.
+The developer translates the game code and builds the Windows executable ahead of time. On your PC, the launcher selects the runtime by title ID and version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original Sony file. This build accepts version 3.74 only, using the unmodified Sony PUP. Graphics preparation happens on your PC.
 
 ```mermaid
 flowchart TD
@@ -15,7 +15,7 @@ flowchart TD
     end
     subgraph PC["Player setup"]
         C["Check game and patch"] --> D["Select matching runtime"]
-        D --> E["Verify Vita software 3.74"]
+        D --> E["Current build: verify the official 3.74 PUP"]
         E --> F["Prepare graphics pipelines"]
         F --> G["Start with local profile"]
     end

@@ -44,12 +44,12 @@ def card(row, source=None):
             else "Gameplay for this combination remains unconfirmed."
         ), "",
         f"1. In the internal Windows launcher, create or select a local profile. Choose **{code}** in Game setup before selecting files.",
-        f"2. Import your **{code} 1.00** base. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
+        f"2. Import your own legally purchased **{code} 1.00** base game. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
         f"3. Add the **{code} 1.02** update. " + (
             "A shared executable still requires your edition’s own update files." if group == "Shared update"
             else "Use the US update for this edition."
         ) if updated else "3. Leave the patch unselected for a base-only run. A 1.02 update changes the target version.",
-        "4. In the system software row, use **Download** or select your local PS Vita **3.74** PUP. Keep the PUP separate from the game.",
+        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. Target **3.74 or later**. This build accepts **3.74 only**.",
         f"5. Choose the game language and press **Check**. Confirm **{code} {version}**, prepare shaders and review any steps beneath **Play**.",
         "",
     ]
@@ -114,7 +114,7 @@ def guide():
     parts = [
         "# First launch by edition", "",
         "[Reclassified](../README.md) / [Installation](Installation.md) / Edition checklists", "",
-        "**Internal Windows build.** No public game executable is available. These checklists use your own copy and system software. Keep all files on your PC.", "",
+        "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "## Choose your copy", "",
         "Match the title ID before selecting a version. The launcher language does not determine the language of the game.", "",
         "| Title ID | Edition | Base | Updated |", "| --- | --- | --- | --- |",
@@ -138,11 +138,32 @@ def guide():
     return "\n".join(parts)
 
 
+def check_offline_guides():
+    """Exercise all edition, patch and import choices without touching user data."""
+    import hashlib
+    count = 0
+    for row in rows:
+        for source in sources:
+            files = kit_files(row, source)
+            if set(files) != {"Checklist.md", "Bug-report.txt", "Settings.csv", "SHA256SUMS.txt"}:
+                raise ValueError("Unexpected offline kit contents")
+            manifest = files.pop("SHA256SUMS.txt").decode("ascii").splitlines()
+            if sorted(manifest) != sorted(f"{hashlib.sha256(data).hexdigest()}  {name}" for name, data in files.items()):
+                raise ValueError("Incorrect offline manifest")
+            text = files["Checklist.md"].decode("utf8")
+            required = [source, " ".join(row[:2]), "legally purchased", "unmodified", "3.74 or later", "3.74 only"]
+            if not all(token in text for token in required):
+                raise ValueError(f"Check setup requirements for {row[:2]} {source}")
+            count += 1
+    print(f"Checked {count} offline kits and SHA-256 manifests")
+
+
 if __name__ == "__main__":
     page = root / "docs/Setup.md"
     if sys.argv[1:] == ["--write"]:
         page.write_text(guide(), encoding="utf-8", newline="\n")
     elif sys.argv[1:] == ["--check"]:
+        check_offline_guides()
         if page.read_text(encoding="utf-8") != guide():
             sys.exit("Refresh the checklists with python3 -I .github/setup_cards.py --write")
     elif sys.argv[1:] in ([], ["--pack"]):

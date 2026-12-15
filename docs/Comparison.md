@@ -4,7 +4,7 @@
 
 ## Compare two runs
 
-[See a measured example](Performance.md#radeon-campaign). Only Mission_01 has results from both builds. Comparing different levels changes the workload.
+In the [battery test](Performance.md#radeon-campaign), only Mission_01 has both builds. The [plugged-in retests](Performance.md#plugged-in-retests) cover missions 1 and 7. Compare the same mission on the same power source.
 
 Use the same [edition and patch](Editions.md), scene, camera position and input sequence. Change one variable. For a build comparison keep the same graphics settings. For a settings comparison keep the same build.
 

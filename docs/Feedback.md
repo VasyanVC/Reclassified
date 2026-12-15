@@ -8,6 +8,8 @@
 
 ## Known limits and test gaps
 
+[System software compatibility](Installation.md#4-set-up-system-software) · Use the unmodified official Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
+
 The rows below describe the December 15, 2026 internal Windows build. They do not represent confirmed open GitHub bugs. The [live tracker](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) and [test history](../CHANGELOG.md) answer different questions.
 
 | Area | What is known | What would help |
