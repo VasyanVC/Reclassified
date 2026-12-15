@@ -8,7 +8,7 @@ body:
 - type: markdown
   attributes:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
-      or unredacted logs.
+      or unredacted logs. [Check blur, outlines and clipping](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#visual-checks).
 - type: dropdown
   id: area
   attributes:
@@ -16,6 +16,7 @@ body:
     description: Choose the closest match.
     options:
     - Scene rendering
+    - Display scaling or cropping
     - Lighting or shadows
     - Textures
     - HUD placement
@@ -70,7 +71,8 @@ body:
 - type: textarea
   id: repeat
   attributes:
-    label: Control test
-    description: If tested, describe the result with default settings or a previous build. Keep the same scene.
+    label: What changed in the same view?
+    description: If tested, name the one setting you changed and both values. Say whether the scene, HUD or overlay changed.
+      For a build comparison, keep the same settings and include both builds.
   validations:
     required: false

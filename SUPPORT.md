@@ -8,12 +8,21 @@
 
 [Verify a reported fix](docs/Reports.md#check-a-reported-fix) · [Frequently asked questions](#faq) · [Community discussions](docs/Community.md) · [Choose an issue form](#choose-an-issue-form) · [Security](SECURITY.md)
 
+## Troubleshoot by symptom
+
+| What went wrong? | Start here |
+| --- | --- |
+| The game will not start | [Play is locked](#why-is-play-locked) · [Import or firmware failed](#setup-reports) |
+| The picture looks wrong | [Blur, bright outlines or clipping](#visual-checks) · [Uneven motion](docs/PLAYER.md#graphics-and-performance) |
+| A button behaves unexpectedly | [Double inputs or changing prompts](#double-inputs-and-changing-prompts) · [Controller detection](#input-checks) |
+| Sound is missing or out of sync | [Dialogue, movies and dropouts](#sound-and-movies) · [Audio delay correction](docs/PLAYER.md#audio-delay-correction) |
+| Progress seems to be missing | [Check your profile before saving again](docs/Profiles.md#missing-progress) |
+
 ## Find an answer
 
 | Question | Guide |
 | --- | --- |
 | Is there a download? | [Availability and FAQ](#faq) |
-| Why is Play locked? | [Check the two preparation steps](#why-is-play-locked) |
 | Which edition do I need? | [Find your language, title ID and version](docs/Editions.md#find-a-game-language) |
 | Why does the launcher compile shaders? | [Game code and graphics preparation](docs/TECHNOLOGY.md#what-gets-compiled-on-my-pc) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
@@ -153,10 +162,17 @@ If an earlier build worked, use the [regression form](https://github.com/VasyanV
 
 ## Visual checks
 
-1. Revisit the same scene at the same camera angle. Record game version, build, driver, display resolution and internal render scale separately.
-2. Determine whether the problem affects the scene, the game's HUD or the overlay. For text and icons include the selected language, input device and symbol layout.
-3. In a separate test profile change only one setting. Record whether the issue persists. Preserve the original profile.
-4. Describe the result in words. For example, record which edge clips a label, the aspect ratio and whether it happens after reopening the menu.
+Revisit the same view in a test profile. Keep the camera still and change one setting at a time. Record the original value so you can restore it.
+
+| What you see | One comparison to make |
+| --- | --- |
+| The scene looks soft but the overlay is sharp | Keep the window size fixed. Compare two adjacent **Render resolution** settings on a distant edge. Note whether detail changes and check [frame times](docs/PLAYER.md#graphics-and-performance). |
+| Bright outlines surround objects | Set **CAS sharpening** to zero and compare the same edge. Keep anti-aliasing unchanged. |
+| One HUD label runs off the screen | In the [HUD editor](docs/PLAYER.md#hud-editor), select the matching mode and scene. Compare the preview with the same event in play. Note the clipped edge, language and symbol layout. |
+| Only the overlay is cut off | Double-click the [right edge of the overlay](docs/PLAYER.md#in-game-overlay) to restore its width to 100%. The performance monitor has its own size setting. |
+| The whole picture is cropped | Keep render resolution fixed and compare windowed and fullscreen views. Record the output resolution and which edges are missing in each view. |
+
+[Report a graphics or HUD issue](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) with the build, game version, GPU, driver and the two values you compared. If a button works but shows the wrong symbol, follow the [input checks](#input-checks).
 
 ## Feature requests
 

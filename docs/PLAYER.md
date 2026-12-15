@@ -30,6 +30,8 @@ Select **Off** to hide the monitor. The panel position and scale belong to the p
 
 ### Graphics and performance
 
+[Check a blurry scene or clipped HUD](../SUPPORT.md#visual-checks) · [Compare two runs](Comparison.md#compare-two-runs)
+
 Open **Display → Monitoring** in the overlay or **Graphics → Monitoring** in the launcher. Set the monitor size to 75–150%. To compare frame times, repeat a route twice after shader preparation with the same power mode and VSync. Lower render resolution one step and repeat before changing anti-aliasing.
 
 Use one scene as a reference. Set the frame target and window mode first. Change resolution, filtering and anti-aliasing one at a time. At 30 FPS a frame has about 33.3 ms. At 60 FPS the budget is about 16.7 ms. The launcher shows sample numbers for arranging the monitor. Measure actual performance in a mission.
