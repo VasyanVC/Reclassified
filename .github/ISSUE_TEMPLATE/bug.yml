@@ -84,7 +84,17 @@ body:
     id: environment
     attributes:
       label: System and settings
-      description: Include Windows version, GPU, driver, RAM and relevant settings if known. Omit machine and account names.
+      description: Include your Windows version, GPU, driver, and RAM if known. Omit machine and account names.
+      placeholder: "Windows version, GPU, driver, RAM. Settings changed from defaults and their current values (if known)."
+  - type: dropdown
+    id: settings_state
+    attributes:
+      label: Which settings were active?
+      description: Report what you already know. Do not reset a profile to check.
+      options:
+        - Default settings
+        - Custom settings
+        - Unknown
   - type: textarea
     id: context
     attributes:

@@ -60,6 +60,8 @@ Keep one issue per symptom. If an update coincided with a driver or settings cha
 
 ## What to include
 
+**Changed a setting?** Use the [settings index](Settings.csv) to find its name, then report the value from your profile. For example, “Render scale was 2× and VSync was on.” If you do not know the defaults, choose *Unknown*. Keep the profile intact.
+
 **For a performance issue**, [identify the test scenario](Performance.md#choose-a-test) and mention the GPU, power source, scene, and sample length. If the problem happened only once, describe what you saw. A benchmark is optional.
 
 | Symptom | Most useful observation |
