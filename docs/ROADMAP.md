@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Windows x64 is the current development platform. The plan is to evaluate Linux and macOS on Apple Silicon before the original Nintendo Switch. No release dates are set. The numbers below match the draft cards in GitHub Projects.
+Windows x64 is the current development platform. We plan to evaluate the original Nintendo Switch after completing the ports to Linux and macOS on Apple Silicon. No release dates are set. The numbers below match the draft cards in GitHub Projects.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
 
@@ -86,13 +86,13 @@ Test ARM64 and Metal on M1. Minimum OS and release timing remain open.
 
 [Evidence and context](Installation.md#platforms)
 
-## After desktop ports
+## After the Linux and macOS ports
 
 ### 9 Assess the original Nintendo Switch
 
 **Planned** · Platforms
 
-Evaluate memory, graphics, input and distribution terms after desktop work.
+Once the Linux and macOS ports are complete, assess memory requirements, graphics, input, and distribution terms for the original Nintendo Switch.
 
 [Evidence and context](Installation.md#platforms) · [Related task 7](#7-evaluate-linux-x86-64) · [Related task 8](#8-evaluate-macos-on-apple-silicon)
 

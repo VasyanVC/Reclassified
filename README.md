@@ -29,7 +29,7 @@
 | 🪟 **Windows x64** | Internal build | [Tests on Windows 11](docs/Performance.md#operation-1) used 16 GB of RAM. [Testing with 8 GB of RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
 | 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
 | 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
-| 🎮 **Nintendo Switch** | Planned | Evaluation of the [original Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) is planned after the desktop ports. |
+| 🎮 **Nintendo Switch** | Planned | We plan to evaluate the [original Nintendo Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after completing the Linux and macOS ports. |
 
 <sub>There are no release dates yet. [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
 
