@@ -51,7 +51,7 @@ This example illustrates a request. It is not a roadmap commitment.
 Use [Language or text issue](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) for incorrect wording, an unexpected fallback or missing characters. Write the report in English. A short description of the affected action is enough. Never paste dialogue, upload language files or attach a profile.
 
 - **Correct wording but cropped text** — Use the [graphics form](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) with resolution, UI scale and the affected screen.
-- **Language absent from your game edition** — Review the [language table](../README.md#compatibility) before filing a defect.
+- **Language absent from your game edition** — Review the [language table](Editions.md#find-a-game-language) before filing a defect.
 - **New language request** — Use [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) and specify launcher, overlay or game content.
 
 [Track my reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) · [Bug reporting guide](Reports.md) · [Security policy](../SECURITY.md)

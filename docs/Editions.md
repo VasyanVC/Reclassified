@@ -8,7 +8,26 @@ Match the title ID on the card or in the application metadata. Choose one base g
 
 [Start with the exact version checklist](Setup.md) · [Why the runtime changes](TECHNOLOGY.md#launch-diagram)
 
-**Launcher languages** · English, Russian, German, French, Spanish, Italian, Polish and Japanese. The launcher language also affects local trophy notifications and the skip prompt. The selected game edition determines available game text, dialogue and video.
+## Find a game language
+
+Choose a language, confirm the title ID on your copy and open the checklist for your version. A patch must match the base game even when two editions share a language.
+
+| Game languages | Title ID | Setup by version |
+| --- | --- | --- |
+| English (UK), French, German, Italian, Spanish | [PCSB00213](#pcsb00213) | [1.00](Setup.md#pcsb00213-100) · [1.02](Setup.md#pcsb00213-102) |
+| English (US) | [PCSE00097](#pcse00097) | [1.00](Setup.md#pcse00097-100) · [1.02](Setup.md#pcse00097-102) |
+| Japanese | [PCSG00135](#pcsg00135) | [1.00](Setup.md#pcsg00135-100) · [1.02](Setup.md#pcsg00135-102) |
+| Polish, Russian | [PCSB00232](#pcsb00232) | [1.00](Setup.md#pcsb00232-100) · [1.02](Setup.md#pcsb00232-102) |
+
+<details><summary>Why does the launcher sound different from the game?</summary>
+
+The launcher language controls the voice preview, local trophy notifications and the skip prompt. Game text, dialogue and movies depend on the files in your edition. Changing the launcher language does not replace those files.
+
+For example, the launcher can display German while a US copy uses English. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies) before changing editions.
+
+</details>
+
+**Launcher languages** · English, Russian, German, French, Spanish, Italian, Polish and Japanese.
 
 [Report a language problem](Feedback.md#report-a-language-problem) · [Request another language](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)
 

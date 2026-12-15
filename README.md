@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="docs/cover.svg" width="100%" alt="Reclassified project on GitHub"></a></p>
 
-<p align="center"><strong>Reclassified</strong> brings <strong>Call of Duty: Black Ops Declassified</strong> from PlayStation Vita to Windows through static recompilation.</p>
+<p align="center"><strong>Reclassified</strong> is a static recompilation project for <strong>Call of Duty: Black Ops Declassified</strong>, originally released on PlayStation Vita.</p>
 
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ#readme"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
@@ -19,7 +19,7 @@
 
 ## Compatibility
 
-**Windows x64** · 8 GB system RAM · Vulkan · WebView2. See [PC requirements](docs/Installation.md#requirements) for hardware limits and [platform plans](docs/ROADMAP.md#desktop-ports) for Linux, Apple Silicon and Nintendo Switch.
+**Current development build** · [Windows x64](docs/Installation.md#requirements) · 8 GB RAM · Vulkan · WebView2. [Planned platforms](docs/ROADMAP.md#desktop-ports) include Linux, macOS on Apple Silicon and Nintendo Switch.
 
 Match the title ID on your copy, then select a version for its checklist. Version 1.02 requires the 1.00 base and the update for the same ID.
 

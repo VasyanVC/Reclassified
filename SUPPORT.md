@@ -13,7 +13,7 @@
 | Question | Guide |
 | --- | --- |
 | Is there a download? | [Availability and FAQ](#faq) |
-| Which edition do I need? | [Title IDs, versions and languages](README.md#compatibility) |
+| Which edition do I need? | [Find your language, title ID and version](docs/Editions.md#find-a-game-language) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
 | Do I need a new build, game patch or firmware? | [Identify the update and protect your saves](docs/Installation.md#updates) |
 | Can I keep the setup steps offline? | [Get the checklist and a blank report](docs/Setup.md#build-a-single-checklist) |
