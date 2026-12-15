@@ -35,12 +35,35 @@ These references describe other implementations. A listing here implies no share
 
 ## Credits
 
+| Project or tool | Role in Reclassified | GitHub profiles |
+| --- | --- | --- |
+| [Reclassified](../README.md) | Project direction, game adaptation, launcher, interface and testing | [VasyanVC](https://github.com/VasyanVC) |
+| [Project Nativ](https://github.com/TheLostPantheon/nativ) | Static recompiler and runtime | [TheLostPantheon](https://github.com/TheLostPantheon) · [Contributors](#project-nativ-contributors) |
+| [GLM](https://docs.z.ai/guides/overview/overview) | Dependency analysis and code drafts | [Z.ai](https://github.com/zai-org) |
+| [DeepSeek](https://www.deepseek.com/) | Code review, implementation comparisons and debugging | [DeepSeek](https://github.com/deepseek-ai) |
+| [Codex](https://openai.com/codex/) | Code integration, builds and interface tests | [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+
+VasyanVC maintains Reclassified and makes release decisions. The last three entries are development tools. Playing requires no AI account or API key. [How AI was used](AI.md#tools-and-responsibilities)
+
+### Project Nativ contributors
+
+[TheLostPantheon](https://github.com/TheLostPantheon) develops Nativ. Its [contributor list](https://github.com/TheLostPantheon/nativ/blob/main/CONTRIBUTORS.md) also credits the following people for code, research or ideas used upstream.
+
+- [Tzeentchnet](https://github.com/Tzeentchnet) — Windows firmware reporting, build documentation and graphics analysis.
+- [Luufen](https://github.com/Luufen) — runtime build caching, audio decoding and instruction handling.
+- [Ecstatic-Magician](https://github.com/Ecstatic-Magician) — support for palettized textures.
+- [nckstwrt](https://github.com/nckstwrt) — a fix for queued reads after decompression.
+
+[Source revision](https://github.com/TheLostPantheon/nativ/blob/b8364cdc9f6a404264634172a8a268f2abb6da9e/CONTRIBUTORS.md) · [Nativ license notice](NOTICES.txt#L28) · [Suggest a credit correction](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+
+### Project background
+
 <details><summary><strong>Development roles in the author’s own words</strong></summary><p><a href="https://github.com/VasyanVC">VasyanVC</a></p><p><strong>Project Creator</strong> — I define the project vision and decide which original features to preserve on PC.</p><p><strong>Game Producer</strong> — I plan milestones, prioritize player feedback and decide which changes go into each update.</p><p><strong>Visual Designer</strong> — I design the visual identity, logos, typography and window animations.</p><p><strong>UI/UX Designer</strong> — I design navigation, search and responsive settings layouts.</p><p><strong>UI Programmer</strong> — I implement panel transitions, controller focus navigation and persistent settings.</p><p><strong>Launcher Developer</strong> — I build onboarding, edition verification, the database and profile migration.</p><p><strong>Tools Engineer</strong> — I develop tools for comparing frames, checking assets and diagnosing builds.</p><p><strong>HUD Programmer</strong> — I build the HUD editor and tune scaling, anchoring and alignment for counters, prompts and button icons.</p><p><strong>PC Port Engineer</strong> — I integrate the Project Nativ runtime with the launcher and adapt game startup to Windows x64.</p><p><strong>Graphics Programmer</strong> — I implement render resolution controls, field of view settings and before-and-after previews.</p><p><strong>Rendering Engineer</strong> — I check Vulkan frame output, shadow rendering and HUD composition at different resolutions.</p><p><strong>Technical Artist</strong> — I compare lighting, color and brightness against original gameplay recordings and tune gamma and shadow detail.</p><p><strong>Shader Programmer</strong> — I adapt image processing in shaders and check anti-aliasing, sharpening and color correction in motion.</p><p><strong>Performance Engineer</strong> — I analyze frame times, optimize shader preparation and configure performance monitoring.</p><p><strong>Input Programmer</strong> — I implement mouse, keyboard and controller input, rebinding and vibration.</p><p><strong>Gameplay Programmer</strong> — I implement stance controls, training options and built-in gameplay modifiers.</p><p><strong>Systems Designer</strong> — I define how practice settings affect progression and which results persist in the player profile.</p><p><strong>Audio Programmer</strong> — I implement separate volume controls for dialogue, music and effects and add audio previews to the menu.</p><p><strong>Localization Specialist</strong> — I localize launcher text and check how it fits in menus and prompts.</p><p><strong>Technical Writer</strong> — I write setup and profile recovery guides, settings descriptions and licensing notes.</p><p><strong>QA Tester</strong> — I test Operations, Time Trials and Hostiles. I reproduce reported issues and verify fixes.</p><p><strong>QA Automation Engineer</strong> — I automate launcher tests across languages and window sizes and replay recorded frames for regression checks.</p><p><strong>Build Engineer</strong> — I build the Windows x64 runtime and launcher and verify package contents and file hashes.</p></details>
 
 The author trained in economics and finance and works on preserving access to games across platforms. Project work includes shader tuning, interface design, localization, quality assurance and automated build checks. The original PS Vita game is © 2012 Activision Publishing, Inc.
 
-- [VasyanVC](https://github.com/VasyanVC) — project direction, game adaptation, launcher, interface and testing tools.
-- [TheLostPantheon](https://github.com/TheLostPantheon) and [Project Nativ contributors](https://github.com/TheLostPantheon/nativ) — static recompiler and runtime.
+### Libraries and artwork
+
 - [SDL](https://www.libsdl.org/), [Vulkan](https://www.vulkan.org/) and [LLVM](https://llvm.org/) — host graphics, platform and compiler technologies.
 
 [Monocypher](https://github.com/LoupVaillant/Monocypher) · [Kenney](https://kenney.nl/assets/input-prompts) · [VitaSDK](https://vitasdk.org/) · [SDL Gamepad](https://wiki.libsdl.org/SDL3/SDL_GamepadType)

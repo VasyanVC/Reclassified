@@ -1,6 +1,6 @@
 labels: ["documentation"]
 name: Documentation feedback
-description: Report a broken link, unclear instructions or a compatibility table error.
+description: Report a broken link, unclear instructions, missing credit or incorrect compatibility entry.
 title: "[Docs] "
 body:
   - type: markdown
@@ -15,6 +15,7 @@ body:
         - Player guide
         - Technology
         - Roadmap
+        - Credits and attribution
         - Other documentation
     validations:
       required: true
@@ -29,6 +30,6 @@ body:
     id: issue
     attributes:
       label: What needs to change?
-      description: Explain what you saw and what you expected. For version questions, include the title ID and game version.
+      description: Explain what you saw and what you expected. For compatibility, include the title ID and version. For credits, link the public source and suggest a name or correction. Omit private contact details.
     validations:
       required: true

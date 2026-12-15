@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/cover.svg" width="100%" alt="Reclassified"></p>
 
-<p align="center"><strong>Reclassified</strong> brings <strong>Call of Duty: Black Ops Declassified</strong> from PlayStation Vita to Windows through static recompilation with <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>Developed with <a href="docs/AI.md">GLM, DeepSeek and OpenAI Codex</a>.</p>
+<p align="center"><strong>Reclassified</strong> brings <strong>Call of Duty: Black Ops Declassified</strong> from PlayStation Vita to Windows through static recompilation.<br>Developed by <a href="https://github.com/VasyanVC">VasyanVC</a> with <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> · AI assistance from <a href="https://github.com/zai-org">GLM (Z.ai)</a>, <a href="https://github.com/deepseek-ai">DeepSeek</a> and <a href="https://github.com/openai/codex">Codex</a>.</p>
 
 > **In development · No public build yet.** Bugs are possible. The ZIP contains documentation and project resources. The internal Windows build requires your own copy of the game and PS Vita system software 3.74.
 
@@ -38,6 +38,6 @@ All eight combinations passed package checks. A recorded test reached Operation 
 
 ## About the project
 
-[VasyanVC](https://github.com/VasyanVC) develops Reclassified independently. This repository contains no game files, firmware, keys or translated game executable. Activision and Sony are not affiliated with the project.
+Reclassified is an independent project. This repository contains no game files, firmware, keys or translated game executable. Activision and Sony are not affiliated with the project.
 
-[How it works](docs/TECHNOLOGY.md) · [Credits](docs/Projects.md#credits) · [Rights and licenses](docs/Rights.md) · [Security](SECURITY.md)
+[How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Security](SECURITY.md)
