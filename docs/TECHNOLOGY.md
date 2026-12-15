@@ -31,7 +31,7 @@ flowchart TD
 | Stage | What happens | What to check |
 | --- | --- | --- |
 | Developer build | Game instructions are translated ahead of time and compiled with the runtime. | [Build components](Projects.md#what-reclassified-uses) |
-| Edition selection | The launcher pairs the title ID and version with one of six packaged runtimes. | [Eight supported combinations](Editions.md) |
+| Edition selection | The launcher pairs the title ID and version with one of six packaged runtimes. | [Eight verified packages](Editions.md) |
 | Local preparation | Game files and system software are verified separately. | [Import and firmware](Installation.md) |
 | Graphics preparation | The selected graphics settings determine which pipelines need to be ready. | [Shader cache](#shader-preparation) |
 | Gameplay | The runtime services game calls and submits graphics work. | [Frame times and memory](Performance.md) |
@@ -241,7 +241,7 @@ Reclassified focuses on local play. Official servers, online account sign-in and
 
 <p><strong>System fonts.</strong> Edition identifiers and some numeric readouts use monospaced fonts including <a href="https://learn.microsoft.com/en-us/typography/font-list/consolas">Consolas</a> when available. The interface fallback list includes <a href="https://learn.microsoft.com/en-us/typography/font-list/segoe-ui">Segoe UI</a> and a generic sans serif. Windows can supply missing glyphs. Referencing an installed family does not grant redistribution rights in the font file.</p>
 
-<p><strong><a href="https://github.com/googlefonts/roboto-classic">Roboto Condensed</a> and <a href="https://github.com/Outfitio/Outfit-Fonts">Outfit</a>.</strong> The source tree contains Latin and Cyrillic Roboto Condensed for native UI and Outfit among the brand assets. Presence in the tree does not imply use in every view. © 2011 The Roboto Project Authors. © 2021 The Outfit Project Authors. Both carry SIL Open Font License 1.1.</p>
+<p><strong><a href="https://github.com/googlefonts/roboto-3-classic">Roboto Condensed</a> and <a href="https://github.com/Outfitio/Outfit-Fonts">Outfit</a>.</strong> The source tree contains Latin and Cyrillic Roboto Condensed for native UI and Outfit among the brand assets. Presence in the tree does not imply use in every view. © 2011 The Roboto Project Authors. © 2021 The Outfit Project Authors. Both carry SIL Open Font License 1.1.</p>
 
 <p><strong>Original game interface.</strong> For some HUD samples the build tool reads outlines and advances from the game’s fonts.gfx resource under the internal name Helvetica Medium Condensed. This is a separate source outside the launcher’s open font licenses. Use and publication of these samples require separate review.</p>
 

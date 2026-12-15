@@ -117,9 +117,9 @@ Back up the active profile before switching. Select the new title ID, verify the
 
 ## Reading the table
 
-Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table lists supported combinations. The test log separately records which editions were played.
+Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table separates package checks from gameplay observations. A package check alone cannot confirm that a mission runs.
 
-**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. All four title IDs support both versions. Use the update for your exact title ID.
+**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID.
 
 [See a runtime selection example](TECHNOLOGY.md#what-gets-compiled-on-my-pc) · [Return to compatibility](../README.md#compatibility)
 

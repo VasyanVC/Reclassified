@@ -54,6 +54,18 @@ for page, content in docs.items():
             errors.append((page.name,ref))
 if templates != seen:
     errors.append(('Missing form links in SUPPORT.md',sorted(templates-seen)))
+# All label-based searches must also work in a fresh repository after label setup.
+import ast
+label_declaration = next(node for node in ast.parse((root/'.github/labels.py').read_text(encoding="utf8")).body
+                         if isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "LABELS" for t in node.targets))
+available_labels = set(ast.literal_eval(label_declaration.value))
+for page, content in docs.items():
+    for query in re.findall(re.escape(tracker) + r'\?([^ )"]+)', content):
+        for search in parse_qs(query).get('q', []):
+            for label in re.findall(r'(?:^|\s)-?label:([\w-]+)', search):
+                if label not in available_labels:
+                    errors.append((page.name, 'search label missing from labels.py', label))
+
 # Category pages are hosted by GitHub. Verify the matching local templates.
 categories = {f.stem for f in (root/'.github/DISCUSSION_TEMPLATE').glob('*.yml')}
 for name in ['docs/Community.md']:

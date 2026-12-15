@@ -23,7 +23,7 @@ def report(values):
             continue
         parts = raw.split()
         if len(parts) != 2 or not all(re.fullmatch(r"[0-9]{1,8}(?:\.[0-9]{1,4})?", v) for v in parts):
-            raise ValueError(f"{title} needs two nonnegative numbers separated by a space. Use up to four decimal places.")
+            raise ValueError(f"{title} needs two values separated by a space. Use up to eight digits before the decimal point and up to four decimal places. Omit units and thousands separators.")
         a, b = map(Decimal, parts)
         if unit == "%" and max(a, b) > 100:
             raise ValueError(f"{title} must be between 0 and 100.")

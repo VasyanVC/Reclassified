@@ -6,6 +6,7 @@ import subprocess
 
 LABELS = {
     "bug": ("d73a4a", "Unexpected behavior"),
+    "accessibility": ("f143ab", "Barrier affecting people with disabilities"),
     "enhancement": ("a2eeef", "New capability or improvement"),
     "documentation": ("0075ca", "Documentation feedback"),
     "regression": ("b60205", "Previously working behavior changed between builds"),

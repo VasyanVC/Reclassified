@@ -2,13 +2,13 @@
 
 <sub>[Reclassified](README.md#start-here) › [All guides](docs/README.md) › [📊 Testing](docs/README.md#testing)</sub>
 
-[Current compatibility](README.md#compatibility) · [Before switching builds](docs/Installation.md#updates) · [What each check means](docs/PLAYER.md)
+[Current compatibility](README.md#compatibility) · [Before switching builds](docs/Installation.md#updates) · [What each check means](docs/Editions.md#how-to-read-the-results)
 
-[Open regressions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Add a follow-up to an issue](docs/Reports.md#copy-a-follow-up-comment) · [How to verify recent changes](docs/Feedback.md#recent-improvements-to-verify) · [What still needs testing](docs/Feedback.md#known-limits-and-test-gaps)
+[Open regressions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Add a follow-up to an issue](docs/Reports.md#copy-a-follow-up-comment) · [How to verify recent changes](docs/Feedback.md#recent-improvements-to-verify) · [What still needs testing](docs/Feedback.md#known-limits-and-test-gaps)
 
 ## Test results
 
-- **Firmware checks** · The launcher rechecks a selected file before installation. [Verified releases](docs/Installation.md#4-set-up-system-software) require an unmodified official Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
+- **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
 - **Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
 
 **Private development build · Windows x64 · Test snapshot of December 15, 2026**

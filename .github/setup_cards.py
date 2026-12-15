@@ -124,7 +124,7 @@ def export_kit(row, source, space):
         (folder / name).write_bytes(data)
     return (
         "\n### Offline checklist\n\n"
-        "After the run succeeds, download the **Reclassified-setup** artifact from this run. "
+        "After the run succeeds, download the artifact whose name starts with **Reclassified-setup-** from this run. "
         "Check the extracted files against these SHA-256 values before editing.\n\n"
         "```text\n" + files["SHA256SUMS.txt"].decode("ascii") + "```\n"
     )
@@ -164,7 +164,7 @@ def guide():
     parts.extend(["", "A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).", "",
                   "## Build a single checklist", "",
                   "With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.", "",
-                  "**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). The run summary and offline checklist show the temporary space required. Leave this blank for Folder and PKG. Enter digits only. The value is visible in the run. Never enter paths or upload files.", ""])
+                  "**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). Enter a positive integer with up to 19 digits, no leading zeros, and no separators. For example, enter `3221225472` for 3 GiB. If the size exceeds 8 GiB, the summary and offline checklist show a warning instead of a space estimate. Leave the field blank for Folder and PKG. The value is visible in the run. Never enter paths or upload files.", ""])
     parts.extend(["**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).", ""])
     parts.extend(["<details><summary>Download and verify the offline files</summary>", "",
                   "When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.", "",

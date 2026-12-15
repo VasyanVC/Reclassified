@@ -236,7 +236,7 @@ Select the profile by name and avatar. Check the edition under Game setup and us
 | What changed | What to check |
 | --- | --- |
 | Reclassified build | Compare the header with the build notes. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
-| Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. You can play 1.00 without the patch. |
+| Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. The 1.00 package does not require a patch. [Gameplay coverage](Editions.md#how-to-read-the-results) is tracked separately. |
 | Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
 | PS Vita system software · 3.74 only in this build | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
 | Graphics driver | Check shader readiness below **Play**. If preparation is pending, let it finish before [comparing performance](Comparison.md#compare-two-runs). |

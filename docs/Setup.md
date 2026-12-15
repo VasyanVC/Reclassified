@@ -34,7 +34,7 @@ A Content Manager backup is for recovery. A standalone patch cannot replace the 
 
 With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.
 
-**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). The run summary and offline checklist show the temporary space required. Leave this blank for Folder and PKG. Enter digits only. The value is visible in the run. Never enter paths or upload files.
+**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). Enter a positive integer with up to 19 digits, no leading zeros, and no separators. For example, enter `3221225472` for 3 GiB. If the size exceeds 8 GiB, the summary and offline checklist show a warning instead of a space estimate. Leave the field blank for Folder and PKG. The value is visible in the run. Never enter paths or upload files.
 
 **Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).
 

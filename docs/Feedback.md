@@ -53,7 +53,9 @@ Describe the task in terms of what the player needs to see, hear, or do. You can
 
 A public example from another project is optional. Link directly to the relevant section, explain which behavior helps, and say what should stay unchanged. No screenshots or copied assets are needed.
 
-[Search accessibility requests](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Aaccessibility+sort%3Aupdated-desc) · [Propose a change](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)
+Select **Accessibility** in the **Area** field. The form records this choice in the issue body. A maintainer can also add the accessibility label.
+
+[Search requests by area](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Aenhancement+in%3Abody+%22Accessibility%22+sort%3Aupdated-desc) · [Browse labeled issues](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Aaccessibility+sort%3Aupdated-desc) · [Propose a change](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)
 
 </details>
 

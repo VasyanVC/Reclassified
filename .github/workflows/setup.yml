@@ -28,7 +28,7 @@ run-name: Setup · ${{ inputs.title_id }}-${{ inputs.game_version }}-${{ inputs.
         - PKG
         - Archive
       unpacked_bytes:
-        description: Archive only · total uncompressed bytes (optional, digits only, no files or paths)
+        description: Archive only · uncompressed bytes (optional, 1–19 digits, no leading zeros, files, or paths)
         required: false
         type: string
 permissions:
