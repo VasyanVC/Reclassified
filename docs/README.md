@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md) › Guides</sub>
 
-**First visit?** Check [build availability](../SUPPORT.md#faq) and [platform support](Installation.md#platforms). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
+**First visit?** Check [build availability](../SUPPORT.md#faq), [platform support](Installation.md#platforms), and the [port roadmap](ROADMAP.md#desktop-ports). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
 
 [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
 

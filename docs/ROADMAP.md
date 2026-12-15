@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Windows x64 is the current development platform. We plan to evaluate the original Nintendo Switch after completing the ports to Linux and macOS on Apple Silicon. No release dates are set. The numbers below match the draft cards in GitHub Projects.
+Windows x64 is the current development platform. We plan to evaluate the original Nintendo Switch after completing the ports to Linux and macOS on Apple Silicon. Android is planned after Nintendo Switch. No release dates are set. Task numbers match the draft cards in GitHub Projects. They do not indicate release order.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
 
@@ -10,7 +10,9 @@ Windows x64 is the current development platform. We plan to evaluate the origina
 | --- | --- | --- |
 | ✅ **Verified** | The named check has recorded results. | [Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
 | 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Playthroughs](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
-| 🗓️ **Planned** | A platform is under consideration. | [Linux](#7-evaluate-linux-x86-64) · [macOS](#8-evaluate-macos-on-apple-silicon) · [Nintendo Switch](#9-assess-the-original-nintendo-switch) |
+| 🗓️ **Planned** | A platform is under consideration. | [Linux](#7-evaluate-linux-x86-64) · [macOS](#8-evaluate-macos-on-apple-silicon) · [Nintendo Switch](#9-assess-the-original-nintendo-switch) · [Android](#11-plan-the-android-port) |
+
+💭 **Tentative** · [Wii U](#after-android) is a possibility after Android. No work is scheduled.
 
 The table above is available to repository readers even if they cannot open the private project.
 
@@ -95,6 +97,22 @@ Test ARM64 and Metal on M1. Minimum OS and release timing remain open.
 Once the Linux and macOS ports are complete, assess memory requirements, graphics, input, and distribution terms for the original Nintendo Switch.
 
 [Evidence and context](Installation.md#platforms) · [Related task 7](#7-evaluate-linux-x86-64) · [Related task 8](#8-evaluate-macos-on-apple-silicon)
+
+## After Nintendo Switch
+
+### 11 Plan the Android port
+
+**Planned** · Platforms
+
+We plan to work on Android after the Nintendo Switch port. Device support, system requirements, and a release date have yet to be determined.
+
+[Platform overview](Installation.md#platforms) · [Related task 9](#9-assess-the-original-nintendo-switch)
+
+## After Android
+
+**Tentative** · Wii U
+
+We may consider a Wii U port once the Android port is complete. There is no commitment to develop or release a Wii U version.
 
 ## Before release
 

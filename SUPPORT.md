@@ -195,7 +195,7 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 This repository contains documentation and project resources. It does not include a playable build, an installer, or the full source code. Reclassified is an independent, non-commercial project. No release date has been announced.
 
 **Can I run it on my device?**<br>
-The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS and Nintendo Switch. To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
+The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS, Nintendo Switch, and Android. A Wii U port is only a possibility after Android. To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
 
 **Can I use Reclassified with another PS Vita game?**<br>
 Reclassified runs only *Call of Duty: Black Ops Declassified*. Check the [supported editions](docs/Editions.md) for this game. For other titles, see [Project Nativ](https://github.com/TheLostPantheon/nativ).

@@ -30,6 +30,8 @@
 | 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
 | 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
 | 🎮 **Nintendo Switch** | Planned | We plan to evaluate the [original Nintendo Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after completing the Linux and macOS ports. |
+| 📱 **Android** | Planned | The [Android port](docs/ROADMAP.md#11-plan-the-android-port) is planned after the Nintendo Switch port. |
+| 🎮 **Wii U** | Tentative | We may consider a [Wii U port](docs/ROADMAP.md#after-android) after Android. No decision has been made. |
 
 <sub>There are no release dates yet. [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
 
