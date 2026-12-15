@@ -1,0 +1,47 @@
+name: Compare two runs
+'on':
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: Average FPS (A B, space separated)
+        type: string
+        required: false
+      low:
+        description: 1% low FPS (A B, space separated)
+        type: string
+        required: false
+      p99:
+        description: p99 frame time in ms (A B, space separated)
+        type: string
+        required: false
+      cpu:
+        description: CPU percent of total capacity (A B, space separated)
+        type: string
+        required: false
+      gpu:
+        description: GPU percent (A B, space separated)
+        type: string
+        required: false
+      memory:
+        description: Resident memory in MiB (A B, space separated)
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+    - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      with:
+        persist-credentials: false
+    - name: Compare measurements
+      env:
+        PAIR_FPS: ${{ inputs.fps }}
+        PAIR_LOW: ${{ inputs.low }}
+        PAIR_P99: ${{ inputs.p99 }}
+        PAIR_CPU: ${{ inputs.cpu }}
+        PAIR_GPU: ${{ inputs.gpu }}
+        PAIR_MEMORY: ${{ inputs.memory }}
+      run: python3 -I .github/compare.py
