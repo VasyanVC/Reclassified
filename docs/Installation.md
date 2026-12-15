@@ -211,6 +211,8 @@ SHA-256 · `6EF6DC8DA6DB026F28647713E473486D770087A605C52A8D751BFCA7478386CF`
 
 ## 5. Verify and play
 
+[🔒 Play is locked](../SUPPORT.md#why-is-play-locked) · [🪟 Blank window or black screen](../SUPPORT.md#startup-and-black-screens)
+
 Select the game language and press **Check**. Verify the base, optional patch and firmware indicators. Prepare shaders, return to the main menu and check the profile before pressing **Play**. The steps beneath Play show remaining work. Database identifies the source and prepared files. Switching editions or updating a graphics driver can require a cache refresh.
 
 Keep your game, PUP, saves and profile exports private. A successful hash check establishes file identity only. Before sharing a screenshot or report, remove personal paths and notifications.

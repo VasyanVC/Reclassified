@@ -12,7 +12,8 @@
 
 | What went wrong? | Start here |
 | --- | --- |
-| The game will not start | [Play is locked](#why-is-play-locked) · [Import or firmware failed](#setup-reports) |
+| I can’t select Play | [Check the lock](#why-is-play-locked) · [Import or firmware failed](#setup-reports) |
+| The launcher is blank or the game won’t open | [Check the first window](#startup-and-black-screens) |
 | The picture looks wrong | [Blur, bright outlines or clipping](#visual-checks) · [Uneven motion](docs/PLAYER.md#graphics-and-performance) |
 | A button behaves unexpectedly | [Double inputs or changing prompts](#double-inputs-and-changing-prompts) · [Controller detection](#input-checks) |
 | Sound is missing or out of sync | [Dialogue, movies and dropouts](#sound-and-movies) · [Audio delay correction](docs/PLAYER.md#audio-delay-correction) |
@@ -74,9 +75,27 @@ The lock clears when the launcher recognizes both the game and system software a
 | Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
 | Shader preparation is running and its button is disabled | Let the current pass finish. The button stays disabled while work is in progress. | If progress stops, include how long the display stayed unchanged and whether the launcher responded. |
 | Both rows are complete but the lock remains | Check the active edition and version before changing any settings. | Report both row states and any message near **Play**. |
-| Play is unlocked but the game never appears | Note whether a window opens, audio starts or the launcher returns. | Choose **Play or first window** in the [setup report](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). |
+| Play is unlocked but the game never appears | Note whether a window opens and whether you hear sound. | [Find the matching startup symptom](#startup-and-black-screens). |
 
 Use **Issues → New issue → Game setup and first launch** if Issues is available. If import stopped before detection, choose **Unknown**. Do not send files, full paths, accounts or logs. For an error in the checklist itself, choose **Documentation feedback**.
+
+### Startup and black screens
+
+**Which window did you see last?** A black screen alone does not tell us whether the game crashed. Use the closest match below. If an earlier build worked under the same conditions, [report a regression](docs/Reports.md#did-it-work-before) instead of opening two issues.
+
+| What you observed | What to check or include | Where to report it |
+| --- | --- | --- |
+| 🪟 The launcher opens but its menus never appear | Check the [WebView2 requirement](docs/Installation.md#requirements). Mention whether any launcher controls appeared. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| ▶️ Play was available, but no game window appeared | Note the last message under **Play** and whether the launcher stayed open or returned. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
+| 🔊 The game window stays black, but sound or menu feedback continues | Note what you could hear, whether you ever saw a picture, and the GPU and display mode in use. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
+| ⏳ The first window stays blank with no clear sign of progress | Give the approximate time you waited. If audio was muted, say so. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
+| 🚪 The game window closed unexpectedly | Identify the last screen you saw and whether the launcher returned. Include any short, redacted error message. | [Bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) → **Crash or unexpected exit** |
+
+<sub>[Search previous black screen reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22black+screen%22+sort%3Aupdated-desc) · [Check a problem during a movie](#sound-and-movies) · [Save a report offline](docs/Community.md#report-template)</sub>
+
+*Example* · “I selected Play. The game window stayed black for about 30 seconds. I could hear menu music and a sound when I moved the selection. The window stayed open.”
+
+One observation is enough. Do not navigate menus blindly, reset your profile, or delete saves to reproduce the problem.
 
 ## Input checks
 

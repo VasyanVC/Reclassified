@@ -8,13 +8,14 @@ body:
 - type: markdown
   attributes:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
-      or unredacted logs. [Check blur, outlines and clipping](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#visual-checks).
+      or unredacted logs. [Check startup symptoms](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#startup-and-black-screens) or [check blur, outlines and clipping](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#visual-checks).
 - type: dropdown
   id: area
   attributes:
     label: Affected area
     description: Choose the closest match.
     options:
+    - Black screen with sound or input feedback
     - Scene rendering
     - Display scaling or cropping
     - Lighting or shadows
@@ -35,6 +36,7 @@ body:
     - PCSE00097
     - PCSB00213
     - PCSG00135
+    - Unknown
   validations:
     required: true
 - type: dropdown
@@ -45,6 +47,7 @@ body:
     options:
     - '1.00'
     - '1.02'
+    - Unknown
   validations:
     required: true
 - type: textarea
@@ -58,7 +61,7 @@ body:
   id: scene
   attributes:
     label: Scene and steps
-    description: Name the mission or menu. Describe how to reach the same view and how often the issue occurs.
+    description: Describe when the issue appeared and how often it happens. If the screen stayed black, mention the last visible image and any sound or input feedback.
   validations:
     required: true
 - type: textarea

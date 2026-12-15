@@ -2,7 +2,7 @@ labels:
 - bug
 - setup
 name: Game setup and first launch
-description: Report an import, firmware check, shader preparation or startup problem.
+description: Report a blank launcher or a problem with imports, firmware, shaders, or startup.
 title: '[Setup] '
 body:
 - type: markdown
@@ -10,7 +10,8 @@ body:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
       or unredacted logs. Use your own legally purchased game and official PS Vita system software.
       Use an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
-      [Check the Play lock](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#why-is-play-locked) or
+      [Check startup symptoms](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#startup-and-black-screens),
+      [check the Play lock](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#why-is-play-locked) or
       [verify the PUP](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
 - type: dropdown
   id: area
@@ -18,6 +19,7 @@ body:
     label: First unsuccessful step
     description: Select the earliest step that did not finish.
     options:
+    - Launcher window or menus
     - Base import
     - Patch import
     - System software check
@@ -27,6 +29,20 @@ body:
     - Return to launcher
   validations:
     required: true
+- type: dropdown
+  id: window_state
+  attributes:
+    label: What happened at startup?
+    description: If you reached this step, choose the last thing you observed. Leave this blank for import or verification problems.
+    options:
+    - Launcher opened without menus
+    - No game window appeared after Play
+    - Game window stayed blank
+    - Game window opened and then closed
+    - Game returned to the launcher
+    - Other or uncertain
+  validations:
+    required: false
 - type: dropdown
   id: edition
   attributes:
@@ -68,7 +84,7 @@ body:
   id: system
   attributes:
     label: Test environment
-    description: Launcher build, Windows version, GPU and driver. For archives, give the unpacked size and free space on the temporary and library drives. Omit paths.
+    description: Include the launcher build if visible, Windows version, GPU, and driver. For archives, give the unpacked size and free space on the temporary and library drives. Omit paths.
   validations:
     required: true
 - type: dropdown
@@ -89,7 +105,7 @@ body:
   id: steps
   attributes:
     label: What happened?
-    description: Describe the last successful step, the next action and the result. Include the status below Play if relevant.
+    description: Describe the last successful step, the next action and the result. For startup problems, mention how long you waited, whether you heard sound, and any message below Play.
   validations:
     required: true
 - type: textarea

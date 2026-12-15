@@ -41,6 +41,7 @@
 > **Missing a save?** Keep the last working backup intact. [Check the player and edition](Profiles.md#missing-progress) before importing, resetting or starting a new game.
 
 - **Play is locked** → [Check the two preparation steps](../SUPPORT.md#why-is-play-locked).
+- **Blank launcher or black screen?** → [Choose the last window you saw](../SUPPORT.md#startup-and-black-screens).
 - **Something went wrong** → [Choose a symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Known limits](Feedback.md#known-limits-and-test-gaps) · [Find an existing report](Reports.md#find-an-existing-report).
 - **Ready to report it?** → [Choose an issue form](../SUPPORT.md#choose-an-issue-form) · [Follow up on a fix](Reports.md#check-a-reported-fix).
 - **Have a question or idea?** → [Choose a discussion](Community.md#choose-a-channel) · [Suggest a change](Feedback.md#suggest-an-improvement).
