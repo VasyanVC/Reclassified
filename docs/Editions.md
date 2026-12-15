@@ -121,7 +121,7 @@ Look for your title ID and game version together. An update can change executabl
 
 **Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. All four title IDs support both versions. Use the update for your exact title ID.
 
-[Return to compatibility](../README.md#compatibility)
+[See a runtime selection example](TECHNOLOGY.md#what-gets-compiled-on-my-pc) · [Return to compatibility](../README.md#compatibility)
 
 ---
 

@@ -46,6 +46,19 @@ The launcher prepares graphics pipelines for your GPU. The game code has already
 | What is Reclassified? | A game-specific port built using static recompilation. The launcher selects a prebuilt executable for your [edition and version](Setup.md#choose-your-copy). |
 | Can I compile the game from this repository? | The repository contains documentation and project resources only. It includes neither the executable nor a source build kit. |
 
+<details><summary>🔎 Worked example · What changes when I install a game update?</summary>
+
+Consider a US copy with title ID **PCSE00097**. The title ID stays the same when the game version changes.
+
+| Your copy | What the launcher selects | Checklist |
+| --- | --- | --- |
+| Base game only | The runtime for PCSE00097 version 1.00 | [Base game](Setup.md#pcse00097-100) |
+| Base game with the matching 1.02 update | The US runtime for version 1.02 | [Updated game](Setup.md#pcse00097-102) |
+
+The developer has already compiled both runtimes. If the launcher asks you to prepare shaders again, that step concerns graphics on your PC. It does not rebuild the game executable. [See how the other editions share runtimes](Editions.md#reading-the-table).
+
+</details>
+
 ## Before play
 
 1. **Input selection.** A title ID and version identify the game executable used for a particular test.
