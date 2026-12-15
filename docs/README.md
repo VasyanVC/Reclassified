@@ -1,0 +1,58 @@
+# 🧭 Reclassified guides
+
+<sub>[Reclassified](../README.md) › Guides</sub>
+
+**First visit?** Start with [build availability](../SUPPORT.md#faq). If you have the internal Windows build, [find your edition by language](Editions.md#find-a-game-language) and open its checklist.
+
+[🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
+
+## First launch
+
+| I have… | Start here | Then check |
+| --- | --- | --- |
+| **A PS Vita copy** | [Requirements](Installation.md#requirements) · [Identify the title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
+| **A folder, PKG or archive** | [Choose an import method](Setup.md#import-methods) | [Checklist by edition and version](Setup.md#choose-your-copy) |
+| **An update file** | [Game patch or system software?](Installation.md#updates) | [Verify the official PUP](Installation.md#4-set-up-system-software) |
+| **An existing profile** | [Move to another PC](Profiles.md#move-to-another-pc) | [Compare the ZIPs](Profiles.md#check-the-zip-before-import) · [Verify progress](Profiles.md#verify-the-transfer) |
+
+<sub>Working offline? [Prepare a personal checklist](Setup.md#build-a-single-checklist) while connected. The workflow uses your selections and never needs your game files.</sub>
+
+## Player settings
+
+**Find a control** · [Search the settings index](Settings.csv) or open the [player guide](PLAYER.md).
+
+| Area | Adjust | If something looks wrong |
+| --- | --- | --- |
+| 🎮 Input | [Controls](PLAYER.md#controls) · [Overlay shortcut](PLAYER.md#in-game-overlay) | [Double inputs or wrong symbols](../SUPPORT.md#double-inputs-and-changing-prompts) |
+| 🖥️ Picture | [Graphics](PLAYER.md#graphics-and-performance) · [HUD editor](PLAYER.md#hud-editor) | [Blur or cropped edges](../SUPPORT.md#visual-checks) |
+| 🔊 Sound | [Volume](PLAYER.md#sound-and-timing) · [Delay correction](PLAYER.md#audio-delay-correction) | [Dialogue, movies and dropouts](../SUPPORT.md#sound-and-movies) |
+| 🏆 Progress | [Local trophies](Profiles.md#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics) | [Missing progress](Profiles.md#missing-progress) |
+
+## Troubleshooting
+
+> [!IMPORTANT]
+> **Missing a save?** Keep the last working backup intact. [Check the player and edition](Profiles.md#missing-progress) before importing, resetting or starting a new game.
+
+- **Play is locked** → [Check the two preparation steps](../SUPPORT.md#why-is-play-locked).
+- **Something went wrong** → [Choose a symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Known limits](Feedback.md#known-limits-and-test-gaps) · [Find an existing report](Reports.md#find-an-existing-report).
+- **Ready to report it?** → [Choose an issue form](../SUPPORT.md#choose-an-issue-form) · [Follow up on a fix](Reports.md#check-a-reported-fix).
+- **Have a question or idea?** → [Choose a discussion](Community.md#choose-a-channel) · [Suggest a change](Feedback.md#suggest-an-improvement).
+
+## Testing
+
+*Package checks, short mission samples and full playthroughs answer different questions.*
+
+| Question | Evidence | Try it yourself |
+| --- | --- | --- |
+| **Which editions were checked?** | [Compatibility records](Compatibility.csv) · [How to read them](Editions.md#how-to-read-the-results) | [Share a test result](Community.md#share-a-compatibility-result) |
+| **How fast did it run?** | [Battery](Performance.md#radeon-campaign) · [Plugged in](Performance.md#plugged-in-retests) · [Frame data](Campaign.csv) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
+| **What changed?** | [Test history](../CHANGELOG.md) · [Changes to verify](Feedback.md#recent-improvements-to-verify) | [Check for a regression](Comparison.md#when-a-build-regresses) |
+
+## Project reference
+
+- **Development** · [Roadmap](ROADMAP.md) · [Contributing](../CONTRIBUTING.md) · [Security policy](../SECURITY.md)
+- **Technology** · [Launch diagram](TECHNOLOGY.md#launch-diagram) · [Runtime and graphics](TECHNOLOGY.md#during-play) · [Glossary](TECHNOLOGY.md#glossary)
+- **People and tools** · [Credits](Projects.md#credits) · [Related projects](Projects.md#how-other-projects-approach-the-problem) · [AI disclosure](AI.md)
+- **Distribution** · [Rights and licenses](Rights.md) · [Component notices](Notices.md) · [Local data and network access](TECHNOLOGY.md#local-data-and-network-access)
+
+<sub>[↑ Back to first launch](#first-launch) · [Repository overview](../README.md#start-here)</sub>

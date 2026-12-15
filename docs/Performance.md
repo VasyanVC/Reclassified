@@ -1,6 +1,6 @@
 # Performance and resource use
 
-[Reclassified](../README.md#compatibility) / Performance
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
 [Battery](#radeon-campaign) · [Plugged in](#plugged-in-retests) · [Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)
 

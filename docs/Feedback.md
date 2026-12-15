@@ -1,6 +1,6 @@
 # Bugs and improvements
 
-[Reclassified](../README.md) / [Support](../SUPPORT.md) / Feedback
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 **Something broke?** [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Check open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Find a specialist form](../SUPPORT.md#choose-an-issue-form)
 

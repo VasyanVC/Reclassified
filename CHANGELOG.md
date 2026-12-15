@@ -1,5 +1,7 @@
 # Test history
 
+<sub>[Reclassified](README.md#start-here) › [All guides](docs/README.md) › [📊 Testing](docs/README.md#testing)</sub>
+
 [Current compatibility](README.md#compatibility) · [Before switching builds](docs/Installation.md#updates) · [What each check means](docs/PLAYER.md)
 
 [Open regressions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Add a follow-up to an issue](docs/Reports.md#copy-a-follow-up-comment) · [How to verify recent changes](docs/Feedback.md#recent-improvements-to-verify) · [What still needs testing](docs/Feedback.md#known-limits-and-test-gaps)

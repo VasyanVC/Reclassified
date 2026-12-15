@@ -1,6 +1,6 @@
 # Component notices
 
-[Reclassified](../README.md) / [Rights and distribution](Rights.md) / Component notices
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
 Select a component to open its notice in the [original file](NOTICES.txt). This index follows the launcher’s notice order. It does not imply that each component ships in the documentation ZIP or that one license covers the project.
 
@@ -47,3 +47,7 @@ Select a component to open its notice in the [original file](NOTICES.txt). This 
 
 - [SDL3](NOTICES.txt#L3199)
 - [SMAA](NOTICES.txt#L3220)
+
+---
+
+<sub>[↑ Back to 🧩 Project reference](README.md#project-reference) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>

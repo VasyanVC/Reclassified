@@ -114,7 +114,7 @@ def export_kit(row, source):
 def guide():
     parts = [
         "# First launch by edition", "",
-        "[Reclassified](../README.md) / [Installation](Installation.md) / Edition checklists", "",
+        "<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>", "",
         "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "## Choose your copy", "",
         "Match the title ID before selecting a version. The launcher language does not determine the language of the game.", "",

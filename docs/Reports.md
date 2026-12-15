@@ -1,6 +1,6 @@
 # Report a problem
 
-[Reclassified](../README.md) / [Support](../SUPPORT.md) / Bug reports
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 **A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not repeat a destructive step to get stronger evidence.
 

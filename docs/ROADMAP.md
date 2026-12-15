@@ -1,6 +1,6 @@
 # Development roadmap
 
-[Reclassified](../README.md#start-here) / Follow development
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
 Windows x64 is the current development platform. Linux and Apple Silicon are planned before the original Nintendo Switch. No release dates are set. The numbers below match the draft cards in GitHub Projects.
 

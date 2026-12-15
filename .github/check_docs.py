@@ -86,6 +86,20 @@ for line in summary.splitlines():
 if not tasks or sorted(listed) != sorted((slug(title), status) for title, status in tasks):
     errors.append(('docs/ROADMAP.md', 'task links or statuses differ from summary'))
 
+# Keep the guide index reachable in both directions, including generated checklists.
+index = root / 'docs/README.md'
+def linked_pages(page):
+    return {(page.parent / unquote(ref)).resolve()
+            for ref in re.findall(r'\]\(([^)#]+)', docs.get(page, ''))
+            if not ref.startswith('https://')}
+
+indexed = linked_pages(index)
+for page in docs:
+    if page == index or page.parent not in (root, index.parent):
+        continue
+    if page not in indexed or index not in linked_pages(page):
+        errors.append((str(page.relative_to(root)), 'missing link to or from the guide index'))
+
 # Every guide must remain reachable through ordinary repository links.
 seen_pages = set()
 pending = [root/'README.md']
@@ -94,10 +108,7 @@ while pending:
     if page in seen_pages:
         continue
     seen_pages.add(page)
-    for path in re.findall(r'\]\(([^)#]+)',docs[page]):
-        if path.startswith('https://'):
-            continue
-        target = (page.parent/path).resolve()
+    for target in linked_pages(page):
         if target in docs and target not in seen_pages:
             pending.append(target)
 for page in set(docs)-seen_pages:

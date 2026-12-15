@@ -1,5 +1,7 @@
 # Documentation feedback
 
+<sub>[Reclassified](README.md#start-here) › [All guides](docs/README.md) › [🛠️ Contributing](docs/README.md#project-reference)</sub>
+
 [Overview](README.md) · [Test history](CHANGELOG.md)
 
 Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.

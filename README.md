@@ -9,14 +9,14 @@
 
 ## Start here
 
-| I want to… | Go to |
+| I want to… | Quick links · [All guides](docs/README.md) |
 | --- | --- |
 | 🎮 **Set up the game** | [Choose my edition](#compatibility) · [Install and launch](docs/Installation.md) |
 | 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
 | 🛟 **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
 | 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
 
-**[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
+🐞 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
 
 ## Compatibility
 
@@ -31,13 +31,19 @@ Match the title ID on your copy, then select a version for its checklist. **1.00
 | PCSB00213 | English (UK), German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
-All eight combinations passed package checks. A recorded test reached Operation 1 on **PCSB00232 1.02**. Full campaign coverage is still open. [Edition details](docs/Editions.md) · [Benchmarks](docs/Performance.md)
+✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs remain unverified.*
+
+<sub>[Edition details](docs/Editions.md) · [Compatibility table](docs/Compatibility.csv) · [Benchmarks](docs/Performance.md)</sub>
 
 ## What changes on PC
 
-- **[Controls and overlay](docs/PLAYER.md#controls)** — Remap keyboard, mouse and controller actions. Choose your own overlay shortcut to adjust settings during a mission.
-- **[Graphics and HUD](docs/PLAYER.md#graphics-and-performance)** — Set render resolution independently of window size, compare frame times and save custom HUD layouts.
-- **[Player profiles](docs/Profiles.md#local-trophies)** — Share one installation while keeping saves, preferences and progress toward 34 local trophies separate. PlayStation trophy sync and official online services are unavailable.
+| Feature | What you can do |
+| --- | --- |
+| 🎮 **[Controls](docs/PLAYER.md#controls)** | Remap keyboard, mouse and controller actions. Choose your own [overlay shortcut](docs/PLAYER.md#in-game-overlay) to adjust settings during a mission. |
+| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Set render resolution independently of window size, compare frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
+| 🏆 **[Profiles](docs/Profiles.md)** | Share one installation while keeping saves, preferences and progress toward [34 local trophies](docs/Profiles.md#local-trophies) separate. |
+
+<sub>PlayStation trophy sync and official online services are unavailable.</sub>
 
 ## About the project
 

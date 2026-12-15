@@ -1,6 +1,6 @@
 # Edition guide
 
-[Reclassified](../README.md) / [Compatibility](../README.md#compatibility) / Editions
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
 Match the title ID on the card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version 1.02, add the update with the same ID. Both paths require [official, unmodified PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
 

@@ -1,6 +1,6 @@
 # Performance and regression testing
 
-[Reclassified](../README.md) / [Performance](Performance.md) / Comparison guide
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
 ## Compare two runs
 

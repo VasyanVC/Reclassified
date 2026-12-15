@@ -1,6 +1,6 @@
 # Questions and reports
 
-[Reclassified](../README.md) / [Support](../SUPPORT.md) / Reports
+<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 Check [Support](../SUPPORT.md#troubleshoot-by-symptom) first. Use [Discussions](https://github.com/VasyanVC/Reclassified/discussions) for questions and ideas, or [Issues](../SUPPORT.md#choose-an-issue-form) for a specific bug or feature request.
 
