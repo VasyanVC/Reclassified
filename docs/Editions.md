@@ -14,16 +14,23 @@ Choose a language, confirm the title ID on your copy and open the checklist for 
 
 | Game languages | Title ID | Setup by version |
 | --- | --- | --- |
-| English (UK), French, German, Italian, Spanish | [PCSB00213](#pcsb00213) | [1.00](Setup.md#pcsb00213-100) · [1.02](Setup.md#pcsb00213-102) |
-| English (US) | [PCSE00097](#pcse00097) | [1.00](Setup.md#pcse00097-100) · [1.02](Setup.md#pcse00097-102) |
+| English, French, German, Italian, Spanish | [PCSB00213](#pcsb00213) | [1.00](Setup.md#pcsb00213-100) · [1.02](Setup.md#pcsb00213-102) |
+| English | [PCSE00097](#pcse00097) | [1.00](Setup.md#pcse00097-100) · [1.02](Setup.md#pcse00097-102) |
 | Japanese | [PCSG00135](#pcsg00135) | [1.00](Setup.md#pcsg00135-100) · [1.02](Setup.md#pcsg00135-102) |
 | Polish, Russian | [PCSB00232](#pcsb00232) | [1.00](Setup.md#pcsb00232-100) · [1.02](Setup.md#pcsb00232-102) |
 
-<details><summary>Why does the launcher sound different from the game?</summary>
+### Which language setting should I change?
 
-The launcher language controls the voice preview, local trophy notifications and the skip prompt. Game text, dialogue and movies depend on the files in your edition. Changing the launcher language does not replace those files.
+| What you want to change | Where to look | What to expect |
+| --- | --- | --- |
+| 🌐 Launcher menus and messages | Language selector in the main window | The [voice preview](PLAYER.md#sound-and-timing), local trophy notifications and movie skip prompt follow this selection. |
+| 🎮 Game menus, dialogue or movies | **Game setup** → select your edition and game language → **Check** | The available languages depend on the files in your copy. Changing the launcher language leaves those files untouched. |
 
-For example, the launcher can display German while a US copy uses English. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies) before changing editions.
+<details><summary>🌐 My copy includes English. Which update do I need?</summary>
+
+Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and [PCSB00213](#pcsb00213) include **English**, but their updates are not interchangeable. [Back up your profile](Profiles.md#on-the-original-pc) before switching editions.
+
+*Example* · With a German launcher and a US copy, a German voice preview and English mission dialogue are expected. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies).
 
 </details>
 
@@ -60,7 +67,7 @@ Use this edition for Russian or Polish. The [Operation 1 record](../CHANGELOG.md
 
 ## PCSE00097
 
-**United States** · English (US)
+**United States** · English
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
@@ -73,7 +80,7 @@ The US update has its own runtime. The European patch cannot substitute for it.
 
 ## PCSB00213
 
-**Europe** · English (UK), German, French, Italian, Spanish
+**Europe** · English, German, French, Italian, Spanish
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |

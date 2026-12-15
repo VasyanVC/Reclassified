@@ -128,7 +128,7 @@ Review your notes before copying them into the issue form.
 
 ## PCSE00097 1.00
 
-**United States** · English (US)
+**United States** · English
 
 **Required game files** · PCSE00097 base
 
@@ -166,7 +166,7 @@ Review your notes before copying them into the issue form.
 
 ## PCSE00097 1.02
 
-**United States** · English (US)
+**United States** · English
 
 **Required game files** · PCSE00097 base and PCSE00097 patch
 
@@ -204,7 +204,7 @@ Review your notes before copying them into the issue form.
 
 ## PCSB00213 1.00
 
-**Europe** · English (UK), German, French, Italian, Spanish
+**Europe** · English, German, French, Italian, Spanish
 
 **Required game files** · PCSB00213 base
 
@@ -242,7 +242,7 @@ Review your notes before copying them into the issue form.
 
 ## PCSB00213 1.02
 
-**Europe** · English (UK), German, French, Italian, Spanish
+**Europe** · English, German, French, Italian, Spanish
 
 **Required game files** · PCSB00213 base and PCSB00213 patch
 

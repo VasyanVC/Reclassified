@@ -59,6 +59,28 @@ def editions():
 CAMPAIGN = "Level|Build|Entry|Frames|FPS|Mean ms|P95 ms|P99 ms|Within budget|GPU 3D %|RSS MiB"
 
 
+def language_index(games):
+    """Compare the language picker with every edition in the compatibility CSV."""
+    guide = (root / "docs/Editions.md").read_text(encoding="utf8")
+    picker = guide.split("## Find a game language\n", 1)[-1].split("\n### ", 1)[0]
+    choices = {}
+    for line in picker.splitlines():
+        if not line.startswith("| ") or "Setup.md#" not in line:
+            continue
+        languages, title, versions = (cell.strip() for cell in line.strip("|").split("|"))
+        match = re.fullmatch(r"\[(PCS[BEG]\d{5})\]\(#([a-z0-9]+)\)", title)
+        if not match or match[1].lower() != match[2] or match[1] in choices:
+            raise ValueError("Check the title ID links in the language picker")
+        code = match[1]
+        links = [f"[{v}](Setup.md#{code.lower()}-{v.replace('.', '')})"
+                 for game, v, *_ in games if game == code]
+        if versions != " · ".join(links):
+            raise ValueError(f"Check setup links for {code} in the language picker")
+        choices[code] = sorted(languages.split(", "))
+    if choices != {r[0]: sorted(r[3].split(", ")) for r in games}:
+        raise ValueError("Language picker differs from Compatibility.csv")
+
+
 def campaign():
     rows = table("Campaign.csv", CAMPAIGN)
     levels = "01 01 11 06 15 02 05 13 07 04 16".split()
@@ -111,6 +133,7 @@ if __name__ == "__main__":
         settings = table("Settings.csv", "Section|Search terms|Where to look|What to do")
         if games != editions():
             raise ValueError("Compatibility.csv differs from README.md or docs/Editions.md")
+        language_index(games)
         print(f"Checked {len(games)} version pairs and {len(settings)} settings entries")
     except (ValueError, csv.Error, OSError) as exc:
         sys.exit(str(exc))

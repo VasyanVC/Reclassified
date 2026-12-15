@@ -9,6 +9,7 @@ body:
   attributes:
     value: Write in English. Describe the affected control without quoting game dialogue. Do not upload game files, screenshots
       containing accounts or private paths. For an additional language, choose Feature request.
+      [Check which language setting controls the affected screen](https://github.com/VasyanVC/Reclassified/blob/main/docs/Editions.md#which-language-setting-should-i-change).
 - type: dropdown
   id: surface
   attributes:
@@ -52,6 +53,24 @@ body:
   validations:
     required: true
 - type: dropdown
+  id: game_language
+  attributes:
+    label: Selected game language
+    description: For game content, choose the language shown in Game setup. Leave blank for launcher-only issues.
+    options:
+    - English
+    - Russian
+    - German
+    - French
+    - Spanish
+    - Italian
+    - Polish
+    - Japanese
+    - Intended language missing from the list
+    - Unknown
+  validations:
+    required: false
+- type: dropdown
   id: edition
   attributes:
     label: Title ID
@@ -68,7 +87,7 @@ body:
   attributes:
     label: Build and location
     description: Include the build, menu path and the action immediately before the problem. For game content add the game
-      version and selected game language.
+      version. If a language is missing, name it here.
   validations:
     required: true
 - type: textarea

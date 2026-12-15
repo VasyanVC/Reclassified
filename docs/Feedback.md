@@ -50,6 +50,8 @@ This example illustrates a request. It is not a roadmap commitment.
 
 ## Report a language problem
 
+🌐 **Check both selections first.** [Compare launcher and game languages](Editions.md#which-language-setting-should-i-change) · [Find previous language reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Alanguage+sort%3Aupdated-desc)
+
 Use [Language or text issue](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) for incorrect wording, an unexpected fallback or missing characters. Write the report in English. A short description of the affected action is enough. Never paste dialogue, upload language files or attach a profile.
 
 - **Correct wording but cropped text** — Use the [graphics form](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) with resolution, UI scale and the affected screen.

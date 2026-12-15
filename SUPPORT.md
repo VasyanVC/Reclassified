@@ -24,6 +24,7 @@
 | --- | --- |
 | Is there a download? | [Availability and FAQ](#faq) |
 | Which edition do I need? | [Find your language, title ID and version](docs/Editions.md#find-a-game-language) |
+| Why do the launcher and game use different languages? | [Check both language settings](docs/Editions.md#which-language-setting-should-i-change) |
 | Why does the launcher compile shaders? | [Game code and graphics preparation](docs/TECHNOLOGY.md#what-gets-compiled-on-my-pc) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
 | Do I need a new build, game patch or firmware? | [Identify the update and protect your saves](docs/Installation.md#updates) |

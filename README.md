@@ -1,11 +1,11 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="docs/cover.svg" width="100%" alt="Reclassified project on GitHub"></a></p>
 
-<p align="center"><strong>Reclassified</strong> is a free, unofficial, non-commercial project to bring <strong>Call of Duty: Black Ops Declassified</strong>, originally released on PlayStation Vita, to new platforms through static recompilation.</p>
+<p align="center"><strong>Reclassified</strong> is a free, unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>It uses static recompilation to bring the original PlayStation Vita version of <strong>Call of Duty: Black Ops Declassified</strong> to multiple platforms.</p>
 
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
 > [!IMPORTANT]
-> **No public build yet.** The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
+> **No public build yet.** Windows x64 is in internal testing. [Other platforms are planned](#compatibility). The ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
 >
 > **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
@@ -43,8 +43,8 @@
 | Title ID | Game languages | Setup |
 | --- | --- | --- |
 | PCSB00232 | Russian, Polish | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
-| PCSE00097 | English (US) | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
-| PCSB00213 | English (UK), German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
+| PCSE00097 | English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
+| PCSB00213 | English, German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
 ✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs remain unverified.*
