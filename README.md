@@ -2,10 +2,10 @@
 
 <p align="center"><strong>Reclassified</strong> is a free, unofficial, non-commercial project to bring <strong>Call of Duty: Black Ops Declassified</strong>, originally released on PlayStation Vita, to new platforms through static recompilation.</p>
 
-<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ#readme"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
+<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
 > **In development · No public build yet.** The repository ZIP contains documentation and project resources only.<br>
-> **Game and firmware not included.** You need [your own copy of the game](docs/Installation.md#1-identify-your-copy) and [PS Vita system software 3.74](docs/Installation.md#4-set-up-system-software).
+> **Game and firmware not included.** You need [your own original PS Vita copy](docs/Installation.md#1-identify-your-copy) and [official PS Vita system software 3.74](docs/Installation.md#4-set-up-system-software).
 
 ## Start here
 
@@ -22,7 +22,7 @@
 
 **Current development build** · [Windows x64](docs/Installation.md#requirements) · 8 GB RAM · Vulkan · WebView2. [Planned platforms](docs/ROADMAP.md#desktop-ports) include Linux, macOS on Apple Silicon and Nintendo Switch.
 
-Match the title ID on your copy, then select a version for its checklist. Version 1.02 requires the 1.00 base and the update for the same ID.
+Match the title ID on your copy, then select a version for its checklist. **1.00** requires no game patch. For **1.02**, add the [official game update](docs/Installation.md#updates) for the same title ID.
 
 | Title ID | Game languages | Setup |
 | --- | --- | --- |
@@ -41,6 +41,6 @@ All eight combinations passed package checks. A recorded test reached Operation 
 
 ## About the project
 
-Reclassified uses [Project Nativ](https://github.com/TheLostPantheon/nativ) to recompile the game locally from your files. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
+Built on the [Project Nativ SDK](https://github.com/TheLostPantheon/nativ). The game code is [recompiled ahead of time](docs/TECHNOLOGY.md#launch-diagram). The launcher selects the runtime that matches your copy. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
 
 [How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

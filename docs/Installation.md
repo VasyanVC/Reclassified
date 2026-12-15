@@ -22,7 +22,7 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and a Ge
 | System | Windows x64. The launcher guide recommends an up-to-date Windows 11 installation. |
 | Launcher | Microsoft Edge WebView2 Runtime |
 | Graphics | Vulkan through SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
-| Game | Your own matching PS Vita edition at 1.00. The matching 1.02 update is optional. |
+| Game | Your own matching PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
 | System software | PS Vita system software 3.74, supplied separately |
 | Import | A game directory or standalone PKG. [ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [7z](https://www.7-zip.org/7z.html) and [RAR](https://www.rarlab.com/) handling uses a local installation of 7-Zip. |
 
@@ -137,8 +137,9 @@ Select the profile by name and avatar. Check the edition under Game setup and us
 | What changed | What to check |
 | --- | --- |
 | Reclassified build | Compare the header with the build notes. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
-| Game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
-| PS Vita system software · 3.74 | Use [Game setup → System software](#4-set-up-system-software). A successful check leaves the game version unchanged. |
+| Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. You can play 1.00 without the patch. |
+| Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
+| PS Vita system software · 3.74 | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
 | Graphics driver | Check shader readiness below **Play**. If preparation is pending, let it finish before [comparing performance](Comparison.md#compare-two-runs). |
 
 <details>
