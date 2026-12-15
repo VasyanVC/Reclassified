@@ -34,7 +34,15 @@ flowchart TD
 | Graphics preparation | The selected graphics settings determine which pipelines need to be ready. | [Shader cache](#shader-preparation) |
 | Gameplay | The runtime services game calls and submits graphics work. | [Frame times and memory](Performance.md) |
 
-A player preparing shaders is not recompiling the CPU program. That translation already happened when the developer built the executable. This repository does not include that executable or a source build kit.
+## What gets compiled on my PC?
+
+The launcher prepares graphics pipelines for your GPU. The game code has already been compiled. If preparation runs again after a driver update, check [shader readiness](Installation.md#updates) before importing the game again.
+
+| Question | Answer |
+| --- | --- |
+| What is the static recompiler? | The [tool in Project Nativ](https://github.com/TheLostPantheon/nativ) that translates Vita CPU instructions into C. |
+| What is Reclassified? | A game-specific port built using static recompilation. The launcher selects a prebuilt executable for your [edition and version](Setup.md#choose-your-copy). |
+| Can I compile the game from this repository? | The repository contains documentation and project resources only. It includes neither the executable nor a source build kit. |
 
 ## Before play
 

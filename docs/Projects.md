@@ -19,6 +19,7 @@ These references describe other implementations. A listing here implies no share
 | Question | Further reading |
 | --- | --- |
 | How does a static recompiler handle control flow? | [N64Recomp](https://github.com/N64Recomp/N64Recomp) and [XenonRecomp](https://github.com/hedge-dev/XenonRecomp) document translation for different processors. |
+| How do game ports use these tools? | [Zelda64Recomp](https://github.com/Zelda64Recomp/Zelda64Recomp) uses N64Recomp. [NocturneRecomp](https://github.com/birabittoh/NocturneRecomp) uses the ReXGlue SDK. |
 | Why does a translated program need a runtime? | [N64ModernRuntime](https://github.com/N64Recomp/N64ModernRuntime) and [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) illustrate runtime and platform integration. |
 | Why handle GPU programs separately? | [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) documents a graphics translation tool for Xbox 360. Reclassified uses the Vita graphics path. |
 | What does a game-specific Vita project document? | [ss-delta](https://github.com/vita-recomps/ss-delta), [utakata](https://github.com/vita-recomps/utakata) and [Phantasy Star Nova Recomp](https://github.com/aggc01/phantasy-star-nova-recomp) describe their own setup, controls and status. Follow the [Reclassified installation guide](Installation.md) for this game. |

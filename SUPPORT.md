@@ -14,6 +14,7 @@
 | --- | --- |
 | Is there a download? | [Availability and FAQ](#faq) |
 | Which edition do I need? | [Find your language, title ID and version](docs/Editions.md#find-a-game-language) |
+| Why does the launcher compile shaders? | [Game code and graphics preparation](docs/TECHNOLOGY.md#what-gets-compiled-on-my-pc) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
 | Do I need a new build, game patch or firmware? | [Identify the update and protect your saves](docs/Installation.md#updates) |
 | Can I keep the setup steps offline? | [Get the checklist and a blank report](docs/Setup.md#build-a-single-checklist) |
@@ -138,6 +139,9 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 
 **Can I download it or build from source?**  
 This repository contains documentation and project resources. No playable build, installation package or complete source build is available here. The project is independently developed and intended to be free. No release date has been announced.
+
+**Can I use Reclassified with another PS Vita game?**<br>
+Reclassified runs only *Call of Duty: Black Ops Declassified*. Check the [supported editions](docs/Editions.md) for this game. For other titles, see [Project Nativ](https://github.com/TheLostPantheon/nativ).
 
 **Does it need an account or a constant connection?**  
 The current launcher uses local profiles. Single-player use after preparation requires no project account. System software downloads, external guides and configured release checks use the network.
