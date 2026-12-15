@@ -182,7 +182,7 @@ Read the [roadmap](docs/ROADMAP.md) and [current controls](docs/PLAYER.md#contro
 
 ## Choose a channel
 
-Start with [questions and reports](docs/Community.md). The public forum is not open yet. For an error in the guides, identify the page, heading and suggested correction. Only testers with access to the named build should submit a build report.
+Use [Discussions](docs/Community.md#choose-a-channel) for questions and ideas. For an error in the guides, identify the page, heading and suggested correction. Only testers with access to the named build should submit a build report.
 
 Write in English. Exclude private information, game files, keys and firmware. Follow the [security policy](SECURITY.md) for sensitive reports.
 
@@ -192,6 +192,9 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 
 **Can I download it or build from source?**  
 This repository contains documentation and project resources. No playable build, installation package or complete source build is available here. The project is independently developed and intended to be free. No release date has been announced.
+
+**Can I run it on my device?**<br>
+The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS and Nintendo Switch. To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
 
 **Can I use Reclassified with another PS Vita game?**<br>
 Reclassified runs only *Call of Duty: Black Ops Declassified*. Check the [supported editions](docs/Editions.md) for this game. For other titles, see [Project Nativ](https://github.com/TheLostPantheon/nativ).

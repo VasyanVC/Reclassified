@@ -4,8 +4,10 @@
 
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
-> **In development · No public build yet.** The repository ZIP contains documentation and project resources only.<br>
-> **Game and firmware not included.** Bring [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy). [Official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software) · verified versions **3.74 or later** (currently **3.74 only**).
+> [!IMPORTANT]
+> **No public build yet.** The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
+>
+> **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
 ## Start here
 
@@ -20,9 +22,23 @@
 
 ## Compatibility
 
-**Current development build** · [Windows x64](docs/Installation.md#requirements) · 8 GB RAM · Vulkan · WebView2. [Planned platforms](docs/ROADMAP.md#desktop-ports) include Linux, macOS on Apple Silicon and Nintendo Switch.
+🖥️ **[Windows x64](docs/Installation.md#requirements)** · Internal build · 8 GB RAM · Vulkan · WebView2
 
-Match the title ID on your copy, then select a version for its checklist. **1.00** requires no game patch. For **1.02**, add the [official game update](docs/Installation.md#updates) for the same title ID.
+<details>
+<summary><strong>Platform status</strong> · Windows, Linux, macOS and Nintendo Switch</summary>
+
+| Platform | Status | What has been tested or planned |
+| --- | --- | --- |
+| 🪟 **Windows x64** | Internal build | [Windows 11 tests](docs/Performance.md#operation-1) used 16 GB of RAM. [Testing at 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
+| 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
+| 🎮 **Nintendo Switch** | Planned | The [original Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) will be evaluated after the desktop ports. |
+
+<sub>There are no release dates yet. [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
+
+</details>
+
+**Choose your edition** · Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). Select **1.00** for the base game or **1.02** for the base game plus its [matching update](docs/Installation.md#updates).
 
 | Title ID | Game languages | Setup |
 | --- | --- | --- |

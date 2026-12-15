@@ -13,9 +13,7 @@
 
 ## Requirements
 
-The Windows build requires **8 GB of system RAM**. Video memory is separate. Frame rates at the minimum have not been measured.
-
-The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and a GeForce RTX 4060 Laptop GPU with 8 GB of VRAM. A four-core, eight-thread PC with 8 GB of RAM and 4 GB of VRAM is a future test target.
+**8 GB of system RAM** is the Windows requirement. Video memory is separate. *Frame rates at the minimum have not been measured.*
 
 | Item | Current development setup |
 | --- | --- |
@@ -25,6 +23,19 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and a Ge
 | Game | Your own matching PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
 | System software | Official PS Vita system software. Target **3.74 or later**. Current build **3.74 only**. |
 | Import | A game directory or standalone PKG. [ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [7z](https://www.7-zip.org/7z.html) and [RAR](https://www.rarlab.com/) handling uses a local installation of 7-Zip. |
+
+### Compare your PC
+
+The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two graphics processors. **Check which GPU ran the game** before comparing frame rates.
+
+| Your setup | Closest reference | What to check |
+| --- | --- | --- |
+| 🔋 Integrated Radeon on battery | [Ten mission entrances](Performance.md#radeon-campaign) | Compare the same mission and power mode. |
+| 🔌 Integrated Radeon on AC power | [Missions 1 and 7](Performance.md#plugged-in-retests) | Compare runs within the same row. The battery test used a different baseline. |
+| 💻 GeForce RTX 4060 Laptop GPU · 8 GB VRAM | [Operation 1](Performance.md#operation-1) | This historical test used a different build and sampling window. |
+| 🔎 8 GB system RAM | [Pending hardware test](ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) | A four-core, eight-thread CPU and a GPU with 4 GB of VRAM are planned for testing. No FPS estimate is available. |
+
+<sub>Different hardware? [Compare two runs on your own PC](Comparison.md#compare-two-runs) with the same mission, settings and power mode.</sub>
 
 ### Platforms
 

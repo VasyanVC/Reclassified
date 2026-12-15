@@ -2,7 +2,9 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
-[Battery](#radeon-campaign) · [Plugged in](#plugged-in-retests) · [Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)
+**[Match your hardware](Installation.md#compare-your-pc)** · [🔋 Radeon on battery](#radeon-campaign) · [🔌 Radeon on AC](#plugged-in-retests) · [💻 GeForce](#operation-1)
+
+<sub>[Compare two runs](Comparison.md) · [Overlay](#overlay-cost) · [Launcher](#launcher-measurements) · [Storage](#local-storage)</sub>
 
 **How much stays in memory?** On one Windows laptop the visible launcher and its browser processes used 388.5 MiB at home. During play the browser processes closed. The remaining launcher shell used 24.8–25.9 MiB, excluding the game and helper. [See the process breakdown](#launcher-measurements).
 
