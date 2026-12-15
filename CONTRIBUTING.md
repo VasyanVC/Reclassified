@@ -38,6 +38,14 @@ If Actions is unavailable, create the missing names manually from the [label lis
 
 ## Check a documentation change
 
+| Review in GitHub | What to verify |
+| --- | --- |
+| 📝 **Files changed** | Check the wording and scope. For a generated checklist, review the [generator](.github/setup_cards.py) alongside the output. |
+| 👁️ **Rendered Markdown** | Open the file on the proposed branch. Expand each edited section and check that tables, lists, and code blocks end where intended. |
+| 🔗 **Reader navigation** | Start at [All guides](docs/README.md), follow the edited link, then return using the page footer. For an issue form, verify the linked guide and the exact option names. |
+
+For a fix that depends on a particular view, describe the page, section, and screen width you checked. Avoid including private screenshots.
+
 Open the pull request’s **Checks** tab and inspect **Documentation checks**. The job checks relative paths, headings and component notice targets. It also checks the stated firmware requirements, issue form links and all 24 offline setup kits with their SHA-256 manifests. Maintainers can also run it from **Actions** on the default branch. A passing check cannot confirm gameplay, external websites or license terms.
 
 ## Maintain the searchable tables

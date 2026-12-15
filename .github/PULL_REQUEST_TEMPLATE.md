@@ -13,6 +13,7 @@ For a fix or improvement, describe the previous behavior, the new result and one
 ## Checks
 
 - [ ] I checked relative links and any affected navigation.
+- [ ] I reviewed the [rendered pages](../CONTRIBUTING.md#check-a-documentation-change) or identified which views still need review.
 - [ ] I kept dates, editions and test scope consistent across the README and all linked guides.
 - [ ] I included no private information, proprietary files or unsupported release claims.
 
