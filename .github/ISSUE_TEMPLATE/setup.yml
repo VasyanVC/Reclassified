@@ -10,7 +10,8 @@ body:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
       or unredacted logs. Use your own legally purchased game and official PS Vita system software.
       Use an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
-      [Verify the PUP](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
+      [Check the Play lock](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#why-is-play-locked) or
+      [verify the PUP](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
 - type: dropdown
   id: area
   attributes:

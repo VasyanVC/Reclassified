@@ -13,6 +13,7 @@
 | Question | Guide |
 | --- | --- |
 | Is there a download? | [Availability and FAQ](#faq) |
+| Why is Play locked? | [Check the two preparation steps](#why-is-play-locked) |
 | Which edition do I need? | [Find your language, title ID and version](docs/Editions.md#find-a-game-language) |
 | Why does the launcher compile shaders? | [Game code and graphics preparation](docs/TECHNOLOGY.md#what-gets-compiled-on-my-pc) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
@@ -53,12 +54,17 @@ Use your own legally purchased game and [official, unmodified PS Vita system sof
 
 Start with the [checklist for your edition](docs/Setup.md). Report the first step that failed, even if the final symptom is an unavailable Play button.
 
-| Stage | Useful details |
-| --- | --- |
-| Import | Folder, PKG or archive type, base and patch IDs, available space on each drive |
-| Verification | Which indicator failed, game version and whether the system software was downloaded or selected locally |
-| Graphics preparation | GPU, driver, progress and whether the driver or edition recently changed |
-| Launch | Last visible window, short status message and whether the launcher returned |
+### Why is Play locked?
+
+The lock clears when the launcher recognizes both the game and system software and finishes shader preparation. Check the two rows beneath **Play** in order.
+
+| What you see | Next step | If it still fails |
+| --- | --- | --- |
+| Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. Select a language and press **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
+| Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
+| Shader preparation is running and its button is disabled | Let the current pass finish. The button stays disabled while work is in progress. | If progress stops, include how long the display stayed unchanged and whether the launcher responded. |
+| Both rows are complete but the lock remains | Check the active edition and version before changing any settings. | Report both row states and any message near **Play**. |
+| Play is unlocked but the game never appears | Note whether a window opens, audio starts or the launcher returns. | Choose **Play or first window** in the [setup report](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). |
 
 Use **Issues → New issue → Game setup and first launch** if Issues is available. If import stopped before detection, choose **Unknown**. Do not send files, full paths, accounts or logs. For an error in the checklist itself, choose **Documentation feedback**.
 

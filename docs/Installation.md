@@ -45,7 +45,7 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and a Ge
 2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
 3. **Open Game setup.** Select your game and system software in either order. Pick an available language and choose **Check**.
 4. **Prepare shaders.** Run compilation after verification. A driver update or cache reset can cause some work to repeat.
-5. **Confirm the active profile and edition.** Look beneath **Play** for any outstanding preparation step.
+5. **Confirm the active profile and edition.** [If Play stays locked](../SUPPORT.md#why-is-play-locked), check the two preparation rows beneath it.
 
 ### Choose your starting point
 
