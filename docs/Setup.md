@@ -30,7 +30,9 @@ A Content Manager backup is for recovery. A standalone patch cannot replace the 
 
 ## Build a single checklist
 
-With write access and Actions enabled, select **Actions → Prepare a setup checklist → Run workflow** on the default branch. Select the title ID, version and source format. Open the run summary for your checklist. The workflow accepts only these three choices. It cannot inspect your files or install the game. The checklists below need no workflow access.
+With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.
+
+**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). The run summary and offline checklist show the temporary space required. Leave this blank for Folder and PKG. Enter digits only. The value is visible in the run. Never enter paths or upload files.
 
 **Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).
 

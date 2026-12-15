@@ -68,7 +68,7 @@ body:
   id: system
   attributes:
     label: Test environment
-    description: Launcher build, Windows version, GPU and driver. For archives, include free temporary and library space.
+    description: Launcher build, Windows version, GPU and driver. For archives, give the unpacked size and free space on the temporary and library drives. Omit paths.
   validations:
     required: true
 - type: dropdown

@@ -55,7 +55,7 @@ python3 -I .github/setup_cards.py --write
 python3 -I .github/setup_cards.py --check
 ```
 
-The documentation job rejects an outdated guide. A separate [manual workflow](.github/workflows/setup.yml) prepares one summary and a documentation artifact from three choices. The artifact contains exactly four files and requests seven days of retention. Its SHA-256 values apply to the unedited files inside the ZIP. Neither job needs a game, firmware or user profile.
+The documentation job rejects an outdated guide. The [manual workflow](.github/workflows/setup.yml) takes a title ID, version and import format. For archives, an optional unpacked byte count adds a [temporary space estimate](docs/Installation.md#archive-space-check) to the summary and checklist. Keep the 8 GiB limit and 256 MiB reserve in sync with the importer. The artifact contains exactly four files and requests seven days of retention. Its SHA-256 values apply to the unedited files inside the ZIP. Neither job needs a game, firmware or user profile.
 
 ## Discussion forms
 

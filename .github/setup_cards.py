@@ -33,12 +33,31 @@ def report_links(code, version):
     return " · ".join(links)
 
 
-def card(row, source=None):
+def space_note(source, raw):
+    raw = raw.strip()
+    if not raw:
+        return ""
+    if source != "Archive" or not re.fullmatch(r"[1-9][0-9]{0,18}", raw):
+        raise ValueError("For Archive, enter uncompressed bytes as positive whole digits without separators. Otherwise leave the size blank.")
+    size = int(raw)
+    if size > 8 * 1024**3:
+        return ("**Archive exceeds 8 GiB unpacked.** More free space cannot raise the import limit. "
+                "Check the contents and use a supported game folder or standalone PKG instead.")
+    mib = 1024**2
+    needed = size + 256 * mib
+    return (f"**Temporary drive** · {needed:,} bytes required "
+            f"({(needed + mib - 1) // mib:,} MiB rounded up). "
+            "This includes the 256 MiB reserve. Allow additional room for the library, even on the same drive. "
+            "This estimate checks size only.")
+
+
+def card(row, source=None, space=""):
     code, version, region, languages, files, package, evidence, group = row
     updated = version == "1.02"
     result = [
         f"## {code} {version}", "",
         f"**{region}** · {languages}", "",
+        *([space, ""] if space else []),
         f"**Required game files** · {files}", "",
         f"**Evidence** · {package}. " + (
             "Operation 1 observed. The session does not establish campaign completion." if evidence == "Operation 1 observed"
@@ -74,9 +93,9 @@ def incident(row):
     ])
 
 
-def kit_files(row, source):
+def kit_files(row, source, space=""):
     import hashlib
-    steps = re.sub(r"^\d+\. ", "- [ ] ", card(row, source), flags=re.MULTILINE)
+    steps = re.sub(r"^\d+\. ", "- [ ] ", card(row, source, space), flags=re.MULTILINE)
     text = (
         "# Reclassified · First launch\n\nInternal Windows build · Documentation only\n\n"
         f"Import format · {source}\n\n" + steps +
@@ -97,10 +116,10 @@ def kit_files(row, source):
     return files
 
 
-def export_kit(row, source):
+def export_kit(row, source, space):
     folder = root / "setup-kit"
     folder.mkdir(exist_ok=False)
-    files = kit_files(row, source)
+    files = kit_files(row, source, space)
     for name, data in files.items():
         (folder / name).write_bytes(data)
     return (
@@ -143,7 +162,8 @@ def guide():
         parts.append(f"- **{source}** — {note}")
     parts.extend(["", "A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).", "",
                   "## Build a single checklist", "",
-                  "With write access and Actions enabled, select **Actions → Prepare a setup checklist → Run workflow** on the default branch. Select the title ID, version and source format. Open the run summary for your checklist. The workflow accepts only these three choices. It cannot inspect your files or install the game. The checklists below need no workflow access.", ""])
+                  "With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.", "",
+                  "**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). The run summary and offline checklist show the temporary space required. Leave this blank for Folder and PKG. Enter digits only. The value is visible in the run. Never enter paths or upload files.", ""])
     parts.extend(["**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).", ""])
     parts.extend(["<details><summary>Download and verify the offline files</summary>", "",
                   "When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.", "",
@@ -158,6 +178,17 @@ def guide():
 def check_offline_guides():
     """Exercise all edition, patch and import choices without touching user data."""
     import hashlib
+    for raw, expected in [("1", "257 MiB"), ("3221225472", "3,328 MiB"),
+                          ("8589934592", "8,448 MiB"), ("8589934593", "exceeds 8 GiB")]:
+        note = space_note("Archive", raw)
+        if expected not in note or note.encode() not in kit_files(rows[0], "Archive", note)["Checklist.md"]:
+            raise ValueError("Check archive space calculation and offline checklist")
+    for source, raw in [("Archive", "-1"), ("Archive", "0"), ("Archive", "1.5"), ("PKG", "10"), ("Folder", "5")]:
+        try:
+            space_note(source, raw)
+        except ValueError:
+            continue
+        raise ValueError("Unexpected archive size input accepted")
     count = 0
     for row in rows:
         for source in sources:
@@ -190,10 +221,14 @@ if __name__ == "__main__":
         row = next((r for r in rows if r[:2] == [edition, version]), None)
         if not row or source not in sources:
             sys.exit("Choose a supported edition, game version and import format.")
+        try:
+            space = space_note(source, os.getenv("UNPACKED_BYTES", ""))
+        except ValueError as exc:
+            sys.exit(str(exc))
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
-            output.write("**Internal Windows build.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source))
+            output.write("**Internal Windows build.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source, space))
             if sys.argv[1:] == ["--pack"]:
-                output.write(export_kit(row, source))
+                output.write(export_kit(row, source, space))
     else:
         sys.exit("Use --write, --check or --pack.")
 

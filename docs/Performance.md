@@ -114,6 +114,8 @@ A later package reduced the entry document again to 3,235,749 bytes by leaving o
 
 ## Local storage
 
+**Planning an import?** [Check temporary space first](Installation.md#archive-space-check). The figures below describe an existing library.
+
 Logical file sizes in MiB, from one development library on December 15. Rows can include working data and overlapping content. The large PCSB00232 working tree is specific to this library. These values are not download sizes or minimum disk requirements.
 
 | Edition | Base | Patch | Prepared with update |

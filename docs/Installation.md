@@ -98,7 +98,19 @@ Update/PCSE00097/
 
 Create a local profile. Open Game setup and choose Folder or Package. Import the base before a separate update. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. A local metadata check identifies the game and version. Passing this check does not guarantee that the executable or every resource will match.
 
-ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. The importer accepts one edition with at most one base and one update, 50,000 entries and 8 GiB uncompressed. Duplicate paths and encrypted archive entries are rejected. Extract nested archives separately. Allow room for the unpacked content plus 256 MiB on the temporary drive, as well as room for the destination library. A single PKG does not require an archive wrapper.
+ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. Keep one edition per archive, with at most one base and one matching update. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
+
+### Archive space check
+
+📦 **Before importing** · In 7-Zip, open the archive at its top level and select all entries. Use the total unpacked **Size** in bytes. The **Packed Size** column shows compressed data and can underestimate the space needed.
+
+| What to check | Limit or requirement |
+| --- | --- |
+| Archive contents | Up to **50,000 entries** and **8 GiB** unpacked (8,589,934,592 bytes). More disk space cannot raise either limit. |
+| Temporary drive | Unpacked size **plus 256 MiB**. A 3 GiB archive after extraction needs 3,328 MiB of temporary space. |
+| Library drive | Leave additional space for the installed game and updates. If both locations share one drive, budget for both at once. [See measured sizes](Performance.md#local-storage). |
+
+[Calculate temporary space on GitHub](Setup.md#build-a-single-checklist) · Choose **Archive** and enter only the unpacked byte count. For the example above, enter `3221225472`. The calculation cannot inspect your archive or check either drive.
 
 ## 4. Set up system software
 
