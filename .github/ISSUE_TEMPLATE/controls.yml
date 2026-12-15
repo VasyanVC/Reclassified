@@ -114,6 +114,18 @@ body:
       and physical feedback. One observation is enough.
   validations:
     required: true
+- type: dropdown
+  id: response
+  attributes:
+    label: What happened when you pressed one button?
+    description: Choose the closest match if the device was detected. Skip this for motion or vibration issues.
+    options:
+    - No action
+    - Wrong action
+    - One press triggered multiple actions
+    - Correct action with the wrong symbol
+    - Correct action with a delayed response
+    - Other or unknown
 - type: textarea
   id: repeat
   attributes:

@@ -142,6 +142,8 @@ Use “untested” for a comparison you could not make. Omit profile names and d
 
 ### Controller checks
 
+**One button, three observations.** In a menu you can use safely, note the physical button, the action assigned in [Controls](docs/PLAYER.md#controls), and what actually happened. If the action is correct but the icon differs, record the symbol layout. If a single press moves twice, check [double inputs](#double-inputs-and-changing-prompts) first.
+
 **Search previous reports** · [DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [Vibration](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
 
 These searches include closed issues. A mention of a device in a report says nothing about official support.
