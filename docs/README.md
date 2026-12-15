@@ -3,7 +3,7 @@
 <sub>[Reclassified](../README.md) › Guides</sub>
 
 > [!NOTE]
-> **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal Windows x64 build. [What can I download?](../SUPPORT.md#faq)
+> **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal Windows x64 build. [Downloads and ZIP files](../SUPPORT.md#faq)
 
 | Where are you starting? | Next step |
 | --- | --- |

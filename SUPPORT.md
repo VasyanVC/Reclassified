@@ -225,6 +225,18 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 **Can I download it or build from source?**  
 This repository contains documentation and project resources. It does not include a playable build, an installer, or the full source code. Reclassified is an independent, non-commercial project. No release date has been announced.
 
+<details><summary>📦 I have a ZIP file. What does it contain?</summary>
+
+| Where it came from | What it contains | What to do with it |
+| --- | --- | --- |
+| **Code → Download ZIP** | A snapshot of this repository | Open the [guide index](docs/README.md). There is no game installer. |
+| **Actions** artifact named `Reclassified-setup-…` | An offline checklist, settings index, report draft, and checksum manifest | [Verify the checklist files](docs/Setup.md#build-a-single-checklist) before editing them. |
+| **Profile export** in the launcher | Personal player data | Keep it private. See [how to transfer a profile](docs/Profiles.md#move-to-another-pc). |
+
+None of these archives is a playable release. If you cannot identify a ZIP, do not import it as a game or a profile.
+
+</details>
+
 **Can I run it on my device?**<br>
 The internal build runs on Windows x64. Check [platform plans](docs/Installation.md#platforms) for Linux, macOS, Nintendo Switch, and Android. A Wii U port is only a possibility after Android. [See the development sequence](docs/ROADMAP.md#platform-sequence). To compare your PC with the recorded tests, start with [hardware and power mode](docs/Installation.md#compare-your-pc).
 
