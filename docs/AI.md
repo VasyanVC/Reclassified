@@ -2,7 +2,7 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**[VasyanVC](https://github.com/VasyanVC) develops Reclassified with AI assistance.** GLM (ZCode) helped establish the technical foundation. DeepSeek (OpenCode) provided most of the subsequent assistance with testing and improvements. Codex contributed to that work as well. The developer reviews changes and makes release decisions.
+**[VasyanVC](https://github.com/VasyanVC) develops Reclassified with AI assistance.** GLM (ZCode) helped establish the technical foundation. DeepSeek (OpenCode) provided most of the subsequent assistance with testing and improvements. ChatGPT (Codex) also helped with individual tasks. The developer reviews changes and makes release decisions.
 
 ## Tools and responsibilities
 
@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [GLM](https://docs.z.ai/guides/overview/overview) via [ZCode](https://zcode.z.ai/en) | Helped design the architecture, define how the modules interact and write the core code. | [Z.ai · @zai-org](https://github.com/zai-org) |
 | [DeepSeek](https://www.deepseek.com/) via [OpenCode](https://opencode.ai/docs/) | Helped reproduce and fix bugs, test changes, improve performance, integrate features and refine the interface. | [DeepSeek · @deepseek-ai](https://github.com/deepseek-ai) |
-| [Codex](https://openai.com/codex/) | Provided additional help with build log analysis, targeted code fixes, integration, performance checks and testing the interface for regressions. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+| <img src="chatgpt.png" width="18" height="18" align="absmiddle" alt=""/> [ChatGPT](https://chatgpt.com/) (<img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="18" height="18" align="absmiddle" alt=""/> [Codex](https://openai.com/codex/)) | Provided additional help with build log analysis, targeted code fixes, integration, performance checks and testing the interface for regressions. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
 The table identifies the tools documented in the launcher’s **Information** panel. The exact versions of GLM and DeepSeek were not recorded for every task. The links identify the providers and the Codex project. They do not imply a partnership or endorsement.
 

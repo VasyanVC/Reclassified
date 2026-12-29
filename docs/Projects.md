@@ -68,7 +68,7 @@ I’m [VasyanVC](https://github.com/VasyanVC), an independent developer based in
 | [Project Nativ](https://github.com/TheLostPantheon/nativ) | Static recompiler and runtime | [TheLostPantheon](https://github.com/TheLostPantheon) · [Contributors](#project-nativ-contributors) |
 | [GLM](https://docs.z.ai/guides/overview/overview) via [ZCode](https://zcode.z.ai/en) | Core implementation, architecture and module boundaries | [Z.ai](https://github.com/zai-org) |
 | [DeepSeek](https://www.deepseek.com/) via [OpenCode](https://opencode.ai/docs/) | Primary assistance with testing, bug fixes, performance, feature integration and interface design | [DeepSeek](https://github.com/deepseek-ai) |
-| [Codex](https://openai.com/codex/) | Additional help reviewing build logs, making targeted fixes and checking performance, workflows and the interface for regressions | [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+| <img src="chatgpt.png" width="18" height="18" align="absmiddle" alt=""/> [ChatGPT](https://chatgpt.com/) (<img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="18" height="18" align="absmiddle" alt=""/> [Codex](https://openai.com/codex/)) | Additional help reviewing build logs, making targeted fixes and checking performance, workflows and the interface for regressions | [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
 VasyanVC maintains Reclassified and makes release decisions. The last three entries are development tools. Playing requires no AI account or API key. [How AI was used](AI.md#tools-and-responsibilities)
 
