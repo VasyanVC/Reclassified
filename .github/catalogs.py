@@ -24,6 +24,30 @@ def table(name, header):
     return rows[1:]
 
 
+# The two English labels share a name but belong to different regional editions.
+LANGUAGE_FLAGS = {
+    "Russian": "ru", "Polish": "pl", "German": "de", "French": "fr",
+    "Italian": "it", "Spanish": "es", "Japanese": "jp",
+}
+ENGLISH_FLAGS = {"PCSE00097": "us", "PCSB00213": "gb"}
+
+
+def language_names(code, cell, prefix=""):
+    """Verify every flag before comparing the visible labels with plain CSV data."""
+    names = []
+    if not cell.startswith("<kbd>") or not cell.endswith("</kbd>"):
+        raise ValueError(f"Check the language labels for {code}")
+    for item in cell[5:-6].split("</kbd> <kbd>"):
+        _, _, label = item.partition("</picture>&nbsp;")
+        flag = ENGLISH_FLAGS.get(code) if label.split(" (")[0] == "English" else LANGUAGE_FLAGS.get(label)
+        icon = (f'<picture><img src="{prefix}marks/{flag}.svg" width="21" height="14" '
+                'align="absmiddle" alt=""/></picture>&nbsp;')
+        if not flag or item != icon + label:
+            raise ValueError(f"Check the language flag for {code} ({label or 'missing label'})")
+        names.append(label)
+    return ", ".join(names)
+
+
 def editions():
     readme = (root / "README.md").read_text(encoding="utf8")
     guide = (root / "docs/Editions.md").read_text(encoding="utf8")
@@ -34,6 +58,7 @@ def editions():
         code, languages, links = [x.strip() for x in line.strip("|").split("|")]
         if not re.fullmatch("PCS[BEG][0-9]{5}", code) or links != " · ".join(f"[{v}](docs/Setup.md#{code.lower()}-{v.replace('.', '')})" for v in ("1.00","1.02")):
             raise ValueError("Check README edition status")
+        languages = language_names(code, languages, "docs/")
         section = guide.partition("## " + code + "\n")[2].split("\n## ", 1)[0]
         # Only strip the decorative region flags for comparison with the plain CSV.
         section = re.sub(r'<picture><img src="marks/(?:ru|pl|us|eu|jp)\.svg" width="21" height="14" '
@@ -82,7 +107,7 @@ def language_index(games):
                  for game, v, *_ in games if game == code]
         if versions != " · ".join(links):
             raise ValueError(f"Check setup links for {code} in the language picker")
-        choices[code] = sorted(languages.split(", "))
+        choices[code] = sorted(language_names(code, languages).split(", "))
     if choices != {r[0]: sorted(r[3].split(", ")) for r in games}:
         raise ValueError("Language picker differs from Compatibility.csv")
 
@@ -113,6 +138,8 @@ def launch_checks(games):
             raise ValueError(f"Unexpected or duplicate launch row for {code}")
         seen.add(code)
         versions = editions[code]
+        names = language_names(code, names)
+        practice = language_names(code, practice)
         if initial != "Both versions" or set(versions) != {"1.00", "1.02"}:
             raise ValueError(f"Check the initial selection tests for {code}")
         if any(names.split(", ") != languages for languages in versions.values()) or practice not in versions["1.02"]:

@@ -14,10 +14,10 @@ Choose a language, confirm the title ID on your copy and open the checklist for 
 
 | Game languages | Title ID | Setup by version |
 | --- | --- | --- |
-| English, French, German, Italian, Spanish | [PCSB00213](#pcsb00213) | [1.00](Setup.md#pcsb00213-100) · [1.02](Setup.md#pcsb00213-102) |
-| English | [PCSE00097](#pcse00097) | [1.00](Setup.md#pcse00097-100) · [1.02](Setup.md#pcse00097-102) |
-| Japanese | [PCSG00135](#pcsg00135) | [1.00](Setup.md#pcsg00135-100) · [1.02](Setup.md#pcsg00135-102) |
-| Polish, Russian | [PCSB00232](#pcsb00232) | [1.00](Setup.md#pcsb00232-100) · [1.02](Setup.md#pcsb00232-102) |
+| <kbd><picture><img src="marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English</kbd> <kbd><picture><img src="marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;French</kbd> <kbd><picture><img src="marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;German</kbd> <kbd><picture><img src="marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italian</kbd> <kbd><picture><img src="marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Spanish</kbd> | [PCSB00213](#pcsb00213) | [1.00](Setup.md#pcsb00213-100) · [1.02](Setup.md#pcsb00213-102) |
+| <kbd><picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English</kbd> | [PCSE00097](#pcse00097) | [1.00](Setup.md#pcse00097-100) · [1.02](Setup.md#pcse00097-102) |
+| <kbd><picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japanese</kbd> | [PCSG00135](#pcsg00135) | [1.00](Setup.md#pcsg00135-100) · [1.02](Setup.md#pcsg00135-102) |
+| <kbd><picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polish</kbd> <kbd><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russian</kbd> | [PCSB00232](#pcsb00232) | [1.00](Setup.md#pcsb00232-100) · [1.02](Setup.md#pcsb00232-102) |
 
 ### Which language setting should I change?
 
@@ -66,10 +66,10 @@ These checks apply to the internal <picture><img src="windows-mini.svg" width="1
 
 | Title ID | Selected game languages on 1.00 and 1.02 | Initial selection | Practice on 1.02 | Starts |
 | --- | --- | --- | --- | ---: |
-| PCSB00232 | Russian, Polish | Both versions | Russian | 7 |
-| PCSE00097 | English (US) | Both versions | English (US) | 5 |
-| PCSB00213 | English (UK), German, French, Italian, Spanish | Both versions | English (UK) | 13 |
-| PCSG00135 | Japanese | Both versions | Japanese | 5 |
+| PCSB00232 | <kbd><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russian</kbd> <kbd><picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polish</kbd> | Both versions | <kbd><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russian</kbd> | 7 |
+| PCSE00097 | <kbd><picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English (US)</kbd> | Both versions | <kbd><picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English (US)</kbd> | 5 |
+| PCSB00213 | <kbd><picture><img src="marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English (UK)</kbd> <kbd><picture><img src="marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;German</kbd> <kbd><picture><img src="marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;French</kbd> <kbd><picture><img src="marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italian</kbd> <kbd><picture><img src="marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Spanish</kbd> | Both versions | <kbd><picture><img src="marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English (UK)</kbd> | 13 |
+| PCSG00135 | <kbd><picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japanese</kbd> | Both versions | <kbd><picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japanese</kbd> | 5 |
 
 <details>
 <summary>🔍 How we checked each launch</summary>

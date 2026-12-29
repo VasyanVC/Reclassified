@@ -41,10 +41,10 @@
 
 | Title ID | Game languages | Setup |
 | --- | --- | --- |
-| PCSB00232 | Russian, Polish | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
-| PCSE00097 | English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
-| PCSB00213 | English, German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
-| PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
+| PCSB00232 | <kbd><picture><img src="docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russian</kbd> <kbd><picture><img src="docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polish</kbd> | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
+| PCSE00097 | <kbd><picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English</kbd> | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
+| PCSB00213 | <kbd><picture><img src="docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English</kbd> <kbd><picture><img src="docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;German</kbd> <kbd><picture><img src="docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;French</kbd> <kbd><picture><img src="docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italian</kbd> <kbd><picture><img src="docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Spanish</kbd> | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
+| PCSG00135 | <kbd><picture><img src="docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japanese</kbd> | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
 ✅ **[All 8 edition and version combinations passed launch and return checks](docs/Editions.md#launch-checks).** A separate test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs remain unverified.*
 
