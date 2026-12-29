@@ -26,9 +26,9 @@
 
 ## インポート方法
 
-- **フォルダ** — 直接 `sce_sys` を含むゲームフォルダを選択します。構造を保存します。パッチを別のディレクトリに保存します。
+- **フォルダー** — `sce_sys` が直下にあるゲームフォルダーを選びます。フォルダー構成は変えず、更新データは別のフォルダーに保存してください。
 - **PKG** — サポートされているPKGファイルをインポートするためのパッケージを選択します。ベースとマッチングの更新をどちらかの順番で選択できます。ランチャーは、更新前にベースをインストールします。ZIPではPKGをラップする必要はありません。
-- **アーカイブ** — ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR の場合、このバージョンは `C:/Program Files/<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip/7z.exe` で 7-Zip を使用します。各アーカイブには単版が含まれている必要があります。 50 , 000 エントリーと最大サイズの合計非圧縮サイズ 8 ジブ。ライブラリスペースに加えて、一時ドライブにパックされていないサイズと256 MiBを予約します。インポートする前に、ネストされたアーカイブを別々に抽出します。5分後に抽出時間が経ちます。
+- **アーカイブ** — このビルドでは ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR の展開に <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip（`C:/Program Files/7-Zip/7z.exe`）を使用します。アーカイブはエディションごとに分けてください。上限は 1 アーカイブあたり 50,000 項目、展開後の合計サイズは 8 GiB です。ライブラリ用の空き容量とは別に、一時ドライブに展開後のサイズと追加の 256 MiB を確保してください。入れ子のアーカイブはインポート前に個別に展開します。展開処理の制限時間は 5 分です。
 
 コンテンツマネージャのバックアップは回復のためにあります。スタンドアローンパッチは、ベースゲームを置き換えることができません。サポートされているレイアウトを確認します。 · [サポートされているレイアウトを確認する](Installation.md#2-個人用のコピーを作成する)
 

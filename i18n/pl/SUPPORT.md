@@ -263,7 +263,7 @@ Repozytorium zawiera dokumentację i zasoby projektu. Nie zawiera wersji odtwarz
 | Skąd pochodzi. | Co zawiera lek | Co z nim zrobić? |
 | --- | --- | --- |
 | **Kod → Pobierz ZIP** | Zrzut ekranu tego repozytorium | Otwórz indeks przewodnika. Nie ma instalatora gry. · [spis poradników](docs/README.md) |
-| Akcje artefakt o nazwie Reclassified-setup... | Lista kontrolna offline, indeks ustawień, szkic raportu i manifest sumy kontrolnej | Zweryfikuj pliki listy kontrolnej przed ich edycją. · [Weryfikacja plików listy kontrolnej](docs/Setup.md#utwórz-jedną-listę-kontrolną) |
+| Artefakt **Actions** o nazwie `Reclassified-setup-…` | Lista kontrolna offline, indeks ustawień, szkic raportu i manifest sumy kontrolnej | Zweryfikuj pliki listy kontrolnej przed ich edycją. · [Weryfikacja plików listy kontrolnej](docs/Setup.md#utwórz-jedną-listę-kontrolną) |
 | Eksport profili w launcherze | Dane osobisteName | Sprawdź, [jak przenieść profil](docs/Profiles.md#przenoszenie-profilu-na-inny-komputer). |
 
 Żadne z tych archiwów nie jest odtwarzalne. Jeśli nie możesz zidentyfikować ZIP, nie importuj go jako gry lub profilu.
@@ -333,7 +333,7 @@ Przed udostępnieniem nagrania sprawdź nagłówek nakładki i powiadomienia. Mo
 
 **Rada wsparcia.** Launcher sprawdza publiczną listę na <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist po dotarciu do ekranu domowego. Podczas gdy ten ekran jest widoczny, launcher sprawdza ponownie około raz na godzinę i kiedy połączenie powraca. Jeśli czek zawiedzie, ponownie próbuje po jednej minucie i stopniowo zwiększa opóźnienie do 15 minut. Wpisuje ostatnią ważną listę lokalnie i nie wysyła danych o profilu, zapisie ani płatnościach za pomocą żądania. Zobacz problemy planszowe. · [rozwiązywanie problemów planszowych](#tablica-wspierających)
 
-**Sprawdzanie dostępności nowych wersji.** Jeśli w pakiecie wskazano repozytorium wydań, launcher może przy uruchomieniu wysłać do [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;api.github.com](https://docs.github.com/en/rest) zapytanie o najnowsze wydanie. Porównanie wersji odbywa się lokalnie. Zapytanie nie zawiera plików profilu, archiwum gry ani statystyk rozgrywki. Jeśli repozytorium nie zostało skonfigurowane, launcher korzysta z lokalnych informacji o wydaniu.
+**<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sprawdzanie dostępności nowych wersji.** Jeśli w pakiecie wskazano repozytorium wydań, launcher może przy uruchomieniu wysłać do [`api.github.com`](https://docs.github.com/en/rest) zapytanie o najnowsze wydanie. Porównanie wersji odbywa się lokalnie. Zapytanie nie zawiera plików profilu, archiwum gry ani statystyk rozgrywki. Jeśli repozytorium nie zostało skonfigurowane, launcher korzysta z lokalnych informacji o wydaniu.
 
 **Pobieranie na żądanie.** Pobierz kontakty strony <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony i uaktualnić serwer. Launcher sprawdza kompletny rozmiar i [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) pobranej aktualizacji 3.74 przed instalacją i odrzuca niedopasowanie. Możesz zweryfikować własne kompatybilne PUP offline.
 

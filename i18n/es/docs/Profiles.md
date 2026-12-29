@@ -69,7 +69,7 @@ Si falta un puesto de control previamente guardado, proteja el perfil original a
 2. [Compruebe el ZIP transferido](#comprobar-el-zip-antes-de-importarlo) si tiene el original. Importe su propio perfil sin modificar ZIP a través de los controles de perfil. Juego de configuración maneja paquetes de juego por separado.
 3. Compruebe que se selecciona el perfil importado. Confirme la edición antes de pulsar Play y complete cualquier preparación pendiente.
 
-**Un número después del nombre es normal.** Las importaciones crean un reproductor separado. Por ejemplo, un perfil antiguo sin apodo guardado se enumera como `Default` en el archivo y puede aparecer como `Default (2)` después de la importación. Su perfil original mantiene su nombre y progreso.
+**Es normal que aparezca un número después del nombre.** La importación crea un jugador independiente. Por ejemplo, un perfil antiguo sin apodo guardado figura como `Default` en el archivo y puede aparecer como `Default (2)` después de la importación. El perfil original conserva el nombre y el progreso.
 
 ### Comprobar el ZIP antes de importarlo
 

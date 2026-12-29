@@ -69,7 +69,7 @@ Si un point de contrôle précédemment enregistré est manquant, protéger le p
 2. Vérifiez le ZIP transféré si vous avez l'original. Importez votre propre profil non modifié ZIP à travers les contrôles de profil. Configuration du jeu gère les paquets de jeu séparément. · [Vérifier l’archive ZIP transférée](#vérifier-larchive-zip-avant-limportation)
 3. Vérifiez que le profil importé est sélectionné. Confirmez l'édition avant d'appuyer sur Play et terminez toute préparation en attente.
 
-**Un numéro après le nom est normal.** Chaque importation crée un joueur distinct. Par exemple, un profil plus ancien sans surnom sauvegardé est listé comme Par défaut dans l'archive et peut apparaître comme Par défaut (2) après l'importation. Votre profil original conserve son nom et ses progrès. · `Default`
+**Un numéro après le nom est normal.** L’importation crée un joueur distinct. Par exemple, un ancien profil sans pseudo enregistré figure sous le nom `Default` dans l’archive et peut apparaître sous le nom `Default (2)` après l’importation. Le profil d’origine conserve son nom et sa progression.
 
 ### Vérifier l’archive ZIP avant l’importation
 

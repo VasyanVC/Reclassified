@@ -69,7 +69,7 @@ Wenn ein zuvor gespeicherter Checkpoint fehlt, schützen Sie das ursprüngliche 
 2. Überprüfen Sie den übertragenen ZIP, wenn Sie das Original haben. Importieren Sie Ihr eigenes unmodifiziertes Profil ZIP über die Profilsteuerelemente. Das Spiel-Setup behandelt Spielpakete separat. · [Übertragenes ZIP-Archiv prüfen](#zip-archiv-vor-dem-import-prüfen)
 3. Überprüfen Sie, ob das importierte Profil ausgewählt ist.Bestätigen Sie die Edition, bevor Sie Play drücken, und schließen Sie alle ausstehenden Vorbereitungen ab.
 
-**Eine Zahl nach dem Namen ist normal.** Importe schaffen einen separaten Player. Beispielsweise wird ein älteres Profil ohne gespeicherten Nickname im Archiv als Standard aufgeführt und kann nach dem Import als Standard (2) angezeigt werden. Ihr ursprüngliches Profil behält seinen Namen und Fortschritt. · `Default`
+**Eine Zahl hinter dem Namen ist normal.** Beim Import wird ein separater Spieler angelegt. Ein altes Profil ohne gespeicherten Spitznamen heißt im Archiv beispielsweise `Default` und kann nach dem Import als `Default (2)` erscheinen. Name und Fortschritt des ursprünglichen Profils bleiben erhalten.
 
 ### ZIP-Archiv vor dem Import prüfen
 

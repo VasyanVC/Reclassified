@@ -23,7 +23,7 @@
 
 | Bis... | Im Suchfeld |
 | --- | --- |
-| Einstellung suchen | Geben Sie ein paar Wörter aus der Überschrift oder Beschreibung ein. Jedes Ergebnis enthält alle Wörter, in beliebiger Reihenfolge. Probieren Sie Audio-Delay auf Englisch aus. |
+| Einstellung suchen | Geben Sie einige Wörter aus der Überschrift oder Beschreibung ein. Jeder Treffer enthält alle Wörter in beliebiger Reihenfolge. Versuchen Sie in der englischen Oberfläche `audio delay`. |
 | Überprüfen Sie mehrere Matches | Drücken Sie <kbd>Enter</kbd> für das nächste Ergebnis oder <kbd>Shift</kbd> + <kbd>Enter</kbd> für das vorherige. Sie können auch die On-Screen-Pfeile verwenden. Die Liste wickelt sich in beide Richtungen. |
 | Zurück zu den Themen, die Sie geöffnet haben | Deaktivieren Sie das Suchfeld oder wählen Sie Inhalt. Das Handbuch stellt die Abschnitte wieder her, die vor der Suche geöffnet waren. |
 

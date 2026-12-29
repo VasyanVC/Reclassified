@@ -23,7 +23,7 @@ Aprire le informazioni sulla schermata iniziale. La guida contiene 88 argomenti 
 
 | A... | Nella casella di ricerca |
 | --- | --- |
-| Cercare un’impostazione | Inserisci alcune parole dalla voce o dalla descrizione. Ogni risultato contiene tutte le parole, in ogni ordine. Prova il ritardo audio in inglese. |
+| Cercare un’impostazione | Inserisci alcune parole del titolo o della descrizione. Ogni risultato contiene tutte le parole in qualsiasi ordine. Nell’interfaccia inglese prova `audio delay`. |
 | Recensione di diversi match | Premere Invio per il prossimo risultato o <kbd>Shift</kbd> + Invio per quello precedente. È inoltre possibile utilizzare le frecce sullo schermo. La lista si avvolge in entrambe le direzioni. · <kbd>Enter</kbd> · <kbd>Enter</kbd> |
 | Torna agli argomenti che hai aperto | Cancellare la casella di ricerca o scegliere Contenuto. La guida ripristina le sezioni che sono state aperte prima di aver cercato. |
 

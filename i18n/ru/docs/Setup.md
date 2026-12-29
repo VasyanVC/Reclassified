@@ -26,9 +26,9 @@
 
 ## Способы импорта
 
-- **Folder** - Выберите папку игры, которая непосредственно содержит `sce_sys`. Сохранить его структуру. Храните патч в отдельном каталоге.
+- **Папка** — выберите папку игры, в которой находится каталог `sce_sys`. Сохраните структуру файлов. Папку обновления храните отдельно.
 - **PKG** — Выберите пакет для импорта поддерживаемого файла PKG. Вы можете выбрать базу и соответствующее обновление в любом порядке. Лаунчер устанавливает базу перед обновлением. Нет необходимости заворачивать PKG в ZIP.
-- Для ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z или <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR эта версия использует <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip по адресу `C:/Program Files/7-Zip/7z.exe`. Каждый **архив** должен содержать одно издание, не более 50 000 записей и общий несжатый размер до 8 ГБ. Забронируйте неупакованный размер плюс 256 МБ на временном диске в дополнение к библиотечному пространству. Извлеките вложенные архивы отдельно перед импортом. Время экстракции через пять минут.
+- **Архив** — для ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z и <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR используется <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip по пути `C:/Program Files/7-Zip/7z.exe`. В одном архиве должно быть только одно издание, не более 50 000 записей и не более 8 ГиБ данных после распаковки. Помимо места для библиотеки, на диске для временных файлов нужен объём распакованных данных плюс 256 МиБ. Перед импортом распакуйте вложенные архивы отдельно. Лимит времени на распаковку — пять минут.
 
 Резервное копирование Content Manager предназначено для восстановления. Отдельный патч не может заменить базовую игру. Просмотрите поддерживаемые макеты. · [Обзор поддерживаемых макетов](Installation.md#2-подготовьте-личную-копию)
 
@@ -64,7 +64,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSB00232 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Чтобы запустить версию 1.00, оставьте обновление без выбора.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -104,7 +104,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Проверены пакет, запуск и возврат в лаунчер. Удалось дойти до операции 1. Полное прохождение кампании не проверяли.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSB00232 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Добавьте обновление PCSB00232 1.02. Даже если два издания имеют общий исполняемый файл, используйте обновление, соответствующее вашему названию ID.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -144,7 +144,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSE00097 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Чтобы запустить версию 1.00, оставьте обновление без выбора.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -184,7 +184,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSE00097 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Добавьте обновление PCSE00097 1.02. Используйте обновление <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US для этого издания.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -224,7 +224,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSB00213 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Чтобы запустить версию 1.00, оставьте обновление без выбора.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -264,7 +264,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSB00213 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Добавьте обновление PCSB00213 1.02. Даже если два издания имеют общий исполняемый файл, используйте обновление, соответствующее вашему названию ID.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -304,7 +304,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSG00135 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Чтобы запустить версию 1.00, оставьте обновление без выбора.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.
@@ -344,7 +344,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **Доказательства** · Пакет проверен. Запуск и возврат проверены. Геймплей для этой комбинации остается неподтвержденным.
 
-1. Во внутренней пусковой установке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
+1. Во внутренней лаунчере <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows создайте или выберите локальный профиль и откройте настройку Игры.
 2. Импортируйте свою собственную законно приобретенную базовую игру PCSG00135 1.00. Выберите способ импорта. · [Выберите метод импорта](#способы-импорта)
 3. Добавьте обновление PCSG00135 1.02. Даже если два издания имеют общий исполняемый файл, используйте обновление, соответствующее вашему названию ID.
 4. Загрузите или выберите немодифицированный официальный <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP из <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если вы включаете PUP, Лаунчер сначала устанавливает его. Проект нацелен на 3.74 или более позднюю версию, но эта версия принимает только 3.74.

@@ -189,7 +189,7 @@
 
 #### Добровольная поддержка автора
 
-<p>Поддержка является факультативной. Посетите <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> в своем браузере, чтобы подписаться или сделать одноразовый взнос. Вы также можете использовать ссылку или код QR на домашнем экране лаунчера или в Информации. Прежде чем внести свой вклад, проверьте, что создателем является <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
+<p>Поддержка является факультативной. Посетите <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> в своем браузере, чтобы подписаться или сделать одноразовый вклад. Вы также можете использовать ссылку или код QR на домашнем экране лаунчера или в Информации. Прежде чем внести свой вклад, проверьте, что создателем является <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Равный доступ.</strong> Сумма взноса и сам факт его внесения не влияют на доступ к программе, её функциям или обновлениям. Поддержка не даёт прав на игру, приоритета в обслуживании или гарантии реализации конкретной функции.</p>
 

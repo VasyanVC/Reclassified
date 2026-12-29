@@ -23,7 +23,7 @@ Información abierta en la pantalla de inicio. La guía contiene 88 temas de ayu
 
 | Para... | En el cuadro de búsqueda |
 | --- | --- |
-| Buscar un ajuste | Introduzca algunas palabras desde el encabezado o descripción. Cada resultado contiene todas las palabras, en cualquier orden. Pruebe el retraso de audio en inglés. |
+| Buscar un ajuste | Escribe unas palabras del título o la descripción. Los resultados incluyen todas las palabras en cualquier orden. En la interfaz en inglés, prueba con `audio delay`. |
 | Revisar varios partidos | Pulse <kbd>Enter</kbd> para el siguiente resultado o <kbd>Shift</kbd> + <kbd>Enter</kbd> para el anterior. También puede utilizar las flechas en la pantalla. La lista envuelve en ambas direcciones. |
 | Volver a los temas que abriste | Borrar el cuadro de búsqueda o elegir Contenidos. La guía restaura las secciones que estaban abiertas antes de buscar. |
 

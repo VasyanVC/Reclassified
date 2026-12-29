@@ -69,7 +69,7 @@ Se manca un checkpoint salvato in precedenza, [proteggere il profilo originale](
 2. Controllare il trasferito ZIP se avete l'originale. Importa il tuo profilo non modificato ZIP attraverso i controlli del profilo. Configurazione del gioco gestisce i pacchetti di gioco separatamente. · [Controllare il trasferimento ZIP](#verifica-il-file-zip-prima-dellimportazione)
 3. Verificare che il profilo importato sia selezionato. Confermare l'edizione prima di premere Play e completare qualsiasi preparazione in sospeso.
 
-**Un numero dopo il nome è normale.** Le importazioni creano un giocatore separato. Ad esempio, un vecchio profilo senza soprannome salvato è elencato come Predefinito nell'archivio e può apparire come Predefinito (2) dopo l'importazione. Il tuo profilo originale mantiene il suo nome e il suo progresso. · `Default`
+**È normale vedere un numero dopo il nome.** L’importazione crea un giocatore separato. Per esempio, un vecchio profilo senza soprannome salvato compare come `Default` nell’archivio e può apparire come `Default (2)` dopo l’importazione. Il profilo originale mantiene nome e progressi.
 
 ### Verifica il file ZIP prima dell’importazione
 

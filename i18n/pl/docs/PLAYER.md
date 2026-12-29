@@ -23,7 +23,7 @@ Open Information on the home screen. Przewodnik zawiera 88 tematów pomocy i 25 
 
 | Za... | W polu wyszukiwania |
 | --- | --- |
-| Znajdź ustawienie | Wprowadź kilka słów z nagłówka lub opisu. Każdy wynik zawiera wszystkie słowa, w dowolnej kolejności. Spróbuj audio opóźnienia w języku angielskim. |
+| Znajdź ustawienie | Wpisz kilka słów z tytułu lub opisu. Każdy wynik zawiera wszystkie słowa w dowolnej kolejności. W angielskim interfejsie spróbuj wyszukać `audio delay`. |
 | Przegląd kilku meczów | Naciśnij <kbd>Enter</kbd> dla następnego wyniku lub <kbd>Shift</kbd> + <kbd>Enter</kbd> dla poprzedniego. Można również użyć strzałek na ekranie. Lista zawija się w obie strony. |
 | Wróć do tematów, które otworzyłeś | Wyczyść pole wyszukiwania lub wybierz Spis treści. Przewodnik przywraca sekcje, które były otwarte przed przeszukaniem. |
 

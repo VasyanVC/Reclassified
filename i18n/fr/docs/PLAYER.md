@@ -23,7 +23,7 @@ Ouvrez l'information sur l'écran d'accueil. Le guide contient 88 sujets d'aide 
 
 | Pour... | Dans la boîte de recherche |
 | --- | --- |
-| Trouver un réglage | Saisissez quelques mots du titre ou de la description. Chaque résultat contient tous les mots, dans n'importe quel ordre. Essayez le retard audio en anglais. |
+| Trouver un réglage | Saisissez quelques mots du titre ou de la description. Chaque résultat contient tous les mots, quel que soit leur ordre. Dans l’interface anglaise, essayez `audio delay`. |
 | Réviser plusieurs correspondances | Appuyez sur Entrée pour le résultat suivant ou Maj + Entrée pour le précédent. Vous pouvez également utiliser les flèches à l'écran. La liste s'enroule dans les deux sens. · <kbd>Enter</kbd> · <kbd>Shift</kbd> · <kbd>Enter</kbd> |
 | Retourner aux sujets que vous avez ouverts | Effacez la boîte de recherche ou choisissez Contenu. Le guide restaure les sections qui étaient ouvertes avant que vous cherchiez. |
 

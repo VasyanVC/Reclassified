@@ -69,7 +69,7 @@ Jeśli brakuje wcześniej zapisanego punktu kontrolnego, przed kontynuowaniem na
 2. Sprawdź przeniesiony ZIP, jeśli masz oryginał. Importuj swój niezmodyfikowany profil ZIP poprzez sterowanie profilem. Konfiguracja gry obsługuje pakiety gier oddzielnie. · [Sprawdź przesyłany ZIP](#sprawdź-archiwum-zip-przed-importem)
 3. Sprawdź, czy importowany profil jest zaznaczony. Potwierdź wydanie przed naciśnięciem Odtwarzaj i ukończ wszelkie oczekujące przygotowania.
 
-**Numer po nazwie jest normalny.** Import tworzyć oddzielny gracz. Na przykład, starszy profil bez zapisanego pseudonimu jest wymieniony jako Domyślny w archiwum i może pojawić się jako Domyślny (2) po imporcie. Twój oryginalny profil zachowuje swoją nazwę i postęp. · `Default`
+**Liczba po nazwie jest normalna.** Import tworzy osobnego gracza. Starszy profil bez zapisanego pseudonimu widnieje w archiwum jako `Default` i po imporcie może się pojawić jako `Default (2)`. Oryginalny profil zachowuje nazwę i postępy.
 
 ### Sprawdź archiwum ZIP przed importem
 

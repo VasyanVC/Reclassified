@@ -266,6 +266,11 @@ guides = root / 'docs/guide'
 # chosen language, even when it targets a section rather than a whole file.
 import csv
 
+# An inline command or path must be safe to copy verbatim.
+def literals(content):
+    body = re.sub(r'^```[^\n]*\n.*?^```$', '', content, flags=re.M | re.S)
+    return set(re.findall(r'`([^`\n]+)`', body))
+
 def localized(code, name):
     return root / name if code == 'en' else root / 'i18n' / code / name
 
@@ -296,6 +301,11 @@ for article in articles:
             elif target not in {localized(code, name) for name in articles} and target in docs and '.github' not in target.parts:
                 errors.append((code, str(article), 'unexpected language change', str(target)))
         if code != 'en':
+            if any('<img ' in token or '<picture>' in token for token in literals(text)):
+                errors.append((code, str(article), 'markup inside inline code'))
+            for token in literals(original) - literals(text):
+                if re.search(r'[a-zA-Z]', token):
+                    errors.append((code, str(article), 'check literal', token))
             original_links = sorted(re.findall(r'(?:\]\(|href=")(https://[^")]+)', original))
             localized_links = sorted(re.findall(r'(?:\]\(|href=")(https://[^")]+)', text))
             if not set(original_links) <= set(localized_links):
