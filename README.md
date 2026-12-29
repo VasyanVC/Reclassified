@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Reclassified</strong> is an unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>It uses static recompilation to bring the original PlayStation Vita version of <strong>Call of Duty: Black Ops Declassified</strong> to multiple platforms.</p>
 
-<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="docs/author-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="docs/nativ-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &#8201;|&#8201; AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="docs/glm-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(ZCode)</a>&#8239;, <a href="https://github.com/deepseek-ai"><img src="docs/deepseek-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><img src="docs/opencode-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)&#8239;, and&nbsp;<a href="https://chatgpt.com/"><img src="docs/chatgpt-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;ChatGPT</a> (<a href="https://github.com/codex"><img src="docs/codex-mini.svg" width="21" height="21" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
+<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="docs/author-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="docs/nativ-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &#8201;|&#8201; AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="docs/glm-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;GLM</a> (<a href="https://zcode.z.ai/en"><img src="docs/zcode-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="docs/deepseek-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><img src="docs/opencode-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)&#8239;, and&nbsp;<a href="https://chatgpt.com/"><img src="docs/chatgpt-mini.svg" width="21" height="21" align="absmiddle" alt=""/>&nbsp;ChatGPT</a> (<a href="https://github.com/codex"><img src="docs/codex-mini.svg" width="21" height="21" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
 > [!IMPORTANT]
 > **No public build yet.** Only the Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
@@ -22,16 +22,16 @@
 
 ## Compatibility
 
-🖥️ **[Windows requirements](docs/Installation.md#requirements)** · 8 GB RAM test target · Vulkan · WebView2
+<img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **[Windows requirements](docs/Installation.md#requirements)** · 8 GB RAM test target · Vulkan · WebView2
 
 | Platform | Status | Test results and plans |
 | --- | --- | --- |
-| 🪟 **Windows x64** | Internal build | [Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
-| 🐧 **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
-| 🍎 **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
-| 🎮 **Nintendo Switch** | Planned | We plan to evaluate the [original Nintendo Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after completing the Linux and macOS ports. |
-| 📱 **Android** | Planned | Work on [Android](docs/ROADMAP.md#11-plan-the-android-port) is planned after the Nintendo Switch port. |
-| 🎮 **Wii U** | Tentative | A [Wii U port](docs/ROADMAP.md#after-android) is a possibility after Android. |
+| <img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **Windows x64** | Internal build | [Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| <img src="docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **Linux x86-64** | Planned | [Ubuntu 24.04 LTS with Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) is the first target. |
+| <img src="docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **macOS** | Planned | [Apple Silicon with Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon) is the first target. |
+| <img src="docs/nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **Nintendo Switch** | Planned | We plan to evaluate the [original Nintendo Switch](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after completing the Linux and macOS ports. |
+| <img src="docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **Android** | Planned | Work on [Android](docs/ROADMAP.md#11-plan-the-android-port) is planned after the Nintendo Switch port. |
+| <img src="docs/wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/> **Wii U** | Tentative | A [Wii U port](docs/ROADMAP.md#after-android) is a possibility after Android. |
 
 <sub>No release dates have been announced. [Development sequence](docs/ROADMAP.md#platform-sequence) · [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
 
