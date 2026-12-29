@@ -1,0 +1,182 @@
+# Información del lanzador
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › Información</sub>
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Information.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Information.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/Information.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Information.md) **[<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](Information.md)** [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Information.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Information.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Information.md)
+
+📚 [Guía completa](../../../docs/guide/es.md)
+
+Abre Información en la pantalla de inicio. Las diez secciones siguientes aparecen en el mismo orden que en el lanzador. Elige un tema para abrir la guía correspondiente a la versión interna. El lanzador ofrece los mismos temas en inglés, francés, alemán, italiano, japonés, polaco, ruso y español.
+
+**Búsqueda sin conexión** · Escribe unas palabras en el lanzador. Pulsa <kbd>Enter</kbd> para ir a la siguiente coincidencia o <kbd>Shift</kbd> + <kbd>Enter</kbd> para volver a la anterior. Para abrir las páginas externas necesitas conexión.
+
+📖 [Versión de texto](Information.txt) · [Hoja de ruta del desarrollo](ROADMAP.md#orden-de-desarrollo-por-plataforma)
+
+**Accesos rápidos** · [Conoce al desarrollador](Projects.md#desarrollador) · [Elige una edición](Editions.md#buscar-un-idioma-del-juego) · [Buscar ajustes](Settings.csv) · [Informar de un problema de traducción](Feedback.md#informar-de-un-problema-de-idioma) · [Obtener ayuda](../SUPPORT.md#soluciones-por-síntoma)
+
+## Secciones
+
+[Sinopsis](#resumen-y-primeros-pasos) · [Compatibilidad](#compatibilidad-y-rendimiento) · [Instalación](#configuración-e-inicio) · [Ajustes](#ajustes-del-juego-en-pc) · [Superposición](#interfaz-y-ajustes-en-el-juego)
+
+[Perfiles](#perfil-y-progreso) · [Desarrollador](#mi-trabajo-en-el-proyecto) · [Tecnología](#tecnología-y-datos) · [Derechos](#derechos-y-condiciones) · [Avisos](#textos-y-avisos-de-licencia)
+
+## Resumen y primeros pasos
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L62)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Diferencias entre la versión para PC y la original de <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#qué-ha-cambiado-respecto-a-la-versión-de-playstation-vita) | Compara los controles, los perfiles y los ajustes de imagen de la versión para PC. |
+| [Antes del primer inicio](TECHNOLOGY.md#antes-del-primer-inicio) | Comprueba que el ID del título coincida con el de tu copia y verifica por separado el juego y el software del sistema. |
+| [Comprobar los cambios durante la partida](PLAYER.md#comprobar-los-cambios-durante-la-partida) | Si hace falta, pausa primero la partida. Compara el efecto de un solo cambio en la misma escena y comprueba el perfil activo. |
+| [Diagnosticar y comunicar errores](Profiles.md#cuando-los-resultados-difieren) | Comprueba si se repite el tirón y anota lo ocurrido. |
+
+## Compatibilidad y rendimiento
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L124)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Plataformas y requisitos](Installation.md#plataformas-y-requisitos) | Consulta la versión actual y las [fases de desarrollo](ROADMAP.md#orden-de-desarrollo-por-plataforma). |
+| [Guía de hardware para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#guía-de-hardware-para-windows) | **Versión actual** · Compara el equipo de prueba de 16 GB con el objetivo de 8 GB, aún sin verificar. |
+| [Rendimiento y tiempo por fotograma](Installation.md#rendimiento-y-tiempo-por-fotograma) | Repite dos veces el mismo recorrido y comprueba si hay picos en el tiempo por fotograma. |
+| [Plan de pruebas para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#plan-de-pruebas-para-linux) | **Previsto** · Consulta la configuración propuesta para la primera prueba. |
+| [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS y <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-y-apple-silicon) | **Previsto** · Consulta los objetivos de memoria y shaders y los planes para Vita Sync. |
+| [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch original](Installation.md#nintendo-switch-original) | **Previsto** · Distingue la adaptación para consola de las indicaciones del mando que aparecen en PC. |
+
+## Configuración e inicio
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L246)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Inicio y personalización](Installation.md#inicio-y-personalización) | Crea un perfil y reanuda la configuración si se interrumpe. |
+| [Objetivos y distribución del proyecto](Projects.md#objetivos-y-distribución-del-proyecto) | Descubre por qué otros juegos no pueden usar este entorno de ejecución. |
+| [Apoyo voluntario al autor](Projects.md#apoyo-voluntario-al-autor) | Comprueba la identidad del creador y busca tu nombre en el panel de colaboradores. |
+| [Configuración del PC con <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 o Windows 10](Installation.md#configuración-del-pc-con-windows-11-o-windows-10) | Comprueba qué incluye el paquete y qué necesitas conseguir por separado. |
+| [Mantenimiento y actualizaciones del proyecto](Projects.md#mantenimiento-y-actualizaciones-del-proyecto) | Haz una copia de seguridad de tu perfil antes de cambiar de versión. |
+| [Tu copia del juego y el software del sistema](Installation.md#tu-copia-del-juego-y-el-software-del-sistema) | Verifica los archivos instalados y localiza las copias de trabajo. |
+| [Menú principal y pasos para iniciar el juego](Installation.md#menú-principal-y-pasos-para-iniciar-el-juego) | Descubre por qué Jugar no está disponible o cómo avanzar y retroceder en la música del menú. |
+| [Preparación del juego y verificación de versiones](Installation.md#preparación-del-juego-y-verificación-de-versiones) | Elige, importa o cambia de edición sin mezclar regiones. |
+| [Importar archivos ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR y PKG](Installation.md#importar-archivos-zip-7z-rar-y-pkg) | Elige una carpeta o un paquete y gestiona archivos comprimidos dentro de otros archivos. |
+| [Límites de importación y archivos temporales](Installation.md#límites-de-importación-y-archivos-temporales) | Consulta el número máximo de entradas, el espacio temporal necesario y el tiempo límite de extracción. |
+| [Descarga e instalación del software del sistema](Installation.md#descarga-e-instalación-del-software-del-sistema) | Pulsa Descargar o verifica un archivo PUP local sin conexión. Esta versión solo admite la 3.74. |
+| [Idioma del lanzador, idioma del juego y región](Installation.md#idioma-del-lanzador-idioma-del-juego-y-región) | Cambia el idioma de los menús independientemente de los idiomas disponibles para los diálogos. |
+| [Almacenamiento, archivos de trabajo y copias de seguridad](Installation.md#almacenamiento-archivos-de-trabajo-y-copias-de-seguridad) | Localiza los archivos en la base de datos antes de moverlos o hacer una copia de seguridad. |
+| [Shaders, caché y preparación para el inicio](TECHNOLOGY.md#shaders-caché-y-preparación-para-el-inicio) | Consulta el indicador de estado tras preparar el juego. |
+| [Cómo se compilan los shaders](TECHNOLOGY.md#cómo-se-compilan-los-shaders) | Comprueba cuándo debes repetir la compilación al cambiar la escala de renderizado. |
+
+## Ajustes del juego en PC
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L591)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Ajustes del juego en PC](PLAYER.md#ajustes-del-juego-en-pc) | Encuentra el panel adecuado para ajustar un dispositivo, la imagen o el sonido. |
+| [Pantalla, frecuencia de fotogramas y campo de visión](PLAYER.md#pantalla-frecuencia-de-fotogramas-y-campo-de-visión) | Elige una pantalla y compara el campo de visión y el color. |
+| [Gráficos, filtrado y nitidez](PLAYER.md#gráficos-filtrado-y-nitidez) | Compara los preajustes, el detalle de las texturas, las sombras y la reconstrucción de imagen. |
+| [Elegir la configuración de la imagen](PLAYER.md#elegir-la-configuración-de-la-imagen) | Ajusta por separado la resolución, el filtrado y la nitidez. |
+| [Supervisión e interpretación de métricas](PLAYER.md#supervisión-e-interpretación-de-métricas) | Distingue los valores de la vista previa de las mediciones realizadas durante la partida. |
+| [Teclado, ratón e indicaciones en pantalla](PLAYER.md#teclado-ratón-e-indicaciones-en-pantalla) | Reasigna una acción o restablece una sola asignación modificada. |
+| [Mando, palancas, movimiento y vibración](PLAYER.md#mando-palancas-movimiento-y-vibración) | Elige el conjunto de símbolos que corresponda a tu dispositivo y prueba sus sensores. |
+| [Editor del HUD, favoritos y preajustes](PLAYER.md#editor-del-hud-favoritos-y-preajustes) | Compara los diseños y guarda un preajuste con nombre. |
+| [Eventos del HUD y cómo omitir vídeos](PLAYER.md#eventos-del-hud-y-cómo-omitir-vídeos) | Comprueba qué indicaciones aparecen con cada evento y qué ocurre al mantener pulsado el botón para omitir. |
+| [Audio, muestras y sincronización](PLAYER.md#audio-muestras-y-sincronización) | Selecciona una salida, prueba los canales y ajusta el retardo. |
+
+## Interfaz y ajustes en el juego
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L878)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Abrir la superposición y cambiar su tamaño](PLAYER.md#abrir-la-superposición-y-cambiar-su-tamaño) | Usa el atajo actual y cambia el tamaño del panel sin modificar el del HUD. |
+| [Atajo de la superposición y dispositivo de entrada](PLAYER.md#atajo-de-la-superposición-y-dispositivo-de-entrada) | Asigna un atajo distinto a cada fuente de entrada. |
+| [Acciones, asignaciones e iconos](PLAYER.md#acciones-asignaciones-e-iconos) | Busca qué tecla o botón tienes asignado a una acción de la guía. |
+| [Pantalla, audio y supervisión durante la partida](PLAYER.md#pantalla-audio-y-supervisión-durante-la-partida) | Actualiza la lista de dispositivos durante la partida y comprueba qué opciones requieren la versión 1.02. |
+| [Progreso y guías de trofeos](Profiles.md#progreso-y-guías-de-trofeos) | Consulta el contador y quita los dos filtros de trofeos. |
+| [Guardar, cancelar y restablecer](PLAYER.md#guardar-cancelar-y-restablecer) | Distingue entre restablecer un ajuste y descartar todos los cambios pendientes. |
+
+## Perfil y progreso
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L995)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Perfiles, archivos y restablecimiento](Profiles.md#perfiles-archivos-y-restablecimiento) | Cambia de jugador y exporta una copia de seguridad privada. |
+| [Contenido de un archivo de perfil](Profiles.md#contenido-de-un-archivo-de-perfil) | Revisa el manifiesto y comprueba qué se queda en el PC de origen. |
+| [Qué ocurre al restablecer el progreso](Profiles.md#qué-ocurre-al-restablecer-el-progreso) | Comprueba exactamente a qué registros afecta el restablecimiento. |
+| [Tiempo de juego y estadísticas](Profiles.md#tiempo-de-juego-y-estadísticas) | Consulta los totales sin contar dos veces el mismo evento. |
+| [Colección de trofeos y estado de cada uno](Profiles.md#colección-de-trofeos-y-estado-de-cada-uno) | Comprueba los trofeos desbloqueados en local y el atajo de la notificación. |
+| [Cómo interpretar las fechas de los trofeos y el tiempo de juego](Profiles.md#cómo-interpretar-las-fechas-de-los-trofeos-y-el-tiempo-de-juego) | Aprende a interpretar las fechas en blanco, las zonas horarias y las duraciones. |
+| [Enlaces sobre trofeos y guías de terceros](Profiles.md#enlaces-sobre-trofeos-y-guías-de-terceros) | Consulta qué guía externa se abre desde cada interfaz. |
+| [Trucos, entrenamiento y cambios en el progreso](Profiles.md#trucos-entrenamiento-y-cambios-en-el-progreso) | Distingue los efectos temporales de los cambios en los registros que se mantienen al salir. |
+| [Cómo se aplican los modificadores locales](Profiles.md#cómo-se-aplican-los-modificadores-locales) | Termina la práctica y vuelve a tu partida guardada principal. |
+
+## Mi trabajo en el proyecto
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1195)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Mi trabajo en el proyecto](Projects.md#historia-del-proyecto) | Conoce las funciones del desarrollador y la aportación del equipo del proyecto original. |
+
+## Tecnología y datos
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1295)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Recompilación estática paso a paso](TECHNOLOGY.md#recompilación-estática-paso-a-paso) | Sigue la traducción de las instrucciones de la consola a código nativo. |
+| [Memoria, llamadas al sistema y compatibilidad](TECHNOLOGY.md#memoria-llamadas-al-sistema-y-compatibilidad) | Descubre cómo proporciona el entorno de ejecución los servicios que usa este juego. |
+| [De la llamada de dibujo al fotograma](TECHNOLOGY.md#de-la-llamada-de-dibujo-al-fotograma) | Sigue la creación de un fotograma desde una orden del juego hasta la imagen renderizada. |
+| [Ingeniería inversa y recompilación estática](TECHNOLOGY.md#ingeniería-inversa-y-recompilación-estática) | Distingue la traducción del código de la recuperación del código fuente original. |
+| [<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Cómo funciona](TECHNOLOGY.md#cómo-funciona) | Distingue las tareas de compilación de la preparación local. |
+| [Procedencia del código y herramientas de desarrollo](TECHNOLOGY.md#procedencia-del-código-y-herramientas-de-desarrollo) | Identifica las dependencias del entorno de ejecución, de la interfaz y del proceso de compilación. |
+| [Tipografía del lanzador, del HUD y de los botones](TECHNOLOGY.md#tipografía-del-lanzador-del-hud-y-de-los-botones) | Averigua de dónde proceden las tipografías y cómo se sustituyen cuando faltan. |
+| [Proyectos analizados y sus diferencias](Projects.md#proyectos-analizados-y-sus-diferencias) | Distingue los proyectos de referencia de los componentes que se usan en el proyecto. |
+| [Recompiladores y SDK analizados](Projects.md#recompiladores-y-sdk-analizados) | Compara métodos de traducción de código y enfoques de diseño del entorno de ejecución. |
+| [Certificados, firmas digitales y verificación de archivos](../SUPPORT.md#certificados-firmas-digitales-y-verificación-de-archivos) | Comprueba quién publica el archivo y compara su suma de verificación con la publicada para esa versión. |
+| [Acceso a Internet, registro y suscripciones](../SUPPORT.md#acceso-a-internet-registro-y-suscripciones) | Comprueba qué funciona sin conexión y qué usa la red. |
+| [Datos, privacidad y redes](../SUPPORT.md#datos-privacidad-y-redes) | Revisa los datos locales, la privacidad de las capturas de pantalla y el [plan para el modo multijugador](ROADMAP.md#multijugador). |
+| [Dónde se procesan los datos y quién tiene acceso](../SUPPORT.md#dónde-se-procesan-los-datos-y-quién-tiene-acceso) | Descubre cómo funcionan los permisos locales y las carpetas sincronizadas con la nube. |
+| [Actualizaciones, descargas y sitios externos](../SUPPORT.md#actualizaciones-descargas-y-sitios-externos) | Revisa las solicitudes automáticas, las descargas manuales y los intervalos entre reintentos. |
+
+## Derechos y condiciones
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1589)</sub>
+
+| En Información | Qué puedes hacer |
+| --- | --- |
+| [Contenido del proyecto](Rights.md#contenido-del-proyecto) | Distingue los archivos del repositorio, el material preliminar y tu propia copia del juego. |
+| [Cómo colaborar](Rights.md#cómo-colaborar) | Informa de un problema sin adjuntar archivos privados. |
+| [Uso personal y distribución](Rights.md#uso-personal-y-distribución) | Consulta los límites del uso personal. |
+| [Informes, vídeos y complementos](Rights.md#informes-vídeos-y-complementos) | Revisa las capturas de pantalla, las grabaciones y los archivos antes de publicarlos. |
+| [Herramientas de IA para el desarrollo](AI.md#herramientas-de-ia-para-el-desarrollo) | Descubre cómo usó el desarrollador cada herramienta. |
+| [Derechos de adaptación y distribución](Rights.md#derechos-de-adaptación-y-distribución) | Comprueba qué requisitos faltan por cumplir antes de publicar una adaptación. |
+| [Créditos, derechos y licencias](Rights.md#créditos-derechos-y-licencias) | Identifica al autor y la licencia del componente correspondiente. |
+| [Juego, plataformas y marcas comerciales](Rights.md#juego-plataformas-y-marcas-comerciales) | Consulta los créditos del juego original y los nombres de las plataformas. |
+| [Versiones y condiciones de uso de los componentes](TECHNOLOGY.md#versiones-y-condiciones-de-uso-de-los-componentes) | Busca el aviso correspondiente a cada componente. |
+| [Capturas de pantalla, logotipos, sonido y recursos del HUD](Rights.md#capturas-de-pantalla-logotipos-sonido-y-recursos-del-hud) | Comprueba la procedencia del material que piensas compartir. |
+| [Modificaciones y optimización](Profiles.md#modificaciones-y-optimización) | Compara los ajustes integrados con las propuestas de modos de campaña y escenas cinematográficas. |
+| [Derechos sobre los complementos y condiciones de publicación](Rights.md#derechos-sobre-los-complementos-y-condiciones-de-publicación) | Revisa las condiciones propuestas para los complementos y su alcance. |
+| [Publicación fuera de <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Rights.md#publicación-fuera-de-github) | Consulta las condiciones del autor para alojar copias en otros sitios. |
+| [Versiones publicadas, código fuente y lanzadores de terceros](../SUPPORT.md#versiones-publicadas-código-fuente-y-lanzadores-de-terceros) | Identifica la versión publicada exacta, su procedencia y quién la distribuye. |
+| [Distribución y paquetes de terceros](Rights.md#distribución-y-paquetes-de-terceros) | Consulta qué puede contener un paquete de terceros. |
+| [Utilización, garantías y responsabilidad](Rights.md#utilización-garantías-y-responsabilidad) | Consulta los límites de compatibilidad y asistencia. |
+| [Interoperabilidad y límites de uso del código](Rights.md#interoperabilidad-y-límites-de-uso-del-código) | Descubre por qué importan la finalidad y la divulgación de información. |
+| [Recompilación e interoperabilidad en la jurisprudencia](Rights.md#recompilación-e-interoperabilidad-en-la-jurisprudencia) | Consulta ejemplos sobre interfaces y funciones. |
+| [Normas internacionales y resoluciones judiciales](Rights.md#normas-internacionales-y-resoluciones-judiciales) | Busca los tratados y las resoluciones citados. |
+| [Compatibilidad, modificaciones y licencias](Rights.md#compatibilidad-modificaciones-y-licencias) | Explora los casos según la cuestión que abordan. |
+| [Casos sobre programas informáticos y licencias](Rights.md#casos-sobre-programas-informáticos-y-licencias) | Busca casos sobre modificaciones de software y condiciones de licencia. |
+| [Casos sobre interfaces, presentación y propósito](Rights.md#casos-sobre-interfaces-presentación-y-propósito) | Consulta ejemplos relacionados con la presentación visual. |
+| [Antes de compartir archivos o publicar una compilación](Rights.md#antes-de-compartir-archivos-o-publicar-una-compilación) | Revisa el contenido del paquete y elimina los datos personales. |
+
+## Textos y avisos de licencia
+
+<sub>[Leer esta sección en texto sin formato](Information.txt#L2195)</sub>
+
+[Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
+
+---
+
+<sub>[↑ Secciones](#secciones) · [Todas las guías](README.md) · [Avisar de un error en la documentación](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>

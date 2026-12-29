@@ -1,0 +1,59 @@
+# Mentions légales des composants
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Notices.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Notices.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/Notices.md) **[<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](Notices.md)** [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Notices.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Notices.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Notices.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Notices.md)
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#premiers-pas) › [Tous les guides](README.md) › [🧩 Référence du projet](README.md#référence-du-projet)</sub>
+
+Sélectionnez un composant pour ouvrir son avis dans le [fichier original](../../../docs/NOTICES.txt). Le fichier texte suit l'ordre des 25 avis dans le lanceur interne. Les liens ci-dessous les regroupent par composante. Une liste identifie un élément utilisé dans le développement. Cela ne signifie pas que le ZIP inclut ce composant. Vérifiez quelle licence s'applique. · [Vérifier quelle licence s'applique](Rights.md#licence-du-dépôt)
+
+Vous cherchez une licence ? [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilation) · [Polices](#polices) · [Outils de compilation](#compilateur-et-outils-de-compilation) · [Lanceur <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#lanceur-windows) · [Graphismes](#plateforme-et-rendu-graphique)
+
+## Recompilation
+
+- [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ · <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL v2+](../../../docs/NOTICES.txt#L30)
+
+## Polices
+
+- [<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL OFL 1.1](../../../docs/NOTICES.txt#L372)
+- [<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Roboto Condensed · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL OFL 1.1](../../../docs/NOTICES.txt#L468)
+- [<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Outfit · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL OFL 1.1](../../../docs/NOTICES.txt#L564)
+
+## Interface, audio, entrées et rendu
+
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Cher ImGui](../../../docs/NOTICES.txt#L660)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9](../../../docs/NOTICES.txt#L684)
+- [<picture><img src="../../../docs/marks/kenney.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Kenney · Input Prompts](../../../docs/NOTICES.txt#L708)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monocyphe](../../../docs/NOTICES.txt#L738)
+- [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX](../../../docs/NOTICES.txt#L908)
+- [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR 3.1.6](../../../docs/NOTICES.txt#L932)
+- [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR 2.3.4](../../../docs/NOTICES.txt#L956)
+
+## Compilateur et outils de compilation
+
+- [<picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM · <picture><img src="../../../docs/marks/apache.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apache 2.0 with <picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM Exceptions](../../../docs/NOTICES.txt#L980)
+- [<picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python 3.14 · <picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw](../../../docs/NOTICES.txt#L1262)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;libffi · <picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw](../../../docs/NOTICES.txt#L1542)
+
+## Lanceur Windows
+
+- [<picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft WebView2 SDK 1.0.4370.26 · License](../../../docs/NOTICES.txt#L1566)
+- [<picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft WebView2 SDK 1.0.4370.26 · Notice](../../../docs/NOTICES.txt#L1596)
+- [<picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET 8.0.34 · License](../../../docs/NOTICES.txt#L1684)
+- [<picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET 8.0.34 · Third-party notices](../../../docs/NOTICES.txt#L1710)
+
+## Archives et médias
+
+- [<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip 26.05 · External](../../../docs/NOTICES.txt#L2985)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Zlib 1.3.1](../../../docs/NOTICES.txt#L3134)
+- [<picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;vgmstream · HE-VAG · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ISC](../../../docs/NOTICES.txt#L3157)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image](../../../docs/NOTICES.txt#L3173)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image_écriture](../../../docs/NOTICES.txt#L3211)
+
+## Plateforme et rendu graphique
+
+- [<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3](../../../docs/NOTICES.txt#L3249)
+- [<picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA](../../../docs/NOTICES.txt#L3270)
+
+---
+
+<sub>[↑ Retour à 🧩 Référence du projet](README.md#référence-du-projet) · [Tous les guides](README.md) · [Obtenir de l’aide](../SUPPORT.md#diagnostic-par-symptôme)</sub>

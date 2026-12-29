@@ -1,0 +1,182 @@
+# Informationen im Launcher
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › Informationen</sub>
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Information.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Information.md) **[<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](Information.md)** [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Information.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Information.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Information.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Information.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Information.md)
+
+📚 [Vollständiges Handbuch](../../../docs/guide/de.md)
+
+Öffne auf dem Startbildschirm „Informationen“. Die zehn Abschnitte unten stehen in derselben Reihenfolge wie im Launcher. Wähle ein Thema, um die zugehörige Anleitung für die interne Version zu öffnen. Der Launcher bietet dieselben Themen auf Englisch, Französisch, Deutsch, Italienisch, Japanisch, Polnisch, Russisch und Spanisch an.
+
+**Offline suchen** · Gib einige Wörter in den Launcher ein. Mit <kbd>Enter</kbd> springst du zum nächsten Treffer, mit <kbd>Shift</kbd> + <kbd>Enter</kbd> zum vorherigen. Für externe Seiten brauchst du eine Internetverbindung.
+
+📖 [Textversion](Information.txt) · [Entwicklungsplan](ROADMAP.md#reihenfolge-der-plattformen)
+
+**Direktlinks** · [Über den Entwickler](Projects.md#entwickler) · [Edition auswählen](Editions.md#eine-spielsprache-finden) · [Einstellungen durchsuchen](Settings.csv) · [Übersetzungsproblem melden](Feedback.md#ein-sprachproblem-melden) · [Hilfe erhalten](../SUPPORT.md#fehler-nach-symptom-suchen)
+
+## Abschnitte
+
+[Übersicht](#überblick-und-einstieg) · [Kompatibilität](#kompatibilität-und-leistung) · [Einrichtung](#einrichtung-und-start) · [Einstellungen](#spieleinstellungen-auf-dem-pc) · [Overlay](#overlay-und-einstellungen-im-spiel)
+
+[Profile](#profil-und-spielfortschritt) · [Entwickler](#meine-arbeit-am-projekt) · [Technologie](#technologie-und-daten) · [Rechte](#rechte-und-bedingungen) · [Rechtliche Hinweise](#lizenztexte-und-hinweise)
+
+## Überblick und Einstieg
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L61)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [So unterscheidet sich die PC-Version vom Original für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#was-sich-seit-der-version-für-playstation-vita-geändert-hat) | PC-Steuerung, Profile und Bildeinstellungen vergleichen. |
+| [Vor dem ersten Start](TECHNOLOGY.md#vor-dem-ersten-start) | Titel-ID mit der eigenen Spielkopie abgleichen und Spiel und Systemsoftware getrennt prüfen. |
+| [Änderungen im Spiel prüfen](PLAYER.md#änderungen-im-spiel-prüfen) | Bei Bedarf zuerst das Spiel pausieren. Die Wirkung einer einzelnen Änderung in derselben Szene vergleichen und das aktive Profil prüfen. |
+| [Fehler eingrenzen und melden](Profiles.md#wenn-ergebnisse-voneinander-abweichen) | Prüfen, ob ein Ruckler erneut auftritt, und den Ablauf festhalten. |
+
+## Kompatibilität und Leistung
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L120)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Plattformen und Systemanforderungen](Installation.md#plattformen-und-systemanforderungen) | Die aktuelle Version und die [Entwicklungsphasen](ROADMAP.md#reihenfolge-der-plattformen) prüfen. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Hardware](Installation.md#windows-hardware) | **Aktuelle Version** · Das Testsystem mit 16 GB RAM mit der noch ungeprüften Zielkonfiguration mit 8 GB RAM vergleichen. |
+| [Leistung und Framezeit](Installation.md#leistung-und-framezeit) | Dieselbe Strecke zweimal zurücklegen und auf Spitzen bei den Bildzeiten achten. |
+| [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux-Testplan](Installation.md#linux-testplan) | **Geplant** · Die vorgeschlagene Konfiguration für den ersten Test prüfen. |
+| [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS und <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-und-apple-silicon) | **Geplant** · Die Ziele für Speicher und Shader sowie die Pläne für Vita Sync prüfen. |
+| [Originale <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#originale-nintendo-switch) | **Geplant** · Die Portierung auf die Konsole von den Tastenhinweisen für Controller am PC unterscheiden. |
+
+## Einrichtung und Start
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L243)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Erster Start und Anpassung](Installation.md#erster-start-und-anpassung) | Ein Profil anlegen und eine unterbrochene Einrichtung fortsetzen. |
+| [Projektziele und Verbreitung](Projects.md#projektziele-und-verbreitung) | Erfahren, warum sich diese Laufzeitumgebung nicht für ein anderes Spiel eignet. |
+| [Freiwillige Unterstützung des Autors](Projects.md#freiwillige-unterstützung-des-autors) | Die Identität des Entwicklers prüfen und den eigenen Eintrag in der Unterstützerliste finden. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, Windows 10 und PC-Einrichtung](Installation.md#windows-11-windows-10-und-pc-einrichtung) | Prüfen, was im Paket enthalten ist und was zusätzlich benötigt wird. |
+| [Projektpflege und Updates](Projects.md#projektpflege-und-updates) | Vor dem Wechsel zu einer anderen Version das Profil sichern. |
+| [Dein Spiel und die Systemsoftware](Installation.md#dein-spiel-und-die-systemsoftware) | Installierte Dateien prüfen und die Arbeitskopien finden. |
+| [Hauptmenü und Startablauf](Installation.md#hauptmenü-und-startablauf) | Erfahren, warum „Spielen“ nicht verfügbar ist oder wie sich die Menümusik vor- und zurückspulen lässt. |
+| [Spieleinrichtung und Versionsprüfung](Installation.md#spieleinrichtung-und-versionsprüfung) | Eine Edition auswählen, importieren oder wechseln, ohne Dateien verschiedener Regionen zu vermischen. |
+| [ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR und PKG importieren](Installation.md#zip-7z-rar-und-pkg-importieren) | Einen Ordner oder ein Paket auswählen und mit verschachtelten Archiven umgehen. |
+| [Importgrenzen und temporäre Dateien](Installation.md#importgrenzen-und-temporäre-dateien) | Die Höchstzahl der Archiveinträge, den Platz für temporäre Dateien und das Zeitlimit zum Entpacken prüfen. |
+| [Herunterladen und Installieren von Systemsoftware](Installation.md#herunterladen-und-installieren-von-systemsoftware) | „Herunterladen“ wählen oder eine lokale PUP-Datei offline prüfen. Diese Version akzeptiert nur 3.74. |
+| [Launcher-Sprache, Spielsprache und Region](Installation.md#launcher-sprache-spielsprache-und-region) | Die Menüsprache unabhängig von den verfügbaren Dialogsprachen ändern. |
+| [Speicherplatz, Arbeitsdateien und Sicherungen](Installation.md#speicherplatz-arbeitsdateien-und-sicherungen) | Die Dateien vor dem Verschieben oder Sichern unter „Datenbank“ suchen. |
+| [Shader, Cache und Startbereitschaft](TECHNOLOGY.md#shader-cache-und-startbereitschaft) | Nach der Spielvorbereitung die Anzeige zur Startbereitschaft prüfen. |
+| [So funktioniert die Shader-Kompilierung](TECHNOLOGY.md#so-funktioniert-die-shader-kompilierung) | Prüfen, wann nach einer Änderung der Renderskalierung die Shader erneut vorbereitet werden müssen. |
+
+## Spieleinstellungen auf dem PC
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L587)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Spieleinstellungen auf dem PC](PLAYER.md#spieleinstellungen-auf-dem-pc) | Den passenden Bereich für Geräte-, Bild- oder Toneinstellungen finden. |
+| [Anzeige, Bildrate und Sichtfeld](PLAYER.md#anzeige-bildrate-und-sichtfeld) | Einen Bildschirm auswählen und die Einstellungen für Sichtfeld und Farbe vergleichen. |
+| [Grafik, Filterung und Schärfe](PLAYER.md#grafik-filterung-und-schärfe) | Voreinstellungen, Texturdetails, Schatten und Bildrekonstruktion vergleichen. |
+| [Bildeinstellungen wählen](PLAYER.md#bildeinstellungen-wählen) | Auflösung, Filterung und Nachschärfung einzeln anpassen. |
+| [Leistungswerte anzeigen und verstehen](PLAYER.md#leistungswerte-anzeigen-und-verstehen) | Vorschauwerte von Messwerten aus dem laufenden Spiel unterscheiden. |
+| [Tastatur, Maus und Tastenhinweise](PLAYER.md#tastatur-maus-und-tastenhinweise) | Einer Aktion eine neue Taste zuweisen oder eine einzelne geänderte Belegung zurücksetzen. |
+| [Controller, Sticks, Bewegungssensoren und Vibration](PLAYER.md#controller-sticks-bewegungssensoren-und-vibration) | Die passenden Tastensymbole für ein Gerät auswählen und seine Sensoren testen. |
+| [HUD-Editor, Favoriten und Voreinstellungen](PLAYER.md#hud-editor-favoriten-und-voreinstellungen) | Layouts vergleichen und eine Voreinstellung unter einem eigenen Namen speichern. |
+| [HUD-Ereignisse und Überspringen von Videos](PLAYER.md#hud-ereignisse-und-überspringen-von-videos) | Prüfen, welche Hinweise bei bestimmten Ereignissen erscheinen und wie das Überspringen durch Gedrückthalten einer Taste funktioniert. |
+| [Audio, Samples und Synchronisation](PLAYER.md#audio-samples-und-synchronisation) | Ein Ausgabegerät wählen, die Audiokanäle testen und den Tonversatz einstellen. |
+
+## Overlay und Einstellungen im Spiel
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L872)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Overlay öffnen und skalieren](PLAYER.md#overlay-öffnen-und-skalieren) | Das aktuelle Tastenkürzel verwenden und die Größe des Bedienfelds unabhängig vom HUD ändern. |
+| [Overlay-Taste und Eingabegerät](PLAYER.md#overlay-taste-und-eingabegerät) | Für jede Eingabequelle ein eigenes Kürzel festlegen. |
+| [Aktionen, Belegung und Symbole](PLAYER.md#aktionen-belegung-und-symbole) | Die Taste finden, die einer im Leitfaden beschriebenen Aktion derzeit zugewiesen ist. |
+| [Anzeige, Ton und Leistungsanzeige im Spiel](PLAYER.md#anzeige-ton-und-leistungsanzeige-im-spiel) | Die Geräteliste im laufenden Spiel aktualisieren und prüfen, welche Optionen Version 1.02 erfordern. |
+| [Trophäenfortschritt und Leitfäden](Profiles.md#trophäenfortschritt-und-leitfäden) | Den Zähler ablesen und beide Trophäenfilter aufheben. |
+| [Speichern, Abbrechen und Zurücksetzen](PLAYER.md#speichern-abbrechen-und-zurücksetzen) | Das Zurücksetzen eines einzelnen Werts vom Verwerfen aller noch nicht übernommenen Änderungen unterscheiden. |
+
+## Profil und Spielfortschritt
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L994)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Profile, Archive und Zurücksetzen](Profiles.md#profile-archive-und-zurücksetzen) | Den Spieler wechseln und eine private Sicherungskopie exportieren. |
+| [Inhalt eines Profilarchivs](Profiles.md#inhalt-eines-profilarchivs) | Das Manifest prüfen und feststellen, was auf dem ursprünglichen PC bleibt. |
+| [Was beim Zurücksetzen des Spielfortschritts passiert](Profiles.md#was-beim-zurücksetzen-des-spielfortschritts-passiert) | Genau prüfen, welche Einträge betroffen sind. |
+| [Spielzeit und Statistiken](Profiles.md#spielzeit-und-statistiken) | Die Gesamtwerte ablesen, ohne dasselbe Ereignis doppelt zu zählen. |
+| [Trophäensammlung und Freischaltstatus](Profiles.md#trophäensammlung-und-freischaltstatus) | Lokal freigeschaltete Trophäen und den Direktzugriff in der Benachrichtigung prüfen. |
+| [Datumsangaben bei Trophäen und Spielzeit verstehen](Profiles.md#datumsangaben-bei-trophäen-und-spielzeit-verstehen) | Leere Datumsfelder, Zeitzonen und Zeitangaben richtig deuten. |
+| [Trophäenlinks und Leitfäden von Drittanbietern](Profiles.md#trophäenlinks-und-leitfäden-von-drittanbietern) | Prüfen, welcher externe Leitfaden sich in der jeweiligen Oberfläche öffnet. |
+| [Cheats, Training und Änderungen am Spielfortschritt](Profiles.md#cheats-training-und-änderungen-am-spielfortschritt) | Vorübergehende Effekte von dauerhaft gespeicherten Änderungen an den Ergebnissen unterscheiden. |
+| [Wie lokale Modifikatoren angewendet werden](Profiles.md#wie-lokale-modifikatoren-angewendet-werden) | Das Training beenden und zum Hauptspielstand zurückkehren. |
+
+## Meine Arbeit am Projekt
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1194)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Meine Arbeit am Projekt](Projects.md#projekthintergrund) | Die Aufgaben des Entwicklers und den Beitrag des Teams von Project Nativ kennenlernen. |
+
+## Technologie und Daten
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1293)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Statische Rekompilierung Schritt für Schritt](TECHNOLOGY.md#statische-rekompilierung-schritt-für-schritt) | Nachvollziehen, wie die Prozessorbefehle der Konsole in nativen Code übersetzt werden. |
+| [Speicher, Systemaufrufe und Kompatibilität](TECHNOLOGY.md#speicher-systemaufrufe-und-kompatibilität) | Erfahren, wie die Laufzeitumgebung die vom Spiel benötigten Dienste bereitstellt. |
+| [Vom Zeichenbefehl zum Bild](TECHNOLOGY.md#vom-zeichenbefehl-zum-bild) | Die Entstehung eines Bildes vom Zeichenbefehl des Spiels bis zur fertigen Darstellung verfolgen. |
+| [Reverse Engineering und statische Rekompilierung](TECHNOLOGY.md#reverse-engineering-und-statische-rekompilierung) | Die Übersetzung von Code von der Wiederherstellung des ursprünglichen Quellcodes unterscheiden. |
+| [So funktioniert <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](TECHNOLOGY.md#so-funktioniert-reclassified) | Die Arbeitsschritte beim Erstellen des Builds von der Vorbereitung auf dem eigenen PC unterscheiden. |
+| [Herkunft des Codes und Entwicklungswerkzeuge](TECHNOLOGY.md#herkunft-des-codes-und-entwicklungswerkzeuge) | Die Abhängigkeiten der Laufzeitumgebung, der Benutzeroberfläche und des Build-Prozesses nachvollziehen. |
+| [Schriften für Launcher, HUD und Tasten](TECHNOLOGY.md#schriften-für-launcher-hud-und-tasten) | Die Herkunft der Schriften und die verwendeten Ersatzschriften ermitteln. |
+| [Untersuchte Projekte und ihre Unterschiede](Projects.md#untersuchte-projekte-und-ihre-unterschiede) | Als Referenz herangezogene Projekte von tatsächlich verwendeten Komponenten unterscheiden. |
+| [Untersuchte Recompiler und SDKs](Projects.md#untersuchte-recompiler-und-sdks) | Verschiedene Ansätze zur Codeübersetzung und zum Aufbau der Laufzeitumgebung vergleichen. |
+| [Zertifikate, digitale Signaturen und Dateiprüfung](../SUPPORT.md#zertifikate-digitale-signaturen-und-dateiprüfung) | Den Herausgeber prüfen und die Prüfsumme einer Datei mit dem veröffentlichten Wert vergleichen. |
+| [Internetzugang, Registrierung und Abonnements](../SUPPORT.md#internetzugang-registrierung-und-abonnements) | Erfahren, was offline funktioniert und welche Funktionen das Netzwerk nutzen. |
+| [Daten, Datenschutz und Netzwerk](../SUPPORT.md#daten-datenschutz-und-netzwerk) | Lokale Daten, den Schutz persönlicher Angaben auf Screenshots und die [Pläne für den Mehrspielermodus](ROADMAP.md#mehrspielermodus) prüfen. |
+| [Wo Daten verarbeitet werden und wer Zugriff hat](../SUPPORT.md#wo-daten-verarbeitet-werden-und-wer-zugriff-hat) | Lokale Zugriffsrechte und die Synchronisierung von Ordnern mit der Cloud verstehen. |
+| [Updates, Downloads und externe Websites](../SUPPORT.md#updates-downloads-und-externe-websites) | Automatische Anfragen, manuelle Downloads und die Abstände zwischen erneuten Versuchen prüfen. |
+
+## Rechte und Bedingungen
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1584)</sub>
+
+| Unter „Informationen“ | Möglichkeiten |
+| --- | --- |
+| [Lieferumfang](Rights.md#lieferumfang) | Die Dateien im Repository, die Inhalte der Vorschauversion und die eigene Spielkopie auseinanderhalten. |
+| [Freiwillige Hilfe](Rights.md#freiwillige-hilfe) | Ein Problem melden, ohne private Dateien beizufügen. |
+| [Eigennutzung und Weitergabe](Rights.md#eigennutzung-und-weitergabe) | Die Grenzen der privaten Nutzung prüfen. |
+| [Berichte, Videos und Mods](Rights.md#berichte-videos-und-mods) | Screenshots, Aufnahmen und Dateien vor dem Veröffentlichen prüfen. |
+| [KI-Werkzeuge für die Entwicklung](AI.md#ki-werkzeuge-für-die-entwicklung) | Erfahren, wie der Entwickler die einzelnen Werkzeuge eingesetzt hat. |
+| [Rechte zur Portierung und Verbreitung](Rights.md#rechte-zur-portierung-und-verbreitung) | Prüfen, welche Voraussetzungen für die Veröffentlichung einer Portierung noch fehlen. |
+| [Credits, Rechte und Lizenzen](Rights.md#credits-rechte-und-lizenzen) | Den jeweiligen Urheber und die Lizenz der Komponente ermitteln. |
+| [Spiel, Plattformen und Marken](Rights.md#spiel-plattformen-und-marken) | Die Angaben zu den Urhebern des Originalspiels und den Inhabern der Plattformnamen finden. |
+| [Versionen und Lizenzbedingungen der Komponenten](TECHNOLOGY.md#versionen-und-lizenzbedingungen-der-komponenten) | Den zu einer Komponente gehörenden Lizenzhinweis finden. |
+| [Screenshots, Logos, Ton und HUD-Elemente](Rights.md#screenshots-logos-ton-und-hud-elemente) | Die Herkunft des Materials prüfen, das weitergegeben werden soll. |
+| [Modifikationen und Optimierungen](Profiles.md#modifikationen-und-optimierungen) | Vorhandene Einstellungen mit Ideen für Kampagnenmodi und Zwischensequenzen vergleichen. |
+| [Rechte an Erweiterungen und Bedingungen für die Veröffentlichung](Rights.md#rechte-an-erweiterungen-und-bedingungen-für-die-veröffentlichung) | Die vorgeschlagenen Bedingungen für Erweiterungen und ihren Geltungsbereich prüfen. |
+| [Veröffentlichung außerhalb von <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Rights.md#veröffentlichung-außerhalb-von-github) | Die Bedingungen des Autors für die Bereitstellung auf Spiegelservern prüfen. |
+| [Veröffentlichungen, Quellcode und Launcher von Drittanbietern](../SUPPORT.md#veröffentlichungen-quellcode-und-launcher-von-drittanbietern) | Die genaue Version, ihre Herkunft und den Anbieter ermitteln. |
+| [Weitergabe und Pakete von Drittanbietern](Rights.md#weitergabe-und-pakete-von-drittanbietern) | Prüfen, was ein Paket eines Drittanbieters enthalten darf. |
+| [Verwendung, Gewährleistung und Haftung](Rights.md#verwendung-gewährleistung-und-haftung) | Die Grenzen der Kompatibilität und des Supports nachlesen. |
+| [Interoperabilität und Grenzen der Codenutzung](Rights.md#interoperabilität-und-grenzen-der-codenutzung) | Erfahren, warum der Verwendungszweck und die Offenlegung von Informationen wichtig sind. |
+| [Rekompilierung und Interoperabilität in der Rechtsprechung](Rights.md#rekompilierung-und-interoperabilität-in-der-rechtsprechung) | Beispiele zu Schnittstellen und Funktionsumfang ansehen. |
+| [Internationale Regeln und Gerichtsurteile](Rights.md#internationale-regeln-und-gerichtsurteile) | Die angeführten Abkommen und Gerichtsentscheidungen finden. |
+| [Kompatibilität, Änderungen und Lizenzierung](Rights.md#kompatibilität-änderungen-und-lizenzierung) | Gerichtsentscheidungen nach Fragestellung durchsuchen. |
+| [Urteile zu Software und Lizenzen](Rights.md#urteile-zu-software-und-lizenzen) | Urteile zu Änderungen an Software und zu Lizenzbedingungen finden. |
+| [Urteile zu Schnittstellen, Darstellung und Zweck](Rights.md#urteile-zu-schnittstellen-darstellung-und-zweck) | Beispiele zur visuellen Gestaltung prüfen. |
+| [Vor der Weitergabe von Dateien oder der Veröffentlichung einer Version](Rights.md#vor-der-weitergabe-von-dateien-oder-der-veröffentlichung-einer-version) | Den Paketinhalt prüfen und personenbezogene Daten entfernen. |
+
+## Lizenztexte und Hinweise
+
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2180)</sub>
+
+[Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
+
+---
+
+<sub>[↑ Abschnitte](#abschnitte) · [Alle Anleitungen](README.md) · [Fehler in der Dokumentation melden](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>

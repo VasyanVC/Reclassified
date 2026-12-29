@@ -1,0 +1,172 @@
+# 開発ロードマップ
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ROADMAP.md)**
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🧩 プロジェクト資料](README.md#プロジェクト資料)</sub>
+
+内部テストを行っているのは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版のみです。リリース日はまだ発表されていません。表から進捗状況別にタスクを探せます。番号はタスクを識別するためのもので、リリース順を示すものではありません。
+
+[📋 分野別の一覧表](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 進捗状況別のボード](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ プラットフォーム](#プラットフォーム別の開発順序) · [🌐 マルチプレイ](#マルチプレイ) · [テスト履歴](../CHANGELOG.md#テスト結果)
+
+| 状況 | 意味 | タスクに移動 |
+| --- | --- | --- |
+| ✅ **検証済み** | 該当するテストの結果を記録済みです。 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](#1-windows-x64-版のパッケージを検証する) · [エディション](#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](#3-作戦-1-のベンチマーク結果を比較する) |
+| 🔎 **要検証** | 今後、テストまたはレビューが必要です。 | [8 GB RAM](#4-メモリ-8-gb-の-pc-で性能を測定する) · [振動](#5-実機のコントローラーで振動をテストする) · [全編の通しプレイ](#6-地域版ごとに最後まで通してプレイする) · [リリース前の確認](#10-配布権とパッケージの内容を確認する) |
+| 🗓️ **計画中** | 開発を予定しています。リリース日は未定です。 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-linux-x86-64-での動作を評価する) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-android-への移植を計画する) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-apple-silicon-搭載機で-macos-版を評価する) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-初代-nintendo-switch-への移植の可能性を評価する) |
+
+💭 **未定** · Nintendo Switch 版の開発後に [<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植](#wii-u-への移植の可能性)を検討する可能性があります。現時点で作業予定はありません。
+
+## マルチプレイ
+
+🌐 マルチプレイは現在利用できません。<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。現在の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ではローカルプレイが可能です。オンラインモードやマッチメイキングサービスへの対応は未確定です。
+
+この計画は、オリジナル版のサーバー、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation へのサインイン、トロフィー同期の復旧を約束するものではありません。[現行版のネットワークアクセス](TECHNOLOGY.md#ローカルデータとネットワークアクセス) · [オフライン練習](Profiles.md#オフライン練習とローカル記録)
+
+## プラットフォーム別の開発順序
+
+```mermaid
+flowchart TD
+    W["Windows x64 · 内部テスト"] --> P["Linux x86-64 + Android + Mod"]
+    P --> M["macOS · Apple Silicon + Vita Sync"]
+    M --> S["初代 Nintendo Switch"]
+    S -.-> U["Wii U · 未定"]
+    P -.-> MP["マルチプレイ提供の可能性 · 日程未定"]
+    M -.-> MP
+```
+
+**各段階で**引き続きパフォーマンスと安定性を向上させ、ランチャーとそのインターフェースを改善します。
+
+| 段階 | プラットフォーム別の作業 | 並行して進める作業 |
+| --- | --- | --- |
+| 1 | <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86-64 と <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android | [Mod](Profiles.md#mod-と最適化) を開発します。キャンペーンの新モードやカットシーンの改善などの案があります。採用する内容はまだ決まっていません。 |
+| 2 | Apple Silicon 搭載機向け <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS 版 | Vita Sync を使った同期機能を追加する予定です。現行版では利用できません。 |
+| 3 | 初代 <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | 実機でメモリ使用量、グラフィック、操作を確認します。 |
+| その後に移植を検討する可能性あり | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | 現時点で作業予定はありません。 |
+
+点線は、[マルチプレイ](#マルチプレイ)の提供を開始する可能性がある 2 つの段階と、検討中の家庭用ゲーム機への移植を示します。リリース日を示すものではありません。
+
+<sub>[プラットフォーム別の動作要件](Installation.md#プラットフォーム) · [記録済みの結果](Performance.md) · [既知の制限](Feedback.md#既知の制限と未検証の項目)</sub>
+
+[改善を提案](Feedback.md#改善を提案) · [検討中の提案](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [議論の多い提案](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
+
+## 現行版
+
+### 1 Windows x64 版のパッケージを検証する
+
+**検証済み** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
+
+テスト用 PC にインストールした内部版で、ファイルの検証、ランチャーの起動、ゲームへの移行を確認しました。[プレビュー版のフォルダーだけでは動作せず、他のファイルも必要です](Installation.md#初回起動)。クリーンインストールは[リリース前の確認](#10-配布権とパッケージの内容を確認する)項目として残っています。
+
+[根拠と背景](../CHANGELOG.md#テスト結果)
+
+### 2 各 2 バージョン、全 4 エディションを検証する
+
+**検証済み** · エディション
+
+全 8 通りの組み合わせでパッケージの検証と[起動テスト](Editions.md#起動テスト)に合格しました。全編の通しプレイは別途記録しています。
+
+[根拠と背景](../README.md#互換性)
+
+### 3 作戦 1 のベンチマーク結果を比較する
+
+**検証済み** · パフォーマンス
+
+記録したフレーム時間は、最低動作要件や他のミッションの測定結果と区別して扱います。
+
+[根拠と背景](Performance.md)
+
+## PC での検証
+
+### 4 メモリ 8 GB の PC で性能を測定する
+
+**要検証** · パフォーマンス
+
+シェーダーのウォームアップ後に同じ区間をもう一度プレイします。フレーム時間の 99 パーセンタイル値、1% low FPS、メモリ使用量を測定します。毎回[同じシーンとテスト条件](Comparison.md#2-回のテスト結果を比較する)で測定してください。
+
+[根拠と背景](Performance.md) · [関連タスク 3](#3-作戦-1-のベンチマーク結果を比較する)
+
+### 5 実機のコントローラーで振動をテストする
+
+**要検証** · 操作
+
+実機でコントローラーの認識、ボタンの操作ガイド、フィードバックを確認します。
+
+[根拠と背景](PLAYER.md#操作) · [関連タスク 1](#1-windows-x64-版のパッケージを検証する)
+
+### 6 地域版ごとに最後まで通してプレイする
+
+**要検証** · エディション
+
+各回のエディション、パッチ、作戦、結果の再現性を記録します。
+
+[根拠と背景](Installation.md) · [関連タスク 2](#2-各-2-バージョン全-4-エディションを検証する)
+
+<a name="desktop-ports"></a>
+
+## 他のプラットフォームへの移植計画
+
+### 7 Linux x86-64 での動作を評価する
+
+**計画中** · プラットフォーム
+
+<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux への移植は <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発や Mod への対応と並行して進める予定です。まず <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS で <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan、プロフィールの保存先、入力機器の動作を確認します。
+
+[根拠と背景](Installation.md#プラットフォーム)
+
+<a name="after-nintendo-switch"></a>
+
+### 11 Android への移植を計画する
+
+**計画中** · プラットフォーム
+
+<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android への移植は <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版の開発や Mod への対応と並行して進める予定です。対応端末、動作要件、リリース日は未定です。
+
+[プラットフォームの概要](Installation.md#プラットフォーム) · [並行して進めるタスク 7](#7-linux-x86-64-での動作を評価する)
+
+### 8 Apple Silicon 搭載機で macOS 版を評価する
+
+**計画中** · プラットフォーム
+
+次の段階では Vita Sync との連携を計画し、M1 搭載の Mac で Metal を使って <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 版をテストします。必要な <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS の最低バージョンは未定です。
+
+[根拠と背景](Installation.md#プラットフォーム) · [第 1 段階 · タスク 7](#7-linux-x86-64-での動作を評価する) · [タスク 11](#11-android-への移植を計画する)
+
+<a name="after-the-linux-and-macos-ports"></a>
+
+## macOS への移植後
+
+### 9 初代 Nintendo Switch への移植の可能性を評価する
+
+**計画中** · プラットフォーム
+
+<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発後に家庭用ゲーム機への移植を計画しています。初代 <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch について、必要なメモリ容量、グラフィック、操作、配布条件を評価します。
+
+[根拠と背景](Installation.md#プラットフォーム) · [前のタスク 8](#8-apple-silicon-搭載機で-macos-版を評価する)
+
+<a name="after-android"></a>
+
+## Wii U への移植の可能性
+
+**未定** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
+
+Nintendo Switch 版の開発が完了した後に <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植を検討する可能性があります。このバージョンの開発やリリースを約束するものではありません。
+
+[前のタスク 9](#9-初代-nintendo-switch-への移植の可能性を評価する)
+
+## リリース前
+
+### 10 配布権とパッケージの内容を確認する
+
+**要検証** · リリース
+
+各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。一般公開日は未定です。
+
+[根拠と背景](Rights.md)
+
+---
+
+[はじめに](../README.md#はじめに) · [テスト結果](../CHANGELOG.md#テスト結果) · [テスト履歴](../CHANGELOG.md)
+
+---
+
+<sub>[↑ プロジェクト資料に戻る](README.md#プロジェクト資料) · [ガイド一覧](README.md) · [サポート](../SUPPORT.md#症状別の対処法)</sub>

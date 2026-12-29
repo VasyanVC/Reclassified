@@ -1,0 +1,172 @@
+# Дорожная карта
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ROADMAP.md)** [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/ROADMAP.md)
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#с-чего-начать) › [Все руководства](README.md) › [🧩 О проекте](README.md#о-проекте)</sub>
+
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 — единственная платформа на внутреннем тестировании. Даты выхода ещё не объявлены. Таблица помогает найти задачу по статусу. Нумерация задач служит для ссылок и не определяет порядок выхода версий.
+
+[📋 Таблица по направлениям](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Доска по статусам](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Платформы](#порядок-переноса-на-платформы) · [🌐 Мультиплеер](#мультиплеер) · [История проверок](../CHANGELOG.md#результаты-тестов)
+
+| Статус | Что это значит | Перейти к задаче |
+| --- | --- | --- |
+| ✅ **Проверено** | Результаты конкретной проверки зафиксированы. | [Пакет <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-проверить-пакет-windows-x64) · [Издания](#2-проверить-две-версии-каждого-из-четырёх-изданий) · [Тесты производительности](#3-сравнить-результаты-тестов-операции-1) |
+| 🔎 **Нужно проверить** | Нужны дополнительные тесты или проверка. | [8 ГБ ОЗУ](#4-замерить-производительность-на-пк-с-8-гб-озу) · [Вибрация](#5-проверить-вибрацию-на-физическом-геймпаде) · [Полные прохождения](#6-полностью-пройти-каждое-региональное-издание) · [Проверка перед релизом](#10-проверить-права-на-распространение-и-состав-пакета) |
+| 🗓️ **В планах** | Работа запланирована. Даты выхода пока нет. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-оценить-перенос-на-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-спланировать-перенос-на-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-оценить-перенос-на-macos-с-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-оценить-перенос-на-оригинальную-nintendo-switch) |
+
+💭 **Под вопросом** · Возможно, рассмотрим [порт на <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#возможный-порт-на-wii-u) после этапа <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. Решение о разработке ещё не принято.
+
+## Мультиплеер
+
+🌐 Мультиплеер пока недоступен. Его запуск возможен на этапе разработки версий для <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android вместе с модификациями или при переносе на <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. Сборка для <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows поддерживает локальную игру. Сетевые режимы и подбор игроков пока не подтверждены.
+
+Мы не обещаем восстановить оригинальные серверы, вход в <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation или синхронизацию трофеев. [Текущие сетевые функции](TECHNOLOGY.md#локальные-данные-и-доступ-к-сети) · [Тренировка без сети](Profiles.md#тренировка-без-сети-и-локальные-рекорды)
+
+## Порядок переноса на платформы
+
+```mermaid
+flowchart TD
+    W["Windows x64 · Внутренние тесты"] --> P["Linux x86-64 + Android + модификации"]
+    P --> M["macOS · Apple Silicon + Vita Sync"]
+    M --> S["Оригинальная Nintendo Switch"]
+    S -.-> U["Wii U · Под вопросом"]
+    P -.-> MP["Возможный запуск мультиплеера · даты нет"]
+    M -.-> MP
+```
+
+**На всех этапах** будем оптимизировать производительность, повышать стабильность и совершенствовать лаунчер и его интерфейс.
+
+| Этап | Работа над платформами | Параллельные задачи |
+| --- | --- | --- |
+| 1 | <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86-64 и <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android | Разработка модификаций. Среди идей — новые режимы кампании и улучшенные видеоролики. Окончательный список пока не определён. · [модификации](Profiles.md#модификации-и-оптимизация) |
+| 2 | <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS на Apple Silicon | Добавить синхронизацию через Vita Sync. В текущей сборке она недоступна. |
+| 3 | Оригинальная <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Проверить использование памяти, графику и управление на консоли. |
+| Возможный следующий порт | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Работы пока не запланированы. |
+
+Пунктир показывает два этапа, на которых возможен запуск [мультиплеер](#мультиплеер)а, и возможный порт на консоль. Дат выхода пока нет.
+
+<sub>[Требования к платформам](Installation.md#платформы) · [Результаты проверок](Performance.md) · [Известные ограничения](Feedback.md#известные-ограничения-и-пробелы-в-проверках)</sub>
+
+[Предложить улучшение](Feedback.md#предложить-улучшение) · [Открытые предложения](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Наиболее обсуждаемые предложения](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
+
+## Текущая сборка
+
+### 1 Проверить пакет Windows x64
+
+**Проверено** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
+
+На тестовом ПК внутренняя сборка прошла проверку файлов, запуск лаунчера и вход в игру. [Папка предварительной версии зависит от других файлов](Installation.md#первый-запуск). Чистая установка остаётся частью [проверки перед релизом](#10-проверить-права-на-распространение-и-состав-пакета).
+
+[Результаты и условия](../CHANGELOG.md#результаты-тестов)
+
+### 2 Проверить две версии каждого из четырёх изданий
+
+**Проверено** · Издания
+
+Все восемь сочетаний прошли проверку пакета и [тесты запуска](Editions.md#проверки-запуска). Полные прохождения учитываются отдельно.
+
+[Результаты и условия](../README.md#совместимость)
+
+### 3 Сравнить результаты тестов операции 1
+
+**Проверено** · Выступление
+
+Различайте замеры времени кадра, минимальные требования и результаты в других миссиях.
+
+[Результаты и условия](Performance.md)
+
+## Проверки на ПК
+
+### 4 Замерить производительность на ПК с 8 ГБ ОЗУ
+
+**Нужно проверить** · Выступление
+
+Повторите один маршрут после прогрева шейдеров. Измерьте 99-й перцентиль времени кадра, показатель 1% low FPS и потребление памяти. Используйте [одну и ту же сцену и условия](Comparison.md#сравнить-два-запуска) для каждого запуска.
+
+[Результаты и условия](Performance.md) · [Связанная задача 3](#3-сравнить-результаты-тестов-операции-1)
+
+### 5 Проверить вибрацию на физическом геймпаде
+
+**Нужно проверить** · Управление
+
+Проверьте обнаружение геймпада, подсказки кнопок и вибрацию на физическом устройстве.
+
+[Результаты и условия](PLAYER.md#управление) · [Связанная задача 1](#1-проверить-пакет-windows-x64)
+
+### 6 Полностью пройти каждое региональное издание
+
+**Нужно проверить** · Издания
+
+Запишите издание, патч, операцию и воспроизводимость для каждого запуска.
+
+[Результаты и условия](Installation.md) · [Связанная с этим задача 2](#2-проверить-две-версии-каждого-из-четырёх-изданий)
+
+<a name="desktop-ports"></a>
+
+## Планируемые порты
+
+### 7 Оценить перенос на Linux x86-64
+
+**В планах** · Платформы
+
+Перенос на <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux планируется параллельно с <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android и модификациями. Начнём с <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Проверим <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, пути к профилям и управление.
+
+[Результаты и условия](Installation.md#платформы)
+
+<a name="after-nintendo-switch"></a>
+
+### 11 Спланировать перенос на Android
+
+**В планах** · Платформы
+
+Порт на <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android планируется параллельно с <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux и модификациями. Список поддерживаемых устройств, системные требования и дата выхода пока не определены.
+
+[Платформы](Installation.md#платформы) · [Параллельная задача 7](#7-оценить-перенос-на-linux-x86-64)
+
+### 8 Оценить перенос на macOS с Apple Silicon
+
+**В планах** · Платформы
+
+На следующем этапе планируем интеграцию Vita Sync и тесты сборки <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 с <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal на <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac с чипом M1. Минимальную версию <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ещё предстоит определить.
+
+[Результаты и условия](Installation.md#платформы) · [Первый этап · Задача 7](#7-оценить-перенос-на-linux-x86-64) · [Задача 11](#11-спланировать-перенос-на-android)
+
+<a name="after-the-linux-and-macos-ports"></a>
+
+## После переноса на macOS
+
+### 9 Оценить перенос на оригинальную Nintendo Switch
+
+**В планах** · Платформы
+
+После <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS планируем перенос на консоль. Для оригинальной <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch нужно оценить требования к памяти, графику, управление и условия распространения.
+
+[Результаты и условия](Installation.md#платформы) · [Предыдущая задача 8](#8-оценить-перенос-на-macos-с-apple-silicon)
+
+<a name="after-android"></a>
+
+## Возможный порт на Wii U
+
+**Под вопросом** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
+
+После завершения этапа Nintendo Switch мы можем рассмотреть порт на <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U. Решение о разработке и выпуске этой версии пока не принято.
+
+[Предыдущая задача 9](#9-оценить-перенос-на-оригинальную-nintendo-switch)
+
+## Перед релизом
+
+### 10 Проверить права на распространение и состав пакета
+
+**Нужно проверить** · Релиз
+
+Проверить происхождение, лицензию, требования к исходному коду и риски для личных данных для каждого файла. На чистом ПК с <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows использовать только пакет для распространения, собственную копию игры и системное ПО. Проверить первый запуск, создание профиля, подготовку, запуск игры и возврат без доступа к папкам разработки. Дата публичного релиза пока не определена.
+
+[Результаты и условия](Rights.md)
+
+---
+
+[С чего начать](../README.md#с-чего-начать) · [Результаты тестов](../CHANGELOG.md#результаты-тестов) · [История проверок](../CHANGELOG.md)
+
+---
+
+<sub>[↑ Вернуться к разделу 🧩 О проекте](README.md#о-проекте) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>

@@ -178,9 +178,22 @@ def guide_marks(text):
     return "```".join(blocks)
 
 
+def language_buttons():
+    codes = "en ru de fr es it pl ja".split()
+    flags = "gb ru de fr es it pl jp".split()
+    names = "English Русский Deutsch Français Español Italiano Polski 日本語".split()
+    links = []
+    for code, flag, name in zip(codes, flags, names):
+        key = (f'<kbd><img src="marks/{flag}.svg" width="18" height="12" '
+               f'align="absmiddle" alt=""/>&nbsp;{name}</kbd>')
+        links.append(f"**[{key}](Setup.md)**" if code == "en" else f"[{key}](../i18n/{code}/docs/Setup.md)")
+    return " ".join(links)
+
+
 def guide():
     parts = [
         "# First launch by edition", "",
+        language_buttons(), "",
         "<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>", "",
         "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",

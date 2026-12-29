@@ -1,0 +1,66 @@
+Sección,Términos de búsqueda,Dónde buscar,Qué hacer
+Superposición,atajo asignación abrir cerrar,Controles → Botón para mostrar u ocultar la superposición,Selecciona Abrir / cerrar y asigna una tecla o un botón del mando al perfil activo.
+Superposición,campo de visión FOV voz canales no disponibles,Superposición durante la partida,Para ajustar el campo de visión y los canales de audio individuales desde la superposición se necesita la actualización 1.02 del juego.
+Superposición,cambiar tamaño ancho panel,Superposición durante la partida,Arrastra el borde derecho para ajustar el ancho entre el 70% y el 140%. Haz doble clic en el borde para volver al 100%.
+Superposición,pausar partida,Superposición durante la partida,"Si la escena lo requiere, pausa la partida por separado antes de modificar los ajustes."
+Superposición,guardar cambios deshacer cancelar,Perfil activo,"Los cambios de la superposición se guardan al instante. En el lanzador, Deshacer revierte el último cambio. En el cuadro Guardar cambios, selecciona Guardar para conservarlos o Cancelar para recuperar los ajustes anteriores y salir del panel."
+Superposición,nuevo dispositivo actualizar lista monitor auriculares,Superposición → Pantalla o Audio,Pulsa las flechas circulares para actualizar la lista. Pasa el puntero sobre una fila para leer el nombre completo del dispositivo y seleccionarlo.
+Supervisión,contador FPS ocultar,Lanzador → Gráficos → Supervisión,Elige FPS para ver un contador pequeño o Desactivado para ocultarlo.
+Supervisión,ritmo de fotogramas tirones picos,Superposición → Pantalla → Supervisión,Elige Ritmo de fotogramas en la superposición y repite el mismo recorrido tras preparar los shaders.
+Supervisión,tamaño escala,Lanzador → Gráficos → Supervisión,Ajusta el tamaño del indicador de rendimiento entre el 75% y el 150% sin cambiar el ancho de la superposición.
+Supervisión,posición contador minimapa solapamiento,Superposición → Pantalla → Supervisión,Mueve el contador en horizontal o vertical para que no tape el minimapa.
+Supervisión,uso de CPU GPU,Superposición → Pantalla → Supervisión,Usa Sistema para comparar el uso de recursos en la misma escena.
+Supervisión,compacto detallado tiempos,Superposición → Pantalla → Supervisión,Elige Compacto para no tapar el HUD o Detallado para consultar los tiempos.
+Gráficos,resolución fotogramas lentos,Gráficos,Baja la resolución interna un nivel y repite la misma escena con el mismo límite de FPS.
+Gráficos,AMD FSR versión aviso de shaders,Gráficos → AMD FSR,Selecciona 3.1.6 o 2.3.4 aunque FSR esté desactivado. Guarda y comprueba que los shaders estén listos.
+Gráficos,FSR imagen fantasma estelas píxeles,Gráficos → AMD FSR,Prueba Calidad o Native AA. Compara el mismo movimiento de cámara con FSR desactivado.
+Gráficos,FSR SMAA CAS bloqueados,Gráficos → AMD FSR,Desactiva FSR para desbloquear SMAA y el ajuste de nitidez CAS.
+Gráficos,calidad preajustes sombras personalizado,Gráficos,Compara dos opciones en la misma escena. Arrastra el separador y amplía la imagen a 2× o 4× antes de guardar.
+Gráficos,texturas modelos faltan niveles,Gráficos,La versión 1.02 añade cinco niveles de detalle para texturas y modelos. La versión 1.00 no incluye estos ajustes.
+Gráficos,dispositivo de renderizado GPU SwiftShader,Gráficos,Usa Auto o selecciona la GPU. SwiftShader usa la CPU para el diagnóstico.
+Gráficos,SMAA bordes dentados,Gráficos,Desactiva FSR y compara los bordes finos con los niveles 1–4 de SMAA antes de aumentar la nitidez.
+Gráficos,CAS nitidez halos,Gráficos,Reduce la nitidez si aparecen contornos brillantes. Ponla a cero para desactivar el efecto.
+Gráficos,filtrado texturas,Gráficos,Compara las superficies con el mismo ángulo de cámara. El filtrado llega hasta 16×.
+Pantalla,gamma sombras luces,Pantalla,Mueve el separador de la comparación en una escena con rincones oscuros y un cielo luminoso.
+Pantalla,color preajuste nombre tono deshacer cancelar,Pantalla,"Guarda hasta cinco nombres por perfil. Deshacer revierte el último cambio. Si eliges Cancelar al salir, se liberan los espacios que solo ocupaban los preajustes descartados."
+Pantalla,VSync límite de fotogramas,Pantalla,Mantén fijos el objetivo de FPS y los ajustes de presentación mientras comparas otros ajustes.
+Pantalla,Auto pantalla principal monitor fijar,Pantalla,Auto usa la pantalla principal de Windows durante la partida. Selecciona una pantalla por su nombre para seguir usándola.
+Lanzador,Black Standard música menú silenciar reintentar desplazarse forma de onda táctil,Pantalla de inicio → Reproductor de música,Pulsa el disco para pausar o volver a intentarlo. Usa el altavoz para silenciar la música. Arrastra la forma de onda con un dedo o sitúa el foco en ella y pulsa una tecla de dirección para avanzar o retroceder un segundo.
+Lanzador,Boosty QR donación apodo,Pantalla de inicio → Panel de colaboradores,"Cuando se haya cargado la lista, amplía el panel para buscar un apodo o ir a un grupo."
+HUD,diseño posición cuadrícula,Editor HUD,"Selecciona Operaciones, Contrarreloj o Enemigos. Elige una escena y arrastra un elemento por la cuadrícula."
+HUD,visibilidad falta indicación,Editor HUD,Comprueba el icono del ojo y activa el evento correspondiente en el juego.
+HUD,preajuste favorito,Editor HUD,Usa la estrella para marcar favoritos. Compara los diseños antes de guardar un preajuste.
+HUD,guardar restaurar favorito diseño posición panel,Editor HUD,Vuelve a abrir el mismo perfil. Comprueba el preajuste guardado con ese nombre y el panel flotante antes de sobrescribir un diseño.
+HUD,restablecer preajuste activo restaurar diseño,Editor HUD,Comprueba el preajuste y el perfil seleccionados antes de restablecerlos. Cambiar los favoritos no afecta a la visibilidad.
+Controles,ratón rueda desplazamiento,Controles,Ambos sentidos de giro de la rueda comparten una asignación. El clic central es una entrada independiente.
+Controles,mando gamepad iconos símbolos,Controles,"Elige los símbolos de Gaming Station, Play Box o Portable Console según las indicaciones que prefieras ver en pantalla."
+Controles,Auto teclado mando cambio,Controles,Usa Auto para que las indicaciones se adapten al dispositivo activo.
+Controles,mando vibración intensidad,Controles → Vibración,"Mantén activa la ventana del lanzador. Activa la vibración, elige una intensidad baja pero superior a cero y pulsa Probar vibración una sola vez. La disponibilidad depende del mando y de la conexión."
+Controles,palanca deriva zona muerta giroscopio sensor movimiento,Controles,"Antes de cambiar la sensibilidad, compara las lecturas en reposo y en movimiento con Probar palancas o Probar giroscopio."
+Controles,resaltar parte frontal trasera grupo acciones,Superposición → Controles,Amplía la vista frontal o trasera de la consola y haz clic en una zona resaltada para ver sus acciones.
+Controles,restablecer asignación botón individual predeterminada,Superposición → Controles,Haz clic derecho en la fila modificada y selecciona Restablecer asignación.
+Controles,omitir cuenta atrás,Indicación en pantalla,"Mantén pulsado el botón asignado hasta que se llene el anillo. Si lo sueltas, se cancela la cuenta atrás."
+Sonido,volumen música efectos diálogos,Sonido,Comprueba primero el volumen general y después ajusta cada canal.
+Sonido,voz vídeo diálogos,Sonido,Compara las voces durante la partida con las de un vídeo. Una pista de audio ya mezclada puede comportarse de otra forma.
+Sonido,audio corrección retardo sincronización desfase adelantado retrasado,Sonido → Corrección del retardo de audio,Aumenta el valor si el sonido se adelanta o redúcelo si se retrasa. Compara el mismo instante con la misma salida.
+Sonido,auriculares altavoces salida predeterminada Auto fijar,Sonido o Superposición → Audio,"Auto sigue la salida predeterminada de Windows durante la partida. Selecciona un dispositivo por su nombre para seguir usándolo. Si solo cambias el audio, no necesitas preparar los shaders."
+Sonido,sin sonido tras desconectar silenciar mezclador de volumen,Windows → Mezclador de volumen,"Comprueba la salida del juego, el volumen y si el dispositivo seleccionado está silenciado."
+Perfiles,copia de seguridad partidas guardadas transferencia,Exportación de perfiles,Exporta por separado el ZIP de cada jugador. Deja el juego y el firmware fuera de la copia de seguridad.
+Perfiles,estadísticas faltan progreso,Perfil activo,Comprueba el jugador seleccionado antes de comparar los registros de distintas sesiones.
+Perfiles,restablecer progreso trofeos estadísticas ajustes,Perfil activo,"Exporta primero el perfil. El restablecimiento afecta a las partidas guardadas, los registros de trofeos, las instantáneas de trucos, el tiempo de juego y los contadores de combate. Se conservan los ajustes y los diseños del HUD."
+Perfiles,cambiar jugador avatar nombre,Menú del perfil,Sal del juego antes de cambiar de jugador. Comprueba el nombre y el retrato antes de volver a empezar.
+Trofeos,filtro categoría obtenidos estado,Trofeos,Comprueba ambos filtros y el perfil activo antes de dar por perdida una entrada.
+Trofeos,progreso bloqueado guía,Trofeos,Consulta el contador y el candado a la vez. Usa la flecha de un trofeo bloqueado para abrir su guía.
+Trofeos,borrar filtros categoría estado bloqueado desbloqueado,Superposición → Trofeos,Pasa el puntero sobre el contador y elige la primera fila para ver todas las categorías. Vuelve a pulsar el estado activo para quitar ese filtro.
+Trucos,práctica 1.02 partida guardada temporal trofeos,Trucos → Jugar,"Usa la actualización 1.02 correspondiente y activa un modificador de combate. Las partidas guardadas y los trofeos de práctica se mantienen aparte. Si solo omites los vídeos, sigues jugando en modo normal."
+Trucos,volver partida normal aliados invulnerables,Trucos → Jugar,"Sal de la práctica, desactiva todos los modificadores de combate, incluido Aliados invulnerables, y vuelve a seleccionar Jugar."
+Trucos,editar registros misión estrellas puntuaciones tiempos trofeos,Trucos,Las modificaciones directas se conservan. Exporta primero el perfil. Al restaurar un valor guardado puedes sustituir un resultado más reciente.
+Trucos,entrenamiento invitación repetir,Trucos → Ofrecer siempre el entrenamiento,Activa la invitación para repetir el entrenamiento sin restablecer tu perfil.
+Configuración del juego,software del sistema actualización parche juego,Configuración del juego,Comprueba por separado la versión del juego y el archivo PUP de Sony. Una actualización del firmware no sustituye a un parche del juego.
+Configuración del juego,ID del título actualización parche,Configuración del juego,Usa el parche 1.02 que corresponda al ID del título del juego base 1.00.
+Interfaz,idioma menú muestra de voz trofeos indicación omitir,Ventana principal,La interfaz en ruso usa una muestra de voz en ruso. Los demás idiomas usan la muestra en inglés.
+Configuración del juego,idioma diálogos vídeos inglés región,Configuración del juego,Comprueba que el ID del título coincida con el de tu copia y elige un idioma disponible en el juego antes de seleccionar Comprobar y aplicar.
+Configuración del juego,firmware 3.74 PUP,Configuración del juego,Pulsa Descargar o selecciona un archivo PUP de Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la versión 3.74.
+Configuración del juego,shaders Jugar no disponible,Configuración del juego,Selecciona Comprobar y aplicar si hay cambios pendientes o Comprobar para revisar la configuración actual. Termina de preparar los shaders. Lee los pasos restantes debajo de Jugar.
+Configuración del juego,cambiar edición instalada idioma región,Configuración del juego,Elige una edición instalada y un idioma. Selecciona Comprobar y aplicar y comprueba que los shaders estén listos. El perfil recuerda tu selección.
+Configuración del juego,PUP orden importación parche paquete,Configuración del juego,"Selecciona los archivos en cualquier orden. Si se incluye el PUP, se instala primero. El juego base se instala antes que la actualización correspondiente."

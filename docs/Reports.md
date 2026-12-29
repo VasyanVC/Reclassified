@@ -1,5 +1,7 @@
 # Report a problem
 
+**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](Reports.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/Reports.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/Reports.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/Reports.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/Reports.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/Reports.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/Reports.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/Reports.md)
+
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 **A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not risk losing data to reproduce a bug.

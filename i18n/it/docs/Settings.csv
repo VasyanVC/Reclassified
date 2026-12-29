@@ -1,0 +1,66 @@
+Sezione,Termini di ricerca,Dove cercare,Cosa fare
+Overlay,scorciatoia assegnazione aprire chiudere,Comandi → Pulsante per mostrare o nascondere l’overlay,Seleziona Apri / chiudi e assegna un tasto o un pulsante del controller al profilo attivo.
+Overlay,campo visivo FOV voce canali non disponibili,Overlay in gioco,Per regolare il campo visivo e i singoli canali audio dall’overlay serve l’aggiornamento 1.02 del gioco.
+Overlay,ridimensionare larghezza pannello,Overlay in gioco,Trascina il bordo destro per regolare la larghezza dal 70% al 140%. Fai doppio clic sul bordo per tornare al 100%.
+Overlay,mettere in pausa partita,Overlay in gioco,"Se la scena lo richiede, metti in pausa il gioco separatamente prima di modificare le impostazioni."
+Overlay,salvare modifiche annullare,Profilo attivo,"Le modifiche nell’overlay si salvano subito. Nel launcher, Annulla ripristina il valore precedente all’ultima modifica. Nella finestra Salva modifiche, scegli Salva per mantenerle o Annulla per ripristinare le impostazioni precedenti e uscire dal pannello."
+Overlay,nuovo dispositivo aggiornare elenco monitor cuffie,Overlay → Schermo o Audio,Usa le frecce circolari per aggiornare l’elenco. Passa il puntatore su una riga per leggere il nome completo del dispositivo e selezionarlo.
+Monitoraggio,contatore FPS nascondere,Launcher → Grafica → Monitoraggio,Scegli FPS per vedere un piccolo contatore o Disattivato per nasconderlo.
+Monitoraggio,cadenza dei fotogrammi scatti picchi,Overlay → Schermo → Monitoraggio,Scegli Cadenza dei fotogrammi nell’overlay e ripeti lo stesso percorso dopo la preparazione degli shader.
+Monitoraggio,dimensioni scala,Launcher → Grafica → Monitoraggio,Regola le dimensioni dell’indicatore delle prestazioni dal 75% al 150% senza cambiare la larghezza dell’overlay.
+Monitoraggio,posizione contatore minimappa sovrapposizione,Overlay → Schermo → Monitoraggio,Sposta il contatore in orizzontale o in verticale per lasciare visibile la minimappa.
+Monitoraggio,utilizzo CPU GPU,Overlay → Schermo → Monitoraggio,Usa Sistema per confrontare l’uso delle risorse nella stessa scena.
+Monitoraggio,compatto dettagliato tempi,Overlay → Schermo → Monitoraggio,Scegli Compatto per non coprire l’HUD o Dettagliato per esaminare i tempi.
+Grafica,risoluzione fotogrammi lenti,Grafica,Riduci di un livello la risoluzione interna e ripeti la stessa scena con lo stesso limite di FPS.
+Grafica,AMD FSR versione avviso shader,Grafica → AMD FSR,Seleziona 3.1.6 o 2.3.4 anche se FSR è disattivato. Salva e verifica che gli shader siano pronti.
+Grafica,FSR immagini fantasma scie pixel,Grafica → AMD FSR,Prova Qualità o Native AA. Confronta lo stesso movimento della telecamera con FSR disattivato.
+Grafica,FSR SMAA CAS bloccati,Grafica → AMD FSR,Disattiva FSR per sbloccare SMAA e la regolazione della nitidezza CAS.
+Grafica,qualità preimpostazioni ombre personalizzato,Grafica,Confronta due opzioni nella stessa scena. Trascina il divisore e ingrandisci l’immagine a 2× o 4× prima di salvare.
+Grafica,texture modelli livelli mancanti,Grafica,La versione 1.02 aggiunge cinque livelli di dettaglio per texture e modelli. La versione 1.00 non offre queste impostazioni.
+Grafica,dispositivo di rendering GPU SwiftShader,Grafica,Usa Auto o seleziona la GPU. SwiftShader usa la CPU per la diagnostica.
+Grafica,SMAA bordi frastagliati,Grafica,Disattiva FSR e confronta i bordi sottili con i livelli 1–4 di SMAA prima di aumentare la nitidezza.
+Grafica,CAS nitidezza aloni,Grafica,Riduci la nitidezza se compaiono contorni luminosi. Impostala a zero per disattivare l’effetto.
+Grafica,filtraggio texture,Grafica,Confronta le superfici con la stessa angolazione della telecamera. Il filtraggio arriva fino a 16×.
+Schermo,gamma ombre alte luci,Schermo,Sposta il divisore del confronto in una scena con angoli bui e cielo luminoso.
+Schermo,colore preimpostazione nome tonalità annullare,Schermo,"Puoi salvare fino a cinque nomi per profilo. Annulla revoca l’ultima modifica. Se scegli Annulla all’uscita, liberi gli spazi occupati solo dalle preimpostazioni scartate."
+Schermo,VSync limite fotogrammi,Schermo,Mantieni invariati gli FPS di riferimento e le impostazioni di presentazione mentre confronti le altre opzioni.
+Schermo,Auto schermo principale monitor fissare,Schermo,Auto segue lo schermo principale di Windows durante la partita. Seleziona uno schermo per nome per continuare a usarlo.
+Launcher,Black Standard musica menu disattivare audio riprovare spostarsi forma d’onda tocco,Schermata iniziale → Lettore musicale,Premi il disco per mettere in pausa o riprovare. Usa l’altoparlante per disattivare l’audio. Trascina la forma d’onda con un dito oppure portaci il focus e premi un tasto freccia per avanzare o arretrare di un secondo.
+Launcher,Boosty QR donazione soprannome,Schermata iniziale → Bacheca dei sostenitori,"Una volta caricato l’elenco, espandi la bacheca per cercare un soprannome o passare a un gruppo."
+HUD,layout posizione griglia,Editor HUD,"Seleziona Operazioni, Prove a tempo o Ostili. Scegli una scena e trascina un elemento sulla griglia."
+HUD,visibilità indicazione mancante,Editor HUD,Controlla l’icona dell’occhio e attiva l’evento corrispondente nel gioco.
+HUD,preimpostazione preferita,Editor HUD,Usa la stella per aggiungere elementi ai preferiti. Confronta i layout prima di salvare una preimpostazione.
+HUD,salvare ripristinare preferito layout posizione pannello,Editor HUD,Riapri lo stesso profilo. Controlla la preimpostazione salvata con quel nome e il pannello mobile prima di sovrascrivere un layout.
+HUD,azzerare preimpostazione attiva ripristinare layout,Editor HUD,Verifica la preimpostazione e il profilo selezionati prima del ripristino. Cambiare i preferiti non modifica la visibilità.
+Comandi,mouse rotellina scorrimento,Comandi,Le due direzioni di scorrimento condividono la stessa assegnazione. Il clic centrale è un comando separato.
+Comandi,gamepad controller icone simboli,Comandi,"Scegli i simboli di Gaming Station, Play Box o Portable Console in base alle indicazioni che preferisci vedere a schermo."
+Comandi,Auto tastiera gamepad cambio,Comandi,Usa Auto per adattare le indicazioni al dispositivo attivo.
+Comandi,controller vibrazione intensità,Comandi → Vibrazione,"Mantieni attiva la finestra del launcher. Abilita la vibrazione, scegli un’intensità bassa ma superiore a zero e premi Prova vibrazione una sola volta. La disponibilità dipende dal controller e dalla connessione."
+Comandi,levetta deriva zona morta giroscopio sensore movimento,Comandi,"Prima di modificare la sensibilità, confronta le letture a riposo e in movimento con Prova levette o Prova giroscopio."
+Comandi,evidenziare lato anteriore posteriore gruppo azioni,Overlay → Comandi,Espandi la vista anteriore o posteriore della console e fai clic su un’area evidenziata per vedere le azioni associate.
+Comandi,ripristinare assegnazione singolo pulsante predefinita,Overlay → Comandi,Fai clic con il pulsante destro sulla riga modificata e seleziona Ripristina assegnazione.
+Comandi,saltare conto alla rovescia,Indicazione a schermo,"Tieni premuto il pulsante assegnato finché l’anello non si riempie. Se lo rilasci, il conto alla rovescia si annulla."
+Audio,volume musica effetti dialoghi,Audio,"Controlla prima il volume generale, poi regola i singoli canali."
+Audio,voce filmato dialoghi,Audio,Confronta le voci durante la partita con quelle di un filmato. Una traccia audio già mixata può comportarsi diversamente.
+Audio,audio correzione ritardo sincronizzazione scostamento anticipo ritardo,Audio → Correzione ritardo audio,Aumenta il valore se l’audio è in anticipo o riducilo se è in ritardo. Confronta lo stesso istante sulla stessa uscita.
+Audio,cuffie altoparlanti uscita predefinita Auto fissare,Audio oppure Overlay → Audio,"Auto segue l’uscita predefinita di Windows durante la partita. Seleziona un dispositivo per nome per continuare a usarlo. Se modifichi solo l’audio, non serve preparare gli shader."
+Audio,nessun suono dopo disconnessione disattivare audio mixer volume,Windows → Mixer volume,"Controlla l’uscita del gioco, il volume e se l’audio del dispositivo selezionato è disattivato."
+Profili,backup salvataggi trasferimento,Esportazione del profilo,Esporta separatamente il file ZIP di ogni giocatore. Escludi dal backup il gioco e il firmware.
+Profili,statistiche mancanti progressi,Profilo attivo,Controlla il giocatore selezionato prima di confrontare i dati di sessioni diverse.
+Profili,azzerare progressi trofei statistiche impostazioni,Profilo attivo,"Esporta prima il profilo. L’azzeramento riguarda i salvataggi, i registri dei trofei, le istantanee dei trucchi, il tempo di gioco e i contatori di combattimento. Le impostazioni e i layout dell’HUD restano invariati."
+Profili,cambiare giocatore avatar nome,Menu del profilo,Esci dal gioco prima di cambiare giocatore. Controlla il nome e il ritratto prima di ricominciare.
+Trofei,filtro grado ottenuti stato,Trofei,Controlla entrambi i filtri e il profilo attivo prima di concludere che manchi una voce.
+Trofei,progressi bloccato guida,Trofei,Controlla insieme il contatore e il lucchetto. Usa la freccia accanto a un trofeo bloccato per aprirne la guida.
+Trofei,rimuovere filtri grado stato bloccato sbloccato,Overlay → Trofei,Passa il puntatore sul contatore e scegli la prima riga per vedere tutti i gradi. Fai di nuovo clic sullo stato attivo per rimuovere quel filtro.
+Trucchi,esercitazione 1.02 salvataggio temporaneo trofei,Trucchi → Gioca,"Usa l’aggiornamento 1.02 corrispondente e attiva un modificatore di combattimento. I salvataggi e i trofei delle esercitazioni restano separati. Se ti limiti a saltare i filmati, la modalità normale resta attiva."
+Trucchi,tornare partita normale alleati invulnerabili,Trucchi → Gioca,"Esci dall’esercitazione, disattiva tutti i modificatori di combattimento, compreso Alleati invulnerabili, poi seleziona di nuovo Gioca."
+Trucchi,modificare registri missione stelle punteggi tempi trofei,Trucchi,Le modifiche dirette restano memorizzate. Esporta prima il profilo. Ripristinare un valore salvato può sostituire un risultato più recente.
+Trucchi,allenamento invito ripetere,Trucchi → Proponi sempre l’allenamento,Attiva l’invito per ripetere l’allenamento senza azzerare il profilo.
+Configurazione del gioco,software di sistema aggiornamento patch gioco,Configurazione del gioco,Verifica separatamente la versione del gioco e il file PUP di Sony. Un aggiornamento del firmware non può sostituire una patch del gioco.
+Configurazione del gioco,ID del titolo aggiornamento patch,Configurazione del gioco,Usa la patch 1.02 corrispondente all’ID del titolo del gioco base 1.00.
+Interfaccia,lingua menu anteprima vocale trofei indicazione per saltare,Finestra principale,L’interfaccia in russo usa un campione vocale in russo. Tutte le altre lingue usano il campione in inglese.
+Configurazione del gioco,lingua dialoghi filmati inglese regione,Configurazione del gioco,Verifica che l’ID del titolo corrisponda alla tua copia e scegli una lingua disponibile per il gioco prima di selezionare Verifica e applica.
+Configurazione del gioco,firmware 3.74 PUP,Configurazione del gioco,Premi Scarica o seleziona un file PUP di Sony non modificato. L’obiettivo è supportare la versione 3.74 e quelle successive. Questa build accetta solo la versione 3.74.
+Configurazione del gioco,shader Gioca non disponibile,Configurazione del gioco,Seleziona Verifica e applica se ci sono modifiche in sospeso o Verifica per controllare la configurazione attuale. Completa la preparazione degli shader. Leggi i passaggi rimanenti sotto Gioca.
+Configurazione del gioco,cambiare edizione installata lingua regione,Configurazione del gioco,Scegli un’edizione installata e una lingua. Seleziona Verifica e applica e controlla che gli shader siano pronti. Il profilo memorizza la scelta.
+Configurazione del gioco,PUP ordine importazione patch pacchetto,Configurazione del gioco,"Seleziona i file in qualsiasi ordine. Se è incluso il PUP, viene installato per primo. Il gioco base viene installato prima dell’aggiornamento corrispondente."

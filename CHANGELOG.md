@@ -1,5 +1,7 @@
 # Test history
 
+**[<kbd><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](CHANGELOG.md)** [<kbd><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](i18n/ru/CHANGELOG.md) [<kbd><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](i18n/de/CHANGELOG.md) [<kbd><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](i18n/fr/CHANGELOG.md) [<kbd><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](i18n/es/CHANGELOG.md) [<kbd><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](i18n/it/CHANGELOG.md) [<kbd><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](i18n/pl/CHANGELOG.md) [<kbd><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](i18n/ja/CHANGELOG.md)
+
 <sub>[<picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#start-here) › [All guides](docs/README.md) › [📊 Testing](docs/README.md#testing)</sub>
 
 [Current compatibility](README.md#compatibility) · [Before switching builds](docs/Installation.md#updates) · [What each check means](docs/Editions.md#how-to-read-the-results)

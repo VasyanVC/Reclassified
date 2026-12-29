@@ -1,0 +1,9 @@
+ID du jeu,Version,Édition,Langues du jeu,Fichiers du jeu requis,Paquet,Test du lanceur,Tests en jeu documentés,Groupe d’environnement d’exécution
+PCSB00232,1.00,Russie et Pologne,"Russe, polonais",Jeu de base PCSB00232,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSB00232
+PCSB00232,1.02,Russie et Pologne,"Russe, polonais",Jeu de base PCSB00232 et correctif PCSB00232,Paquet vérifié,Lancement et retour vérifiés,Opération 1 atteinte,Mise à jour partagée
+PCSE00097,1.00,États-Unis,Anglais,Jeu de base PCSE00097,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSE00097
+PCSE00097,1.02,États-Unis,Anglais,Jeu de base PCSE00097 et correctif PCSE00097,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,Mise à jour américaine
+PCSB00213,1.00,Europe,"Anglais, allemand, français, italien, espagnol",Jeu de base PCSB00213,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSB00213
+PCSB00213,1.02,Europe,"Anglais, allemand, français, italien, espagnol",Jeu de base PCSB00213 et correctif PCSB00213,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,Mise à jour partagée
+PCSG00135,1.00,Japon,Japonais,Jeu de base PCSG00135,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSG00135
+PCSG00135,1.02,Japon,Japonais,Jeu de base PCSG00135 et correctif PCSG00135,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,Mise à jour partagée

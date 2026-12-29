@@ -1,7 +1,14 @@
 from pathlib import Path
 from html import unescape
-import re
 from urllib.parse import unquote
+from functools import lru_cache
+import re
+
+@lru_cache(maxsize=None)
+def resolve(parent, file):
+    return (parent / file).resolve()
+
+
 root=Path(__file__).resolve().parents[1]
 # Check image paths on the original Markdown. For semantic checks, only
 # remove decorative inline miniatures, preserving every label and status.
@@ -24,19 +31,19 @@ for page,text in docs.items():
             header = lines[i - 1].replace(r'\|', '')
             if header.count('|') != line.count('|'):
                 errors.append((page.name, f'table header and divider differ at line {i + 1}'))
-    for ref in re.findall(r'(?:\]\(|(?:href|src)=")([^")]+)', text):
+    for ref in re.findall(r'(?:\]\(|(?:href|src|srcset)=")([^")]+)', text):
         if ref.startswith('https://'):
             continue
         file,_,anchor=unquote(ref).partition('#')
-        dest=(page.parent/file).resolve() if file else page
+        dest=resolve(page.parent,file) if file else page
         if not dest.is_relative_to(root) or not dest.is_file():
-            errors.append((page.name,ref))
+            errors.append((str(page.relative_to(root)),ref))
         elif anchor and dest.suffix=='.txt':
             lines=dest.read_text(encoding="utf-8-sig").splitlines()
             if not re.fullmatch(r'L[1-9][0-9]*',anchor) or int(anchor[1:])>len(lines) or not lines[int(anchor[1:])-1].startswith('=== '):
-                errors.append((page.name,ref))
-        elif anchor and anchor not in {slug(t) for t in re.findall(r'^#{1,6} (.+)$',docs.get(dest,''),re.M)}:
-            errors.append((page.name,ref))
+                errors.append((str(page.relative_to(root)),ref))
+        elif anchor and anchor not in anchors.get(dest, set()):
+            errors.append((str(page.relative_to(root)),ref))
         refs+=1
 for f in ['README.md','docs/ROADMAP.md','SECURITY.md','SUPPORT.md']:
     if root/f not in docs:errors.append(('Missing',f))
@@ -55,13 +62,13 @@ for page, content in docs.items():
             if 'title' in args:
                 prefix = {'bug.yml':'Bug','test-report.yml':'Test'}.get(args['template'][0])
                 if not prefix or len(args['title'])!=1 or not re.fullmatch(r'\['+prefix+r'\] PCS[BEG][0-9]{5} 1\.0[02] — ',args['title'][0]):
-                    errors.append((page.name,ref))
+                    errors.append((str(page.relative_to(root)),ref))
             if page == root/'SUPPORT.md':
                 seen.add(args['template'][0])
         elif ref.startswith(tracker+'?') and set(args)=={'q'} and len(args['q'])==1 and 'is:issue' in args['q'][0].split():
             continue
         else:
-            errors.append((page.name,ref))
+            errors.append((str(page.relative_to(root)),ref))
 if templates != seen:
     errors.append(('Missing form links in SUPPORT.md',sorted(templates-seen)))
 # All label-based searches must also work in a fresh repository after label setup.
@@ -186,7 +193,7 @@ for path, text in docs.items():
 # Keep the guide index reachable in both directions, including generated checklists.
 index = root / 'docs/README.md'
 def linked_pages(page):
-    return {(page.parent / unquote(ref)).resolve()
+    return {resolve(page.parent, unquote(ref))
             for ref in re.findall(r'\]\(([^)#]+)', docs.get(page, ''))
             if not ref.startswith('https://')}
 
@@ -255,10 +262,76 @@ if re.search(r'\b2027\b', plain_reader):
 # The launcher routes keep readers in the same section when they switch languages.
 languages = ('en', 'ru', 'de', 'fr', 'es', 'it', 'pl', 'ja')
 guides = root / 'docs/guide'
-for page, prefix in [('README.md', 'docs/'), ('docs/README.md', ''), ('docs/Information.md', '')]:
-    buttons = re.findall(r'</kbd>\]\(' + prefix + r'guide/([a-z]+)\.md\)', docs[root / page])
-    if tuple(buttons) != languages:
-        errors.append((page, 'check language buttons'))
+# Each page opens its own translations. A normal article link must stay in the
+# chosen language, even when it targets a section rather than a whole file.
+import csv
+
+def localized(code, name):
+    return root / name if code == 'en' else root / 'i18n' / code / name
+
+def nav_links(page, content):
+    return [resolve(page.parent, unquote(ref))
+            for ref in re.findall(r'</kbd>\]\(([^)]+)\)', content)]
+
+articles = [p.relative_to(root) for p in docs if p.parent in (root, root / 'docs')]
+for article in articles:
+    original = docs[root / article]
+    for code in languages:
+        page = localized(code, article)
+        text = docs.get(page, '')
+        expected = [localized(lang, article) for lang in languages]
+        if nav_links(page, text) != expected or text.count('**[<kbd><img ') != 1:
+            errors.append((code, str(article), 'wrong language control'))
+        if re.findall(r'^#{1,6} ', original, re.M) != re.findall(r'^#{1,6} ', text, re.M):
+            errors.append((code, str(article), 'heading structure changed'))
+        if [row.count('|') for row in text.splitlines() if row.startswith('|')] != [
+                row.count('|') for row in original.splitlines() if row.startswith('|')]:
+            errors.append((code, str(article), 'table structure changed'))
+        for target in linked_pages(page) - set(expected):
+            if target.suffix != '.md':
+                continue
+            if target.parent == guides:
+                if target.stem != code:
+                    errors.append((code, str(article), 'wrong Information language'))
+            elif target not in {localized(code, name) for name in articles} and target in docs and '.github' not in target.parts:
+                errors.append((code, str(article), 'unexpected language change', str(target)))
+        if code != 'en':
+            original_links = sorted(re.findall(r'(?:\]\(|href=")(https://[^")]+)', original))
+            localized_links = sorted(re.findall(r'(?:\]\(|href=")(https://[^")]+)', text))
+            if not set(original_links) <= set(localized_links):
+                errors.append((code, str(article), 'different external links'))
+            if re.search(r'(?<!\d)2027(?!\d)', text):
+                errors.append((code, str(article), 'review the superseded release window'))
+            for pattern in [r'PCS[BGE]\d{5}', r'(?<![\d.])(?:1\.00|1\.02|3\.74)(?!\d)']:
+                if not set(re.findall(pattern, original)) <= set(re.findall(pattern, text)):
+                    errors.append((code, str(article), 'check editions and versions'))
+            if text == original:
+                errors.append((code, str(article), 'untranslated copy'))
+
+def table(code, filename):
+    with localized(code, 'docs/' + filename).open(encoding='utf-8-sig', newline='') as stream:
+        return list(csv.reader(stream))
+
+for code in languages:
+    for filename in ['Settings.csv', 'Campaign.csv', 'Compatibility.csv']:
+        original = table('en', filename)
+        translated = table(code, filename)
+        if list(map(len, original)) != list(map(len, translated)):
+            errors.append((code, filename, 'incomplete data table'))
+            continue
+        for n, (a, b) in enumerate(zip(original[1:], translated[1:]), 2):
+            if filename == 'Campaign.csv' and a[:1] + a[2:] != b[:1] + b[2:]:
+                errors.append((code, filename, n, 'different measurements'))
+            if filename == 'Compatibility.csv' and a[:2] != b[:2]:
+                errors.append((code, filename, n, 'different title or version'))
+    txt = localized(code, 'docs/Information.txt').read_text(encoding='utf8')
+    if len(re.findall(r'^=== ', txt, re.M)) != 11:
+        errors.append((code, 'Information.txt', 'expected ten chapters and a reference index'))
+    help_page = guides / (code + '.md')
+    if not {localized(code, name) for name in ('README.md', 'docs/README.md', 'docs/ROADMAP.md')} <= linked_pages(help_page):
+        errors.append((code, 'Information', 'wrong return path'))
+print('Checked', len(articles), 'articles in', len(languages), 'languages')
+
 for code in languages:
     page = guides / (code + '.md')
     text = docs.get(page, '')
@@ -270,7 +343,7 @@ for code in languages:
         errors.append((page.name, 'check original notices'))
     for i, block in enumerate([groups[0], *groups[4::2]]):
         links = re.findall(r'</kbd>\]\(([a-z]+)\.md(#[^)]*)?\)', block)
-        if [lang for lang, _ in links] != [lang for lang in languages if lang != code]:
+        if [lang for lang, _ in links] != list(languages):
             errors.append((page.name, i, 'missing language switch'))
         for lang, ref in links:
             titles = re.findall(r'^## (.+)$', docs.get(guides / (lang + '.md'), ''), re.M)

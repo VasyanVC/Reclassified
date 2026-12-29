@@ -1,5 +1,7 @@
 # Documentation feedback
 
+**[<kbd><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](CONTRIBUTING.md)** [<kbd><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](i18n/ru/CONTRIBUTING.md) [<kbd><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](i18n/de/CONTRIBUTING.md) [<kbd><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](i18n/fr/CONTRIBUTING.md) [<kbd><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](i18n/es/CONTRIBUTING.md) [<kbd><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](i18n/it/CONTRIBUTING.md) [<kbd><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](i18n/pl/CONTRIBUTING.md) [<kbd><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](i18n/ja/CONTRIBUTING.md)
+
 <sub>[<picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#start-here) › [All guides](docs/README.md) › [🛠️ Contributing](docs/README.md#project-reference)</sub>
 
 [Overview](README.md) · [Test history](CHANGELOG.md)
@@ -43,7 +45,7 @@ If Actions is unavailable, create the missing names manually from the [label lis
 | 📝 **Files changed** | Check the wording and scope. For a generated checklist, review the [generator](.github/setup_cards.py) alongside the output. |
 | 👁️ **Rendered Markdown** | Open the file on the proposed branch. Expand each edited section and check that tables, lists, and code blocks end where intended. |
 | 🔗 **Reader navigation** | Start at [All guides](docs/README.md), follow the edited link, then return using the page footer. For an issue form, verify the linked guide and the exact option names. |
-| 🌐 **Launcher translations** | Match the [Information topic](docs/Information.md#sections) by its section and purpose. Check all eight languages for the same prerequisites, warnings, version numbers and steps. Keep the guide in English and use the exact English menu labels. |
+| 🌐 **Launcher translations** | Match the [Information topic](docs/Information.md#sections) by its section and purpose. Check all eight languages for the same prerequisites, warnings, version numbers and steps. Update all eight guides and use the menu labels shown in each language. |
 
 For a fix that depends on a particular view, describe the page, section, and screen width you checked. Avoid including private screenshots.
 

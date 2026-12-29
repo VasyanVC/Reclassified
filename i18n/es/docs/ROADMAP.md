@@ -1,0 +1,172 @@
+# Hoja de ruta del desarrollo
+
+[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](ROADMAP.md)** [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/ROADMAP.md)
+
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › [🧩 Documentación de referencia del proyecto](README.md#documentación-de-referencia-del-proyecto)</sub>
+
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 es la única plataforma en pruebas internas. No se han anunciado fechas de lanzamiento. Usa la tabla para buscar una tarea por su estado. Los números identifican las tareas y no indican el orden de lanzamiento.
+
+[📋 Tabla por área](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Tablero por estado](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Plataformas](#orden-de-desarrollo-por-plataforma) · [🌐 Multijugador](#multijugador) · [Historial de pruebas](../CHANGELOG.md#resultados-de-las-pruebas)
+
+| Estado | Qué significa | Ir a una tarea |
+| --- | --- | --- |
+| ✅ **Verificado** | Hay resultados registrados para la comprobación indicada. | [Paquete para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-verificar-el-paquete-para-windows-x64) · [Ediciones](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una) · [Pruebas de rendimiento](#3-comparar-las-pruebas-de-rendimiento-de-la-operación-1) |
+| 🔎 **Por verificar** | Aún hacen falta pruebas o una revisión. | [8 GB de RAM](#4-medir-el-rendimiento-en-un-pc-con-8-gb-de-ram) · [Vibración](#5-probar-la-vibración-de-un-mando-físico) · [Partidas completas](#6-completar-el-juego-en-cada-región) · [Revisión previa a la publicación](#10-revisar-los-derechos-de-distribución-y-el-contenido-del-paquete) |
+| 🗓️ **Previsto** | El trabajo está previsto, pero no hay fecha de lanzamiento. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluar-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-planificar-la-adaptación-a-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluar-macos-en-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-evaluar-la-nintendo-switch-original) |
+
+💭 **Por decidir** · Podríamos estudiar una [adaptación a <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#posible-adaptación-a-wii-u) tras la fase de <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No hay trabajo programado.
+
+## Multijugador
+
+🌐 El modo multijugador aún no está disponible. Podría llegar durante el desarrollo para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android y el trabajo en los mods, o durante la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. La versión para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows permite jugar en local. No se han confirmado los modos en línea ni los servicios de emparejamiento.
+
+Este plan no promete restablecer los servidores originales, el inicio de sesión en <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ni la sincronización de trofeos. [Acceso actual a la red](TECHNOLOGY.md#datos-locales-y-acceso-a-la-red) · [Entrenamiento sin conexión](Profiles.md#práctica-sin-conexión-y-registros-locales)
+
+## Orden de desarrollo por plataforma
+
+```mermaid
+flowchart TD
+    W["Windows x64 · Pruebas internas"] --> P["Linux x86-64 + Android + mods"]
+    P --> M["macOS · Apple Silicon + Vita Sync"]
+    M --> S["Nintendo Switch original"]
+    S -.-> U["Wii U · Sin confirmar"]
+    P -.-> MP["Posible estreno del multijugador · sin fecha"]
+    M -.-> MP
+```
+
+**En todas las fases** seguiremos optimizando el rendimiento, mejorando la estabilidad y perfeccionando el lanzador y su interfaz.
+
+| Fase | Trabajo por plataforma | En paralelo |
+| --- | --- | --- |
+| 1 | <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86-64 y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android | Desarrollar [mods](Profiles.md#modificaciones-y-optimización). Entre las ideas están los nuevos modos de campaña y las escenas cinematográficas mejoradas. Aún no se ha decidido cuáles se incluirán. |
+| 2 | <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS en Apple Silicon | Añadir la sincronización mediante Vita Sync. La versión actual aún no la ofrece. |
+| 3 | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch original | Comprobar el uso de memoria, los gráficos y los controles en la consola. |
+| Posible adaptación posterior | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No hay trabajo programado. |
+
+Las líneas de puntos indican las dos fases en las que podría llegar el [modo multijugador](#multijugador) y la posible adaptación a la consola. No indican fechas de lanzamiento.
+
+<sub>[Requisitos por plataforma](Installation.md#plataformas) · [Resultados registrados](Performance.md) · [Limitaciones conocidas](Feedback.md#límites-conocidos-y-pruebas-pendientes)</sub>
+
+[Proponer una mejora](Feedback.md#proponer-una-mejora) · [Propuestas abiertas](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Propuestas más debatidas](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
+
+## Versión actual
+
+### 1 Verificar el paquete para Windows x64
+
+**Verificado** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
+
+En el PC de prueba se verificaron los archivos de la instalación interna, se inició el lanzador y se accedió al juego. La [carpeta de la versión preliminar depende de otros archivos](Installation.md#primer-inicio). La [revisión previa a la publicación](#10-revisar-los-derechos-de-distribución-y-el-contenido-del-paquete) aún incluye una instalación limpia.
+
+[Pruebas y contexto](../CHANGELOG.md#resultados-de-las-pruebas)
+
+### 2 Probar cuatro ediciones en dos versiones cada una
+
+**Verificado** · Ediciones
+
+Las ocho combinaciones superaron las comprobaciones del paquete y del inicio del juego. Las partidas completas se registran por separado. · [comprobaciones de inicio](Editions.md#comprobaciones-de-inicio)
+
+[Pruebas y contexto](../README.md#compatibilidad)
+
+### 3 Comparar las pruebas de rendimiento de la Operación 1
+
+**Verificado** · Desempeño
+
+Distinguir los tiempos por fotograma registrados de los requisitos mínimos y de los resultados de otras misiones.
+
+[Pruebas y contexto](Performance.md)
+
+## Validación en PC
+
+### 4 Medir el rendimiento en un PC con 8 GB de RAM
+
+**Por verificar** · Desempeño
+
+Repite el mismo recorrido después de precalentar los shaders. Mide el percentil 99 del tiempo por fotograma, los FPS del 1% más lento y el uso de memoria. Mantén [la misma escena y las mismas condiciones](Comparison.md#comparar-dos-pruebas) en cada prueba.
+
+[Pruebas y contexto](Performance.md) · [Tarea relacionada 3](#3-comparar-las-pruebas-de-rendimiento-de-la-operación-1)
+
+### 5 Probar la vibración de un mando físico
+
+**Por verificar** · Controles
+
+Comprueba la detección del mando, las indicaciones de los botones y la respuesta háptica en un dispositivo físico.
+
+[Pruebas y contexto](PLAYER.md#controles) · [Tarea relacionada 1](#1-verificar-el-paquete-para-windows-x64)
+
+### 6 Completar el juego en cada región
+
+**Por verificar** · Ediciones
+
+Registra la edición, el parche, la operación y la reproducibilidad de cada prueba.
+
+[Pruebas y contexto](Installation.md) · [Tarea relacionada 2](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una)
+
+<a name="desktop-ports"></a>
+
+## Adaptaciones previstas
+
+### 7 Evaluar Linux x86-64
+
+**Previsto** · Plataformas
+
+Planifica la adaptación a <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux en paralelo con <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android y los mods. Empieza por <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Comprueba <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, las rutas de los perfiles y los dispositivos de entrada.
+
+[Pruebas y contexto](Installation.md#plataformas)
+
+<a name="after-nintendo-switch"></a>
+
+### 11 Planificar la adaptación a Android
+
+**Previsto** · Plataformas
+
+Prevemos desarrollar la versión para <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android en paralelo con <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y los mods. Aún no se han definido los dispositivos compatibles, los requisitos del sistema ni la fecha de lanzamiento.
+
+[Resumen de plataformas](Installation.md#plataformas) · [Tarea paralela 7](#7-evaluar-linux-x86-64)
+
+### 8 Evaluar macOS en Apple Silicon
+
+**Previsto** · Plataformas
+
+En la siguiente fase, planifica la integración de Vita Sync y prueba la versión <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 con <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal en un <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac con M1. Aún no se ha determinado la versión mínima de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS.
+
+[Pruebas y contexto](Installation.md#plataformas) · [Primera fase · Tarea 7](#7-evaluar-linux-x86-64) · [Tarea 11](#11-planificar-la-adaptación-a-android)
+
+<a name="after-the-linux-and-macos-ports"></a>
+
+## Después de la adaptación a macOS
+
+### 9 Evaluar la Nintendo Switch original
+
+**Previsto** · Plataformas
+
+Tras la adaptación a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, prevemos llevar el juego a una consola. Evalúa los requisitos de memoria, los gráficos, los dispositivos de entrada y las condiciones de distribución para la <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch original.
+
+[Pruebas y contexto](Installation.md#plataformas) · [Tarea anterior 8](#8-evaluar-macos-en-apple-silicon)
+
+<a name="after-android"></a>
+
+## Posible adaptación a Wii U
+
+**Por decidir** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
+
+Podríamos estudiar una adaptación a <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U cuando termine la fase de <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No existe ningún compromiso de desarrollar o publicar esta versión.
+
+[Tarea anterior 9](#9-evaluar-la-nintendo-switch-original)
+
+## Antes de la publicación
+
+### 10 Revisar los derechos de distribución y el contenido del paquete
+
+**Por verificar** · Publicación
+
+Comprueba la procedencia de cada archivo, su licencia, los requisitos relativos al código fuente y las implicaciones para la privacidad. En un PC con una instalación limpia de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, usa solo la distribución propuesta, el juego del propio jugador y su software del sistema. Sin acceso a las carpetas de desarrollo, comprueba el primer inicio, la creación del perfil, la preparación, el botón Jugar y el regreso al lanzador. No se ha fijado una fecha de lanzamiento público.
+
+[Pruebas y contexto](Rights.md)
+
+---
+
+[Primeros pasos](../README.md#primeros-pasos) · [Resultados de las pruebas](../CHANGELOG.md#resultados-de-las-pruebas) · [Historial de pruebas](../CHANGELOG.md)
+
+---
+
+<sub>[↑ Volver a la documentación de referencia del proyecto](README.md#documentación-de-referencia-del-proyecto) · [Todas las guías](README.md) · [Obtener ayuda](../SUPPORT.md#soluciones-por-síntoma)</sub>
