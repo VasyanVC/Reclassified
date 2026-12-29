@@ -35,7 +35,7 @@ These references describe other implementations. Listing a project here does not
 
 [Return to the README](../README.md#start-here) · [Read the technical guide](TECHNOLOGY.md)
 
-<details><summary><strong>🔎 Other projects studied during development</strong></summary>
+<details open><summary><strong>🔎 Other projects studied during development</strong></summary>
 
 #### Projects reviewed and how they differ
 
@@ -56,7 +56,11 @@ These references describe other implementations. Listing a project here does not
 
 ## Developer
 
-I’m [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC), an independent developer. I live in the Russian&nbsp;Federation&nbsp;<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt="Flag of Russia"/></picture> / Republic&nbsp;of&nbsp;Crimea&nbsp;<picture><img src="marks/crimea.svg" width="20" height="23" align="absmiddle" alt="Coat of arms of Crimea"/></picture> / Hero&nbsp;City&nbsp;of&nbsp;Sevastopol&nbsp;<picture><img src="marks/sevastopol.svg" width="19" height="23" align="absmiddle" alt="Coat of arms of Sevastopol"/></picture>. I’m between 20 and 35 years old. I studied economics and finance. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is my first project. My goal is to keep the original game playable on new platforms. I work on the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows port, design the launcher and review changes before each build.
+I’m [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC), an independent developer. I live in the Russian&nbsp;Federation&nbsp;<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt="Flag of Russia"/></picture> / Republic&nbsp;of&nbsp;Crimea&nbsp;<picture><img src="marks/crimea.svg" width="20" height="23" align="absmiddle" alt="Coat of arms of Crimea"/></picture> / Hero&nbsp;City&nbsp;of&nbsp;Sevastopol&nbsp;<picture><img src="marks/sevastopol.svg" width="19" height="23" align="absmiddle" alt="Coat of arms of Sevastopol"/></picture>. I’m between 20 and 35 years old. I trained as an economist and finance specialist. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is my first project. I want people to be able to play the games they love regardless of the original platform. That is why I support open development that helps keep games accessible. I work on the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows port, design the launcher and review changes before each build.
+
+I respect [copyright](Rights.md#sharing-and-attribution). For me, that means using material lawfully, crediting creators and complying with license terms. Making games more accessible never justifies infringing their creators’ rights.
+
+I run this non-commercial project independently. I use [AI tools](AI.md#ai-development-tools), set the goals, review the results and decide which changes to include. I plan to publish builds on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub when they are ready for distribution. Support on <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty is optional.
 
 [My <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty page](https://boosty.to/vasyanvc) · [Supporter board](#supporter-board) · [<picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 
@@ -98,7 +102,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 ### Project background
 
-<details><summary><strong>👥 Development roles in the author’s own words</strong></summary>
+<details open><summary><strong>👥 Development roles in the author’s own words</strong></summary>
 
 <p><a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a></p>
 
@@ -147,6 +151,8 @@ The first three links track this repository’s documentation. An upstream chang
 <p><strong>QA Automation Engineer</strong> — I automate launcher tests across languages and window sizes and replay recorded frames for regression checks.</p>
 
 <p><strong>Build Engineer</strong> — I build the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 runtime and launcher and verify package contents and file hashes.</p>
+
+<p>The <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> team developed the underlying static recompilation technology. See <a href="Rights.md#credits-rights-and-licenses">Rights and terms</a> for original game and asset credits.</p>
 </details>
 
 <picture><img src="marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;*Call of Duty: Black Ops Declassified* for <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita © 2012 <picture><img src="marks/activision.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc.
@@ -161,7 +167,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 [License texts and component notices](NOTICES.txt)
 
-<details><summary><strong>🧭 Project goals, maintenance and voluntary support</strong></summary>
+<details open><summary><strong>🧭 Project goals, maintenance and voluntary support</strong></summary>
 
 #### Project goals and distribution
 
@@ -181,7 +187,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 #### Voluntary support for the author
 
-<p>Support is optional. Visit <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> in your browser to subscribe or make a one-time contribution. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>.</p>
+<p>Support is optional. Visit <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> in your browser to subscribe or make a one-time contribution. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>. Before contributing, check that the creator is <a href="https://boosty.to/vasyanvc"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p>
 
@@ -191,7 +197,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 ## Supporter board
 
-The home screen shows a preview. When names are available, expand the list to search for a nickname or jump to a group. In a compact window, open **Supporter board**. You can enlarge the <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty QR code. Closing it returns you to the board.
+The home screen shows a preview. When names are available, expand the list to search for a nickname or jump to a group. In a compact window, open **Supporter board**. You can enlarge the <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty QR code. If an update is pending, close the enlarged code and the expanded board to see it.
 
 | Section | What appears |
 | --- | --- |

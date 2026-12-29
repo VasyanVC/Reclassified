@@ -144,7 +144,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 **What changes on PC.** [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) integrated the runtime with a desktop launcher and an in-game overlay. Use one installation for several players, each with their own saves, controls, HUD and trophy history. Switch from mouse to controller, move a HUD element, or compare the frame time before and after a graphics change. You can check the same profile when you return to the launcher.
 
-<details><summary><strong>🖥️ From <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita to PC</strong></summary>
+<details open><summary><strong>🖥️ From <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita to PC</strong></summary>
 
 #### What changed since <picture><img src="marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>PlayStation Vita
 
@@ -167,7 +167,7 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 
 ## Launcher reference
 
-<details><summary><strong>⚙️ From <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM instructions to a rendered frame</strong></summary>
+<details open><summary><strong>⚙️ From <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM instructions to a rendered frame</strong></summary>
 
 #### Static recompilation step by step
 
@@ -192,7 +192,7 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 <p>Check cache status after GPU or driver changes. Shader preparation is separate from saves.</p>
 </details>
 
-<details><summary><strong>🎨 <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM translation, shader preparation and cache</strong></summary>
+<details open><summary><strong>🎨 <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM translation, shader preparation and cache</strong></summary>
 
 #### Reverse engineering and static recompilation
 
@@ -230,10 +230,10 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 
 <p><strong>What Shaders ready means.</strong> The check compares known modules with successful builds, accounting separately for variants skipped at the selected scale. It checks pipeline completion, errors and the local warm.txt record. Readiness refers to this check for a particular configuration.</p>
 
-<p><strong>When to prepare again.</strong> Readiness records information about the executables, shader list and rendering scale. Some local entries include file paths, sizes and modification times. Drivers can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness record.</p>
+<p><strong>When to prepare again.</strong> Readiness records information about the executables, shader list and rendering scale. Some local entries include file paths, sizes and modification times. Drivers can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness record. If a version warning appears, open <strong>Graphics</strong> and select <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR <strong>3.1.6</strong> or <strong>2.3.4</strong>, even if the effect is off. Save your changes and check readiness again.</p>
 </details>
 
-<details><summary><strong>🧰 Build tools, fonts and component versions</strong></summary>
+<details open><summary><strong>🧰 Build tools, fonts and component versions</strong></summary>
 
 #### Code provenance and development tools
 
@@ -241,7 +241,7 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 
 <p><strong>Graphics and media.</strong> The project uses <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. <a href="https://github.com/iryoku/smaa"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> draws on published shader code and lookup tables. <a href="PLAYER.md#amd-fsr"><picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a> uses information from earlier frames. The current build supports <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6 and 2.3.4 without frame generation. <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="marks/ffmpeg.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a> media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9"><picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream"><picture><img src="marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HE‑VAG</a> coefficients from <picture><img src="marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;vgmstream. Actual package contents depend on platform and build.</p>
 
-<p><strong>Sources and notices.</strong> Upstream THIRD_PARTY.md records contributions derived from <a href="https://github.com/Vita3K/Vita3K"><picture><img src="marks/vita3k.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>, the <a href="https://github.com/vitasdk"><picture><img src="marks/vitasdk.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> identifier database and supporting libraries. <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL uses the <a href="https://www.zlib.net/"><picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> license and <picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9 uses <a href="https://opensource.org/license/mit"><picture><img src="marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a>. Consult each component for the applicable version, conditions and notice text.</p>
+<p><strong>Sources and notices.</strong> Upstream <a href="https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md"><code>THIRD_PARTY.md</code></a> records contributions derived from <a href="https://github.com/Vita3K/Vita3K"><picture><img src="marks/vita3k.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>, the <a href="https://github.com/vitasdk"><picture><img src="marks/vitasdk.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> identifier database and supporting libraries. <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL uses the <a href="https://www.zlib.net/"><picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> license and <picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9 uses <a href="https://opensource.org/license/mit"><picture><img src="marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a>. Consult each component for the applicable version, conditions and notice text.</p>
 
 #### Launcher, HUD and button typography
 

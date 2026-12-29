@@ -16,7 +16,7 @@
 | I want to… | Quick links · [All guides](docs/README.md) |
 | --- | --- |
 | 🎮 **Set up the game** | [Choose my edition](#compatibility) · [Install and launch](docs/Installation.md) |
-| 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
+| 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Launcher help](docs/Information.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
 | 🛟 **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
 | 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
 
@@ -37,7 +37,7 @@
 
 <sub>No release dates have been announced. [Development sequence](docs/ROADMAP.md#platform-sequence) · [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
 
-**Choose your edition** · Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). Select **1.00** for the base game or **1.02** for the base game plus its [matching update](docs/Installation.md#updates).
+**Choose your edition** · Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). Normal play works on **1.00** and **1.02**. [Offline practice](docs/Profiles.md#offline-practice-and-local-records) requires the [matching **1.02** update](docs/Installation.md#updates).
 
 | Title ID | Game languages | Setup |
 | --- | --- | --- |

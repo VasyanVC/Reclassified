@@ -12,8 +12,8 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
 
 sources = {
     "Folder": "Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
-    "PKG": "Select Package to import a supported PKG file. Import the base game before installing a separate update. There is no need to wrap the PKG in a ZIP.",
-    "Archive": "For ZIP, 7z or RAR, install 7-Zip. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives first.",
+    "PKG": "Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.",
+    "Archive": "For ZIP, 7z or RAR, this build uses 7-Zip at `C:/Program Files/7-Zip/7z.exe`. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.",
 }
 
 
@@ -59,6 +59,8 @@ def card(row, source=None, space=""):
         f"**{region}** · {languages}", "",
         *([space, ""] if space else []),
         f"**Required game files** · {files}", "",
+        ("**Offline practice** requires this matching 1.02 update." if updated else
+         "**Normal play** works on 1.00. Offline practice requires the matching 1.02 update."), "",
         f"**Evidence** · {package}. {startup}. " + (
             "The test reached Operation 1. It did not verify the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
@@ -69,8 +71,8 @@ def card(row, source=None, space=""):
             "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
             else "Use the US update for this edition."
         ) if updated else "3. To run version 1.00, leave the update unselected.",
-        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
-        f"5. Verify the detected **{code} {version}**. Choose a game language and select **Check and apply**. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.",
+        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
+        f"5. Verify the detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.",
         "",
     ]
     result.extend([report_links(code, version), ""])
@@ -183,7 +185,7 @@ def guide():
         "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",
-        "Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
+        "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
         "🚀 **Launch** · The game started and returned to the launcher. Mission coverage is unknown.<br>",
         "🎮 **Mission** · A tester reached gameplay. Full playthroughs remain unverified.", "",
@@ -233,7 +235,12 @@ def check_offline_guides():
             if sorted(manifest) != sorted(f"{hashlib.sha256(data).hexdigest()}  {name}" for name, data in files.items()):
                 raise ValueError("Incorrect offline manifest")
             text = files["Checklist.md"].decode("utf8")
-            required = [source, " ".join(row[:2]), row[5], row[6], "legally purchased", "unmodified", "3.74 or later", "3.74 only"]
+            required = [source, " ".join(row[:2]), row[5], row[6], "legally purchased", "unmodified", "3.74 or later", "3.74 only",
+                        "matching 1.02 update", "installs it first", "**Next**"]
+            if source == "PKG":
+                required.append("in either order")
+            if source == "Archive":
+                required.extend(["C:/Program Files/7-Zip/7z.exe", "five minutes"])
             if not all(token in text for token in required):
                 raise ValueError(f"Check setup requirements for {row[:2]} {source}")
             count += 1

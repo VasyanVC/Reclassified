@@ -161,9 +161,9 @@ In a small window, the edition buttons and section links each scroll horizontall
 
 ### Offline practice and local records
 
-**Practice requires game update 1.02.** In **Cheats**, enable at least one combat modifier and select **Play**. The session uses a temporary save. Turn off every combat modifier before returning to normal play. Skipping cutscenes alone leaves normal play active.
+**Practice requires game update 1.02.** In **Cheats**, enable at least one combat modifier and select **Play**. Practice uses a temporary save and separate trophy records. Turn off every combat modifier before returning to normal play. Skipping cutscenes alone leaves normal play active.
 
-Direct edits to mission access, results or trophies can persist. Export your profile before editing records. A local trophy reflects the current profile and does not establish that a playthrough was unmodified.
+Direct edits to your level, mission access, stars, scores, times or trophies persist in the selected profile. Export your profile before editing records. A local trophy reflects the current profile and does not establish that a playthrough was unmodified.
 
 ### Local trophies
 
@@ -179,7 +179,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 ## Launcher reference
 
-<details><summary><strong>🏆 Reading trophy progress and comparing sessions</strong></summary>
+<details open><summary><strong>🏆 Reading trophy progress and comparing sessions</strong></summary>
 
 #### Trophy progress and guides
 
@@ -189,22 +189,24 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
+<p><strong>Missing an award?</strong> Scroll over the cards. Hover over the grade counter and select the first row to show all grades. Click the active status filter again to clear it. Changing a filter returns the list to the top.</p>
+
 #### When results differ
 
 <p>Missing bindings or trophies? Check profile, region and layout. Back up before import or reset.</p>
 
-<p>Repeat the scene after shader preparation. Record resolution, cap and whether the slowdown recurs.</p>
+<p>Repeat the scene after shader preparation. Record resolution, cap and whether the slowdown recurs. If safe, check whether the problem happens again after restarting. In your <a href="Reports.md#what-to-include">bug report</a>, include the launcher version, title ID, game version, steps, expected result and what happened. Leave out saves, profile archives and game files.</p>
 </details>
 
-<details><summary><strong>💾 Exports, resets and statistics</strong></summary>
+<details open><summary><strong>💾 Exports, resets and statistics</strong></summary>
 
 #### Profiles, archives and reset
 
-<p><strong>Active profile.</strong> Check the name and avatar before launch. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
+<p><strong>Active profile.</strong> Choose from 27 avatars. Check the player name and portrait in the launcher and overlay. Exit the game before switching profiles. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
 
 <p><strong><a href="#resume-profile-setup">Resume setup.</a></strong> When adding another profile, select Next to save the name. If setup is interrupted after that, the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume setup or Stop to discard the unfinished profile. After importing a profile, check the player list before opening the same archive again.</p>
 
-<p><strong>Export and import.</strong> Export writes a profile ZIP. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are still available afterward.</p>
+<p><strong>Export and import.</strong> Export creates a profile ZIP. Choose a new filename. Existing archives are left untouched. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are still available afterward.</p>
 
 <p><strong>Reset and deletion.</strong> Progress reset concerns game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. Create another profile before deleting your last one.</p>
 
@@ -233,9 +235,11 @@ To check progress after a transfer, switch to the imported profile and clear bot
 <p><strong>Limits.</strong> Some values require new gameplay events. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
 </details>
 
-<details><summary><strong>📅 Trophy dates and external guides</strong></summary>
+<details open><summary><strong>📅 Trophy dates and external guides</strong></summary>
 
 #### Trophy collection and status
+
+<p>The notification shows your current overlay shortcut on the right. Use it to open the panel, then select <strong>Trophies</strong> to review the award.</p>
 
 <p><strong>Collection.</strong> Open Trophies for the active profile. Filter by status and grade. If an entry seems missing, check the filters and profile first.</p>
 
@@ -264,11 +268,11 @@ To check progress after a transfer, switch to the imported profile and clear bot
 <p><strong>External site policies.</strong> After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not control publications, advertising, availability or the accuracy of advice.</p>
 </details>
 
-<details><summary><strong>🎯 Practice, progress and planned mods</strong></summary>
+<details open><summary><strong>🎯 Practice, progress and planned mods</strong></summary>
 
 #### Cheats, training and progress changes
 
-<p><strong>Gameplay.</strong> On 1.02, enable a combat modifier in Cheats and select Play to start practice with a temporary save. Progress from that session does not transfer to your main save. Skipping cutscenes alone does not start a practice session.</p>
+<p><strong>Gameplay.</strong> On 1.02, enable a combat modifier in Cheats and select Play to start practice with a temporary save and separate trophies. Progress from that session does not transfer to your main save. Skipping cutscenes alone does not start a practice session.</p>
 
 <p><strong>Results.</strong> Level, mission access, stars, scores, times and trophies are saved in the selected profile. Check the active profile before confirming. Use a separate one for experiments.</p>
 
@@ -278,13 +282,13 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### How local modifiers are applied
 
-<p><strong>No recoil or spread.</strong> Removes recoil and spread in offline practice for hip fire and aimed shots. You can toggle it in the practice overlay. To return to normal play, end practice and turn off all combat modifiers in the launcher before selecting <strong>Play</strong>.</p>
+<p><strong>No recoil or spread.</strong> In offline practice, use the overlay to toggle recoil and spread for hip fire and aiming down sights.</p>
 
-<p><strong>Operations.</strong> The launcher offers <strong>Invulnerable allies</strong>, but its effect in combat still needs verification. <strong>Skip videos</strong> applies to the ten Operations videos. In-game sequences and mission results remain visible.</p>
+<p><strong>Operations.</strong> <strong>Invulnerable allies</strong> is intended to protect allies from ordinary damage. Its effect in combat still needs verification. Scripted events can remove characters. <strong>Skip videos</strong> applies to the ten Operations videos. In-game sequences and mission results remain visible.</p>
 
 <p><strong>Toggles.</strong> The launcher records gameplay modifier values in profile settings. At launch the runtime uses those settings to change game behavior. The effect can depend on the mode and whether the scene uses the relevant mechanic.</p>
 
-<p><strong>Returning to normal play.</strong> Turn off all combat modifiers before selecting Play again. Review results and restore individual records or use an earlier export as needed. Profile operations are not intended to modify official online service records.</p>
+<p><strong>Returning to normal play.</strong> Exit practice and turn off all combat modifiers, including <strong>Invulnerable allies</strong>, before selecting <strong>Play</strong> again. Direct edits to profile records persist. Review results and restore individual records or use an earlier export as needed. Profile operations are not intended to modify official online service records.</p>
 
 #### Modifications and optimization
 

@@ -18,9 +18,9 @@ We plan to test a PC with **8 GB of system RAM**. The <picture><img src="windows
 | Item | Current development setup |
 | --- | --- |
 | System | <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. The launcher guide recommends an up-to-date <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 installation. |
-| Launcher | <picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime and the complete internal installation, including the <picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python interpreter and support scripts. |
+| Launcher | <picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime is required separately. The internal package includes <picture><img src="marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET, the <picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python interpreter and support scripts. |
 | Graphics | <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan through <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
-| Game | Your own matching <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
+| Game | Your own matching <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita edition at 1.00. Normal play works with the base game. [Offline practice](Profiles.md#offline-practice-and-local-records) requires the official 1.02 update for the same title ID. |
 | System software | Official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software. Target **3.74 or later**. Current build **3.74 only**. |
 | Import | A game directory or standalone PKG. [<picture><img src="marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [<picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z](https://www.7-zip.org/7z.html) and [<picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR](https://www.rarlab.com/) handling uses a local installation of <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. |
 
@@ -50,7 +50,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 | <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Nintendo Switch** | We plan to evaluate the original console after the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port. Using <picture><img src="marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo button prompts on PC does not require a console build. |
 | <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Wii U** | [Tentative](ROADMAP.md#possible-wii-u-port). We may explore a port after assessing the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. |
 
-<details><summary><strong>🖥️ <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows specifications and frame times</strong></summary>
+<details open><summary><strong>🖥️ <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows specifications and frame times</strong></summary>
 
 #### Platforms and system requirements
 
@@ -81,7 +81,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 <p>If frames drop, lower render resolution one step. Test antialiasing separately. If neither helps, restore quality and check background work and power mode.</p>
 </details>
 
-<details><summary><strong>🗓️ Platform plans and possible future ports</strong></summary>
+<details open><summary><strong>🗓️ Platform plans and possible future ports</strong></summary>
 
 #### <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux test plan
 
@@ -124,7 +124,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
    The launcher uses your interface language for file and folder picker titles. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
 2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
-3. **Open Game setup.** Select your game and system software in either order. Confirm the detected title ID, select an available language and choose **Check and apply**.
+3. **Open Game setup.** Select your game and system software in either order. Confirm the detected title ID, select an available language and choose **Check and apply**. During initial setup, **Next** also applies your choices.
 4. **Finish creating the profile.** Select **Next**, review **Cheats** and **Information**, then select **Create profile**.
 5. **Prepare shaders.** On the home screen, choose **Shader Compilation** under **Play** if prompted. A driver update or cache reset may require another compilation.
 6. **Confirm the active profile and edition.** [If Play stays locked](../SUPPORT.md#why-is-play-locked), check the two preparation rows beneath it.
@@ -133,7 +133,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <details><summary>I have a folder, a PKG or an archive</summary>
 
-Select the base game and its matching update in either order. The launcher installs the base first. For normal play the patch is optional. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
+Select the files in any order. If you include a PUP, the launcher installs the system software first. It installs the base game before the matching update. The update is optional for normal play. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
 
 </details>
 
@@ -222,7 +222,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 [🔒 Play is locked](../SUPPORT.md#why-is-play-locked) · [🪟 Blank window or black screen](../SUPPORT.md#startup-and-black-screens)
 
-1. Select the game language. Use **Check and apply** to save pending changes or **Check** to verify the current setup.
+1. Select the game language. Use **Check and apply** to save pending changes or **Check** to verify the current setup. You can switch between installed editions without importing them again.
 2. Review the game and system software indicators. If you selected an update, confirm the edition and version.
 3. Return to the main menu. If **Shader Compilation** is pending under **Play**, select it and wait for it to finish. Changing editions or updating your graphics driver can require a new shader cache.
 4. Check the active profile, then select **Play**. If the button stays locked, follow the pending step directly below it.
@@ -279,7 +279,7 @@ First difference noticed
 
 ## Launcher reference
 
-<details><summary><strong>🎮 PC setup, profiles and the main menu</strong></summary>
+<details open><summary><strong>🎮 PC setup, profiles and the main menu</strong></summary>
 
 #### <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows 11, <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows 10 and PC setup
 
@@ -287,11 +287,11 @@ First difference noticed
 
 <p><strong><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> compatibility.</strong> Standard support for <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 Home and Pro ended on October 14, 2025. LTSC releases and extended security updates have separate schedules. Compatibility depends on OS build, drivers and system components. Not every <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 release has been tested.</p>
 
-<p><strong>Interface and game.</strong> Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using <picture><img src="marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p>
+<p><strong>Interface and game.</strong> The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 package includes <picture><img src="marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET. Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using <picture><img src="marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p>
 
 #### First launch and personalization
 
-<p>On first use or when adding a profile, use the pencil to pick an avatar. Choose a menu language. Use 10–24 characters with no spaces. Only English letters, digits and <code>! ? . _ -</code> are accepted. Include at least one uppercase letter, one digit and one of those symbols.</p>
+<p>On first use or when adding a profile, use the pencil icon to choose from 27 avatars. Choose a menu language. Use 10–24 characters with no spaces. Only English letters, digits and <code>! ? . _ -</code> are accepted. Include at least one uppercase letter, one digit and one of those symbols.</p>
 
 <p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
 
@@ -310,7 +310,7 @@ First difference noticed
 <p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC’s <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. To open the private <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified repository, sign in to <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub with an account that has access. The repository ZIP contains documentation and support resources. It does not include a playable build. Modifications and Native Sync are not yet available.</p>
 </details>
 
-<details><summary><strong>📦 Packages, archives and temporary files</strong></summary>
+<details open><summary><strong>📦 Packages, archives and temporary files</strong></summary>
 
 #### Your game and system software
 
@@ -318,21 +318,21 @@ First difference noticed
 
 <p><strong>System software.</strong> System software is required separately. Follow the provider’s terms when obtaining and using it. See the system software section for PUP installation instructions.</p>
 
-<p><strong>Verification.</strong> After import, run the file check. Ready indicates technical compatibility checks, which cannot establish provenance or grant rights. The database shows where the source and prepared data reside.</p>
+<p><strong>Verification.</strong> Select <strong>Check</strong> to refresh the status of installed files. Ready indicates technical compatibility checks, which cannot establish provenance or grant rights. The database shows where the source and prepared data reside.</p>
 
 <p><strong>Saves.</strong> Start with a new profile or import your own archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p>
 
 #### Game setup and version checks
 
-<p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>.</p>
+<p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>. During initial setup, <strong>Next</strong> also applies these changes.</p>
 
 <p><strong>Regional editions.</strong> PCSE00097 (<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US), PCSB00213 (<picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe), PCSB00232 (<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia and <picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Poland) and PCSG00135 (<picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
 
-<p><strong>Changing editions.</strong> In Game setup, select an installed edition and an available language. Choose <strong>Check and apply</strong>, then check shader readiness. Your active profile remembers the choice. Use separate profiles to keep progress apart.</p>
+<p><strong>Changing editions.</strong> In Game setup, select an installed edition and an available language. You can switch without importing the same files again. Choose <strong>Check and apply</strong>, then check shader readiness. Your active profile remembers the choice. Use separate profiles to keep progress apart.</p>
 
-<p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p>
+<p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game. You can select files in any order. If a PUP is included, the launcher installs it first, followed by the base game and then the matching update.</p>
 
-<p><strong>If verification fails.</strong> Check that the folder is accessible, that the drive has free space and that the package version matches. Back up progress before importing again. Avoid mixing in files from someone else’s installation.</p>
+<p><strong>If verification fails.</strong> Check that the folder is accessible, that the drive has free space and that the package version matches. Back up progress before importing again. Avoid mixing in files from someone else’s installation. <a href="Editions.md#find-a-game-language">Check the languages for each title ID</a> before importing another edition.</p>
 
 #### Importing ZIP, <picture><img src="marks/7zip.svg" width="20" height="20" align="absmiddle" alt=""/></picture>7z, <picture><img src="marks/winrar.svg" width="20" height="20" align="absmiddle" alt=""/></picture>RAR and PKG
 
@@ -351,13 +351,13 @@ First difference noticed
 <p><strong>After extraction.</strong> Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 </details>
 
-<details><summary><strong>💾 System software, languages and storage</strong></summary>
+<details open><summary><strong>💾 System software, languages and storage</strong></summary>
 
 #### Downloading and installing system software
 
 <p><strong>Two installation methods.</strong> Select a local .pup or choose Download. Both paths currently verify the official <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> 3.74 file size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> against known values. Mismatches are rejected.</p>
 
-<p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier.</p>
+<p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier. The <strong>PSVUPDAT.PUP</strong> link opens <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s system software page. If the launcher still reports missing files, leave the folder in place. <a href="#4-set-up-system-software">Reinstall the system software</a> using <strong>Download</strong> or the original 3.74 PUP. The launcher checks the version record and two required modules.</p>
 
 <p><strong>Separate updates.</strong> System software and game updates serve different purposes. Installing one does not update the other. The system download does not retrieve levels, saves or the game update.</p>
 

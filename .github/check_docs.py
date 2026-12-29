@@ -173,6 +173,47 @@ for page in docs:
     if page not in indexed or index not in linked_pages(page):
         errors.append((str(page.relative_to(root)), 'missing link to or from the guide index'))
 
+# Cross-check the in-app topic index against the live Markdown headings.
+# The guide uses the launcher's English titles even where a page has a shorter heading.
+guide = without_marks(docs[root / 'docs/Information.md'])
+sections = {
+    'Overview and first steps': 4,
+    'Compatibility and performance': 6,
+    'Setup and launch': 15,
+    'PC game settings': 10,
+    'In-game overlay and settings': 6,
+    'Profile and progress': 9,
+    'My work on the project': 1,
+    'Technology and data': 14,
+    'Rights and terms': 23,
+    'License texts and notices': 0,  # Linked separately via Notices.md.
+}
+aliases = {
+    'How the PC version differs from the PS Vita original': 'What changed since PlayStation Vita',
+    'Troubleshooting and reporting bugs': 'When results differ',
+    'My work on the project': 'Project background',
+}
+blocks = re.split(r'^## (.+)$', guide, flags=re.M)
+if blocks[1::2] != ['Sections', *sections]:
+    errors.append(('Information.md', 'check the launcher sections and their order'))
+destinations = set()
+for section, body in zip(blocks[1::2], blocks[2::2]):
+    links = re.findall(r'^\| \[([^\]]+)\]\(([^)#]+)#([^)]+)\) \|', body, re.M)
+    if len(links) != sections.get(section, 0):
+        errors.append(('Information.md', section, 'check topic count'))
+    for title, path, anchor in links:
+        if anchor != slug(aliases.get(title, title)) or (path, anchor) in destinations:
+            errors.append(('Information.md', title, 'duplicate or mismatched topic destination'))
+        destinations.add((path, anchor))
+
+notice_text = (root / 'docs/NOTICES.txt').read_text(encoding='utf8').splitlines()
+headers = [str(n) for n, line in enumerate(notice_text, 1) if line.startswith('=== ')]
+linked = re.findall(r'\(NOTICES\.txt#L([0-9]+)\)', docs[root / 'docs/Notices.md'])
+if len(headers) != 25 or linked != headers:
+    errors.append(('Notices.md', 'check component order and original text links'))
+if '](Notices.md)' not in blocks[-1] or '](NOTICES.txt)' not in blocks[-1]:
+    errors.append(('Information.md', 'missing notice index or original texts'))
+
 # Every guide must remain reachable through ordinary repository links.
 seen_pages = set()
 pending = [root/'README.md']

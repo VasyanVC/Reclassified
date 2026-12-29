@@ -2,7 +2,7 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
-Find the title ID on your game card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version 1.02, add the update with the same ID. Both paths require [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
+Find the title ID on your game card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version **1.02**, add the update with the same title ID. [Offline practice](Profiles.md#offline-practice-and-local-records) requires that update. Both paths require [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
 
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 

@@ -38,7 +38,8 @@ body:
     - After a reset
     - After an interruption
     - During play
-    - During practice or after using Cheats
+    - During offline practice or after returning to normal play
+    - After directly editing a profile record in Cheats
     - Unknown
   validations:
     required: true

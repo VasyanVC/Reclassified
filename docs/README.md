@@ -11,7 +11,7 @@
 | 🎮 I have access to the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
 | 🐞 I ran into a problem | [Find the symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Check existing reports](Reports.md#find-an-existing-report) · [Choose a form](../SUPPORT.md#choose-an-issue-form) |
 
-[🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
+[📖 Launcher help](Information.md) · [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
 
 ## First launch
 

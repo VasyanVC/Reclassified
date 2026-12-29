@@ -62,6 +62,8 @@ body:
     - Audio arrives late
     - Audio drifts out of sync over time
     - Movie stalls or skips
+    - Music position, seeking or resume problem
+    - Wrong output after connecting or unplugging a device
     - Other
   validations:
     required: true
@@ -77,7 +79,7 @@ body:
   id: system
   attributes:
     label: Build and playback setup
-    description: Give the build, Windows version, output type and game language if known. For the player or previews, include the launcher
+    description: Give the build, Windows version, output type, Auto or a specific device, and game language if known. For the player or previews, include the launcher
       language and whether the music resumed after leaving Sound. Omit serial numbers and personal names.
   validations:
     required: true

@@ -180,6 +180,8 @@ Keep playback at a comfortable level. Describe the first change you noticed. No 
 
 Check which output <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows selected. Note whether other applications still play through it and whether the change happened before or after **Play**. If the launcher preview and the game use different outputs, describe each separately.
 
+**After connecting or unplugging headphones**, open **Audio** in the overlay. Refresh the list with the circular arrows. **Auto** follows the default output during play. Select a device by name to keep using it. In **Volume Mixer**, check the game’s output, volume and mute state for that device. [More about output and timing](docs/PLAYER.md#audio-samples-and-synchronization)
+
 *Example* · “I switched from speakers to a <picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth headset during a movie. Other apps used the headset. The movie went silent, but the next menu had sound.”
 
 [Report an audio issue](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Check audio settings](docs/PLAYER.md#sound-and-timing)
@@ -287,6 +289,10 @@ A preset changes the layout. Choosing another scene in the editor does not start
 **Can two people share the same installation?**  
 Yes. Give each player a separate profile. You can export one profile without exporting the game or another player's settings.
 
+**Why did my practice progress disappear?**
+
+[Offline practice](docs/Profiles.md#offline-practice-and-local-records) on 1.02 uses a temporary save and separate trophies. Exit the session, disable all combat modifiers and launch again to return to your main save. Direct edits to profile results persist. If normal progress is missing, [check the active profile and filters](docs/Profiles.md#missing-progress) before importing a backup.
+
 ## Accounts, privacy and local data
 
 [Accounts](#internet-access-sign-up-and-subscriptions) · [Data transfers](#data-privacy-and-networking) · [Local access](#where-data-is-processed-and-who-has-access)
@@ -303,7 +309,7 @@ Yes. Give each player a separate profile. You can export one profile without exp
 
 **Data transfers.** The launcher does not send game statistics, saves or profile archives to the author. Local play requires no upload of the game to a project server. See [Updates, downloads and external sites](#updates-downloads-and-external-sites) for details on external requests.
 
-**Game services.** Multiplayer is [planned for early to mid-2027](docs/ROADMAP.md#multiplayer). The schedule may change. The current build does not connect to official game servers, sign in to an online account or sync <picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. Profile trophies and results reflect local play.
+**Game services.** Multiplayer is currently unavailable. Its launch is [planned for early to mid-2027](docs/ROADMAP.md#multiplayer). The schedule may change. The current build does not connect to official game servers, sign in to an online account or sync <picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. Profile trophies and results reflect local play.
 
 Check the overlay header and notifications before sharing a recording. Your nickname, avatar and trophies may be visible. Crop bug reports to the relevant area.
 
@@ -321,11 +327,11 @@ Check the overlay header and notifications before sharing a recording. Your nick
 
 **Shell.** [<picture><img src="docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) maps the virtual address `reclassified.local` to the local `LauncherWeb` directory. Reading help, displaying logos and searching the text require no website download. Scanning a QR code lets you open the corresponding <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub or <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty page on your device.
 
-**Supporter board.** The launcher checks a public list on <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub when you reach the home screen. It caches the last valid list locally and sends no profile, save or payment data with the request. See [board troubleshooting](#supporter-board).
+**Supporter board.** The launcher checks a public list on <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist when you reach the home screen. While this screen is visible, the launcher checks again about once an hour and when the connection returns. If a check fails, it retries after one minute and gradually increases the delay to 15 minutes. It caches the last valid list locally and sends no profile, save or payment data with the request. See [board troubleshooting](#supporter-board).
 
 **Release checks.** When the package specifies a release repository, startup can query [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.
 
-**On-demand download.** Download contacts the system software provider’s page and download server. The launcher checks the complete size and [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) of downloaded update 3.74 before installation and rejects a mismatch. Supplying your own compatible PUP avoids this download.
+**On-demand download.** Download contacts <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s website and update server. The launcher checks the complete size and [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) of downloaded update 3.74 before installation and rejects a mismatch. You can verify your own compatible PUP offline.
 
 **Third-party services.** External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.
 

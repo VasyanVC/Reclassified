@@ -4,6 +4,7 @@ Overlay,field of view FOV voice channels unavailable,In-game overlay,The overlay
 Overlay,resize panel width,In-game overlay,Drag the right edge between 70% and 140%. Double-click it to restore 100%.
 Overlay,pause gameplay,In-game overlay,Pause separately before editing settings if the scene requires it.
 Overlay,save changes undo cancel,Active profile,Overlay edits save immediately. Launcher Undo reverses the last edit. In the Save changes dialog select Save to keep your edits or Cancel to restore the previous settings and leave the panel.
+Overlay,new device refresh list monitor headphones,Overlay → Display or Audio,Use the circular arrows to refresh. Hover over a row to read the full device name and select it.
 Monitoring,FPS counter hide,Launcher → Graphics → Monitoring,Choose FPS for a small counter or Off to hide it.
 Monitoring,frame pacing stutter spikes,Overlay → Display → Monitoring,Choose Frame pacing in the overlay and repeat the same route after shader preparation.
 Monitoring,size scale,Launcher → Graphics → Monitoring,Resize the performance readout from 75% to 150% without changing the overlay width.
@@ -23,28 +24,43 @@ Graphics,filtering textures,Graphics,Compare surfaces at the same camera angle. 
 Display,gamma shadows highlights,Display,Move the comparison divider in a scene with dark corners and a bright sky.
 Display,color preset name tint undo cancel,Display,Save up to five names per profile. Undo reverses the last change. Cancel on exit frees slots used only by discarded presets.
 Display,VSync frame cap,Display,Keep the frame target and presentation settings fixed while comparing other settings.
+Display,Auto primary screen monitor pin,Display,Auto follows the primary Windows display during play. Select a display by name to keep using it.
 Launcher,Black Standard menu music mute retry seek waveform touch,Home screen → Music player,Press the record to pause or retry. Use the speaker to mute. Drag the waveform with one finger or focus it and press an arrow key to seek by one second.
 Launcher,Boosty QR donation nickname,Home screen → Supporter board,Expand the populated board to search for a nickname or jump to a group.
 HUD,layout position grid,HUD editor,"Select Operations, Time Trials or Hostiles. Choose a scene and drag an element on the grid."
 HUD,visibility missing prompt,HUD editor,Check the eye icon and trigger the relevant event in the game.
 HUD,favorite preset,HUD editor,Use the star for favorites. Compare layouts before saving a preset.
 HUD,save restore favorite layout panel position,HUD editor,Reopen the same profile. Check the named preset and the floating panel before overwriting a layout.
+HUD,reset active preset restore layout,HUD editor,Verify the selected preset and profile before resetting. Changing favorites leaves visibility unchanged.
 Controls,mouse wheel scroll,Controls,Both scroll directions share one binding. Middle-click is a separate input.
 Controls,gamepad controller icons symbols,Controls,"Match Gaming Station, Play Box or Portable Console symbols to your preferred prompts."
 Controls,Auto keyboard gamepad switching,Controls,Use Auto for prompts that follow the active device.
 Controls,controller vibration rumble strength,Controls → Vibration,"Keep the launcher in focus. Enable vibration, choose a low strength above zero and select Test vibration once. Availability depends on the controller and connection."
 Controls,stick drift deadzone gyroscope sensor motion,Controls,Compare readings at rest and in motion with Test sticks or Test gyroscope before changing sensitivity.
+Controls,highlight front rear action group,Overlay → Controls,Expand the front or rear console view and click a highlighted area to open its actions.
+Controls,reset binding single button default,Overlay → Controls,Right-click the modified row and select Reset binding.
 Controls,skip countdown,On-screen prompt,Hold the assigned button until the ring fills. Releasing it cancels the countdown.
 Sound,volume music effects dialogue,Sound,Check master volume first and then adjust the individual channels.
 Sound,voice movie dialogue,Sound,Compare speech in gameplay with a movie. A premixed soundtrack can behave differently.
 Sound,audio delay correction sync offset early late,Sound → Audio delay correction,Increase for early sound or decrease for late sound. Compare the same moment on the same output.
+Sound,headphones speakers default output Auto pin,Sound or overlay → Audio,Auto follows the default Windows output during play. Select a device by name to keep using it. Changing audio alone requires no shader preparation.
+Sound,silent after unplug mute Volume Mixer,Windows → Volume Mixer,"Check the game output, volume and mute state for the selected device."
 Profiles,backup saves transfer,Profile export,Export each player's ZIP separately. Keep the game and firmware outside the backup.
 Profiles,statistics missing progress,Active profile,Check the selected player before comparing records across sessions.
+Profiles,reset progress trophies statistics settings,Active profile,"Export first. Reset covers saves, trophy records, cheat snapshots, play time and combat counters. Settings and HUD layouts remain."
+Profiles,switch player avatar name,Profile menu,Exit the game before switching players. Check the name and portrait before starting again.
 Trophies,filter grade earned status,Trophies,Check both filters and the active profile before treating an entry as missing.
 Trophies,progress locked guide,Trophies,Read the counter and lock together. Use the arrow on a locked entry to open its guide.
+Trophies,clear filters grade status locked unlocked,Overlay → Trophies,Hover over the counter and choose the first row for all grades. Click the active status again to clear it.
+Cheats,practice 1.02 temporary save trophies,Cheats → Play,Use the matching 1.02 update and enable a combat modifier. Practice saves and trophies are separate. Skipping videos alone keeps normal play active.
+Cheats,return normal play invulnerable allies,Cheats → Play,"Exit practice, disable every combat modifier including Invulnerable allies, then select Play again."
+Cheats,edit records mission stars scores times trophies,Cheats,Direct edits persist. Export first. Restoring a saved value can replace a newer result.
+Cheats,training invitation repeat,Cheats → Always offer training,Enable the invitation to repeat training without resetting your profile.
 Game setup,system software update game patch,Game setup,Check the game version and the Sony PUP separately. A firmware update cannot replace a game patch.
 Game setup,title ID update patch,Game setup,Match the 1.02 patch to the title ID of the 1.00 base.
 Interface,language menu voice preview trophies skip prompt,Main window,The Russian interface uses a Russian voice sample. All other languages use the English sample.
 Game setup,language dialogue movies English region,Game setup,Match the title ID to your copy and choose an available game language before selecting Check and apply.
 Game setup,firmware 3.74 PUP,Game setup,Use Download or select an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
 Game setup,shaders Play unavailable,Game setup,Select Check and apply for pending changes or Check for the current setup. Finish shader preparation. Read the remaining steps beneath Play.
+Game setup,switch installed edition language region,Game setup,Choose an installed edition and language. Select Check and apply and check shader readiness. The profile remembers your selection.
+Game setup,PUP import order patch package,Game setup,"Select files in any order. If included, the PUP installs first. The base game installs before the matching update."

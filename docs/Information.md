@@ -1,0 +1,156 @@
+# Launcher information
+
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › Information</sub>
+
+Open **Information** on the home screen. The ten sections below follow the same order as the launcher. Select a topic to open the corresponding guide for the internal build.
+
+**Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. External pages require a connection.
+
+**Quick links** · [Meet the developer](Projects.md#developer) · [Choose an edition](Editions.md#find-a-game-language) · [Search settings](Settings.csv) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)
+
+## Sections
+
+[Overview](#overview-and-first-steps) · [Compatibility](#compatibility-and-performance) · [Setup](#setup-and-launch) · [Settings](#pc-game-settings) · [Overlay](#in-game-overlay-and-settings)
+
+[Profiles](#profile-and-progress) · [Developer](#my-work-on-the-project) · [Technology](#technology-and-data) · [Rights](#rights-and-terms) · [Notices](#license-texts-and-notices)
+
+## Overview and first steps
+
+| In Information | What you can do |
+| --- | --- |
+| [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | Compare PC controls, profiles and picture settings. |
+| [Before your first launch](TECHNOLOGY.md#before-your-first-launch) | Match the title ID before selecting a game language. |
+| [Checking changes in game](PLAYER.md#checking-changes-in-game) | Pause separately and compare one change in the same scene. |
+| [Troubleshooting and reporting bugs](Profiles.md#when-results-differ) | If safe, check for a repeat after restarting and report the steps. |
+
+## Compatibility and performance
+
+| In Information | What you can do |
+| --- | --- |
+| [Platforms and system requirements](Installation.md#platforms-and-system-requirements) | Check which ports are planned and which build runs today. |
+| [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows hardware guide](Installation.md#windows-hardware-guide) | **Current build** · Compare the 16 GB test system with the unverified 8 GB target. |
+| [Performance and frame time](Installation.md#performance-and-frame-time) | Repeat the same route twice and check for frame-time spikes. |
+| [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux test plan](Installation.md#linux-test-plan) | **Planned** · Check the proposed first test configuration. |
+| [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-and-apple-silicon) | **Planned** · Review unified memory and shader targets. |
+| [Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#original-nintendo-switch) | **Planned evaluation** · Distinguish a possible port from controller prompts on PC. |
+
+## Setup and launch
+
+| In Information | What you can do |
+| --- | --- |
+| [First launch and personalization](Installation.md#first-launch-and-personalization) | Create a profile and resume an interrupted setup. |
+| [Project goals and distribution](Projects.md#project-goals-and-distribution) | Find out why a different game cannot use this runtime. |
+| [Voluntary support for the author](Projects.md#voluntary-support-for-the-author) | Verify the creator and find your entry on the supporter board. |
+| [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 and PC setup](Installation.md#windows-11-windows-10-and-pc-setup) | Check what comes with the package and what you need separately. |
+| [Project maintenance and updates](Projects.md#project-maintenance-and-updates) | Back up your profile before changing builds. |
+| [Your game and system software](Installation.md#your-game-and-system-software) | Verify installed files and locate the working copies. |
+| [Main menu and launch sequence](Installation.md#main-menu-and-launch-sequence) | Find out why Play is unavailable or how to seek through menu music. |
+| [Game setup and version checks](Installation.md#game-setup-and-version-checks) | Select, import or switch editions without mixing regions. |
+| [Importing ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR and PKG](Installation.md#importing-zip-7z-rar-and-pkg) | Choose a folder or package and handle nested archives. |
+| [Import limits and temporary files](Installation.md#import-limits-and-temporary-files) | Check the entry limit, temporary space and extraction timeout. |
+| [Downloading and installing system software](Installation.md#downloading-and-installing-system-software) | Choose Download or verify a local PUP offline. |
+| [Launcher language, game language and region](Installation.md#launcher-language-game-language-and-region) | Change the menus independently of the available dialogue. |
+| [Storage, working files and backups](Installation.md#storage-working-files-and-backups) | Locate files in Database before moving or backing them up. |
+| [Shaders, cache and launch readiness](TECHNOLOGY.md#shaders-cache-and-launch-readiness) | Read the readiness indicator after preparing the game. |
+| [How shader compilation works](TECHNOLOGY.md#how-shader-compilation-works) | Check when a new render scale requires another run. |
+
+## PC game settings
+
+| In Information | What you can do |
+| --- | --- |
+| [PC game settings](PLAYER.md#pc-game-settings) | Find the right panel for a device, picture or sound setting. |
+| [Display, frame rate and field of view](PLAYER.md#display-frame-rate-and-field-of-view) | Choose a screen and compare field of view and color. |
+| [Graphics, filtering and sharpness](PLAYER.md#graphics-filtering-and-sharpness) | Compare presets, texture detail, shadows and reconstruction. |
+| [Choosing picture settings](PLAYER.md#choosing-picture-settings) | Tune resolution, filtering and sharpening one at a time. |
+| [Monitoring and interpreting metrics](PLAYER.md#monitoring-and-interpreting-metrics) | Separate preview values from measurements taken during play. |
+| [Keyboard, mouse and prompts](PLAYER.md#keyboard-mouse-and-prompts) | Remap an action or reset one modified binding. |
+| [Controller, sticks, motion and vibration](PLAYER.md#controller-sticks-motion-and-vibration) | Match a symbol family to a device and test its sensors. |
+| [HUD editor, favorites and presets](PLAYER.md#hud-editor-favorites-and-presets) | Compare layouts and save a named preset. |
+| [HUD events and skipping videos](PLAYER.md#hud-events-and-skipping-videos) | Check event-driven prompts and hold-to-skip behavior. |
+| [Audio, samples and synchronization](PLAYER.md#audio-samples-and-synchronization) | Select an output, test channels and adjust the delay. |
+
+## In-game overlay and settings
+
+| In Information | What you can do |
+| --- | --- |
+| [Opening and resizing the overlay](PLAYER.md#opening-and-resizing-the-overlay) | Use the current shortcut and resize the panel independently of the HUD. |
+| [Overlay shortcut and input device](PLAYER.md#overlay-shortcut-and-input-device) | Set a different shortcut for each input source. |
+| [Actions, bindings and icons](PLAYER.md#actions-bindings-and-icons) | Translate an action in a guide into your current binding. |
+| [Display, audio and monitoring in game](PLAYER.md#display-audio-and-monitoring-in-game) | Refresh devices in play and check which options require 1.02. |
+| [Trophy progress and guides](Profiles.md#trophy-progress-and-guides) | Read the counter and clear both trophy filters. |
+| [Save, cancel and reset](PLAYER.md#save-cancel-and-reset) | Distinguish a single reset from discarding all pending edits. |
+
+## Profile and progress
+
+| In Information | What you can do |
+| --- | --- |
+| [Profiles, archives and reset](Profiles.md#profiles-archives-and-reset) | Switch players and export a private backup. |
+| [Inside a profile archive](Profiles.md#inside-a-profile-archive) | Check the manifest and what stays on the original PC. |
+| [What resetting progress does](Profiles.md#what-resetting-progress-does) | Review exactly which records are affected. |
+| [Play time and statistics](Profiles.md#play-time-and-statistics) | Read totals without counting the same event twice. |
+| [Trophy collection and status](Profiles.md#trophy-collection-and-status) | Check local unlocks and the shortcut on a notification. |
+| [Reading trophy dates and play time](Profiles.md#reading-trophy-dates-and-play-time) | Interpret blank dates, time zones and durations. |
+| [Trophy links and third-party guides](Profiles.md#trophy-links-and-third-party-guides) | See which external guide opens in each interface. |
+| [Cheats, training and progress changes](Profiles.md#cheats-training-and-progress-changes) | Distinguish temporary effects from persistent record edits. |
+| [How local modifiers are applied](Profiles.md#how-local-modifiers-are-applied) | End practice and return to your main save. |
+
+## My work on the project
+
+| In Information | What you can do |
+| --- | --- |
+| [My work on the project](Projects.md#project-background) | See the developer’s roles and the upstream team’s contribution. |
+
+## Technology and data
+
+| In Information | What you can do |
+| --- | --- |
+| [Static recompilation step by step](TECHNOLOGY.md#static-recompilation-step-by-step) | Follow the translation from console instructions to native code. |
+| [Memory, system calls and compatibility](TECHNOLOGY.md#memory-system-calls-and-compatibility) | See how the runtime provides the services this game uses. |
+| [From draw call to frame](TECHNOLOGY.md#from-draw-call-to-frame) | Follow a frame from a game command to a rendered image. |
+| [Reverse engineering and static recompilation](TECHNOLOGY.md#reverse-engineering-and-static-recompilation) | Distinguish translation from recovery of the original sources. |
+| [How <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified works](TECHNOLOGY.md#how-reclassified-works) | Separate build-time work from local preparation. |
+| [Code provenance and development tools](TECHNOLOGY.md#code-provenance-and-development-tools) | Trace runtime, interface and build dependencies. |
+| [Launcher, HUD and button typography](TECHNOLOGY.md#launcher-hud-and-button-typography) | Find font sources and fallback behavior. |
+| [Projects reviewed and how they differ](Projects.md#projects-reviewed-and-how-they-differ) | Distinguish references from components used by the project. |
+| [Recompilers and SDKs reviewed](Projects.md#recompilers-and-sdks-reviewed) | Compare approaches to translation and runtime design. |
+| [Certificates, digital signatures and file verification](../SUPPORT.md#certificates-digital-signatures-and-file-verification) | Check the publisher and compare a file with its release digest. |
+| [Internet access, sign-up and subscriptions](../SUPPORT.md#internet-access-sign-up-and-subscriptions) | See what works offline and what uses the network. |
+| [Data, privacy and networking](../SUPPORT.md#data-privacy-and-networking) | Check what stays on the PC and what a screenshot might reveal. |
+| [Where data is processed and who has access](../SUPPORT.md#where-data-is-processed-and-who-has-access) | Understand local permissions and cloud-synced folders. |
+| [Updates, downloads and external sites](../SUPPORT.md#updates-downloads-and-external-sites) | Review automatic requests, manual downloads and retry intervals. |
+
+## Rights and terms
+
+| In Information | What you can do |
+| --- | --- |
+| [What the project supplies](Rights.md#what-the-project-supplies) | Distinguish repository files, preview material and your copy. |
+| [Ways to contribute](Rights.md#ways-to-contribute) | Report an issue without including private files. |
+| [Personal use and sharing](Rights.md#personal-use-and-sharing) | Review the boundaries of personal use. |
+| [Reports, videos and add-ons](Rights.md#reports-videos-and-add-ons) | Check screenshots, recordings and files before posting. |
+| [AI development tools](AI.md#ai-development-tools) | See how the developer used each tool. |
+| [Porting and distribution rights](Rights.md#porting-and-distribution-rights) | Check what a port still needs before publication. |
+| [Credits, rights and licenses](Rights.md#credits-rights-and-licenses) | Identify the relevant author and component license. |
+| [Game, platforms and trademarks](Rights.md#game-platforms-and-trademarks) | Find credits for the original game and platform names. |
+| [Component versions and terms](TECHNOLOGY.md#component-versions-and-terms) | Match a component to its notice. |
+| [Screenshots, logos, sound and HUD materials](Rights.md#screenshots-logos-sound-and-hud-materials) | Check the origin of material you plan to share. |
+| [Modifications and optimization](Profiles.md#modifications-and-optimization) | Distinguish built-in settings from planned mod support. |
+| [Add-on rights and publication terms](Rights.md#add-on-rights-and-publication-terms) | Review the proposed add-on terms and scope. |
+| [Publishing outside <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Rights.md#publishing-outside-github) | Check the author’s conditions for mirrors. |
+| [Releases, source code and third-party launchers](../SUPPORT.md#releases-source-code-and-third-party-launchers) | Identify the exact release, its source and its distributor. |
+| [Distribution and third-party packages](Rights.md#distribution-and-third-party-packages) | Review what a third-party package may contain. |
+| [Use, warranties and liability](Rights.md#use-warranties-and-liability) | Read the limits of compatibility and support. |
+| [Interoperability and limits on code use](Rights.md#interoperability-and-limits-on-code-use) | See why purpose and disclosure matter. |
+| [Recompilation and interoperability in case law](Rights.md#recompilation-and-interoperability-in-case-law) | Review examples concerning interfaces and functionality. |
+| [International rules and court decisions](Rights.md#international-rules-and-court-decisions) | Find the cited treaties and decisions. |
+| [Compatibility, modifications and licensing](Rights.md#compatibility-modifications-and-licensing) | Explore cases by the question they address. |
+| [Cases on software and licensing](Rights.md#cases-on-software-and-licensing) | Find cases on software changes and license conditions. |
+| [Cases on interfaces, presentation and purpose](Rights.md#cases-on-interfaces-presentation-and-purpose) | Review examples involving visual presentation. |
+| [Before sharing files or publishing a build](Rights.md#before-sharing-files-or-publishing-a-build) | Review the package contents and remove personal data. |
+
+## License texts and notices
+
+[Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
+
+---
+
+<sub>[↑ Sections](#sections) · [All guides](README.md) · [Report a documentation issue](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>

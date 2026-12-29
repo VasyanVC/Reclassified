@@ -17,7 +17,7 @@
 
 ## Searching the launcher guide
 
-Open **Information** on the home screen. The guide contains **88 help topics** and **25 component notices**. You can search them offline. Following a link to a website requires an internet connection.
+Open **Information** on the home screen. The guide contains **88 help topics** and **25 component notices**. [Browse them in launcher order](Information.md). You can search them offline. Following a link to a website requires an internet connection.
 
 | To… | In the search box |
 | --- | --- |
@@ -74,7 +74,7 @@ Set the size of the performance readout to 75–150%. This setting is independen
 
 Use one scene as a reference. Set the frame target and window mode first. Change resolution, filtering and anti-aliasing one at a time. At 30 FPS a frame has about 33.3 ms. At 60 FPS the budget is about 16.7 ms. The launcher shows sample numbers for arranging the monitor. Measure actual performance in a mission.
 
-**Graphics** offers five quality presets and **Custom**. Choose a scene and compare two presets at 2× or 4× zoom. The preview leaves the active settings unchanged. Save the settings you want to use in play.
+**Graphics** offers five quality presets and **Custom**. The outline and heading identify the active preset. Pick a scene and two options above the image, then drag the divider over the same detail at 2× or 4× zoom. The preview leaves the active settings unchanged. Save the settings you want to use in play.
 
 | Setting | What to look for |
 | --- | --- |
@@ -114,7 +114,7 @@ The output size stays the same. These percentages describe pixel counts. Frame t
 
 - <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR locks the separate <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**SMAA** and <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**CAS** controls. Switching graphics presets keeps your <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR settings.
 - If the launcher asks you to choose an <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR version, select one even if the effect is off. Save, then check shader readiness.
-- After changing the monitor or rendering device, run shader preparation again only if prompted.
+- After changing the monitor or rendering device, check shader readiness and repeat preparation only if prompted. Changing the audio output alone requires no shader preparation.
 
 [Check a graphics issue](../SUPPORT.md#visual-checks) · [Component notices](Notices.md#interface-audio-input-and-rendering)
 
@@ -206,25 +206,27 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 ## Launcher reference
 
-<details><summary><strong>🎛️ Using the overlay in a mission</strong></summary>
+<details open><summary><strong>🎛️ Using the overlay in a mission</strong></summary>
 
 #### Opening and resizing the overlay
 
-<p>When the game starts, look for the overlay hint. It shows the key or button assigned to your current input device. Use that control to open the overlay and press it again to close it.</p>
+<p>When the game starts, look for the overlay hint. It shows the key or button assigned to your current input device. Use that control to open the overlay and press it again to close it. The five tabs are <strong>Trophies</strong>, <strong>Display</strong>, <strong>Audio</strong>, <strong>Controls</strong> and <strong>Cheats</strong>.</p>
 
 <p>Gameplay continues while the panel is open. Pause the game first if needed. The header shows your avatar, nickname, language and active input device.</p>
 
 <p>Drag the right edge to scale the panel from 70% to 140%. Double-click the edge to restore 100%. HUD size stays the same.</p>
 
-<p>Windowed and Full screen switch display modes. Exit game asks for confirmation. Unsaved progress may be lost.</p>
+<p>Windowed and Full screen switch display modes. Exit game asks for confirmation. Unsaved progress may be lost. Scroll with the wheel over the tab contents. Click a heading with an arrow to expand or collapse it. Try <strong>Display → Monitoring</strong>.</p>
 
 #### Display, audio and monitoring in game
 
 <p>Overlay changes apply immediately and are saved to the active profile. After exiting, open that profile in the launcher. No separate save is needed.</p>
 
-<p>Use Display in the overlay for calibration and monitoring. Version 1.02 also lets you adjust the field of view here. In the launcher, Monitoring is under Graphics.</p>
+<p>Use Display in the overlay for calibration and monitoring. Version 1.02 also lets you adjust the field of view here. In the launcher, Monitoring is under Graphics. Choose the rendering GPU in the launcher before starting the game.</p>
 
-<p>In the overlay, Audio controls the output, master volume and delay. Version 1.02 adds individual channel levels. In the launcher, open Sound and select the speaker to test a channel. Reset affects only that setting.</p>
+<p>In the overlay, Audio controls the output, master volume and delay. Version 1.02 adds individual channel levels. In the launcher, open Sound and select the speaker to test a channel. Reset affects only that setting. The default master level is 100%. If speech is hard to hear, lower music or effects first.</p>
+
+<p><strong>Connected a monitor or headphones during play?</strong> Open <strong>Display</strong> or <strong>Audio</strong> and select the circular arrows beside the device list. Hover over a row to see the full name, then select the device. The choice is saved to the profile you launched with.</p>
 
 #### Checking changes in game
 
@@ -243,11 +245,11 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p>In Cheats, distinguish effect switches from progress changes. Before changing a record, check the active profile and wait for the confirmation button to become available. Export your profile before experimenting.</p>
 </details>
 
-<details><summary><strong>🖥️ Display, graphics and frame timing</strong></summary>
+<details open><summary><strong>🖥️ Display, graphics and frame timing</strong></summary>
 
 #### Display, frame rate and field of view
 
-<p><strong>Game window.</strong> Fullscreen changes how the game is presented. Automatic detection shows display properties. Monitor refresh in Hz describes display updates, while fps measures frames produced by the game. A 144 Hz display does not automatically raise a 60 fps limit.</p>
+<p><strong>Game window.</strong> Fullscreen changes how the game is presented. <strong>Auto</strong> follows the primary <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows display during play. Select a display by name to keep using it. The list shows aspect ratio, resolution and refresh rate. Monitor refresh in Hz describes display updates, while fps measures frames produced by the game. A 144 Hz display does not automatically raise a 60 fps limit.</p>
 
 <p><strong>Frame rate and sync.</strong> 30 fps matches the original target. At 60 fps the system must prepare frames more frequently. Vertical sync coordinates presentation with display refresh and can affect input latency.</p>
 
@@ -256,6 +258,8 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p><strong>Calibration.</strong> Choose a frame with both shadows and highlights. Move the comparison divider to see where detail disappears. The preview helps tune the picture but does not measure your display.</p>
 
 #### Graphics, filtering and sharpness
+
+<p>Choose the <a href="#graphics-and-performance">rendering device and quality preset</a> separately from the display. Start with <strong>Auto</strong>. Version 1.02 adds five detail levels each for textures and models. For temporal reconstruction, see <a href="#amd-fsr"><picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a>.</p>
 
 <p><strong>Internal resolution.</strong> The game renders the scene at the selected resolution and presents it in the window. Increasing it can improve fine detail and increase GPU work. A scale change can require shader preparation again.</p>
 
@@ -284,17 +288,21 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p>If the counter covers your minimap, open Display in the overlay. Under Monitoring, adjust the horizontal and vertical position or set the size to 75–150%. Select Off to hide it.</p>
 </details>
 
-<details><summary><strong>🔊 Audio channels and settings by profile</strong></summary>
+<details open><summary><strong>🔊 Audio channels and settings by profile</strong></summary>
 
 #### Audio, samples and synchronization
 
-<p><strong>Volume levels.</strong> Master volume controls the overall level. Effects, voices and music have separate controls. Raising one category cannot restore sound while the master level is zero.</p>
+<p><strong>Output.</strong> Auto follows the default <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows output during play. If connecting headphones changes that default, the sound switches without a restart. The icon shows the device type. To keep using one output, choose it by name. Use the arrows to refresh the list.</p>
 
-<p><strong>Preview.</strong> Use short samples to compare categories. The Russian interface uses a Russian voice sample. All other interface languages use the English sample. Previewing audio leaves the game language unchanged. A movie soundtrack may already mix speech, music and effects together.</p>
+<p><strong>Volume levels.</strong> Master volume controls the overall level. Effects, voices and music have separate controls. Raising one category cannot restore sound while the master level is zero. After unplugging headphones, check the game’s output and mute setting in <strong>Volume Mixer</strong>. Each output can have a different mute state.</p>
 
-<p><strong>Synchronization.</strong> The offset shifts audio relative to video in milliseconds. Make small adjustments and compare the same event. Check again after changing the output device.</p>
+<p><strong>Preview.</strong> Use the speaker buttons to compare categories. The Russian interface uses a Russian voice sample. All other interface languages use the English sample. Previewing audio leaves the game language unchanged. A movie soundtrack may already mix speech, music and effects together.</p>
+
+<p><strong>Synchronization.</strong> The offset shifts audio relative to video in milliseconds. Make small adjustments and compare the same event. Check again after changing the output device. <a href="#menu-music">Menu music</a> has its own volume. Muting the player keeps the track running.</p>
 
 #### PC game settings
+
+<p><strong>Display</strong> selects the screen for the window. The rendering device draws the frames. Render resolution sets the image size before it reaches the display.</p>
 
 <p><strong>Display and graphics.</strong> Display covers window mode, frame rate, field of view and color. Graphics controls rendering resolution, texture filtering, anti-aliasing and sharpening.</p>
 
@@ -307,7 +315,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p><strong>Profiles.</strong> Settings, saves, local trophies and statistics are kept per player. Export your profile to move it. Gameplay modifiers can affect progress, so back up your profile first.</p>
 </details>
 
-<details><summary><strong>🎮 Bindings and device prompts</strong></summary>
+<details open><summary><strong>🎮 Bindings and device prompts</strong></summary>
 
 #### Overlay shortcut and input device
 
@@ -326,7 +334,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p>If a prompt differs, check your profile and the last device used in Auto mode. Compare Controls with the HUD. The overlay has a separate Open / close action.</p>
 </details>
 
-<details><summary><strong>🧩 Input devices, HUD and button prompts</strong></summary>
+<details open><summary><strong>🧩 Input devices, HUD and button prompts</strong></summary>
 
 #### Keyboard, mouse and prompts
 
@@ -338,15 +346,23 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p>Auto switches to the active input. Try a key or mouse movement, then a pad button or stick. Watch the prompts change. Movement is not added across devices. For a nonstandard device choose Custom device and map buttons and both directions of each axis.</p>
 
+<p>In the overlay, expand the front or rear console view and click a highlighted area to jump to its action group. To restore just one binding, right-click the modified row and select <strong>Reset binding</strong>.</p>
+
 #### Controller, sticks, motion and vibration
 
 <p><strong>Layout.</strong> <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box and <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console change button symbols. The selected color identifies connectivity and available features. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
+
+| Symbol family | Examples |
+| --- | --- |
+| <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station | <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualShock 3, DualShock 4, DualSense |
+| <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box | <picture><img src="marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox 360, Xbox One, Xbox Series |
+| <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console | <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Switch Pro, Joy-Con (L/R), <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller |
 
 <p><strong>Device information.</strong> To select the active controller, the launcher uses <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL</a> to read its ID, family, connection type, rumble and gyro capabilities. Diagnostics use axis values and button states. Gyro testing reads angular velocity on three axes. These readings are processed on the player’s PC.</p>
 
 <p><strong>Input tests.</strong> In Controls, select the connected controller. Use <strong>Test sticks</strong> with the sticks at rest, then move them through their full range. If <strong>Test gyroscope</strong> is available, check the readings while the controller is still, then tilt it. Changing the button layout cannot enable a missing sensor.</p>
 
-<p><strong>Vibration.</strong> Keep the launcher in focus. Enable vibration, choose a low strength above zero and select <strong>Test vibration</strong> once. Wait for the button to become available again. If it disappears when you switch connections, check whether the new connection reports vibration support. Compare the test with a specific in-game event and <a href="../SUPPORT.md#controller-checks">report the two results separately</a>.</p>
+<p><strong>Vibration.</strong> Keep the launcher in focus. Enable vibration, choose a low strength above zero and select <strong>Test vibration</strong> once. Wait for the button to become available again. If it disappears when you switch connections, check whether the new connection reports vibration support. Compare the test with a specific in-game event and <a href="../SUPPORT.md#controller-checks">report the two results separately</a>. Strength applies to local game events. Motor and effect support depend on the controller and connection.</p>
 
 <p>Names indicate layout families. Axes, buttons and sensors depend on <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL detection. <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
@@ -360,7 +376,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Prompts and buttons.</strong> Review button size and opacity, interaction messages and the skip prompt. Compare short and long labels. Some notices appear only when an event occurs, even with visibility enabled.</p>
 
-<p><strong>Saving a layout.</strong> Give the layout a name, then reopen the HUD editor in the same profile. Check the preset name, favorites and the position of the floating panel. If the launcher cannot confirm a save, check the selected profile before trying again. Keep the previous preset until you know which layout is active.</p>
+<p><strong>Saving a layout.</strong> Give the layout a name, then reopen the HUD editor in the same profile. Check the preset name, favorites and the position of the floating panel. If the launcher cannot confirm a save, check the selected profile before trying again. Keep the previous preset until you know which layout is active. Before resetting, confirm which preset is selected.</p>
 
 #### HUD events and skipping videos
 

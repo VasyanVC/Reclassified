@@ -59,19 +59,19 @@ The launcher’s legal notes are collected below for reference. The scope of int
 
 These notes describe the internal build and plans for future releases. References to mirrors concern software the author explicitly makes available for redistribution. They grant no rights to the game or firmware.
 
-<details><summary><strong>📝 What you can contribute and how to prepare a report</strong></summary>
+<details open><summary><strong>📝 What you can contribute and how to prepare a report</strong></summary>
 
 #### What the project supplies
 
-<p><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is a non-commercial project for a single game. Use your own legally purchased copy of the game, matching updates, and unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. No game packages or keys are supplied.</p>
+<p><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is a non-commercial project for a single game. Use your own legally purchased copy of the game, matching updates, and unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. The internal build includes preview material. The full game, updates, system software and access keys are not included.</p>
 
 <p>Studio sources are not supplied. Translated code, images, sounds and libraries each require a rights check.</p>
 
 #### Ways to contribute
 
-<p>Voluntary help includes bug reports, translation fixes, sharing the project link and testing hardware.</p>
+<p>Voluntary help includes bug reports, translation fixes, sharing the project link and testing hardware. If you have access to the private repository, search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports first. Include the launcher version, title ID, steps and expected result. Leave out saves, personal details, keys and game files.</p>
 
-<p>Donations or material help are voluntary. Contributing does not grant any rights to the game or access to a build.</p>
+<p>Donations or material help are voluntary. Contributing does not grant any rights to the game or access to a build. Installation, settings and updates require no payment. Supporting the developer on <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> grants no distribution rights.</p>
 
 #### Reports, videos and add-ons
 
@@ -80,7 +80,7 @@ These notes describe the internal build and plans for future releases. Reference
 <p>Check footage and music permissions. List authors, sources and licenses. Exclude resources you cannot redistribute.</p>
 </details>
 
-<details><summary><strong>🌐 Rights checks for each platform</strong></summary>
+<details open><summary><strong>🌐 Rights checks for each platform</strong></summary>
 
 #### Personal use and sharing
 
@@ -92,16 +92,16 @@ These notes describe the internal build and plans for future releases. Reference
 
 #### Porting and distribution rights
 
-<p>This is a non-commercial project. Plans to port the game do not imply permission to publish it. Each release needs a review of rights to code, libraries, artwork, music and marks.</p>
+<p>This is a non-commercial project. Plans to port the game do not imply permission to publish it. Before a release, we review the rights to code, libraries, artwork, music and trademarks for each platform.</p>
 
-<p>For each package, check dependency versions, licenses, notices and source obligations. A library license does not automatically cover game files.</p>
+<p>For each package, we check dependency versions, licenses, copyright notices and requirements for providing source code. A library license does not automatically cover game files.</p>
 
 <p>For the planned <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port, review distribution terms once a channel is chosen. For <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, review <a href="https://developer.apple.com/support/terms/"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Developer</a> agreements and signing for the chosen channel. <a href="https://developer.nintendo.com/the-process"><picture><img src="marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Developer Portal</a> describes a separate <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Switch access request and the publication process. No approval from either company is claimed.</p>
 
 <p>If the project pursues a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after assessing the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, review the distribution terms for that console separately.</p>
 </details>
 
-<details><summary><strong>⚖️ Licenses, trademarks, artwork and add-ons</strong></summary>
+<details open><summary><strong>⚖️ Licenses, trademarks, artwork and add-ons</strong></summary>
 
 #### Credits, rights and licenses
 
@@ -144,7 +144,7 @@ These notes describe the internal build and plans for future releases. Reference
 <p>Where Russian law applies, consider the proposed use and the rights granted. Lack of profit alone does not confer permission. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1270 of the <picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Russian Civil Code</a> addresses exclusive rights. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1280</a> sets limited conditions for lawful holders of program copies. Compatibility does not itself authorize publication of the game, code or assets.</p>
 </details>
 
-<details><summary><strong>📦 Distribution, mirrors and release checklist</strong></summary>
+<details open><summary><strong>📦 Distribution, mirrors and release checklist</strong></summary>
 
 #### Distribution and third-party packages
 
@@ -185,7 +185,7 @@ These notes describe the internal build and plans for future releases. Reference
 <p><strong>Personal information.</strong> Before publishing screenshots or logs, check player names, folder names, paths and system information. Keep full profile archives and game files out of public reports. A version number, affected section and reproduction steps are usually enough for an initial report.</p>
 </details>
 
-<details><summary><strong>🧩 Interoperability and reverse engineering</strong></summary>
+<details open><summary><strong>🧩 Interoperability and reverse engineering</strong></summary>
 
 #### Interoperability and limits on code use
 
@@ -212,7 +212,7 @@ These notes describe the internal build and plans for future releases. Reference
 <p><strong>Reviewing a particular build.</strong> Distinguish independently written runtime code, translated instructions and game assets. Requiring a user-owned game does not settle rights in files already included in a package. Record the contents, provenance and distribution basis for each release. Free access and attribution alone cannot replace necessary permissions.</p>
 </details>
 
-<details><summary><strong>📚 Legislation and court decisions cited in the launcher</strong></summary>
+<details open><summary><strong>📚 Legislation and court decisions cited in the launcher</strong></summary>
 
 #### International rules and court decisions
 
