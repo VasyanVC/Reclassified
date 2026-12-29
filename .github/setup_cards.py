@@ -147,6 +147,35 @@ def coverage_table():
     return result
 
 
+def guide_marks(text):
+    """Add local images only to the repository guide. Offline kits stay self-contained."""
+    marks = {
+        "Reclassified": "reclassified", "Windows": "windows-mini", "PS Vita": "playstationvita",
+        "Sony": "sony", "PowerShell": "powershell", "7z": "7zip", "7-Zip": "7zip", "RAR": "winrar",
+    }
+    regions = {"Russia": "ru", "Poland": "pl", "United States": "us", "US": "us",
+               "Europe": "eu", "Japan": "jp"}
+    names = "|".join(map(re.escape, [*marks, *regions]))
+
+    def insert(match):
+        label = match[1]
+        if label in regions:
+            filename, width, height = "marks/" + regions[label], 21, 14
+        elif label == "Reclassified":
+            filename, width, height = "marks/reclassified", 15, 15
+        else:
+            filename = marks[label] if marks[label].endswith("-mini") else "marks/" + marks[label]
+            width = height = 18
+        return (f'<picture><img src="{filename}.svg" width="{width}" height="{height}" '
+                f'align="absmiddle" alt=""/></picture>&nbsp;{match[0]}')
+
+    # Keep copyable report examples and commands unchanged.
+    pattern = re.compile(r"(?<![\w/])(?:\*\*)?(" + names + r")(?!\w)")
+    blocks = text.split("```")
+    blocks[::2] = [pattern.sub(insert, part) for part in blocks[::2]]
+    return "```".join(blocks)
+
+
 def guide():
     parts = [
         "# First launch by edition", "",
@@ -177,7 +206,7 @@ def guide():
                   "</details>", ""])
     parts.extend(card(row) for row in rows)
     parts.extend(["<sub>[↑ Back to editions](#choose-your-copy) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>", ""])
-    return "\n".join(parts)
+    return guide_marks("\n".join(parts))
 
 
 def check_offline_guides():

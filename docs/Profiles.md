@@ -1,8 +1,8 @@
 # Profiles, saves and trophies
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
 
-<sub>These steps cover Windows profile transfers. [Future platform plans](ROADMAP.md#platform-sequence) do not imply that saves will transfer between platforms.</sub>
+<sub>These steps cover <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows profile transfers. [Future platform plans](ROADMAP.md#platform-sequence) do not imply that saves will transfer between platforms.</sub>
 
 > [!WARNING]
 > **Missing progress?** Check the selected player and title ID before resetting, deleting or importing anything. Keep your last working backup separate. Never overwrite it to reproduce a bug.
@@ -25,7 +25,7 @@ During [first launch](Installation.md#first-launch), enter a nickname and select
 | Unsure whether an import finished | Check the selected player and the list of profiles before importing again. Importing the same ZIP twice can create a second copy. |
 | The launcher could not confirm a file selection | Stay on the same step. Check the [edition, language and status](Installation.md#5-verify-and-play) after setup refreshes. If the files are missing, reconnect the drive or select them again. If the correct settings are already there, continue. |
 | A setting did not save | Check the selected profile, try **Save** again and verify the value after reopening the launcher. If the error returns, [report it](../SUPPORT.md#troubleshoot-by-symptom) without attaching your profile. |
-| My nickname did not save | Keep the current profile. If the editor shows an error, check the selected player and the name shown after reopening the launcher. If other profile changes also fail, verify that the [internal installation](Installation.md#first-launch) includes the Python interpreter and support scripts. Do not reset the profile to fix a failed rename. |
+| My nickname did not save | Keep the current profile. If the editor shows an error, check the selected player and the name shown after reopening the launcher. If other profile changes also fail, verify that the [internal installation](Installation.md#first-launch) includes the <picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python interpreter and support scripts. Do not reset the profile to fix a failed rename. |
 
 ## Which files do I need?
 
@@ -33,7 +33,7 @@ During [first launch](Installation.md#first-launch), enter a nickname and select
 | --- | --- | --- |
 | Local player | Export the selected profile as a private ZIP | The export can include saves, settings, HUD presets, play time, statistics and local trophies. |
 | Game and optional update | Prepare [your edition](Setup.md) separately | Match the title ID and version used on the original PC. A game ZIP and a profile ZIP have different purposes. |
-| PS Vita system software | Use [Game setup](Installation.md#4-set-up-system-software) on the destination | The profile does not include the firmware installer. |
+| <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software | Use [Game setup](Installation.md#4-set-up-system-software) on the destination | The profile does not include the firmware installer. |
 | Graphics preparation | Check shader readiness on the destination PC | A changed graphics driver or edition can require a cache refresh. |
 
 <details><summary>💾 Will importing a profile resume the exact moment I exported it?</summary>
@@ -59,11 +59,11 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 1. Finish the current session and return to the launcher. Confirm the selected player, title ID and game version.
 2. Note one save you can recognize, one HUD preset and the earned trophy count. Keep the notes private.
 3. Export the active profile to a new ZIP. The launcher suggests a timestamped filename. If that filename is already in use, choose a different one. Keep each player’s exports separate. Keep one copy away from the destination library.
-4. Treat the archive as personal data. It is **unencrypted** and may include the player name. Transfer it privately. Do not upload it to GitHub Issues, Discussions or Actions.
+4. Treat the archive as personal data. It is **unencrypted** and may include the player name. Transfer it privately. Do not upload it to <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues, Discussions or Actions.
 
 ### On the destination PC
 
-1. Confirm the [Windows requirements](Installation.md#requirements). Prepare the matching game edition, patch if used and system software. If the destination already has progress, back up those profiles first.
+1. Confirm the [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows requirements](Installation.md#requirements). Prepare the matching game edition, patch if used and system software. If the destination already has progress, back up those profiles first.
 2. [Check the transferred ZIP](#check-the-zip-before-import) if you have the original. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
 3. Check that the imported profile is selected. Confirm the edition before pressing Play and complete any pending preparation.
 
@@ -76,7 +76,7 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 
 Compare the original export with the copy you transferred. Two separate exports can differ even when the player has made no progress.
 
-1. On the original PC, open PowerShell in the folder containing the export. Replace `Profile.zip` with the actual filename.
+1. On the original PC, open <picture><img src="marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell in the folder containing the export. Replace `Profile.zip` with the actual filename.
 2. Run the same command on the destination PC in the folder containing the transferred copy.
 3. Compare the full results privately. The command reads the file without extracting it or sending it anywhere.
 
@@ -108,7 +108,7 @@ Use the original PC as a reference. Keep it intact until all relevant checks pas
 
 ### If the archive is rejected
 
-The manifest records the format version, title ID, profile name, sizes and SHA-256 hashes. The importer checks required files and rejects duplicate or unexpected entries. Checksums cannot establish who created an archive.
+The manifest records the format version, title ID, profile name, sizes and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 hashes. The importer checks required files and rejects duplicate or unexpected entries. Checksums cannot establish who created an archive.
 
 Keep the rejected copy separate. [Compare it with the original ZIP](#check-the-zip-before-import) before exporting again. If both copies match and the original player still has the expected progress, make a fresh export under a different name. Leave the manifest intact. Record the first error in your own words if the failure persists.
 
@@ -171,11 +171,11 @@ A trophy card showing **3 / 5** needs two more steps. Check the lock to see whet
 
 The launcher reads the trophy catalog for the edition shown in **Game setup**. Progress belongs to the active profile. If the list looks wrong, [confirm the edition and language](Installation.md#5-verify-and-play) and check the profile before reporting a missing trophy.
 
-[Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [PlayStationTrophies](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
+[<picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [<picture><img src="marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStationTrophies](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
 
-The 34 Vita trophies include 18 bronze, 11 silver, four gold and one platinum. Reclassified keeps a separate record for every local player. Open **Trophies**, filter by grade or earned status, then select an entry for its requirements. A notification appears in the launcher language. Where a timestamp is available, the launcher displays it in your Windows time zone.
+The 34 <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita trophies include 18 bronze, 11 silver, four gold and one platinum. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified keeps a separate record for every local player. Open **Trophies**, filter by grade or earned status, then select an entry for its requirements. A notification appears in the launcher language. Where a timestamp is available, the launcher displays it in your <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows time zone.
 
-To check progress after a transfer, switch to the imported profile and clear both filters. A missing date stays blank. Manually edited records can affect the list. Reclassified does not submit these records to PlayStation Network.
+To check progress after a transfer, switch to the imported profile and clear both filters. A missing date stays blank. Manually edited records can affect the list. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not submit these records to <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
 
 ## Launcher reference
 
@@ -187,7 +187,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p>The card tracks the objective. For example, 3 / 5 means two steps remain. Check the lock for award status. Platinum counts the other 33 trophies.</p>
 
-<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a>.</p>
+<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
 #### When results differ
 
@@ -212,7 +212,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>File selection.</strong> Export collects the portable files defined by the profile format. They can include saves, local trophies, settings, HUD presets and statistics. The profile archive does not transfer the game library or system software installer.</p>
 
-<p><strong>Import checks.</strong> The ZIP contains a manifest with format version, title ID, profile name, sizes and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Import checks the structure, required entries and consistency with the manifest. Duplicate and unexpected entries are rejected.</p>
+<p><strong>Import checks.</strong> The ZIP contains a manifest with format version, title ID, profile name, sizes and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> hashes. Import checks the structure, required entries and consistency with the manifest. Duplicate and unexpected entries are rejected.</p>
 
 <p><strong>Archive privacy.</strong> Hashes can detect differences from the manifest. They do not authenticate the creator or hide contents. The exported ZIP is unencrypted. Check access to the destination and its backups before transferring a profile.</p>
 
@@ -245,7 +245,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Reading trophy dates and play time
 
-<p><strong>When you earned a trophy.</strong> Dates and times use your Windows time zone and the language you selected in the launcher. If you change time zones, a trophy earned near midnight may show a different date.</p>
+<p><strong>When you earned a trophy.</strong> Dates and times use your <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows time zone and the language you selected in the launcher. If you change time zones, a trophy earned near midnight may show a different date.</p>
 
 <p><strong>Missing dates.</strong> An invalid or missing timestamp leaves the date blank. The launcher does not substitute today’s date, the profile import date or a guide’s publication date. A trophy can have an earned status without an exact date.</p>
 
@@ -255,13 +255,13 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Trophy links and third-party guides
 
-<p><strong>Trophy guides.</strong> In the launcher, Russian links open <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a>. The other seven languages open the English guide on <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/">PlayStationTrophies</a>. If the guide opens at the top, search for the English trophy name. The in-game overlay links to Stratege in all languages.</p>
+<p><strong>Trophy guides.</strong> In the launcher, Russian links open <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>. The other seven languages open the English guide on <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/"><picture><img src="marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStationTrophies</a>. If the guide opens at the top, search for the English trophy name. The in-game overlay links to <picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege in all languages.</p>
 
-<p><strong>Placement terms.</strong> These links are provided for reference. The <a href="https://github.com/VasyanVC">Reclassified author</a> has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p>
+<p><strong>Placement terms.</strong> These links are provided for reference. The <a href="https://github.com/VasyanVC"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified author</a> has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p>
 
 <p><strong>What the link includes.</strong> The launcher opens the address in the system browser only on your action. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p>
 
-<p><strong>External site policies.</strong> After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. Reclassified does not control publications, advertising, availability or the accuracy of advice.</p>
+<p><strong>External site policies.</strong> After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not control publications, advertising, availability or the accuracy of advice.</p>
 </details>
 
 <details><summary><strong>🎯 Practice, progress and planned mods</strong></summary>

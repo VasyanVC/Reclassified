@@ -1,14 +1,14 @@
-# 🧭 Reclassified guides
+# 🧭 <picture><img src="marks/reclassified.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Reclassified guides
 
-<sub>[Reclassified](../README.md) › Guides</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) › Guides</sub>
 
 > [!NOTE]
-> **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal Windows x64 build. [Downloads and ZIP files](../SUPPORT.md#faq)
+> **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build. [Downloads and ZIP files](../SUPPORT.md#faq)
 
 | Where are you starting? | Next step |
 | --- | --- |
 | 🗺️ I want to know when I can play | [Platform status](Installation.md#platforms) · [Port sequence](ROADMAP.md#platform-sequence) · [Test history](../CHANGELOG.md) |
-| 🎮 I have access to the Windows build | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
+| 🎮 I have access to the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
 | 🐞 I ran into a problem | [Find the symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Check existing reports](Reports.md#find-an-existing-report) · [Choose a form](../SUPPORT.md#choose-an-issue-form) |
 
 [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
@@ -17,7 +17,7 @@
 
 | I have… | Start here | Then check |
 | --- | --- | --- |
-| **A PS Vita copy** | [Requirements](Installation.md#requirements) · [Find your title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
+| **A <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita copy** | [Requirements](Installation.md#requirements) · [Find your title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
 | **A folder, PKG or archive** | [Choose an import method](Setup.md#import-methods) | [Checklist by edition and version](Setup.md#choose-your-copy) |
 | **An update file** | [Game patch or system software?](Installation.md#updates) | [Verify the official PUP](Installation.md#4-set-up-system-software) |
 | **An existing profile** | [Move to another PC](Profiles.md#move-to-another-pc) | [Compare the ZIP files](Profiles.md#check-the-zip-before-import) · [Verify progress](Profiles.md#verify-the-transfer) |
@@ -31,7 +31,7 @@
 | Area | Adjust | If something looks wrong |
 | --- | --- | --- |
 | 🎮 Input | [Controls](PLAYER.md#controls) · [Overlay shortcut](PLAYER.md#in-game-overlay) | [Double inputs or wrong symbols](../SUPPORT.md#double-inputs-and-changing-prompts) |
-| 🖥️ Picture | [Graphics](PLAYER.md#graphics-and-performance) · [AMD FSR](PLAYER.md#amd-fsr) · [HUD editor](PLAYER.md#hud-editor) | [Blur or cropped edges](../SUPPORT.md#visual-checks) |
+| 🖥️ Picture | [Graphics](PLAYER.md#graphics-and-performance) · [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](PLAYER.md#amd-fsr) · [HUD editor](PLAYER.md#hud-editor) | [Blur or cropped edges](../SUPPORT.md#visual-checks) |
 | 🔊 Sound | [Volume](PLAYER.md#sound-and-timing) · [Menu music](PLAYER.md#menu-music) · [Delay correction](PLAYER.md#audio-delay-correction) | [Dialogue, movies and dropouts](../SUPPORT.md#sound-and-movies) |
 | 🏆 Progress | [Local trophies](Profiles.md#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics) | [Missing progress](Profiles.md#missing-progress) |
 
@@ -53,7 +53,7 @@
 | Question | Evidence | Try it yourself |
 | --- | --- | --- |
 | **Which editions were checked?** | [Compatibility records](Compatibility.csv) · [How to read them](Editions.md#how-to-read-the-results) | [Share a test result](Community.md#share-a-compatibility-result) |
-| **How fast did it run?** | [Test results by scenario](Performance.md#choose-a-test) · [Frame data](Campaign.csv) · [Frame-time chart](Campaign.svg) | [Compare two runs on GitHub](Comparison.md#calculate-on-github) |
+| **How fast did it run?** | [Test results by scenario](Performance.md#choose-a-test) · [Frame data](Campaign.csv) · [Frame-time chart](Campaign.svg) | [Compare two runs on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Comparison.md#calculate-on-github) |
 | **What changed?** | [Test history](../CHANGELOG.md) · [Changes to verify](Feedback.md#recent-improvements-to-verify) | [Check for a regression](Comparison.md#when-a-build-regresses) |
 
 ## Project reference

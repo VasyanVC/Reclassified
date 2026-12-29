@@ -1,9 +1,9 @@
-# From your PS Vita copy to first launch
+# From your <picture><img src="marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>PS Vita copy to first launch
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
 > [!IMPORTANT]
-> This guide covers the internal Windows launcher. The documentation ZIP contains no installer. You need your own legally purchased copy of the original PS Vita game and [official system software](#4-set-up-system-software). If you use an update, match its title ID to the base game.
+> This guide covers the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher. The documentation ZIP contains no installer. You need your own legally purchased copy of the original <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita game and [official system software](#4-set-up-system-software). If you use an update, match its title ID to the base game.
 
 [Get a checklist for your edition](Setup.md) · [Choose an import method](Setup.md#import-methods) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
@@ -13,60 +13,60 @@
 
 ## Requirements
 
-We plan to test a PC with **8 GB of system RAM**. The Windows tests to date used 16 GB. Stable performance at 8 GB remains unverified. Video memory is separate.
+We plan to test a PC with **8 GB of system RAM**. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows tests to date used 16 GB. Stable performance at 8 GB remains unverified. Video memory is separate.
 
 | Item | Current development setup |
 | --- | --- |
-| System | Windows x64. The launcher guide recommends an up-to-date Windows 11 installation. |
-| Launcher | Microsoft Edge WebView2 Runtime and the complete internal installation, including the Python interpreter and support scripts. |
-| Graphics | Vulkan through SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
-| Game | Your own matching PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
-| System software | Official PS Vita system software. Target **3.74 or later**. Current build **3.74 only**. |
-| Import | A game directory or standalone PKG. [ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [7z](https://www.7-zip.org/7z.html) and [RAR](https://www.rarlab.com/) handling uses a local installation of 7-Zip. |
+| System | <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. The launcher guide recommends an up-to-date <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 installation. |
+| Launcher | <picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime and the complete internal installation, including the <picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python interpreter and support scripts. |
+| Graphics | <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan through <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
+| Game | Your own matching <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
+| System software | Official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software. Target **3.74 or later**. Current build **3.74 only**. |
+| Import | A game directory or standalone PKG. [<picture><img src="marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5), [<picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z](https://www.7-zip.org/7z.html) and [<picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR](https://www.rarlab.com/) handling uses a local installation of <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. |
 
 ### Compare your PC
 
-The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two graphics processors. **Check which GPU the game used** before comparing frame rates.
+The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro with a <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, 16 GB of RAM and two graphics processors. **Check which GPU the game used** before comparing frame rates.
 
 | Your setup | Closest reference | What to check |
 | --- | --- | --- |
-| 🔋 Integrated Radeon on battery | [Ten mission entrances](Performance.md#radeon-campaign) | Compare the same mission and power mode. |
-| 🔌 Integrated Radeon on AC power | [Missions 1 and 7](Performance.md#plugged-in-retests) | Compare runs within the same row. The battery test used a different baseline. |
-| 💻 GeForce RTX 4060 Laptop GPU · 8 GB VRAM | [Operation 1](Performance.md#operation-1) | This historical test used a different build and sampling window. |
+| 🔋 Integrated <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon on battery | [Ten mission entrances](Performance.md#radeon-campaign) | Compare the same mission and power mode. |
+| 🔌 Integrated <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon on AC power | [Missions 1 and 7](Performance.md#plugged-in-retests) | Compare runs within the same row. The battery test used a different baseline. |
+| 💻 <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GeForce RTX 4060 Laptop GPU · 8 GB VRAM | [Operation 1](Performance.md#operation-1) | This historical test used a different build and sampling window. |
 | 🔎 8 GB system RAM | [Pending hardware test](ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) | A four-core, eight-thread CPU and a GPU with 4 GB of VRAM are planned for testing. No FPS estimate is available. |
 
 <sub>Different hardware? [Compare two runs on your own PC](Comparison.md#compare-two-runs) with the same mission, settings and power mode.</sub>
 
 ### Platforms
 
-[🗺️ Development sequence](ROADMAP.md#platform-sequence) · [📊 Windows test results](Performance.md) · [🛟 Setup help](../SUPPORT.md#setup-reports)
+[🗺️ Development sequence](ROADMAP.md#platform-sequence) · [📊 <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows test results](Performance.md) · [🛟 Setup help](../SUPPORT.md#setup-reports)
 
 | Platform | Availability |
 | --- | --- |
-| **Windows x64** | Current development build. Windows 11 is recommended. Windows 10 22H2 is a compatibility target. |
-| **Linux x86‑64** | Planned. First tests are intended for Ubuntu 24.04 LTS with Vulkan. Wine and Proton remain unverified. |
-| **macOS · Apple Silicon** | Planned. The first target is an M1 Mac with Metal. Intel Macs are outside the current plan. |
-| **Nintendo Switch** | We plan to evaluate the original Nintendo Switch after completing the Linux and macOS ports. Using Nintendo button prompts on PC does not require a console build. |
-| **Android** | [Planned after Nintendo Switch](ROADMAP.md#11-plan-the-android-port). Supported devices and minimum requirements have yet to be determined. |
-| **Wii U** | [Tentative](ROADMAP.md#after-android). A port may be considered after Android. |
+| <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64** | Current development build. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 is recommended. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 22H2 is a compatibility target. |
+| <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Linux x86‑64** | Planned. First tests are intended for <picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS with <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. <picture><img src="marks/wine.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wine and <picture><img src="marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Proton remain unverified. |
+| <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Android** | [Planned after <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](ROADMAP.md#11-plan-the-android-port). Supported devices and minimum requirements have yet to be determined. |
+| <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**macOS · Apple Silicon** | Planned. The first target is an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal. <picture><img src="marks/intel.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Intel <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Macs are outside the current plan. |
+| <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Nintendo Switch** | We plan to evaluate the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch after completing the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ports. Using <picture><img src="marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo button prompts on PC does not require a console build. |
+| <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Wii U** | [Tentative](ROADMAP.md#after-android). A port may be considered after <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. |
 
-<details><summary><strong>🖥️ Windows specifications and frame times</strong></summary>
+<details><summary><strong>🖥️ <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows specifications and frame times</strong></summary>
 
 #### Platforms and system requirements
 
-<p>The current build runs on Windows x64. Linux x86‑64, macOS on Apple Silicon and the original <a href="https://www.nintendo.com/us/gaming-systems/switch/">Nintendo Switch</a> are planned. The Switch port would follow Linux and macOS, with Android next. A Wii U port is only a possibility after Android.</p>
+<p>The current build runs on <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64, <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS on Apple Silicon and the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> are planned. The <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Switch port would follow <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, with <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android next. A <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is only a possibility after <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
-<p>Each platform needs a compatible launcher and runtime. No public build is available. If a build is published on <a href="https://github.com/VasyanVC/Reclassified/releases">GitHub Releases</a>, check the operating system, CPU architecture, and version before downloading it.</p>
+<p>Each platform needs a compatible launcher and runtime. No public build is available. If a build is published on <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, check the operating system, CPU architecture, and version before downloading it.</p>
 
 <p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p>
 
-#### Windows hardware guide
+#### <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows hardware guide
 
-<p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/">Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Reaching the home screen confirms that the launcher started and loaded a profile. Game setup and gameplay require separate checks.</p>
+<p>Prefer <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. Reaching the home screen confirms that the launcher started and loaded a profile. Game setup and gameplay require separate checks.</p>
 
-<p>The current Windows measurements use 16 GB of system RAM. Testing at 8 GB is still pending. Video memory is separate.</p>
+<p>The current <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows measurements use 16 GB of system RAM. Testing at 8 GB is still pending. Video memory is separate.</p>
 
-<p>Project test laptop: Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM and NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
+<p>Project test laptop: <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro, <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
 <p>A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
 
@@ -83,46 +83,46 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two 
 
 <details><summary><strong>🗓️ Platform plans and possible future ports</strong></summary>
 
-#### Linux test plan
+#### <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux test plan
 
-<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle">Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/">Vulkan</a> driver. Other distributions need separate testing.</p>
+<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle"><picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Other distributions need separate testing.</p>
 
-<p>The plan is to retain <a href="https://github.com/libsdl-org/SDL">SDL3</a> and Vulkan. Test <a href="https://docs.mesa3d.org/">Mesa</a> and vendor drivers separately for shaders, audio, input and frame pacing.</p>
+<p>The plan is to retain <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. Test <a href="https://docs.mesa3d.org/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mesa</a> and vendor drivers separately for shaders, audio, input and frame pacing.</p>
 
-<p>The launcher window, profile paths and file locks need porting. Wine and Proton are unverified here.</p>
+<p>The launcher window, profile paths and file locks need porting. <picture><img src="marks/wine.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wine and <picture><img src="marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Proton are unverified here.</p>
 
-#### macOS and Apple Silicon
+#### <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS and Apple Silicon
 
-<p>First test target: <a href="https://support.apple.com/en-us/111883">MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282">macOS Sequoia 15</a>. Compare 8 and 16 GB of unified memory, starting at 16 GB. The oldest supported OS is undecided.</p>
+<p>First test target: <a href="https://support.apple.com/en-us/111883"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS Sequoia 15</a>. Compare 8 and 16 GB of unified memory, starting at 16 GB. The oldest supported OS is undecided.</p>
 
-<p>Apple processors need an ARM64 build. We plan to target <a href="https://developer.apple.com/metal/">Metal</a> and translate <a href="https://www.khronos.org/spirv/">SPIR-V</a> shaders to Metal Shading Language. Leave Windows shader caches behind.</p>
+<p><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple processors need an <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build. We plan to target <a href="https://developer.apple.com/metal/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal</a> and translate <a href="https://www.khronos.org/spirv/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V</a> shaders to <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal Shading Language. Leave <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows shader caches behind.</p>
 
-<p>CPU and GPU share memory. Tests will cover texture uploads, memory pressure and sustained frame pacing. Intel Macs are outside the current plan.</p>
+<p>CPU and GPU share memory. Tests will cover texture uploads, memory pressure and sustained frame pacing. <picture><img src="marks/intel.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Intel <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Macs are outside the current plan.</p>
 
-#### Original Nintendo Switch
+#### Original <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
 
-<p>The original <a href="https://www.nintendo.com/us/gaming-systems/switch/">Nintendo Switch</a> is on the roadmap. No console build is available yet. System software, storage and frame rate targets will be set after testing.</p>
+<p>The original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> is on the roadmap. No console build is available yet. System software, storage and frame rate targets will be set after testing.</p>
 
 <p>Memory limits, graphics and input need evaluation, followed by handheld and TV mode tests. Compatibility remains unknown.</p>
 
-<p>Portable Console selects PC button prompts. With Joy-Con or a Pro Controller attached to a PC, use the PC build.</p>
+<p><picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console selects PC button prompts. With <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con or a <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller attached to a PC, use the PC build.</p>
 
-#### Android
+#### <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android
 
-<p>Android is planned after Nintendo Switch. No Android build or device compatibility list is available yet.</p>
+<p><picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android is planned after <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android build or device compatibility list is available yet.</p>
 
-#### Wii U
+#### <picture><img src="wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Wii U
 
-<p>We may explore a Wii U port after Android. This is not a confirmed development plan.</p>
+<p>We may explore a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. This is not a confirmed development plan.</p>
 </details>
 
 ## First launch
 
-**Keep the internal installation together.** Start Reclassified from its launcher shortcut. The preview folder depends on other parts of the installation to load profiles and prepare the game. If you moved just that folder, [check the installation](../SUPPORT.md#startup-and-black-screens) before changing any player data.
+**Keep the internal installation together.** Start <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified from its launcher shortcut. The preview folder depends on other parts of the installation to load profiles and prepare the game. If you moved just that folder, [check the installation](../SUPPORT.md#startup-and-black-screens) before changing any player data.
 
 1. **Create a profile.** Choose an avatar and an interface language. Enter 10–24 characters using only English letters, digits and `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
 
-   The launcher uses your interface language for file and folder picker titles. Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
+   The launcher uses your interface language for file and folder picker titles. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
 2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
 3. **Open Game setup.** Select your game and system software in either order. Confirm the detected title ID, select an available language and choose **Check and apply**.
 4. **Finish creating the profile.** Select **Next**, review **Cheats** and **Information**, then select **Create profile**.
@@ -143,9 +143,9 @@ Keep a Content Manager backup for recovery. The launcher cannot import it direct
 
 </details>
 
-<details><summary>I have the game but still need Vita system software</summary>
+<details><summary>I have the game but still need <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software</summary>
 
-In Game setup, use **Download** or select your own PUP. The current build checks the 3.74 PUP separately from the game update. [Check file size and SHA-256](#4-set-up-system-software).
+In Game setup, use **Download** or select your own PUP. The current build checks the 3.74 PUP separately from the game update. [Check file size and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](#4-set-up-system-software).
 
 </details>
 
@@ -159,11 +159,11 @@ Check the title ID on the card or in the installed application metadata. Use the
 
 Use your own copy of the game. Choose an export method permitted for your system and location. Keep a separate save backup.
 
-- **Console backup.** On a system with Content Manager Assistant already available, connect your Vita to the PC, open Content Manager → Copy Content → PS Vita System to PC → Applications, select the game if listed and copy it. Check Sony’s [application transfer](https://manuals.playstation.net/document/en/psvita/cm/app_pc.html) and [backup instructions](https://manuals.playstation.net/document/en/psvita/cm/backup_pc.html). This is a recovery copy. A Content Manager backup is not a supported launcher import.
-- **Folder dump.** If your Vita already provides authorized access to readable game files, locate the title folder under `gro0:app` for a card or `ux0:app` for an installed game. Copy the complete folder to a new directory on the PC, preserving filenames and hierarchy. Copy the matching folder from `ux0:patch` separately if the update is installed. Check the transfer completed before disconnecting. See the [Vita3K quickstart](https://vita3k.org/quickstart) for the Vita directory layout. Its installer formats differ from this launcher.
+- **Console backup.** On a system with Content Manager Assistant already available, connect your <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita to the PC, open Content Manager → Copy Content → <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita System to PC → Applications, select the game if listed and copy it. Check <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s [application transfer](https://manuals.playstation.net/document/en/psvita/cm/app_pc.html) and [backup instructions](https://manuals.playstation.net/document/en/psvita/cm/backup_pc.html). This is a recovery copy. A Content Manager backup is not a supported launcher import.
+- **Folder dump.** If your <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita already provides authorized access to readable game files, locate the title folder under `gro0:app` for a card or `ux0:app` for an installed game. Copy the complete folder to a new directory on the PC, preserving filenames and hierarchy. Copy the matching folder from `ux0:patch` separately if the update is installed. Check the transfer completed before disconnecting. See the [<picture><img src="marks/vita3k.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita3K quickstart](https://vita3k.org/quickstart) for the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita directory layout. Its installer formats differ from this launcher.
 - **Existing package.** If you already have a compatible PKG from an authorized source, choose it directly. The launcher does not acquire the game, updates or missing licenses. Encrypted backups, incomplete copies and modified executables can fail verification. Renaming them or putting them into a ZIP will not make them compatible.
 
-Example for the US edition. Select each folder that directly contains `sce_sys`. Keep your originals outside the writable library.
+Example for the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition. Select each folder that directly contains `sce_sys`. Keep your originals outside the writable library.
 
 ```text
 Base/PCSE00097/
@@ -180,13 +180,13 @@ Update/PCSE00097/
 
 Create a local profile. Open Game setup and choose Folder or Package. If the base and update are separate, you can select either one first. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. The launcher reads the local metadata and checks the title ID and version before accepting a selection. Use **1.00** for the base game and **1.02** for its optional update. Passing this check does not guarantee that the executable or every resource will match.
 
-ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. Include at most one base game and one matching update. An unsupported version or a second game in the same archive causes the launcher to reject the whole selection. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
+ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR need [<picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip](https://www.7-zip.org/) in its standard <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows installation. Include at most one base game and one matching update. An unsupported version or a second game in the same archive causes the launcher to reject the whole selection. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
 
-**If a RAR archive fails to open**, test your own archive in 7-Zip and check the title ID and version of each item. The launcher now recognizes ordinary RAR5 entries with empty link fields. If the archive passes the test but the launcher still refuses it, [report the setup issue](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). Include the 7-Zip version and the unpacked size. Keep filenames, paths and game data private.
+**If a <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR archive fails to open**, test your own archive in <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip and check the title ID and version of each item. The launcher now recognizes ordinary <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 entries with empty link fields. If the archive passes the test but the launcher still refuses it, [report the setup issue](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). Include the <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip version and the unpacked size. Keep filenames, paths and game data private.
 
 ### Archive space check
 
-📦 **Before importing** · In 7-Zip, open the archive at its top level and select all entries. Use the total unpacked **Size** in bytes. The **Packed Size** column shows compressed data and can underestimate the space needed.
+📦 **Before importing** · In <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, open the archive at its top level and select all entries. Use the total unpacked **Size** in bytes. The **Packed Size** column shows compressed data and can underestimate the space needed.
 
 | What to check | Limit or requirement |
 | --- | --- |
@@ -194,29 +194,29 @@ ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows ins
 | Temporary drive | Unpacked size **plus 256 MiB**. A 3 GiB archive after extraction needs 3,328 MiB of temporary space. |
 | Library drive | Leave additional space for the installed game and updates. If both locations share one drive, budget for both at once. [See measured sizes](Performance.md#local-storage). |
 
-[Calculate temporary space on GitHub](Setup.md#build-a-single-checklist) · Choose **Archive** and enter only the unpacked byte count. For the example above, enter `3221225472`. The calculation cannot inspect your archive or check either drive.
+[Calculate temporary space on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Setup.md#build-a-single-checklist) · Choose **Archive** and enter only the unpacked byte count. For the example above, enter `3221225472`. The calculation cannot inspect your archive or check either drive.
 
 ## 4. Set up system software
 
-Use an **unmodified official PUP from Sony**. Reclassified targets **3.74 or later** and checks each release individually. The current build accepts **3.74 only**.
+Use an **unmodified official PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony**. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified targets **3.74 or later** and checks each release individually. The current build accepts **3.74 only**.
 
 | File | Result |
 | --- | --- |
-| Original Sony 3.74 PUP | Accepted when the header, size and SHA-256 match. The launcher checks the local file again before installation. |
-| A later Sony release | Wait for a launcher build that explicitly supports it. A higher version number alone cannot confirm compatibility. |
-| Older, modified, incomplete or unknown PUP | Rejected. Obtain the original file directly from Sony. Renaming a file cannot change its contents. |
+| Original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 3.74 PUP | Accepted when the header, size and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 match. The launcher checks the local file again before installation. |
+| A later <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony release | Wait for a launcher build that explicitly supports it. A higher version number alone cannot confirm compatibility. |
+| Older, modified, incomplete or unknown PUP | Rejected. Obtain the original file directly from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Renaming a file cannot change its contents. |
 
-Open the system software row in Game setup. Choose **Download** to request the update from the [PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) or select a local PUP. The local check works offline. A firmware download does not install a game patch.
+Open the system software row in Game setup. Choose **Download** to request the update from the [<picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) or select a local PUP. The local check works offline. A firmware download does not install a game patch.
 
 **If the system software still appears to be missing**, leave the existing folder in place. The launcher checks the installed version record and two required modules against the same file list the runtime uses. A folder name alone cannot establish that the installation is complete. Select the original PUP again or use **Download**, then check the system software indicator.
 
-For the official 3.74 PUP the expected size is **133,834,240 bytes**. Both paths check SHA-256. To inspect your own file in PowerShell, run the following from the directory containing it and substitute its actual name.
+For the official 3.74 PUP the expected size is **133,834,240 bytes**. Both paths check <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. To inspect your own file in <picture><img src="marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell, run the following from the directory containing it and substitute its actual name.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 ```
 
-SHA-256 · `6EF6DC8DA6DB026F28647713E473486D770087A605C52A8D751BFCA7478386CF`
+<picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 · `6EF6DC8DA6DB026F28647713E473486D770087A605C52A8D751BFCA7478386CF`
 
 ## 5. Verify and play
 
@@ -245,14 +245,14 @@ Select the profile by name and avatar. Check the edition under Game setup and us
 
 ## Updates
 
-**Which version are you looking at?** The title bar and the profile menu show the installed Reclassified version. Game setup shows the game version and checks PS Vita system software separately. For example, seeing **3.74** alongside **1.00** is normal if you play without the optional patch.
+**Which version are you looking at?** The title bar and the profile menu show the installed <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified version. Game setup shows the game version and checks <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software separately. For example, seeing **3.74** alongside **1.00** is normal if you play without the optional patch.
 
 | What changed | What to check |
 | --- | --- |
-| Reclassified build | In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
+| <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified build | In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
 | Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. The 1.00 package does not require a patch. [Gameplay coverage](Editions.md#how-to-read-the-results) is tracked separately. |
 | Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
-| PS Vita system software · 3.74 only in this build | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
+| <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software · 3.74 only in this build | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [<picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
 | Graphics driver | Check shader readiness below **Play**. If preparation is pending, let it finish before [comparing performance](Comparison.md#compare-two-runs). |
 
 <details>
@@ -281,13 +281,13 @@ First difference noticed
 
 <details><summary><strong>🎮 PC setup, profiles and the main menu</strong></summary>
 
-#### Windows 11, Windows 10 and PC setup
+#### <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows 11, <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows 10 and PC setup
 
-<p><strong>Recommended system.</strong> Use an official, licensed and activated <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64 installation with current updates. Home or Pro is suitable for personal PCs. The launcher requires no <a href="https://www.microsoft.com/microsoft-365">Microsoft 365</a> subscription and neither asks for a Windows key nor manages activation.</p>
+<p><strong>Recommended system.</strong> Use an official, licensed and activated <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11</a> x64 installation with current updates. Home or Pro is suitable for personal PCs. The launcher requires no <a href="https://www.microsoft.com/microsoft-365"><picture><img src="marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft 365</a> subscription and neither asks for a <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows key nor manages activation.</p>
 
-<p><strong><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> compatibility.</strong> Standard support for Windows 10 Home and Pro ended on October 14, 2025. LTSC releases and extended security updates have separate schedules. Compatibility depends on OS build, drivers and system components. Not every Windows 10 release has been tested.</p>
+<p><strong><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> compatibility.</strong> Standard support for <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 Home and Pro ended on October 14, 2025. LTSC releases and extended security updates have separate schedules. Compatibility depends on OS build, drivers and system components. Not every <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 release has been tested.</p>
 
-<p><strong>Interface and game.</strong> Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/">Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p>
+<p><strong>Interface and game.</strong> Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using <picture><img src="marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p>
 
 #### First launch and personalization
 
@@ -307,7 +307,7 @@ First difference noticed
 
 <p><strong><a href="PLAYER.md#menu-music">Menu music.</a></strong> On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. With the record button focused, press <kbd>Tab</kbd> to reach the timeline. Press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
 
-<p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc">Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC">VasyanVC’s GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified">Reclassified</a> and <a href="https://boosty.to/vasyanvc">Boosty</a>. To open the private Reclassified repository, sign in to GitHub with an account that has access. The repository ZIP contains documentation and support resources. It does not include a playable build. Modifications and Native Sync are not yet available.</p>
+<p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC’s <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. To open the private <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified repository, sign in to <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub with an account that has access. The repository ZIP contains documentation and support resources. It does not include a playable build. Modifications and Native Sync are not yet available.</p>
 </details>
 
 <details><summary><strong>📦 Packages, archives and temporary files</strong></summary>
@@ -326,27 +326,27 @@ First difference noticed
 
 <p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>.</p>
 
-<p><strong>Regional editions.</strong> PCSE00097 (US), PCSB00213 (Europe), PCSB00232 (Russia and Poland) and PCSG00135 (Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
+<p><strong>Regional editions.</strong> PCSE00097 (<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US), PCSB00213 (<picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe), PCSB00232 (<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia and <picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Poland) and PCSG00135 (<picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
 
 <p><strong>Changing editions.</strong> In Game setup, select an installed edition and an available language. Choose <strong>Check and apply</strong>, then check shader readiness. Your active profile remembers the choice. Use separate profiles to keep progress apart.</p>
 
-<p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, 7z and RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p>
+<p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p>
 
 <p><strong>If verification fails.</strong> Check that the folder is accessible, that the drive has free space and that the package version matches. Back up progress before importing again. Avoid mixing in files from someone else’s installation.</p>
 
-#### Importing ZIP, 7z, RAR and PKG
+#### Importing ZIP, <picture><img src="marks/7zip.svg" width="20" height="20" align="absmiddle" alt=""/></picture>7z, <picture><img src="marks/winrar.svg" width="20" height="20" align="absmiddle" alt=""/></picture>RAR and PKG
 
-<p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, 7z and RAR this version calls the Windows installation of <a href="https://www.7-zip.org/">7-Zip</a> at <code>C:\Program Files\7-Zip\7z.exe</code>. A standalone PKG can be selected directly without first putting it into a ZIP.</p>
+<p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR this version calls the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows installation of <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> at <code>C:\Program Files\7-Zip\7z.exe</code>. A standalone PKG can be selected directly without first putting it into a ZIP.</p>
 
 <p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. Extract any inner ZIP containing the game separately first.</p>
 
-<p><strong>Manual extraction.</strong> Open your own archive in 7-Zip, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
+<p><strong>Manual extraction.</strong> Open your own archive in <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
 #### Import limits and temporary files
 
 <p><strong>Before extraction.</strong> The importer checks the entry list. It rejects encrypted entries, links, duplicate paths and paths escaping the extraction folder. This archive importer accepts at most 50,000 entries and 8 GiB of total uncompressed data.</p>
 
-<p><strong>Free space.</strong> The temporary drive needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the Windows temporary drive even when the library is on another disk.</p>
+<p><strong>Free space.</strong> The temporary drive needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows temporary drive even when the library is on another disk.</p>
 
 <p><strong>After extraction.</strong> Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 </details>
@@ -355,7 +355,7 @@ First difference noticed
 
 #### Downloading and installing system software
 
-<p><strong>Two installation methods.</strong> Select a local .pup or choose Download. Both paths currently verify the official <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/">PlayStation Vita</a> 3.74 file size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> against known values. Mismatches are rejected.</p>
+<p><strong>Two installation methods.</strong> Select a local .pup or choose Download. Both paths currently verify the official <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> 3.74 file size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> against known values. Mismatches are rejected.</p>
 
 <p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier.</p>
 

@@ -1,6 +1,6 @@
 # Test history
 
-<sub>[Reclassified](README.md#start-here) › [All guides](docs/README.md) › [📊 Testing](docs/README.md#testing)</sub>
+<sub>[<picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#start-here) › [All guides](docs/README.md) › [📊 Testing](docs/README.md#testing)</sub>
 
 [Current compatibility](README.md#compatibility) · [Before switching builds](docs/Installation.md#updates) · [What each check means](docs/Editions.md#how-to-read-the-results)
 
@@ -8,13 +8,13 @@
 
 ## Test results
 
-**December 29, 2026 · Windows launcher · Internal build 0.0.1**
+**December 29, 2026 · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher · Internal build 0.0.1**
 
 | Area | Verified locally | Remaining checks |
 | --- | --- | --- |
 | [Game startup](docs/Editions.md#launch-checks) | All 30 launches across four editions reached frame 489 and returned to the launcher. Each run used the matching data files for 1.00 or 1.02. | Playable missions and full playthroughs for each version |
-| [Archive selection](docs/Installation.md#3-import-the-game) | The same 40 metadata examples gave consistent results in folders, ZIP, 7z and RAR. The 44 Windows archive selections included Cyrillic and Japanese paths. | Other compression methods and archive tools |
-| [Game updates](docs/Installation.md#3-import-the-game) | Installed the Japanese base game from ZIP, 7z and single-volume RAR5. Applied the matching 1.02 update in the same format. Verified the installation after each restart. | Installation from other editions and standalone PKG files |
+| [Archive selection](docs/Installation.md#3-import-the-game) | The same 40 metadata examples gave consistent results in folders, ZIP, <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. The 44 <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows archive selections included Cyrillic and Japanese paths. | Other compression methods and archive tools |
+| [Game updates](docs/Installation.md#3-import-the-game) | Installed the Japanese base game from ZIP, <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and single-volume <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5. Applied the matching 1.02 update in the same format. Verified the installation after each restart. | Installation from other editions and standalone PKG files |
 | [First launch after an update](docs/Editions.md#launch-checks) | In a separate ZIP test, the installed launcher prepared shaders, ran 1.02 from the updated files and recorded one session on return. | A complete mission after upgrading |
 | [Profiles](docs/Profiles.md#resume-profile-setup) | A profile switch blocked stale reset, deletion and edition changes. Interrupted setup resumed after a restart. | Broader migration testing with older profiles |
 | [Color presets](docs/PLAYER.md#color-presets) | Checked Undo, Cancel, Reset and slot reuse after restart. Simulated missed replies and conflicting edits. | More profiles imported from older builds |
@@ -24,18 +24,18 @@
 | [Version check](docs/Installation.md#updates) | After a simulated lost reply, the next request completed and the launcher reported the local version status. We simulated remote responses. This build has no update source. | End-to-end update check against a real release |
 | [Resources](docs/Performance.md#launcher-resource-use) | Compared CPU and private memory on the same PC and repeated the minimize and restore test. | An 8 GB PC and longer sessions |
 
-The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and RAR5 stored the files without compression. The 7z archives used compression. The repository contains documentation and project resources only.
+The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 stored the files without compression. The <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z archives used compression. The repository contains documentation and project resources only.
 
-- **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
-- **Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
+- **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
+- <picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
 
-**Private development build · Windows x64 · Test snapshot of December 15, 2026**
+**Private development build · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Test snapshot of December 15, 2026**
 
 | Area | Observed in the test build | What remains open |
 | --- | --- | --- |
-| Campaign | Operation 1 ran on PCSB00232 with update 1.02. A separate [Radeon test](docs/Performance.md#radeon-campaign) sampled ten mission entrances. | Completion of the full campaign |
+| Campaign | Operation 1 ran on PCSB00232 with update 1.02. A separate [<picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon test](docs/Performance.md#radeon-campaign) sampled ten mission entrances. | Completion of the full campaign |
 | Editions | Verified the package files used by all eight edition and version combinations | Full playthroughs across regions |
-| Input | Keyboard and mouse in a mission, DualSense detection | Physical vibration, motion input and a full controller playthrough |
+| Input | Keyboard and mouse in a mission, <picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense detection | Physical vibration, motion input and a full controller playthrough |
 | Settings | Volume, field of view and display mode persisted between the game and launcher after restart | Coverage across more displays and PCs |
 | Overlay | Confirmed that an in-game binding change appeared in the launcher | Other physical controllers and custom layouts |
 | Performance | Switched between five monitor views and Off | Performance across different PCs |
@@ -78,10 +78,10 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 
 ## 2026-12-14
 
-- **Package integrity** — six Windows executables matched their corresponding build outputs. Four dedicated executables cover 1.00. Two executables cover 1.02 for all four editions, one for the US and one shared by the remaining three.
+- **Package integrity** — six <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executables matched their corresponding build outputs. Four dedicated executables cover 1.00. Two executables cover 1.02 for all four editions, one for the <picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US and one shared by the remaining three.
 - **Operation 1** — tested PCSB00232 1.02 with an isolated profile. Checked keyboard and mouse, the overlay shortcut and display changes.
 - **Profile persistence** — verified field of view, volume and display mode across the launcher and game after a restart.
-- **Sound** — captured Windows audio output while muting dialogue, effects and menu music separately. Subjective listening quality remains unassessed.
+- **Sound** — captured <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows audio output while muting dialogue, effects and menu music separately. Subjective listening quality remains unassessed.
 - **Monitoring** — checked FPS, Detailed, Frame pacing, System, Compact and Off. Verified that the shortcut hint cleared while the monitor stayed visible.
 - **Trophies** — confirmed that a bronze trophy earned during offline play remained after restarting.
 - **Practice** — 14 scripted sessions produced evidence for seven of eight tested effects. The ally protection effect was not confirmed.

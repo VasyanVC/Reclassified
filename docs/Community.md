@@ -1,6 +1,6 @@
 # Questions and reports
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 Check [Support](../SUPPORT.md#troubleshoot-by-symptom) first. Use [Discussions](https://github.com/VasyanVC/Reclassified/discussions) for questions and ideas, or [Issues](../SUPPORT.md#choose-an-issue-form) for a specific bug or feature request.
 

@@ -1,6 +1,6 @@
 # Report a problem
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🛟 Troubleshooting](README.md#troubleshooting)</sub>
 
 **A bug can be worth reporting even if it happened only once.** If progress seems to be missing, stop before overwriting a save, importing a backup or resetting a profile. Preserve a separate private copy if possible. Do not risk losing data to reproduce a bug.
 
@@ -34,7 +34,7 @@ Choose an area to see the most recently updated issues first. These filters use 
 
 </details>
 
-| What to find | GitHub Issues |
+| What to find | <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
 | All reports, including closed ones | [Search all issues](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
 | Reports marked as bugs | [Open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Closed bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |

@@ -35,6 +35,9 @@ def editions():
         if not re.fullmatch("PCS[BEG][0-9]{5}", code) or links != " · ".join(f"[{v}](docs/Setup.md#{code.lower()}-{v.replace('.', '')})" for v in ("1.00","1.02")):
             raise ValueError("Check README edition status")
         section = guide.partition("## " + code + "\n")[2].split("\n## ", 1)[0]
+        # Only strip the decorative region flags for comparison with the plain CSV.
+        section = re.sub(r'<picture><img src="marks/(?:ru|pl|us|eu|jp)\.svg" width="21" height="14" '
+                         r'align="absmiddle" alt=""/></picture>&nbsp;', '', section)
         identity = re.search(r"^\*\*(.+?)\*\* · (.+)$", section, re.M)
         if not identity or identity[2] != languages:
             raise ValueError(f"Check edition and languages for {code}")

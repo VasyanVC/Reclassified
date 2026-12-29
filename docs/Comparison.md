@@ -1,8 +1,8 @@
 # Performance and regression testing
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [📊 Testing](README.md#testing)</sub>
 
-[📊 Pick a recorded test](Performance.md#choose-a-test) · [🧮 Calculate on GitHub](#calculate-on-github) · [🐞 Report a regression](#when-a-build-regresses)
+[📊 Pick a recorded test](Performance.md#choose-a-test) · [🧮 Calculate on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](#calculate-on-github) · [🐞 Report a regression](#when-a-build-regresses)
 
 ## Compare two runs
 
@@ -13,7 +13,7 @@ Use the same [edition and patch](Editions.md), scene, camera position and input 
 | Question | Run A | Run B | Record |
 | --- | --- | --- | --- |
 | Does opening the overlay add load? | Title screen, panel closed | Same screen, Trophies open | CPU, GPU and resident memory for the same processes |
-| Does navigation affect the launcher? | Home, visible | Switch tabs at a steady pace | Shell and all WebView2 processes |
+| Does navigation affect the launcher? | Home, visible | Switch tabs at a steady pace | Shell and all <picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 processes |
 | Did a mission get less smooth? | Earlier build | Newer build | Average FPS, 1% low and p99 frame time |
 | Did an input stop responding? | Working build | Suspected build | Profile settings, device, assigned action and observed result |
 
@@ -25,14 +25,14 @@ Use the same [edition and patch](Editions.md), scene, camera position and input 
 4. Alternate A, B, A, B with equal sampling windows. For the [overlay test](Performance.md#overlay-cost), skip the first four seconds after each toggle and sample about twelve seconds.
 5. Keep each result. If the spread between repeats exceeds the apparent change, describe the variation. Avoid a general speed claim.
 
-## Calculate on GitHub
+## Calculate on <picture><img src="marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>GitHub
 
 With write access and Actions enabled, open **Actions → Compare two runs → Run workflow**. The workflow must exist on the default branch. Select a trusted branch. This calculation uses supplied numbers only. It never runs the game.
 
 1. Enter one or more pairs. Each field takes A, a space, then B. Use up to eight digits before the decimal point and up to four decimal places. Omit units and thousands separators. FPS and p99 must be positive. CPU and GPU accept 0–100, and memory accepts zero or more MiB. Leave unmeasured rows blank. People with repository access may see workflow inputs and logs. Enter only the measurements you intend to share.
 2. For the [title-screen example](Performance.md#overlay-cost), enter <code>13.87 13.93</code> under GPU and <code>811.7 813.3</code> under resident memory.
 3. Open the completed run and read **Summary**. The example gives **+0.06 pp** and **+1.6 MiB** from the displayed figures. No issue or comment is posted automatically.
-4. With your own data, choose **Draft a comparison** or **Draft a regression** in the summary. GitHub opens an editable form with the measurements in the results field. Confirm the units, add build identifiers and repetition counts, then review the report before submitting. If the field is empty, copy the table from the summary. Never submit the example as a new observation.
+4. With your own data, choose **Draft a comparison** or **Draft a regression** in the summary. <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub opens an editable form with the measurements in the results field. Confirm the units, add build identifiers and repetition counts, then review the report before submitting. If the field is empty, copy the table from the summary. Never submit the example as a new observation.
 
 Without write access, use [Performance comparison](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) or [Regression after an update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) directly. [Choose a form](../SUPPORT.md#choose-an-issue-form) · [Manual calculation](#read-the-numbers).
 

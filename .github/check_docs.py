@@ -2,7 +2,14 @@ from pathlib import Path
 import re
 from urllib.parse import unquote
 root=Path(__file__).resolve().parents[1]
+# Check image paths on the original Markdown. For semantic checks, only
+# remove decorative inline miniatures, preserving every label and status.
+def without_marks(text):
+    return re.sub(r'<picture><img src="(?:docs/)?(?:marks/[a-z0-9-]+|[a-z0-9-]+-mini)\.svg" '
+                  r'width="\d+" height="\d+" align="absmiddle" alt=""/></picture>(?:&nbsp;)?', '', text)
+
 def slug(name):
+    name = without_marks(name)
     return re.sub(r'[^\w -]','',name.lower()).replace(' ','-')
 docs={p:p.read_text(encoding='utf-8-sig') for p in root.rglob('*.md') if '.git' not in p.parts}
 errors=[]
@@ -93,7 +100,7 @@ for form in (root/".github").glob("*TEMPLATE/*.yml"):
             errors.append((form.name, "missing guide section " + target))
 
 # Every numbered task must appear in exactly one matching status row.
-roadmap = docs[root/'docs/ROADMAP.md']
+roadmap = without_marks(docs[root/'docs/ROADMAP.md'])
 summary = roadmap.partition('## Current build')[0]
 tasks = re.findall(r'^### (\d+ .+)\n\n\*\*(.+?)\*\* · ', roadmap, re.M)
 listed = []
@@ -114,7 +121,7 @@ platforms = {
     'Wii U': ('Tentative', 'Tentative', 'after-android'),
 }
 def platform_rows(name, section):
-    block = docs[root/name].partition('## ' + section + '\n')[2].split('\n## ', 1)[0]
+    block = without_marks(docs[root/name]).partition('## ' + section + '\n')[2].split('\n## ', 1)[0]
     rows = {}
     for line in block.replace('‑', '-').splitlines():
         if not line.startswith('| '):

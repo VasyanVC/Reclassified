@@ -1,24 +1,24 @@
 # Development roadmap
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**Windows x64 is the only platform in internal testing.** No release dates have been announced. Use the table to find a task by status. Task numbers identify items and do not indicate release order.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 is the only platform in internal testing.** No release dates have been announced. Use the table to find a task by status. Task numbers identify items and do not indicate release order.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
 
 | Status | What it means | Jump to a task |
 | --- | --- | --- |
-| ✅ **Verified** | The named check has recorded results. | [Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
+| ✅ **Verified** | The named check has recorded results. | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
 | 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Playthroughs](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
-| 🗓️ **Planned** | A platform is under consideration. | [Linux](#7-evaluate-linux-x86-64) · [macOS](#8-evaluate-macos-on-apple-silicon) · [Nintendo Switch](#9-assess-the-original-nintendo-switch) · [Android](#11-plan-the-android-port) |
+| 🗓️ **Planned** | A platform is under consideration. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) |
 
-💭 **Tentative** · [Wii U](#after-android) is a possibility after Android. No work is scheduled.
+💭 **Tentative** · [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#after-android) is a possibility after <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. No work is scheduled.
 
 ## Multiplayer
 
-🌐 **Planned for early to mid-2027.** This is the current development target shown on the launcher home screen. The timing may change. The Windows build currently supports local play. There is no confirmed start date, list of online modes or supported matchmaking service.
+🌐 **Planned for early to mid-2027.** This is the current development target shown on the launcher home screen. The timing may change. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. There is no confirmed start date, list of online modes or supported matchmaking service.
 
-This plan does not include a promise to restore the original servers, PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
+This plan does not include a promise to restore the original servers, <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
 
 ## Platform sequence
 
@@ -32,7 +32,7 @@ flowchart TD
     A -.-> U["Wii U · Tentative"]
 ```
 
-Linux and macOS are the next targets. Once both desktop ports are complete, we plan to evaluate the original Nintendo Switch. Android comes next. The dotted line marks a possibility, not a scheduled release.
+<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS are the next targets. Once both desktop ports are complete, we plan to evaluate the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android comes next. The dotted line marks a possibility, not a scheduled release.
 
 <sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 
@@ -40,9 +40,9 @@ Linux and macOS are the next targets. Once both desktop ports are complete, we p
 
 ## Current build
 
-### 1 Verify the Windows x64 package
+### 1 Verify the <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows x64 package
 
-**Verified** · Windows
+**Verified** · <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
 The internal installation passed file verification, launcher startup and entry into the game on the test PC. The [preview folder depends on other files](Installation.md#first-launch). A clean installation is still part of the [release review](#10-review-distribution-rights-and-package-contents).
 
@@ -92,47 +92,47 @@ Record the edition, patch, operation and reproducibility for each run.
 
 ## Desktop ports
 
-### 7 Evaluate Linux x86-64
+### 7 Evaluate <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux x86-64
 
 **Planned** · Platforms
 
-Start with Ubuntu 24.04 LTS. Check Vulkan, profile paths and input.
+Start with <picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Check <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, profile paths and input.
 
 [Evidence and context](Installation.md#platforms)
 
-### 8 Evaluate macOS on Apple Silicon
+### 8 Evaluate <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS on Apple Silicon
 
 **Planned** · Platforms
 
-Test the ARM64 build with Metal on an M1 Mac. The minimum macOS version has yet to be determined.
+Test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
 
 [Evidence and context](Installation.md#platforms)
 
-## After the Linux and macOS ports
+## After the <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux and <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS ports
 
-### 9 Assess the original Nintendo Switch
+### 9 Assess the original <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
 
 **Planned** · Platforms
 
-Once the Linux and macOS ports are complete, assess memory requirements, graphics, input, and distribution terms for the original Nintendo Switch.
+Once the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ports are complete, assess memory requirements, graphics, input, and distribution terms for the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch.
 
 [Evidence and context](Installation.md#platforms) · [Related task 7](#7-evaluate-linux-x86-64) · [Related task 8](#8-evaluate-macos-on-apple-silicon)
 
-## After Nintendo Switch
+## After <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
 
-### 11 Plan the Android port
+### 11 Plan the <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android port
 
 **Planned** · Platforms
 
-We plan to work on Android after the Nintendo Switch port. Device support, system requirements, and a release date have yet to be determined.
+We plan to work on <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android after the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch port. Device support, system requirements, and a release date have yet to be determined.
 
 [Platform overview](Installation.md#platforms) · [Related task 9](#9-assess-the-original-nintendo-switch)
 
-## After Android
+## After <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android
 
-**Tentative** · Wii U
+**Tentative** · <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-We may consider a Wii U port once the Android port is complete. There is no commitment to develop or release a Wii U version.
+We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port once the <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port is complete. There is no commitment to develop or release a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U version.
 
 ## Before release
 
@@ -140,7 +140,7 @@ We may consider a Wii U port once the Android port is complete. There is no comm
 
 **To verify** · Release
 
-Check each file’s origin, license, source requirements and privacy implications. On a clean Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders. No public release date has been set.
+Check each file’s origin, license, source requirements and privacy implications. On a clean <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders. No public release date has been set.
 
 [Evidence and context](Rights.md)
 

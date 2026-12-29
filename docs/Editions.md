@@ -1,8 +1,8 @@
 # Edition guide
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
-Find the title ID on your game card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version 1.02, add the update with the same ID. Both paths require [official, unmodified PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
+Find the title ID on your game card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version 1.02, add the update with the same ID. Both paths require [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
 
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
@@ -30,7 +30,7 @@ Choose a language, confirm the title ID on your copy and open the checklist for 
 
 Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and [PCSB00213](#pcsb00213) include **English**, but their updates are not interchangeable. [Back up your profile](Profiles.md#on-the-original-pc) before switching editions.
 
-*Example* · Choose a US copy in **Game setup**, apply English and switch the launcher to German. The menus appear in German. Both the voice preview and mission dialogue are in English. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies).
+*Example* · Choose a <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US copy in **Game setup**, apply English and switch the launcher to German. The menus appear in German. Both the voice preview and mission dialogue are in English. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies).
 
 </details>
 
@@ -42,11 +42,11 @@ Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and 
 
 Open [Compatibility.csv](Compatibility.csv). Search for **English** to find both editions that include English, **1.02** for updated editions or **Operation 1** for the recorded mission. The runtime group identifies the executable used by the package. Editions marked **Shared update** still require their own region's patch.
 
-Select a version in the [edition checklist](Setup.md#choose-your-copy) for report links specific to your copy. To reference a table row, select its number on GitHub and copy the address. Include the title ID and version too, since rows can move.
+Select a version in the [edition checklist](Setup.md#choose-your-copy) for report links specific to your copy. To reference a table row, select its number on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub and copy the address. Include the title ID and version too, since rows can move.
 
 ## How to read the results
 
-These checks apply to the internal Windows build. A title ID identifies an edition of the game, not a supported host platform. [Check platform status](Installation.md#platforms).
+These checks apply to the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build. A title ID identifies an edition of the game, not a supported host platform. [Check platform status](Installation.md#platforms).
 
 [Compare all editions and versions](Setup.md#choose-your-copy) · [Find reports by test stage](Community.md#which-test-stage-should-i-choose)
 
@@ -58,7 +58,7 @@ These checks apply to the internal Windows build. A title ID identifies an editi
 
 ### Launch checks
 
-**Windows x64 · December 29, 2026.** The game started and returned to the same player profile in **30 sessions**.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · December 29, 2026.** The game started and returned to the same player profile in **30 sessions**.
 
 - **18** with a selected language, covering every listed language on both 1.00 and 1.02
 - **8** with the initial selection, once per edition and version
@@ -74,7 +74,7 @@ These checks apply to the internal Windows build. A title ID identifies an editi
 <details>
 <summary>🔍 How we checked each launch</summary>
 
-Each test used a disposable player, a prepared copy of the selected edition and official PS Vita system software 3.74. The launcher detected the title ID, loaded its trophy catalog, prepared shaders and reloaded before **Play**. The checks confirmed that the expected runtime mounted the right edition, reached frame 489 and recorded one new session. The launcher returned to the same profile without asking to prepare shaders again.
+Each test used a disposable player, a prepared copy of the selected edition and official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software 3.74. The launcher detected the title ID, loaded its trophy catalog, prepared shaders and reloaded before **Play**. The checks confirmed that the expected runtime mounted the right edition, reached frame 489 and recorded one new session. The launcher returned to the same profile without asking to prepare shaders again.
 
 Each run used a separate working folder, keyboard and mouse controls, muted audio and a hidden game window. We checked the language selected in the launcher and whether the game started. These checks do not confirm the language heard in the game, subtitle accuracy, visual quality, mission progress or campaign completion. The eight combinations used prepared files, so the results do not cover every import format.
 
@@ -86,7 +86,7 @@ Each run used a separate working folder, keyboard and mouse controls, muted audi
 
 ## PCSB00232
 
-**Russia and Poland** · Russian, Polish
+<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;**Russia and <picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Poland** · Russian, Polish
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
@@ -99,20 +99,20 @@ Use this edition for Russian or Polish. The [Operation 1 record](../CHANGELOG.md
 
 ## PCSE00097
 
-**United States** · English
+<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;**United States** · English
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
 | 1.00 | PCSE00097 base | Package verified. Launch and return verified |
 | 1.02 | PCSE00097 base and PCSE00097 patch | Package verified. Launch and return verified |
 
-The US update has its own runtime. The European patch cannot substitute for it.
+The <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US update has its own runtime. The European patch cannot substitute for it.
 
 [Prepare this copy](Installation.md) · [Storage figures](Performance.md#local-storage) · [Report a test](Community.md#report-template)
 
 ## PCSB00213
 
-**Europe** · English, German, French, Italian, Spanish
+<picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;**Europe** · English, German, French, Italian, Spanish
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ The other European edition, [PCSB00232](#pcsb00232), uses different language fil
 
 ## PCSG00135
 
-**Japan** · Japanese
+<picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;**Japan** · Japanese
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
@@ -149,7 +149,7 @@ Back up the active profile before switching. Select the new title ID, verify the
 
 Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table records packaging, startup and gameplay separately. Choose the most advanced stage you can confirm for that specific version.
 
-**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID.
+**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID.
 
 [See a runtime selection example](TECHNOLOGY.md#what-gets-compiled-on-my-pc) · [Return to compatibility](../README.md#compatibility)
 

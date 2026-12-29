@@ -1,10 +1,10 @@
 # Player guide
 
-<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
+<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
 
-<sub>These settings apply to the internal Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
+<sub>These settings apply to the internal <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
 
-[Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [AMD FSR](#amd-fsr) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Menu music](#menu-music) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
+[Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Menu music](#menu-music) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
 
 | I want to… | Where to go |
 | --- | --- |
@@ -78,13 +78,13 @@ Use one scene as a reference. Set the frame target and window mode first. Change
 
 | Setting | What to look for |
 | --- | --- |
-| Rendering device | Start with **Auto**. If needed, choose an integrated or discrete GPU. SwiftShader renders on the CPU for diagnostics. Choose the monitor separately under **Display**. |
+| Rendering device | Start with **Auto**. If needed, choose an integrated or discrete GPU. <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader renders on the CPU for diagnostics. Choose the monitor separately under **Display**. |
 | Shadows | **Minimum** and **Low** use 1024 × 1024 shadow maps. Low softens the edges. **Medium** uses 2048 × 2048 and **Maximum** uses 3072 × 3072. |
 | Textures and models | Version **1.02** adds five detail levels for each. These controls are unavailable in 1.00. |
-| Anisotropic filtering | Compare distant floors at the same camera angle. Filtering goes up to 16× and can be adjusted independently of FSR. |
-| SMAA and CAS | With FSR off, compare SMAA levels 1–4 on fine edges. Reduce CAS sharpening if bright outlines appear. Set it to zero to disable sharpening. |
+| Anisotropic filtering | Compare distant floors at the same camera angle. Filtering goes up to 16× and can be adjusted independently of <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
+| <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA and <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS | With <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR off, compare <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA levels 1–4 on fine edges. Reduce <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS sharpening if bright outlines appear. Set it to zero to disable sharpening. |
 
-**A practical comparison.** Pick a saved scene with dark corners and a bright sky. Move the comparison divider while adjusting gamma, shadows and highlights. Next, inspect fine edges with SMAA and sharpen only as needed. Check motion in a mission with VSync and the frame-time view. The preview helps with color and composition, while the live panel shows actual timing.
+**A practical comparison.** Pick a saved scene with dark corners and a bright sky. Move the comparison divider while adjusting gamma, shadows and highlights. Next, inspect fine edges with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA and sharpen only as needed. Check motion in a mission with VSync and the frame-time view. The preview helps with color and composition, while the live panel shows actual timing.
 
 ### Color presets
 
@@ -99,9 +99,9 @@ In **Display**, use **Original** as a reference. Each profile can store up to fi
 
 If the launcher cannot undo a change, check the active profile and reopen **Display** before editing again. Compare the stored name and colors with what you expected. A newer edit may have changed the same preset.
 
-### AMD FSR
+### <picture><img src="marks/amd.svg" width="20" height="20" align="absmiddle" alt=""/></picture>AMD FSR
 
-**Graphics → AMD FSR** starts off. Enabling it selects **Native AA**. Choose [FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) or [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Both use earlier frames to reconstruct the image. This build does not generate intermediate frames.
+**Graphics → <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR** starts off. Enabling it selects **Native AA**. Choose [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) or [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Both use earlier frames to reconstruct the image. This build does not generate intermediate frames.
 
 | Mode | Approximate share of scene pixels rendered before reconstruction |
 | --- | ---: |
@@ -110,10 +110,10 @@ If the launcher cannot undo a change, check the active profile and reopen **Disp
 | Balanced | 35% |
 | Performance | 25% |
 
-The output size stays the same. These percentages describe pixel counts. Frame times depend on the scene, CPU and GPU. If moving objects leave trails, try **Quality**, **Native AA** or turn FSR off.
+The output size stays the same. These percentages describe pixel counts. Frame times depend on the scene, CPU and GPU. If moving objects leave trails, try **Quality**, **Native AA** or turn <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR off.
 
-- FSR locks the separate **SMAA** and **CAS** controls. Switching graphics presets keeps your FSR settings.
-- If the launcher asks you to choose an FSR version, select one even if the effect is off. Save, then check shader readiness.
+- <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR locks the separate <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**SMAA** and <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**CAS** controls. Switching graphics presets keeps your <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR settings.
+- If the launcher asks you to choose an <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR version, select one even if the effect is off. Save, then check shader readiness.
 - After changing the monitor or rendering device, run shader preparation again only if prompted.
 
 [Check a graphics issue](../SUPPORT.md#visual-checks) · [Component notices](Notices.md#interface-audio-input-and-rendering)
@@ -132,7 +132,7 @@ The launcher plays a Russian voice sample in the Russian interface and an Englis
 
 #### Menu music
 
-The home screen has a separate player for *Black Standard* by VasyanVC. Its volume is independent of the game's music setting. If the player disappears, return to the home screen, close the profile menu and enlarge the window. Playback can continue while the controls are hidden.
+The home screen has a separate player for *Black Standard* by <picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC. Its volume is independent of the game's music setting. If the player disappears, return to the home screen, close the profile menu and enlarge the window. Playback can continue while the controls are hidden.
 
 | Control | Action |
 | --- | --- |
@@ -142,7 +142,7 @@ The home screen has a separate player for *Black Standard* by VasyanVC. Its volu
 | Speaker | Mute or unmute. The track keeps advancing while muted. |
 | Volume | Drag the slider or scroll over the control. |
 
-Menu music fades out when you open **Sound**, minimize the launcher or start the game. If the launcher is quiet but you hear audio in a mission, first check the player and the Windows volume mixer. For dialogue or movie problems, see [Sound and movies](../SUPPORT.md#sound-and-movies).
+Menu music fades out when you open **Sound**, minimize the launcher or start the game. If the launcher is quiet but you hear audio in a mission, first check the player and the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows volume mixer. For dialogue or movie problems, see [Sound and movies](../SUPPORT.md#sound-and-movies).
 
 #### Audio delay correction
 
@@ -165,7 +165,7 @@ Note the original value. Try a small change, select **Save** in the launcher and
 | Input | Behavior |
 | --- | --- |
 | Keyboard and mouse | Assign actions to keys, mouse buttons or wheel rotation. Scrolling in either direction uses the same binding. Middle-click is a separate input. |
-| Controller | Choose Gaming Station, Play Box or Portable Console symbols. Check the detected device before tuning sticks or vibration. |
+| Controller | Choose <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box or <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console symbols. Check the detected device before tuning sticks or vibration. |
 | Auto | Prompts follow the active input. Keyboard and controller movement do not add together. |
 
 Layout names describe the prompts. They cannot add sensors or vibration to a device. For the skip prompt, hold the button until the ring fills. Releasing it early cancels the countdown.
@@ -175,17 +175,17 @@ Layout names describe the prompts. They cannot add sensors or vibration to a dev
 | Input | Observed behavior |
 | --- | --- |
 | Keyboard and mouse | Used during the Operation 1 session |
-| DualSense | Detected in a Windows test. [Check an input problem](../SUPPORT.md#controller-checks) |
+| <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Detected in a <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows test. [Check an input problem](../SUPPORT.md#controller-checks) |
 
-<details><summary>Which DualSense features were tested?</summary>
+<details><summary>Which <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense features were tested?</summary>
 
-During a test in windowed mode on December 12, 2026, SDL reported support for the touchpad, gyroscope, and vibration on a connected DualSense controller. The game used scripted events in controller mode.
+During a test in windowed mode on December 12, 2026, <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL reported support for the touchpad, gyroscope, and vibration on a connected <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense controller. The game used scripted events in controller mode.
 
 | Signal | Evidence | Still unverified by this run |
 | --- | --- | --- |
-| Connection | Windows reported a DualSense Wireless Controller | The name alone cannot identify USB or Bluetooth |
-| Vibration | SDL accepted ten output commands | What the player felt, intensity and timing |
-| Sensors | SDL reported a gyro and touchpad | Motion accuracy and touch gestures during play |
+| Connection | <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows reported a <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense Wireless Controller | The name alone cannot identify USB or <picture><img src="marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth |
+| Vibration | <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL accepted ten output commands | What the player felt, intensity and timing |
+| Sensors | <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL reported a gyro and touchpad | Motion accuracy and touch gestures during play |
 
 For a useful follow-up, include the connection you used and the response you observed. [Check existing reports](../SUPPORT.md#controller-checks).
 
@@ -259,17 +259,17 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Internal resolution.</strong> The game renders the scene at the selected resolution and presents it in the window. Increasing it can improve fine detail and increase GPU work. A scale change can require shader preparation again.</p>
 
-<p><strong>Filtering and anti-aliasing.</strong> Look at distant floor patterns when evaluating anisotropic filtering. <a href="https://github.com/iryoku/smaa">SMAA</a> levels adjust processing of high-contrast edges in the rendered picture. Check thin lines and diagonals. The SMAA level is not a resolution multiplier.</p>
+<p><strong>Filtering and anti-aliasing.</strong> Look at distant floor patterns when evaluating anisotropic filtering. <a href="https://github.com/iryoku/smaa"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> levels adjust processing of high-contrast edges in the rendered picture. Check thin lines and diagonals. The <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA level is not a resolution multiplier.</p>
 
-<p><strong><a href="https://gpuopen.com/fidelityfx-cas/">AMD FidelityFX</a> (Sharpness).</strong> The filter uses the contrast-adaptive sharpening (CAS) algorithm. Compare both halves of a single frame. If bright halos or noise appear, reduce the value. Sharpening emphasizes existing edges and cannot recover missing texture detail.</p>
+<p><strong><a href="https://gpuopen.com/fidelityfx-cas/"><picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX</a> (Sharpness).</strong> The filter uses the contrast-adaptive sharpening (<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS) algorithm. Compare both halves of a single frame. If bright halos or noise appear, reduce the value. Sharpening emphasizes existing edges and cannot recover missing texture detail.</p>
 
-<p>Filtering can be off or set to 2×, 4×, 8× or 16×. With <a href="#amd-fsr">FSR</a> off, choose an SMAA level from 1 to 4 or turn it off. A sharpness level of 0% disables AMD FidelityFX CAS. Shadow quality can be set independently.</p>
+<p>Filtering can be off or set to 2×, 4×, 8× or 16×. With <a href="#amd-fsr"><picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR</a> off, choose an <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA level from 1 to 4 or turn it off. A sharpness level of 0% disables <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS. Shadow quality can be set independently.</p>
 
 #### Choosing picture settings
 
-<p><strong>Suggested order.</strong> Check the window settings and frame target first. Measure frame time in one scene. Adjust internal resolution, filtering and <a href="https://github.com/iryoku/smaa">SMAA</a> separately, then tune sharpness. This helps distinguish changes in detail from edge contrast.</p>
+<p><strong>Suggested order.</strong> Check the window settings and frame target first. Measure frame time in one scene. Adjust internal resolution, filtering and <a href="https://github.com/iryoku/smaa"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> separately, then tune sharpness. This helps distinguish changes in detail from edge contrast.</p>
 
-<p><strong>How SMAA works.</strong> The algorithm detects edges from luminance differences, then uses nearby edges and lookup tables to compute blending weights. The final pass blends neighboring pixels with those weights. Applying strong sharpening afterward can emphasize edges again.</p>
+<p><strong>How <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA works.</strong> The algorithm detects edges from luminance differences, then uses nearby edges and lookup tables to compute blending weights. The final pass blends neighboring pixels with those weights. Applying strong sharpening afterward can emphasize edges again.</p>
 
 <p><strong>Comparison limits.</strong> A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview monitor numbers do not measure your PC.</p>
 
@@ -340,15 +340,15 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 #### Controller, sticks, motion and vibration
 
-<p><strong>Layout.</strong> Gaming Station, Play Box and Portable Console change button symbols. The selected color identifies connectivity and available features. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
+<p><strong>Layout.</strong> <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box and <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console change button symbols. The selected color identifies connectivity and available features. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
 
-<p><strong>Device information.</strong> To select the active controller, the launcher uses <a href="https://github.com/libsdl-org/SDL">SDL</a> to read its ID, family, connection type, rumble and gyro capabilities. Diagnostics use axis values and button states. Gyro testing reads angular velocity on three axes. These readings are processed on the player’s PC.</p>
+<p><strong>Device information.</strong> To select the active controller, the launcher uses <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL</a> to read its ID, family, connection type, rumble and gyro capabilities. Diagnostics use axis values and button states. Gyro testing reads angular velocity on three axes. These readings are processed on the player’s PC.</p>
 
 <p><strong>Input tests.</strong> In Controls, select the connected controller. Use <strong>Test sticks</strong> with the sticks at rest, then move them through their full range. If <strong>Test gyroscope</strong> is available, check the readings while the controller is still, then tilt it. Changing the button layout cannot enable a missing sensor.</p>
 
 <p><strong>Vibration.</strong> Keep the launcher in focus. Enable vibration, choose a low strength above zero and select <strong>Test vibration</strong> once. Wait for the button to become available again. If it disappears when you switch connections, check whether the new connection reports vibration support. Compare the test with a specific in-game event and <a href="../SUPPORT.md#controller-checks">report the two results separately</a>.</p>
 
-<p>Names indicate layout families. Axes, buttons and sensors depend on Windows and SDL detection. Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
+<p>Names indicate layout families. Axes, buttons and sensors depend on <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL detection. <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
 #### HUD editor, favorites and presets
 
