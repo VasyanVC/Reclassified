@@ -65,30 +65,30 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is a non-commercial project for a single game. Use your own legally purchased copy of the game, matching updates, and unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. The internal build includes preview material. The full game, updates, system software and access keys are not included.</p>
 
-<p>Studio sources are not supplied. Translated code, images, sounds and libraries each require a rights check.</p>
+<p>Working with machine instructions is different from having access to the studio’s source code. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not distribute that source code. Translated code, images, sounds and libraries can have different owners. Each requires its own basis for use.</p>
 
 #### Ways to contribute
 
-<p>Voluntary help includes bug reports, translation fixes, sharing the project link and testing hardware. If you have access to the private repository, search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports first. Include the launcher version, title ID, steps and expected result. Leave out saves, personal details, keys and game files.</p>
+<p>You can report a bug, suggest a translation fix, share a link to the project or help test it on a different hardware configuration. Participation is voluntary. If you have access to the private repository, search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports first. Include the launcher and game versions, title ID, steps to reproduce the issue, what you expected and what actually happened. Leave out saves, personal details, keys and game files.</p>
 
 <p>Donations or material help are voluntary. Contributing does not grant any rights to the game or access to a build. Installation, settings and updates require no payment. Supporting the developer on <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> grants no distribution rights.</p>
 
 #### Reports, videos and add-ons
 
-<p>Report version, region, settings and steps. Remove personal data, profiles, memory dumps and game files.</p>
+<p>Include the launcher version, region, settings and steps to reproduce the issue. Hide usernames, personal file paths and account details. Leave profile archives, memory dumps and game files out of attachments.</p>
 
-<p>Check footage and music permissions. List authors, sources and licenses. Exclude resources you cannot redistribute.</p>
+<p>Before posting a video, check the terms for game footage and music. For add-ons, list the files, authors, sources and licenses. If your permission covers only your own code, omit third-party assets and explain where to obtain them lawfully.</p>
 </details>
 
 <details open><summary><strong>🌐 Rights checks for each platform</strong></summary>
 
 #### Personal use and sharing
 
-<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1270 of the <picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Russian Civil Code</a> covers copying and distribution even without profit. Share the project link, not your game folder.</p>
+<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1270 of the <picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Russian Civil Code</a> covers reproduction and distribution. Even sharing a copy at no charge requires a legal basis. If a friend wants to try the project, send a link to the project page and keep your game folder private.</p>
 
-<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1280</a> distinguishes observation from decompilation for interoperability. Check necessity, unavailable information, scope and onward disclosure separately.</p>
+<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1280</a> of the <picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Russian Civil Code sets separate conditions for studying a program and decompiling it for interoperability. For decompilation, the information must be necessary for interoperability and unavailable elsewhere. Limit analysis to the necessary parts. Publication requires a separate assessment.</p>
 
-<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1299</a> addresses protection measures. Ownership alone does not authorize bypass. Seek local advice before sharing if unsure.</p>
+<p><a href="https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1299</a> of the <picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Russian Civil Code covers technological protection measures. Owning a copy alone does not authorize bypassing access controls. Rules vary by country and by the action involved. If in doubt, seek local legal advice before sharing files.</p>
 
 #### Porting and distribution rights
 

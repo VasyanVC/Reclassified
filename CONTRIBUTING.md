@@ -43,6 +43,7 @@ If Actions is unavailable, create the missing names manually from the [label lis
 | 📝 **Files changed** | Check the wording and scope. For a generated checklist, review the [generator](.github/setup_cards.py) alongside the output. |
 | 👁️ **Rendered Markdown** | Open the file on the proposed branch. Expand each edited section and check that tables, lists, and code blocks end where intended. |
 | 🔗 **Reader navigation** | Start at [All guides](docs/README.md), follow the edited link, then return using the page footer. For an issue form, verify the linked guide and the exact option names. |
+| 🌐 **Launcher translations** | Match the [Information topic](docs/Information.md#sections) by its section and purpose. Check all eight languages for the same prerequisites, warnings, version numbers and steps. Keep the guide in English and use the exact English menu labels. |
 
 For a fix that depends on a particular view, describe the page, section, and screen width you checked. Avoid including private screenshots.
 

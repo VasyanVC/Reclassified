@@ -148,15 +148,15 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 #### What changed since <picture><img src="marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>PlayStation Vita
 
-<p>The <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita game uses its display, buttons and touch surfaces. On PC, prompts follow your input and bindings.</p>
+<p>The original game uses the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita display, buttons and touch surfaces. On PC, prompts reflect your active device and the controls you’ve assigned.</p>
 
-<p>Profiles store preferences. The overlay exposes live settings. HUD scale, field of view and grading affect presentation. Missions depend on your game version.</p>
+<p>Your profile stores your settings. You can adjust some of them in the in-game overlay. HUD scale, field of view and color grading affect how the game looks. The missions available depend on your game version.</p>
 
 #### Before your first launch
 
-<p>Create a profile and open Game setup. Match the region code to your copy before choosing the game language.</p>
+<p>Create a profile, check the menu language and open Game setup. If several editions are available, match the region code to your copy before you choose the game language.</p>
 
-<p>Check game files and system software separately. Fix the failed item, repeat the check and review shader readiness.</p>
+<p>Check the game files and system software separately. If a check fails, select the correct files on that card and run the check again. Then check whether the shaders are ready.</p>
 </details>
 
 ## Original game
@@ -171,25 +171,25 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 
 #### Static recompilation step by step
 
-<p>Analysis identifies functions, branches and <a href="https://www.arm.com/"><picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> or Thumb mode for each instruction.</p>
+<p>The analyzer identifies functions and the branches between them. The <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita CPU supports two instruction encodings, <a href="https://www.arm.com/"><picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> and Thumb. Decoding an instruction requires both its address and the execution mode.</p>
 
-<p>Generated C models registers, flags and branches. It does not recover the authors’ comments or variable names.</p>
+<p>The recompiler expresses each instruction’s behavior in C. For example, a conditional branch must still read the flags set by an earlier operation. This translation cannot recover the original variable names or comments.</p>
 
-<p>A host compiler builds the C code and runtime for x64 ahead of launch. GPU shader preparation is separate.</p>
+<p>A PC compiler builds the C code and runtime for x64 ahead of time. That’s what makes the recompilation static. You don’t have to translate every function again at launch. Shader preparation is a separate step.</p>
 
 #### Memory, system calls and compatibility
 
-<p>The runtime maps guest addresses and follows the ABI for arguments and results.</p>
+<p>The runtime maps addresses in the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita game’s address space to memory on the PC. It follows rules for where to find arguments and store return values. Those rules are part of the application binary interface (ABI).</p>
 
-<p>Translated modules and high-level emulation (HLE) provide services such as file access.</p>
+<p>Translated modules handle some calls. High-level emulation (HLE) provides other system functions. For example, when the game reads a file, it expects data and a result code in a specific format.</p>
 
-<p>The build targets one game. Another executable may change addresses, branches and imports.</p>
+<p>This approach combines precompiled code with emulation of selected services. The mappings are specific to one game. Another executable may use different addresses, branches and imports.</p>
 
 #### From draw call to frame
 
-<p>Game logic submits <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM commands. Shaders process vertices and pixel colors.</p>
+<p>Game logic determines what to display. The graphics layer processes <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM commands and prepares resources for the GPU. Shaders perform calculations such as transforming vertices and computing pixel colors.</p>
 
-<p>Check cache status after GPU or driver changes. Shader preparation is separate from saves.</p>
+<p>The cache lets the game reuse prepared data. Check shader readiness in the launcher after changing your GPU or driver. Preparing shaders again does not erase your saves.</p>
 </details>
 
 <details open><summary><strong>🎨 <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM translation, shader preparation and cache</strong></summary>
@@ -255,7 +255,7 @@ The current build supports local play. [Multiplayer is planned for early to mid-
 
 #### Component versions and terms
 
-<p><strong>Build tools.</strong> The <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a> toolchain contains <picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM/Clang, <a href="https://www.python.org/"><picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python 3.14</a> and <a href="https://github.com/libffi/libffi"><picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;libffi</a>. Their development package notices are included here, including <a href="https://www.apache.org/licenses/LICENSE-2.0"><picture><img src="marks/apache.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apache 2.0</a> with <a href="https://llvm.org/"><picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a> exceptions. Running the built application requires no separate installation of these development tools.</p>
+<p><strong>Build tools.</strong> The <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a> toolchain contains <picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM/Clang, <a href="https://www.python.org/"><picture><img src="marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python 3.14</a> and <a href="https://github.com/libffi/libffi"><picture><img src="marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;libffi</a>. This guide includes the notices from their development packages, among them <a href="https://www.apache.org/licenses/LICENSE-2.0"><picture><img src="marks/apache.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apache 2.0</a> with <a href="https://llvm.org/"><picture><img src="marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a> exceptions. Running the built application requires no separate installation of these development tools.</p>
 
 <p><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<strong>Windows shell.</strong> The x64 build uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft .NET</a> 8.0.34 and <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2</a> SDK 1.0.4370.26. The SDK connects the shell to the interface. The installed <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 Runtime</a> updates separately and may have a different version. See the <a href="Notices.md">component notices</a> for versions and license texts.</p>
 

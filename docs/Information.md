@@ -2,11 +2,11 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › Information</sub>
 
-Open **Information** on the home screen. The ten sections below follow the same order as the launcher. Select a topic to open the corresponding guide for the internal build.
+Open **Information** on the home screen. The ten sections below follow the same order as the launcher. Choose a topic to open its English guide for the internal build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
 
 **Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. External pages require a connection.
 
-**Quick links** · [Meet the developer](Projects.md#developer) · [Choose an edition](Editions.md#find-a-game-language) · [Search settings](Settings.csv) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)
+**Quick links** · [Meet the developer](Projects.md#developer) · [Choose an edition](Editions.md#find-a-game-language) · [Search settings](Settings.csv) · [Report a translation issue](Feedback.md#report-a-language-problem) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)
 
 ## Sections
 
@@ -19,9 +19,9 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | In Information | What you can do |
 | --- | --- |
 | [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | Compare PC controls, profiles and picture settings. |
-| [Before your first launch](TECHNOLOGY.md#before-your-first-launch) | Match the title ID before selecting a game language. |
-| [Checking changes in game](PLAYER.md#checking-changes-in-game) | Pause separately and compare one change in the same scene. |
-| [Troubleshooting and reporting bugs](Profiles.md#when-results-differ) | If safe, check for a repeat after restarting and report the steps. |
+| [Before your first launch](TECHNOLOGY.md#before-your-first-launch) | Match your title ID and check the game and system software separately. |
+| [Checking changes in game](PLAYER.md#checking-changes-in-game) | Pause first if needed. Compare one change in the same scene and check the active profile. |
+| [Troubleshooting and reporting bugs](Profiles.md#when-results-differ) | Check whether a stutter repeats and record what happened. |
 
 ## Compatibility and performance
 
@@ -48,7 +48,7 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | [Game setup and version checks](Installation.md#game-setup-and-version-checks) | Select, import or switch editions without mixing regions. |
 | [Importing ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR and PKG](Installation.md#importing-zip-7z-rar-and-pkg) | Choose a folder or package and handle nested archives. |
 | [Import limits and temporary files](Installation.md#import-limits-and-temporary-files) | Check the entry limit, temporary space and extraction timeout. |
-| [Downloading and installing system software](Installation.md#downloading-and-installing-system-software) | Choose Download or verify a local PUP offline. |
+| [Downloading and installing system software](Installation.md#downloading-and-installing-system-software) | Use Download or verify a local PUP offline. This build accepts **3.74 only**. |
 | [Launcher language, game language and region](Installation.md#launcher-language-game-language-and-region) | Change the menus independently of the available dialogue. |
 | [Storage, working files and backups](Installation.md#storage-working-files-and-backups) | Locate files in Database before moving or backing them up. |
 | [Shaders, cache and launch readiness](TECHNOLOGY.md#shaders-cache-and-launch-readiness) | Read the readiness indicator after preparing the game. |

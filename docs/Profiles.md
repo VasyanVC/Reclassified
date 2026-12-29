@@ -193,9 +193,9 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### When results differ
 
-<p>Missing bindings or trophies? Check profile, region and layout. Back up before import or reset.</p>
+<p>Missing bindings or trophies? Check your nickname, game region and active layout. Back up your profile before importing or resetting it. A reset can change data you need to diagnose the problem.</p>
 
-<p>Repeat the scene after shader preparation. Record resolution, cap and whether the slowdown recurs. If safe, check whether the problem happens again after restarting. In your <a href="Reports.md#what-to-include">bug report</a>, include the launcher version, title ID, game version, steps, expected result and what happened. Leave out saves, profile archives and game files.</p>
+<p>If the game stutters, replay the same scene after preparing shaders. Note the resolution, FPS cap and when the stutter occurs. Check whether it happens only the first time or on every pass. If safe, check whether the problem happens again after restarting. In your <a href="Reports.md#what-to-include">bug report</a>, include the launcher version, title ID, game version, steps, expected result and what happened. Leave out saves, profile archives and game files.</p>
 </details>
 
 <details open><summary><strong>💾 Exports, resets and statistics</strong></summary>

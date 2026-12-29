@@ -112,7 +112,7 @@ If the launcher cannot undo a change, check the active profile and reopen **Disp
 
 The output size stays the same. These percentages describe pixel counts. Frame times depend on the scene, CPU and GPU. If moving objects leave trails, try **Quality**, **Native AA** or turn <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR off.
 
-- <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR locks the separate <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**SMAA** and <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**CAS** controls. Switching graphics presets keeps your <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR settings.
+- <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR must be off to adjust the separate <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**SMAA** and <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**CAS** controls. Anisotropic filtering remains available either way. Switching graphics presets keeps your <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR settings.
 - If the launcher asks you to choose an <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR version, select one even if the effect is off. Save, then check shader readiness.
 - After changing the monitor or rendering device, check shader readiness and repeat preparation only if prompted. Changing the audio output alone requires no shader preparation.
 
@@ -230,11 +230,11 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 #### Checking changes in game
 
-<p>Use a safe scene. The overlay does not pause play. Change one value, close the panel with its assigned control and compare.</p>
+<p>Choose a quiet moment in the game. Opening the overlay does not pause the game. Change one setting, close the overlay with its assigned key or button and compare the results in the same scene.</p>
 
-<p>Check master volume before individual channels. Compare shadows and highlights at a fixed field of view.</p>
+<p>For audio, choose a scene with both dialogue and music. Check the master volume before adjusting individual channels. For video, compare detail in shadows and highlights without changing the field of view.</p>
 
-<p>Return to the same launcher profile. Check saved settings and any backup you restored.</p>
+<p>Back in the launcher, open the same profile. If the values differ, check whether you saved your changes in the launcher or restored older settings from a backup.</p>
 
 #### Save, cancel and reset
 

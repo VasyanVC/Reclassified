@@ -66,11 +66,11 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <p>The current <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows measurements use 16 GB of system RAM. Testing at 8 GB is still pending. Video memory is separate.</p>
 
-<p>Project test laptop: <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro, <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
+<p>We tested the project on a laptop with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro, <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
 <p>A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
 
-<p>Allow space for the extracted game, update, system software, shader cache and profiles. During import the archive and extracted files can coexist.</p>
+<p>Allow space for the extracted game, update, system software, shader cache and profiles. Check available space before extraction because the archive and extracted files can coexist during import.</p>
 
 #### Performance and frame time
 
@@ -85,11 +85,11 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 #### <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux test plan
 
-<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle"><picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Other distributions need separate testing.</p>
+<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle"><picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. We’ll compare this configuration with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and test other distributions separately.</p>
 
-<p>The plan is to retain <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. Test <a href="https://docs.mesa3d.org/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mesa</a> and vendor drivers separately for shaders, audio, input and frame pacing.</p>
+<p>We plan to keep <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. We’ll test <a href="https://docs.mesa3d.org/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mesa</a> and vendor drivers separately and check shader compilation, audio, input and frame pacing.</p>
 
-<p>The launcher window, profile paths and file locks need porting. <picture><img src="marks/wine.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wine and <picture><img src="marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Proton are unverified here.</p>
+<p>We’ll need to adapt the launcher window, profile paths and file locking. We haven’t tested <picture><img src="marks/wine.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wine or <picture><img src="marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Proton yet.</p>
 
 #### <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android
 
@@ -97,17 +97,17 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 #### <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS and Apple Silicon
 
-<p>First test target: <a href="https://support.apple.com/en-us/111883"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS Sequoia 15</a>. Compare 8 and 16 GB of unified memory, starting at 16 GB. The oldest supported OS is undecided.</p>
+<p>We plan to start testing on a <a href="https://support.apple.com/en-us/111883"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282"><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS Sequoia 15</a>. We’ll compare 8 GB and 16 GB of unified memory, starting with 16 GB. We haven’t set a minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version yet.</p>
 
-<p><picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple processors need an <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build. We plan to target <a href="https://developer.apple.com/metal/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal</a> and translate <a href="https://www.khronos.org/spirv/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V</a> shaders to <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal Shading Language. Leave <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows shader caches behind.</p>
+<p>A native build for <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon requires <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64. We plan to use <a href="https://developer.apple.com/metal/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal</a> and translate <a href="https://www.khronos.org/spirv/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V</a> shaders to <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal Shading Language. Do not copy shader caches from <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.</p>
 
 <p>CPU and GPU share memory. Tests will cover texture uploads, memory pressure and sustained frame pacing. <picture><img src="marks/intel.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Intel <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Macs are outside the current plan.</p>
 
 #### Original <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
 
-<p>The original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> is on the roadmap. No console build is available yet. System software, storage and frame rate targets will be set after testing.</p>
+<p>We plan to evaluate a port to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. No console build is available yet. System software, storage and frame rate targets will be set after testing.</p>
 
-<p>Memory limits, graphics and input need evaluation, followed by handheld and TV mode tests. Compatibility remains unknown.</p>
+<p>First we’ll evaluate memory limits, graphics and input, then compare handheld and TV modes. Compatibility is still unconfirmed.</p>
 
 <p><picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console selects PC button prompts. With <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con or a <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller attached to a PC, use the PC build.</p>
 
@@ -120,7 +120,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 **Keep the internal installation together.** Start <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified from its launcher shortcut. The preview folder depends on other parts of the installation to load profiles and prepare the game. If you moved just that folder, [check the installation](../SUPPORT.md#startup-and-black-screens) before changing any player data.
 
-1. **Create a profile.** Choose an avatar and an interface language. Enter 10–24 characters using only English letters, digits and `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
+1. **Create a profile.** Choose an avatar and an interface language. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and the symbols `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
 
    The launcher uses your interface language for file and folder picker titles. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
 2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
@@ -133,7 +133,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <details><summary>I have a folder, a PKG or an archive</summary>
 
-Select the files in any order. If you include a PUP, the launcher installs the system software first. It installs the base game before the matching update. The update is optional for normal play. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
+For a new edition, select the base game and, optionally, the matching regional update. You can select files in any order. If you include a PUP, the launcher installs the system software first. It installs the base game before the matching update. **Practice requires 1.02** for that edition. If the edition is already installed, [switch without importing it again](#5-verify-and-play). For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
 
 </details>
 
@@ -198,7 +198,7 @@ ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle"
 
 ## 4. Set up system software
 
-Use an **unmodified official PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony**. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified targets **3.74 or later** and checks each release individually. The current build accepts **3.74 only**.
+Use an **unmodified official PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony**. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified currently accepts **3.74 only**. The target is **3.74 or later**. We plan to add support for newer versions as we verify them.
 
 | File | Result |
 | --- | --- |
@@ -338,7 +338,7 @@ First difference noticed
 
 <p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR this version calls the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows installation of <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> at <code>C:\Program Files\7-Zip\7z.exe</code>. A standalone PKG can be selected directly without first putting it into a ZIP.</p>
 
-<p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. Extract any inner ZIP containing the game separately first.</p>
+<p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. If the game is in a nested ZIP file, extract that ZIP separately first.</p>
 
 <p><strong>Manual extraction.</strong> Open your own archive in <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
