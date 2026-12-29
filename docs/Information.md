@@ -2,9 +2,13 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › Information</sub>
 
+[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](guide/en.md) [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](guide/ru.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](guide/de.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](guide/fr.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](guide/es.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](guide/it.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](guide/pl.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](guide/ja.md)
+
 Open **Information** on the home screen. The ten sections below follow the same order as the launcher. Choose a topic to open its English guide for the internal build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
 
 **Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. External pages require a connection.
+
+📖 [Read the full English text](Information.txt) · [Development roadmap](ROADMAP.md#platform-sequence)
 
 **Quick links** · [Meet the developer](Projects.md#developer) · [Choose an edition](Editions.md#find-a-game-language) · [Search settings](Settings.csv) · [Report a translation issue](Feedback.md#report-a-language-problem) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)
 
@@ -16,6 +20,8 @@ Open **Information** on the home screen. The ten sections below follow the same 
 
 ## Overview and first steps
 
+<sub>[Read this section in plain text](Information.txt#L58)</sub>
+
 | In Information | What you can do |
 | --- | --- |
 | [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | Compare PC controls, profiles and picture settings. |
@@ -25,16 +31,20 @@ Open **Information** on the home screen. The ten sections below follow the same 
 
 ## Compatibility and performance
 
+<sub>[Read this section in plain text](Information.txt#L116)</sub>
+
 | In Information | What you can do |
 | --- | --- |
-| [Platforms and system requirements](Installation.md#platforms-and-system-requirements) | Check which ports are planned and which build runs today. |
+| [Platforms and system requirements](Installation.md#platforms-and-system-requirements) | Check the current build and [development phases](ROADMAP.md#platform-sequence). |
 | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows hardware guide](Installation.md#windows-hardware-guide) | **Current build** · Compare the 16 GB test system with the unverified 8 GB target. |
 | [Performance and frame time](Installation.md#performance-and-frame-time) | Repeat the same route twice and check for frame-time spikes. |
 | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux test plan](Installation.md#linux-test-plan) | **Planned** · Check the proposed first test configuration. |
-| [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-and-apple-silicon) | **Planned** · Review unified memory and shader targets. |
-| [Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#original-nintendo-switch) | **Planned evaluation** · Distinguish a possible port from controller prompts on PC. |
+| [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-and-apple-silicon) | **Planned** · Review memory and shader targets and plans for Vita Sync. |
+| [Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#original-nintendo-switch) | **Planned** · Distinguish the console port from controller prompts on PC. |
 
 ## Setup and launch
+
+<sub>[Read this section in plain text](Information.txt#L235)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -56,6 +66,8 @@ Open **Information** on the home screen. The ten sections below follow the same 
 
 ## PC game settings
 
+<sub>[Read this section in plain text](Information.txt#L543)</sub>
+
 | In Information | What you can do |
 | --- | --- |
 | [PC game settings](PLAYER.md#pc-game-settings) | Find the right panel for a device, picture or sound setting. |
@@ -71,6 +83,8 @@ Open **Information** on the home screen. The ten sections below follow the same 
 
 ## In-game overlay and settings
 
+<sub>[Read this section in plain text](Information.txt#L795)</sub>
+
 | In Information | What you can do |
 | --- | --- |
 | [Opening and resizing the overlay](PLAYER.md#opening-and-resizing-the-overlay) | Use the current shortcut and resize the panel independently of the HUD. |
@@ -81,6 +95,8 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | [Save, cancel and reset](PLAYER.md#save-cancel-and-reset) | Distinguish a single reset from discarding all pending edits. |
 
 ## Profile and progress
+
+<sub>[Read this section in plain text](Information.txt#L900)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -96,11 +112,15 @@ Open **Information** on the home screen. The ten sections below follow the same 
 
 ## My work on the project
 
+<sub>[Read this section in plain text](Information.txt#L1075)</sub>
+
 | In Information | What you can do |
 | --- | --- |
 | [My work on the project](Projects.md#project-background) | See the developer’s roles and the upstream team’s contribution. |
 
 ## Technology and data
+
+<sub>[Read this section in plain text](Information.txt#L1159)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -115,11 +135,13 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | [Recompilers and SDKs reviewed](Projects.md#recompilers-and-sdks-reviewed) | Compare approaches to translation and runtime design. |
 | [Certificates, digital signatures and file verification](../SUPPORT.md#certificates-digital-signatures-and-file-verification) | Check the publisher and compare a file with its release digest. |
 | [Internet access, sign-up and subscriptions](../SUPPORT.md#internet-access-sign-up-and-subscriptions) | See what works offline and what uses the network. |
-| [Data, privacy and networking](../SUPPORT.md#data-privacy-and-networking) | Check what stays on the PC and what a screenshot might reveal. |
+| [Data, privacy and networking](../SUPPORT.md#data-privacy-and-networking) | Check local data, screenshot privacy and the [multiplayer plan](ROADMAP.md#multiplayer). |
 | [Where data is processed and who has access](../SUPPORT.md#where-data-is-processed-and-who-has-access) | Understand local permissions and cloud-synced folders. |
 | [Updates, downloads and external sites](../SUPPORT.md#updates-downloads-and-external-sites) | Review automatic requests, manual downloads and retry intervals. |
 
 ## Rights and terms
+
+<sub>[Read this section in plain text](Information.txt#L1421)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -133,7 +155,7 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | [Game, platforms and trademarks](Rights.md#game-platforms-and-trademarks) | Find credits for the original game and platform names. |
 | [Component versions and terms](TECHNOLOGY.md#component-versions-and-terms) | Match a component to its notice. |
 | [Screenshots, logos, sound and HUD materials](Rights.md#screenshots-logos-sound-and-hud-materials) | Check the origin of material you plan to share. |
-| [Modifications and optimization](Profiles.md#modifications-and-optimization) | Distinguish built-in settings from planned mod support. |
+| [Modifications and optimization](Profiles.md#modifications-and-optimization) | Compare built-in settings with ideas for campaign modes and cutscenes. |
 | [Add-on rights and publication terms](Rights.md#add-on-rights-and-publication-terms) | Review the proposed add-on terms and scope. |
 | [Publishing outside <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](Rights.md#publishing-outside-github) | Check the author’s conditions for mirrors. |
 | [Releases, source code and third-party launchers](../SUPPORT.md#releases-source-code-and-third-party-launchers) | Identify the exact release, its source and its distributor. |
@@ -148,6 +170,8 @@ Open **Information** on the home screen. The ten sections below follow the same 
 | [Before sharing files or publishing a build](Rights.md#before-sharing-files-or-publishing-a-build) | Review the package contents and remove personal data. |
 
 ## License texts and notices
+
+<sub>[Read this section in plain text](Information.txt#L1944)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

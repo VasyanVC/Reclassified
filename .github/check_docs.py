@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import unescape
 import re
 from urllib.parse import unquote
 root=Path(__file__).resolve().parents[1]
@@ -12,6 +13,8 @@ def slug(name):
     name = without_marks(name)
     return re.sub(r'[^\w -]','',name.lower()).replace(' ','-')
 docs={p:p.read_text(encoding='utf-8-sig') for p in root.rglob('*.md') if '.git' not in p.parts}
+anchors = {page:{slug(title) for title in re.findall(r'^#{1,6} (.+)$', text, re.M)}
+           for page, text in docs.items()}
 errors=[]
 refs=0
 for page,text in docs.items():
@@ -115,8 +118,8 @@ if not tasks or sorted(listed) != sorted((slug(title), status) for title, status
 platforms = {
     'Windows x64': ('Internal build', 'Current development build', None),
     'Linux x86-64': ('Planned', 'Planned', '7'),
-    'Android': ('Planned', 'Planned after Linux', '11'),
-    'macOS': ('Planned', 'Planned after Android', '8'),
+    'Android': ('Planned', 'Planned alongside Linux and mods', '11'),
+    'macOS': ('Planned', 'Planned with Vita Sync', '8'),
     'Nintendo Switch': ('Planned', 'after the macOS port', '9'),
     'Wii U': ('Tentative', 'Tentative', 'possible-wii-u-port'),
 }
@@ -145,8 +148,8 @@ if [title.split()[0] for title, status in tasks if status == 'Planned'] != plann
     errors.append(('Platform order', 'check the order of the roadmap tasks'))
 diagram = roadmap.partition('## Platform sequence')[2].partition('```mermaid')[2].partition('```')[0]
 edges = re.findall(r'^    (\w+)(?:\[.*?\])? (-->|-\.->) (\w+)', diagram, re.M)
-if edges != [('W', '-->', 'L'), ('L', '-->', 'A'), ('A', '-->', 'M'),
-             ('M', '-->', 'S'), ('S', '-.->', 'U')]:
+if edges != [('W', '-->', 'P'), ('P', '-->', 'M'), ('M', '-->', 'S'),
+             ('S', '-.->', 'U'), ('P', '-.->', 'MP'), ('M', '-.->', 'MP')]:
     errors.append(('Platform order', 'check the roadmap diagram and tentative branch'))
 for platform, (status, phrase, task) in platforms.items():
     row = overview.get(platform, [])
@@ -158,6 +161,27 @@ for platform, (status, phrase, task) in platforms.items():
             errors.append(('Platform roadmap link', platform))
 if '**Tentative** · Wii U' not in roadmap.partition('## Possible Wii U port')[2].split('\n## ', 1)[0]:
     errors.append(('Roadmap', 'review tentative Wii U status'))
+
+# Keep the current build, planned work and possible launch windows distinct.
+for page, terms in {
+    'README.md': ['alongside Linux and mods', 'Vita Sync', 'Linux and Android phase or the macOS phase'],
+    'docs/Installation.md': ['alongside Android and mods', 'integration', 'Vita Sync', 'Native Sync'],
+    'docs/Profiles.md': ['new campaign modes', 'improved cutscenes', 'alongside the Linux and Android ports'],
+    'docs/ROADMAP.md': ['Linux x86-64 + Android + mods', 'Apple Silicon + Vita Sync',
+                        'At every stage', 'improving stability', 'launcher and its interface',
+                        'during work on Linux, Android and mods, or during the macOS phase'],
+    'SUPPORT.md': ['Linux and Android ports and mods, or during the macOS phase'],
+}.items():
+    content = without_marks(docs[root / page])
+    for term in terms:
+        if term not in content:
+            errors.append((page, 'review roadmap wording', term))
+for path, text in docs.items():
+    plain = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', without_marks(text))
+    if re.search(r'Android (?:is )?(?:planned )?after (?:the )?Linux|Linux(?: first)?, followed by Android', plain, re.I):
+        errors.append((path.name, 'Linux and Android share a phase'))
+    if re.search(r'multiplayer[^\n]{0,180}\b2027\b|\b2027\b[^\n]{0,100}multiplayer', plain, re.I):
+        errors.append((path.name, 'review superseded multiplayer date'))
 
 # Keep the guide index reachable in both directions, including generated checklists.
 index = root / 'docs/README.md'
@@ -205,6 +229,81 @@ for section, body in zip(blocks[1::2], blocks[2::2]):
         if anchor != slug(aliases.get(title, title)) or (path, anchor) in destinations:
             errors.append(('Information.md', title, 'duplicate or mismatched topic destination'))
         destinations.add((path, anchor))
+
+# Line links in the illustrated guide must reach the right plain-text chapters.
+reader = (root / 'docs/Information.txt').read_text(encoding='utf8')
+chapters = [(n, line[4:-4]) for n, line in enumerate(reader.splitlines(), 1)
+            if line.startswith('=== ') and line.endswith(' ===')]
+if [title for _, title in chapters] != [*sections, 'Reference links']:
+    errors.append(('Information.txt', 'review the order of the sections'))
+for section, body, (number, _) in zip(blocks[3::2], blocks[4::2], chapters):
+    if re.findall(r'\(Information\.txt#L(\d+)\)', body) != [str(number)]:
+        errors.append(('Information.md', section, 'incorrect plain-text chapter link'))
+topics = re.findall(r'^\| \[([^\]]+)\]\([^)]+#[-\w]+\) \|', guide, re.M)
+headings = re.findall(r'^\d{2}  (.+)$', reader.partition('=== License texts and notices ===')[0], re.M)
+if [' '.join(t.split()) for t in topics] != headings:
+    errors.append(('Information.txt', 'check the topic order against Information.md'))
+plain_reader = ' '.join(reader.split())
+for phrase in ['Linux x86‑64 and Android ports', 'macOS port with Vita Sync integration',
+               'new campaign modes and improved cutscenes', 'or during the macOS phase',
+               'Multiplayer is currently unavailable', 'A Wii U port is a possibility']:
+    if phrase not in plain_reader:
+        errors.append(('Information.txt', 'review the plan', phrase))
+if re.search(r'\b2027\b', plain_reader):
+    errors.append(('Information.txt', 'review the superseded release window'))
+
+# The launcher routes keep readers in the same section when they switch languages.
+languages = ('en', 'ru', 'de', 'fr', 'es', 'it', 'pl', 'ja')
+guides = root / 'docs/guide'
+for page, prefix in [('README.md', 'docs/'), ('docs/README.md', ''), ('docs/Information.md', '')]:
+    buttons = re.findall(r'</kbd>\]\(' + prefix + r'guide/([a-z]+)\.md\)', docs[root / page])
+    if tuple(buttons) != languages:
+        errors.append((page, 'check language buttons'))
+for code in languages:
+    page = guides / (code + '.md')
+    text = docs.get(page, '')
+    groups = re.split(r'^## (.+)$', text, flags=re.M)
+    counts = [len(re.findall(r'^### ', block, re.M)) for block in groups[4::2]]
+    if counts != list(sections.values()):
+        errors.append((page.name, 'check chapter and topic counts'))
+    if len(re.findall(r'\(\.\./NOTICES\.txt#L\d+\)', text)) != 25:
+        errors.append((page.name, 'check original notices'))
+    for i, block in enumerate([groups[0], *groups[4::2]]):
+        links = re.findall(r'</kbd>\]\(([a-z]+)\.md(#[^)]*)?\)', block)
+        if [lang for lang, _ in links] != [lang for lang in languages if lang != code]:
+            errors.append((page.name, i, 'missing language switch'))
+        for lang, ref in links:
+            titles = re.findall(r'^## (.+)$', docs.get(guides / (lang + '.md'), ''), re.M)
+            expected = ('#' + slug(titles[i])) if i and i < len(titles) else ''
+            if ref != expected:
+                errors.append((page.name, i, 'wrong chapter in ' + lang))
+    if re.search(r'\b2027\b', text):
+        errors.append((page.name, 'check for a superseded date'))
+    if code == 'en':
+        for paragraph in re.findall(r'^<p>(.*?)</p>$', text, re.M):
+            if paragraph.startswith('<strong>'):  # Search hints and shortcut menus
+                continue
+            paragraph = re.sub(r'<picture>.*?</picture>&nbsp;', '', paragraph)
+            paragraph = re.sub(r'&nbsp;<img [^>]+/>', '', paragraph)
+            plain = ' '.join(unescape(re.sub(r'<[^>]+>', '', paragraph)).split())
+            if plain and plain not in plain_reader:
+                errors.append((page.name, 'different wording in Information.txt', plain[:64]))
+
+def guide_profile(text):
+    # Compare references and facts by topic, even when the words around them change.
+    groups = re.split(r'^### .+$', text, flags=re.M)
+    facts = r'PCS[BGE][0-9]{5}|1\.00|1\.02|3\.74|Vita Sync|Native Sync|Wii U|Android|macOS'
+    return (
+        set(re.findall(r'href="(https://[^"]+)"', text)),
+        [(block.count('<p>'), block.count('href="#'), sorted(re.findall(facts, block)))
+         for block in groups],
+    )
+
+english = guide_profile(docs[guides / 'en.md'])
+for code in languages:
+    text = docs.get(guides / (code + '.md'), '')
+    if guide_profile(text) != english:
+        errors.append((code, 'compare topic paragraphs, links, builds and platform plans with English'))
 
 notice_text = (root / 'docs/NOTICES.txt').read_text(encoding='utf8').splitlines()
 headers = [str(n) for n, line in enumerate(notice_text, 1) if line.startswith('=== ')]

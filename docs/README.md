@@ -2,6 +2,8 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) › Guides</sub>
 
+[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](guide/en.md) [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](guide/ru.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](guide/de.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](guide/fr.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](guide/es.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](guide/it.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](guide/pl.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](guide/ja.md)
+
 > [!NOTE]
 > **No public build is available.** The ZIP contains documentation and project resources. These instructions cover the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build. [Downloads and ZIP files](../SUPPORT.md#faq)
 

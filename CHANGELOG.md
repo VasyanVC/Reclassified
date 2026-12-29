@@ -56,7 +56,7 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **[Custom names](docs/Profiles.md#resume-profile-setup)** stay as you entered them when you change languages, even if a nickname or preset name matches a menu command.
 - **[HUD layouts](docs/PLAYER.md#hud-editor)** now check for the saved preset if the launcher loses the save confirmation. The vibration test also blocks duplicate clicks while it waits for a response.
 - **[Information](docs/Projects.md#developer)** includes the developer profile, [AI tools and their roles](docs/AI.md#tools-and-responsibilities), support options and current feature limitations in all eight launcher languages. The [search results](docs/PLAYER.md#searching-the-launcher-guide) now keep the selected heading visible when a long license loads. Version notes retain their original wording.
-- The [multiplayer schedule](docs/ROADMAP.md#multiplayer) is a plan for early to mid-2027. Online play is unavailable in this build.
+- This build supported local play only. See the [current multiplayer plan](docs/ROADMAP.md#multiplayer).
 
 ## 2026-12-15
 

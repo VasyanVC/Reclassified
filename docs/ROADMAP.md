@@ -10,13 +10,13 @@
 | --- | --- | --- |
 | ✅ **Verified** | The named check has recorded results. | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
 | 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Playthroughs](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
-| 🗓️ **Planned** | A platform is under consideration. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) |
+| 🗓️ **Planned** | Work is planned without a release date. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) |
 
-💭 **Tentative** · We may explore a [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port](#possible-wii-u-port) after assessing the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No work is scheduled.
+💭 **Tentative** · We may explore a [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port](#possible-wii-u-port) after the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch phase. No work is scheduled.
 
 ## Multiplayer
 
-🌐 **Planned for early to mid-2027.** This is the current development target shown on the launcher home screen. The timing may change. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. There is no confirmed start date, list of online modes or supported matchmaking service.
+🌐 **Multiplayer is currently unavailable.** It may launch during work on <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and mods, or during the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. Online modes and matchmaking services have not been confirmed.
 
 This plan does not include a promise to restore the original servers, <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
 
@@ -24,14 +24,24 @@ This plan does not include a promise to restore the original servers, <picture><
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Internal testing"] --> L["Linux x86-64"]
-    L --> A["Android"]
-    A --> M["macOS · Apple Silicon"]
-    M --> S["Original Nintendo Switch · Evaluation"]
+    W["Windows x64 · Internal testing"] --> P["Linux x86-64 + Android + mods"]
+    P --> M["macOS · Apple Silicon + Vita Sync"]
+    M --> S["Original Nintendo Switch"]
     S -.-> U["Wii U · Tentative"]
+    P -.-> MP["Possible multiplayer launch · no date"]
+    M -.-> MP
 ```
 
-We plan to work on <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux first, followed by <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and then <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. After that, we’ll assess the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. The dotted line marks a possible <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port. No release date has been set.
+**At every stage** we’ll keep optimizing performance, improving stability and refining the launcher and its interface.
+
+| Phase | Platform work | In parallel |
+| --- | --- | --- |
+| 1 | <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86-64 and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android | Develop [mods](Profiles.md#modifications-and-optimization). New campaign modes and improved cutscenes are ideas. The final selection is still open. |
+| 2 | <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS on Apple Silicon | Add synchronization through Vita Sync. It is unavailable in the current build. |
+| 3 | Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Check memory, graphics and controls on the console. |
+| Possible later port | <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No work is scheduled. |
+
+The dotted lines show two possible [multiplayer](#multiplayer) launch windows and the tentative console port. They do not indicate release dates.
 
 <sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 
@@ -97,7 +107,7 @@ Record the edition, patch, operation and reproducibility for each run.
 
 **Planned** · Platforms
 
-Start with <picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Check <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, profile paths and input.
+Plan the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux port alongside <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and mods. Start with <picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Check <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, profile paths and input.
 
 [Evidence and context](Installation.md#platforms)
 
@@ -107,17 +117,17 @@ Start with <picture><img src="marks/ubuntu.svg" width="18" height="18" align="ab
 
 **Planned** · Platforms
 
-We plan to work on <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android after the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux port. Supported devices, system requirements, and a release date have yet to be determined.
+We plan to develop the <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port alongside <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and mods. Supported devices, system requirements, and a release date have yet to be determined.
 
-[Platform overview](Installation.md#platforms) · [Previous task 7](#7-evaluate-linux-x86-64)
+[Platform overview](Installation.md#platforms) · [Parallel task 7](#7-evaluate-linux-x86-64)
 
 ### 8 Evaluate <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS on Apple Silicon
 
 **Planned** · Platforms
 
-After the <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port, test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
+In the next phase, plan Vita Sync integration and test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
 
-[Evidence and context](Installation.md#platforms) · [Previous task 11](#11-plan-the-android-port)
+[Evidence and context](Installation.md#platforms) · [First phase · task 7](#7-evaluate-linux-x86-64) · [Task 11](#11-plan-the-android-port)
 
 <a name="after-the-linux-and-macos-ports"></a>
 
@@ -127,7 +137,7 @@ After the <picture><img src="android-mini.svg" width="18" height="18" align="abs
 
 **Planned** · Platforms
 
-After the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port, assess memory requirements, graphics, input, and distribution terms for the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch.
+After the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port, we plan a console port. Assess memory requirements, graphics, input, and distribution terms for the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch.
 
 [Evidence and context](Installation.md#platforms) · [Previous task 8](#8-evaluate-macos-on-apple-silicon)
 
@@ -137,7 +147,7 @@ After the <picture><img src="macos-mini.svg" width="18" height="18" align="absmi
 
 **Tentative** · <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port once the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch assessment is complete. There is no commitment to develop or release this version.
+We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port once the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch phase is complete. There is no commitment to develop or release this version.
 
 [Previous task 9](#9-assess-the-original-nintendo-switch)
 

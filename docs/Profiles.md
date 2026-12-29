@@ -298,6 +298,8 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Plans for author-created mods.</strong> I intend to offer my mods free of charge, with no contribution required. I plan to store add-ons separately and apply changes at launch while preserving the original files supplied by the user. Package formats, activation steps and compatible versions will be documented before release.</p>
 
+<p>Ideas for mods include new campaign modes and improved cutscenes. The final selection is still open. We plan to develop mods alongside the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports. <a href="ROADMAP.md#platform-sequence">Development phases</a></p>
+
 <p><strong>Compatibility and progress.</strong> Performance gains vary by scene, hardware and driver. Back up your profile before experimenting. Turning off a setting does not undo recorded results, save changes or awarded trophies.</p>
 
 <p>Participation in development and testing is voluntary. I plan no sales, paid activation, subscriptions or donor privileges for my add-ons. Releasing a third-party add-on in the project’s name requires separate approval from the author.</p>
