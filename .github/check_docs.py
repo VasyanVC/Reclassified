@@ -115,10 +115,10 @@ if not tasks or sorted(listed) != sorted((slug(title), status) for title, status
 platforms = {
     'Windows x64': ('Internal build', 'Current development build', None),
     'Linux x86-64': ('Planned', 'Planned', '7'),
-    'macOS': ('Planned', 'Planned', '8'),
-    'Nintendo Switch': ('Planned', 'after completing the Linux and macOS ports', '9'),
-    'Android': ('Planned', 'Planned after Nintendo Switch', '11'),
-    'Wii U': ('Tentative', 'Tentative', 'after-android'),
+    'Android': ('Planned', 'Planned after Linux', '11'),
+    'macOS': ('Planned', 'Planned after Android', '8'),
+    'Nintendo Switch': ('Planned', 'after the macOS port', '9'),
+    'Wii U': ('Tentative', 'Tentative', 'possible-wii-u-port'),
 }
 def platform_rows(name, section):
     block = without_marks(docs[root/name]).partition('## ' + section + '\n')[2].split('\n## ', 1)[0]
@@ -138,6 +138,16 @@ def platform_rows(name, section):
 
 overview = platform_rows('README.md', 'Compatibility')
 guide = platform_rows('docs/Installation.md', 'Platforms')
+if list(overview) != list(platforms) or list(guide) != list(platforms):
+    errors.append(('Platform order', 'check the compatibility and installation tables'))
+planned_ids = [task for status, _, task in platforms.values() if status == 'Planned']
+if [title.split()[0] for title, status in tasks if status == 'Planned'] != planned_ids:
+    errors.append(('Platform order', 'check the order of the roadmap tasks'))
+diagram = roadmap.partition('## Platform sequence')[2].partition('```mermaid')[2].partition('```')[0]
+edges = re.findall(r'^    (\w+)(?:\[.*?\])? (-->|-\.->) (\w+)', diagram, re.M)
+if edges != [('W', '-->', 'L'), ('L', '-->', 'A'), ('A', '-->', 'M'),
+             ('M', '-->', 'S'), ('S', '-.->', 'U')]:
+    errors.append(('Platform order', 'check the roadmap diagram and tentative branch'))
 for platform, (status, phrase, task) in platforms.items():
     row = overview.get(platform, [])
     if len(row) != 2 or row[0] != status or phrase not in ' '.join(guide.get(platform, [])):
@@ -146,7 +156,7 @@ for platform, (status, phrase, task) in platforms.items():
         anchor = next((slug(t) for t, s in tasks if t.split()[0] == task and s == status), task)
         if 'docs/ROADMAP.md#' + anchor + ')' not in ' '.join(row):
             errors.append(('Platform roadmap link', platform))
-if '**Tentative** · Wii U' not in roadmap.partition('## After Android')[2].split('\n## ', 1)[0]:
+if '**Tentative** · Wii U' not in roadmap.partition('## Possible Wii U port')[2].split('\n## ', 1)[0]:
     errors.append(('Roadmap', 'review tentative Wii U status'))
 
 # Keep the guide index reachable in both directions, including generated checklists.

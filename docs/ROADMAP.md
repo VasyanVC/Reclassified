@@ -10,9 +10,9 @@
 | --- | --- | --- |
 | ✅ **Verified** | The named check has recorded results. | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
 | 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Playthroughs](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
-| 🗓️ **Planned** | A platform is under consideration. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) |
+| 🗓️ **Planned** | A platform is under consideration. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) |
 
-💭 **Tentative** · [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#after-android) is a possibility after <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. No work is scheduled.
+💭 **Tentative** · We may explore a [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port](#possible-wii-u-port) after assessing the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No work is scheduled.
 
 ## Multiplayer
 
@@ -25,14 +25,13 @@ This plan does not include a promise to restore the original servers, <picture><
 ```mermaid
 flowchart TD
     W["Windows x64 · Internal testing"] --> L["Linux x86-64"]
-    W --> M["macOS · Apple Silicon"]
-    L --> S["Original Nintendo Switch"]
-    M --> S
-    S --> A["Android"]
-    A -.-> U["Wii U · Tentative"]
+    L --> A["Android"]
+    A --> M["macOS · Apple Silicon"]
+    M --> S["Original Nintendo Switch · Evaluation"]
+    S -.-> U["Wii U · Tentative"]
 ```
 
-<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS are the next targets. Once both desktop ports are complete, we plan to evaluate the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android comes next. The dotted line marks a possibility, not a scheduled release.
+We plan to work on <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux first, followed by <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and then <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. After that, we’ll assess the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. The dotted line marks a possible <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port. No release date has been set.
 
 <sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 
@@ -90,7 +89,9 @@ Record the edition, patch, operation and reproducibility for each run.
 
 [Evidence and context](Installation.md) · [Related task 2](#2-check-four-editions-at-two-versions)
 
-## Desktop ports
+<a name="desktop-ports"></a>
+
+## Planned ports
 
 ### 7 Evaluate <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux x86-64
 
@@ -100,39 +101,45 @@ Start with <picture><img src="marks/ubuntu.svg" width="18" height="18" align="ab
 
 [Evidence and context](Installation.md#platforms)
 
-### 8 Evaluate <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS on Apple Silicon
-
-**Planned** · Platforms
-
-Test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
-
-[Evidence and context](Installation.md#platforms)
-
-## After the <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux and <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS ports
-
-### 9 Assess the original <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
-
-**Planned** · Platforms
-
-Once the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ports are complete, assess memory requirements, graphics, input, and distribution terms for the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch.
-
-[Evidence and context](Installation.md#platforms) · [Related task 7](#7-evaluate-linux-x86-64) · [Related task 8](#8-evaluate-macos-on-apple-silicon)
-
-## After <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
+<a name="after-nintendo-switch"></a>
 
 ### 11 Plan the <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android port
 
 **Planned** · Platforms
 
-We plan to work on <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android after the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch port. Device support, system requirements, and a release date have yet to be determined.
+We plan to work on <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android after the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux port. Supported devices, system requirements, and a release date have yet to be determined.
 
-[Platform overview](Installation.md#platforms) · [Related task 9](#9-assess-the-original-nintendo-switch)
+[Platform overview](Installation.md#platforms) · [Previous task 7](#7-evaluate-linux-x86-64)
 
-## After <picture><img src="android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Android
+### 8 Evaluate <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS on Apple Silicon
+
+**Planned** · Platforms
+
+After the <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port, test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
+
+[Evidence and context](Installation.md#platforms) · [Previous task 11](#11-plan-the-android-port)
+
+<a name="after-the-linux-and-macos-ports"></a>
+
+## After the <picture><img src="macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>macOS port
+
+### 9 Assess the original <picture><img src="nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Nintendo Switch
+
+**Planned** · Platforms
+
+After the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port, assess memory requirements, graphics, input, and distribution terms for the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch.
+
+[Evidence and context](Installation.md#platforms) · [Previous task 8](#8-evaluate-macos-on-apple-silicon)
+
+<a name="after-android"></a>
+
+## Possible <picture><img src="wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Wii U port
 
 **Tentative** · <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port once the <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android port is complete. There is no commitment to develop or release a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U version.
+We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port once the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch assessment is complete. There is no commitment to develop or release this version.
+
+[Previous task 9](#9-assess-the-original-nintendo-switch)
 
 ## Before release
 
