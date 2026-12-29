@@ -16,6 +16,8 @@ body:
     label: Affected area
     options:
     - Launcher
+    - Information or supporter board
+    - First profile or setup wizard
     - In-game overlay
     - Trophy notification
     - Skip prompt

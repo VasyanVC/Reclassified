@@ -21,6 +21,8 @@ body:
         - Trophies or statistics
         - Audio, dialogue or video
         - Launcher or overlay
+        - Supporter board, search or QR code
+        - Release check or external link
         - Other unexpected behavior
     validations:
       required: true

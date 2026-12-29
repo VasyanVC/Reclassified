@@ -20,6 +20,7 @@ body:
     description: Select the earliest step that did not finish.
     options:
     - Launcher window or menus
+    - First profile or setup wizard
     - Base import
     - Patch import
     - System software check
@@ -47,12 +48,13 @@ body:
   id: edition
   attributes:
     label: Title ID
-    description: Check your copy before reporting.
+    description: Check the title ID in Game setup if you selected a game.
     options:
     - PCSB00232
     - PCSE00097
     - PCSB00213
     - PCSG00135
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -64,6 +66,7 @@ body:
     options:
     - '1.00'
     - '1.02'
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -84,7 +87,7 @@ body:
   id: system
   attributes:
     label: Test environment
-    description: Include the launcher build if visible, Windows version, GPU, and driver. For archives, give the unpacked size and free space on the temporary and library drives. Omit paths.
+    description: Include the launcher build if visible, Windows version, GPU, and driver. For archives, include the 7-Zip version, unpacked size and space available on the temporary and library drives. Omit filenames and paths.
   validations:
     required: true
 - type: dropdown

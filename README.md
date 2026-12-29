@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Reclassified</strong> is an unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>.<br>It uses static recompilation to bring the original PlayStation Vita version of <strong>Call of Duty: Black Ops Declassified</strong> to multiple platforms.</p>
 
-<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &nbsp;with&nbsp;&nbsp;<a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &nbsp;|&nbsp; AI&nbsp;assistance:&nbsp;&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(Z.ai)</a>&#8239;, &nbsp;<a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="26" height="26" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&#8239;, and&nbsp;&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="26" height="26" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
+<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="https://avatars.githubusercontent.com/u/346879793?s=80" width="21" height="21" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="https://avatars.githubusercontent.com/u/23112860?s=80" width="21" height="21" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a> &#8201;|&#8201; AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="https://avatars.githubusercontent.com/u/223098841?s=80" width="21" height="21" align="absmiddle" alt=""/>&nbsp;GLM&nbsp;(ZCode)</a>&#8239;, <a href="https://github.com/deepseek-ai"><img src="https://avatars.githubusercontent.com/u/148330874?s=80" width="21" height="21" align="absmiddle" alt=""/>&nbsp;DeepSeek&nbsp;(OpenCode)</a>&#8239;, and&nbsp;<a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?s=80" width="21" height="21" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a></p>
 
 > [!IMPORTANT]
 > **No public build yet.** Only the Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
@@ -22,7 +22,7 @@
 
 ## Compatibility
 
-🖥️ **[Windows requirements](docs/Installation.md#requirements)** · 8 GB of RAM · Vulkan · WebView2
+🖥️ **[Windows requirements](docs/Installation.md#requirements)** · 8 GB RAM test target · Vulkan · WebView2
 
 | Platform | Status | Test results and plans |
 | --- | --- | --- |
@@ -44,7 +44,7 @@
 | PCSB00213 | English, German, French, Italian, Spanish | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | Japanese | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
-✅ **8 of 8 package checks passed.** A recorded test reached Operation 1 with **PCSB00232 1.02**. *Full playthroughs remain unverified.*
+✅ **[All 8 edition and version combinations passed launch and return checks](docs/Editions.md#launch-checks).** A separate test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs remain unverified.*
 
 <sub>[Edition details](docs/Editions.md) · [Compatibility table](docs/Compatibility.csv) · [Benchmarks](docs/Performance.md)</sub>
 
@@ -53,13 +53,15 @@
 | Feature | What you can do |
 | --- | --- |
 | 🎮 **[Controls](docs/PLAYER.md#controls)** | Remap keyboard, mouse and controller actions. Choose your own [overlay shortcut](docs/PLAYER.md#in-game-overlay) to adjust settings during a mission. |
-| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Adjust the rendering resolution independently of the window size, compare frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
+| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Compare resolution scaling and [AMD FSR](docs/PLAYER.md#amd-fsr), check frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
 | 🏆 **[Profiles](docs/Profiles.md)** | Share one installation while keeping saves, preferences and progress toward [34 local trophies](docs/Profiles.md#local-trophies) separate. |
 
-<sub>PlayStation trophy sync and official online services are unavailable.</sub>
+<sub>🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) is planned for early to mid-2027. The timing may change. PlayStation trophy sync and official online services are unavailable.</sub>
 
 ## About the project
 
-Reclassified uses [Project Nativ](https://github.com/TheLostPantheon/nativ). The developer [recompiles the game code ahead of time](docs/TECHNOLOGY.md#launch-diagram). At launch, your title ID and game version determine which runtime to use. This repository contains no game updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
+I’m [VasyanVC](https://github.com/VasyanVC), a solo developer based in Sevastopol, Crimea. I’m between 20 and 35 years old. I studied economics and finance. Reclassified is my first project. [Meet the developer](docs/Projects.md#developer) · [Support the project on Boosty](https://boosty.to/vasyanvc)
+
+[Project Nativ translates the game code ahead of time](docs/TECHNOLOGY.md#launch-diagram). Your title ID and game version determine which runtime the launcher selects. This repository contains no game files, updates, keys or recompiled game executable. Reclassified is independent of Activision and Sony.
 
 [How it works](docs/TECHNOLOGY.md) · [Credits and profiles](docs/Projects.md#credits) · [AI disclosure](docs/AI.md) · [Rights and licenses](docs/Rights.md) · [Automation license](docs/Rights.md#repository-license) · [Security](SECURITY.md)

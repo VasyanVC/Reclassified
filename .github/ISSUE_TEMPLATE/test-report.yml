@@ -4,33 +4,40 @@ title: '[Test] '
 body:
 - type: markdown
   attributes:
-    value: Check that the issue title matches the edition and version below. Add the scene or action. Only share results you
+    value: Anyone with repository access can read this report. Include the action or scene in the title. Give the title ID and game version if known. Share only information you
       may disclose. Keep all private data, saves, game files, firmware, keys and logs out of the report.
       [Which test stage should I choose?](https://github.com/VasyanVC/Reclassified/blob/main/docs/Community.md#which-test-stage-should-i-choose)
 - type: input
   id: version
   attributes:
     label: Build identifier
+    description: Enter the version or revision. If the launcher will not open and you cannot check, enter Unknown.
   validations:
     required: true
 - type: dropdown
   id: edition
   attributes:
     label: Title ID
+    description: Select Not applicable if you did not choose a game. Select Unknown if the launcher could not identify it.
     options:
     - PCSB00232
     - PCSE00097
     - PCSB00213
     - PCSG00135
+    - Not applicable (no game selected)
+    - Unknown (not detected)
   validations:
     required: true
 - type: dropdown
   id: game-version
   attributes:
     label: Game version
+    description: Use the version in Game setup. Select Not applicable if no game was selected or Unknown if detection failed.
     options:
     - '1.00'
     - '1.02'
+    - Not applicable (no game selected)
+    - Unknown (not detected)
   validations:
     required: true
 - type: dropdown
@@ -55,6 +62,7 @@ body:
     options:
     - Finished the planned check
     - Stopped by choice before finishing
+    - Could not complete setup
     - Could not progress in the game
     - The application froze or closed unexpectedly
     - Other or unknown
@@ -62,14 +70,15 @@ body:
   id: hardware
   attributes:
     label: OS, CPU, GPU, RAM, driver and settings
+    description: Include the details you can verify. You can enter Unknown for any missing values.
   validations:
     required: true
 - type: textarea
   id: steps
   attributes:
     label: Scene, steps and observed result
-    description: Name the mission or menu and the last action you verified. Describe what you could not check. Do not infer
-      completion of other missions.
+    description: Describe the last action you verified, even if the launcher never opened. Mention anything you could not check.
+      Only report missions you played.
   validations:
     required: true
 - type: textarea

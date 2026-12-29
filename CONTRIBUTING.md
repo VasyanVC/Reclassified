@@ -50,7 +50,7 @@ Open the pull request’s **Checks** tab and inspect **Documentation checks**. T
 
 ## Maintain the searchable tables
 
-Keep [Compatibility.csv](docs/Compatibility.csv) in README edition order with the base version first. Update the [edition guide](docs/Editions.md) alongside each evidence change. A successful package check alone does not add a mission record. The documentation workflow compares the eight rows against the guides and checks the six runtime groups.
+Keep [Compatibility.csv](docs/Compatibility.csv) in README edition order with the base version first. Update the [edition guide](docs/Editions.md) alongside each evidence change. Keep the **Package**, **Launcher test** and **Gameplay evidence** columns independent. Record a launch only after checking the selected executable, the game session and the return to the same profile. Record a mission only after observing gameplay. The documentation workflow compares the eight rows against the guides and checks the six runtime groups.
 
 For [Settings.csv](docs/Settings.csv), use one task per row. Include the terms a player might search for, the menu and one concrete action. Quote fields containing commas. The workflow rejects duplicate keys, incomplete rows and spreadsheet formula prefixes. Verify the actual setting in the launcher before changing its description.
 

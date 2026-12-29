@@ -31,11 +31,14 @@ body:
     options:
     - After restarting
     - After switching players
+    - After editing the nickname or portrait
     - After a profile export or import
+    - During profile setup or after canceling setup
     - After a build or game update
     - After a reset
     - After an interruption
     - During play
+    - During practice or after using Cheats
     - Unknown
   validations:
     required: true
@@ -43,12 +46,13 @@ body:
   id: edition
   attributes:
     label: Title ID
-    description: Check your copy before reporting.
+    description: Check the title ID in Game setup if you selected a game.
     options:
     - PCSB00232
     - PCSE00097
     - PCSB00213
     - PCSG00135
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -60,6 +64,7 @@ body:
     options:
     - '1.00'
     - '1.02'
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -71,6 +76,7 @@ body:
     - Other records look intact
     - Only older progress appears
     - The player is missing
+    - The old name or portrait is still visible
     - The profile cannot be opened
     - Import stopped with an error
     - Not checked
@@ -93,7 +99,7 @@ body:
   attributes:
     label: Last known progress and current result
     description: Distinguish the last scene you saw from the last checkpoint you know was saved. For other records, compare the previous count or preset with the current one. Describe any error
-      in your own words. No reproduction needed.
+      in your own words. For a setup interruption, tell us which step reopened. Do not retry if doing so could overwrite data.
   validations:
     required: true
 - type: textarea

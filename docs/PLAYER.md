@@ -4,13 +4,28 @@
 
 <sub>These settings apply to the internal Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
 
-[Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
+[Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [AMD FSR](#amd-fsr) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Menu music](#menu-music) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
 
 | I want to… | Where to go |
 | --- | --- |
 | 🎛️ Change the overlay shortcut | **Controls → Overlay toggle button → Open / close** · [Check the binding](#if-the-shortcut-stops-working) |
 | 📈 Show frame times | **Graphics → Monitoring** in the launcher or **Display → Monitoring** in the overlay · Select *Frame pacing*. |
+| 🖥️ Compare two image presets | **Graphics** · Pick a scene and drag the divider. Zoom in to inspect the same detail on both sides. |
 | 🧩 Move a HUD element | [HUD editor](#hud-editor) · Select the mode and scene before changing the layout. |
+| ⌨️ Navigate the home menu | Use **Up** or **Down** to select a menu item. Hovering over your profile opens the account panel. The controller’s confirm button still opens the selected item. To navigate the panel, move focus into it. |
+| 🌐 Change the launcher language | Open the profile menu on the home screen. Choose a language or use the arrow to see all eight. The choice belongs to the active profile. [Change the game language separately.](Editions.md#which-language-setting-should-i-change) |
+
+## Searching the launcher guide
+
+Open **Information** on the home screen. The guide contains **88 help topics** and **25 component notices**. You can search them offline. Following a link to a website requires an internet connection.
+
+| To… | In the search box |
+| --- | --- |
+| Find a setting | Enter a few words from the heading or description. Each result contains all the words, in any order. Try `audio delay` in English. |
+| Review several matches | Press <kbd>Enter</kbd> for the next result or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. You can also use the on-screen arrows. The list wraps in both directions. |
+| Return to the topics you opened | Clear the search box or choose **Contents**. The guide restores the sections that were open before you searched. |
+
+Search uses the selected launcher language. [License texts](Notices.md) remain in their original languages. If a translated term finds nothing in a notice, try the component name, such as `zlib`.
 
 ## Game settings
 
@@ -23,6 +38,13 @@
 Choose a key or controller button to open and close the overlay. Keyboard, standard controller and custom controller bindings are saved separately for each profile.
 
 Mouse buttons, the scroll wheel and stick axes cannot toggle it. Overlay changes save immediately to the active profile. In the launcher, use **Save** to keep ordinary settings or **Cancel** to revert pending edits.
+
+| Overlay controls | Game 1.00 | Game 1.02 |
+| --- | :---: | :---: |
+| Display and audio output, color, master volume and audio delay | ✓ | ✓ |
+| Field of view and individual audio levels | — | ✓ |
+
+Choose the rendering GPU in the launcher before starting the game.
 
 | Monitor view | When to use it |
 | --- | --- |
@@ -46,25 +68,81 @@ For a [graphics report](https://github.com/VasyanVC/Reclassified/issues/new?temp
 
 [Check a blurry scene or clipped HUD](../SUPPORT.md#visual-checks) · [Compare two runs](Comparison.md#compare-two-runs)
 
+Adjust [color presets](#color-presets) under **Display**. Use **Graphics** to compare rendering quality and monitor frame times.
+
 Set the size of the performance readout to 75–150%. This setting is independent of the overlay width. To compare frame times, repeat a route twice after shader preparation with the same power mode and VSync. Lower render resolution one step and repeat before changing anti-aliasing.
 
 Use one scene as a reference. Set the frame target and window mode first. Change resolution, filtering and anti-aliasing one at a time. At 30 FPS a frame has about 33.3 ms. At 60 FPS the budget is about 16.7 ms. The launcher shows sample numbers for arranging the monitor. Measure actual performance in a mission.
 
-The current menu offers filtering up to 16×, SMAA up to 4× and CAS sharpening. Set sharpening to zero to disable it. Reduce it if bright outlines form along edges.
+**Graphics** offers five quality presets and **Custom**. Choose a scene and compare two presets at 2× or 4× zoom. The preview leaves the active settings unchanged. Save the settings you want to use in play.
+
+| Setting | What to look for |
+| --- | --- |
+| Rendering device | Start with **Auto**. If needed, choose an integrated or discrete GPU. SwiftShader renders on the CPU for diagnostics. Choose the monitor separately under **Display**. |
+| Shadows | **Minimum** and **Low** use 1024 × 1024 shadow maps. Low softens the edges. **Medium** uses 2048 × 2048 and **Maximum** uses 3072 × 3072. |
+| Textures and models | Version **1.02** adds five detail levels for each. These controls are unavailable in 1.00. |
+| Anisotropic filtering | Compare distant floors at the same camera angle. Filtering goes up to 16× and can be adjusted independently of FSR. |
+| SMAA and CAS | With FSR off, compare SMAA levels 1–4 on fine edges. Reduce CAS sharpening if bright outlines appear. Set it to zero to disable sharpening. |
 
 **A practical comparison.** Pick a saved scene with dark corners and a bright sky. Move the comparison divider while adjusting gamma, shadows and highlights. Next, inspect fine edges with SMAA and sharpen only as needed. Check motion in a mission with VSync and the frame-time view. The preview helps with color and composition, while the live panel shows actual timing.
+
+### Color presets
+
+In **Display**, use **Original** as a reference. Each profile can store up to five named presets. Names stay as typed when you change the launcher language. A name can use up to 64 bytes in UTF-8. Accented letters and some other characters use more than one byte.
+
+| To… | Choose… |
+| --- | --- |
+| Keep a new preset or a change to an existing one | **Save** in the toolbar or the [exit dialog](#save-cancel-and-reset). |
+| Undo a rename while keeping the preceding tint adjustment | **Undo** once. Another **Undo** reverses the tint adjustment. |
+| Leave without keeping a new preset | **Cancel** in the exit dialog. A slot used only by the discarded preset becomes available again. |
+| Return the display settings to their defaults | **Reset** in the toolbar. Previously saved presets remain available. |
+
+If the launcher cannot undo a change, check the active profile and reopen **Display** before editing again. Compare the stored name and colors with what you expected. A newer edit may have changed the same preset.
+
+### AMD FSR
+
+**Graphics → AMD FSR** starts off. Enabling it selects **Native AA**. Choose [FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) or [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Both use earlier frames to reconstruct the image. This build does not generate intermediate frames.
+
+| Mode | Approximate share of scene pixels rendered before reconstruction |
+| --- | ---: |
+| Native AA | 100% |
+| Quality | 44% |
+| Balanced | 35% |
+| Performance | 25% |
+
+The output size stays the same. These percentages describe pixel counts. Frame times depend on the scene, CPU and GPU. If moving objects leave trails, try **Quality**, **Native AA** or turn FSR off.
+
+- FSR locks the separate **SMAA** and **CAS** controls. Switching graphics presets keeps your FSR settings.
+- If the launcher asks you to choose an FSR version, select one even if the effect is off. Save, then check shader readiness.
+- After changing the monitor or rendering device, run shader preparation again only if prompted.
+
+[Check a graphics issue](../SUPPORT.md#visual-checks) · [Component notices](Notices.md#interface-audio-input-and-rendering)
 
 ### HUD editor
 
 Choose **Operations**, **Time Trials** or **Hostiles**, then select a scene. Drag an element on the preview and use the grid to refine placement. Compare both layouts before saving a preset. Changing a preview does not unlock a mission.
 
-The star adds a favorite. The eye controls visibility. An enabled prompt still needs a matching gameplay event. Leave room for longer labels and input icons when switching languages or devices.
+The star adds a favorite. The eye controls visibility. An enabled prompt still needs a matching gameplay event. Leave room for longer labels and input icons when switching languages or devices. The launcher translates built-in preset names. Your own HUD preset names stay as you entered them.
 
 ### Sound and timing
 
 Use the master level for the whole mix. Adjust dialogue, effects and music independently. New profiles start at 100% master volume. The launcher preserves an existing profile’s saved value. If only one scene sounds different, check whether it is a movie with a premixed soundtrack.
 
-The menu voice sample follows the launcher language. In-game dialogue depends on the selected edition.
+The launcher plays a Russian voice sample in the Russian interface and an English sample in the other seven languages. The game uses the dialogue available for your edition and selected game language.
+
+#### Menu music
+
+The home screen has a separate player for *Black Standard* by VasyanVC. Its volume is independent of the game's music setting. If the player disappears, return to the home screen, close the profile menu and enlarge the window. Playback can continue while the controls are hidden.
+
+| Control | Action |
+| --- | --- |
+| Record | Pause or resume playback. If loading fails, select the record again to retry from the last position. |
+| Waveform | Click or drag to seek. On a touchscreen, drag with one finger and lift it to finish. A second touch should leave the preview in place. |
+| Keyboard or controller | From the record button, press <kbd>Tab</kbd> to focus the waveform. Use **←** or **→** to move one second at a time. On a controller, focus the waveform and press **Confirm**. Press left or right on the D-pad to seek, then press **Confirm** or **Back** to finish. |
+| Speaker | Mute or unmute. The track keeps advancing while muted. |
+| Volume | Drag the slider or scroll over the control. |
+
+Menu music fades out when you open **Sound**, minimize the launcher or start the game. If the launcher is quiet but you hear audio in a mission, first check the player and the Windows volume mixer. For dialogue or movie problems, see [Sound and movies](../SUPPORT.md#sound-and-movies).
 
 #### Audio delay correction
 
@@ -86,7 +164,7 @@ Note the original value. Try a small change, select **Save** in the launcher and
 
 | Input | Behavior |
 | --- | --- |
-| Keyboard and mouse | Assign actions to keys, mouse buttons or wheel directions. A wheel click and a scroll are separate bindings. |
+| Keyboard and mouse | Assign actions to keys, mouse buttons or wheel rotation. Scrolling in either direction uses the same binding. Middle-click is a separate input. |
 | Controller | Choose Gaming Station, Play Box or Portable Console symbols. Check the detected device before tuning sticks or vibration. |
 | Auto | Prompts follow the active input. Keyboard and controller movement do not add together. |
 
@@ -132,7 +210,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 #### Opening and resizing the overlay
 
-<p>At launch, find the Open overlay prompt. Its icon shows the current binding for the input device. Repeat the action to close the panel.</p>
+<p>When the game starts, look for the overlay hint. It shows the key or button assigned to your current input device. Use that control to open the overlay and press it again to close it.</p>
 
 <p>Gameplay continues while the panel is open. Pause the game first if needed. The header shows your avatar, nickname, language and active input device.</p>
 
@@ -144,9 +222,9 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p>Overlay changes apply immediately and are saved to the active profile. After exiting, open that profile in the launcher. No separate save is needed.</p>
 
-<p>Use Display to adjust FOV and calibration in the current scene. Expand Monitoring at the bottom. In the launcher, Monitoring is under Graphics with rendering options.</p>
+<p>Use Display in the overlay for calibration and monitoring. Version 1.02 also lets you adjust the field of view here. In the launcher, Monitoring is under Graphics.</p>
 
-<p>In Audio, use the speaker to test a channel. Reset on the right affects only that setting. Master volume defaults to 100%. Lower music or effects if voices are hard to hear.</p>
+<p>In the overlay, Audio controls the output, master volume and delay. Version 1.02 adds individual channel levels. In the launcher, open Sound and select the speaker to test a channel. Reset affects only that setting.</p>
 
 #### Checking changes in game
 
@@ -160,9 +238,9 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p>In the launcher toolbar, Undo reverses the last edit. Reset restores section defaults. Use the adjacent reset icon where available for a single value.</p>
 
-<p>The Save changes dialog has no timer. Save keeps edits. Cancel restores the previous settings and leaves your profile intact.</p>
+<p>The <strong>Save changes</strong> dialog has no time limit. Choose <strong>Save</strong> to keep your edits or <strong>Cancel</strong> to restore the previous settings and leave the page. Press <kbd>Esc</kbd> or use the controller’s <strong>Back</strong> action to stay on the page. If you were typing in a number field, focus returns to that field so you can continue editing.</p>
 
-<p>In Cheats, distinguish effect switches from progress changes. If confirmation is disabled, wait for the countdown and review the action. Export your profile before experimenting.</p>
+<p>In Cheats, distinguish effect switches from progress changes. Before changing a record, check the active profile and wait for the confirmation button to become available. Export your profile before experimenting.</p>
 </details>
 
 <details><summary><strong>🖥️ Display, graphics and frame timing</strong></summary>
@@ -185,7 +263,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong><a href="https://gpuopen.com/fidelityfx-cas/">AMD FidelityFX</a> (Sharpness).</strong> The filter uses the contrast-adaptive sharpening (CAS) algorithm. Compare both halves of a single frame. If bright halos or noise appear, reduce the value. Sharpening emphasizes existing edges and cannot recover missing texture detail.</p>
 
-<p>Filtering can be off, x2, x4, x8 or x16. Smoothing can be off or 1xSMAA through 4xSMAA. At 0% sharpness AMD FidelityFX CAS is off. Shadows and lighting are preset.</p>
+<p>Filtering can be off or set to 2×, 4×, 8× or 16×. With <a href="#amd-fsr">FSR</a> off, choose an SMAA level from 1 to 4 or turn it off. A sharpness level of 0% disables AMD FidelityFX CAS. Shadow quality can be set independently.</p>
 
 #### Choosing picture settings
 
@@ -212,7 +290,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Volume levels.</strong> Master volume controls the overall level. Effects, voices and music have separate controls. Raising one category cannot restore sound while the master level is zero.</p>
 
-<p><strong>Preview.</strong> Use short samples to compare categories. The voice sample follows the launcher language without changing game language. A movie soundtrack may already mix speech, music and effects together.</p>
+<p><strong>Preview.</strong> Use short samples to compare categories. The Russian interface uses a Russian voice sample. All other interface languages use the English sample. Previewing audio leaves the game language unchanged. A movie soundtrack may already mix speech, music and effects together.</p>
 
 <p><strong>Synchronization.</strong> The offset shifts audio relative to video in milliseconds. Make small adjustments and compare the same event. Check again after changing the output device.</p>
 
@@ -252,7 +330,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 #### Keyboard, mouse and prompts
 
-<p><strong>Remapping.</strong> Choose an input device and action, then press the desired key or button. Rotate the wheel to bind scrolling. Wheel rotation and a middle click are different inputs. Check that related actions remain accessible after changes.</p>
+<p><strong>Remapping.</strong> Choose an input device and action, then press the desired key or button. Rotate the wheel to bind scrolling. Both directions share one binding. Middle-click is a separate input. Check that related actions remain accessible after changes.</p>
 
 <p><strong>Action context.</strong> A tap and a hold can trigger different actions. Reload and interaction, for instance, depend on press duration. The keyboard offers a separate prone binding.</p>
 
@@ -266,9 +344,9 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Device information.</strong> To select the active controller, the launcher uses <a href="https://github.com/libsdl-org/SDL">SDL</a> to read its ID, family, connection type, rumble and gyro capabilities. Diagnostics use axis values and button states. Gyro testing reads angular velocity on three axes. These readings are processed on the player’s PC.</p>
 
-<p><strong>Input tests.</strong> Use stick and gyro tests before changing sensitivity. Observe the resting state and then move the device. Changing the icon layout cannot supply missing sensor input.</p>
+<p><strong>Input tests.</strong> In Controls, select the connected controller. Use <strong>Test sticks</strong> with the sticks at rest, then move them through their full range. If <strong>Test gyroscope</strong> is available, check the readings while the controller is still, then tilt it. Changing the button layout cannot enable a missing sensor.</p>
 
-<p><strong>Feedback.</strong> Vibration enablement and strength apply to local gameplay events. Motors and effect support vary. If there is no response, check the selected controller and vibration setting.</p>
+<p><strong>Vibration.</strong> Keep the launcher in focus. Enable vibration, choose a low strength above zero and select <strong>Test vibration</strong> once. Wait for the button to become available again. If it disappears when you switch connections, check whether the new connection reports vibration support. Compare the test with a specific in-game event and <a href="../SUPPORT.md#controller-checks">report the two results separately</a>.</p>
 
 <p>Names indicate layout families. Axes, buttons and sensors depend on Windows and SDL detection. Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
@@ -282,7 +360,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Prompts and buttons.</strong> Review button size and opacity, interaction messages and the skip prompt. Compare short and long labels. Some notices appear only when an event occurs, even with visibility enabled.</p>
 
-<p><strong>Saving.</strong> Save a named preset in your profile for an alternative arrangement. Verify the selected preset before resetting. The editor controls layout and appearance while game events determine when an element appears.</p>
+<p><strong>Saving a layout.</strong> Give the layout a name, then reopen the HUD editor in the same profile. Check the preset name, favorites and the position of the floating panel. If the launcher cannot confirm a save, check the selected profile before trying again. Keep the previous preset until you know which layout is active.</p>
 
 #### HUD events and skipping videos
 

@@ -28,7 +28,10 @@
 | Why do the launcher and game use different languages? | [Check both language settings](docs/Editions.md#which-language-setting-should-i-change) |
 | Why does the launcher compile shaders? | [Game code and graphics preparation](docs/TECHNOLOGY.md#what-gets-compiled-on-my-pc) |
 | How do I import a copy? | [Installation and system software](docs/Installation.md) |
+| Setup stopped while I was creating a player | [Resume or cancel profile setup](docs/Profiles.md#resume-profile-setup) |
+| My nickname is missing or a rename failed | [Check the saved name and profile tools](docs/Profiles.md#resume-profile-setup) · [Report a profile issue](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) |
 | Do I need a new build, game patch or firmware? | [Identify the update and protect your saves](docs/Installation.md#updates) |
+| Why is the supporter list empty or out of date? | [Check the board and its connection](#supporter-board) |
 | Can I keep the setup steps offline? | [Get the checklist and a blank report](docs/Setup.md#build-a-single-checklist) |
 | How do I move to another PC? | [Transfer a player](docs/Profiles.md#move-to-another-pc) · [Check the ZIP](docs/Profiles.md#check-the-zip-before-import) · [Verify progress](docs/Profiles.md#verify-the-transfer) |
 | Will a reset remove my HUD layout? | [Compare reset options](docs/Profiles.md#before-you-reset) |
@@ -40,7 +43,7 @@
 
 ## Choose an issue form
 
-On GitHub, search **Issues** by title ID and symptom first. Select **New issue** and choose the matching form by name. If you cannot access Issues, keep a local draft. Do not post private information.
+Search **Issues** by symptom first. Add the title ID and game version if you know them. Select **New issue** and choose the matching form. If you cannot access Issues, keep a local draft. Leave out personal information.
 
 | What happened? | Form | What helps most |
 | --- | --- | --- |
@@ -57,7 +60,7 @@ On GitHub, search **Issues** by title ID and symptom first. Select **New issue**
 | You are sharing a structured test result | [Private build test report](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml) | Steps and expected behavior |
 | A task is missing or difficult | [Feature request](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | [Player need and a testable outcome](#feature-requests) |
 
-If a graphics defect is also a regression, submit one regression report and include the visual checks. **Private build** describes the software being tested. An issue is visible to people with repository access.
+If a graphics defect is also a regression, file one regression report and include the visual checks. **Anyone with repository access can read issues, comments and attachments.** Describe the problem without sharing files from that build. For sensitive reports, follow the [security policy](SECURITY.md).
 
 ## Setup reports
 
@@ -71,9 +74,12 @@ The lock clears when the launcher recognizes both the game and system software a
 
 | What you see | Next step | If it still fails |
 | --- | --- | --- |
-| Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. Select a language and press **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
+| Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. After adding files or choosing a language, select **Check and apply**. With no pending changes, use **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
+| The launcher cannot confirm the result | Wait for the status to refresh. Check the [active profile and saved selection](docs/Profiles.md#resume-profile-setup) before repeating the action. | If the same step blocks you again, report the last action and the message you saw. |
+| The system software folder exists but setup still asks for a PUP | [Reinstall from Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | Keep the existing folder. Report the launcher version, which method you used and the on-screen message. Omit local paths. |
 | Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
 | Shader preparation is running and its button is disabled | Let the current pass finish. The button stays disabled while work is in progress. | If progress stops, include how long the display stayed unchanged and whether the launcher responded. |
+| Windows reports error 183 during preparation | Check whether a recently moved library or an external drive is available. Preserve existing files and folder links. A missing target for an optional capture folder should no longer block **Play**. | [Report the setup problem](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) under **Shader preparation**. Include the error code and the last step that worked. Redact personal paths. |
 | Both rows are complete but the lock remains | Check the active edition and version before changing any settings. | Report both row states and any message near **Play**. |
 | Play is unlocked but the game never appears | Note whether a window opens and whether you hear sound. | [Find the matching startup symptom](#startup-and-black-screens). |
 
@@ -86,6 +92,7 @@ Use **Issues → New issue → Game setup and first launch** if Issues is availa
 | What you observed | What to check or include | Where to report it |
 | --- | --- | --- |
 | 🪟 The launcher opens but its menus never appear | Check the [WebView2 requirement](docs/Installation.md#requirements). Mention whether any launcher controls appeared. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 📂 Project Nativ reports missing files, or profiles stop loading after a move | Start from the original, complete installation. The preview folder alone cannot load a player. Keep your profiles and backups intact. Mention which folder you moved, without sharing a personal path. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ Play was available, but no game window appeared | Note the last message under **Play** and whether the launcher stayed open or returned. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 The game window stays black, but sound or menu feedback continues | Note what you could hear, whether you ever saw a picture, and the GPU and display mode in use. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
 | ⏳ The first window stays blank with no clear sign of progress | Give the approximate time you waited. If audio was muted, say so. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
@@ -99,7 +106,7 @@ One observation is enough. Do not navigate menus blindly, reset your profile, or
 
 ## Input checks
 
-Use a separate test profile if you need to change a working setup. Record the title ID, version and build. Describe the first stage that differs from what you expected.
+Use a separate test profile if you need to change a working setup. Record the build and, if known, the title ID and game version. Choose **Not applicable** if you did not select a game or **Unknown** if detection failed. If the form has a single option for both, select it and explain where you stopped.
 
 | Stage | What to check | What to include |
 | --- | --- | --- |
@@ -155,7 +162,7 @@ Start with a button you already use. Check whether it responds in the launcher a
 | Symptom | One useful comparison |
 | --- | --- |
 | A single press moves twice | If you use a remapper and can safely pause it, compare the same menu action with only one input path active. Restore the original setup afterward. |
-| No vibration | Check that vibration is enabled and strength is above zero. Note whether the game was paused or in the background. Stop if feedback is uncomfortable. |
+| No vibration | With the launcher in focus, try [Test vibration](docs/PLAYER.md#controller-sticks-motion-and-vibration) once at a low strength above zero. Was the button missing, disabled or available? Report the connection type, then describe one in-game event separately. Stop if the effect is uncomfortable. |
 | Motion is missing | Report motion separately from ordinary buttons. A controller can expose buttons through a mapping layer without exposing its sensors. |
 | Only one connection works | If you already use both USB and Bluetooth, compare the same action on the same build and profile. Leave untested connections blank in your notes. |
 
@@ -182,7 +189,8 @@ Check which output Windows selected. Note whether other applications still play 
 | Observation | Check before reporting |
 | --- | --- |
 | Dialogue is silent but music plays | Check master and dialogue levels separately. Identify the selected game language and title ID. |
-| A menu sample differs from a mission | The voice preview uses the launcher language. Game dialogue depends on the edition. For incorrect text, use [language feedback](docs/Feedback.md#report-a-language-problem). |
+| A menu sample differs from a mission | The voice sample is Russian in the Russian interface and English otherwise. In-game dialogue depends on the edition and selected game language. For incorrect text, use [language feedback](docs/Feedback.md#report-a-language-problem). |
+| Home screen music is silent | Check the record, speaker and volume in the [menu player](docs/PLAYER.md#menu-music). If the player is hidden, close the profile menu and enlarge the window. If a dash replaces the volume percentage, select the record to retry. |
 | Only a movie sounds different | A soundtrack can be premixed. Note whether gameplay audio is normal before and after the movie. |
 | Sound is consistently early or late | Try [Audio delay correction](docs/PLAYER.md#audio-delay-correction). If this started after switching outputs, record the output type and the original value in ms. |
 | A movie starts in sync and drifts | Compare the start and end of the same movie. Note when the gap first becomes obvious and whether it persists when gameplay resumes. |
@@ -199,12 +207,31 @@ Revisit the same view in a test profile. Keep the camera still and change one se
 | What you see | One comparison to make |
 | --- | --- |
 | The scene looks soft but the overlay is sharp | Keep the window size fixed. Compare two adjacent **Render resolution** settings on a distant edge. Note whether detail changes and check [frame times](docs/PLAYER.md#graphics-and-performance). |
-| Bright outlines surround objects | Set **CAS sharpening** to zero and compare the same edge. Keep anti-aliasing unchanged. |
+| Bright outlines surround objects | With FSR off, set **CAS sharpening** to zero and compare the same edge. Keep anti-aliasing unchanged. |
+| SMAA or sharpening is locked | Turn [AMD FSR](docs/PLAYER.md#amd-fsr) off to adjust those controls. |
+| Moving objects leave trails | Compare the same camera movement in **Quality**, **Native AA** and with FSR off. Keep the output size and frame cap fixed. |
+| The launcher asks for an FSR version | Choose **3.1.6** or **2.3.4** in **Graphics** even if FSR is off. Save and check shader readiness. |
 | One HUD label runs off the screen | In the [HUD editor](docs/PLAYER.md#hud-editor), select the matching mode and scene. Compare the preview with the same event in play. Note the clipped edge, language and symbol layout. |
 | Only the overlay is cut off | Double-click the [right edge of the overlay](docs/PLAYER.md#in-game-overlay) to restore its width to 100%. The performance monitor has its own size setting. |
 | The whole picture is cropped | Keep render resolution fixed and compare windowed and fullscreen views. Record the output resolution and which edges are missing in each view. |
 
 [Report a graphics or HUD issue](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) with the build, game version, GPU, driver and the two values you compared. If a button works but shows the wrong symbol, follow the [input checks](#input-checks).
+
+## Supporter board
+
+Open **Supporter board** on the home screen. In a larger window, the board is already visible. You can play without a Boosty account or a contribution.
+
+| What you see | What to do |
+| --- | --- |
+| Loading supporters… | The launcher is still waiting for the first list. You can continue using it. |
+| The board has no names | An empty list is valid. Once names appear, expand the board to search or select a tier. |
+| The list is unavailable | Check your connection and return to the home screen. The launcher [retries automatically](docs/TECHNOLOGY.md#local-data-and-network-access). Local play still works. |
+| An older list is visible | Close the enlarged QR code, then close the expanded board to see any pending update. Check the [public list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) if you need to compare it. |
+| A nickname seems to be missing | Clear the search and check the right group. VasyanVC adds entries manually. A payment alone does not update the board. |
+
+<sub>[How the list is organized](docs/Projects.md#supporter-board) · [What the launcher downloads](docs/TECHNOLOGY.md#local-data-and-network-access)</sub>
+
+Keep receipts, payment details and personal contact information out of GitHub reports.
 
 ## Feature requests
 
@@ -221,6 +248,8 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 [Contribution guidelines](CONTRIBUTING.md) · [Return to the README](README.md#start-here)
 
 ## FAQ
+
+[Accounts and privacy](#accounts-privacy-and-local-data) · [Updates and file verification](#updates-signatures-and-release-files)
 
 **Can I download it or build from source?**  
 This repository contains documentation and project resources. It does not include a playable build, an installer, or the full source code. Reclassified is an independent, non-commercial project. No release date has been announced.
@@ -244,10 +273,10 @@ The internal build runs on Windows x64. Check [platform plans](docs/Installation
 Reclassified runs only *Call of Duty: Black Ops Declassified*. Check the [supported editions](docs/Editions.md) for this game. For other titles, see [Project Nativ](https://github.com/TheLostPantheon/nativ).
 
 **Does it need an account or a constant connection?**  
-The current launcher uses local profiles. Single-player use after preparation requires no project account. System software downloads, external guides and configured release checks use the network.
+The launcher uses local profiles. Once setup is complete, you can play offline without a project account. The [supporter board](#supporter-board), configured release checks, system software downloads and external pages use the network.
 
 **Can I switch the menu language without changing voices?**  
-Yes. Interface language and game content are separate. Changing the launcher language also changes its voice preview, while actual dialogue depends on the selected game edition.
+Yes. The voice preview uses Russian for the Russian interface and English for the other seven languages. The selected game edition and game language determine the dialogue you hear in play. Applying a game language in **Game setup** also sets the launcher and overlay languages. You can then change the shared launcher and overlay language in the profile menu without changing the game language.
 
 **Why are there six builds for eight combinations?**  
 The four 1.00 editions each use a separate executable. At 1.02 the US edition has its own executable. The other three use a shared executable with their respective regional data.
@@ -258,6 +287,64 @@ A preset changes the layout. Choosing another scene in the editor does not start
 **Can two people share the same installation?**  
 Yes. Give each player a separate profile. You can export one profile without exporting the game or another player's settings.
 
-<details><summary><strong>🔒 Accounts, privacy and local data</strong></summary><p><b>Internet access, sign-up and subscriptions</b></p><p><strong>Local use.</strong> Once the game and required components are set up, single-player gameplay and viewing local data require no continuous connection. Downloading system software, opening guides and checking releases online need ordinary internet access. You can continue using prepared files during site outages.</p><p><strong>Accounts.</strong> Reclassified requires no registration, email, phone verification, subscription or payment card. The launcher maintains no mailing list and collects no email addresses. Players choose their own local profile names. Avoid contact details if you intend to share screenshots.</p><p><b>Data, privacy and networking</b></p><p><strong>On your PC.</strong> The launcher reads selected files and device information. It stores settings, nickname, avatar, progress, trophies, play time and gameplay counters locally. Monitoring uses performance measurements. Diagnostic logs can include file paths, versions and errors.</p><p><strong>Data transfers.</strong> The launcher does not send game statistics, saves or profile archives to the author. Local play requires no upload of the game to a project server. The networking section lists external requests.</p><p><strong>Game services.</strong> This version does not implement official game server connections, online account sign-in or platform trophy synchronization. Profile trophies and results reflect local play.</p><p>Check the overlay header and notifications before sharing a recording. Your nickname, avatar and trophies may be visible. Crop bug reports to the relevant area.</p><p><b>Where data is processed and who has access</b></p><p><strong>Metadata.</strong> File checks use local paths, edition IDs, file sizes, modification times and checksums. The game processes input, sensor readings and frame times on the player’s PC.</p><p><strong>Access and retention.</strong> Windows permissions govern file access. A player profile separates application settings and is not a password or encryption mechanism. Network locations and cloud-synced folders can transfer copies through their own services independently of the launcher.</p></details>
+## Accounts, privacy and local data
 
-<details><summary><strong>📦 Updates, signatures and release files</strong></summary><p><b>Updates, downloads and external sites</b></p><p><strong>Shell.</strong> <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a> maps the virtual address reclassified.local to the local LauncherWeb directory. Reading help, displaying logos and searching the text require no website download. Following the QR link opens GitHub at your request.</p><p><strong>Release checks.</strong> When the package specifies a release repository, startup can query <a href="https://docs.github.com/en/rest">api.github.com</a> for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.</p><p><strong>On-demand download.</strong> Download contacts the system software provider’s page and download server. The launcher checks the complete size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> of downloaded update 3.74 before installation and rejects a mismatch. Supplying your own compatible PUP avoids this download.</p><p><strong>Third-party services.</strong> External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.</p><p>In the profile menu press the circular arrow by the version. An orange line marks the check. A green arrow points to a new version. What’s new shows its notes. Download opens that release on GitHub without installing it. Retry if offline.</p><p><b>Certificates, digital signatures and file verification</b></p><p><strong>Publisher signature.</strong> Launcher.exe, LauncherShell.exe and game_cascade.exe in the inspected build had no <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Authenticode</a> signature. Windows may display an unknown publisher. A filename, logo or version alone cannot establish provenance.</p><p><strong>Future releases.</strong> If a future release is signed, open the file properties in Windows and inspect the signer and validity on the Digital Signatures tab. If a <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> digest is published, compare it with the downloaded file for that exact release. Stop installation if they differ.</p><p><strong>Connection security.</strong> An <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTTPS">HTTPS</a> certificate authenticates the connection to a download site. It does not establish file authorship. If a certificate warning appears, check the Windows clock and site address. The launcher does not require installing a personal certificate from the author or disabling certificate validation.</p><p><b>Releases, source code and third-party launchers</b></p><p><strong>Choosing a file.</strong> In <a href="https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases">GitHub Releases</a>, check the repository owner, tag, release notes and asset descriptions. Source archives correspond to a repository tag. A Windows build is a separate download if the author provided one. A GitHub listing alone does not establish provenance or redistribution rights.</p><p><strong>Verifying a download.</strong> Compare the downloaded file’s <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> digest with a trusted reference independent of the mirror, such as the author’s release notes. For immutable releases that support <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">GitHub release verification</a>, follow the linked procedure. Matching digests establish file identity, not safety or legal status.</p><p><strong>Directories and launchers.</strong> A third-party launcher may open the author’s release page. Redistributing files is subject to their respective licenses. Identify the update and support provider. Disclose additional components, network requests and data practices separately. Reclassified’s privacy disclosures cover the application itself.</p><p><strong>Modified versions.</strong> Review <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">repository licensing</a> and individual file terms before reusing code. Identify changes, dates and authors. For binaries under <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a>, comply with section 3 on corresponding source. An upstream archive missing your changes may be insufficient. Do not label a modification as a <a href="https://github.com/VasyanVC">VasyanVC</a> release.</p></details>
+[Accounts](#internet-access-sign-up-and-subscriptions) · [Data transfers](#data-privacy-and-networking) · [Local access](#where-data-is-processed-and-who-has-access)
+
+### Internet access, sign-up and subscriptions
+
+**Local use.** Once the game and required components are set up, single-player gameplay and viewing local data require no continuous connection. Downloading system software, refreshing the supporter board, checking for releases and visiting external pages use your internet connection. You can continue using prepared files during site outages.
+
+**Accounts.** Reclassified requires no registration, email, phone verification, subscription or payment card. The launcher maintains no mailing list and collects no email addresses. Players choose their own local profile names. Avoid contact details if you intend to share screenshots.
+
+### Data, privacy and networking
+
+**On your PC.** The launcher reads selected files and device information. It stores settings, nickname, avatar, progress, trophies, play time and gameplay counters locally. Monitoring uses performance measurements. Diagnostic logs can include file paths, versions and errors.
+
+**Data transfers.** The launcher does not send game statistics, saves or profile archives to the author. Local play requires no upload of the game to a project server. See [Updates, downloads and external sites](#updates-downloads-and-external-sites) for details on external requests.
+
+**Game services.** Multiplayer is [planned for early to mid-2027](docs/ROADMAP.md#multiplayer). The schedule may change. The current build does not connect to official game servers, sign in to an online account or sync PlayStation trophies. Profile trophies and results reflect local play.
+
+Check the overlay header and notifications before sharing a recording. Your nickname, avatar and trophies may be visible. Crop bug reports to the relevant area.
+
+### Where data is processed and who has access
+
+**Metadata.** File checks use local paths, edition IDs, file sizes, modification times and checksums. The game processes input, sensor readings and frame times on the player’s PC.
+
+**Access and retention.** Windows permissions govern file access. A player profile separates application settings and is not a password or encryption mechanism. Network locations and cloud-synced folders can transfer copies through their own services independently of the launcher.
+
+## Updates, signatures and release files
+
+[Network requests](#updates-downloads-and-external-sites) · [Verify a file](#certificates-digital-signatures-and-file-verification) · [Release files](#releases-source-code-and-third-party-launchers)
+
+### Updates, downloads and external sites
+
+**Shell.** [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) maps the virtual address `reclassified.local` to the local `LauncherWeb` directory. Reading help, displaying logos and searching the text require no website download. Scanning a QR code lets you open the corresponding GitHub or Boosty page on your device.
+
+**Supporter board.** The launcher checks a public list on GitHub when you reach the home screen. It caches the last valid list locally and sends no profile, save or payment data with the request. See [board troubleshooting](#supporter-board).
+
+**Release checks.** When the package specifies a release repository, startup can query [`api.github.com`](https://docs.github.com/en/rest) for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.
+
+**On-demand download.** Download contacts the system software provider’s page and download server. The launcher checks the complete size and [SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) of downloaded update 3.74 before installation and rejects a mismatch. Supplying your own compatible PUP avoids this download.
+
+**Third-party services.** External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.
+
+The profile menu shows the installed version. This build has no configured update source. The [project repository](https://github.com/VasyanVC/Reclassified) contains documentation and support resources. To open it, sign in to a GitHub account with access to this private repository. Its ZIP does not include a playable build. In builds linked to [GitHub Releases](https://github.com/VasyanVC/Reclassified/releases), select **Check for updates** next to the version. If a newer release is available, **What’s new?** shows its notes and **Download** opens the release on GitHub. Nothing is installed automatically.
+
+### Certificates, digital signatures and file verification
+
+**Publisher signature.** `Launcher.exe`, `LauncherShell.exe` and `game_cascade.exe` in the inspected build had no [Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) signature. Windows may display an unknown publisher. A filename, logo or version alone cannot establish provenance.
+
+**Future releases.** If a future release is signed, open the file properties in Windows and inspect the signer and validity on the Digital Signatures tab. If a [SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) digest is published, compare it with the downloaded file for that exact release. Stop installation if they differ.
+
+**Connection security.** An [HTTPS](https://developer.mozilla.org/en-US/docs/Glossary/HTTPS) certificate authenticates the connection to a download site. It does not establish file authorship. If a certificate warning appears, check the Windows clock and site address. The launcher does not require installing a personal certificate from the author or disabling certificate validation.
+
+### Releases, source code and third-party launchers
+
+**Choosing a file.** When a build is published, check the tag, notes and assets on the [Reclassified releases page](https://github.com/VasyanVC/Reclassified/releases). The [source archives](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) correspond to a repository tag. A Windows build is a separate download if the author provided one. A GitHub listing alone does not establish provenance or redistribution rights.
+
+**Verifying a download.** Compare the downloaded file’s [SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) digest with a trusted reference independent of the mirror, such as the author’s release notes. For immutable releases that support [GitHub release verification](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), follow the linked procedure. Matching digests establish file identity, not safety or legal status.
+
+**Directories and launchers.** A third-party launcher may open the author’s release page. Redistributing files is subject to their respective licenses. Identify the update and support provider. Disclose additional components, network requests and data practices separately. Reclassified’s privacy disclosures cover the application itself.
+
+**Modified versions.** Review [repository licensing](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) and individual file terms before reusing code. Identify changes, dates and authors. For binaries under [GNU GPL v2](https://choosealicense.com/licenses/gpl-2.0/), comply with section 3 on corresponding source. An upstream archive missing your changes may be insufficient. Do not label a modification as a [VasyanVC](https://github.com/VasyanVC) release.

@@ -2,9 +2,9 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**Windows x64 is the only platform in internal testing.** No release dates have been announced. Task numbers match the cards in GitHub Projects and do not indicate release order.
+**Windows x64 is the only platform in internal testing.** No release dates have been announced. Use the table to find a task by status. Task numbers identify items and do not indicate release order.
 
-[📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](../CHANGELOG.md#test-results)
+[📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
 
 | Status | What it means | Jump to a task |
 | --- | --- | --- |
@@ -13,6 +13,12 @@
 | 🗓️ **Planned** | A platform is under consideration. | [Linux](#7-evaluate-linux-x86-64) · [macOS](#8-evaluate-macos-on-apple-silicon) · [Nintendo Switch](#9-assess-the-original-nintendo-switch) · [Android](#11-plan-the-android-port) |
 
 💭 **Tentative** · [Wii U](#after-android) is a possibility after Android. No work is scheduled.
+
+## Multiplayer
+
+🌐 **Planned for early to mid-2027.** This is the current development target shown on the launcher home screen. The timing may change. The Windows build currently supports local play. There is no confirmed start date, list of online modes or supported matchmaking service.
+
+This plan does not include a promise to restore the original servers, PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
 
 ## Platform sequence
 
@@ -38,7 +44,7 @@ Linux and macOS are the next targets. Once both desktop ports are complete, we p
 
 **Verified** · Windows
 
-Check package integrity, launcher startup and entry into the game on the test PC.
+The internal installation passed file verification, launcher startup and entry into the game on the test PC. The [preview folder depends on other files](Installation.md#first-launch). A clean installation is still part of the [release review](#10-review-distribution-rights-and-package-contents).
 
 [Evidence and context](../CHANGELOG.md#test-results)
 
@@ -46,7 +52,7 @@ Check package integrity, launcher startup and entry into the game on the test PC
 
 **Verified** · Editions
 
-All eight combinations passed package checks. Full playthroughs are tracked separately.
+All eight combinations passed package and [launch checks](Editions.md#launch-checks). Full playthroughs are tracked separately.
 
 [Evidence and context](../README.md#compatibility)
 
@@ -134,7 +140,7 @@ We may consider a Wii U port once the Android port is complete. There is no comm
 
 **To verify** · Release
 
-Verify licenses, source obligations, private data and provenance for each file. No public release date has been set.
+Check each file’s origin, license, source requirements and privacy implications. On a clean Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders. No public release date has been set.
 
 [Evidence and context](Rights.md)
 

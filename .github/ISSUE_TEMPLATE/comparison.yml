@@ -8,7 +8,8 @@ body:
 - type: textarea
   id: environment
   attributes:
-    label: Title ID, patch, hardware, OS and driver
+    label: Test environment
+    description: Include the OS, hardware and driver. For a game test, add the title ID and version if known. For a launcher test, name the page or action.
   validations:
     required: true
 - type: textarea

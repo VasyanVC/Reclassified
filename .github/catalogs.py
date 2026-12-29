@@ -46,11 +46,14 @@ def editions():
             _, files, evidence = [x.strip() for x in source[0].strip("|").split("|")]
             if files != code + " base" + (" and " + code + " patch" if version == "1.02" else ""):
                 raise ValueError(f"Check file requirements for {code} {version}")
-            package, _, mission = evidence.partition(". ")
+            package, _, rest = evidence.partition(". ")
+            startup, _, mission = rest.partition(". ")
+            if startup not in ("Launch and return verified", "No launch record"):
+                raise ValueError(f"Check launcher evidence for {code} {version}")
             if package != "Package verified":
                 raise ValueError(f"Review package status for {code} {version}")
             group = code if version == "1.00" else ("US update" if code == "PCSE00097" else "Shared update")
-            output.append([code, version, region, languages, files, package, mission or "No mission record", group])
+            output.append([code, version, region, languages, files, package, startup, mission or "No mission record", group])
     if len(output) != 8 or len({r[-1] for r in output}) != 6:
         raise ValueError("Review title IDs and runtime groups")
     return output
@@ -79,6 +82,52 @@ def language_index(games):
         choices[code] = sorted(languages.split(", "))
     if choices != {r[0]: sorted(r[3].split(", ")) for r in games}:
         raise ValueError("Language picker differs from Compatibility.csv")
+
+
+def launch_checks(games):
+    """Match the published test matrix to the supported editions and language choices."""
+    guide = (root / "docs/Editions.md").read_text(encoding="utf8")
+    readme = (root / "README.md").read_text(encoding="utf8")
+    section = guide.partition("### Launch checks\n")[2].split("\n## ", 1)[0]
+    variants = {"PCSE00097": "English (US)", "PCSB00213": "English (UK)"}
+    editions = {}
+    for code, version, _, names, _, _, status, *_ in games:
+        if status != "Launch and return verified":
+            raise ValueError(f"Review the launch coverage claim for {code} {version}")
+        languages = [variants.get(code, name) if name == "English" else name for name in names.split(", ")]
+        editions.setdefault(code, {})[version] = languages
+
+    seen = set()
+    total = selected = 0
+    for line in section.splitlines():
+        if not line.startswith("| PCS"):
+            continue
+        cells = [v.strip() for v in line.strip("|").split("|")]
+        if len(cells) != 5:
+            raise ValueError(f"Expected five cells in launch row {cells[0]}")
+        code, names, initial, practice, starts = cells
+        if code in seen or code not in editions:
+            raise ValueError(f"Unexpected or duplicate launch row for {code}")
+        seen.add(code)
+        versions = editions[code]
+        if initial != "Both versions" or set(versions) != {"1.00", "1.02"}:
+            raise ValueError(f"Check the initial selection tests for {code}")
+        if any(names.split(", ") != languages for languages in versions.values()) or practice not in versions["1.02"]:
+            raise ValueError(f"Check selected and practice languages for {code}")
+        choices = sum(map(len, versions.values()))
+        # One default launch per version and a separate practice run on 1.02.
+        expected = choices + len(versions) + 1
+        if starts != str(expected):
+            raise ValueError(f"Expected {expected} launches for {code}")
+        selected += choices
+        total += expected
+    counts = [int(n) for n in re.findall(r"^- \*\*(\d+)\*\* ", section, re.M)]
+    if seen != set(editions) or f"**{total} sessions**" not in section or counts != [selected, len(games), len(editions)]:
+        raise ValueError("Check the session totals in the edition guide")
+    claim = re.search(r"\[All (\d+) [^\]]+\]\(docs/Editions.md#launch-checks\)", readme)
+    if not claim or int(claim[1]) != len(games):
+        raise ValueError("Check the launch coverage summary in README.md")
+    return total
 
 
 def campaign():
@@ -122,7 +171,7 @@ def campaign():
 
 
 
-HEADER = "Title ID|Version|Edition|Game languages|Required game files|Package|Gameplay evidence|Runtime group"
+HEADER = "Title ID|Version|Edition|Game languages|Required game files|Package|Launcher test|Gameplay evidence|Runtime group"
 if __name__ == "__main__":
     try:
         summary, graphic = campaign()
@@ -134,6 +183,7 @@ if __name__ == "__main__":
         if games != editions():
             raise ValueError("Compatibility.csv differs from README.md or docs/Editions.md")
         language_index(games)
+        print(f"Reconciled the documented counts for {launch_checks(games)} launches")
         print(f"Checked {len(games)} version pairs and {len(settings)} settings entries")
     except (ValueError, csv.Error, OSError) as exc:
         sys.exit(str(exc))

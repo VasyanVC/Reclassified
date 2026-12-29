@@ -23,14 +23,14 @@ Choose a language, confirm the title ID on your copy and open the checklist for 
 
 | What you want to change | Where to look | What to expect |
 | --- | --- | --- |
-| 🌐 Launcher menus and messages | Language selector in the main window | The [voice preview](PLAYER.md#sound-and-timing), local trophy notifications and movie skip prompt follow this selection. |
-| 🎮 Game menus, dialogue or movies | **Game setup** → select your edition and game language → **Check** | The available languages depend on the files in your copy. Changing the launcher language leaves those files untouched. |
+| 🌐 Launcher menus and messages | Language selector in the profile menu | The skip prompt and local trophy notifications follow this setting. The [voice preview](PLAYER.md#sound-and-timing) is Russian for the Russian interface and English otherwise. |
+| 🎮 Game menus, dialogue or movies | **Game setup** → edition and game language → **Check and apply** | The files in your copy determine the available languages. Applying a game language also sets the launcher and overlay languages. You can change the interface language afterward. |
 
 <details><summary>🌐 My copy includes English. Which update do I need?</summary>
 
 Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and [PCSB00213](#pcsb00213) include **English**, but their updates are not interchangeable. [Back up your profile](Profiles.md#on-the-original-pc) before switching editions.
 
-*Example* · With a German launcher and a US copy, a German voice preview and English mission dialogue are expected. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies).
+*Example* · Choose a US copy in **Game setup**, apply English and switch the launcher to German. The menus appear in German. Both the voice preview and mission dialogue are in English. If dialogue is silent, [check the audio settings](../SUPPORT.md#sound-and-movies).
 
 </details>
 
@@ -50,7 +50,37 @@ These checks apply to the internal Windows build. A title ID identifies an editi
 
 [Compare all editions and versions](Setup.md#choose-your-copy) · [Find reports by test stage](Community.md#which-test-stage-should-i-choose)
 
-**Package verified** means the local build and its packaged runtime matched the expected edition selection. **Mission observed** means a recorded test reached gameplay for that exact combination. An empty mission record means unknown coverage. Completing the full campaign is a separate test.
+| What the record says | What a tester confirmed |
+| --- | --- |
+| 📦 **Package verified** | The package included the expected executable for this title ID and version. |
+| 🚀 **Launch and return verified** | The launcher started the expected runtime, recorded a session and returned to the same test profile. |
+| 🎮 **Operation 1 observed** | A separate test reached gameplay in the first operation on the specified edition. |
+
+### Launch checks
+
+**Windows x64 · December 29, 2026.** The game started and returned to the same player profile in **30 sessions**.
+
+- **18** with a selected language, covering every listed language on both 1.00 and 1.02
+- **8** with the initial selection, once per edition and version
+- **4** in offline practice on 1.02, once per edition
+
+| Title ID | Selected game languages on 1.00 and 1.02 | Initial selection | Practice on 1.02 | Starts |
+| --- | --- | --- | --- | ---: |
+| PCSB00232 | Russian, Polish | Both versions | Russian | 7 |
+| PCSE00097 | English (US) | Both versions | English (US) | 5 |
+| PCSB00213 | English (UK), German, French, Italian, Spanish | Both versions | English (UK) | 13 |
+| PCSG00135 | Japanese | Both versions | Japanese | 5 |
+
+<details>
+<summary>🔍 How we checked each launch</summary>
+
+Each test used a disposable player, a prepared copy of the selected edition and official PS Vita system software 3.74. The launcher detected the title ID, loaded its trophy catalog, prepared shaders and reloaded before **Play**. The checks confirmed that the expected runtime mounted the right edition, reached frame 489 and recorded one new session. The launcher returned to the same profile without asking to prepare shaders again.
+
+Each run used a separate working folder, keyboard and mouse controls, muted audio and a hidden game window. We checked the language selected in the launcher and whether the game started. These checks do not confirm the language heard in the game, subtitle accuracy, visual quality, mission progress or campaign completion. The eight combinations used prepared files, so the results do not cover every import format.
+
+</details>
+
+[How to report a gameplay result](Community.md#which-test-stage-should-i-choose)
 
 [Test another build of this edition](Comparison.md) · [See the recorded test history](../CHANGELOG.md)
 
@@ -60,8 +90,8 @@ These checks apply to the internal Windows build. A title ID identifies an editi
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
-| 1.00 | PCSB00232 base | Package verified |
-| 1.02 | PCSB00232 base and PCSB00232 patch | Package verified. Operation 1 observed |
+| 1.00 | PCSB00232 base | Package verified. Launch and return verified |
+| 1.02 | PCSB00232 base and PCSB00232 patch | Package verified. Launch and return verified. Operation 1 observed |
 
 Use this edition for Russian or Polish. The [Operation 1 record](../CHANGELOG.md#test-results) applies to version 1.02.
 
@@ -73,8 +103,8 @@ Use this edition for Russian or Polish. The [Operation 1 record](../CHANGELOG.md
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
-| 1.00 | PCSE00097 base | Package verified |
-| 1.02 | PCSE00097 base and PCSE00097 patch | Package verified |
+| 1.00 | PCSE00097 base | Package verified. Launch and return verified |
+| 1.02 | PCSE00097 base and PCSE00097 patch | Package verified. Launch and return verified |
 
 The US update has its own runtime. The European patch cannot substitute for it.
 
@@ -86,8 +116,8 @@ The US update has its own runtime. The European patch cannot substitute for it.
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
-| 1.00 | PCSB00213 base | Package verified |
-| 1.02 | PCSB00213 base and PCSB00213 patch | Package verified |
+| 1.00 | PCSB00213 base | Package verified. Launch and return verified |
+| 1.02 | PCSB00213 base and PCSB00213 patch | Package verified. Launch and return verified |
 
 The other European edition, [PCSB00232](#pcsb00232), uses different language files. Keep the two installations separate.
 
@@ -99,8 +129,8 @@ The other European edition, [PCSB00232](#pcsb00232), uses different language fil
 
 | Game version | Required game files | Test coverage |
 | --- | --- | --- |
-| 1.00 | PCSG00135 base | Package verified |
-| 1.02 | PCSG00135 base and PCSG00135 patch | Package verified |
+| 1.00 | PCSG00135 base | Package verified. Launch and return verified |
+| 1.02 | PCSG00135 base and PCSG00135 patch | Package verified. Launch and return verified |
 
 The launcher can display English while the game stays in Japanese. The interface language does not replace dialogue or movies.
 
@@ -117,7 +147,7 @@ Back up the active profile before switching. Select the new title ID, verify the
 
 ## Reading the table
 
-Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table separates package checks from gameplay observations. A package check alone cannot confirm that a mission runs.
+Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table records packaging, startup and gameplay separately. Choose the most advanced stage you can confirm for that specific version.
 
 **Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID.
 

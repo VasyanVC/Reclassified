@@ -2,7 +2,7 @@ labels:
 - bug
 - audio-video
 name: Audio and movie playback
-description: Report missing sound, distortion, dropouts or a timing problem in a scene or movie.
+description: Report missing sound, distortion, dropouts or a timing problem in the launcher, a scene or a movie.
 title: '[Audio] '
 body:
 - type: markdown
@@ -14,7 +14,9 @@ body:
   attributes:
     label: Where did you hear the problem?
     options:
-    - Menu or voice preview
+    - Home screen music player
+    - Sound settings or voice preview
+    - In-game menu
     - Mission dialogue
     - Music or effects
     - Movie playback
@@ -26,12 +28,13 @@ body:
   id: edition
   attributes:
     label: Title ID
-    description: Check your copy before reporting.
+    description: Check the title ID in Game setup if you selected a game.
     options:
     - PCSB00232
     - PCSE00097
     - PCSB00213
     - PCSG00135
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -43,6 +46,7 @@ body:
     options:
     - '1.00'
     - '1.02'
+    - Not applicable (no game selected)
     - Unknown
   validations:
     required: true
@@ -73,8 +77,8 @@ body:
   id: system
   attributes:
     label: Build and playback setup
-    description: Give the build, Windows version, output type and game language if known. For menu previews include the launcher
-      language. Omit serial numbers and personal names.
+    description: Give the build, Windows version, output type and game language if known. For the player or previews, include the launcher
+      language and whether the music resumed after leaving Sound. Omit serial numbers and personal names.
   validations:
     required: true
 - type: dropdown

@@ -52,25 +52,25 @@ def space_note(source, raw):
 
 
 def card(row, source=None, space=""):
-    code, version, region, languages, files, package, evidence, group = row
+    code, version, region, languages, files, package, startup, evidence, group = row
     updated = version == "1.02"
     result = [
         f"## {code} {version}", "",
         f"**{region}** · {languages}", "",
         *([space, ""] if space else []),
         f"**Required game files** · {files}", "",
-        f"**Evidence** · {package}. " + (
+        f"**Evidence** · {package}. {startup}. " + (
             "The test reached Operation 1. It did not verify the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
         ), "",
-        f"1. In the internal Windows launcher, create or select a local profile. Choose **{code}** in Game setup before selecting files.",
+        "1. In the internal Windows launcher, create or select a local profile and open **Game setup**.",
         f"2. Import your own legally purchased **{code} 1.00** base game. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
         f"3. Add the **{code} 1.02** update. " + (
             "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
             else "Use the US update for this edition."
         ) if updated else "3. To run version 1.00, leave the update unselected.",
         "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
-        f"5. Choose the game language and press **Check**. Confirm **{code} {version}**, prepare shaders and review any steps beneath **Play**.",
+        f"5. Verify the detected **{code} {version}**. Choose a game language and select **Check and apply**. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.",
         "",
     ]
     result.extend([report_links(code, version), ""])
@@ -133,12 +133,14 @@ def export_kit(row, source, space):
 def coverage_table():
     """Keep the version links and the evidence shown beside them in sync."""
     by_edition = {}
-    stages = {"No mission record": "📦 Package", "Operation 1 observed": "🎮 Mission"}
-    for code, version, region, _, _, package, evidence, _ in rows:
-        if package != "Package verified" or evidence not in stages:
+    stages = {"Operation 1 observed": "🎮 Mission", "Launch and return verified": "🚀 Launch", "No launch record": "📦 Package"}
+    for code, version, region, _, _, package, startup, evidence, _ in rows:
+        if (package != "Package verified" or startup not in ("Launch and return verified", "No launch record")
+                or evidence not in ("Operation 1 observed", "No mission record")):
             raise ValueError(f"Review coverage labels for {code} {version}")
         anchor = code.lower() + "-" + version.replace(".", "")
-        by_edition.setdefault((code, region), {})[version] = f"[{stages[evidence]}](#{anchor})"
+        stage = startup if evidence == "No mission record" else evidence
+        by_edition.setdefault((code, region), {})[version] = f"[{stages[stage]}](#{anchor})"
     result = ["| Title ID | Edition | Base 1.00 | Updated 1.02 |", "| --- | --- | --- | --- |"]
     for (code, region), versions in by_edition.items():
         result.append(f"| [{code}](Editions.md#{code.lower()}) | {region} | {versions['1.00']} | {versions['1.02']} |")
@@ -154,8 +156,9 @@ def guide():
         "## Choose your copy", "",
         "Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
-        "📦 **Package** · Package check passed. Mission coverage is unknown.<br>",
-        "🎮 **Mission** · The package passed verification, and a tester reached gameplay. A full playthrough has yet to be verified.", "",
+        "🚀 **Launch** · The game started and returned to the launcher. Mission coverage is unknown.<br>",
+        "🎮 **Mission** · A tester reached gameplay. Full playthroughs remain unverified.", "",
+        *(["📦 **Package** · Only the package was checked.", ""] if any(row[6] == "No launch record" for row in rows) else []),
         "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
     ]
     parts.extend(["", "## Import methods", ""])
@@ -201,7 +204,7 @@ def check_offline_guides():
             if sorted(manifest) != sorted(f"{hashlib.sha256(data).hexdigest()}  {name}" for name, data in files.items()):
                 raise ValueError("Incorrect offline manifest")
             text = files["Checklist.md"].decode("utf8")
-            required = [source, " ".join(row[:2]), "legally purchased", "unmodified", "3.74 or later", "3.74 only"]
+            required = [source, " ".join(row[:2]), row[5], row[6], "legally purchased", "unmodified", "3.74 or later", "3.74 only"]
             if not all(token in text for token in required):
                 raise ValueError(f"Check setup requirements for {row[:2]} {source}")
             count += 1

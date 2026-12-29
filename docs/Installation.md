@@ -13,12 +13,12 @@
 
 ## Requirements
 
-**8 GB of system RAM** is the Windows requirement. Video memory is separate. *Frame rates at the minimum have not been measured.*
+We plan to test a PC with **8 GB of system RAM**. The Windows tests to date used 16 GB. Stable performance at 8 GB remains unverified. Video memory is separate.
 
 | Item | Current development setup |
 | --- | --- |
 | System | Windows x64. The launcher guide recommends an up-to-date Windows 11 installation. |
-| Launcher | Microsoft Edge WebView2 Runtime |
+| Launcher | Microsoft Edge WebView2 Runtime and the complete internal installation, including the Python interpreter and support scripts. |
 | Graphics | Vulkan through SDL3 GPU. Minimum GPU and VRAM are still being evaluated. |
 | Game | Your own matching PS Vita edition at 1.00. The official 1.02 game update is optional. Its title ID must match the base game. |
 | System software | Official PS Vita system software. Target **3.74 or later**. Current build **3.74 only**. |
@@ -62,9 +62,9 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two 
 
 #### Windows hardware guide
 
-<p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/">Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Opening the menu only tests the shell.</p>
+<p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/">Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Reaching the home screen confirms that the launcher started and loaded a profile. Game setup and gameplay require separate checks.</p>
 
-<p>PC minimum is 8 GB of system RAM, separate from VRAM. Frame rates at this minimum are unverified.</p>
+<p>The current Windows measurements use 16 GB of system RAM. Testing at 8 GB is still pending. Video memory is separate.</p>
 
 <p>Project test laptop: Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM and NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
@@ -95,7 +95,7 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two 
 
 <p>First test target: <a href="https://support.apple.com/en-us/111883">MacBook Air (M1, 2020)</a> running <a href="https://support.apple.com/en-sg/120282">macOS Sequoia 15</a>. Compare 8 and 16 GB of unified memory, starting at 16 GB. The oldest supported OS is undecided.</p>
 
-<p>Apple processors need an ARM64 build. We plan to target <a href="https://developer.apple.com/metal/">Metal</a> and translate <a href="https://www.khronos.org/spir/">SPIR-V</a> shaders to Metal Shading Language. Leave Windows shader caches behind.</p>
+<p>Apple processors need an ARM64 build. We plan to target <a href="https://developer.apple.com/metal/">Metal</a> and translate <a href="https://www.khronos.org/spirv/">SPIR-V</a> shaders to Metal Shading Language. Leave Windows shader caches behind.</p>
 
 <p>CPU and GPU share memory. Tests will cover texture uploads, memory pressure and sustained frame pacing. Intel Macs are outside the current plan.</p>
 
@@ -118,17 +118,22 @@ The test laptop runs Windows 11 Pro with a Ryzen 5 7535HS, 16 GB of RAM and two 
 
 ## First launch
 
-1. **Create a profile.** Select an avatar and interface language. The name needs 10–24 characters, an uppercase Latin letter, a digit and one of `! ? . _ -`. The setup wizard saves changes as you go.
+**Keep the internal installation together.** Start Reclassified from its launcher shortcut. The preview folder depends on other parts of the installation to load profiles and prepare the game. If you moved just that folder, [check the installation](../SUPPORT.md#startup-and-black-screens) before changing any player data.
+
+1. **Create a profile.** Choose an avatar and an interface language. Enter 10–24 characters using only English letters, digits and `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
+
+   The launcher uses your interface language for file and folder picker titles. Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
 2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
-3. **Open Game setup.** Select your game and system software in either order. Pick an available language and choose **Check**.
-4. **Prepare shaders.** Run compilation after verification. A driver update or cache reset can cause some work to repeat.
-5. **Confirm the active profile and edition.** [If Play stays locked](../SUPPORT.md#why-is-play-locked), check the two preparation rows beneath it.
+3. **Open Game setup.** Select your game and system software in either order. Confirm the detected title ID, select an available language and choose **Check and apply**.
+4. **Finish creating the profile.** Select **Next**, review **Cheats** and **Information**, then select **Create profile**.
+5. **Prepare shaders.** On the home screen, choose **Shader Compilation** under **Play** if prompted. A driver update or cache reset may require another compilation.
+6. **Confirm the active profile and edition.** [If Play stays locked](../SUPPORT.md#why-is-play-locked), check the two preparation rows beneath it.
 
 ### Choose your starting point
 
 <details><summary>I have a folder, a PKG or an archive</summary>
 
-Select the base game first. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Archives can contain one edition with one base and at most one matching update. [Check the layout and limits](#3-import-the-game).
+Select the base game and its matching update in either order. The launcher installs the base first. For normal play the patch is optional. For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
 
 </details>
 
@@ -173,9 +178,11 @@ Update/PCSE00097/
 
 ## 3. Import the game
 
-Create a local profile. Open Game setup and choose Folder or Package. Import the base before a separate update. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. A local metadata check identifies the game and version. Passing this check does not guarantee that the executable or every resource will match.
+Create a local profile. Open Game setup and choose Folder or Package. If the base and update are separate, you can select either one first. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. The launcher reads the local metadata and checks the title ID and version before accepting a selection. Use **1.00** for the base game and **1.02** for its optional update. Passing this check does not guarantee that the executable or every resource will match.
 
-ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. Keep one edition per archive, with at most one base and one matching update. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
+ZIP, 7z and RAR need [7-Zip](https://www.7-zip.org/) in its standard Windows installation. Include at most one base game and one matching update. An unsupported version or a second game in the same archive causes the launcher to reject the whole selection. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
+
+**If a RAR archive fails to open**, test your own archive in 7-Zip and check the title ID and version of each item. The launcher now recognizes ordinary RAR5 entries with empty link fields. If the archive passes the test but the launcher still refuses it, [report the setup issue](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). Include the 7-Zip version and the unpacked size. Keep filenames, paths and game data private.
 
 ### Archive space check
 
@@ -201,6 +208,8 @@ Use an **unmodified official PUP from Sony**. Reclassified targets **3.74 or lat
 
 Open the system software row in Game setup. Choose **Download** to request the update from the [PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) or select a local PUP. The local check works offline. A firmware download does not install a game patch.
 
+**If the system software still appears to be missing**, leave the existing folder in place. The launcher checks the installed version record and two required modules against the same file list the runtime uses. A folder name alone cannot establish that the installation is complete. Select the original PUP again or use **Download**, then check the system software indicator.
+
 For the official 3.74 PUP the expected size is **133,834,240 bytes**. Both paths check SHA-256. To inspect your own file in PowerShell, run the following from the directory containing it and substitute its actual name.
 
 ```powershell
@@ -213,7 +222,12 @@ SHA-256 · `6EF6DC8DA6DB026F28647713E473486D770087A605C52A8D751BFCA7478386CF`
 
 [🔒 Play is locked](../SUPPORT.md#why-is-play-locked) · [🪟 Blank window or black screen](../SUPPORT.md#startup-and-black-screens)
 
-Select the game language and press **Check**. Verify the base, optional patch and firmware indicators. Prepare shaders, return to the main menu and check the profile before pressing **Play**. The steps beneath Play show remaining work. Database identifies the source and prepared files. Switching editions or updating a graphics driver can require a cache refresh.
+1. Select the game language. Use **Check and apply** to save pending changes or **Check** to verify the current setup.
+2. Review the game and system software indicators. If you selected an update, confirm the edition and version.
+3. Return to the main menu. If **Shader Compilation** is pending under **Play**, select it and wait for it to finish. Changing editions or updating your graphics driver can require a new shader cache.
+4. Check the active profile, then select **Play**. If the button stays locked, follow the pending step directly below it.
+
+**Keeping an edition selected.** If the only installed edition differs from your saved choice, the launcher can show it temporarily. To keep it, select its language even if it is already highlighted, then choose **Check and apply**. Canceling leaves your saved edition unchanged. If you have several editions and none is selected, choose the title ID first.
 
 Keep your game, PUP, saves and profile exports private. A successful hash check establishes file identity only. Before sharing a screenshot or report, remove personal paths and notifications.
 
@@ -227,15 +241,15 @@ Keep your game, PUP, saves and profile exports private. A successful hash check 
 
 Select the profile by name and avatar. Check the edition under Game setup and use Play. Reuse prepared files for other profiles on this PC. After a driver update or a rendering-scale change, check whether shader preparation is requested again.
 
-**If Play is unavailable**, read the pending step directly below it. Use Game setup → Database to locate the source package or prepared directory. The Information search can find topics such as profiles, shaders and HUD without opening a browser.
+**If Play is unavailable**, read the pending step directly below it. Use [Game setup → Database](Profiles.md#find-files-in-the-database) to locate the source package or prepared directory. In **Information**, search for *profiles*, *shaders* or *HUD* to find help without opening a browser.
 
 ## Updates
 
-**Which version are you looking at?** The launcher header shows the Reclassified build. Game setup shows the game version and checks PS Vita system software separately. For example, seeing **3.74** alongside **1.00** is normal if you play without the optional patch.
+**Which version are you looking at?** The title bar and the profile menu show the installed Reclassified version. Game setup shows the game version and checks PS Vita system software separately. For example, seeing **3.74** alongside **1.00** is normal if you play without the optional patch.
 
 | What changed | What to check |
 | --- | --- |
-| Reclassified build | Compare the header with the build notes. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
+| Reclassified build | In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
 | Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. The 1.00 package does not require a patch. [Gameplay coverage](Editions.md#how-to-read-the-results) is tracked separately. |
 | Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
 | PS Vita system software · 3.74 only in this build | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
@@ -277,13 +291,13 @@ First difference noticed
 
 #### First launch and personalization
 
-<p>On first use or when adding a profile, use the pencil to pick an avatar and choose a menu language. The name needs 10–24 characters, an uppercase Latin letter, a digit and one of ! ? . _ -.</p>
+<p>On first use or when adding a profile, use the pencil to pick an avatar. Choose a menu language. Use 10–24 characters with no spaces. Only English letters, digits and <code>! ? . _ -</code> are accepted. Include at least one uppercase letter, one digit and one of those symbols.</p>
 
 <p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
 
 <p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Create profile opens the main menu.</p>
 
-<p>The first profile is required. To discard an additional profile, select Cancel below the progress bar and confirm after two seconds. You will return to your previous profile.</p>
+<p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop. Check which profile is active afterward.</p>
 
 #### Main menu and launch sequence
 
@@ -291,7 +305,9 @@ First difference noticed
 
 <p><strong>Saving changes.</strong> Standard settings apply as you edit. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p>
 
-<p><strong>Links and availability.</strong> The QR code and link at the bottom of the main menu open the <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> repository. Those at the top of the launcher help page open the <a href="https://github.com/VasyanVC">Reclassified author</a>’s profile. Modifications and Native Sync are not yet available.</p>
+<p><strong><a href="PLAYER.md#menu-music">Menu music.</a></strong> On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. With the record button focused, press <kbd>Tab</kbd> to reach the timeline. Press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
+
+<p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc">Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC">VasyanVC’s GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified">Reclassified</a> and <a href="https://boosty.to/vasyanvc">Boosty</a>. To open the private Reclassified repository, sign in to GitHub with an account that has access. The repository ZIP contains documentation and support resources. It does not include a playable build. Modifications and Native Sync are not yet available.</p>
 </details>
 
 <details><summary><strong>📦 Packages, archives and temporary files</strong></summary>
@@ -308,11 +324,11 @@ First difference noticed
 
 #### Game setup and version checks
 
-<p><strong>Getting started.</strong> Choose a game folder or package and system software in either order. One 1.00 edition is enough. Update 1.02 is optional. Select a language and click Check.</p>
+<p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>.</p>
 
 <p><strong>Regional editions.</strong> PCSE00097 (US), PCSB00213 (Europe), PCSB00232 (Russia and Poland) and PCSG00135 (Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
 
-<p><strong>Changing editions.</strong> In Game setup, select an installed edition and choose Check. The selection is saved in the active profile. The US edition offers English. Check shader readiness after switching. Use separate profiles to keep progress independent.</p>
+<p><strong>Changing editions.</strong> In Game setup, select an installed edition and an available language. Choose <strong>Check and apply</strong>, then check shader readiness. Your active profile remembers the choice. Use separate profiles to keep progress apart.</p>
 
 <p><strong>Folders and packages.</strong> Select the game directory for extracted data. The package picker lists PKG, ZIP, 7z and RAR. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p>
 
@@ -320,7 +336,7 @@ First difference noticed
 
 #### Importing ZIP, 7z, RAR and PKG
 
-<p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, 7z and RAR this version calls the Windows installation of <a href="https://www.7-zip.org/">7-Zip</a> at %ProgramFiles%/7-Zip/7z.exe. A standalone PKG can be selected directly without first putting it into a ZIP.</p>
+<p><strong>Using the launcher.</strong> In Game setup, choose the package option. For ZIP, 7z and RAR this version calls the Windows installation of <a href="https://www.7-zip.org/">7-Zip</a> at <code>C:\Program Files\7-Zip\7z.exe</code>. A standalone PKG can be selected directly without first putting it into a ZIP.</p>
 
 <p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. Extract any inner ZIP containing the game separately first.</p>
 
@@ -347,7 +363,7 @@ First difference noticed
 
 #### Launcher language, game language and region
 
-<p><strong>Launcher language.</strong> The main window language selector changes launcher labels and messages. All eight languages also apply to the skip prompt and trophy notifications. This choice cannot convert in-game text, speech or video.</p>
+<p><strong>Launcher language.</strong> Applying a game language also sets the launcher and overlay languages. You can then change the interface language in the profile menu. That choice is saved for the active profile. It affects labels, messages, the skip prompt and local trophy notifications. It leaves in-game text, dialogue and videos unchanged.</p>
 
 <p><strong>Game language.</strong> The launcher checks the selection against the languages detected in the installation. If a language is missing, check your edition and files. The selector does not download translations or supply missing voice recordings.</p>
 

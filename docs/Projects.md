@@ -10,6 +10,7 @@
 | --- | --- |
 | [Project Nativ](https://github.com/TheLostPantheon/nativ) | Static translation and the runtime that provides the Vita services used by this game. |
 | [LLVM](https://github.com/llvm/llvm-project) and [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) | Compile the generated C and host runtime for Windows. |
+| [AMD FidelityFX](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) | [FSR reconstruction](PLAYER.md#amd-fsr) and CAS sharpening in the graphics menu. |
 | [SDL](https://github.com/libsdl-org/SDL) and [Vulkan](https://www.vulkan.org/) | Window, device and graphics integration on the current PC target. |
 
 See the [component notices](NOTICES.txt) for licensing details. The project is independently maintained by [VasyanVC](https://github.com/VasyanVC).
@@ -53,15 +54,21 @@ These references describe other implementations. Listing a project here does not
 <p><strong><a href="https://github.com/vitasdk">VitaSDK</a> and supporting libraries.</strong> Headers, function identifiers and sample programs serve distinct purposes. Project Nativ credits the VitaSDK identifier database for mapping numeric IDs to names. This does not confer rights in the vendor’s system software implementation.</p>
 </details>
 
+## Developer
+
+I’m [VasyanVC](https://github.com/VasyanVC), an independent developer based in Sevastopol, Crimea. I’m between 20 and 35 years old. I studied economics and finance. Reclassified is my first project. My goal is to keep the original game playable on new platforms. I work on the Windows port, design the launcher and review changes before each build.
+
+[My Boosty page](https://boosty.to/vasyanvc) · [Supporter board](#supporter-board) · [Reclassified on GitHub](https://github.com/VasyanVC/Reclassified)
+
 ## Credits
 
 | Project or tool | Role in Reclassified | GitHub profiles |
 | --- | --- | --- |
 | [Reclassified](../README.md) | Project direction, game adaptation, launcher, interface and testing | [VasyanVC](https://github.com/VasyanVC) |
 | [Project Nativ](https://github.com/TheLostPantheon/nativ) | Static recompiler and runtime | [TheLostPantheon](https://github.com/TheLostPantheon) · [Contributors](#project-nativ-contributors) |
-| [GLM](https://docs.z.ai/guides/overview/overview) | Dependency analysis and code drafts | [Z.ai](https://github.com/zai-org) |
-| [DeepSeek](https://www.deepseek.com/) | Code review, implementation comparisons and debugging | [DeepSeek](https://github.com/deepseek-ai) |
-| [Codex](https://openai.com/codex/) | Code integration, builds and interface tests | [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+| [GLM](https://docs.z.ai/guides/overview/overview) via [ZCode](https://zcode.z.ai/en) | Core implementation, architecture and module boundaries | [Z.ai](https://github.com/zai-org) |
+| [DeepSeek](https://www.deepseek.com/) via [OpenCode](https://opencode.ai/docs/) | Primary assistance with testing, bug fixes, performance, feature integration and interface design | [DeepSeek](https://github.com/deepseek-ai) |
+| [Codex](https://openai.com/codex/) | Additional help reviewing build logs, making targeted fixes and checking performance, workflows and the interface for regressions | [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
 VasyanVC maintains Reclassified and makes release decisions. The last three entries are development tools. Playing requires no AI account or API key. [How AI was used](AI.md#tools-and-responsibilities)
 
@@ -87,7 +94,7 @@ The first three links track this repository’s documentation. An upstream chang
 - [Ecstatic-Magician](https://github.com/Ecstatic-Magician) — support for palettized textures.
 - [nckstwrt](https://github.com/nckstwrt) — a fix for queued reads after decompression.
 
-[Source revision](https://github.com/TheLostPantheon/nativ/blob/b8364cdc9f6a404264634172a8a268f2abb6da9e/CONTRIBUTORS.md) · [Nativ license notice](NOTICES.txt#L28) · [Suggest a credit correction](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+[Source revision](https://github.com/TheLostPantheon/nativ/blob/b8364cdc9f6a404264634172a8a268f2abb6da9e/CONTRIBUTORS.md) · [Nativ license notice](NOTICES.txt#L30) · [Suggest a credit correction](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Project background
 
@@ -142,7 +149,7 @@ The first three links track this repository’s documentation. An upstream chang
 <p><strong>Build Engineer</strong> — I build the Windows x64 runtime and launcher and verify package contents and file hashes.</p>
 </details>
 
-The author trained in economics and finance and works on preserving access to games across platforms. Project work includes shader tuning, interface design, localization, quality assurance and automated build checks. The original PS Vita game is © 2012 Activision Publishing, Inc.
+*Call of Duty: Black Ops Declassified* for PlayStation Vita © 2012 Activision Publishing, Inc.
 
 ### Libraries and artwork
 
@@ -170,17 +177,30 @@ The author trained in economics and finance and works on preserving access to ga
 
 <p><strong>Version differences.</strong> Controls, HUD layout, graphics options and data preparation may differ from the original game and other Project Nativ builds. Instructions for other builds may refer to different folders, commands or configuration formats.</p>
 
-<p><strong>Release process.</strong> The Reclassified author selects changes, checks compatibility and decides when to publish. Upstream changes are not automatically incorporated. Before upgrading, compare the version in the header, read release notes and export your profile. Launcher updates and game patches are distributed separately.</p>
+<p><strong>Release process.</strong> The Reclassified author selects changes, checks compatibility and decides when to publish. Upstream changes are not automatically incorporated. Before upgrading, check the installed version in the profile menu, read release notes and export your profile. Launcher updates and game patches are distributed separately.</p>
 
 #### Voluntary support for the author
 
-<p><strong>Purpose.</strong> If the author begins accepting contributions, you will be able to support development, testing and releases directly or through a third-party service.</p>
+<p>Support is optional. Visit <a href="https://boosty.to/vasyanvc">Boosty</a> in your browser to subscribe or make a one-time contribution. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>.</p>
 
 <p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p>
 
 <p><strong>Payments.</strong> The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p>
 </details>
 
+
+## Supporter board
+
+The home screen shows a preview. When names are available, expand the list to search for a nickname or jump to a group. In a compact window, open **Supporter board**. You can enlarge the Boosty QR code. Closing it returns you to the board.
+
+| Section | What appears |
+| --- | --- |
+| ₽ **One-time donations** | Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount. |
+| 🎖️ **Subscriptions** | Marshal, General, Captain, Sergeant and Private, in that order. Each group lists nicknames without subscription prices. Empty groups stay hidden. |
+
+Names starting with 0–9 appear first, followed by names starting with A–Z or a–z, then all other names. Within each group, numbers sort naturally, so *2Fox* comes before *12Fox*.
+
+I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](../SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
 
 [Full wordmark](reclassified-wordmark.svg) · [Short mark](reclassified-app-icon.svg) · [Back to start](../README.md#start-here)
 

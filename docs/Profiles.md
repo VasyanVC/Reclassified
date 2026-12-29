@@ -7,9 +7,25 @@
 > [!WARNING]
 > **Missing progress?** Check the selected player and title ID before resetting, deleting or importing anything. Keep your last working backup separate. Never overwrite it to reproduce a bug.
 
-[Switch builds](Installation.md#updates) · [Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
+[Resume setup](#resume-profile-setup) · [Switch builds](Installation.md#updates) · [Move to another PC](#move-to-another-pc) · [Check a transfer](#verify-the-transfer) · [Compare reset options](#before-you-reset) · [Report missing progress](#missing-progress)
 
 [Offline practice](#offline-practice-and-local-records) · [Local trophies](#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics)
+
+## Resume profile setup
+
+During [first launch](Installation.md#first-launch), enter a nickname and select **Next**. After the launcher saves the name, it can resume setup from the last saved step. Check which profile is active before you continue.
+
+**Seeing a generic profile name?** An older player can have saved progress without a nickname. The launcher shows the existing online ID if one is available. Otherwise, it shows **Profile** in the selected language. Changing the language or portrait leaves the saved name alone. Check your playtime and trophies before choosing a nickname.
+
+| Situation | What to do |
+| --- | --- |
+| Creating your first player | Complete the steps for this profile. There is no previous player to return to. |
+| Creating another player | Typing a name alone does not create a profile. Select **Next** to save it. To leave setup, choose **Cancel**. **Continue** takes you back to setup. After two seconds, **Stop** becomes available. It discards the unfinished profile. Check which player is active when you return. |
+| Returning to the HUD from Game setup | Close the language list or Database first. Once the step is ready, select **Back** to return to the HUD. If a change is still being saved, wait for the result before going back. |
+| Unsure whether an import finished | Check the selected player and the list of profiles before importing again. Importing the same ZIP twice can create a second copy. |
+| The launcher could not confirm a file selection | Stay on the same step. Check the [edition, language and status](Installation.md#5-verify-and-play) after setup refreshes. If the files are missing, reconnect the drive or select them again. If the correct settings are already there, continue. |
+| A setting did not save | Check the selected profile, try **Save** again and verify the value after reopening the launcher. If the error returns, [report it](../SUPPORT.md#troubleshoot-by-symptom) without attaching your profile. |
+| My nickname did not save | Keep the current profile. If the editor shows an error, check the selected player and the name shown after reopening the launcher. If other profile changes also fail, verify that the [internal installation](Installation.md#first-launch) includes the Python interpreter and support scripts. Do not reset the profile to fix a failed rename. |
 
 ## Which files do I need?
 
@@ -36,18 +52,22 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 
 ## Move to another PC
 
+**What we tested.** On one PC, the launcher exported a test profile, refused to overwrite the ZIP, imported it as a separate player and kept that player selected after a restart. When moving to a different PC, [compare your saves and trophies](#verify-the-transfer) before removing the original profile.
+
 ### On the original PC
 
 1. Finish the current session and return to the launcher. Confirm the selected player, title ID and game version.
 2. Note one save you can recognize, one HUD preset and the earned trophy count. Keep the notes private.
-3. Export that profile to a new ZIP. Use a distinct file for each player. Keep one copy away from the destination library.
+3. Export the active profile to a new ZIP. The launcher suggests a timestamped filename. If that filename is already in use, choose a different one. Keep each player’s exports separate. Keep one copy away from the destination library.
 4. Treat the archive as personal data. It is **unencrypted** and may include the player name. Transfer it privately. Do not upload it to GitHub Issues, Discussions or Actions.
 
 ### On the destination PC
 
 1. Confirm the [Windows requirements](Installation.md#requirements). Prepare the matching game edition, patch if used and system software. If the destination already has progress, back up those profiles first.
 2. [Check the transferred ZIP](#check-the-zip-before-import) if you have the original. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
-3. Select the imported profile. Confirm the edition before pressing Play and complete any pending preparation.
+3. Check that the imported profile is selected. Confirm the edition before pressing Play and complete any pending preparation.
+
+**A number after the name is normal.** Imports create a separate player. For example, an older profile with no saved nickname is listed as `Default` in the archive and can appear as `Default (2)` after import. Your original profile keeps its name and progress.
 
 ### Check the ZIP before import
 
@@ -111,7 +131,7 @@ Earlier exports are separate files. A progress reset will not update them. Keep 
 | A checkpoint looks older | Compare the selected player, title ID and game version with your last session. Avoid starting a new game in that slot. |
 | A transfer stopped | Keep the rejected ZIP unchanged. Note whether the failure occurred before or after player selection. [Review the transfer checklist](#verify-the-transfer). |
 | The trophy count differs | Clear the grade and status filters. Compare the total earned with the number visible in the list. [Review local trophies](#local-trophies). |
-| A HUD layout changed | Check which player and preset are selected. Keep the previous preset until you know which one loaded. |
+| A HUD layout changed | Check the profile, [named preset](PLAYER.md#hud-editor-favorites-and-presets) and game mode. If a save was interrupted, reopen the editor and check the preset name, favorites and panel location before you overwrite anything. |
 
 [Search open reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) · [Report a save or profile issue](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
 
@@ -129,19 +149,27 @@ For a **question**, use [Q&A](https://github.com/VasyanVC/Reclassified/discussio
 
 Include the launcher build, title ID, game version, last successful step and the type of record affected. Leave out player names, private paths, exports, saves, keys and complete logs.
 
-[Community guide](Community.md) · [Reporting guide](Reports.md) · [Return to the README](Profiles.md)
+[Community guide](Community.md) · [Reporting guide](Reports.md) · [Return to the README](../README.md#start-here)
 
-## Progress and trophies
+## Find files in the database
 
 Open **Game setup → Database** to locate files for an installed edition. Choose **Show** for a file or **Open** for a folder.
 
+In a small window, the edition buttons and section links each scroll horizontally. Use the scrollbars or press **Tab** and **Shift+Tab** to move between controls. The highlighted section follows the focused folder or file.
+
+## Progress and trophies
+
 ### Offline practice and local records
 
-The launcher separates temporary practice sessions from actions that edit a profile. Combat modifiers use a temporary save. Direct edits to mission access, results or trophies can persist. A local trophy reflects the current profile and does not prove an unmodified playthrough.
+**Practice requires game update 1.02.** In **Cheats**, enable at least one combat modifier and select **Play**. The session uses a temporary save. Turn off every combat modifier before returning to normal play. Skipping cutscenes alone leaves normal play active.
+
+Direct edits to mission access, results or trophies can persist. Export your profile before editing records. A local trophy reflects the current profile and does not establish that a playthrough was unmodified.
 
 ### Local trophies
 
 A trophy card showing **3 / 5** needs two more steps. Check the lock to see whether it has been earned. Platinum tracks the other 33 trophies. The arrow under a locked trophy opens its guide.
+
+The launcher reads the trophy catalog for the edition shown in **Game setup**. Progress belongs to the active profile. If the list looks wrong, [confirm the edition and language](Installation.md#5-verify-and-play) and check the profile before reporting a missing trophy.
 
 [Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [PlayStationTrophies](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
 
@@ -173,6 +201,8 @@ To check progress after a transfer, switch to the imported profile and clear bot
 #### Profiles, archives and reset
 
 <p><strong>Active profile.</strong> Check the name and avatar before launch. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
+
+<p><strong><a href="#resume-profile-setup">Resume setup.</a></strong> When adding another profile, select Next to save the name. If setup is interrupted after that, the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume setup or Stop to discard the unfinished profile. After importing a profile, check the player list before opening the same archive again.</p>
 
 <p><strong>Export and import.</strong> Export writes a profile ZIP. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are still available afterward.</p>
 
@@ -215,7 +245,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Reading trophy dates and play time
 
-<p><strong>Earned date.</strong> The launcher displays the stored trophy timestamp in the Windows local time zone. The Russian interface uses Russian short date and time formats, while English uses US formats. Changing time zones can move the displayed date by a day, particularly around midnight.</p>
+<p><strong>When you earned a trophy.</strong> Dates and times use your Windows time zone and the language you selected in the launcher. If you change time zones, a trophy earned near midnight may show a different date.</p>
 
 <p><strong>Missing dates.</strong> An invalid or missing timestamp leaves the date blank. The launcher does not substitute today’s date, the profile import date or a guide’s publication date. A trophy can have an earned status without an exact date.</p>
 
@@ -225,7 +255,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Trophy links and third-party guides
 
-<p><strong>Where the buttons lead.</strong> The Russian interface links to the trophy list and individual entries on <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a> (stratege.ru). The English interface links to the <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/">PlayStationTrophies</a> guide (www.playstationtrophies.org). For a specific trophy the browser may jump to its name in the guide.</p>
+<p><strong>Trophy guides.</strong> In the launcher, Russian links open <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a>. The other seven languages open the English guide on <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/">PlayStationTrophies</a>. If the guide opens at the top, search for the English trophy name. The in-game overlay links to Stratege in all languages.</p>
 
 <p><strong>Placement terms.</strong> These links are provided for reference. The <a href="https://github.com/VasyanVC">Reclassified author</a> has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p>
 
@@ -238,7 +268,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Cheats, training and progress changes
 
-<p><strong>Gameplay.</strong> Combat modifiers use a temporary save. Progress from that session does not transfer to your main save. Skipping cutscenes alone does not start a practice session.</p>
+<p><strong>Gameplay.</strong> On 1.02, enable a combat modifier in Cheats and select Play to start practice with a temporary save. Progress from that session does not transfer to your main save. Skipping cutscenes alone does not start a practice session.</p>
 
 <p><strong>Results.</strong> Level, mission access, stars, scores, times and trophies are saved in the selected profile. Check the active profile before confirming. Use a separate one for experiments.</p>
 
@@ -248,13 +278,13 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### How local modifiers are applied
 
-<p><strong>No recoil or spread.</strong> Removes recoil and spread in offline practice for hip fire and aimed shots. Turn it off and relaunch to restore normal behavior.</p>
+<p><strong>No recoil or spread.</strong> Removes recoil and spread in offline practice for hip fire and aimed shots. You can toggle it in the practice overlay. To return to normal play, end practice and turn off all combat modifiers in the launcher before selecting <strong>Play</strong>.</p>
 
-<p><strong>Operations.</strong> The <strong>Invulnerable allies</strong> setting protects friendly characters from normal damage in campaign missions. Scripted events may still remove characters. The <strong>Skip videos</strong> setting skips all ten Operations videos. In-game sequences and results remain visible.</p>
+<p><strong>Operations.</strong> The launcher offers <strong>Invulnerable allies</strong>, but its effect in combat still needs verification. <strong>Skip videos</strong> applies to the ten Operations videos. In-game sequences and mission results remain visible.</p>
 
 <p><strong>Toggles.</strong> The launcher records gameplay modifier values in profile settings. At launch the runtime uses those settings to change game behavior. The effect can depend on the mode and whether the scene uses the relevant mechanic.</p>
 
-<p><strong>Returning to normal play.</strong> Disable gameplay toggles first. Review results and restore individual records or use an earlier export as needed. Profile operations are not intended to modify official online service records.</p>
+<p><strong>Returning to normal play.</strong> Turn off all combat modifiers before selecting Play again. Review results and restore individual records or use an earlier export as needed. Profile operations are not intended to modify official online service records.</p>
 
 #### Modifications and optimization
 

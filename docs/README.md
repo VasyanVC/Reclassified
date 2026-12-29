@@ -26,13 +26,13 @@
 
 ## Player settings
 
-**Find a control** · [Search the settings index](Settings.csv) or open the [player guide](PLAYER.md).
+**Find a control** · [Search the settings index](Settings.csv) or open the [player guide](PLAYER.md). [Search inside the launcher](PLAYER.md#searching-the-launcher-guide) for help in your selected language.
 
 | Area | Adjust | If something looks wrong |
 | --- | --- | --- |
 | 🎮 Input | [Controls](PLAYER.md#controls) · [Overlay shortcut](PLAYER.md#in-game-overlay) | [Double inputs or wrong symbols](../SUPPORT.md#double-inputs-and-changing-prompts) |
-| 🖥️ Picture | [Graphics](PLAYER.md#graphics-and-performance) · [HUD editor](PLAYER.md#hud-editor) | [Blur or cropped edges](../SUPPORT.md#visual-checks) |
-| 🔊 Sound | [Volume](PLAYER.md#sound-and-timing) · [Delay correction](PLAYER.md#audio-delay-correction) | [Dialogue, movies and dropouts](../SUPPORT.md#sound-and-movies) |
+| 🖥️ Picture | [Graphics](PLAYER.md#graphics-and-performance) · [AMD FSR](PLAYER.md#amd-fsr) · [HUD editor](PLAYER.md#hud-editor) | [Blur or cropped edges](../SUPPORT.md#visual-checks) |
+| 🔊 Sound | [Volume](PLAYER.md#sound-and-timing) · [Menu music](PLAYER.md#menu-music) · [Delay correction](PLAYER.md#audio-delay-correction) | [Dialogue, movies and dropouts](../SUPPORT.md#sound-and-movies) |
 | 🏆 Progress | [Local trophies](Profiles.md#local-trophies) · [Statistics](PLAYER.md#understanding-missing-statistics) | [Missing progress](Profiles.md#missing-progress) |
 
 ## Troubleshooting
@@ -48,7 +48,7 @@
 
 ## Testing
 
-*Package checks, short mission samples and full playthroughs answer different questions.*
+*Package checks, [launch tests](Editions.md#launch-checks), short mission samples and full playthroughs answer different questions.*
 
 | Question | Evidence | Try it yourself |
 | --- | --- | --- |
@@ -60,7 +60,8 @@
 
 - **Development** · [Roadmap](ROADMAP.md) · [Contributing](../CONTRIBUTING.md) · [Security policy](../SECURITY.md)
 - **Technology** · [Launch diagram](TECHNOLOGY.md#launch-diagram) · [Runtime and graphics](TECHNOLOGY.md#during-play) · [Glossary](TECHNOLOGY.md#glossary)
-- **People and tools** · [Credits](Projects.md#credits) · [Related projects](Projects.md#how-other-projects-approach-the-problem) · [AI disclosure](AI.md)
+- **People and tools** · [Developer](Projects.md#developer) · [Credits](Projects.md#credits) · [Supporter board](Projects.md#supporter-board) · [Related projects](Projects.md#how-other-projects-approach-the-problem) · [AI disclosure](AI.md)
 - **Distribution** · [Rights and licenses](Rights.md) · [Component notices](Notices.md) · [Local data and network access](TECHNOLOGY.md#local-data-and-network-access)
+- **Privacy and updates** · [Accounts and local data](../SUPPORT.md#accounts-privacy-and-local-data) · [External requests](../SUPPORT.md#updates-downloads-and-external-sites) · [Verify a file](../SUPPORT.md#certificates-digital-signatures-and-file-verification)
 
 <sub>[↑ Back to first launch](#first-launch) · [Report a documentation issue](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · [Repository overview](../README.md#start-here)</sub>

@@ -2,15 +2,15 @@
 
 <sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**Reclassified was developed with AI assistance.** [VasyanVC](https://github.com/VasyanVC) used GLM, DeepSeek and OpenAI Codex for engineering work, including code generation. The maintainer reviews changes and decides what to publish. See [how to credit AI assistance](#contributing-with-ai) and [what the repository license covers](Rights.md#repository-license).
+**[VasyanVC](https://github.com/VasyanVC) develops Reclassified with AI assistance.** GLM (ZCode) helped establish the technical foundation. DeepSeek (OpenCode) provided most of the subsequent assistance with testing and improvements. Codex contributed to that work as well. The developer reviews changes and makes release decisions.
 
 ## Tools and responsibilities
 
 | Tool | How it was used | Developer on GitHub |
 | --- | --- | --- |
-| [GLM](https://docs.z.ai/guides/overview/overview) | Explored the project structure, mapped dependencies between modules and drafted code changes. | [Z.ai · @zai-org](https://github.com/zai-org) |
-| [DeepSeek](https://www.deepseek.com/) | Helped read existing code, compare possible implementations and investigate causes of bugs. | [DeepSeek · @deepseek-ai](https://github.com/deepseek-ai) |
-| [Codex](https://openai.com/codex/) | Generated and integrated code, ran project build scripts, examined logs and tested the interface. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
+| [GLM](https://docs.z.ai/guides/overview/overview) via [ZCode](https://zcode.z.ai/en) | Helped design the architecture, define how the modules interact and write the core code. | [Z.ai · @zai-org](https://github.com/zai-org) |
+| [DeepSeek](https://www.deepseek.com/) via [OpenCode](https://opencode.ai/docs/) | Helped reproduce and fix bugs, test changes, improve performance, integrate features and refine the interface. | [DeepSeek · @deepseek-ai](https://github.com/deepseek-ai) |
+| [Codex](https://openai.com/codex/) | Provided additional help with build log analysis, targeted code fixes, integration, performance checks and testing the interface for regressions. | [Codex agent](https://github.com/codex) · [OpenAI](https://github.com/openai) · [Codex repository](https://github.com/openai/codex) |
 
 The table identifies the tools documented in the launcher’s **Information** panel. The exact versions of GLM and DeepSeek were not recorded for every task. The links identify the providers and the Codex project. They do not imply a partnership or endorsement.
 
@@ -28,7 +28,7 @@ A provider profile identifies the organization behind a tool. A commit credit id
 
 The [Project Nativ toolchain](TECHNOLOGY.md) translates game instructions ahead of time. A native compiler builds the Windows executable. At launch, Reclassified selects the runtime for your edition and loads your local profile. No AI account, model download, subscription or API key is required to play.
 
-The launcher does not send your inputs, profiles, saves or trophy records to these AI providers. Firmware downloads, release checks and external trophy guides have separate [network behavior](TECHNOLOGY.md#local-data-and-network-access).
+The launcher does not send your inputs, profiles, saves or trophy records to these AI providers. The supporter list, firmware downloads, release checks and external trophy guides have separate [network behavior](TECHNOLOGY.md#local-data-and-network-access).
 
 ## How to read test claims
 
@@ -55,11 +55,7 @@ When a version is unknown, name the tool and leave the version unspecified. If a
 
 #### AI development tools
 
-<p><strong><a href="https://docs.z.ai/guides/overview/overview">GLM</a> (<a href="https://z.ai/">Z.ai</a>).</strong> The author used GLM models to explore the project structure, understand module dependencies and draft code changes.</p>
-
-<p><strong><a href="https://www.deepseek.com/">DeepSeek</a>.</strong> Assisted with reading existing code, comparing implementation options and investigating potential causes of errors. Specific GLM and DeepSeek model versions are not documented per task.</p>
-
-<p><strong><a href="https://openai.com/codex/">Codex</a> (<a href="https://openai.com/">OpenAI</a>).</strong> The author used Codex to generate and integrate code, run build scripts, inspect logs and test the interface. Project tools perform compilation. The author decides which changes to include.</p>
+<p>The launcher lists the tools under <strong>Information</strong>. ZCode and OpenCode identify the applications used to work with GLM and DeepSeek. The responsibilities above overlap. A role description does not identify who wrote an individual line of code.</p>
 
 <p><strong>Data and access.</strong> Playing requires no AI models, API keys or accounts with these services. The launcher does not send them controller input, profiles, saves or statistics. Provider terms govern the author’s use of development tools. Naming a provider implies no role in publishing or endorsing this project.</p>
 </details>

@@ -8,6 +8,24 @@
 
 ## Test results
 
+**December 29, 2026 · Windows launcher · Internal build 0.0.1**
+
+| Area | Verified locally | Remaining checks |
+| --- | --- | --- |
+| [Game startup](docs/Editions.md#launch-checks) | All 30 launches across four editions reached frame 489 and returned to the launcher. Each run used the matching data files for 1.00 or 1.02. | Playable missions and full playthroughs for each version |
+| [Archive selection](docs/Installation.md#3-import-the-game) | The same 40 metadata examples gave consistent results in folders, ZIP, 7z and RAR. The 44 Windows archive selections included Cyrillic and Japanese paths. | Other compression methods and archive tools |
+| [Game updates](docs/Installation.md#3-import-the-game) | Installed the Japanese base game from ZIP, 7z and single-volume RAR5. Applied the matching 1.02 update in the same format. Verified the installation after each restart. | Installation from other editions and standalone PKG files |
+| [First launch after an update](docs/Editions.md#launch-checks) | In a separate ZIP test, the installed launcher prepared shaders, ran 1.02 from the updated files and recorded one session on return. | A complete mission after upgrading |
+| [Profiles](docs/Profiles.md#resume-profile-setup) | A profile switch blocked stale reset, deletion and edition changes. Interrupted setup resumed after a restart. | Broader migration testing with older profiles |
+| [Color presets](docs/PLAYER.md#color-presets) | Checked Undo, Cancel, Reset and slot reuse after restart. Simulated missed replies and conflicting edits. | More profiles imported from older builds |
+| [Interface](docs/PLAYER.md) | Twelve screens across eight languages and five window sizes. All 120 QR checks in Information matched their destinations. | Additional displays, physical controllers and language review |
+| [Guide search](docs/PLAYER.md#searching-the-launcher-guide) | Searched for all 113 headings in eight languages at two window sizes. Checked the visible heading, keyboard shortcuts and the open topics after clearing the search. | More input methods and screen readers |
+| [Supporter board](docs/Projects.md#supporter-board) | Checked the public list and tested search, scrolling and reconnects with simulated entries. | Future live changes to the supporter list |
+| [Version check](docs/Installation.md#updates) | After a simulated lost reply, the next request completed and the launcher reported the local version status. We simulated remote responses. This build has no update source. | End-to-end update check against a real release |
+| [Resources](docs/Performance.md#launcher-resource-use) | Compared CPU and private memory on the same PC and repeated the minimize and restore test. | An 8 GB PC and longer sessions |
+
+The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and RAR5 stored the files without compression. The 7z archives used compression. The repository contains documentation and project resources only.
+
 - **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
 - **Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
 
@@ -25,6 +43,20 @@
 | Audio | Independent mute checks for voices, effects and menu music | Listening quality throughout the game |
 
 [Compare measurements](docs/Comparison.md) · [How to read package checks](docs/Editions.md#reading-the-table)
+
+## 2026-12-29
+
+- **[Game setup](docs/Installation.md)** now distinguishes a missing game, missing system software, shader preparation and a game ready to start. An incomplete firmware installation no longer counts as ready.
+- **[File selection](docs/Installation.md#3-import-the-game)** now checks each base game and update in an archive before accepting the selection. **Back** and **Next** stay available after an interrupted step in the setup wizard.
+- **[Profile and archive recovery](docs/Profiles.md)** keeps unfinished setup separate from completed profiles. Refreshing the active player invalidates a previous confirmation for another player. Existing exports are protected from accidental replacement.
+- **[Home screen](docs/Projects.md#supporter-board)** keeps the supporter board and multiplayer notice visible when the account menu opens. A failed refresh has its own message, separate from an empty list.
+- **[Menu music](docs/PLAYER.md#menu-music)** updates the progress indicator less often while muted. If loading fails after a period of silence, retrying now preserves your place in the track. When you seek by touch, only the first finger controls the preview. Canceling a drag keeps your original position.
+- **[Settings](docs/PLAYER.md#save-cancel-and-reset)** wait for a pending save or cancellation before you can make more changes. Switching languages as you return to the menu now saves your choice.
+- **[Display](docs/PLAYER.md#color-presets)** now lets you undo a rename without losing a previous color adjustment. Canceling on exit frees slots used only by unsaved presets.
+- **[Custom names](docs/Profiles.md#resume-profile-setup)** stay as you entered them when you change languages, even if a nickname or preset name matches a menu command.
+- **[HUD layouts](docs/PLAYER.md#hud-editor)** now check for the saved preset if the launcher loses the save confirmation. The vibration test also blocks duplicate clicks while it waits for a response.
+- **[Information](docs/Projects.md#developer)** includes the developer profile, [AI tools and their roles](docs/AI.md#tools-and-responsibilities), support options and current feature limitations in all eight launcher languages. The [search results](docs/PLAYER.md#searching-the-launcher-guide) now keep the selected heading visible when a long license loads. Version notes retain their original wording.
+- The [multiplayer schedule](docs/ROADMAP.md#multiplayer) is a plan for early to mid-2027. Online play is unavailable in this build.
 
 ## 2026-12-15
 

@@ -76,7 +76,7 @@ The developer has already compiled both runtimes. If the launcher asks you to pr
 | Desktop launcher | Selects a profile and manages local settings |
 | In-game menu | Exposes settings in the running session and shares them with the launcher |
 
-A successful compile tests the translation and toolchain. A package check tests the file that would be launched. A mission session exercises the runtime, input and rendering together. Each result answers a different question.
+A successful compile tests the translation and toolchain. A package check confirms the expected files are present. A [launch test](Editions.md#launch-checks) checks the selected runtime, session recording and return to the launcher. A mission session exercises input and rendering during gameplay. Each result answers a different question.
 
 ## Shader preparation
 
@@ -88,11 +88,19 @@ Project Nativ translates supported GXP programs to SPIR-V. A graphics pipeline c
 | --- | --- |
 | Search Information or view your profile | The WebView2 interface reads local content. |
 | Play offline | The active profile stores settings, saves and local records on the PC. |
-| Check for updates | If a release repository is configured, the launcher queries GitHub and compares versions locally. |
+| Refresh the [supporter board](Projects.md#supporter-board) | The launcher reads a public JSON file from GitHub without signing in. It keeps the last valid list locally. |
+| Download system software | If you choose **Download**, the launcher contacts Sony and verifies the file before installing it. You can also supply your own original PUP. |
+| Check for updates | This build reads the installed version locally. With an update repository configured, the launcher can check GitHub for the latest public release. The download button opens the release in your browser. |
 | Open an external guide | The system browser connects to the selected site. |
 | Export a profile | The launcher writes an unencrypted ZIP to the chosen destination. |
 
-The personal profile separates application settings. Other Windows users with access to the underlying files may be able to read them.
+The launcher checks the list the first time you open the home screen, about once an hour while it is visible and when your connection returns. If a check fails, the first retry is a minute later. Further attempts are spaced up to 15 minutes apart. Checks pause while the home screen is hidden.
+
+The local copy contains nicknames, subscription tiers and one-time amounts in rubles. The launcher leaves the list you are reading in place while you search or scan a QR code. Close the enlarged code and the expanded board to see a pending update.
+
+The request does not include your local nickname, game files, profile or payment details. The host can see the network address and request headers. A missing or invalid response does not block play.
+
+Local profiles keep each player's settings separate. Other Windows users with access to the underlying files may be able to read them.
 
 ## Credits and scope
 
@@ -155,7 +163,7 @@ Project Nativ translates its ARM and Thumb instructions into C ahead of time. A 
 
 [Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) was released for PlayStation Vita in 2012. Its short missions were designed for handheld play. **Operations** contains ten missions, **Time Trials** offers five timed challenges and **Hostiles** tests how long you can withstand successive waves. The original also featured multiplayer.
 
-Reclassified focuses on local play. Official servers, online account sign-in and PlayStation trophy synchronization are not implemented. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
+The current build supports local play. [Multiplayer is planned for early to mid-2027](ROADMAP.md#multiplayer). The date may change. The project does not currently connect to official game servers, sign in to an online account or sync PlayStation trophies. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
 
 ## Launcher reference
 
@@ -216,7 +224,7 @@ Reclassified focuses on local play. Official servers, online account sign-in and
 
 #### How shader compilation works
 
-<p><strong>GPU programs.</strong> For supported GXP programs, <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> translates graphics instructions to <a href="https://www.khronos.org/spir/">SPIR-V</a>. On Windows the <a href="https://www.vulkan.org/">Vulkan®</a> backend accepts this intermediate representation. Built-in image processing programs and shaders derived from game resources have different origins.</p>
+<p><strong>GPU programs.</strong> For supported GXP programs, <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a> translates graphics instructions to <a href="https://www.khronos.org/spirv/">SPIR-V</a>. On Windows the <a href="https://www.vulkan.org/">Vulkan®</a> backend accepts this intermediate representation. Built-in image processing programs and shaders derived from game resources have different origins.</p>
 
 <p><strong>Preparing pipelines.</strong> Drawing an object takes shaders and compatible render state. These form a graphics pipeline. The launcher prebuilds known combinations. The driver can reuse earlier compilation work on later runs.</p>
 
@@ -231,7 +239,7 @@ Reclassified focuses on local play. Official servers, online account sign-in and
 
 <p><strong>Windows build.</strong> <a href="https://www.python.org/">Python</a> and <a href="https://learn.microsoft.com/powershell/">PowerShell</a> scripts coordinate preparation and builds. <a href="https://llvm.org/">LLVM</a> and <a href="https://clang.llvm.org/">Clang</a> from <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> compile native code. The <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> shell uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET 8</a> and <a href="https://learn.microsoft.com/dotnet/desktop/winforms/">Windows Forms</a>. <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a> renders the local <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> interface.</p>
 
-<p><strong>Graphics and media.</strong> The project uses <a href="https://github.com/libsdl-org/SDL">SDL3</a> and <a href="https://www.vulkan.org/">Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> draws on published shader code and lookup tables. <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a> media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> coefficients from vgmstream. Actual package contents depend on platform and build.</p>
+<p><strong>Graphics and media.</strong> The project uses <a href="https://github.com/libsdl-org/SDL">SDL3</a> and <a href="https://www.vulkan.org/">Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> draws on published shader code and lookup tables. <a href="PLAYER.md#amd-fsr">AMD FSR</a> uses information from earlier frames. The current build supports FSR 3.1.6 and 2.3.4 without frame generation. <a href="https://github.com/TheLostPantheon/nativ">Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a> media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> coefficients from vgmstream. Actual package contents depend on platform and build.</p>
 
 <p><strong>Sources and notices.</strong> Upstream THIRD_PARTY.md records contributions derived from <a href="https://github.com/Vita3K/Vita3K">Vita3K</a>, the <a href="https://github.com/vitasdk">VitaSDK</a> identifier database and supporting libraries. SDL uses the <a href="https://www.zlib.net/">zlib</a> license and LibAtrac9 uses <a href="https://opensource.org/license/mit">MIT</a>. Consult each component for the applicable version, conditions and notice text.</p>
 
@@ -249,11 +257,11 @@ Reclassified focuses on local play. Official servers, online account sign-in and
 
 <p><strong>Build tools.</strong> The <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> toolchain contains LLVM/Clang, <a href="https://www.python.org/">Python 3.14</a> and <a href="https://github.com/libffi/libffi">libffi</a>. Their development package notices are included here, including <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> with <a href="https://llvm.org/">LLVM</a> exceptions. Running the built application requires no separate installation of these development tools.</p>
 
-<p><strong>Windows shell.</strong> The x64 build uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">Microsoft .NET</a> 8.0.34 and <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge WebView2</a> SDK 1.0.4370.26. The SDK connects the shell to the interface. The installed <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> updates separately and may have a different version. Build package notices and licenses appear at the end of this guide.</p>
+<p><strong>Windows shell.</strong> The x64 build uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">Microsoft .NET</a> 8.0.34 and <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge WebView2</a> SDK 1.0.4370.26. The SDK connects the shell to the interface. The installed <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> updates separately and may have a different version. See the <a href="Notices.md">component notices</a> for versions and license texts.</p>
 
-<p><strong><a href="https://www.7-zip.org/">7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>.</strong> The reference notice covers the external 7-Zip 26.05 archiver. Most code uses the <a href="https://www.gnu.org/licenses/lgpl-2.1.html">GNU LGPL</a>, with some parts under <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause</a>. The unRAR restriction applies to portions of the code, including a restriction on developing a compatible RAR compressor. Consult the installed version’s License.txt if different.</p>
+<p><strong><a href="https://www.7-zip.org/">7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>.</strong> The reference notice covers the external 7-Zip 26.05 archiver. Most code uses the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU LGPL</a>, with some parts under <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause</a>. The unRAR restriction applies to portions of the code, including a restriction on developing a compatible RAR compressor. Consult the installed version’s License.txt if different.</p>
 
-<p><strong>Images, compression and audio.</strong> The source tree includes <a href="https://github.com/nothings/stb">stb_image</a> and stb_image_write for image I/O with <a href="https://opensource.org/license/mit">MIT</a> and public domain alternatives. The <a href="https://www.zlib.net/">zlib</a> 1.3.1 notice gives Jean-loup Gailly and Mark Adler’s terms. The <a href="https://github.com/vgmstream/vgmstream">HE-VAG</a> coefficients from vgmstream are used under <a href="https://opensource.org/license/isc-license-txt">ISC</a>.</p>
+<p><strong>Images, compression and audio.</strong> The source tree includes <a href="https://github.com/nothings/stb">stb_image</a> and stb_image_write for image I/O with <a href="https://opensource.org/license/mit">MIT</a> and public domain alternatives. The <a href="https://www.zlib.net/">zlib</a> 1.3.1 notice gives Jean-loup Gailly and Mark Adler’s terms. The <a href="https://github.com/vgmstream/vgmstream">HE-VAG</a> coefficients from vgmstream are used under <a href="https://opensource.org/license/isc">ISC</a>.</p>
 </details>
 
 ---
