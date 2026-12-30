@@ -6,7 +6,7 @@
 
 <p align="left"><a href="https://github.com/VasyanVC"><picture><img src="../../docs/author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · 居住地 ロシア連邦&nbsp;<img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / クリメア共和国&nbsp;<img src="../../docs/marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / 英雄都市セヴァストポリ&nbsp;<img src="../../docs/marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/>。私は 20～35 歳の個人開発者です。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は私にとって初めてのプロジェクトです。 経済学と金融を専門に学びました。<br><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../docs/nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、<a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版『<a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../../docs/marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>』をほかのプラットフォームに移植します。</p>
 
-<p align="center"><sub><a href="#boostyでの支援"><picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🎮&nbsp;PC 版の変更点</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
+<p align="center"><sub><a href="#boostyでの支援"><picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#現在利用できる機能">✅&nbsp;現在利用できる機能</a> · <a href="#互換性">🖥️&nbsp;互換性</a><br><a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
 ## Boostyでの支援
 
@@ -49,8 +49,6 @@
 > **初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br><picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版は現在、内部テスト中です。リポジトリの ZIP ファイルにはドキュメントとプロジェクトの関連資料のみが含まれています。 [ダウンロードできるものは？](SUPPORT.md#よくある質問)
 >
 > **ゲームとファームウェアは付属しません。** [ご自身で正規に購入したゲームのコピー](docs/Installation.md#1-手持ちのゲームのエディションを確認する)と[未改変の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)を使用してください。将来は 3.74 以降への対応を目指していますが、現行版で使用できるのは **3.74 のみ**です。
-
-<p align="center"><sub><a href="#boostyでの支援">🤝&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#現在利用できる機能">✅&nbsp;現在利用できる機能</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
 ## PC 版の変更点
 

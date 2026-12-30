@@ -402,6 +402,10 @@ for code in languages:
     # The QR code is shared. Only the single payment action should bypass the profile.
     creator = 'https://boosty.to/vasyanvc'
     donation = creator + '/donate'
+    menus = [line for line in docs[localized(code, 'README.md')].splitlines()
+             if line.startswith('<p align="center"><sub>') and 'href="#' in line]
+    if len(menus) != 1 or len(set(re.findall(r'href="#([^"]+)"', menus[0]))) != 7:
+        errors.append((code, 'keep one menu with seven distinct section links on the home page'))
     choices = re.findall(r'<th width="337" align="center"><a href="([^"]+)"', docs[localized(code, 'README.md')])
     if choices != [creator, donation]:
         errors.append((code, 'check monthly subscription and one-time donation destinations'))
