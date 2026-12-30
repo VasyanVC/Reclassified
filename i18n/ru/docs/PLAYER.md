@@ -1,6 +1,6 @@
 # Руководство игрока
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/PLAYER.md) **[<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](PLAYER.md)** [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/PLAYER.md)
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](PLAYER.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/PLAYER.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/PLAYER.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#с-чего-начать) › [Все руководства](README.md) › [🎛️ Настройки игрока](README.md#настройки-игрока)</sub>
 
@@ -374,6 +374,8 @@
 
 <p><strong>Каталог.</strong> Поиск помогает найти элемент по названию. Звезда добавляет его в избранное, а значок глаза отвечает за видимость в игре. Если убрать элемент из избранного, он останется в общем каталоге и сохранит настройку видимости.</p>
 
+<p>Маркер убийства включается отдельно. Чтобы переместить оба маркера, выберите «Маркер попадания». У индикатора стойки свои настройки положения и масштаба.</p>
+
 <p><strong>Работа на кадре.</strong> Выберите элемент, переместите его и настройте масштаб. Для точного размещения используйте сетку и полноэкранный просмотр. Плавающую панель можно свернуть или отодвинуть за заголовок, если она закрывает часть кадра.</p>
 
 <p><strong>Подсказки и кнопки.</strong> Проверьте размер и непрозрачность значков, сообщения о взаимодействии и подсказку пропуска заставки. Сравните короткий и длинный текст. Некоторые уведомления появляются только при определённом событии, даже если их видимость включена.</p>
@@ -385,6 +387,12 @@
 <p><strong>Подсказки.</strong> Значок действия связан с назначением в текущей раскладке. Для редактирования позиции выберите соответствующую группу HUD. При настройке масштаба оставьте пространство для длинных названий, чисел и обозначений кнопок. Проверьте выбранное оформление в разных режимах.</p>
 
 <p><strong>Кратковременные элементы.</strong> Уведомления о смене снаряжения, предупреждения и подсказки для взаимодействия появляются в ответ на события в игре. Если включить элемент, он появится при соответствующем событии. В редакторе образец может оставаться видимым постоянно, чтобы его было удобно перемещать.</p>
+
+<p>Когда игра засчитывает вам убийство противника, в версии 1.02 прицел или маркер попадания ненадолго становится красным. При обычном попадании такой вспышки нет.</p>
+
+<p>При смене стойки примерно на секунду появляются силуэт и значок назначенной кнопки. Силуэт показывает новую позу и может отличаться у разных персонажей.</p>
+
+<p>После смены оружия примерно на две секунды появляются оба слота. Активное оружие выделено ярче.</p>
 
 <p>Видеоролики. Для пропуска текущего ролика удерживайте указанную кнопку, пока кольцо не заполнится. Если отпустить кнопку раньше, отсчёт отменится. При повторном удержании скрытая подсказка снова появится.</p>
 </details>
@@ -404,3 +412,5 @@
 ---
 
 <sub>[↑ Назад к разделу «🎛️ Настройки игрока»](README.md#настройки-игрока) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>
+
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](PLAYER.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/PLAYER.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/PLAYER.md)

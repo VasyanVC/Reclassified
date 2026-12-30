@@ -260,7 +260,7 @@ if re.search(r'\b2027\b', plain_reader):
     errors.append(('Information.txt', 'review the superseded release window'))
 
 # The launcher routes keep readers in the same section when they switch languages.
-languages = ('en', 'ru', 'de', 'fr', 'es', 'it', 'pl', 'ja')
+languages = ('ru', 'en', 'de', 'fr', 'es', 'it', 'pl', 'ja')
 guides = root / 'docs/guide'
 # Each page opens its own translations. A normal article link must stay in the
 # chosen language, even when it targets a section rather than a whole file.
@@ -274,9 +274,38 @@ def literals(content):
 def localized(code, name):
     return root / name if code == 'en' else root / 'i18n' / code / name
 
-def nav_links(page, content):
-    return [resolve(page.parent, unquote(ref))
-            for ref in re.findall(r'</kbd>\]\(([^)]+)\)', content)]
+flags = "ru gb de fr es it pl jp".split()
+names = "Русский English Deutsch Français Español Italiano Polski 日本語".split()
+
+def language_rows(content):
+    return [line for line in content.splitlines()
+            if 'width="18" height="12"' in line and 'marks/ru.svg' in line]
+
+def switches(row, code):
+    items = row.split(' · ')
+    if len(items) != len(languages):
+        return []
+    refs = []
+    for item, lang, name, flag in zip(items, languages, names, flags):
+        current = code == lang
+        label = name + ('&nbsp;✓' if current else '')
+        marker = '**' if current else ''
+        match = re.fullmatch(
+            re.escape(marker) + r'\[<img src="(?:\.\./|docs/)*marks/' + flag +
+            r'\.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;' +
+            label + r'\]\(([^)]+)\)' + re.escape(marker), item)
+        if not match:
+            return []
+        refs.append(match[1])
+    return refs
+
+def check_controls(page, content, code, count):
+    rows = language_rows(content)
+    if (len(rows) != count or rows[0] != rows[-1] or
+            not content.rstrip().endswith(rows[-1]) or
+            not all(switches(row, code) for row in rows)):
+        errors.append((page.name, code, 'check language order, active language and footer'))
+    return rows
 
 articles = [p.relative_to(root) for p in docs if p.parent in (root, root / 'docs')]
 for article in articles:
@@ -285,7 +314,9 @@ for article in articles:
         page = localized(code, article)
         text = docs.get(page, '')
         expected = [localized(lang, article) for lang in languages]
-        if nav_links(page, text) != expected or text.count('**[<kbd><img ') != 1:
+        rows = check_controls(page, text, code, 2)
+        links = switches(rows[0], code) if rows else []
+        if [resolve(page.parent, unquote(ref)) for ref in links] != expected:
             errors.append((code, str(article), 'wrong language control'))
         if re.findall(r'^#{1,6} ', original, re.M) != re.findall(r'^#{1,6} ', text, re.M):
             errors.append((code, str(article), 'heading structure changed'))
@@ -345,6 +376,9 @@ print('Checked', len(articles), 'articles in', len(languages), 'languages')
 for code in languages:
     page = guides / (code + '.md')
     text = docs.get(page, '')
+    controls = check_controls(page, text, code, 12)
+    if controls:
+        text = text.rstrip().removesuffix(controls[-1])
     groups = re.split(r'^## (.+)$', text, flags=re.M)
     counts = [len(re.findall(r'^### ', block, re.M)) for block in groups[4::2]]
     if counts != list(sections.values()):
@@ -352,7 +386,12 @@ for code in languages:
     if len(re.findall(r'\(\.\./NOTICES\.txt#L\d+\)', text)) != 25:
         errors.append((page.name, 'check original notices'))
     for i, block in enumerate([groups[0], *groups[4::2]]):
-        links = re.findall(r'</kbd>\]\(([a-z]+)\.md(#[^)]*)?\)', block)
+        links = []
+        for row in language_rows(block):
+            for target in switches(row, code):
+                match = re.fullmatch(r'([a-z]+)\.md(#[^)]*)?', target)
+                if match:
+                    links.append((match[1], match[2] or ''))
         if [lang for lang, _ in links] != list(languages):
             errors.append((page.name, i, 'missing language switch'))
         for lang, ref in links:

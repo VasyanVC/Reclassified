@@ -2,7 +2,7 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › Information</sub>
 
-**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](Information.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/Information.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/Information.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/Information.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/Information.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/Information.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/Information.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/Information.md)
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Information.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Information.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Information.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Information.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Information.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Information.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Information.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Information.md)
 
 📚 [Full guide](guide/en.md)
 
@@ -33,7 +33,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Compatibility and performance
 
-<sub>[Read this section in plain text](Information.txt#L164)</sub>
+<sub>[Read this section in plain text](Information.txt#L167)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -46,7 +46,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>[Read this section in plain text](Information.txt#L283)</sub>
+<sub>[Read this section in plain text](Information.txt#L286)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L592)</sub>
+<sub>[Read this section in plain text](Information.txt#L605)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L845)</sub>
+<sub>[Read this section in plain text](Information.txt#L870)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L951)</sub>
+<sub>[Read this section in plain text](Information.txt#L976)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1127)</sub>
+<sub>[Read this section in plain text](Information.txt#L1160)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1211)</sub>
+<sub>[Read this section in plain text](Information.txt#L1244)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1473)</sub>
+<sub>[Read this section in plain text](Information.txt#L1506)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,10 +173,12 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L1998)</sub>
+<sub>[Read this section in plain text](Information.txt#L2031)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 
 ---
 
 <sub>[↑ Sections](#sections) · [All guides](README.md) · [Report a documentation issue](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
+
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Information.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Information.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Information.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Information.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Information.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Information.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Information.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Information.md)

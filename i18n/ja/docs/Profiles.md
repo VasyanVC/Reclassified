@@ -1,6 +1,6 @@
 # プロフィール、セーブデータ、トロフィー
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Profiles.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Profiles.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/Profiles.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Profiles.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Profiles.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Profiles.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Profiles.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](Profiles.md)**
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Profiles.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Profiles.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Profiles.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Profiles.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Profiles.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Profiles.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Profiles.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](Profiles.md)**
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🎛️ プレイヤー設定](README.md#プレイヤー設定)</sub>
 
@@ -206,15 +206,21 @@
 
 <p><strong>使用中のプロフィール。</strong> 27 種類のアバターから選べます。ランチャーとオーバーレイでプレイヤー名とアバターを確認してください。プロフィールの切り替え前にゲームを終了します。操作、映像、音声、HUD レイアウト、成績、セーブデータは選択中のプロフィールに保存されます。同じ PC 上のプロフィール間で準備済みのゲームファイルを共用できます。</p>
 
+<p>プロフィールの横にある歯車アイコンから「プロフィール設定」を開きます。「編集」を選び、ニックネームやアバターを変更して保存します。ここではプレイ時間や統計も確認できます。</p>
+
 <p><a href="#プロフィールの設定を再開する">設定の再開</a>。別のプロフィールを追加するときは、「次へ」を選んで名前を保存します。その後で設定を中断した場合、ランチャーは最後に保存した手順から再開します。「キャンセル」を選んだ後、「続行」で設定に戻り、「中断」で作成途中のプロフィールを破棄します。プロフィールをインポートした後は、同じアーカイブを再び開く前にプレイヤー一覧を確認してください。</p>
 
 <p><strong>エクスポートとインポート。</strong> エクスポートするとプロフィールの ZIP が作成されます。新しいファイル名を選んでください。既存のアーカイブは上書きされません。個人設定、名前、進行状況が含まれる場合があるため、非公開のバックアップとして保管してください。インポート前にアーカイブの出所を確認し、インポート後はセーブデータやプリセットを引き続き使えるか確認します。</p>
+
+<p>「転送」で ZIP ファイルをインポートすると、別のプロフィールが作成され、そのプロフィールに切り替わります。ニックネームがすでに使われている場合は、末尾に番号が付きます。既存のプロフィールの設定は変わりません。</p>
 
 <p><strong>リセットと削除。</strong> 進行状況をリセットすると、ゲームの成績やトロフィーが初期化されます。個別の設定は各メニューでリセットしてください。プロフィールを削除すると、選択したプロフィールのデータがすべて削除されます。最後のプロフィールを削除する前に、別のプロフィールを作成してください。</p>
 
 #### プロフィールのアーカイブに含まれるデータ
 
 <p><strong>ファイル選択。</strong> エクスポートの対象はプロフィールの形式で指定された移行用ファイルです。セーブデータ、ローカルのトロフィー、設定、HUD のプリセット、統計情報などが含まれます。ゲームライブラリとシステムソフトウェアのインストーラーは含まれません。</p>
+
+<p>選択したアバター、ボタンの割り当て、保存済みのグラフィックプリセット、プレイ時間のデータがあれば、これらも ZIP ファイルに含まれます。インポート後は、選択されているモニター、音声出力デバイス、コントローラーを確認してください。</p>
 
 <p><strong>インポート時の確認。</strong> ZIP には、形式のバージョン、タイトル ID、プロフィール名、ファイルサイズ、<a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> ハッシュ値を記載したマニフェストがあります。インポート時にアーカイブの構造、必須項目の有無、マニフェストとの整合性を確認します。重複する項目や想定外の項目があるとインポートできません。</p>
 
@@ -310,3 +316,5 @@
 ---
 
 <sub>[↑ プレイヤー設定に戻る](README.md#プレイヤー設定) · [ガイド一覧](README.md) · [サポート](../SUPPORT.md#症状別の対処法)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Profiles.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Profiles.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Profiles.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Profiles.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Profiles.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Profiles.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Profiles.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](Profiles.md)**

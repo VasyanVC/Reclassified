@@ -1,6 +1,6 @@
 # First launch by edition
 
-**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](Setup.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/Setup.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/Setup.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/Setup.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/Setup.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/Setup.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/Setup.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/Setup.md)
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Setup.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Setup.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Setup.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Setup.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Setup.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Setup.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Setup.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Setup.md)
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
@@ -20,7 +20,7 @@ Normal play works on 1.00. Offline practice requires the matching 1.02 update. F
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan | [🚀 Launch](#pcsg00135-100) | [🚀 Launch](#pcsg00135-102) |
 
 🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>
-🎮 **Mission** · A tester reached gameplay. Full playthroughs have yet to be verified.
+🎮 **Mission** · A tester reached gameplay. The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.
 
 <sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>
 
@@ -375,3 +375,5 @@ Review your notes before copying them into the issue form.
 </details>
 
 <sub>[↑ Back to editions](#choose-your-copy) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>
+
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Setup.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Setup.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Setup.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Setup.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Setup.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Setup.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Setup.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Setup.md)

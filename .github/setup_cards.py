@@ -179,15 +179,15 @@ def guide_marks(text):
 
 
 def language_buttons():
-    codes = "en ru de fr es it pl ja".split()
-    flags = "gb ru de fr es it pl jp".split()
-    names = "English Русский Deutsch Français Español Italiano Polski 日本語".split()
+    codes = "ru en de fr es it pl ja".split()
+    flags = "ru gb de fr es it pl jp".split()
+    names = "Русский English Deutsch Français Español Italiano Polski 日本語".split()
     links = []
     for code, flag, name in zip(codes, flags, names):
-        key = (f'<kbd><img src="marks/{flag}.svg" width="18" height="12" '
-               f'align="absmiddle" alt=""/>&nbsp;{name}</kbd>')
-        links.append(f"**[{key}](Setup.md)**" if code == "en" else f"[{key}](../i18n/{code}/docs/Setup.md)")
-    return " ".join(links)
+        key = (f'<img src="marks/{flag}.svg" width="18" height="12" '
+               f'align="absmiddle" alt=""/>&nbsp;{name}')
+        links.append(f"**[{key}&nbsp;✓](Setup.md)**" if code == "en" else f"[{key}](../i18n/{code}/docs/Setup.md)")
+    return " · ".join(links)
 
 
 def guide():
@@ -201,7 +201,7 @@ def guide():
         "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Find your title ID and select the link under your game version to open the corresponding checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
         "🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>",
-        "🎮 **Mission** · A tester reached gameplay. Full playthroughs have yet to be verified.", "",
+        "🎮 **Mission** · A tester reached gameplay. The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.", "",
         *(["📦 **Package** · Only the package was checked.", ""] if any(row[6] == "No launch record" for row in rows) else []),
         "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
     ]
@@ -221,6 +221,7 @@ def guide():
                   "</details>", ""])
     parts.extend(card(row) for row in rows)
     parts.extend(["<sub>[↑ Back to editions](#choose-your-copy) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>", ""])
+    parts.extend([language_buttons(), ""])
     return guide_marks("\n".join(parts))
 
 

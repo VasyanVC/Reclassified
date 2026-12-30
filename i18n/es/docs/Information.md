@@ -2,7 +2,7 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › Información</sub>
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Information.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Information.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/Information.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Information.md) **[<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](Information.md)** [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Information.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Information.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Information.md)
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · **[<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)
 
 📚 [Guía completa](../../../docs/guide/es.md)
 
@@ -33,7 +33,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L181)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L183)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -46,7 +46,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L303)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L305)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L648)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L659)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L936)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L960)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1053)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1077)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1254)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1286)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1354)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1386)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1648)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1680)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,10 +173,12 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L2255)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L2287)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 
 ---
 
 <sub>[↑ Secciones](#secciones) · [Todas las guías](README.md) · [Avisar de un error en la documentación](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · **[<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)

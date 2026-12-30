@@ -1,10 +1,10 @@
 # Entwicklungsplan
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](ROADMAP.md)** [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/ROADMAP.md)
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/ROADMAP.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](ROADMAP.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/ROADMAP.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🧩 Projektreferenz](README.md#projektreferenz)</sub>
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 ist die einzige Plattform, die derzeit intern getestet wird. Es wurden noch keine Veröffentlichungstermine bekannt gegeben. In der Tabelle findest du Aufgaben nach Status. Die Nummern kennzeichnen die Aufgaben und geben keine Reihenfolge der Veröffentlichungen vor.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 ist die einzige Plattform, die derzeit intern getestet wird. Für andere Plattformen wurden noch keine Veröffentlichungstermine bekannt gegeben. In der Tabelle findest du Aufgaben nach Status. Die Nummern kennzeichnen die Aufgaben und geben keine Reihenfolge der Veröffentlichungen vor.
 
 [📋 Tabelle nach Bereich](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Aufgabenübersicht nach Status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Plattformen](#reihenfolge-der-plattformen) · [🌐 Mehrspielermodus](#mehrspielermodus) · [Testverlauf](../CHANGELOG.md#testergebnisse)
 
@@ -97,7 +97,7 @@ An einem echten Controller die Erkennung, die angezeigten Tastenhinweise und die
 
 **Noch zu prüfen** · Editionen
 
-Für jeden Durchlauf Edition, Patch, Operation und Reproduzierbarkeit dokumentieren.
+Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist. Dokumentiere bei jedem Durchlauf die Edition, den Patch, die Operation und ob sich das Ergebnis reproduzieren ließ.
 
 [Nachweise und Kontext](Installation.md) · [Verwandte Aufgabe 2](#2-vier-editionen-in-je-zwei-versionen-prüfen)
 
@@ -159,7 +159,7 @@ Nach Abschluss der Phase für <picture><img src="../../../docs/nintendoswitch-mi
 
 **Noch zu prüfen** · Veröffentlichung
 
-Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellcodes und Auswirkungen auf den Datenschutz prüfen. Auf einem frisch eingerichteten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-PC ausschließlich das vorgesehene Paket, die eigene Spielkopie und die eigene Systemsoftware des Spielers verwenden. Ohne Zugriff auf die Entwicklungsordner den ersten Start, die Profilerstellung, die Vorbereitung, den Start über „Spielen“ und die Rückkehr zum Launcher testen. Für die öffentliche Version steht noch kein Erscheinungstermin fest.
+**Erste öffentliche Version 0.0.1 • für den 30. Dezember 2026 geplant**<br>Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellcodes und Auswirkungen auf den Datenschutz prüfen. Auf einem frisch eingerichteten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-PC ausschließlich das vorgesehene Paket, die eigene Spielkopie und die eigene Systemsoftware des Spielers verwenden. Ohne Zugriff auf die Entwicklungsordner den ersten Start, die Profilerstellung, die Vorbereitung, den Start über „Spielen“ und die Rückkehr zum Launcher testen.
 
 [Nachweise und Kontext](Rights.md)
 
@@ -170,3 +170,5 @@ Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellc
 ---
 
 <sub>[↑ Zurück zur Projektreferenz](README.md#projektreferenz) · [Alle Anleitungen](README.md) · [Hilfe erhalten](../SUPPORT.md#fehler-nach-symptom-suchen)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/ROADMAP.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](ROADMAP.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/ROADMAP.md)

@@ -1,6 +1,6 @@
 # Profile, Spielstände und Trophäen
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Profiles.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Profiles.md) **[<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](Profiles.md)** [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Profiles.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Profiles.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Profiles.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Profiles.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Profiles.md)
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Profiles.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Profiles.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](Profiles.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Profiles.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Profiles.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Profiles.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Profiles.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Profiles.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🎛️ Spielereinstellungen](README.md#spielereinstellungen)</sub>
 
@@ -206,15 +206,21 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 
 <p><strong>Aktives Profil.</strong> Wähle aus 27 Avataren. Prüfe den Spielernamen und das Porträt im Launcher und im Overlay. Beende das Spiel, bevor du das Profil wechselst. Steuerung, Bild, Ton, HUD-Layouts, Ergebnisse und Spielstände gehören zum ausgewählten Profil. Profile auf demselben PC können die vorbereiteten Spieldateien gemeinsam nutzen.</p>
 
+<p>Öffne über das Zahnradsymbol die Profileinstellungen. Wähle „Bearbeiten“, ändere deinen Spitznamen oder Avatar und klicke auf „Speichern“. Hier kannst du auch deine Spielzeit und Spielstatistiken einsehen.</p>
+
 <p><a href="#profileinrichtung-fortsetzen">Einrichtung fortsetzen</a>. Wenn du ein weiteres Profil anlegst, wähle „Weiter“, um den Namen zu speichern. Nach einer Unterbrechung setzt der Launcher die Einrichtung dann beim letzten gespeicherten Schritt fort. Wähle „Abbrechen“ und dann „Fortfahren“, um die Einrichtung fortzusetzen, oder „Beenden“, um das unfertige Profil zu verwerfen. Prüfe nach dem Import die Spielerliste, bevor du dasselbe Archiv erneut öffnest.</p>
 
 <p><strong>Export und Import.</strong> Beim Export entsteht ein ZIP-Archiv des Profils. Wähle einen neuen Dateinamen. Vorhandene Archive bleiben unverändert. Das Archiv kann persönliche Einstellungen, Namen und Spielfortschritt enthalten. Bewahre es als private Sicherung auf. Prüfe vor dem Import die Herkunft des Archivs und danach, ob deine Spielstände und Vorlagen noch verfügbar sind.</p>
+
+<p>Wenn du unter „Übertragung“ eine ZIP-Datei importierst, erstellt der Launcher ein separates Profil und aktiviert es. Ist der Spitzname bereits vergeben, hängt der Launcher eine Zahl an. Die Einstellungen bestehender Profile bleiben erhalten.</p>
 
 <p><strong>Zurücksetzen und Löschen.</strong> Das Zurücksetzen des Fortschritts betrifft Spielergebnisse und Trophäen. Einzelne Einstellungen setzt du im jeweiligen Menü zurück. Beim Löschen wird das gesamte ausgewählte Profil entfernt. Lege vor dem Löschen des letzten Profils ein neues an.</p>
 
 #### Inhalt eines Profilarchivs
 
 <p><strong>Dateiauswahl.</strong> Beim Export werden die im Profilformat vorgesehenen übertragbaren Dateien zusammengestellt. Dazu können Spielstände, lokale Trophäen, Einstellungen, HUD-Voreinstellungen und Statistiken gehören. Das Archiv enthält weder die Spielbibliothek noch das Installationsprogramm der Systemsoftware.</p>
+
+<p>Die ZIP-Datei enthält auch die Auswahl deines Avatars, deine Tastenbelegung, gespeicherte Grafikvoreinstellungen und deine Spielzeit, sofern diese Daten vorliegen. Prüfe nach dem Import, welcher Bildschirm, welches Audioausgabegerät und welcher Controller ausgewählt sind.</p>
 
 <p><strong>Prüfungen beim Import.</strong> Die ZIP-Datei enthält ein Manifest mit Formatversion, Titel-ID, Profilname, Dateigrößen und <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a>-Hashwerten. Beim Import werden Struktur, erforderliche Einträge und Übereinstimmung mit dem Manifest geprüft. Doppelte und unerwartete Einträge werden abgelehnt.</p>
 
@@ -310,3 +316,5 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 ---
 
 <sub>[↑ Zurück zu den Spielereinstellungen](README.md#spielereinstellungen) · [Alle Anleitungen](README.md) · [Hilfe erhalten](../SUPPORT.md#fehler-nach-symptom-suchen)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Profiles.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Profiles.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](Profiles.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Profiles.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Profiles.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Profiles.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Profiles.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Profiles.md)

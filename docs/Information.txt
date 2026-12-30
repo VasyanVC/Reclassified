@@ -65,6 +65,8 @@ unavailable.
 
 Launcher. Create profiles with separate saves and settings. Search the guide, control
 background music and view the supporter board. Update checks require a configured source.
+Choose from 27 avatars and track play time. You can transfer a profile with its settings and
+progress in a ZIP file.
 
 Game setup. Import your own files, match the update to the edition and choose a language
 available in that region. Open the database to find game files, saves and logs.
@@ -101,7 +103,8 @@ support gyro aiming and vibration.
 
 HUD and overlay. Preview the HUD in different modes. Move, resize or hide elements and save
 your layouts. Assign a shortcut to open the overlay and change settings while the game keeps
-running.
+running. A brief red flash confirms an elimination in 1.02. The stance indicator shows when
+you stand, crouch or go prone.
 
 Trophies. Filter the 34 original trophies by grade or status, check progress where available
 and open a guide. Unlocks stay in the profile and do not sync with PlayStation Network.
@@ -286,16 +289,26 @@ GETTING STARTED
 
 11  First launch and personalization
 
-When you first start the launcher or create a profile, choose an avatar and a menu language.
-Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no
-spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at
-least one uppercase letter, one digit and one of these symbols.
+1 · Create profile When you first start the launcher or create a profile, choose an avatar and
+a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24
+characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? .
+_ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an
+unused nickname. Uppercase and lowercase letters count as the same name. Select Next to save
+your profile and continue.
 
-The nine segments at the bottom show your progress. After naming your profile, set up display,
-graphics, sound, controls and HUD, then review game files, optional cheats and information.
+2–6 · Display → Graphics → Sound → Controls → Interface (HUD) Use Back and Next to move
+between steps. If prompted, save the changes you want to keep. After saving your nickname, you
+can close the launcher and resume at the last saved step.
 
-Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the
-launcher resumes setup. Select Create profile to open the main menu.
+7 · Game setup If you don’t have your files yet, leave the fields unchanged and select Next.
+If you selected files, Next applies your choices. You can reopen Game setup below Play in the
+main menu.
+
+8–9 · Cheats → Information Cheats are optional. On the Information screen, select Create
+profile to open the main menu.
+
+Check the game and system software, then prepare shaders. If Play is still unavailable, follow
+the steps listed below it.
 
 The first profile is required. To discard an additional profile during setup, select Cancel
 below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check
@@ -788,6 +801,9 @@ neither starts a mission nor unlocks it in the profile.
 Catalog. Search by element name. The star controls favorites and the eye controls game
 visibility. Removing a favorite leaves it in the full catalog with its visibility unchanged.
 
+You can toggle the elimination marker separately. Move the hit marker to position both
+markers. The stance indicator has its own position and scale.
+
 Editing on the frame. Select, move and scale an element. Use the grid and fullscreen view for
 fine placement. Collapse the floating panel or drag its header away from the area you are
 editing.
@@ -811,6 +827,15 @@ the layout across game modes.
 Transient elements. Equipment changes, warnings and interactions follow game events. Enabling
 an element allows it to appear when triggered. The editor may keep a sample visible so you can
 position it.
+
+In 1.02, the reticle or hit marker briefly turns red when the game credits you with an enemy
+kill. A normal hit does not trigger this flash.
+
+When your stance changes, a silhouette and the assigned button appear for about a second. The
+silhouette shows your new stance and can vary by character.
+
+When you switch weapons, both slots appear for about two seconds. The active weapon is
+highlighted.
 
 Videos. Hold the indicated button until the outline fills. Release early to cancel.
 
@@ -955,7 +980,9 @@ SAVES
 42  Profiles, archives and reset
 
 Choose from 27 avatars. The launcher and overlay show the active player’s name and portrait.
-Exit the game before switching profiles.
+Exit the game before switching profiles. Open the profile settings with the gear icon. Select
+Edit to change your nickname or portrait, then save. You can also check play time and
+statistics here.
 
 When adding another profile, select Next to save the name. If setup is interrupted after that,
 the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume
@@ -968,7 +995,9 @@ shared prepared game files.
 
 Export and import. Export creates a ZIP file with your profile name, settings and progress.
 Choose a new filename. The launcher leaves existing archives untouched. Keep the backup
-private. After importing it, check your saves and presets.
+private. After importing it, check your saves and presets. Under Transfer, importing a ZIP
+creates a separate profile and makes it active. If the name is taken, the launcher adds a
+number. Existing profiles keep their settings.
 
 Reset and deletion. Resetting progress affects game results and trophies. Reset individual
 settings from their own menus. Deletion affects the entire selected profile. If you have only
@@ -982,6 +1011,10 @@ progress does
 File selection. Export collects the portable files defined by the profile format. They can
 include saves, local trophies, settings, HUD presets and statistics. The profile archive does
 not transfer the game library or system software installer.
+
+The ZIP also carries your avatar selection, button bindings, saved graphics presets and play
+time when available. After importing, check which display, audio device and controller are
+selected.
 
 Import checks. The ZIP contains a manifest with format version, title ID, profile name, sizes
 and SHA-256 hashes. Import checks the structure, required entries and consistency with the

@@ -1,6 +1,6 @@
 # プレイヤーガイド
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/PLAYER.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/PLAYER.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](PLAYER.md)**
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/PLAYER.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/PLAYER.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](PLAYER.md)**
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🎛️ プレイヤー設定](README.md#プレイヤー設定)</sub>
 
@@ -374,6 +374,8 @@
 
 <p><strong>カタログ。</strong> 要素名で検索できます。星のアイコンでお気に入りを切り替え、目のアイコンでゲーム内の表示を切り替えます。お気に入りから外しても、要素は一覧に残り、表示設定も変わりません。</p>
 
+<p>「撃破マーカー」は個別にオンとオフを切り替えられます。「ヒットマーカー」を動かすと、両方のマーカーが一緒に移動します。「姿勢表示」の位置と大きさは個別に調整できます。</p>
+
 <p><strong>プレビュー画面での編集。</strong> 要素を選んで移動し、大きさを調整します。細かい位置合わせにはグリッドと全画面表示を使ってください。フローティングパネルは折りたたむか、見出しをドラッグして編集中の領域の外に移動できます。</p>
 
 <p><strong>操作ガイドとボタン。</strong> ボタンの大きさと不透明度、操作時のメッセージ、スキップの案内を確認してください。短いラベルと長いラベルを比べてみてください。表示を有効にしても、特定の出来事が起きたときだけ表示される通知があります。</p>
@@ -385,6 +387,12 @@
 <p><strong>操作ガイド。</strong> 操作アイコンは現在のボタン割り当てに合わせて変わります。対応する HUD グループで位置を調整してください。拡大・縮小するときは、長い名前や数字、キーの記号が収まる余白を確保し、各ゲームモードで配置を確認してください。</p>
 
 <p><strong>一時的に表示される要素。</strong> 装備変更の表示、警告、操作案内はゲーム内の出来事に応じて表示されます。要素を有効にすると、条件を満たしたときに表示されます。エディターでは位置を調整しやすいように表示例が残ることがあります。</p>
+
+<p>バージョン 1.02 では、敵の撃破が自分の戦果として記録されると、クロスヘアまたはヒットマーカーが一瞬赤くなります。攻撃が命中しただけでは赤くなりません。</p>
+
+<p>姿勢を変えると、キャラクターのシルエットと割り当てたボタンのアイコンが約 1 秒間表示されます。シルエットは変更後の姿勢を示し、キャラクターによって形が異なる場合があります。</p>
+
+<p>武器を切り替えると、両方の武器スロットが約 2 秒間表示されます。使用中の武器は明るく表示されます。</p>
 
 <p><strong>動画。</strong> 表示されたボタンをリングがいっぱいになるまで長押しすると、現在の映像をスキップできます。途中で離すとカウントダウンが取り消されます。案内が消えても、再び長押しすると表示されます。</p>
 </details>
@@ -404,3 +412,5 @@
 ---
 
 <sub>[↑ プレイヤー設定に戻る](README.md#プレイヤー設定) · [ガイド一覧](README.md) · [サポート](../SUPPORT.md#症状別の対処法)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/PLAYER.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/PLAYER.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](PLAYER.md)**

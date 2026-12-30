@@ -1,6 +1,6 @@
 # PS Vita から Windows へ
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/TECHNOLOGY.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](TECHNOLOGY.md)**
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/TECHNOLOGY.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](TECHNOLOGY.md)**
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🧩 プロジェクト資料](README.md#プロジェクト資料)</sub>
 
@@ -152,7 +152,7 @@ PC に保存される一覧には、ニックネーム、定期購読のプラ�
 
 <p><strong>オリジナル版。</strong> <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。</p>
 
-<p><strong>ランチャー。</strong> プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。</p>
+<p><strong>ランチャー。</strong> プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。</p>
 
 <p><strong>ゲームの準備。</strong> お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。</p>
 
@@ -174,7 +174,7 @@ PC に保存される一覧には、ニックネーム、定期購読のプラ�
 
 <p><strong>コントローラー。</strong> コントローラーのレイアウトを選ぶか、ボタンを自由に割り当てられます。マウスとコントローラーを自動で切り替えられます。スティックの動作をテストし、デッドゾーンを調整できます。対応機種ではジャイロ照準や振動も使えます。</p>
 
-<p><strong>HUD とオーバーレイ。</strong> 各モードでの配置をプレビューし、各要素の位置、サイズ、表示の有無を変更してプリセットに保存できます。オーバーレイにショートカットを割り当てると、ゲームを一時停止せずに設定を変更できます。</p>
+<p><strong>HUD とオーバーレイ。</strong> 各モードでの配置をプレビューし、各要素の位置、サイズ、表示の有無を変更してプリセットに保存できます。オーバーレイにショートカットを割り当てると、ゲームを一時停止せずに設定を変更できます。バージョン 1.02 では、一瞬の赤い点滅が敵を倒した合図です。「姿勢表示」では、立ち、しゃがみ、伏せのどの姿勢かを確認できます。</p>
 
 <p><strong>トロフィー。</strong> オリジナル版の 34 個のトロフィーをグレードや獲得状態で絞り込めます。対応するトロフィーでは進捗を確認でき、攻略ガイドも開けます。獲得記録はプロフィールに保存され、<picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network とは同期されません。</p>
 
@@ -297,3 +297,5 @@ PC に保存される一覧には、ニックネーム、定期購読のプラ�
 ---
 
 <sub>[↑ プロジェクト資料に戻る](README.md#プロジェクト資料) · [ガイド一覧](README.md) · [サポート](../SUPPORT.md#症状別の対処法)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/TECHNOLOGY.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](TECHNOLOGY.md)**

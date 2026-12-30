@@ -1,10 +1,10 @@
 # 開発ロードマップ
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ROADMAP.md)**
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/ROADMAP.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/ROADMAP.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ROADMAP.md)**
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🧩 プロジェクト資料](README.md#プロジェクト資料)</sub>
 
-内部テストを行っているのは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版のみです。リリース日はまだ発表されていません。表から進捗状況別にタスクを探せます。番号はタスクを識別するためのもので、リリース順を示すものではありません。
+内部テストを行っているのは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版のみです。他のプラットフォームでの公開日はまだ発表されていません。表から進捗状況別にタスクを探せます。番号はタスクを識別するためのもので、リリース順を示すものではありません。
 
 [📋 分野別の一覧表](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 進捗状況別のボード](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ プラットフォーム](#プラットフォーム別の開発順序) · [🌐 マルチプレイ](#マルチプレイ) · [テスト履歴](../CHANGELOG.md#テスト結果)
 
@@ -97,7 +97,7 @@ flowchart TD
 
 **要検証** · エディション
 
-各回のエディション、パッチ、作戦、結果の再現性を記録します。
+開発者は全 4 エディションのバージョン 1.00 と 1.02 の両方でキャンペーンをクリアできることを確認しています。 各回のエディション、パッチ、作戦、結果の再現性を記録します。
 
 [根拠と背景](Installation.md) · [関連タスク 2](#2-各-2-バージョン全-4-エディションを検証する)
 
@@ -159,7 +159,7 @@ flowchart TD
 
 **要検証** · リリース
 
-各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。一般公開日は未定です。
+**初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br>各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。
 
 [根拠と背景](Rights.md)
 
@@ -170,3 +170,5 @@ flowchart TD
 ---
 
 <sub>[↑ プロジェクト資料に戻る](README.md#プロジェクト資料) · [ガイド一覧](README.md) · [サポート](../SUPPORT.md#症状別の対処法)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/ROADMAP.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/ROADMAP.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ROADMAP.md)**

@@ -2,7 +2,7 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › Informationen</sub>
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Information.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/Information.md) **[<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](Information.md)** [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Information.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Information.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Information.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Information.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Information.md)
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)
 
 📚 [Vollständiges Handbuch](../../../docs/guide/de.md)
 
@@ -33,7 +33,7 @@
 
 ## Kompatibilität und Leistung
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L174)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L177)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L297)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L300)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L643)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L655)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L930)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L956)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1053)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1079)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1253)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1288)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1352)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1387)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1644)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1679)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,10 +173,12 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2244)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2279)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 
 ---
 
 <sub>[↑ Abschnitte](#abschnitte) · [Alle Anleitungen](README.md) · [Fehler in der Dokumentation melden](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)

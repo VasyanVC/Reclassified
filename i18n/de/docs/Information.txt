@@ -68,7 +68,8 @@ bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.
 
 Launcher. Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe,
 steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar,
-wenn eine Quelle eingerichtet ist.
+wenn eine Quelle eingerichtet ist. Wähle aus 27 Avataren und behalte deine Spielzeit im Blick.
+Du kannst dein Profil samt Einstellungen und Spielfortschritt als ZIP-Datei übertragen.
 
 Spieleinrichtung. Importiere deine eigenen Dateien und wähle das passende Update für deine
 Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du
@@ -108,7 +109,9 @@ Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration.
 
 HUD und Overlay. Sieh dir die HUD-Layouts verschiedener Spielmodi an. Verschiebe Elemente,
 ändere ihre Größe oder blende sie aus und speichere deine Voreinstellungen. Lege eine Taste
-fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern.
+fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern. In Version 1.02 bestätigt ein
+kurzes rotes Aufleuchten, dass du einen Gegner ausgeschaltet hast. Die Haltungsanzeige zeigt,
+ob du stehst, hockst oder liegst.
 
 Trophäen. Filtere die 34 ursprünglichen Trophäen nach Rang oder Status, prüfe den Fortschritt,
 sofern er angezeigt wird, und öffne einen Leitfaden. Freigeschaltete Trophäen bleiben im
@@ -300,19 +303,28 @@ EINSTIEG
 
 11  Erster Start und Anpassung
 
-Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils einen Avatar und eine
-Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein Spitzname muss 10–24
-Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z, a–z, 0–9 und die
-Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines
-dieser Sonderzeichen.
+1 · Profil erstellen Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils
+einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein
+Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z,
+a–z, 0–9 und die Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine
+Ziffer und eines dieser Sonderzeichen. Wähle einen noch freien Spitznamen. Bei der Prüfung
+wird nicht zwischen Groß- und Kleinschreibung unterschieden. Wähle Weiter, um dein Profil zu
+speichern und fortzufahren.
 
-Neun Segmente am unteren Rand zeigen den aktuellen Schritt an. Nach der Namenswahl folgen
-„Anzeige“, „Grafik“, „Ton“, „Steuerung“, „Interface (HUD)“, „Spiel einrichten“, „Cheats“ und
-„Informationen“. Du musst keine Cheats aktivieren.
+2–6 · Bildschirm → Grafik → Ton → Steuerung → Oberfläche (HUD) Mit Zurück und Weiter wechselst
+du zwischen den Schritten. Speichere bei Rückfragen die Änderungen, die du behalten möchtest.
+Sobald dein Spitzname gespeichert ist, kannst du den Launcher schließen und später beim
+zuletzt gespeicherten Schritt fortfahren.
 
-Änderungen werden automatisch gespeichert. Mit „Zurück“ und „Weiter“ wechselst du zwischen den
-Schritten. Nach dem Speichern des Namens setzt der Launcher die Einrichtung beim nächsten
-Öffnen fort. „Profil erstellen“ öffnet das Hauptmenü.
+7 · Spiel einrichten Wenn du deine Dateien noch nicht hast, lass die Felder unverändert und
+wähle Weiter. Hast du Dateien ausgewählt, übernimmt der Launcher deine Auswahl mit Weiter. Im
+Hauptmenü kannst du unter Spielen jederzeit wieder Spiel einrichten aufrufen.
+
+8–9 · Cheats → Informationen Cheats sind optional. Wähle auf der Seite Informationen die
+Schaltfläche Profil erstellen, um ins Hauptmenü zu gelangen.
+
+Überprüfe das Spiel und die Systemsoftware. Bereite anschließend die Shader vor. Falls Spielen
+weiterhin nicht verfügbar ist, folge den Hinweisen darunter.
 
 Das erste Profil ist erforderlich. Um die Einrichtung eines weiteren Profils abzubrechen,
 wähle „Abbrechen“ unter dem Fortschrittsbalken. Nach zwei Sekunden kannst du „Beenden“ wählen.
@@ -864,6 +876,10 @@ Katalog. Suche nach dem Namen des Elements. Mit dem Stern verwaltest du deine Fa
 dem Auge die Sichtbarkeit im Spiel. Entfernst du einen Favoriten, bleibt er im Gesamtkatalog
 und seine Sichtbarkeit ändert sich nicht.
 
+Du kannst den Eliminierungsmarker separat ein- und ausschalten. Verschiebe die Trefferanzeige,
+um beide Markierungen zu positionieren. Position und Größe der Haltungsanzeige kannst du
+unabhängig davon anpassen.
+
 Bearbeitung direkt im Bild. Wähle ein Element, verschiebe es und passe seine Größe an. Nutze
 das Raster und die Vollbildansicht für die genaue Platzierung. Klappe das schwebende
 Bedienfeld ein oder ziehe es an der Titelleiste aus dem Bearbeitungsbereich.
@@ -889,6 +905,16 @@ Prüfe die Anordnung in allen Spielmodi.
 Vorübergehend sichtbare Elemente. Ausrüstungswechsel, Warnungen und Interaktionen hängen vom
 Spielgeschehen ab. Aktivierte Elemente erscheinen, sobald das passende Ereignis eintritt. Im
 Editor kann ein Beispiel dauerhaft sichtbar bleiben, damit du es platzieren kannst.
+
+In Version 1.02 leuchtet das Fadenkreuz oder die Trefferanzeige kurz rot auf, wenn dir das
+Spiel einen Abschuss anrechnet. Bei einem normalen Treffer bleibt dieses Signal aus.
+
+Wenn du die Haltung wechselst, erscheinen etwa eine Sekunde lang eine Silhouette und das
+Symbol der zugewiesenen Taste. Die Silhouette zeigt deine neue Haltung und kann je nach
+Spielfigur unterschiedlich aussehen.
+
+Beim Waffenwechsel werden beide Waffenplätze etwa zwei Sekunden lang eingeblendet. Die aktive
+Waffe ist hervorgehoben.
 
 Videos. Halte die angezeigte Taste gedrückt, bis die Linie einmal um den Hinweis gelaufen ist.
 Lässt du früher los, wird das Video nicht übersprungen.
@@ -1057,7 +1083,9 @@ SPIELSTÄNDE
 42  Profile, Archive und Zurücksetzen
 
 Wähle einen von 27 Avataren. Launcher und Overlay zeigen Namen und Bild des aktiven Spielers
-an. Beende das Spiel, bevor du das Profil wechselst.
+an. Beende das Spiel, bevor du das Profil wechselst. Öffne über das Zahnradsymbol die
+Profileinstellungen. Wähle „Bearbeiten“, ändere deinen Spitznamen oder Avatar und klicke auf
+„Speichern“. Hier kannst du auch deine Spielzeit und Spielstatistiken einsehen.
 
 Wenn du ein weiteres Profil anlegst, wähle „Weiter“, um den Namen zu speichern. Nach einer
 Unterbrechung setzt der Launcher die Einrichtung dann beim letzten gespeicherten Schritt fort.
@@ -1072,7 +1100,10 @@ PC können die vorbereiteten Spieldateien gemeinsam nutzen.
 Export und Import. Beim Export erstellt der Launcher eine ZIP-Datei mit deinem Profilnamen,
 deinen Einstellungen und deinem Spielfortschritt. Wähle einen neuen Dateinamen. Vorhandene
 Archive werden nicht überschrieben. Bewahre die Sicherung vor fremdem Zugriff geschützt auf.
-Prüfe nach dem Import deine Spielstände und Voreinstellungen.
+Prüfe nach dem Import deine Spielstände und Voreinstellungen. Wenn du unter „Übertragung“ eine
+ZIP-Datei importierst, erstellt der Launcher ein separates Profil und aktiviert es. Ist der
+Spitzname bereits vergeben, hängt der Launcher eine Zahl an. Die Einstellungen bestehender
+Profile bleiben erhalten.
 
 Zurücksetzen und Löschen. Das Zurücksetzen des Fortschritts betrifft Spielergebnisse und
 Trophäen. Einzelne Einstellungen setzt du im jeweiligen Menü zurück. Beim Löschen wird das
@@ -1087,6 +1118,10 @@ Dateiauswahl. Beim Export werden die im Profilformat vorgesehenen übertragbaren
 zusammengestellt. Dazu können Spielstände, lokale Trophäen, Einstellungen,
 HUD-Voreinstellungen und Statistiken gehören. Das Archiv enthält weder die Spielbibliothek
 noch das Installationsprogramm der Systemsoftware.
+
+Die ZIP-Datei enthält auch die Auswahl deines Avatars, deine Tastenbelegung, gespeicherte
+Grafikvoreinstellungen und deine Spielzeit, sofern diese Daten vorliegen. Prüfe nach dem
+Import, welcher Bildschirm, welches Audioausgabegerät und welcher Controller ausgewählt sind.
 
 Prüfungen beim Import. Die ZIP-Datei enthält ein Manifest mit Formatversion, Titel-ID,
 Profilname, Dateigrößen und SHA-256-Hashwerten. Beim Import werden Struktur, erforderliche

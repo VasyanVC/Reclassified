@@ -1,6 +1,6 @@
 # From <picture><img src="marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>PS Vita to <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows
 
-**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](TECHNOLOGY.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/TECHNOLOGY.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/TECHNOLOGY.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/TECHNOLOGY.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/TECHNOLOGY.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/TECHNOLOGY.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/TECHNOLOGY.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/TECHNOLOGY.md)
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/TECHNOLOGY.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](TECHNOLOGY.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/TECHNOLOGY.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/TECHNOLOGY.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/TECHNOLOGY.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/TECHNOLOGY.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/TECHNOLOGY.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/TECHNOLOGY.md)
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
@@ -152,7 +152,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 <p><strong>The original.</strong> On <picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
 
-<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source.</p>
+<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file.</p>
 
 <p><strong>Game setup.</strong> Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs.</p>
 
@@ -174,7 +174,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 <p><strong>Controllers.</strong> Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration.</p>
 
-<p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running.</p>
+<p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running. A brief red flash confirms an elimination in 1.02. The stance indicator shows when you stand, crouch or go prone.</p>
 
 <p><strong>Trophies.</strong> Filter the 34 original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <picture><img src="marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
 
@@ -297,3 +297,5 @@ The current build supports local play. [Multiplayer](ROADMAP.md#multiplayer) may
 ---
 
 <sub>[↑ Back to 🧩 Project reference](README.md#project-reference) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>
+
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/TECHNOLOGY.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](TECHNOLOGY.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/TECHNOLOGY.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/TECHNOLOGY.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/TECHNOLOGY.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/TECHNOLOGY.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/TECHNOLOGY.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/TECHNOLOGY.md)

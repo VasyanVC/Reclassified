@@ -70,7 +70,9 @@ des trophées d’origine. Le multijoueur est prévu, mais reste indisponible su
 
 Lanceur. Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche
 dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour
-vérifier les mises à jour, une source doit être configurée.
+vérifier les mises à jour, une source doit être configurée. Choisissez parmi 27 avatars et
+suivez votre temps de jeu. Vous pouvez transférer votre profil avec vos réglages et votre
+progression dans un fichier ZIP.
 
 Préparation du jeu. Importez les fichiers de votre exemplaire du jeu, choisissez la mise à
 jour qui correspond à votre édition et sélectionnez une langue disponible pour cette région.
@@ -112,7 +114,9 @@ les vibrations.
 
 HUD et superposition. Prévisualisez le HUD des différents modes, déplacez, redimensionnez ou
 masquez ses éléments et enregistrez vos préréglages. Définissez un raccourci pour modifier les
-réglages sans interrompre la partie.
+réglages sans interrompre la partie. Dans la version 1.02, un bref éclat rouge confirme
+l’élimination d’un ennemi. L’indicateur de posture s’affiche quand vous vous levez, vous
+accroupissez ou vous couchez.
 
 Trophées. Filtrez les 34 trophées d’origine par grade ou par état, consultez votre progression
 lorsqu’elle est disponible et ouvrez un guide. Les trophées obtenus restent dans le profil et
@@ -308,20 +312,28 @@ PREMIERS PAS
 
 11  Premier lancement et personnalisation
 
-Au premier démarrage du lanceur ou à la création d’un profil, choisissez un avatar et la
-langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre pseudo doit
-comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9 et les signes
-suivants (! ? . _ -) sont autorisés. Utilisez au moins une majuscule, un chiffre et l’un de
-ces signes.
+1 · Créer un profil Au premier démarrage du lanceur ou à la création d’un profil, choisissez
+un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre
+pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9
+et les signes suivants (! ? . _ -) sont autorisés. Utilisez au moins une majuscule, un chiffre
+et l’un de ces signes. Choisissez un pseudo disponible. Le lanceur ne distingue pas les
+majuscules des minuscules lorsqu’il vérifie la disponibilité du pseudo. Sélectionnez Suivant
+pour enregistrer votre profil et continuer.
 
-Neuf segments indiquent la progression. Après avoir choisi votre pseudo, réglez l’affichage,
-les graphismes, le son, les commandes et le HUD. Passez ensuite aux rubriques « Préparer le
-jeu », « Codes de triche » et « Informations ». L’activation des codes de triche est
-facultative.
+2–6 · Écran → Graphismes → Son → Commandes → Interface (HUD) Utilisez Retour et Suivant pour
+passer d’une étape à l’autre. Si le lanceur vous le demande, enregistrez les modifications que
+vous souhaitez conserver. Une fois votre pseudo enregistré, vous pouvez fermer le lanceur et
+reprendre à la dernière étape enregistrée.
 
-Les réglages sont enregistrés au fur et à mesure. Utilisez « Retour » et « Suivant » pour
-changer d’étape. Une fois le pseudo enregistré, la configuration reprend à la prochaine
-ouverture du lanceur. « Créer le profil » ouvre le menu principal.
+7 · Préparer le jeu Si vous n’avez pas encore vos fichiers, laissez les champs tels quels et
+sélectionnez Suivant. Si vous avez sélectionné des fichiers, Suivant applique vos choix. Dans
+le menu principal, vous pouvez rouvrir Préparer le jeu sous Jouer.
+
+8–9 · Triches → Informations Les codes de triche sont facultatifs. Sur l’écran Informations,
+sélectionnez Créer le profil pour ouvrir le menu principal.
+
+Vérifiez les fichiers du jeu et le logiciel système, puis préparez les shaders. Si le bouton
+Jouer reste indisponible, suivez les étapes indiquées sous le bouton.
 
 Le premier profil est obligatoire. Pour supprimer un profil supplémentaire en cours de
 création, sélectionnez « Annuler » sous la barre de progression, puis « Interrompre » au bout
@@ -887,6 +899,10 @@ Catalogue. Recherchez un élément par son nom. L’étoile permet de gérer les
 régler la visibilité en jeu. Retirer un élément des favoris le laisse dans le catalogue
 complet sans modifier sa visibilité.
 
+Vous pouvez activer ou désactiver le marqueur d'élimination séparément. Déplacez l’indicateur
+de touche pour repositionner les deux marqueurs. La position et la taille de l’indicateur de
+posture se règlent indépendamment.
+
 Modification directement sur l’image. Sélectionnez un élément, déplacez-le et ajustez sa
 taille. Utilisez la grille et le plein écran pour le positionner avec précision. Réduisez le
 panneau flottant ou faites-le glisser par son en-tête hors de la zone à modifier.
@@ -914,6 +930,17 @@ dans tous les modes de jeu.
 dépendent des événements du jeu. Un élément activé peut apparaître quand l’événement
 correspondant se produit. L’éditeur peut laisser un exemple à l’écran pour vous permettre de
 le positionner.
+
+Dans la version 1.02, le réticule ou l’indicateur de touche devient brièvement rouge quand le
+jeu vous attribue l’élimination d’un ennemi. Cet effet ne se déclenche pas si vous touchez
+l’ennemi sans l’éliminer.
+
+Quand vous changez de posture, une silhouette et l’icône du bouton attribué s’affichent
+pendant environ une seconde. La silhouette montre votre nouvelle posture et peut varier selon
+le personnage.
+
+Quand vous changez d’arme, les deux emplacements d’armes s’affichent pendant environ deux
+secondes. L’arme active apparaît en plus clair.
 
 Vidéos. Maintenez la touche ou le bouton indiqué jusqu’à ce que la ligne ait fait le tour de
 l’invite. Si vous relâchez trop tôt, la vidéo continue.
@@ -1084,7 +1111,10 @@ SAUVEGARDES
 42  Profils, archives et réinitialisation
 
 Choisissez parmi 27 avatars. Le lanceur et la superposition affichent le nom et le portrait du
-joueur actif. Quittez le jeu avant de changer de profil.
+joueur actif. Quittez le jeu avant de changer de profil. Cliquez sur la roue dentée pour
+ouvrir les paramètres du profil. Sélectionnez Modifier pour changer votre pseudo ou votre
+portrait, puis enregistrez les modifications. Vous pouvez aussi y consulter votre temps de jeu
+et vos statistiques.
 
 Lorsque vous ajoutez un profil, sélectionnez « Suivant » pour enregistrer son nom. En cas
 d’interruption après cette étape, le lanceur reprend la configuration à la dernière étape
@@ -1100,7 +1130,9 @@ préparés.
 Exportation et importation. L’exportation crée une archive ZIP contenant le nom de votre
 profil, vos paramètres et votre progression. Choisissez un nouveau nom de fichier. Le lanceur
 n’écrase pas les archives existantes. Conservez cette copie en lieu sûr et ne la partagez pas.
-Après l’importation, vérifiez vos sauvegardes et vos préréglages.
+Après l’importation, vérifiez vos sauvegardes et vos préréglages. Dans la rubrique Transfert,
+l’importation d’un fichier ZIP crée un profil distinct et l’active. Si le pseudo est déjà
+pris, le lanceur y ajoute un numéro. Les profils existants conservent leurs réglages.
 
 Réinitialiser et supprimer. La réinitialisation de la progression concerne les résultats et
 les trophées. Réinitialisez les paramètres individuels dans leurs menus respectifs. La
@@ -1116,6 +1148,11 @@ Sélection de fichiers. L’exportation regroupe les fichiers transférables pr�
 du profil. Ils peuvent inclure les sauvegardes, les trophées locaux, les paramètres, les
 préréglages du HUD et les statistiques. L’archive ne contient ni la bibliothèque du jeu ni le
 programme d’installation du logiciel système.
+
+Le fichier ZIP contient aussi, lorsqu’ils sont disponibles, votre choix d’avatar, vos
+affectations de touches et de boutons, vos préréglages graphiques enregistrés et votre temps
+de jeu. Après l’importation, vérifiez l’écran, le périphérique de sortie audio et la manette
+sélectionnés.
 
 Vérifications à l’importation. L’archive ZIP contient un manifeste indiquant la version du
 format, l’identifiant du titre, le nom du profil, les tailles des fichiers et leurs empreintes

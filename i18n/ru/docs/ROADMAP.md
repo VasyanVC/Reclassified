@@ -1,10 +1,10 @@
 # Дорожная карта
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ROADMAP.md)** [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/ROADMAP.md)
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](ROADMAP.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/ROADMAP.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/ROADMAP.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#с-чего-начать) › [Все руководства](README.md) › [🧩 О проекте](README.md#о-проекте)</sub>
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 — единственная платформа на внутреннем тестировании. Даты выхода ещё не объявлены. Таблица помогает найти задачу по статусу. Нумерация задач служит для ссылок и не определяет порядок выхода версий.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 — единственная платформа на внутреннем тестировании. Даты выхода на остальных платформах пока не объявлены. Таблица помогает найти задачу по статусу. Нумерация задач служит для ссылок и не определяет порядок выхода версий.
 
 [📋 Таблица по направлениям](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Доска по статусам](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Платформы](#порядок-переноса-на-платформы) · [🌐 Мультиплеер](#мультиплеер) · [История проверок](../CHANGELOG.md#результаты-тестов)
 
@@ -97,7 +97,7 @@ flowchart TD
 
 **Нужно проверить** · Издания
 
-Для каждого запуска запишите издание, обновление, операцию и удалось ли повторить результат.
+По данным разработчика, кампанию можно пройти во всех четырёх изданиях как на версии 1.00, так и на 1.02. Для каждого запуска запишите издание, обновление, операцию и удалось ли повторить результат.
 
 [Результаты и условия](Installation.md) · [Связанная задача 2](#2-проверить-две-версии-каждого-из-четырёх-изданий)
 
@@ -159,7 +159,7 @@ flowchart TD
 
 **Нужно проверить** · Релиз
 
-Для каждого файла нужно проверить происхождение, лицензию, требования к исходному коду и риски для личных данных. На чистом ПК с <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows следует использовать только предполагаемый комплект поставки, свою копию игры и системное ПО. Без доступа к папкам разработки нужно проверить первый запуск, создание профиля, подготовку, запуск игры и возврат в лаунчер. Дата публичного выпуска ещё не определена.
+**Первый публичный релиз • версия 0.0.1 • запланирован на 30 декабря 2026 года**<br>Для каждого файла нужно проверить происхождение, лицензию, требования к исходному коду и риски для личных данных. На чистом ПК с <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows следует использовать только предполагаемый комплект поставки, свою копию игры и системное ПО. Без доступа к папкам разработки нужно проверить первый запуск, создание профиля, подготовку, запуск игры и возврат в лаунчер.
 
 [Результаты и условия](Rights.md)
 
@@ -170,3 +170,5 @@ flowchart TD
 ---
 
 <sub>[↑ Назад к разделу «🧩 О проекте»](README.md#о-проекте) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>
+
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](ROADMAP.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/ROADMAP.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/ROADMAP.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/ROADMAP.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/ROADMAP.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/ROADMAP.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/ROADMAP.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/ROADMAP.md)

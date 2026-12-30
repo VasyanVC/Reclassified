@@ -2,7 +2,7 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#с-чего-начать) › [Все руководства](README.md) › Информация</sub>
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/Information.md) **[<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](Information.md)** [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/Information.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/Information.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/Information.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/Information.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/Information.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/Information.md)
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)
 
 📚 [Полное руководство](../../../docs/guide/ru.md)
 
@@ -33,7 +33,7 @@
 
 ## Совместимость и производительность
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L171)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L173)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Подготовка и запуск
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L290)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L292)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Настройки игры на ПК
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L619)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L629)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Оверлей и настройки во время игры
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L896)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L918)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Профиль и прогресс
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1007)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1029)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Моя работа над проектом
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1195)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1225)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Технологии и данные
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1286)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1316)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Права и условия
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1569)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1599)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -173,10 +173,12 @@
 
 ## Тексты лицензий и уведомления
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L2134)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L2164)</sub>
 
 [Просмотрите 25 уведомлений о компонентах](Notices.md) или [откройте оригинальные тексты](../../../docs/NOTICES.txt). В списке учтены сам проект и инструменты сборки. Состав конкретного выпуска может отличаться.
 
 ---
 
 <sub>[↑ Разделы](#разделы) · [Все руководства](README.md) · [Сообщить об ошибке в документации](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
+
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)

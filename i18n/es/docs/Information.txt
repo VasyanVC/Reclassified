@@ -70,7 +70,8 @@ originales. El modo multijugador está previsto, pero aún no está disponible.
 
 Lanzador. Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía,
 controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar
-actualizaciones si hay una fuente configurada.
+actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de
+juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP.
 
 Configuración del juego. Importa tus propios archivos, elige la actualización que corresponda
 a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para
@@ -111,7 +112,8 @@ compatibles permiten apuntar con el giroscopio y ofrecen vibración.
 
 HUD y superposición. Previsualiza la distribución del HUD en cada modo de juego. Mueve los
 elementos, cambia su tamaño u ocúltalos y guarda tus preajustes. Asigna un atajo para cambiar
-los ajustes sin pausar la partida.
+los ajustes sin pausar la partida. En la versión 1.02, un breve destello rojo confirma que has
+eliminado a un enemigo. El indicador de postura muestra si estás de pie, agachado o tumbado.
 
 Trofeos. Filtra los 34 trofeos originales por grado o estado, consulta el progreso cuando esté
 disponible y abre una guía. Los trofeos obtenidos se guardan en el perfil y no se sincronizan
@@ -306,18 +308,27 @@ INICIO
 
 11  Inicio y personalización
 
-Al abrir el lanzador por primera vez o crear un perfil, elige un avatar y el idioma del menú.
-Pulsa el icono del lápiz para cambiar el avatar. Tu apodo debe tener entre 10 y 24 caracteres
-sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se admiten letras
-(A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -).
+1 · Crear perfil Al abrir el lanzador por primera vez o crear un perfil, elige un avatar y el
+idioma del menú. Pulsa el icono del lápiz para cambiar el avatar. Tu apodo debe tener entre 10
+y 24 caracteres sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se
+admiten letras (A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -). Elige un apodo que esté
+libre. Al comprobar si ya está en uso, el lanzador no distingue entre mayúsculas y minúsculas.
+Pulsa Siguiente para guardar tu perfil y continuar.
 
-Nueve segmentos indican el progreso. Tras elegir el nombre, configura la pantalla, los
-gráficos, el sonido, los controles y el HUD. Después revisa los archivos del juego, los trucos
-opcionales y la información.
+2–6 · Pantalla → Gráficos → Sonido → Controles → Interfaz (HUD) Usa Atrás y Siguiente para
+pasar de un paso a otro. Si se te solicita, guarda los cambios que quieras conservar. Una vez
+guardado tu apodo, puedes cerrar el lanzador y reanudar la configuración en el último paso
+guardado.
 
-Los cambios se guardan automáticamente. Usa «Atrás» y «Siguiente» para cambiar de paso. Una
-vez guardado el nombre, la configuración se reanuda al volver a abrir el lanzador. «Crear
-perfil» abre el menú principal.
+7 · Preparar juego Si aún no tienes los archivos, deja los campos tal como están y pulsa
+Siguiente. Si has seleccionado archivos, al pulsar Siguiente se aplicará tu selección. En el
+menú principal puedes volver a abrir Preparar juego, debajo de Jugar.
+
+8–9 · Trucos → Información Los trucos son opcionales. En la pantalla Información, pulsa Crear
+perfil para abrir el menú principal.
+
+Verifica el juego y el software del sistema y luego prepara los shaders. Si Jugar sigue sin
+estar disponible, consulta las instrucciones que aparecen debajo del botón.
 
 El primer perfil es obligatorio. Para descartar un perfil adicional que aún estás
 configurando, selecciona «Cancelar» debajo de la barra de progreso. Espera dos segundos y
@@ -869,6 +880,10 @@ Catálogo. Busca un elemento por su nombre. Usa la estrella para añadirlo a fav
 quitarlo de la lista, y el ojo para cambiar su visibilidad en el juego. Al quitarlo de
 favoritos, permanece en el catálogo completo y su visibilidad no cambia.
 
+Puedes activar o desactivar el marcador de eliminación por separado. Mueve el marcador de
+impacto para colocar ambos marcadores. La posición y el tamaño del indicador de postura se
+ajustan de forma independiente.
+
 Edición sobre el fotograma. Selecciona un elemento, muévelo y ajusta su tamaño. Usa la
 cuadrícula y la vista de pantalla completa para colocarlo con precisión. Si el panel flotante
 tapa la zona que estás editando, contráelo o arrástralo por el encabezado.
@@ -895,6 +910,15 @@ números y símbolos de teclas. Prueba la distribución en distintos modos de ju
 Elementos transitorios. Los cambios de equipamiento, los avisos y las interacciones dependen
 de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca
 el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.
+
+En la versión 1.02, la retícula o el marcador de impacto se iluminan brevemente en rojo cuando
+el juego te atribuye una baja enemiga. Un impacto normal no produce este destello.
+
+Al cambiar de postura, aparecen una silueta y el icono del botón asignado durante un segundo
+aproximadamente. La silueta muestra tu nueva postura y puede variar según el personaje.
+
+Al cambiar de arma, se muestran las dos ranuras de armas durante unos dos segundos. El arma
+activa aparece resaltada.
 
 Vídeos. Mantén pulsado el botón indicado hasta que se complete el contorno. Si lo sueltas
 antes, se cancela la acción.
@@ -1057,7 +1081,9 @@ PARTIDAS
 42  Perfiles, archivos y restablecimiento
 
 Elige entre 27 avatares. El lanzador y la superposición muestran el nombre y el retrato del
-jugador activo. Sal del juego antes de cambiar de perfil.
+jugador activo. Sal del juego antes de cambiar de perfil. Pulsa el icono del engranaje para
+abrir «Ajustes del perfil». Selecciona «Editar», cambia tu apodo o avatar y pulsa «Guardar».
+Aquí también puedes consultar tu tiempo de juego y las estadísticas del juego.
 
 Al añadir un perfil, selecciona «Siguiente» para guardar el nombre. Si después se interrumpe
 la configuración, el lanzador volverá al último paso guardado. Selecciona «Cancelar» y luego
@@ -1073,7 +1099,9 @@ preparados.
 Exportar e importar. Al exportar tu perfil se crea un archivo ZIP con el nombre del perfil,
 los ajustes y el progreso. Elige un nombre de archivo nuevo. El lanzador no sobrescribe los
 archivos existentes. Guarda la copia de seguridad en un lugar seguro y no la compartas. Tras
-importarla, comprueba tus partidas guardadas y preajustes.
+importarla, comprueba tus partidas guardadas y preajustes. Al importar un archivo ZIP en
+«Transferencia», el lanzador crea un perfil independiente y lo activa. Si el apodo ya está en
+uso, el lanzador le añade un número. Los perfiles existentes conservan sus ajustes.
 
 Restablecimiento y eliminación. Al restablecer el progreso se borran los resultados del juego
 y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil
@@ -1089,6 +1117,10 @@ Selección de archivos. Al exportar, se reúnen los archivos transferibles defin
 formato del perfil. Pueden incluir partidas guardadas, trofeos locales, ajustes, preajustes
 del HUD y estadísticas. El archivo del perfil no incluye la biblioteca del juego ni el
 instalador del software del sistema.
+
+El archivo ZIP también incluye la selección de avatar, las asignaciones de botones, los
+preajustes gráficos guardados y el tiempo de juego, si están disponibles. Tras la importación,
+comprueba qué monitor, dispositivo de salida de audio y mando están seleccionados.
 
 Comprobaciones de importación. El ZIP contiene un manifiesto con la versión del formato, el ID
 del título, el nombre del perfil, los tamaños y los valores hash SHA-256. Durante la

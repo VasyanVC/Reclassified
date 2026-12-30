@@ -1,6 +1,6 @@
 # Reclassified · Information
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md)
 
 [Project](../../README.md) · [Contents](#contents) · [Roadmap](../ROADMAP.md#platform-sequence) · [All guides](../README.md)
 
@@ -44,13 +44,13 @@
 
 ## 01 Overview and first steps
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#01-overview-and-first-steps)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#01-обзор-и-первые-шаги) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#01-überblick-und-einstieg) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#01-vue-densemble-et-premiers-pas) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#01-resumen-y-primeros-pasos) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#01-panoramica-e-primi-passi) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#01-przegląd-i-pierwsze-kroki) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#01-概要と使い方)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#01-обзор-и-первые-шаги) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#01-overview-and-first-steps)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#01-überblick-und-einstieg) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#01-vue-densemble-et-premiers-pas) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#01-resumen-y-primeros-pasos) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#01-panoramica-e-primi-passi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#01-przegląd-i-pierwsze-kroki) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#01-概要と使い方)
 
 ### How the PC version differs from the PS Vita original
 
 <p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
 
-<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source.</p>
+<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file.</p>
 
 <p><strong>Game setup.</strong> Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs.</p>
 
@@ -72,7 +72,7 @@
 
 <p><strong>Controllers.</strong> Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration.</p>
 
-<p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running.</p>
+<p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running. A brief red flash confirms an elimination in 1.02. The stance indicator shows when you stand, crouch or go prone.</p>
 
 <p><strong>Trophies.</strong> Filter the 34 original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network</a>.</p>
 
@@ -114,7 +114,7 @@
 
 ## 02 Compatibility and performance
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#02-compatibility-and-performance)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#02-совместимость-и-производительность) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#02-kompatibilität-und-leistung) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#02-compatibilité-et-performances) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#02-compatibilidad-y-rendimiento) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#02-compatibilità-e-prestazioni) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#02-zgodność-i-wydajność) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#02-互換性とパフォーマンス)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#02-совместимость-и-производительность) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#02-compatibility-and-performance)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#02-kompatibilität-und-leistung) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#02-compatibilité-et-performances) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#02-compatibilidad-y-rendimiento) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#02-compatibilità-e-prestazioni) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#02-zgodność-i-wydajność) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#02-互換性とパフォーマンス)
 
 <sub><b>System requirements</b></sub>
 
@@ -206,17 +206,21 @@
 
 ## 03 Setup and launch
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#03-setup-and-launch)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#03-подготовка-и-запуск) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#03-einrichtung-und-start) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#03-configuration-et-lancement) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#03-configuración-e-inicio) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#03-configurazione-e-avvio) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#03-konfiguracja-i-uruchomienie) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#03-セットアップと起動)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#03-подготовка-и-запуск) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#03-setup-and-launch)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#03-einrichtung-und-start) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#03-configuration-et-lancement) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#03-configuración-e-inicio) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#03-configurazione-e-avvio) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#03-konfiguracja-i-uruchomienie) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#03-セットアップと起動)
 
 <sub><b>Getting started</b></sub>
 
 ### First launch and personalization
 
-<p>When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols.</p>
+<p><strong>1 · Create profile</strong> When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. Uppercase and lowercase letters count as the same name. Select Next to save your profile and continue.</p>
 
-<p>The nine segments at the bottom show your progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
+<p><strong>2–6 · Display → Graphics → Sound → Controls → Interface (HUD)</strong> Use Back and Next to move between steps. If prompted, save the changes you want to keep. After saving your nickname, you can close the launcher and resume at the last saved step.</p>
 
-<p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Select Create profile to open the main menu.</p>
+<p><strong>7 · Game setup</strong> If you don’t have your files yet, leave the fields unchanged and select Next. If you selected files, Next applies your choices. You can reopen Game setup below Play in the main menu.</p>
+
+<p><strong>8–9 · Cheats → Information</strong> Cheats are optional. On the Information screen, select Create profile to open the main menu.</p>
+
+<p>Check the game and system software, then prepare shaders. If Play is still unavailable, follow the steps listed below it.</p>
 
 <p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check which profile is active afterward.</p>
 
@@ -396,7 +400,7 @@
 
 ## 04 PC game settings
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#04-pc-game-settings)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#04-настройки-игры-на-пк) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#04-spieleinstellungen-auf-dem-pc) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#04-paramètres-de-jeu-sur-pc) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#04-ajustes-del-juego-en-pc) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#04-impostazioni-di-gioco-su-pc) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#04-ustawienia-gry-na-pc) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#04-pcゲームの設定)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#04-настройки-игры-на-пк) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#04-pc-game-settings)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#04-spieleinstellungen-auf-dem-pc) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#04-paramètres-de-jeu-sur-pc) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#04-ajustes-del-juego-en-pc) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#04-impostazioni-di-gioco-su-pc) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#04-ustawienia-gry-na-pc) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#04-pcゲームの設定)
 
 <sub><b>Picture and performance</b></sub>
 
@@ -516,6 +520,8 @@
 
 <p>Catalog. Search by element name. The star controls favorites and the eye controls game visibility. Removing a favorite leaves it in the full catalog with its visibility unchanged.</p>
 
+<p>You can toggle the elimination marker separately. Move the hit marker to position both markers. The stance indicator has its own position and scale.</p>
+
 <p>Editing on the frame. Select, move and scale an element. Use the grid and fullscreen view for fine placement. Collapse the floating panel or drag its header away from the area you are editing.</p>
 
 <p>Prompts and buttons. Review button size and opacity, interaction messages and the skip prompt. Compare short and long labels. Some notices appear only when an event occurs, even with visibility enabled.</p>
@@ -529,6 +535,12 @@
 <p>Prompts. An action icon follows the binding in the current layout. Use the associated HUD group to position it. Leave room for long names, numbers and key symbols when scaling. Check the layout across game modes.</p>
 
 <p>Transient elements. Equipment changes, warnings and interactions follow game events. Enabling an element allows it to appear when triggered. The editor may keep a sample visible so you can position it.</p>
+
+<p>In 1.02, the reticle or hit marker briefly turns red when the game credits you with an enemy kill. A normal hit does not trigger this flash.</p>
+
+<p>When your stance changes, a silhouette and the assigned button appear for about a second. The silhouette shows your new stance and can vary by character.</p>
+
+<p>When you switch weapons, both slots appear for about two seconds. The active weapon is highlighted.</p>
 
 <p>Videos. Hold the indicated button until the outline fills. Release early to cancel.</p>
 
@@ -556,7 +568,7 @@
 
 ## 05 In-game overlay and settings
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#05-in-game-overlay-and-settings)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#05-оверлей-и-настройки-во-время-игры) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#05-overlay-und-einstellungen-im-spiel) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#05-superposition-et-réglages-en-jeu) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#05-interfaz-y-ajustes-en-el-juego) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#05-pannello-e-impostazioni-in-gioco) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#05-nakładka-i-ustawienia-w-grze) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#05-ゲーム内のオーバーレイと設定)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#05-оверлей-и-настройки-во-время-игры) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#05-in-game-overlay-and-settings)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#05-overlay-und-einstellungen-im-spiel) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#05-superposition-et-réglages-en-jeu) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#05-interfaz-y-ajustes-en-el-juego) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#05-pannello-e-impostazioni-in-gioco) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#05-nakładka-i-ustawienia-w-grze) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#05-ゲーム内のオーバーレイと設定)
 
 <sub><b>Access and controls</b></sub>
 
@@ -634,19 +646,19 @@
 
 ## 06 Profile and progress
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#06-profile-and-progress)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#06-профиль-и-прогресс) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#06-profil-und-spielfortschritt) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#06-profil-et-progression) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#06-perfil-y-progreso) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#06-profilo-e-progressi) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#06-profil-i-postępy) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#06-プロフィールと進行状況)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#06-профиль-и-прогресс) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#06-profile-and-progress)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#06-profil-und-spielfortschritt) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#06-profil-et-progression) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#06-perfil-y-progreso) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#06-profilo-e-progressi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#06-profil-i-postępy) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#06-プロフィールと進行状況)
 
 <sub><b>Saves</b></sub>
 
 ### Profiles, archives and reset
 
-<p>Choose from 27 avatars. The launcher and overlay show the active player’s name and portrait. Exit the game before switching profiles.</p>
+<p>Choose from 27 avatars. The launcher and overlay show the active player’s name and portrait. Exit the game before switching profiles. Open the profile settings with the gear icon. Select Edit to change your nickname or portrait, then save. You can also check play time and statistics here.</p>
 
 <p>When adding another profile, select Next to save the name. If setup is interrupted after that, the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume setup or Stop to discard the unfinished profile. After importing a profile, check the player list before opening the same archive again.</p>
 
 <p>Active profile. Check the name and avatar before launch. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
 
-<p>Export and import. Export creates a <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> file with your profile name, settings and progress. Choose a new filename. The launcher leaves existing archives untouched. Keep the backup private. After importing it, check your saves and presets.</p>
+<p>Export and import. Export creates a <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> file with your profile name, settings and progress. Choose a new filename. The launcher leaves existing archives untouched. Keep the backup private. After importing it, check your saves and presets. Under Transfer, importing a ZIP creates a separate profile and makes it active. If the name is taken, the launcher adds a number. Existing profiles keep their settings.</p>
 
 <p>Reset and deletion. Resetting progress affects game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. If you have only one profile, you’ll need to create another before you can delete it.</p>
 
@@ -655,6 +667,8 @@
 ### Inside a profile archive
 
 <p>File selection. Export collects the portable files defined by the profile format. They can include saves, local trophies, settings, HUD presets and statistics. The profile archive does not transfer the game library or system software installer.</p>
+
+<p>The ZIP also carries your avatar selection, button bindings, saved graphics presets and play time when available. After importing, check which display, audio device and controller are selected.</p>
 
 <p>Import checks. The <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> contains a manifest with format version, title ID, profile name, sizes and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Import checks the structure, required entries and consistency with the manifest. Duplicate and unexpected entries are rejected.</p>
 
@@ -750,7 +764,7 @@
 
 ## 07 My work on the project
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#07-my-work-on-the-project)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#07-моя-работа-над-проектом) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#07-meine-arbeit-am-projekt) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#07-mon-travail-sur-le-projet) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#07-mi-trabajo-en-el-proyecto) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#07-il-mio-lavoro-sul-progetto) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#07-moja-praca-nad-projektem) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#07-作者の担当作業)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#07-моя-работа-над-проектом) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#07-my-work-on-the-project)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#07-meine-arbeit-am-projekt) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#07-mon-travail-sur-le-projet) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#07-mi-trabajo-en-el-proyecto) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#07-il-mio-lavoro-sul-progetto) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#07-moja-praca-nad-projektem) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#07-作者の担当作業)
 
 ### My work on the project
 
@@ -856,7 +870,7 @@
 
 ## 08 Technology and data
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#08-technology-and-data)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#08-технологии-и-данные) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#08-technologie-und-daten) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#08-technologie-et-données) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#08-tecnología-y-datos) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#08-tecnologia-e-dati) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#08-technologia-i-dane) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#08-技術とデータ)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#08-технологии-и-данные) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#08-technology-and-data)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#08-technologie-und-daten) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#08-technologie-et-données) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#08-tecnología-y-datos) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#08-tecnologia-e-dati) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#08-technologia-i-dane) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#08-技術とデータ)
 
 <sub><b>From code to frame</b></sub>
 
@@ -1016,7 +1030,7 @@
 
 ## 09 Rights and terms
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#09-rights-and-terms)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#09-права-и-условия) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#09-rechte-und-bedingungen) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#09-droits-et-conditions) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#09-derechos-y-condiciones) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#09-diritti-e-condizioni) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#09-prawa-i-warunki) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#09-権利と条件)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#09-права-и-условия) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#09-rights-and-terms)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#09-rechte-und-bedingungen) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#09-droits-et-conditions) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#09-derechos-y-condiciones) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#09-diritti-e-condizioni) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#09-prawa-i-warunki) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#09-権利と条件)
 
 <sub><b>Practical questions</b></sub>
 
@@ -1308,7 +1322,7 @@
 
 ## 10 License texts and notices
 
-**[<kbd><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](en.md#10-license-texts-and-notices)** [<kbd><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](ru.md#10-тексты-лицензий-и-уведомления) [<kbd><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](de.md#10-lizenztexte-und-hinweise) [<kbd><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](fr.md#10-textes-de-licence-et-mentions-légales) [<kbd><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](es.md#10-textos-y-avisos-de-licencia) [<kbd><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](it.md#10-testi-di-licenza-e-avvisi) [<kbd><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](pl.md#10-teksty-licencji-i-wymagane-informacje) [<kbd><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](ja.md#10-ライセンス本文と注意事項)
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#10-тексты-лицензий-и-уведомления) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md#10-license-texts-and-notices)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#10-lizenztexte-und-hinweise) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#10-textes-de-licence-et-mentions-légales) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#10-textos-y-avisos-de-licencia) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#10-testi-di-licenza-e-avvisi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#10-teksty-licencji-i-wymagane-informacje) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md#10-ライセンス本文と注意事項)
 
 <p>These original-language documents cover components used in the project and its build process. Individual releases may differ.</p>
 
@@ -1339,3 +1353,5 @@
 25. [SMAA](../NOTICES.txt#L3270)
 
 ↑ [Contents](#contents) · [Project](../../README.md)
+
+[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md) · **[<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](en.md)** · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md) · [<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](ja.md)

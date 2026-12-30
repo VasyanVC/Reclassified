@@ -1,6 +1,6 @@
 # Как игра с PS Vita работает на Windows
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/TECHNOLOGY.md) **[<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](TECHNOLOGY.md)** [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/TECHNOLOGY.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/TECHNOLOGY.md)
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](TECHNOLOGY.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/TECHNOLOGY.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#с-чего-начать) › [Все руководства](README.md) › [🧩 О проекте](README.md#о-проекте)</sub>
 
@@ -152,7 +152,7 @@ flowchart TD
 
 <p><strong>Оригинал.</strong> На <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер на ПК запланирован и пока недоступен.</p>
 
-<p><strong>Лаунчер.</strong> Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник.</p>
+<p><strong>Лаунчер.</strong> Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник. Выберите один из 27 аватаров и следите за временем в игре. Профиль вместе с настройками и прогрессом можно перенести в ZIP-архиве.</p>
 
 <p><strong>Подготовка игры.</strong> Импортируйте свои файлы, подберите обновление для своего региона и выберите язык из числа доступных в вашем издании. В разделе "База данных" можно найти файлы игры, сохранения и журналы.</p>
 
@@ -174,7 +174,7 @@ flowchart TD
 
 <p><strong>Геймпады.</strong> Выберите раскладку для своего геймпада или задайте собственную. Включите автоматическое переключение между мышью и геймпадом. Проверьте стики и настройте мёртвую зону. На совместимых геймпадах доступны прицеливание с гироскопом и вибрация.</p>
 
-<p><strong>Интерфейс и оверлей.</strong> Оцените расположение HUD в разных режимах, перемещайте и скрывайте элементы, меняйте их размер и сохраняйте свои варианты. Назначьте кнопку для вызова оверлея. Игра при этом не останавливается.</p>
+<p><strong>Интерфейс и оверлей.</strong> Оцените расположение HUD в разных режимах, перемещайте и скрывайте элементы, меняйте их размер и сохраняйте свои варианты. Назначьте кнопку для вызова оверлея. Игра при этом не останавливается. В версии 1.02 короткая красная вспышка подтверждает убийство противника. Индикатор стойки показывает, когда вы встаёте, приседаете или ложитесь.</p>
 
 <p><strong>Трофеи.</strong> Отфильтруйте 34 трофея оригинала по типу или статусу, проверьте доступные счётчики прогресса и откройте нужное руководство. Трофеи хранятся в профиле и не синхронизируются с <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
 
@@ -297,3 +297,5 @@ flowchart TD
 ---
 
 <sub>[↑ Назад к разделу «🧩 О проекте»](README.md#о-проекте) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>
+
+**[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](TECHNOLOGY.md)** · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/TECHNOLOGY.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/TECHNOLOGY.md)

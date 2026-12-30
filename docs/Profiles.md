@@ -1,6 +1,6 @@
 # Profiles, saves and trophies
 
-**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](Profiles.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/Profiles.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/Profiles.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/Profiles.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/Profiles.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/Profiles.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/Profiles.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/Profiles.md)
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Profiles.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Profiles.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Profiles.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Profiles.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Profiles.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Profiles.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Profiles.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Profiles.md)
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
 
@@ -206,15 +206,21 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Active profile.</strong> Choose from 27 avatars. Check the player name and portrait in the launcher and overlay. Exit the game before switching profiles. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
 
+<p>Open the profile settings with the gear icon. Select Edit to change your nickname or portrait, then save. You can also check play time and statistics here.</p>
+
 <p><strong><a href="#resume-profile-setup">Resume setup.</a></strong> When adding another profile, select Next to save the name. If setup is interrupted after that, the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume setup or Stop to discard the unfinished profile. After importing a profile, check the player list before opening the same archive again.</p>
 
 <p><strong>Export and import.</strong> Export creates a profile ZIP. Choose a new filename. Existing archives are left untouched. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are still available afterward.</p>
+
+<p>Under Transfer, importing a ZIP creates a separate profile and makes it active. If the name is taken, the launcher adds a number. Existing profiles keep their settings.</p>
 
 <p><strong>Reset and deletion.</strong> Resetting progress affects game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. If you have only one profile, you’ll need to create another before you can delete it.</p>
 
 #### Inside a profile archive
 
 <p><strong>File selection.</strong> Export collects the portable files defined by the profile format. They can include saves, local trophies, settings, HUD presets and statistics. The profile archive does not transfer the game library or system software installer.</p>
+
+<p>The ZIP also carries your avatar selection, button bindings, saved graphics presets and play time when available. After importing, check which display, audio device and controller are selected.</p>
 
 <p><strong>Import checks.</strong> The ZIP contains a manifest with format version, title ID, profile name, sizes and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> hashes. Import checks the structure, required entries and consistency with the manifest. Duplicate and unexpected entries are rejected.</p>
 
@@ -310,3 +316,5 @@ To check progress after a transfer, switch to the imported profile and clear bot
 ---
 
 <sub>[↑ Back to 🎛️ Player settings](README.md#player-settings) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>
+
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Profiles.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Profiles.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Profiles.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Profiles.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Profiles.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Profiles.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Profiles.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Profiles.md)

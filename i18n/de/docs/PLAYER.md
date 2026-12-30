@@ -1,6 +1,6 @@
 # Spielhandbuch
 
-[<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/PLAYER.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/PLAYER.md) **[<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](PLAYER.md)** [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/PLAYER.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/PLAYER.md)
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/PLAYER.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](PLAYER.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/PLAYER.md)
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🎛️ Spielereinstellungen](README.md#spielereinstellungen)</sub>
 
@@ -374,6 +374,8 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 
 <p><strong>Katalog.</strong> Suche nach dem Namen des Elements. Mit dem Stern verwaltest du deine Favoriten, mit dem Auge die Sichtbarkeit im Spiel. Entfernst du einen Favoriten, bleibt er im Gesamtkatalog und seine Sichtbarkeit ändert sich nicht.</p>
 
+<p>Du kannst den Eliminierungsmarker separat ein- und ausschalten. Verschiebe die Trefferanzeige, um beide Markierungen zu positionieren. Position und Größe der Haltungsanzeige kannst du unabhängig davon anpassen.</p>
+
 <p><strong>Bearbeitung direkt im Bild.</strong> Wähle ein Element, verschiebe es und passe seine Größe an. Nutze das Raster und die Vollbildansicht für die genaue Platzierung. Klappe das schwebende Bedienfeld ein oder ziehe es an der Titelleiste aus dem Bearbeitungsbereich.</p>
 
 <p><strong>Tasten und Hinweise zur Belegung.</strong> Prüfe Größe und Deckkraft der Tastensymbole, die Interaktionshinweise und den Hinweis zum Überspringen. Vergleiche kurze und lange Beschriftungen. Manche Hinweise erscheinen trotz aktivierter Anzeige erst beim entsprechenden Ereignis.</p>
@@ -385,6 +387,12 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 <p><strong>Tastenhinweise.</strong> Das Aktionssymbol zeigt die aktuelle Tastenbelegung an. Verschiebe es über die zugehörige HUD-Gruppe. Lass beim Skalieren Platz für lange Namen, Zahlen und Tastensymbole. Prüfe die Anordnung in allen Spielmodi.</p>
 
 <p><strong>Vorübergehend sichtbare Elemente.</strong> Ausrüstungswechsel, Warnungen und Interaktionen hängen vom Spielgeschehen ab. Aktivierte Elemente erscheinen, sobald das passende Ereignis eintritt. Im Editor kann ein Beispiel dauerhaft sichtbar bleiben, damit du es platzieren kannst.</p>
+
+<p>In Version 1.02 leuchtet das Fadenkreuz oder die Trefferanzeige kurz rot auf, wenn dir das Spiel einen Abschuss anrechnet. Bei einem normalen Treffer bleibt dieses Signal aus.</p>
+
+<p>Wenn du die Haltung wechselst, erscheinen etwa eine Sekunde lang eine Silhouette und das Symbol der zugewiesenen Taste. Die Silhouette zeigt deine neue Haltung und kann je nach Spielfigur unterschiedlich aussehen.</p>
+
+<p>Beim Waffenwechsel werden beide Waffenplätze etwa zwei Sekunden lang eingeblendet. Die aktive Waffe ist hervorgehoben.</p>
 
 <p><strong>Videos.</strong> Halte die angezeigte Taste gedrückt, bis der Ring gefüllt ist, um die aktuelle Sequenz zu überspringen. Lässt du früher los, bricht der Countdown ab. Halte die Taste erneut gedrückt, um einen ausgeblendeten Hinweis wieder anzuzeigen.</p>
 </details>
@@ -404,3 +412,5 @@ Ein Strich kann bedeuten, dass kein Wert erfasst wurde. Ein älterer Spielstand 
 ---
 
 <sub>[↑ Zurück zu den Spielereinstellungen](README.md#spielereinstellungen) · [Alle Anleitungen](README.md) · [Hilfe erhalten](../SUPPORT.md#fehler-nach-symptom-suchen)</sub>
+
+[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/PLAYER.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/PLAYER.md) · **[<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](PLAYER.md)** · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/PLAYER.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/PLAYER.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/PLAYER.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/PLAYER.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/PLAYER.md)

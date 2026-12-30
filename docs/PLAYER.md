@@ -1,6 +1,6 @@
 # Player guide
 
-**[<kbd><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](PLAYER.md)** [<kbd><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../i18n/ru/docs/PLAYER.md) [<kbd><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../i18n/de/docs/PLAYER.md) [<kbd><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../i18n/fr/docs/PLAYER.md) [<kbd><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../i18n/es/docs/PLAYER.md) [<kbd><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../i18n/it/docs/PLAYER.md) [<kbd><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../i18n/pl/docs/PLAYER.md) [<kbd><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../i18n/ja/docs/PLAYER.md)
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/PLAYER.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](PLAYER.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/PLAYER.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/PLAYER.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/PLAYER.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/PLAYER.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/PLAYER.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/PLAYER.md)
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎛️ Player settings](README.md#player-settings)</sub>
 
@@ -374,6 +374,8 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Catalog.</strong> Search by element name. The star controls favorites and the eye controls game visibility. Removing a favorite leaves it in the full catalog with its visibility unchanged.</p>
 
+<p>You can toggle the elimination marker separately. Move the hit marker to position both markers. The stance indicator has its own position and scale.</p>
+
 <p><strong>Editing on the frame.</strong> Select, move and scale an element. Use the grid and fullscreen view for fine placement. Collapse the floating panel or drag its header away from the area you are editing.</p>
 
 <p><strong>Prompts and buttons.</strong> Review button size and opacity, interaction messages and the skip prompt. Compare short and long labels. Some notices appear only when an event occurs, even with visibility enabled.</p>
@@ -385,6 +387,12 @@ Tests used a separate local profile. Field of view, volume and display settings 
 <p><strong>Prompts.</strong> An action icon follows the binding in the current layout. Use the associated HUD group to position it. Leave room for long names, numbers and key symbols when scaling. Check the layout across game modes.</p>
 
 <p><strong>Transient elements.</strong> Equipment changes, warnings and interactions follow game events. Enabling an element allows it to appear when triggered. The editor may keep a sample visible so you can position it.</p>
+
+<p>In 1.02, the reticle or hit marker briefly turns red when the game credits you with an enemy kill. A normal hit does not trigger this flash.</p>
+
+<p>When your stance changes, a silhouette and the assigned button appear for about a second. The silhouette shows your new stance and can vary by character.</p>
+
+<p>When you switch weapons, both slots appear for about two seconds. The active weapon is highlighted.</p>
 
 <p><strong>Videos.</strong> Hold the indicated button until the ring fills to skip the current sequence. Releasing it early cancels the countdown. Holding it again brings a hidden prompt back into view.</p>
 </details>
@@ -404,3 +412,5 @@ A dash can mean there is no recorded value. An old save may predate a counter. I
 ---
 
 <sub>[↑ Back to 🎛️ Player settings](README.md#player-settings) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>
+
+[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/PLAYER.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](PLAYER.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/PLAYER.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/PLAYER.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/PLAYER.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/PLAYER.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/PLAYER.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/PLAYER.md)

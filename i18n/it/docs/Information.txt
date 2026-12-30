@@ -66,7 +66,8 @@ gioco originale. Il multigiocatore è in programma, ma non è ancora disponibile
 
 Launcher. Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la
 musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di
-aggiornamenti occorre configurare una fonte.
+aggiornamenti occorre configurare una fonte. Scegli fra 27 avatar e tieni traccia del tempo di
+gioco. Puoi trasferire il profilo con le impostazioni e i progressi in un file ZIP.
 
 Preparazione del gioco. Importa i file della tua copia del gioco, scegli l’aggiornamento
 adatto alla tua edizione e seleziona una lingua disponibile per quella regione. Apri la banca
@@ -106,7 +107,9 @@ controller compatibili supportano la mira con il giroscopio e la vibrazione.
 
 HUD e overlay. Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta,
 ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia
-per modificare le impostazioni senza mettere in pausa la partita.
+per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un
+breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura compare quando
+ti alzi, ti accovacci o ti sdrai.
 
 Trofei. Filtra i 34 trofei originali per grado o stato, controlla i progressi quando
 disponibili e apri una guida. I trofei ottenuti restano nel profilo e non vengono
@@ -304,18 +307,27 @@ INIZIO
 
 11  Primo avvio e personalizzazione
 
-Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la lingua del menu.
-Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve contenere da 10 a
-24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e un simbolo. Sono
-ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -).
+1 · Crea profilo Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la
+lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve
+contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e
+un simbolo. Sono ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -).
+Scegli un nome giocatore disponibile. Quando verifica la disponibilità del nome, il launcher
+non distingue tra maiuscole e minuscole. Seleziona Avanti per salvare il profilo e continuare.
 
-Nove segmenti indicano l’avanzamento. Dopo aver scelto il nome, configura lo schermo, la
-grafica, l’audio, i comandi e l’HUD. Poi controlla i file di gioco, i trucchi facoltativi e le
-informazioni.
+2–6 · Schermo → Grafica → Audio → Comandi → Interfaccia (HUD) Usa Indietro e Avanti per
+passare da una schermata all’altra. Se il launcher te lo chiede, salva le modifiche che vuoi
+mantenere. Dopo aver salvato il nome giocatore, puoi chiudere il launcher e riprendere
+dall’ultimo passaggio salvato.
 
-Le modifiche si salvano automaticamente. Usa «Indietro» e «Avanti» per passare da una fase
-all’altra. Una volta salvato il nome, la configurazione riprende alla riapertura del launcher.
-«Crea profilo» apre il menu principale.
+7 · Configura gioco Se non hai ancora i file, lascia i campi invariati e seleziona Avanti. Se
+hai selezionato dei file, Avanti applica le tue scelte. Nel menu principale puoi riaprire
+Configura gioco sotto Gioca.
+
+8–9 · Trucchi → Informazioni I trucchi sono facoltativi. Nella schermata Informazioni,
+seleziona Crea profilo per aprire il menu principale.
+
+Verifica i file di gioco e il software di sistema, poi prepara gli shader. Se il pulsante
+Gioca non è ancora disponibile, segui i passaggi indicati sotto il pulsante.
 
 Il primo profilo è obbligatorio. Per scartare un profilo aggiuntivo che stai ancora
 configurando, seleziona «Annulla» sotto la barra di avanzamento. Attendi due secondi e
@@ -870,6 +882,10 @@ Catalogo. Cerca un elemento per nome. Usa la stella per aggiungerlo ai preferiti
 e l’occhio per regolarne la visibilità in gioco. Se lo rimuovi dai preferiti, resta nel
 catalogo completo e la sua visibilità non cambia.
 
+Puoi attivare o disattivare separatamente l’indicatore di eliminazione. Sposta l’elemento
+«Indicatore colpo» per posizionare entrambi gli indicatori. Puoi regolare a parte la posizione
+e le dimensioni dell’indicatore di postura.
+
 Modifica sul fotogramma. Seleziona un elemento, spostalo e ridimensionalo. Usa la griglia e la
 vista a schermo intero per posizionarlo con precisione. Se il pannello mobile copre l’area che
 stai modificando, comprimilo o trascinalo dalla barra del titolo.
@@ -896,6 +912,16 @@ gioco.
 Elementi transitori. I cambi di equipaggiamento, gli avvisi e le interazioni dipendono dagli
 eventi di gioco. Un elemento abilitato può apparire quando si verifica l’evento
 corrispondente. L’editor può tenere visibile un esempio per permetterti di posizionarlo.
+
+Nella versione 1.02, il mirino o l’indicatore di colpo diventa rosso per un istante quando il
+gioco ti attribuisce l’eliminazione di un nemico. Se lo colpisci senza eliminarlo, il lampo
+rosso non compare.
+
+Quando cambi postura, per circa un secondo compaiono una sagoma e l’icona del pulsante
+assegnato. La sagoma mostra la nuova postura e può variare in base al personaggio.
+
+Quando cambi arma, entrambi gli slot delle armi compaiono per circa due secondi. L’arma attiva
+è evidenziata.
 
 Video. Tieni premuto il pulsante indicato finché il contorno non si riempie. Se lo rilasci
 prima, l’azione si annulla.
@@ -1060,7 +1086,10 @@ SALVATAGGI
 42  Profili, archivi e ripristino
 
 Scegli fra 27 avatar. Il launcher e l’overlay mostrano il nome e il ritratto del giocatore
-attivo. Esci dal gioco prima di cambiare profilo.
+attivo. Esci dal gioco prima di cambiare profilo. Fai clic sull’icona dell’ingranaggio per
+aprire le impostazioni del profilo. Seleziona Modifica per cambiare il nome giocatore o il
+ritratto, poi salva le modifiche. Qui puoi anche consultare il tempo di gioco e le
+statistiche.
 
 Quando aggiungi un profilo, seleziona «Avanti» per salvare il nome. Se la configurazione si
 interrompe dopo il salvataggio, il launcher riprende dall’ultimo passaggio salvato. Seleziona
@@ -1075,7 +1104,10 @@ profili sullo stesso PC possono condividere i file di gioco già preparati.
 Esportazione e importazione. L’esportazione crea un archivio ZIP con il nome del profilo, le
 impostazioni e i progressi. Scegli un nuovo nome per il file. Il launcher non sovrascrive gli
 archivi esistenti. Conserva la copia di sicurezza in un luogo sicuro e non condividerla. Dopo
-averla importata, controlla i salvataggi e le preimpostazioni.
+averla importata, controlla i salvataggi e le preimpostazioni. Quando importi un file ZIP
+nella sezione Trasferimento, il launcher crea un profilo separato e lo attiva. Se il nome è
+già in uso, il launcher aggiunge un numero. I profili esistenti mantengono le proprie
+impostazioni.
 
 Ripristino ed eliminazione. L’azzeramento dei progressi riguarda i risultati di gioco e i
 trofei. Ripristina le singole impostazioni dai rispettivi menu. L’eliminazione riguarda
@@ -1091,6 +1123,10 @@ Selezione dei file. L’esportazione raccoglie i file trasferibili previsti dal 
 profilo. Possono includere salvataggi, trofei locali, impostazioni, preimpostazioni dell’HUD e
 statistiche. L’archivio del profilo non include la libreria di gioco né il programma di
 installazione del software di sistema.
+
+Il file ZIP include anche, se disponibili, l’avatar scelto, le assegnazioni di tasti e
+pulsanti, le preimpostazioni grafiche salvate e il tempo di gioco. Dopo l’importazione,
+verifica la selezione del monitor, del dispositivo di uscita audio e del controller.
 
 Controlli di importazione. Il file ZIP contiene un manifesto con la versione del formato, l’ID
 del titolo, il nome del profilo, le dimensioni e gli hash SHA-256. Durante l’importazione

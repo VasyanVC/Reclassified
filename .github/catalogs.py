@@ -35,14 +35,23 @@ ENGLISH_FLAGS = {"PCSE00097": "us", "PCSB00213": "gb"}
 def language_names(code, cell, prefix=""):
     """Verify every flag before comparing the visible labels with plain CSV data."""
     names = []
-    if not cell.startswith("<kbd>") or not cell.endswith("</kbd>"):
+    # The homepage uses native names. Edition test tables use CSV labels.
+    native = {"Русский": "Russian", "English": "English", "Deutsch": "German",
+              "Français": "French", "Español": "Spanish", "Italiano": "Italian",
+              "Polski": "Polish", "日本語": "Japanese"}
+    if prefix:
+        items = cell.split(" · ")
+    elif cell.startswith("<kbd>") and cell.endswith("</kbd>"):
+        items = cell[5:-6].split("</kbd> <kbd>")
+    else:
         raise ValueError(f"Check the language labels for {code}")
-    for item in cell[5:-6].split("</kbd> <kbd>"):
-        _, _, label = item.partition("</picture>&nbsp;")
+    for item in items:
+        _, _, visible = item.partition("</picture>&nbsp;")
+        label = native[visible] if prefix else visible
         flag = ENGLISH_FLAGS.get(code) if label.split(" (")[0] == "English" else LANGUAGE_FLAGS.get(label)
         icon = (f'<picture><img src="{prefix}marks/{flag}.svg" width="21" height="14" '
                 'align="absmiddle" alt=""/></picture>&nbsp;')
-        if not flag or item != icon + label:
+        if not flag or item != icon + visible:
             raise ValueError(f"Check the language flag for {code} ({label or 'missing label'})")
         names.append(label)
     return ", ".join(names)

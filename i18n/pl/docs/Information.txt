@@ -67,7 +67,8 @@ wieloosobowy jest w planach i na razie nie jest dostępny.
 
 Launcher. Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj
 muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga
-skonfigurowania ich źródła.
+skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z
+ustawieniami i postępami możesz przenieść w pliku ZIP.
 
 Przygotowanie gry. Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język
 dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i
@@ -107,7 +108,8 @@ kontrolerach możesz korzystać z celowania żyroskopem i wibracji.
 
 HUD i nakładka. Sprawdź układ HUD w różnych trybach gry. Przesuwaj, skaluj lub ukrywaj
 elementy i zapisuj zestawy ustawień. Przypisz skrót do nakładki, by zmieniać ustawienia bez
-wstrzymywania gry.
+wstrzymywania gry. W wersji 1.02 krótki czerwony błysk potwierdza eliminację przeciwnika.
+Wskaźnik postawy pokazuje, czy stoisz, kucasz, czy leżysz.
 
 Trofea. Filtruj 34 trofea z oryginalnej gry według rangi lub stanu. Sprawdzaj postępy tam,
 gdzie jest dostępny licznik, i korzystaj z poradników. Zdobyte trofea pozostają w profilu i
@@ -297,18 +299,27 @@ POCZĄTEK
 
 11  Pierwsze uruchomienie i personalizacja
 
-Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język menu. Aby zmienić
-awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez spacji. Dozwolone są
-wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co najmniej jednej
-wielkiej litery, jednej cyfry i jednego z tych symboli.
+1 · Utwórz profil Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język
+menu. Aby zmienić awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez
+spacji. Dozwolone są wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co
+najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli. Wybierz wolny
+pseudonim. Przy sprawdzaniu dostępności pseudonimu wielkość liter nie ma znaczenia. Wybierz
+„Dalej”, aby zapisać profil i kontynuować.
 
-Dziewięć segmentów u dołu ekranu pokazuje bieżący etap konfiguracji. Po wpisaniu pseudonimu
-otworzą się kolejno sekcje „Ekran”, „Grafika”, „Dźwięk”, „Sterowanie”, „Interfejs (HUD)”,
-„Przygotowanie gry”, „Kody” i „Informacje”. Nie musisz włączać kodów.
+2–6 · Ekran → Grafika → Dźwięk → Sterowanie → Interfejs (HUD) Przechodź między krokami za
+pomocą przycisków „Wstecz” i „Dalej”. Gdy pojawi się pytanie o zapis, zapisz zmiany, które
+chcesz zachować. Po zapisaniu pseudonimu możesz zamknąć launcher i wznowić konfigurację od
+ostatniego zapisanego kroku.
 
-Zmiany zapisują się automatycznie. Przyciski „Wstecz” i „Dalej” służą do przechodzenia między
-krokami. Po zapisaniu pseudonimu launcher wznowi konfigurację przy kolejnym uruchomieniu.
-Przycisk „Utwórz profil” otwiera menu główne.
+7 · Przygotowanie gry Jeśli nie masz jeszcze plików, pozostaw pola bez zmian i wybierz
+„Dalej”. Jeśli pliki są już wybrane, przycisk „Dalej” zatwierdzi wybór. W menu głównym pod
+przyciskiem „Graj” możesz ponownie otworzyć sekcję „Przygotowanie gry”.
+
+8–9 · Kody → Informacje Kody są opcjonalne. Na ekranie „Informacje” wybierz „Utwórz profil”,
+aby otworzyć menu główne.
+
+Sprawdź pliki gry i oprogramowanie systemowe, a następnie przygotuj shadery. Jeśli przycisk
+„Graj” nadal jest niedostępny, wykonaj czynności wymienione pod nim.
 
 Pierwszy profil jest wymagany. Aby usunąć tworzony dodatkowy profil, wybierz „Anuluj” pod
 paskiem postępu, a po dwóch sekundach wybierz „Przerwij”. Następnie sprawdź, który profil jest
@@ -844,6 +855,10 @@ Katalog. Wyszukaj element po nazwie. Gwiazdka oznacza ulubione, a ikona oka ster
 widocznością w grze. Po usunięciu z ulubionych element pozostaje w pełnym katalogu i zachowuje
 ustawienie widoczności.
 
+Znacznik eliminacji możesz włączać i wyłączać niezależnie. Aby przesunąć oba znaczniki,
+przesuń element „Znacznik trafienia”. Położenie i skalę wskaźnika postawy możesz ustawić
+osobno.
+
 Edycja na podglądzie. Wybierz element, przesuń go i dostosuj jego rozmiar. Siatka i widok
 pełnoekranowy ułatwiają precyzyjne rozmieszczenie. Zwiń panel narzędzi lub przeciągnij go za
 nagłówek poza edytowany obszar.
@@ -868,6 +883,15 @@ Elementy wyświetlane tymczasowo. Informacje o zmianach wyposażenia, ostrzeżen
 dotyczące interakcji pojawiają się w odpowiednich momentach gry. Włączenie elementu pozwala go
 wyświetlić po wystąpieniu danego zdarzenia. W edytorze przykład może być stale widoczny, aby
 ułatwić ustawienie pozycji.
+
+W wersji 1.02 celownik lub znacznik trafienia na chwilę zmienia kolor na czerwony, gdy gra
+zaliczy ci eliminację przeciwnika. Samo trafienie nie wywołuje tego błysku.
+
+Po zmianie postawy przez około sekundę widać sylwetkę postaci i ikonę przypisanego przycisku.
+Sylwetka przedstawia nową postawę i może wyglądać inaczej u różnych postaci.
+
+Po zmianie broni przez około dwie sekundy widać oba pola broni. Aktualnie używana broń jest
+podświetlona.
 
 Filmy. Przytrzymaj wskazany przycisk, aż obramowanie się wypełni. Jeśli zwolnisz przycisk
 wcześniej, film nie zostanie pominięty.
@@ -1024,7 +1048,9 @@ ZAPISY
 42  Profile, archiwa i resetowanie postępów
 
 Wybierz jeden z 27 awatarów. Launcher i nakładka wyświetlają nazwę i portret aktywnego gracza.
-Przed zmianą profilu zamknij grę.
+Przed zmianą profilu zamknij grę. Kliknij ikonę koła zębatego obok profilu, aby otworzyć jego
+ustawienia. Wybierz „Edytuj”, zmień pseudonim lub awatar i zapisz zmiany. Tutaj możesz też
+sprawdzić czas gry i statystyki.
 
 Podczas dodawania profilu wybierz „Dalej”, aby zapisać nazwę. Jeśli konfiguracja zostanie
 później przerwana, program wróci do ostatniego zapisanego kroku. Wybierz „Anuluj”, a następnie
@@ -1038,7 +1064,9 @@ samym komputerze mogą korzystać ze wspólnych, wcześniej przygotowanych plik�
 Eksport i import. Podczas eksportu powstaje archiwum ZIP z nazwą profilu, ustawieniami i
 postępami w grze. Wybierz nową nazwę pliku. Launcher nie nadpisuje istniejących archiwów.
 Przechowuj kopię zapasową w bezpiecznym miejscu i nie udostępniaj jej innym. Po imporcie
-sprawdź zapisy gry i zestawy ustawień.
+sprawdź zapisy gry i zestawy ustawień. Po zaimportowaniu pliku ZIP w sekcji „Przenoszenie”
+launcher tworzy osobny profil i ustawia go jako aktywny. Jeśli pseudonim jest zajęty, dodaje
+do niego numer. Ustawienia istniejących profili pozostają bez zmian.
 
 Resetowanie i usuwanie. Resetowanie postępów dotyczy wyników gry i trofeów. Poszczególne
 ustawienia przywrócisz w ich menu. Usunięcie profilu obejmuje wszystkie jego dane. Przed
@@ -1052,6 +1080,10 @@ zresetowania postępów
 Wybór plików. Eksport obejmuje pliki przeznaczone do przenoszenia zgodnie z formatem profilu.
 Mogą to być zapisy gry, lokalne trofea, ustawienia, zestawy ustawień HUD i statystyki.
 Archiwum profilu nie zawiera biblioteki gier ani instalatora oprogramowania systemowego.
+
+Plik ZIP zawiera też informacje o wybranym awatarze, przypisaniach przycisków, zapisanych
+zestawach ustawień grafiki i czasie gry, o ile są dostępne. Po imporcie sprawdź, który
+monitor, urządzenie wyjściowe dźwięku i kontroler są wybrane.
 
 Weryfikacja podczas importu. Archiwum ZIP zawiera manifest z wersją formatu, identyfikatorem
 gry, nazwą profilu, rozmiarami plików i sumami kontrolnymi SHA-256. Podczas importu sprawdzane
