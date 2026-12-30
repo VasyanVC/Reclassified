@@ -1,3 +1,3 @@
-# Count executable documentation tools and Actions definitions in Languages.
+# Count the published documentation tools and GitHub configuration.
 .github/*.py -linguist-vendored linguist-detectable
-.github/workflows/*.yml -linguist-vendored linguist-detectable
+.github/**/*.yml -linguist-vendored linguist-detectable
