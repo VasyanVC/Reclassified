@@ -125,6 +125,23 @@ Was gespeichert wird. Wenn du das Training regulär beendest, bleiben die Einste
 automatisches Sprinten und Untertitel erhalten. Änderst du über Cheats Punktestände oder
 schaltest du Trophäen frei, wird das im gewählten Profil gespeichert.
 
+Offline spielen. Alle drei Offline-Modi sind spielbar. Wähle zwischen „Operationen“,
+„Zeitprüfungen“ und „Feinde“. In allen vier Editionen kannst du die Kampagne mit Version 1.00
+und 1.02 von der ersten bis zur letzten Operation durchspielen.
+
+Controller-Layouts. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
+(Nintendo). Prüfe vor dem Spielen die Tastenbelegung und die Reaktion der Sticks. Ob du mit
+dem Gyroskop zielen und die Vibration nutzen kannst, hängt vom Controller und vom Treiber ab.
+
+Fehler melden. Wähle auf GitHub das passende Formular. Gib die Launcher-Version, die Titel-ID,
+die Spielversion und die Schritte zum Reproduzieren des Fehlers an. Falls das Formular
+Protokollauszüge erlaubt, teile nur die relevanten Zeilen ohne persönliche Daten.
+
+Das Projekt unterstützen. Öffne über den Link oder den QR-Code die Boosty-Seite von VasyanVC.
+Du kannst ein Monatsabo abschließen oder einmalig spenden. Auf der Ehrentafel stehen
+Abonnenten mit ihrem Spitznamen unter ihrem Rang. Bei einmaligen Spenden erscheinen der
+Spitzname und der Betrag in Rubel.
+
 Siehe auch · Spieleinstellungen auf dem PC / Overlay öffnen und skalieren / Profil / Statische
 Rekompilierung Schritt für Schritt
 

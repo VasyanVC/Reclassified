@@ -1,6 +1,6 @@
 # Project guide
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../i18n/ru/docs/Projects.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="Projects.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="../i18n/de/docs/Projects.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/Projects.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/Projects.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/Projects.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/Projects.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/Projects.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select language · English</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../i18n/ru/docs/Projects.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><strong><a href="Projects.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>English</a></strong></td><td align="center" valign="top" width="70"><a href="../i18n/de/docs/Projects.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../i18n/fr/docs/Projects.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../i18n/es/docs/Projects.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../i18n/it/docs/Projects.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../i18n/pl/docs/Projects.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../i18n/ja/docs/Projects.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#project-reference">🧩 Project reference</a></sub></p>
 
@@ -196,28 +196,29 @@ The first three links track this repository’s documentation. An upstream chang
 <p><strong>Payments.</strong> The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p>
 </details>
 
-
 ## Supporter board
 
 The home screen shows a preview. When names are available, expand the list to search for a nickname or jump to a group. In a compact window, open **Supporter board**. You can enlarge the <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty QR code. If an update is pending, close the enlarged code and the expanded board to see it.
 
 ### Support on Boosty
 
-[<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Payment safety](../SECURITY.md#payment-safety)
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="boosty.svg" width="330" alt="Support the project on Boosty · boosty.to/vasyanvc"></a></p>
+
+[<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Payment safety](../SECURITY.md#payment-safety) · [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 
 Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
 
-📅 **Monthly subscription prices as of December 30, 2026**
+<p align="center"><strong>Monthly subscription prices as of December 30, 2026</strong></p>
 
-| 🎖️ Launcher tier | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Marshal** | 5 000 | 65.00 | 61.00 |
-| **General** | 2 500 | 33.00 | 31.00 |
-| **Captain** | 1 000 | 13.00 | 12.20 |
-| **Sergeant** | 500 | 6.50 | 6.10 |
-| **Private** | 250 | 3.30 | 3.10 |
+<table align="center"><thead><tr><th align="left" width="248">Launcher tier</th><th align="right" width="124"><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Marshal</strong></td><td align="right">5 000</td><td align="right">65.00</td><td align="right">61.00</td></tr>
+<tr><td><strong>General</strong></td><td align="right">2 500</td><td align="right">33.00</td><td align="right">31.00</td></tr>
+<tr><td><strong>Captain</strong></td><td align="right">1 000</td><td align="right">13.00</td><td align="right">12.20</td></tr>
+<tr><td><strong>Sergeant</strong></td><td align="right">500</td><td align="right">6.50</td><td align="right">6.10</td></tr>
+<tr><td><strong>Private</strong></td><td align="right">250</td><td align="right">3.30</td><td align="right">3.10</td></tr>
+</tbody></table>
 
-<sub>Confirm the amount and currency on <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
+<p align="center">Confirm the amount and currency on <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</p>
 
 The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty for current prices.
 

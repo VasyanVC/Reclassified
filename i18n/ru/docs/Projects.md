@@ -1,6 +1,6 @@
 # Справочник по проекту
 
-<table align="center"><tr><td align="center">🌐&nbsp;<strong><a href="Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✅</a></strong> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Выбор языка · Русский</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><strong><a href="Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Русский</a></strong></td><td align="center" valign="top" width="70"><a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
@@ -196,28 +196,29 @@
 <p><strong>Оформление платежа.</strong> Лаунчер не принимает платежи и не запрашивает реквизиты. Перед переводом проверьте получателя, комиссии, правила возврата и политику обработки данных выбранной платёжной службы. Автор не обещает благотворительного статуса платежа или налоговой льготы. Правовые последствия зависят от обстоятельств и применимого права.</p>
 </details>
 
-
 ## Доска благодарностей
 
 На главном экране видна часть списка. Когда в нём есть имена, разверните доску для поиска по нику или перехода к группе. В компактном окне откройте «Доску благодарностей». QR-код <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty можно увеличить. Чтобы увидеть уже загруженные изменения, закройте увеличенный код и сверните доску.
 
 ### Поддержка на Boosty
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Безопасность платежей](../SECURITY.md#безопасность-платежей)
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="boosty.svg" width="330" alt="Поддержать проект на Boosty · boosty.to/vasyanvc"></a></p>
+
+[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Безопасность платежей](../SECURITY.md#безопасность-платежей) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 
 Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам.
 
-📅 **Цены подписки за месяц на 30 декабря 2026 года**
+<p align="center"><strong>Цены подписки за месяц на 30 декабря 2026 года</strong></p>
 
-| 🎖️ Уровень в лаунчере | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Маршал** | 5 000 | 65,00 | 61,00 |
-| **Генерал** | 2 500 | 33,00 | 31,00 |
-| **Капитан** | 1 000 | 13,00 | 12,20 |
-| **Сержант** | 500 | 6,50 | 6,10 |
-| **Рядовой** | 250 | 3,30 | 3,10 |
+<table align="center"><thead><tr><th align="left" width="248">Уровень в лаунчере</th><th align="right" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Маршал</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
+<tr><td><strong>Генерал</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
+<tr><td><strong>Капитан</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
+<tr><td><strong>Сержант</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
+<tr><td><strong>Рядовой</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+</tbody></table>
 
-<sub>Проверьте сумму и валюту на <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty перед оплатой.</sub>
+<p align="center">Проверьте сумму и валюту на <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty перед оплатой.</p>
 
 Список общедоступен. Выберите ник, который готовы показать другим. Не публикуйте чеки и платёжные данные. Актуальные цены смотрите на <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 

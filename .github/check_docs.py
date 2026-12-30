@@ -281,11 +281,26 @@ def language_rows(content):
     return [line for line in content.splitlines()
             if 'width="18" height="12"' in line and 'marks/ru.svg' in line]
 
+captions = {
+    "ru": "Выбор языка",
+    "en": "Select language",
+    "de": "Sprachauswahl",
+    "fr": "Choisir la langue",
+    "es": "Elegir idioma",
+    "it": "Seleziona lingua",
+    "pl": "Wybierz język",
+    "ja": "言語を選択",
+}
+
+
 def switches(row, code):
-    start, end = '<table align="center"><tr><td align="center">🌐&nbsp;', '</td></tr></table>'
+    title = f'🌐 {captions[code]} · {names[languages.index(code)]}'
+    start = '<table align="center"><thead><tr><th colspan="8" align="center">'
+    start += title + '</th></tr></thead><tbody><tr>'
+    end = '</tr></tbody></table>'
     if not row.startswith(start) or not row.endswith(end):
         return []
-    items = row[len(start):-len(end)].split(' · ')
+    items = re.findall(r'<td align="center" valign="top" width="70">(.*?)</td>', row[len(start):-len(end)])
     if len(items) != len(languages):
         return []
     refs = []
@@ -295,7 +310,8 @@ def switches(row, code):
             ('<strong>' if current else '') +
             r'<a href="([^"]+)"><img src="(?:\.\./|docs/)*marks/' + flag +
             r'\.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;' +
-            name + ('&nbsp;✅</a></strong>' if current else '</a>'), item)
+            ('✅' if current else '☐') + '<br>' + name + '</a>' +
+            ('</strong>' if current else ''), item)
         if not match:
             return []
         refs.append(match[1])
@@ -369,8 +385,16 @@ for code in languages:
     # Keep the homepage price snapshot and the project guide in sync.
     def tier_rows(article):
         table = docs[localized(code, article)]
-        return re.findall(r'^\| \*\*(.+?)\*\* \| ([\d  ]+) \| (\d+[.,]\d{2}) \| (\d+[.,]\d{2}) \|$', table, re.M)
+        return re.findall(
+            r'<tr><td><strong>([^<]+)</strong></td><td align="right">([\d  ]+)</td>'
+            r'<td align="right">(\d+[.,]\d{2})</td><td align="right">(\d+[.,]\d{2})</td></tr>',
+            table,
+        )
 
+    for article in ('README.md', 'docs/Projects.md'):
+        section = docs[localized(code, article)]
+        if not re.search(r'<a href="https://boosty\.to/vasyanvc"><img src="(?:docs/)?boosty\.svg" width="330"', section):
+            errors.append((code, article, 'check linked Boosty QR banner'))
     rates = tier_rows('README.md')
     if len(rates) != 5 or rates != tier_rows('docs/Projects.md'):
         errors.append((code, 'check all five monthly tiers in RUB, USD and EUR'))

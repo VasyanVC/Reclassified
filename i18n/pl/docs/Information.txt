@@ -123,6 +123,23 @@ Co się zapisuje. Po prawidłowym zakończeniu treningu zachowasz ustawienia aut
 i napisów. Wyniki zmienione i trofea odblokowane bezpośrednio za pomocą kodów są zapisywane w
 wybranym profilu.
 
+Gra offline. Możesz grać we wszystkich trzech trybach offline. Wybierz „Operacje”, „Próby
+czasowe” lub „Wrogowie”. We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej
+do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02.
+
+Układy przycisków. Gaming Station (PlayStation), Play Box (Xbox), Portable Console (Nintendo).
+Przed grą sprawdź przypisanie przycisków i reakcję drążków. Celowanie żyroskopem i wibracje
+zależą od kontrolera i sterownika.
+
+Zgłaszanie problemów. Wybierz odpowiedni formularz w serwisie GitHub. Podaj wersję programu
+uruchamiającego, identyfikator tytułu, wersję gry i kroki pozwalające odtworzyć problem. Jeśli
+formularz dopuszcza fragmenty dziennika, podaj tylko potrzebne wiersze bez danych osobowych.
+
+Jak wesprzeć projekt. Użyj linku lub kodu QR, aby otworzyć profil VasyanVC w serwisie Boosty.
+Możesz wykupić miesięczną subskrypcję lub dokonać jednorazowej wpłaty. Na tablicy podziękowań
+pseudonimy subskrybentów są pogrupowane według rangi. Przy jednorazowych wpłatach widnieje
+pseudonim i kwota w rublach.
+
 Zobacz też · Ustawienia gry na PC / Otwieranie i zmiana rozmiaru nakładki / Profil /
 Rekompilacja statyczna krok po kroku
 

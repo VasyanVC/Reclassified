@@ -124,6 +124,24 @@ Cosa viene salvato. Se esci normalmente dall’allenamento, le impostazioni dell
 automatica e dei sottotitoli vengono conservate. I punteggi modificati e i trofei sbloccati
 direttamente con i trucchi vengono salvati nel profilo selezionato.
 
+Gioco offline. Puoi giocare in tutte e tre le modalità offline. Scegli Operazioni, Prove a
+tempo oppure Ostili. Puoi completare la campagna dalla prima all’ultima operazione in tutte e
+quattro le edizioni, sia con la versione 1.00 sia con la 1.02.
+
+Configurazione del controller. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
+(Nintendo). Prima di giocare verifica i comandi assegnati e la risposta delle levette. La mira
+con giroscopio e la vibrazione dipendono dal controller e dal driver.
+
+Segnalare un problema. Scegli il modulo adatto su GitHub. Indica la versione del launcher,
+l’ID del titolo, la versione del gioco e i passaggi per riprodurre il problema. Se il modulo
+consente di includere estratti del registro, riporta solo le righe pertinenti, senza dati
+personali.
+
+Come sostenere il progetto. Apri la pagina Boosty di VasyanVC tramite il link o il codice QR.
+Puoi sottoscrivere un abbonamento mensile o fare una donazione una tantum. La bacheca dei
+sostenitori mostra i nickname degli abbonati per grado. Per le donazioni una tantum indica il
+nickname e l’importo in rubli.
+
 Vedi anche · Impostazioni di gioco su PC / Aprire e ridimensionare l’overlay / Profili /
 Ricompilazione statica passo per passo
 

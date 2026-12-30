@@ -1,6 +1,6 @@
 # Launcher information
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../i18n/ru/docs/Information.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="Information.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="../i18n/de/docs/Information.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/Information.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/Information.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/Information.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/Information.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/Information.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select language · English</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../i18n/ru/docs/Information.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><strong><a href="Information.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>English</a></strong></td><td align="center" valign="top" width="70"><a href="../i18n/de/docs/Information.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../i18n/fr/docs/Information.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../i18n/es/docs/Information.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../i18n/it/docs/Information.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../i18n/pl/docs/Information.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../i18n/ja/docs/Information.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › ℹ️&nbsp;Information</sub></p>
 
@@ -33,7 +33,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Compatibility and performance
 
-<sub>[Read this section in plain text](Information.txt#L167)</sub>
+<sub>[Read this section in plain text](Information.txt#L183)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -46,7 +46,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>[Read this section in plain text](Information.txt#L298)</sub>
+<sub>[Read this section in plain text](Information.txt#L314)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L633)</sub>
+<sub>[Read this section in plain text](Information.txt#L649)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L898)</sub>
+<sub>[Read this section in plain text](Information.txt#L914)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L1004)</sub>
+<sub>[Read this section in plain text](Information.txt#L1020)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1188)</sub>
+<sub>[Read this section in plain text](Information.txt#L1204)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1272)</sub>
+<sub>[Read this section in plain text](Information.txt#L1288)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1534)</sub>
+<sub>[Read this section in plain text](Information.txt#L1550)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L2067)</sub>
+<sub>[Read this section in plain text](Information.txt#L2083)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

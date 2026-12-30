@@ -131,6 +131,24 @@ Données conservées. Si vous quittez l’entraînement normalement, vos réglag
 automatique et de sous-titres sont conservés. Les scores modifiés et les trophées débloqués
 directement par des codes de triche sont enregistrés dans le profil sélectionné.
 
+Jeu hors ligne. Les trois modes hors ligne sont jouables. Choisissez Opérations,
+Contre-la-montre ou Hostiles. Vous pouvez terminer la campagne de la première à la dernière
+opération dans les quatre éditions, en version 1.00 comme en version 1.02.
+
+Configuration de la manette. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
+(Nintendo). Avant de jouer, vérifiez l’affectation des touches et la réponse des sticks. La
+visée gyroscopique et les vibrations dépendent de la manette et du pilote.
+
+Signaler un problème. Choisissez le formulaire adapté sur GitHub. Indiquez la version du
+lanceur, l’identifiant du titre, la version du jeu et les étapes pour reproduire le problème.
+Si le formulaire autorise les extraits de journal, ne joignez que les lignes pertinentes, sans
+données personnelles.
+
+Soutenir le projet. Ouvrez la page Boosty de VasyanVC via le lien ou le code QR. Vous pouvez
+souscrire un abonnement mensuel ou faire un don ponctuel. Le mur des soutiens affiche les
+pseudos des abonnés par grade. Pour les dons ponctuels, il indique le pseudo et le montant en
+roubles.
+
 Voir aussi · Paramètres de jeu sur PC / Ouvrir et redimensionner la superposition / Profils /
 Les étapes de la recompilation statique
 

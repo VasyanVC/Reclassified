@@ -117,6 +117,22 @@ What carries over. When you exit practice normally, the game remembers your auto
 subtitle settings. Editing scores or unlocking trophies directly through cheats changes the
 selected profile.
 
+Offline play. All three offline modes are playable. Choose Operations, Time Trials or
+Hostiles. You can finish the campaign from the first operation to the last in all four
+editions, on both 1.00 and 1.02.
+
+Controller layouts. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
+(Nintendo). Check button assignments and stick response before playing. Gyro aiming and
+vibration depend on your controller and driver.
+
+Report a problem. Choose the relevant form on GitHub. Include the launcher version, title ID,
+game version and steps to reproduce the issue. If the form allows log excerpts, include only
+relevant lines and remove personal information.
+
+How to support the project. Use the link or QR code to open VasyanVC’s Boosty page. Choose a
+monthly subscription or a one-time donation. The supporter board lists subscribers by nickname
+and tier. For one-time donations, it shows the nickname and amount in rubles.
+
 See also · PC game settings / Opening and resizing the overlay / Profiles / Static
 recompilation step by step
 

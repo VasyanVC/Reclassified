@@ -1,6 +1,6 @@
 # ランチャーの情報
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択 · 日本語</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><strong><a href="Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>日本語</a></strong></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › ℹ️&nbsp;情報</sub></p>
 
@@ -33,7 +33,7 @@
 
 ## 互換性とパフォーマンス
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L125)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L137)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## セットアップと起動
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L221)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L233)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## PCゲームの設定
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L484)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L496)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## ゲーム内のオーバーレイと設定
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L684)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L696)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## プロフィールと進行状況
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L762)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L774)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## 作者の担当作業
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L906)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L918)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## 技術とデータ
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L983)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L995)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## 権利と条件
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L1189)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L1201)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## ライセンス本文と注意事項
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L1569)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L1581)</sub>
 
 [25 件のコンポーネント別ライセンス表記を確認](Notices.md)するか、[原文を開く](../../../docs/NOTICES.txt)ことができます。この一覧にはプロジェクト本体とビルドツールが含まれます。実際に含まれるコンポーネントはリリースごとに異なる場合があります。
 

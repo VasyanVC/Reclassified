@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="../../docs/cover.svg" width="100%" alt="Reclassified · GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified · Project Nativ ベース · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · ロシアより愛をこめて · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Boosty でプロジェクトを支援 · boosty.to/vasyanvc"></picture></a></p>
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択 · 日本語</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><strong><a href="README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>日本語</a></strong></td></tr></tbody></table>
 
 <p align="center">作者&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;使用技術&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="../../docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI による支援:&nbsp;<a href="https://github.com/zai-org"><img src="../../docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="../../docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)、<a href="https://github.com/deepseek-ai"><img src="../../docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="../../docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)、<a href="https://chatgpt.com/"><img src="../../docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="../../docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
@@ -8,24 +8,30 @@
 
 ## Boostyでの支援
 
-<p align="center">👤&nbsp;<a href="docs/Projects.md#開発者">開発者について</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Boosty で支援</a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="docs/boosty.svg" width="330" alt="Boosty でプロジェクトを支援 · boosty.to/vasyanvc"></a></p>
 
-🎖️ 月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。 支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#開発者"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;開発者について</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-📅 **月額支援の料金（2026年12月30日時点）**
+<p align="center">支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。</p>
 
-| 🎖️ ランチャーでのランク | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **元帥** | 5 000 | 65.00 | 61.00 |
-| **将軍** | 2 500 | 33.00 | 31.00 |
-| **大尉** | 1 000 | 13.00 | 12.20 |
-| **軍曹** | 500 | 6.50 | 6.10 |
-| **二等兵** | 250 | 3.30 | 3.10 |
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">月額支援</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">1 回限りの寄付</a></th></tr></thead><tbody><tr><td align="center">ランク別のニックネーム</td><td align="center">ニックネームと金額（ルーブル）</td></tr></tbody></table>
 
-<sub>支払う前に<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで金額と通貨をご確認ください。</sub>
+<p align="center"><strong>月額支援の料金（2026年12月30日時点）</strong></p>
+
+<table align="center"><thead><tr><th align="left" width="248">ランチャーでのランク</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>元帥</strong></td><td align="right">5 000</td><td align="right">65.00</td><td align="right">61.00</td></tr>
+<tr><td><strong>将軍</strong></td><td align="right">2 500</td><td align="right">33.00</td><td align="right">31.00</td></tr>
+<tr><td><strong>大尉</strong></td><td align="right">1 000</td><td align="right">13.00</td><td align="right">12.20</td></tr>
+<tr><td><strong>軍曹</strong></td><td align="right">500</td><td align="right">6.50</td><td align="right">6.10</td></tr>
+<tr><td><strong>二等兵</strong></td><td align="right">250</td><td align="right">3.30</td><td align="right">3.10</td></tr>
+</tbody></table>
+
+<p align="center">支払う前に<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで金額と通貨をご確認ください。</p>
 
 <details>
-<summary>🤝 支援者一覧の仕組み</summary>
+<summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;支援者一覧の仕組み</summary>
+
+月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。
 
 ₽ **1 回限りの寄付** · ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。
 
@@ -35,12 +41,14 @@
 
 </details>
 
+---
+
 > [!IMPORTANT]
 > **初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br><picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版は現在、内部テスト中です。リポジトリの ZIP ファイルにはドキュメントとプロジェクトの関連資料のみが含まれています。 [ダウンロードできるものは？](SUPPORT.md#よくある質問)
 >
 > **ゲームとファームウェアは付属しません。** [ご自身で正規に購入したゲームのコピー](docs/Installation.md#1-手持ちのゲームのエディションを確認する)と[未改変の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)を使用してください。将来は 3.74 以降への対応を目指していますが、現行版で使用できるのは **3.74 のみ**です。
 
-<p align="center"><sub><a href="#boostyでの支援">🤝&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#オフラインでプレイできる内容">✅&nbsp;オフラインでプレイできる内容</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
+<p align="center"><sub><a href="#boostyでの支援">🤝&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#現在利用できる機能">✅&nbsp;現在利用できる機能</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
 ## PC 版の変更点
 
@@ -48,48 +56,60 @@
 
 ### ランチャーとゲームの準備
 
-- 👤 **[ランチャー](../../docs/guide/ja.md#メインメニューと起動の流れ)**<br>プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。メニューとゲームの言語は別々に設定できます。メニューの言語を変えても、お持ちのエディションに音声や字幕の言語が追加されることはありません。
-- 🪪 **[プロフィールと設定の移行](../../docs/guide/ja.md#プロフィールアーカイブリセット)**<br>27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。
-- 📁 **[ゲームの準備](../../docs/guide/ja.md#ゲームの準備とバージョンの確認)**<br>お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。フォルダーまたは PKG ファイルを指定してください。ZIP、7z、RAR 形式のアーカイブには <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が必要です。各エディションのゲーム本体と対応する更新データはセットで保管してください。
-- ⚙️ **[シェーダー](../../docs/guide/ja.md#シェーダーキャッシュ起動準備)**<br>起動前に、使用する GPU に合わせて登録済みのシェーダーを準備します。一部のエフェクトは初めて表示するときにドライバー側で追加の処理が必要になる場合があります。GPU や描画解像度を変更したら、シェーダーの準備状況を確認してください。再度準備するのは、ランチャーに案内が表示されたときだけで十分です。
+- **[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ランチャー](../../docs/guide/ja.md#メインメニューと起動の流れ)**<br>プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。メニューとゲームの言語は別々に設定できます。メニューの言語を変えても、お持ちのエディションに音声や字幕の言語が追加されることはありません。
+- **[<picture><img src="../../docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;プロフィールと設定の移行](../../docs/guide/ja.md#プロフィールアーカイブリセット)**<br>27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。
+- **[<picture><img src="../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ゲームの準備](../../docs/guide/ja.md#ゲームの準備とバージョンの確認)**<br>お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。フォルダーまたは PKG ファイルを指定してください。ZIP、7z、RAR 形式のアーカイブには <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が必要です。各エディションのゲーム本体と対応する更新データはセットで保管してください。
+- **[<picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;シェーダー](../../docs/guide/ja.md#シェーダーキャッシュ起動準備)**<br>起動前に、使用する GPU に合わせて登録済みのシェーダーを準備します。一部のエフェクトは初めて表示するときにドライバー側で追加の処理が必要になる場合があります。GPU や描画解像度を変更したら、シェーダーの準備状況を確認してください。再度準備するのは、ランチャーに案内が表示されたときだけで十分です。
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**不具合を報告** · [ゲームの準備](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
 
 ### 映像とパフォーマンス
 
-- 🖥️ **[画面](../../docs/guide/ja.md#画面フレームレート視野角)**<br>モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ **30 FPS** を目標にするか、**60 FPS** を試せます。さらに高い上限も検討中です。
+- **[<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;画面](../../docs/guide/ja.md#画面フレームレート視野角)**<br>モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ **30 FPS** を目標にするか、**60 FPS** を試せます。さらに高い上限も検討中です。
 - 🎨 **[色調](../../docs/guide/ja.md#画面フレームレート視野角)**<br>同じフレームで調整前後の映像を比較できます。明るさ、コントラスト、ガンマ、彩度、色温度、色合い、シャドウ、ハイライトを調整できます。暗い部分と明るい部分が両方あるフレームを選んでください。まず明るさとコントラストを調整し、次にホワイトバランスを微調整します。
-- 🎞️ **[グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)**<br>GPU と描画解像度を選び、影、テクスチャフィルタリング、物体表面の光沢、光の輪、ブルームを調整できます。バージョン **1.02** ではテクスチャとモデルの精細度も変更できます。同じシーンで 2 つのプリセットを比較できます。境界線をドラッグし、画像を拡大して影の輪郭や遠くのテクスチャを確認してください。
-- 🔍 **[画質](docs/PLAYER.md#amd-fsr)**<br><picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR でフレーム生成を使わずにアンチエイリアスやアップスケーリングを適用できます。FSR をオフにすると、SMAA と CAS のシャープネスを個別に設定できます。
-- 📊 **[モニタリング](../../docs/guide/ja.md#計測値の確認と読み方)**<br>ゲーム中に FPS、フレーム時間、CPU 負荷、音声の再生状況を確認できます。ランチャーのプレビューにはサンプルデータを使用しています。同じシーンでフレーム時間を比較してください。1 フレームの描画に使える時間は、60 FPS で約 16.7 ミリ秒、30 FPS で約 33.3 ミリ秒です。
+- **[<picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)**<br>GPU と描画解像度を選び、影、テクスチャフィルタリング、物体表面の光沢、光の輪、ブルームを調整できます。バージョン **1.02** ではテクスチャとモデルの精細度も変更できます。同じシーンで 2 つのプリセットを比較できます。境界線をドラッグし、画像を拡大して影の輪郭や遠くのテクスチャを確認してください。
+- **[<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;画質](docs/PLAYER.md#amd-fsr)**<br><picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR でフレーム生成を使わずにアンチエイリアスやアップスケーリングを適用できます。FSR をオフにすると、SMAA と CAS のシャープネスを個別に設定できます。
+- **[<picture><img src="../../docs/marks/chip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;モニタリング](../../docs/guide/ja.md#計測値の確認と読み方)**<br>ゲーム中に FPS、フレーム時間、CPU 負荷、音声の再生状況を確認できます。ランチャーのプレビューにはサンプルデータを使用しています。同じシーンでフレーム時間を比較してください。1 フレームの描画に使える時間は、60 FPS で約 16.7 ミリ秒、30 FPS で約 33.3 ミリ秒です。
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**不具合を報告** · [グラフィック](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml)
 
 ### サウンド、操作、インターフェース
 
-- 🔊 **[音声](../../docs/guide/ja.md#音声の試聴と同期)**<br><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows が認識した有線または <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth の音声出力機器を選べます。チャンネルのテストや音声の遅延調整のほか、全体、効果音、ボイス、音楽の音量を個別に設定できます。
-- 🎮 **[操作](docs/PLAYER.md#操作)**<br>キーボード、マウス、コントローラーの割り当てを変更できます。タッチ操作の代わりに、キーやボタンで手榴弾を投げたり息を止めたりできます。操作ガイドには選んだレイアウトと割り当てが反映されます。
-- 🕹️ **[コントローラー](../../docs/guide/ja.md#コントローラースティックモーション振動)**<br>コントローラーのレイアウトを選ぶか、ボタンを自由に割り当てられます。マウスとコントローラーを自動で切り替えられます。スティックの動作をテストし、デッドゾーンを調整できます。対応機種ではジャイロ照準や振動も使えます。感度を調整する前に、スティックとジャイロのテストを行ってください。ボタンの機能はそのままで、表示する記号だけを変更できます。
+- **[<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;音声](../../docs/guide/ja.md#音声の試聴と同期)**<br><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows が認識した有線または <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth の音声出力機器を選べます。チャンネルのテストや音声の遅延調整のほか、全体、効果音、ボイス、音楽の音量を個別に設定できます。
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;操作](docs/PLAYER.md#操作)**<br>キーボード、マウス、コントローラーの割り当てを変更できます。タッチ操作の代わりに、キーやボタンで手榴弾を投げたり息を止めたりできます。操作ガイドには選んだレイアウトと割り当てが反映されます。
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;コントローラー](../../docs/guide/ja.md#コントローラースティックモーション振動)**<br>コントローラーのレイアウトを選ぶか、ボタンを自由に割り当てられます。マウスとコントローラーを自動で切り替えられます。スティックの動作をテストし、デッドゾーンを調整できます。対応機種ではジャイロ照準や振動も使えます。感度を調整する前に、スティックとジャイロのテストを行ってください。ボタンの機能はそのままで、表示する記号だけを変更できます。<br>Gaming Station (<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../../docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../../docs/marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo)。
 - 🎛️ **[HUD](docs/PLAYER.md#hudエディタ) と[オーバーレイ](docs/PLAYER.md#ゲーム内オーバーレイ)**<br>各モードでの配置をプレビューし、各要素の位置、サイズ、表示の有無を変更してプリセットに保存できます。オーバーレイにショートカットを割り当てると、ゲームを一時停止せずに設定を変更できます。必要に応じて先にゲームを一時停止してください。オーバーレイのサイズを変更しても HUD には影響しません。
 - 🎯 **[ゲーム内の表示](../../docs/guide/ja.md#hud-の表示条件と動画のスキップ)**<br>バージョン 1.02 では、一瞬の赤い点滅が敵を倒した合図です。「姿勢表示」では、立ち、しゃがみ、伏せのどの姿勢かを確認できます。武器を切り替えると、両方の武器スロットが約 2 秒間表示されます。使用中の武器は明るく表示されます。
 
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**不具合を報告** · [音声](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [操作](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
 ### プロフィール、トロフィー、練習
 
-- 🏆 **[トロフィー](docs/Profiles.md#ローカルトロフィー)**<br>オリジナル版の **34** 個のトロフィーをグレードや獲得状態で絞り込めます。対応するトロフィーでは進捗を確認でき、攻略ガイドも開けます。獲得記録はプロフィールに保存され、<picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network とは同期されません。
+- **[<picture><img src="../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;トロフィー](docs/Profiles.md#ローカルトロフィー)**<br>オリジナル版の **34** 個のトロフィーをグレードや獲得状態で絞り込めます。対応するトロフィーでは進捗を確認でき、攻略ガイドも開けます。獲得記録はプロフィールに保存され、<picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network とは同期されません。
 - 🎯 **[練習とチート](../../docs/guide/ja.md#チートトレーニング進行状況の変化)**<br>作戦のムービーをスキップできます。バージョン **1.02** では弾薬無限など 8 種類の戦闘用チートも試せます。ムービーをスキップするだけでは練習になりません。練習中の進行状況やトロフィーは通常プレイには引き継がれません。
 - 💾 **[保存される内容](docs/Profiles.md)**<br>練習を正常に終了すると、自動ダッシュと字幕の設定が保存されます。チートで直接変更したスコアや解除したトロフィーは、選択中のプロフィールに保存されます。記録を編集する前にプロフィールをエクスポートしてください。通常プレイに戻るには、戦闘用のチートをすべてオフにしてゲームを再起動します。
 
-### オフラインでプレイできる内容
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**不具合を報告** · [プロフィールと設定の移行](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
+
+### 現在利用できる機能
 
 以下は、開発者が現行の <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版で確認したと報告している内容です。
 
 | 項目 | できること |
 | --- | --- |
-| ✅ **キャンペーン** | 全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。 |
-| ✅ **ゲームモード** | オフラインの 3 つのモードすべてでプレイできます。「作戦」「タイムトライアル」「敵部隊」から選べます。 |
-| ✅ **操作** | キーボードとマウス、またはコントローラーでプレイできます。オリジナル版でタッチスクリーンや背面タッチパッドを使っていた操作も、キーやボタンに割り当て直せます。 |
-| ✅ **3D グラフィック** | 描画解像度、影、テクスチャフィルタリングを変更できます。バージョン 1.02 ではテクスチャとモデルの精細度も調整できます。 |
-| ✅ **サウンドと HUD** | ボイス、効果音、音楽の音量を個別に調整できます。モードごとに HUD の表示を確認し、好みのレイアウトを保存できます。 |
-| ✅ **練習とチート** | バージョン 1.02 では 8 種類の戦闘用チートが使えます。個別テストで [8 種類のうち 7 種類の効果](docs/Feedback.md#既知の制限と未検証の項目)を確認しました。戦闘中に味方を保護する効果は未確認です。 |
-| ✅ **プロフィールとトロフィー** | セーブデータ、設定、ローカルでのトロフィー獲得記録はプロフィールごとに保存されます。 |
+| ✅ **[キャンペーン](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)** | 全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。 |
+| ✅ **[ゲームモード](docs/PLAYER.md#hudエディタ)** | オフラインの 3 つのモードすべてでプレイできます。「作戦」「タイムトライアル」「敵部隊」から選べます。 |
+| ✅ **[操作](docs/PLAYER.md#操作)** | キーボードとマウス、またはコントローラーでプレイできます。オリジナル版でタッチスクリーンや背面タッチパッドを使っていた操作も、キーやボタンに割り当て直せます。 |
+| ✅ **[3D グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)** | 描画解像度、影、テクスチャフィルタリングを変更できます。バージョン 1.02 ではテクスチャとモデルの精細度も調整できます。 |
+| ✅ **[サウンドと HUD](../../docs/guide/ja.md#音声の試聴と同期)** | ボイス、効果音、音楽の音量を個別に調整できます。モードごとに HUD の表示を確認し、好みのレイアウトを保存できます。 |
+| ✅ **[練習とチート](../../docs/guide/ja.md#チートトレーニング進行状況の変化)** | バージョン 1.02 では 8 種類の戦闘用チートが使えます。個別テストで [8 種類のうち 7 種類の効果](docs/Feedback.md#既知の制限と未検証の項目)を確認しました。戦闘中に味方を保護する効果は未確認です。 |
+| ✅ **[プロフィールとトロフィー](docs/Profiles.md#ローカルトロフィー)** | セーブデータ、設定、ローカルでのトロフィー獲得記録はプロフィールごとに保存されます。 |
 
-<sub>🌐 [マルチプレイ](docs/ROADMAP.md#マルチプレイ)は <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発中か、<picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発中に提供を開始する可能性があります。開始日は未定です。<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。</sub>
+🌐 [マルチプレイ](docs/ROADMAP.md#マルチプレイ)は <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発中か、<picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発中に提供を開始する可能性があります。開始日は未定です。<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。
+
+<strong>不具合の報告。</strong><a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で内容に合ったフォームを選び、ランチャーのバージョン、タイトル ID、ゲームのバージョン、再現手順を記入してください。ログを共有するときは個人情報を削除し、該当箇所だけを抜粋してください。ログの抜粋が許可されている場合は、個人情報を削除し、該当する行だけを記載してください。
+
+🐞 **[不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[改善を提案](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [報告を検索](docs/Reports.md#既存の報告を探す) · [既知の制限](docs/Feedback.md#既知の制限と未検証の項目)
 
 ## 互換性
 
@@ -136,7 +156,7 @@
 タイトル ID を照合するか、[プレイしたい言語から探してください](docs/Editions.md#ゲームの対応言語を調べる)。通常プレイは **1.00** と **1.02** の両方で可能です。[オフラインでの練習](docs/Profiles.md#オフライン練習とローカル記録)には、[お持ちのエディションに対応する **1.02** のアップデート](docs/Installation.md#更新)が必要です。
 
 | タイトル ID | ゲームの言語 | セットアップ |
-| --- | --- | --- |
+| :--- | :--- | :---: |
 | PCSB00232 | <picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Русский · <picture><img src="../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polski | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
 | PCSE00097 | <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
 | PCSB00213 | <picture><img src="../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English · <picture><img src="../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Deutsch · <picture><img src="../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Français · <picture><img src="../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano · <picture><img src="../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
@@ -165,8 +185,6 @@
 | 🎛️ **ゲーム設定** | [プレイヤーガイド](docs/PLAYER.md) · [ランチャーのヘルプ](docs/Information.md) · [設定の検索](docs/Settings.csv) · [プロフィールの移行](docs/Profiles.md) |
 | 🛟 **サポート** | [症状別の対処法](SUPPORT.md#症状別の対処法) · [よくある質問](SUPPORT.md#よくある質問) · [コミュニティに質問](docs/Community.md) |
 | 🧭 **開発状況** | [ロードマップ](docs/ROADMAP.md) · [プロジェクトボード](https://github.com/users/VasyanVC/projects/1/views/2) · [テスト履歴](CHANGELOG.md) · [貢献する](CONTRIBUTING.md) |
-
-🐞 **[不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[改善を提案](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [報告を検索](docs/Reports.md#既存の報告を探す) · [既知の制限](docs/Feedback.md#既知の制限と未検証の項目)
 
 ## プロジェクト概要
 

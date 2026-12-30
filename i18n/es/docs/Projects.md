@@ -1,6 +1,6 @@
 # Guía del proyecto
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español&nbsp;✅</a></strong> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Elegir idioma · Español</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><strong><a href="Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Español</a></strong></td><td align="center" valign="top" width="70"><a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › <a href="README.md#documentación-de-referencia-del-proyecto">🧩 Documentación de referencia del proyecto</a></sub></p>
 
@@ -196,28 +196,29 @@ Los tres primeros enlaces muestran los cambios de la documentación de este repo
 <p><strong>Pagos.</strong> El lanzador no acepta pagos ni solicita datos de pago. Antes de transferir dinero, comprueba el destinatario, las comisiones, las normas de reembolso y las condiciones de privacidad del servicio de pago. No se garantiza que la aportación se considere benéfica ni que dé derecho a ventajas fiscales. Su tratamiento jurídico depende de las circunstancias y de la legislación aplicable.</p>
 </details>
 
-
 ## Panel de colaboradores
 
 La pantalla de inicio muestra una vista previa. Cuando haya nombres, amplía la lista para buscar un apodo o ir a un grupo. Si la ventana es compacta, abre el panel de colaboradores. Puedes ampliar el código QR de <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Si hay una actualización pendiente, cierra el código ampliado y el panel desplegado para verla.
 
 ### Apoyo en Boosty
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Seguridad de los pagos](../SECURITY.md#seguridad-de-los-pagos)
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="boosty.svg" width="330" alt="Apoya el proyecto en Boosty · boosty.to/vasyanvc"></a></p>
+
+[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Seguridad de los pagos](../SECURITY.md#seguridad-de-los-pagos) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 
 El apoyo es voluntario. Las suscripciones y los donativos puntuales no afectan al acceso a las funciones, las actualizaciones ni las compilaciones.
 
-📅 **Precios mensuales de las suscripciones a 30 de diciembre de 2026**
+<p align="center"><strong>Precios mensuales de las suscripciones a 30 de diciembre de 2026</strong></p>
 
-| 🎖️ Rango en el lanzador | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Mariscal** | 5 000 | 65,00 | 61,00 |
-| **General** | 2 500 | 33,00 | 31,00 |
-| **Capitán** | 1 000 | 13,00 | 12,20 |
-| **Sargento** | 500 | 6,50 | 6,10 |
-| **Soldado** | 250 | 3,30 | 3,10 |
+<table align="center"><thead><tr><th align="left" width="248">Rango en el lanzador</th><th align="right" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Mariscal</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
+<tr><td><strong>General</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
+<tr><td><strong>Capitán</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
+<tr><td><strong>Sargento</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
+<tr><td><strong>Soldado</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+</tbody></table>
 
-<sub>Confirma el importe y la moneda en <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty antes de pagar.</sub>
+<p align="center">Confirma el importe y la moneda en <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty antes de pagar.</p>
 
 La lista es pública. Elige un alias que quieras compartir. No publiques recibos ni datos de pago. Consulta los precios actuales en <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 

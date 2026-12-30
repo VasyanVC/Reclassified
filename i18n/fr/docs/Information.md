@@ -1,6 +1,6 @@
 # Informations du lanceur
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✅</a></strong> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Choisir la langue · Français</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><strong><a href="Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Français</a></strong></td><td align="center" valign="top" width="70"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › ℹ️&nbsp;Informations</sub></p>
 
@@ -33,7 +33,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Compatibilité et performances
 
-<sub>[Lire cette section en texte brut](Information.txt#L185)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L203)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -46,7 +46,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>[Lire cette section en texte brut](Information.txt#L322)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L340)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L702)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L720)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L1010)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1028)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1136)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1154)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1351)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1369)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1452)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1470)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1747)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1765)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2361)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L2379)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

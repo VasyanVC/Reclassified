@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="docs/cover.svg" width="100%" alt="Reclassified project on GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified is built on Project Nativ · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · From Russia with Love · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Support the project on Boosty · boosty.to/vasyanvc"></picture></a></p>
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="i18n/ru/README.md"><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="README.md"><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="i18n/de/README.md"><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="i18n/fr/README.md"><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="i18n/es/README.md"><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="i18n/it/README.md"><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="i18n/pl/README.md"><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="i18n/ja/README.md"><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select language · English</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="i18n/ru/README.md"><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><strong><a href="README.md"><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>English</a></strong></td><td align="center" valign="top" width="70"><a href="i18n/de/README.md"><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="i18n/fr/README.md"><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="i18n/es/README.md"><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="i18n/it/README.md"><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="i18n/pl/README.md"><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="i18n/ja/README.md"><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)&#8239;, and&nbsp;<a href="https://chatgpt.com/"><img src="docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
@@ -8,24 +8,30 @@
 
 ## Support on Boosty
 
-<p align="center">👤&nbsp;<a href="docs/Projects.md#developer">Meet&nbsp;the&nbsp;developer</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Support&nbsp;on&nbsp;Boosty</a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="docs/boosty.svg" width="330" alt="Support the project on Boosty · boosty.to/vasyanvc"></a></p>
 
-🎖️ Subscriptions help fund this project and future work. I list your nickname under your tier. Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#developer"><picture><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Meet&nbsp;the&nbsp;developer</a> · <a href="https://github.com/VasyanVC"><picture><img src="docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-📅 **Monthly subscription prices as of December 30, 2026**
+<p align="center">Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.</p>
 
-| 🎖️ Launcher tier | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Marshal** | 5 000 | 65.00 | 61.00 |
-| **General** | 2 500 | 33.00 | 31.00 |
-| **Captain** | 1 000 | 13.00 | 12.20 |
-| **Sergeant** | 500 | 6.50 | 6.10 |
-| **Private** | 250 | 3.30 | 3.10 |
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Monthly subscription</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">One-time donation</a></th></tr></thead><tbody><tr><td align="center">Nickname under your tier</td><td align="center">Nickname and amount in rubles</td></tr></tbody></table>
 
-<sub>Confirm the amount and currency on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
+<p align="center"><strong>Monthly subscription prices as of December 30, 2026</strong></p>
+
+<table align="center"><thead><tr><th align="left" width="248">Launcher tier</th><th align="right" width="124"><picture><img src="docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Marshal</strong></td><td align="right">5 000</td><td align="right">65.00</td><td align="right">61.00</td></tr>
+<tr><td><strong>General</strong></td><td align="right">2 500</td><td align="right">33.00</td><td align="right">31.00</td></tr>
+<tr><td><strong>Captain</strong></td><td align="right">1 000</td><td align="right">13.00</td><td align="right">12.20</td></tr>
+<tr><td><strong>Sergeant</strong></td><td align="right">500</td><td align="right">6.50</td><td align="right">6.10</td></tr>
+<tr><td><strong>Private</strong></td><td align="right">250</td><td align="right">3.30</td><td align="right">3.10</td></tr>
+</tbody></table>
+
+<p align="center">Confirm the amount and currency on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</p>
 
 <details>
-<summary>🤝 How the supporter board works</summary>
+<summary><picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;How the supporter board works</summary>
+
+Subscriptions help fund this project and future work. I list your nickname under your tier.
 
 ₽ **One-time donations** · Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount.
 
@@ -35,12 +41,14 @@ I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd6
 
 </details>
 
+---
+
 > [!IMPORTANT]
 > **First public release • version 0.0.1 • December 30, 2026 (planned)**<br>The <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
 >
 > **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified <picture><img src="docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
-<p align="center"><sub><a href="#support-on-boosty">🤝&nbsp;Support on Boosty</a> · <a href="#what-changes-on-pc">🛠️&nbsp;What changes on PC</a> · <a href="#what-works-in-offline-play">✅&nbsp;What works in offline play</a> · <a href="#compatibility">🖥️&nbsp;Compatibility</a> · <a href="#development-roadmap">🗺️&nbsp;Development roadmap</a> · <a href="#start-here">🚀&nbsp;Start here</a> · <a href="#about-the-project">ℹ️&nbsp;About the project</a></sub></p>
+<p align="center"><sub><a href="#support-on-boosty">🤝&nbsp;Support on Boosty</a> · <a href="#what-changes-on-pc">🛠️&nbsp;What changes on PC</a> · <a href="#what-works-now">✅&nbsp;What works now</a> · <a href="#compatibility">🖥️&nbsp;Compatibility</a> · <a href="#development-roadmap">🗺️&nbsp;Development roadmap</a> · <a href="#start-here">🚀&nbsp;Start here</a> · <a href="#about-the-project">ℹ️&nbsp;About the project</a></sub></p>
 
 ## What changes on PC
 
@@ -48,48 +56,60 @@ On [<picture><img src="docs/marks/playstationvita.svg" width="17" height="17" al
 
 ### Launcher and game setup
 
-- 👤 **[Launcher](docs/guide/en.md#main-menu-and-launch-sequence)**<br>Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. The menu language and the game language are separate. Changing the menu language does not add voices or subtitles to your edition.
-- 🪪 **[Profiles and settings transfer](docs/guide/en.md#profiles-archives-and-reset)**<br>Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file.
-- 📁 **[Game setup](docs/guide/en.md#game-setup-and-version-checks)**<br>Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs. Use a folder or PKG file. ZIP, 7z and RAR archives require <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Keep each edition and its matching update together.
-- ⚙️ **[Shaders](docs/guide/en.md#shaders-cache-and-launch-readiness)**<br>Prepare known shaders for your GPU before launching. The driver may still need to process some effects the first time you see them. After changing the GPU or render resolution, check the shader status. Repeat preparation only if prompted.
+- **[<picture><img src="docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Launcher](docs/guide/en.md#main-menu-and-launch-sequence)**<br>Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. The menu language and the game language are separate. Changing the menu language does not add voices or subtitles to your edition.
+- **[<picture><img src="docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Profiles and settings transfer](docs/guide/en.md#profiles-archives-and-reset)**<br>Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file.
+- **[<picture><img src="docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Game setup](docs/guide/en.md#game-setup-and-version-checks)**<br>Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs. Use a folder or PKG file. ZIP, 7z and RAR archives require <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Keep each edition and its matching update together.
+- **[<picture><img src="docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Shaders](docs/guide/en.md#shaders-cache-and-launch-readiness)**<br>Prepare known shaders for your GPU before launching. The driver may still need to process some effects the first time you see them. After changing the GPU or render resolution, check the shader status. Repeat preparation only if prompted.
+
+<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Report a problem** · [Game setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
 
 ### Picture and performance
 
-- 🖥️ **[Display](docs/guide/en.md#display-frame-rate-and-field-of-view)**<br>Choose a monitor, window mode, VSync and field of view. Keep the original **30 FPS** target or try **60 FPS**. Higher limits are under consideration.
+- **[<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Display](docs/guide/en.md#display-frame-rate-and-field-of-view)**<br>Choose a monitor, window mode, VSync and field of view. Keep the original **30 FPS** target or try **60 FPS**. Higher limits are under consideration.
 - 🎨 **[Color](docs/guide/en.md#display-frame-rate-and-field-of-view)**<br>Compare the same frame before and after calibration. Adjust brightness, contrast, gamma, saturation, temperature, tint, shadows and highlights. Use a frame with both dark and bright areas. Start with brightness and contrast, then fine-tune the white balance.
-- 🎞️ **[Graphics](docs/PLAYER.md#graphics-and-performance)**<br>Choose the GPU and render resolution. Tune shadows, texture filtering, specular highlights, halos and bloom. Version **1.02** also lets you adjust texture and model detail. Compare two presets on the same scene. Drag the divider and zoom in to inspect shadow edges and distant textures.
-- 🔍 **[Image quality](docs/PLAYER.md#amd-fsr)**<br>Use <picture><img src="docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR for anti-aliasing or upscaling without frame generation. Turn it off to adjust SMAA and CAS sharpening separately.
-- 📊 **[Monitoring](docs/guide/en.md#monitoring-and-interpreting-metrics)**<br>Track FPS, frame time, CPU workload and audio playback in the game. The launcher preview uses sample data. Compare frame times in the same scene. At 60 FPS the frame budget is about 16.7 ms, compared with 33.3 ms at 30 FPS.
+- **[<picture><img src="docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Graphics](docs/PLAYER.md#graphics-and-performance)**<br>Choose the GPU and render resolution. Tune shadows, texture filtering, specular highlights, halos and bloom. Version **1.02** also lets you adjust texture and model detail. Compare two presets on the same scene. Drag the divider and zoom in to inspect shadow edges and distant textures.
+- **[<picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Image quality](docs/PLAYER.md#amd-fsr)**<br>Use <picture><img src="docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR for anti-aliasing or upscaling without frame generation. Turn it off to adjust SMAA and CAS sharpening separately.
+- **[<picture><img src="docs/marks/chip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monitoring](docs/guide/en.md#monitoring-and-interpreting-metrics)**<br>Track FPS, frame time, CPU workload and audio playback in the game. The launcher preview uses sample data. Compare frame times in the same scene. At 60 FPS the frame budget is about 16.7 ms, compared with 33.3 ms at 30 FPS.
+
+<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Report a problem** · [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml)
 
 ### Sound, input and interface
 
-- 🔊 **[Audio](docs/guide/en.md#audio-samples-and-synchronization)**<br>Select a wired or <picture><img src="docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth output recognized by <picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Test the channels, adjust audio delay and adjust the master volume and the levels for effects, voices and music separately.
-- 🎮 **[Controls](docs/PLAYER.md#controls)**<br>Remap keyboard, mouse and controller inputs. Assign a key or button to throw grenades or hold your breath in place of touch controls. Prompts follow your layout and bindings.
-- 🕹️ **[Controllers](docs/guide/en.md#controller-sticks-motion-and-vibration)**<br>Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration. Use the stick and gyro tests before adjusting sensitivity. You can change button symbols without changing what the buttons do.
+- **[<picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Audio](docs/guide/en.md#audio-samples-and-synchronization)**<br>Select a wired or <picture><img src="docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth output recognized by <picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Test the channels, adjust audio delay and adjust the master volume and the levels for effects, voices and music separately.
+- **[<picture><img src="docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Controls](docs/PLAYER.md#controls)**<br>Remap keyboard, mouse and controller inputs. Assign a key or button to throw grenades or hold your breath in place of touch controls. Prompts follow your layout and bindings.
+- **[<picture><img src="docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Controllers](docs/guide/en.md#controller-sticks-motion-and-vibration)**<br>Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration. Use the stick and gyro tests before adjusting sensitivity. You can change button symbols without changing what the buttons do.<br>Gaming Station (<picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="docs/marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo).
 - 🎛️ **[HUD](docs/PLAYER.md#hud-editor) and [overlay](docs/PLAYER.md#in-game-overlay)**<br>Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running. Pause first if needed. Adjusting the size of the overlay leaves the HUD unchanged.
 - 🎯 **[In-game indicators](docs/guide/en.md#hud-events-and-skipping-videos)**<br>A brief red flash confirms an elimination in 1.02. The stance indicator shows when you stand, crouch or go prone. When you switch weapons, both slots appear for about two seconds. The active weapon is highlighted.
 
+<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Report a problem** · [Audio](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Controls](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
 ### Profiles, trophies and practice
 
-- 🏆 **[Trophies](docs/Profiles.md#local-trophies)**<br>Filter the **34** original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <picture><img src="docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
+- **[<picture><img src="docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Trophies](docs/Profiles.md#local-trophies)**<br>Filter the **34** original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <picture><img src="docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
 - 🎯 **[Practice and cheats](docs/guide/en.md#cheats-training-and-progress-changes)**<br>Skip operation videos or try one of eight combat modifiers in **1.02**, such as unlimited ammo. Skipping videos alone does not start practice. Practice progress and trophies do not carry over to your main save.
 - 💾 **[What carries over](docs/Profiles.md)**<br>When you exit practice normally, the game remembers your auto-sprint and subtitle settings. Editing scores or unlocking trophies directly through cheats changes the selected profile. Export your profile before editing records. To return to normal play, turn off all combat modifiers and launch the game again.
 
-### What works in offline play
+<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Report a problem** · [Profiles and settings transfer](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
+
+### What works now
 
 The developer reports the following results on the current <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build.
 
 | Feature | What works |
 | --- | --- |
-| ✅ **Campaign** | You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02. |
-| ✅ **Game modes** | All three offline modes are playable. Choose Operations, Time Trials or Hostiles. |
-| ✅ **Controls** | Play with a keyboard and mouse or a controller. You can remap actions that used the touchscreen or rear touch pad. |
-| ✅ **3D graphics** | You can change the render resolution, shadows and texture filtering. Version 1.02 also supports texture and model detail settings. |
-| ✅ **Audio and HUD** | Mix voices, effects and music separately. Preview the HUD in different modes and save your own layout. |
-| ✅ **Practice and cheats** | Version 1.02 offers eight combat modifiers. Separate tests confirmed [seven of the eight effects](docs/Feedback.md#known-limits-and-test-gaps). Ally protection still needs verification in combat. |
-| ✅ **Profiles and trophies** | Each profile keeps its own saves, settings and local trophy records. |
+| ✅ **[Campaign](docs/ROADMAP.md#6-complete-playthroughs-by-region)** | You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02. |
+| ✅ **[Game modes](docs/PLAYER.md#hud-editor)** | All three offline modes are playable. Choose Operations, Time Trials or Hostiles. |
+| ✅ **[Controls](docs/PLAYER.md#controls)** | Play with a keyboard and mouse or a controller. You can remap actions that used the touchscreen or rear touch pad. |
+| ✅ **[3D graphics](docs/PLAYER.md#graphics-and-performance)** | You can change the render resolution, shadows and texture filtering. Version 1.02 also supports texture and model detail settings. |
+| ✅ **[Audio and HUD](docs/guide/en.md#audio-samples-and-synchronization)** | Mix voices, effects and music separately. Preview the HUD in different modes and save your own layout. |
+| ✅ **[Practice and cheats](docs/guide/en.md#cheats-training-and-progress-changes)** | Version 1.02 offers eight combat modifiers. Separate tests confirmed [seven of the eight effects](docs/Feedback.md#known-limits-and-test-gaps). Ally protection still needs verification in combat. |
+| ✅ **[Profiles and trophies](docs/Profiles.md#local-trophies)** | Each profile keeps its own saves, settings and local trophy records. |
 
-<sub>🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) may launch during the <picture><img src="docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android phase or the <picture><img src="docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date is set. <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.</sub>
+🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) may launch during the <picture><img src="docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android phase or the <picture><img src="docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date is set. <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.
+
+<strong>Report a problem.</strong> Choose the relevant form on <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Include the launcher version, title ID, game version and steps to reproduce the issue. If the form allows log excerpts, include only relevant lines and remove personal information.
+
+🐞 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
 
 ## Compatibility
 
@@ -136,7 +156,7 @@ The developer reports the following results on the current <picture><img src="do
 Match the title ID or [look up your language](docs/Editions.md#find-a-game-language). You can play normally on **1.00** or **1.02**. [Offline practice](docs/Profiles.md#offline-practice-and-local-records) requires the [matching **1.02** update](docs/Installation.md#updates).
 
 | Title ID | Game languages | Setup |
-| --- | --- | --- |
+| :--- | :--- | :---: |
 | PCSB00232 | <picture><img src="docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Русский · <picture><img src="docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polski | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
 | PCSE00097 | <picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
 | PCSB00213 | <picture><img src="docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English · <picture><img src="docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Deutsch · <picture><img src="docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Français · <picture><img src="docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano · <picture><img src="docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
@@ -165,8 +185,6 @@ Check the game and system software, then prepare shaders. If Play is still unava
 | 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Launcher help](docs/Information.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
 | 🛟 **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
 | 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
-
-🐞 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
 
 ## About the project
 

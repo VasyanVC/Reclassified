@@ -1,6 +1,6 @@
 # Información del lanzador
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <strong><a href="Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español&nbsp;✅</a></strong> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Elegir idioma · Español</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><strong><a href="Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Español</a></strong></td><td align="center" valign="top" width="70"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › ℹ️&nbsp;Información</sub></p>
 
@@ -33,7 +33,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L183)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L201)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -46,7 +46,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L318)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L336)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L688)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L706)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L989)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1007)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1106)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1124)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1315)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1333)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1415)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1433)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1709)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1727)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L2324)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L2342)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

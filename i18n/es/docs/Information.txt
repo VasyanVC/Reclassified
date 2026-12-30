@@ -128,6 +128,24 @@ Qué se guarda. Al salir normalmente del entrenamiento se conservan los ajustes 
 automática y subtítulos. Las puntuaciones que modifiques y los trofeos que desbloquees
 directamente con trucos se guardan en el perfil seleccionado.
 
+Juego sin conexión. Puedes jugar a los tres modos sin conexión. Elige Operaciones,
+Contrarreloj o Enemigos. Puedes completar la campaña de la primera a la última operación en
+las cuatro ediciones, tanto en la versión 1.00 como en la 1.02.
+
+Distribución de botones. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
+(Nintendo). Antes de jugar, comprueba los botones asignados y la respuesta de las palancas. La
+vibración y el apuntado con giroscopio dependen del mando y de su controlador.
+
+Informar de un problema. Elige el formulario adecuado en GitHub. Indica la versión del
+lanzador, el ID del título, la versión del juego y los pasos para reproducir el problema. Si
+el formulario admite extractos del registro, comparte solo las líneas pertinentes sin datos
+personales.
+
+Cómo apoyar el proyecto. Abre la página de VasyanVC en Boosty con el enlace o el código QR.
+Puedes suscribirte cada mes o hacer una donación puntual. El panel de colaboradores muestra
+los alias por rango de suscripción. En las donaciones puntuales, indica el alias y la cantidad
+en rublos.
+
 Véase también · Ajustes del juego en PC / Abrir la superposición y cambiar su tamaño /
 Perfiles / Recompilación estática paso a paso
 

@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="../../docs/cover.svg" width="100%" alt="Reclassified · GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified · На базе Project Nativ · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · Из России с любовью · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Поддержать проект на Boosty · boosty.to/vasyanvc"></picture></a></p>
 
-<table align="center"><tr><td align="center">🌐&nbsp;<strong><a href="README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✅</a></strong> · <a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../ja/README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Выбор языка · Русский</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><strong><a href="README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Русский</a></strong></td><td align="center" valign="top" width="70"><a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Polski</a></td><td align="center" valign="top" width="70"><a href="../ja/README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center">Автор — <a href="https://github.com/VasyanVC"><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> · на базе <a href="https://github.com/TheLostPantheon/nativ"><img src="../../docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>Помощь ИИ:&nbsp;<a href="https://github.com/zai-org"><img src="../../docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="../../docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="../../docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="../../docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>) и&nbsp;<a href="https://chatgpt.com/"><img src="../../docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="../../docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
@@ -8,24 +8,30 @@
 
 ## Поддержка на Boosty
 
-<p align="center">👤&nbsp;<a href="docs/Projects.md#разработчик">Об авторе</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Поддержать на Boosty</a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="docs/boosty.svg" width="330" alt="Поддержать проект на Boosty · boosty.to/vasyanvc"></a></p>
 
-🎖️ Подписка помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки. Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам.
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#разработчик"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Об авторе</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-📅 **Цены подписки за месяц на 30 декабря 2026 года**
+<p align="center">Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам.</p>
 
-| 🎖️ Уровень в лаунчере | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Маршал** | 5 000 | 65,00 | 61,00 |
-| **Генерал** | 2 500 | 33,00 | 31,00 |
-| **Капитан** | 1 000 | 13,00 | 12,20 |
-| **Сержант** | 500 | 6,50 | 6,10 |
-| **Рядовой** | 250 | 3,30 | 3,10 |
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Подписка на месяц</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Разовый донат</a></th></tr></thead><tbody><tr><td align="center">Ник под названием уровня</td><td align="center">Ник и сумма в рублях</td></tr></tbody></table>
 
-<sub>Проверьте сумму и валюту на <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty перед оплатой.</sub>
+<p align="center"><strong>Цены подписки за месяц на 30 декабря 2026 года</strong></p>
+
+<table align="center"><thead><tr><th align="left" width="248">Уровень в лаунчере</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Маршал</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
+<tr><td><strong>Генерал</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
+<tr><td><strong>Капитан</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
+<tr><td><strong>Сержант</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
+<tr><td><strong>Рядовой</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+</tbody></table>
+
+<p align="center">Проверьте сумму и валюту на <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty перед оплатой.</p>
 
 <details>
-<summary>🤝 Как работает доска благодарностей</summary>
+<summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Как работает доска благодарностей</summary>
+
+Подписка помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки.
 
 ₽ **Разовые донаты** · Ники и суммы в рублях. Записи отсортированы по нику независимо от суммы.
 
@@ -35,12 +41,14 @@
 
 </details>
 
+---
+
 > [!IMPORTANT]
 > **Первый публичный релиз • версия 0.0.1 • запланирован на 30 декабря 2026 года**<br>Сборка для <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 проходит внутреннее тестирование. В ZIP-архиве репозитория только документация и ресурсы проекта. [Что можно скачать?](SUPPORT.md#частые-вопросы)
 >
 > **Игра и системное ПО в комплект не входят.** Нужны [ваша законно приобретённая копия игры](docs/Installation.md#1-определите-своё-издание) и [официальное системное ПО <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita без изменений](docs/Installation.md#4-подготовьте-системное-по). Планируется поддержка версии 3.74 и новее. Текущая сборка принимает только 3.74.
 
-<p align="center"><sub><a href="#поддержка-на-boosty">🤝&nbsp;Поддержка на Boosty</a> · <a href="#что-изменилось-на-пк">🛠️&nbsp;Что изменилось на ПК</a> · <a href="#что-уже-работает">✅&nbsp;Что уже работает</a> · <a href="#совместимость">🖥️&nbsp;Совместимость</a> · <a href="#дорожная-карта">🗺️&nbsp;Дорожная карта</a> · <a href="#с-чего-начать">🚀&nbsp;С чего начать</a> · <a href="#о-проекте">ℹ️&nbsp;О проекте</a></sub></p>
+<p align="center"><sub><a href="#поддержка-на-boosty">🤝&nbsp;Поддержка на Boosty</a> · <a href="#что-изменилось-на-пк">🛠️&nbsp;Что изменилось на ПК</a> · <a href="#сейчас-работает">✅&nbsp;Сейчас работает</a> · <a href="#совместимость">🖥️&nbsp;Совместимость</a> · <a href="#дорожная-карта">🗺️&nbsp;Дорожная карта</a> · <a href="#с-чего-начать">🚀&nbsp;С чего начать</a> · <a href="#о-проекте">ℹ️&nbsp;О проекте</a></sub></p>
 
 ## Что изменилось на ПК
 
@@ -48,48 +56,60 @@
 
 ### Лаунчер и подготовка игры
 
-- 👤 **[Лаунчер](../../docs/guide/ru.md#главное-меню-и-порядок-запуска)**<br>Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник. Язык меню и язык игры выбираются отдельно. Смена языка лаунчера не добавляет озвучку и субтитры в ваше издание.
-- 🪪 **[Профили и перенос настроек](../../docs/guide/ru.md#профили-архивы-и-сброс)**<br>Выберите один из 27 аватаров и следите за временем в игре. Профиль вместе с настройками и прогрессом можно перенести в ZIP-архиве.
-- 📁 **[Подготовка игры](../../docs/guide/ru.md#подготовка-игры-и-проверка-версии)**<br>Импортируйте свои файлы, подберите обновление для своего региона и выберите язык из числа доступных в вашем издании. В разделе "База данных" можно найти файлы игры, сохранения и журналы. Выберите папку или файл PKG. Для архивов ZIP, 7z и RAR нужен <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Используйте обновление для своего издания.
-- ⚙️ **[Шейдеры](../../docs/guide/ru.md#шейдеры-кэш-и-готовность-к-запуску)**<br>Заранее скомпилируйте известные шейдеры для выбранной видеокарты. При первом появлении некоторых эффектов драйверу всё ещё может понадобиться время на их обработку. После смены видеокарты или разрешения рендеринга проверьте статус шейдеров. Повторите подготовку, только если лаунчер предложит это сделать.
+- **[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Лаунчер](../../docs/guide/ru.md#главное-меню-и-порядок-запуска)**<br>Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник. Язык меню и язык игры выбираются отдельно. Смена языка лаунчера не добавляет озвучку и субтитры в ваше издание.
+- **[<picture><img src="../../docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Профили и перенос настроек](../../docs/guide/ru.md#профили-архивы-и-сброс)**<br>Выберите один из 27 аватаров и следите за временем в игре. Профиль вместе с настройками и прогрессом можно перенести в ZIP-архиве.
+- **[<picture><img src="../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Подготовка игры](../../docs/guide/ru.md#подготовка-игры-и-проверка-версии)**<br>Импортируйте свои файлы, подберите обновление для своего региона и выберите язык из числа доступных в вашем издании. В разделе "База данных" можно найти файлы игры, сохранения и журналы. Выберите папку или файл PKG. Для архивов ZIP, 7z и RAR нужен <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Используйте обновление для своего издания.
+- **[<picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Шейдеры](../../docs/guide/ru.md#шейдеры-кэш-и-готовность-к-запуску)**<br>Заранее скомпилируйте известные шейдеры для выбранной видеокарты. При первом появлении некоторых эффектов драйверу всё ещё может понадобиться время на их обработку. После смены видеокарты или разрешения рендеринга проверьте статус шейдеров. Повторите подготовку, только если лаунчер предложит это сделать.
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Сообщить о проблеме** · [Подготовка игры](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
 
 ### Изображение и производительность
 
-- 🖥️ **[Экран](../../docs/guide/ru.md#экран-частота-кадров-и-угол-обзора)**<br>Выберите монитор и режим окна, настройте вертикальную синхронизацию и угол обзора. Выберите целевую частоту кадров — **30 FPS**, как в оригинале, или **60 FPS**. Режимы выше **60 FPS** пока только рассматриваются.
+- **[<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Экран](../../docs/guide/ru.md#экран-частота-кадров-и-угол-обзора)**<br>Выберите монитор и режим окна, настройте вертикальную синхронизацию и угол обзора. Выберите целевую частоту кадров — **30 FPS**, как в оригинале, или **60 FPS**. Режимы выше **60 FPS** пока только рассматриваются.
 - 🎨 **[Цвет](../../docs/guide/ru.md#экран-частота-кадров-и-угол-обзора)**<br>Сравните один и тот же кадр до и после калибровки. Настройте яркость, контрастность, гамму, насыщенность, цветовую температуру и оттенок. Отдельно отрегулируйте тени и светлые участки. Выберите кадр с тёмными и светлыми участками. Начните с яркости и контраста, затем настройте баланс белого.
-- 🎞️ **[Графика](docs/PLAYER.md#графика-и-производительность)**<br>Выберите видеокарту и разрешение рендеринга. Настройте тени, фильтрацию текстур, блики на поверхностях, ореолы и свечение. В версии **1.02** можно также менять детализацию моделей и текстур. Сравните два набора настроек на одной сцене. Передвигайте разделитель и увеличивайте изображение, чтобы рассмотреть края теней и текстуры вдали.
-- 🔍 **[Качество изображения](docs/PLAYER.md#amd-fsr)**<br>Используйте <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR для сглаживания или масштабирования без генерации кадров. Отключите FSR, чтобы отдельно настроить сглаживание SMAA и резкость CAS.
-- 📊 **[Мониторинг](../../docs/guide/ru.md#мониторинг-и-интерпретация-показателей)**<br>Следите за FPS, временем кадра, нагрузкой на процессор и воспроизведением звука во время игры. В лаунчере для предварительного просмотра показаны примеры значений. Сравнивайте время кадра в одной сцене. При 60 FPS на кадр отводится около 16,7 мс, при 30 FPS — около 33,3 мс.
+- **[<picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Графика](docs/PLAYER.md#графика-и-производительность)**<br>Выберите видеокарту и разрешение рендеринга. Настройте тени, фильтрацию текстур, блики на поверхностях, ореолы и свечение. В версии **1.02** можно также менять детализацию моделей и текстур. Сравните два набора настроек на одной сцене. Передвигайте разделитель и увеличивайте изображение, чтобы рассмотреть края теней и текстуры вдали.
+- **[<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Качество изображения](docs/PLAYER.md#amd-fsr)**<br>Используйте <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR для сглаживания или масштабирования без генерации кадров. Отключите FSR, чтобы отдельно настроить сглаживание SMAA и резкость CAS.
+- **[<picture><img src="../../docs/marks/chip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Мониторинг](../../docs/guide/ru.md#мониторинг-и-интерпретация-показателей)**<br>Следите за FPS, временем кадра, нагрузкой на процессор и воспроизведением звука во время игры. В лаунчере для предварительного просмотра показаны примеры значений. Сравнивайте время кадра в одной сцене. При 60 FPS на кадр отводится около 16,7 мс, при 30 FPS — около 33,3 мс.
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Сообщить о проблеме** · [Графика](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml)
 
 ### Звук, управление и интерфейс
 
-- 🔊 **[Звук](../../docs/guide/ru.md#звук-образцы-и-синхронизация)**<br>Выберите доступное в <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows проводное устройство или <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth-гарнитуру. Проверьте каналы, скорректируйте задержку и настройте общую громкость, а также громкость эффектов, голосов и музыки.
-- 🎮 **[Управление](docs/PLAYER.md#управление)**<br>Настройте клавиатуру, мышь или геймпад. Вместо касаний экрана и задней панели назначьте клавиши или кнопки для броска гранаты и задержки дыхания. Подсказки в игре учитывают раскладку и назначения.
-- 🕹️ **[Геймпады](../../docs/guide/ru.md#геймпад-стики-гироскоп-и-вибрация)**<br>Выберите раскладку для своего геймпада или задайте собственную. Включите автоматическое переключение между мышью и геймпадом. Проверьте стики и настройте мёртвую зону. На совместимых геймпадах доступны прицеливание с гироскопом и вибрация. Перед настройкой чувствительности проверьте стики и гироскоп. Вид подсказок можно менять независимо от назначений кнопок.
+- **[<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Звук](../../docs/guide/ru.md#звук-образцы-и-синхронизация)**<br>Выберите доступное в <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows проводное устройство или <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth-гарнитуру. Проверьте каналы, скорректируйте задержку и настройте общую громкость, а также громкость эффектов, голосов и музыки.
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Управление](docs/PLAYER.md#управление)**<br>Настройте клавиатуру, мышь или геймпад. Вместо касаний экрана и задней панели назначьте клавиши или кнопки для броска гранаты и задержки дыхания. Подсказки в игре учитывают раскладку и назначения.
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Геймпады](../../docs/guide/ru.md#геймпад-стики-гироскоп-и-вибрация)**<br>Выберите раскладку для своего геймпада или задайте собственную. Включите автоматическое переключение между мышью и геймпадом. Проверьте стики и настройте мёртвую зону. На совместимых геймпадах доступны прицеливание с гироскопом и вибрация. Перед настройкой чувствительности проверьте стики и гироскоп. Вид подсказок можно менять независимо от назначений кнопок.<br>Gaming Station (<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../../docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../../docs/marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo).
 - 🎛️ **[Интерфейс](docs/PLAYER.md#редактор-hud) и [оверлей](docs/PLAYER.md#игровой-оверлей)**<br>Оцените расположение HUD в разных режимах, перемещайте и скрывайте элементы, меняйте их размер и сохраняйте свои варианты. Назначьте кнопку для вызова оверлея. Игра при этом не останавливается. При необходимости сначала поставьте её на паузу. Изменение размера оверлея не влияет на размер HUD.
 - 🎯 **[Индикаторы в игре](../../docs/guide/ru.md#события-hud-и-пропуск-заставок)**<br>В версии 1.02 короткая красная вспышка подтверждает убийство противника. Индикатор стойки показывает, когда вы встаёте, приседаете или ложитесь. После смены оружия примерно на две секунды появляются оба слота. Активное оружие выделено ярче.
 
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Сообщить о проблеме** · [Звук](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Управление](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
 ### Профили, трофеи и тренировка
 
-- 🏆 **[Трофеи](docs/Profiles.md#локальные-трофеи)**<br>Отфильтруйте **34** трофея оригинала по типу или статусу, проверьте доступные счётчики прогресса и откройте нужное руководство. Трофеи хранятся в профиле и не синхронизируются с <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
+- **[<picture><img src="../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Трофеи](docs/Profiles.md#локальные-трофеи)**<br>Отфильтруйте **34** трофея оригинала по типу или статусу, проверьте доступные счётчики прогресса и откройте нужное руководство. Трофеи хранятся в профиле и не синхронизируются с <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
 - 🎯 **[Тренировка и читы](../../docs/guide/ru.md#читы-обучение-и-изменение-прогресса)**<br>Пропускайте ролики операций или включите в версии **1.02** любой из восьми боевых модификаторов, например бесконечные патроны. Пропуск роликов сам по себе не включает тренировку. Прогресс и трофеи тренировки не переносятся в основной профиль.
 - 💾 **[Что сохраняется](docs/Profiles.md)**<br>После обычного выхода из тренировки сохраняются настройки автобега и субтитров. Если вручную изменить очки или разблокировать трофеи через читы, изменения останутся в выбранном профиле. Перед изменением результатов экспортируйте профиль. Чтобы вернуться к обычной игре, выключите все боевые модификаторы и запустите игру заново.
 
-### Что уже работает
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Сообщить о проблеме** · [Профили и перенос настроек](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
+
+### Сейчас работает
 
 Разработчик подтверждает работу этих функций в текущей сборке для <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64.
 
 | Раздел | Что доступно |
 | --- | --- |
-| ✅ **Кампания** | Во всех четырёх изданиях на версиях 1.00 и 1.02 кампанию можно пройти от первой до последней операции. |
-| ✅ **Режимы игры** | Доступны все три одиночных режима. Выбирайте «Операции», «Испытание на время» или «Противники». |
-| ✅ **Управление** | Можно играть с клавиатурой и мышью или геймпадом. Действия с сенсорного экрана и задней панели можно переназначить. |
-| ✅ **3D-графика** | Можно менять разрешение рендеринга, тени и фильтрацию текстур. В версии 1.02 также настраивается детализация текстур и моделей. |
-| ✅ **Звук и интерфейс** | Громкость голосов, эффектов и музыки регулируется отдельно. Можно посмотреть интерфейс в разных режимах и сохранить свой макет. |
-| ✅ **Тренировка и читы** | В версии 1.02 доступны восемь боевых модификаторов. В отдельных тестах подтверждены [семь эффектов из восьми](docs/Feedback.md#известные-ограничения-и-непроверенные-функции). Действие защиты союзников в бою ещё предстоит проверить. |
-| ✅ **Профили и трофеи** | У каждого профиля свои сохранения, настройки и локальные трофеи. |
+| ✅ **[Кампания](docs/ROADMAP.md#6-полностью-пройти-каждое-региональное-издание)** | Во всех четырёх изданиях на версиях 1.00 и 1.02 кампанию можно пройти от первой до последней операции. |
+| ✅ **[Режимы игры](docs/PLAYER.md#редактор-hud)** | Доступны все три одиночных режима. Выбирайте «Операции», «Испытание на время» или «Противники». |
+| ✅ **[Управление](docs/PLAYER.md#управление)** | Можно играть с клавиатурой и мышью или геймпадом. Действия с сенсорного экрана и задней панели можно переназначить. |
+| ✅ **[3D-графика](docs/PLAYER.md#графика-и-производительность)** | Можно менять разрешение рендеринга, тени и фильтрацию текстур. В версии 1.02 также настраивается детализация текстур и моделей. |
+| ✅ **[Звук и интерфейс](../../docs/guide/ru.md#звук-образцы-и-синхронизация)** | Громкость голосов, эффектов и музыки регулируется отдельно. Можно посмотреть интерфейс в разных режимах и сохранить свой макет. |
+| ✅ **[Тренировка и читы](../../docs/guide/ru.md#читы-обучение-и-изменение-прогресса)** | В версии 1.02 доступны восемь боевых модификаторов. В отдельных тестах подтверждены [семь эффектов из восьми](docs/Feedback.md#известные-ограничения-и-непроверенные-функции). Действие защиты союзников в бою ещё предстоит проверить. |
+| ✅ **[Профили и трофеи](docs/Profiles.md#локальные-трофеи)** | У каждого профиля свои сохранения, настройки и локальные трофеи. |
 
-<sub>🌐 [Мультиплеер](docs/ROADMAP.md#мультиплеер) может появиться на этапе <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android или при переносе на <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. Синхронизация трофеев <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation и официальные сетевые сервисы недоступны.</sub>
+🌐 [Мультиплеер](docs/ROADMAP.md#мультиплеер) может появиться на этапе <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android или при переносе на <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. Синхронизация трофеев <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation и официальные сетевые сервисы недоступны.
+
+<strong>Как сообщить об ошибке.</strong> На <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> выберите форму по теме. Укажите версию лаунчера, код издания, версию игры и шаги для повторения ошибки. Если форма допускает выдержку из журнала, оставьте только нужные строки без личных данных.
+
+🐞 **[Сообщить об ошибке](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Предложить улучшение](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Найти обращения](docs/Reports.md#найти-похожее-обращение) · [Известные ограничения](docs/Feedback.md#известные-ограничения-и-непроверенные-функции)
 
 ## Совместимость
 
@@ -136,7 +156,7 @@
 Сверьте код игры или [найдите издание по языку](docs/Editions.md#найти-издание-по-языку-игры). Для обычной игры подходят версии **1.00** и **1.02**. Для [тренировки без сети](docs/Profiles.md#тренировка-без-сети-и-локальные-рекорды) нужно [обновление 1.02 для вашего издания](docs/Installation.md#обновления).
 
 | Код игры | Языки игры | Установка |
-| --- | --- | --- |
+| :--- | :--- | :---: |
 | PCSB00232 | <picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Русский · <picture><img src="../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polski | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
 | PCSE00097 | <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
 | PCSB00213 | <picture><img src="../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English · <picture><img src="../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Deutsch · <picture><img src="../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Français · <picture><img src="../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano · <picture><img src="../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
@@ -165,8 +185,6 @@
 | 🎛️ **Настроить игру** | [Руководство игрока](docs/PLAYER.md) · [Справка лаунчера](docs/Information.md) · [Найти настройку](docs/Settings.csv) · [Перенести профиль](docs/Profiles.md) |
 | 🛟 **Получить помощь** | [Найти решение по симптому](SUPPORT.md#найти-решение-по-симптому) · [Частые вопросы](SUPPORT.md#частые-вопросы) · [Спросить сообщество](docs/Community.md) |
 | 🧭 **Следить за разработкой** | [Дорожная карта](docs/ROADMAP.md) · [Доска проекта](https://github.com/users/VasyanVC/projects/1/views/2) · [История проверок](CHANGELOG.md) · [Участвовать](CONTRIBUTING.md) |
-
-🐞 **[Сообщить об ошибке](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Предложить улучшение](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Найти обращения](docs/Reports.md#найти-похожее-обращение) · [Известные ограничения](docs/Feedback.md#известные-ограничения-и-непроверенные-функции)
 
 ## О проекте
 

@@ -184,12 +184,17 @@ def language_buttons():
     names = "Русский English Deutsch Français Español Italiano Polski 日本語".split()
     links = []
     for code, flag, name in zip(codes, flags, names):
-        key = (f'<img src="marks/{flag}.svg" width="18" height="12" '
-               f'align="absmiddle" alt=""/>&nbsp;{name}')
+        flag_image = (f'<img src="marks/{flag}.svg" width="18" height="12" '
+                      'align="absmiddle" alt=""/>')
         ref = "Setup.md" if code == "en" else f"../i18n/{code}/docs/Setup.md"
-        link = f'<a href="{ref}">{key}</a>'
-        links.append(f'<strong><a href="{ref}">{key}&nbsp;✅</a></strong>' if code == "en" else link)
-    return '<table align="center"><tr><td align="center">🌐&nbsp;' + ' · '.join(links) + '</td></tr></table>'
+        square = '✅' if code == 'en' else '☐'
+        link = f'<a href="{ref}">{flag_image}&nbsp;{square}<br>{name}</a>'
+        if code == "en":
+            link = f'<strong>{link}</strong>'
+        links.append(f'<td align="center" valign="top" width="70">{link}</td>')
+    return ('<table align="center"><thead><tr><th colspan="8" align="center">'
+            '🌐 Select language · English</th></tr></thead><tbody><tr>'
+            + ''.join(links) + '</tr></tbody></table>')
 
 
 def guide():

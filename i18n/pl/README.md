@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="../../docs/cover.svg" width="100%" alt="Reclassified · GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified · Na bazie Project Nativ · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · Z Rosji z miłością · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Wesprzyj projekt na Boosty · boosty.to/vasyanvc"></picture></a></p>
 
-<table align="center"><tr><td align="center">🌐&nbsp;<a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <strong><a href="README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski&nbsp;✅</a></strong> · <a href="../ja/README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Wybierz język · Polski</th></tr></thead><tbody><tr><td align="center" valign="top" width="70"><a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Русский</a></td><td align="center" valign="top" width="70"><a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>English</a></td><td align="center" valign="top" width="70"><a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Deutsch</a></td><td align="center" valign="top" width="70"><a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Français</a></td><td align="center" valign="top" width="70"><a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Español</a></td><td align="center" valign="top" width="70"><a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>Italiano</a></td><td align="center" valign="top" width="70"><strong><a href="README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;✅<br>Polski</a></strong></td><td align="center" valign="top" width="70"><a href="../ja/README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;☐<br>日本語</a></td></tr></tbody></table>
 
 <p align="center">Autor&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;z użyciem&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="../../docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>Wsparcie AI:&nbsp;<a href="https://github.com/zai-org"><img src="../../docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="../../docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="../../docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="../../docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>) i&nbsp;<a href="https://chatgpt.com/"><img src="../../docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="../../docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
@@ -8,24 +8,30 @@
 
 ## Wsparcie w serwisie Boosty
 
-<p align="center">👤&nbsp;<a href="docs/Projects.md#twórca">O autorze</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Wesprzyj na Boosty</a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><img src="docs/boosty.svg" width="330" alt="Wesprzyj projekt na Boosty · boosty.to/vasyanvc"></a></p>
 
-🎖️ Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą. Wsparcie jest dobrowolne. Subskrypcje i jednorazowe wpłaty nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#twórca"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;O autorze</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-📅 **Miesięczne ceny subskrypcji na 30 grudnia 2026 r.**
+<p align="center">Wsparcie jest dobrowolne. Subskrypcje i jednorazowe wpłaty nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.</p>
 
-| 🎖️ Ranga w launcherze | RUB ₽ | USD $ | EUR € |
-| --- | ---: | ---: | ---: |
-| **Marszałek** | 5 000 | 65,00 | 61,00 |
-| **Generał** | 2 500 | 33,00 | 31,00 |
-| **Kapitan** | 1 000 | 13,00 | 12,20 |
-| **Sierżant** | 500 | 6,50 | 6,10 |
-| **Szeregowy** | 250 | 3,30 | 3,10 |
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Subskrypcja miesięczna</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Jednorazowa wpłata</a></th></tr></thead><tbody><tr><td align="center">Pseudonim pod nazwą rangi</td><td align="center">Pseudonim i kwota w rublach</td></tr></tbody></table>
 
-<sub>Przed płatnością sprawdź kwotę i walutę w serwisie <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
+<p align="center"><strong>Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</strong></p>
+
+<table align="center"><thead><tr><th align="left" width="248">Ranga w launcherze</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td><strong>Marszałek</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
+<tr><td><strong>Generał</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
+<tr><td><strong>Kapitan</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
+<tr><td><strong>Sierżant</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
+<tr><td><strong>Szeregowy</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+</tbody></table>
+
+<p align="center">Przed płatnością sprawdź kwotę i walutę w serwisie <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</p>
 
 <details>
-<summary>🤝 Jak działa tablica podziękowań</summary>
+<summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Jak działa tablica podziękowań</summary>
+
+Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą.
 
 ₽ **Jednorazowe wpłaty** · Pseudonimy i kwoty w rublach. Lista jest uporządkowana według pseudonimów niezależnie od wysokości wpłaty.
 
@@ -35,12 +41,14 @@ Ręcznie aktualizuję [publiczną listę wspierających](https://gist.github.com
 
 </details>
 
+---
+
 > [!IMPORTANT]
 > **Pierwsze publiczne wydanie • wersja 0.0.1 • planowana data wydania to 30 grudnia 2026 r.**<br>Wersja na <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 jest w trakcie testów wewnętrznych. Archiwum ZIP repozytorium zawiera wyłącznie dokumentację i zasoby projektu. [Co mogę pobrać?](SUPPORT.md#częste-pytania)
 >
 > **Projekt nie zawiera gry ani oprogramowania systemowego.** Użyj [własnej, legalnie kupionej kopii gry](docs/Installation.md#1-ustal-które-wydanie-gry-posiadasz) oraz [oficjalnego, niezmodyfikowanego oprogramowania systemowego <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](docs/Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Docelowo planujemy obsługę wersji 3.74 i nowszych. Obecna kompilacja obsługuje **tylko wersję 3.74**.
 
-<p align="center"><sub><a href="#wsparcie-w-serwisie-boosty">🤝&nbsp;Wsparcie w serwisie Boosty</a> · <a href="#co-zmienia-się-na-pc">🛠️&nbsp;Co zmienia się na PC</a> · <a href="#co-działa-w-grze-offline">✅&nbsp;Co działa w grze offline</a> · <a href="#zgodność">🖥️&nbsp;Zgodność</a> · <a href="#plan-rozwoju">🗺️&nbsp;Plan rozwoju</a> · <a href="#pierwsze-kroki">🚀&nbsp;Pierwsze kroki</a> · <a href="#o-projekcie">ℹ️&nbsp;O projekcie</a></sub></p>
+<p align="center"><sub><a href="#wsparcie-w-serwisie-boosty">🤝&nbsp;Wsparcie w serwisie Boosty</a> · <a href="#co-zmienia-się-na-pc">🛠️&nbsp;Co zmienia się na PC</a> · <a href="#co-już-działa">✅&nbsp;Co już działa</a> · <a href="#zgodność">🖥️&nbsp;Zgodność</a> · <a href="#plan-rozwoju">🗺️&nbsp;Plan rozwoju</a> · <a href="#pierwsze-kroki">🚀&nbsp;Pierwsze kroki</a> · <a href="#o-projekcie">ℹ️&nbsp;O projekcie</a></sub></p>
 
 ## Co zmienia się na PC
 
@@ -48,48 +56,60 @@ Na [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="
 
 ### Launcher i przygotowanie gry
 
-- 👤 **[Launcher](../../docs/guide/pl.md#menu-główne-i-kolejne-etapy-uruchamiania-gry)**<br>Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Język menu i język gry ustawia się osobno. Zmiana języka menu nie dodaje do Twojego wydania nowych wersji językowych dialogów ani napisów.
-- 🪪 **[Profile i przenoszenie ustawień](../../docs/guide/pl.md#profile-archiwa-i-resetowanie-postępów)**<br>Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP.
-- 📁 **[Przygotowanie gry](../../docs/guide/pl.md#przygotowanie-gry-i-sprawdzanie-wersji)**<br>Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i dzienników. Wskaż folder lub plik PKG. Archiwa ZIP, 7z i RAR wymagają programu <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Każde wydanie przechowuj razem z pasującą do niego aktualizacją.
-- ⚙️ **[Shadery](../../docs/guide/pl.md#shadery-pamięć-podręczna-i-gotowość-do-uruchomienia-gry)**<br>Przed uruchomieniem gry przygotuj znane shadery dla swojej karty graficznej. Niektóre efekty sterownik może nadal przetwarzać przy pierwszym wyświetleniu. Po zmianie karty graficznej lub rozdzielczości renderowania sprawdź stan shaderów. Przygotuj je ponownie tylko wtedy, gdy poprosi o to launcher.
+- **[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Launcher](../../docs/guide/pl.md#menu-główne-i-kolejne-etapy-uruchamiania-gry)**<br>Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Język menu i język gry ustawia się osobno. Zmiana języka menu nie dodaje do Twojego wydania nowych wersji językowych dialogów ani napisów.
+- **[<picture><img src="../../docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Profile i przenoszenie ustawień](../../docs/guide/pl.md#profile-archiwa-i-resetowanie-postępów)**<br>Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP.
+- **[<picture><img src="../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Przygotowanie gry](../../docs/guide/pl.md#przygotowanie-gry-i-sprawdzanie-wersji)**<br>Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i dzienników. Wskaż folder lub plik PKG. Archiwa ZIP, 7z i RAR wymagają programu <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Każde wydanie przechowuj razem z pasującą do niego aktualizacją.
+- **[<picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Shadery](../../docs/guide/pl.md#shadery-pamięć-podręczna-i-gotowość-do-uruchomienia-gry)**<br>Przed uruchomieniem gry przygotuj znane shadery dla swojej karty graficznej. Niektóre efekty sterownik może nadal przetwarzać przy pierwszym wyświetleniu. Po zmianie karty graficznej lub rozdzielczości renderowania sprawdź stan shaderów. Przygotuj je ponownie tylko wtedy, gdy poprosi o to launcher.
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Zgłoś problem** · [Przygotowanie gry](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
 
 ### Obraz i wydajność
 
-- 🖥️ **[Ekran](../../docs/guide/pl.md#ekran-liczba-klatek-na-sekundę-i-pole-widzenia)**<br>Wybierz monitor i tryb okna, ustaw synchronizację pionową (VSync) i pole widzenia. Pozostań przy oryginalnych **30 FPS** lub wypróbuj **60 FPS**. Wyższe limity są jeszcze rozważane.
+- **[<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ekran](../../docs/guide/pl.md#ekran-liczba-klatek-na-sekundę-i-pole-widzenia)**<br>Wybierz monitor i tryb okna, ustaw synchronizację pionową (VSync) i pole widzenia. Pozostań przy oryginalnych **30 FPS** lub wypróbuj **60 FPS**. Wyższe limity są jeszcze rozważane.
 - 🎨 **[Kolory](../../docs/guide/pl.md#ekran-liczba-klatek-na-sekundę-i-pole-widzenia)**<br>Porównaj tę samą klatkę przed kalibracją i po niej. Dostosuj jasność, kontrast, gammę, nasycenie, temperaturę barwową, odcień, cienie i światła. Wybierz klatkę z jasnymi i ciemnymi obszarami. Zacznij od jasności i kontrastu, a następnie dopracuj balans bieli.
-- 🎞️ **[Grafika](docs/PLAYER.md#grafika-i-wydajność)**<br>Wybierz kartę graficzną i rozdzielczość renderowania. Dostosuj cienie, filtrowanie tekstur, odblaski na powierzchniach, obwódki świetlne i poświatę. W wersji **1.02** możesz też zmienić szczegółowość tekstur i modeli. Porównaj dwa zestawy ustawień w tej samej scenie. Przeciągnij linię podziału i powiększ obraz, aby przyjrzeć się krawędziom cieni i teksturom w oddali.
-- 🔍 **[Jakość obrazu](docs/PLAYER.md#amd-fsr)**<br>Użyj <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR do wygładzania krawędzi lub skalowania obrazu do wyższej rozdzielczości bez generowania klatek. Wyłącz FSR, aby osobno dostosować wygładzanie SMAA i wyostrzanie CAS.
-- 📊 **[Monitorowanie](../../docs/guide/pl.md#monitorowanie-i-interpretacja-wskaźników)**<br>Podczas gry śledź FPS, czas renderowania klatki, obciążenie CPU i odtwarzanie dźwięku. Podgląd w launcherze korzysta z przykładowych danych. Porównaj czasy renderowania klatek w tej samej scenie. Przy 60 FPS na jedną klatkę przypada około 16,7 ms, a przy 30 FPS około 33,3 ms.
+- **[<picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Grafika](docs/PLAYER.md#grafika-i-wydajność)**<br>Wybierz kartę graficzną i rozdzielczość renderowania. Dostosuj cienie, filtrowanie tekstur, odblaski na powierzchniach, obwódki świetlne i poświatę. W wersji **1.02** możesz też zmienić szczegółowość tekstur i modeli. Porównaj dwa zestawy ustawień w tej samej scenie. Przeciągnij linię podziału i powiększ obraz, aby przyjrzeć się krawędziom cieni i teksturom w oddali.
+- **[<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Jakość obrazu](docs/PLAYER.md#amd-fsr)**<br>Użyj <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR do wygładzania krawędzi lub skalowania obrazu do wyższej rozdzielczości bez generowania klatek. Wyłącz FSR, aby osobno dostosować wygładzanie SMAA i wyostrzanie CAS.
+- **[<picture><img src="../../docs/marks/chip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monitorowanie](../../docs/guide/pl.md#monitorowanie-i-interpretacja-wskaźników)**<br>Podczas gry śledź FPS, czas renderowania klatki, obciążenie CPU i odtwarzanie dźwięku. Podgląd w launcherze korzysta z przykładowych danych. Porównaj czasy renderowania klatek w tej samej scenie. Przy 60 FPS na jedną klatkę przypada około 16,7 ms, a przy 30 FPS około 33,3 ms.
+
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Zgłoś problem** · [Grafika](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml)
 
 ### Dźwięk, sterowanie i interfejs
 
-- 🔊 **[Dźwięk](../../docs/guide/pl.md#dźwięk-odsłuch-i-synchronizacja)**<br>Wybierz przewodowe urządzenie wyjściowe lub urządzenie <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth rozpoznane przez system <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Przetestuj kanały, dostosuj opóźnienie dźwięku i ustaw osobno głośność ogólną, efektów, głosów i muzyki.
-- 🎮 **[Sterowanie](docs/PLAYER.md#sterowanie)**<br>Dostosuj klawiaturę, mysz i kontroler. Zamiast gestów dotykowych używaj klawiszy lub przycisków do rzucania granatów i wstrzymywania oddechu. Podpowiedzi uwzględniają wybrany układ i przypisania.
-- 🕹️ **[Kontrolery](../../docs/guide/pl.md#kontroler-drążki-sterowanie-ruchem-i-wibracje)**<br>Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych kontrolerach możesz korzystać z celowania żyroskopem i wibracji. Przed zmianą czułości przetestuj drążki i żyroskop. Możesz zmienić symbole przycisków bez zmiany ich funkcji.
+- **[<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Dźwięk](../../docs/guide/pl.md#dźwięk-odsłuch-i-synchronizacja)**<br>Wybierz przewodowe urządzenie wyjściowe lub urządzenie <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth rozpoznane przez system <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Przetestuj kanały, dostosuj opóźnienie dźwięku i ustaw osobno głośność ogólną, efektów, głosów i muzyki.
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sterowanie](docs/PLAYER.md#sterowanie)**<br>Dostosuj klawiaturę, mysz i kontroler. Zamiast gestów dotykowych używaj klawiszy lub przycisków do rzucania granatów i wstrzymywania oddechu. Podpowiedzi uwzględniają wybrany układ i przypisania.
+- **[<picture><img src="../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Kontrolery](../../docs/guide/pl.md#kontroler-drążki-sterowanie-ruchem-i-wibracje)**<br>Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych kontrolerach możesz korzystać z celowania żyroskopem i wibracji. Przed zmianą czułości przetestuj drążki i żyroskop. Możesz zmienić symbole przycisków bez zmiany ich funkcji.<br>Gaming Station (<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../../docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../../docs/marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo).
 - 🎛️ **[HUD](docs/PLAYER.md#edytor-hud) i [nakładka](docs/PLAYER.md#nakładka-w-grze)**<br>Sprawdź układ HUD w różnych trybach gry. Przesuwaj, skaluj lub ukrywaj elementy i zapisuj zestawy ustawień. Przypisz skrót do nakładki, by zmieniać ustawienia bez wstrzymywania gry. W razie potrzeby najpierw włącz pauzę. Zmiana rozmiaru nakładki nie wpływa na HUD.
 - 🎯 **[Wskaźniki w grze](../../docs/guide/pl.md#zdarzenia-hud-i-pomijanie-filmów)**<br>W wersji 1.02 krótki czerwony błysk potwierdza eliminację przeciwnika. Wskaźnik postawy pokazuje, czy stoisz, kucasz, czy leżysz. Po zmianie broni przez około dwie sekundy widać oba pola broni. Aktualnie używana broń jest podświetlona.
 
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Zgłoś problem** · [Dźwięk](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Sterowanie](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
 ### Profile, trofea i trening
 
-- 🏆 **[Trofea](docs/Profiles.md#lokalne-trofea)**<br>Filtruj **34** trofea z oryginalnej gry według rangi lub stanu. Sprawdzaj postępy tam, gdzie jest dostępny licznik, i korzystaj z poradników. Zdobyte trofea pozostają w profilu i nie są synchronizowane z <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
+- **[<picture><img src="../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Trofea](docs/Profiles.md#lokalne-trofea)**<br>Filtruj **34** trofea z oryginalnej gry według rangi lub stanu. Sprawdzaj postępy tam, gdzie jest dostępny licznik, i korzystaj z poradników. Zdobyte trofea pozostają w profilu i nie są synchronizowane z <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
 - 🎯 **[Trening i kody](../../docs/guide/pl.md#kody-trening-i-zmiany-w-postępach-gry)**<br>Pomiń filmy z operacji lub wypróbuj jeden z ośmiu modyfikatorów walki dostępnych w wersji **1.02**, na przykład nieskończoną amunicję. Samo pomijanie filmów nie uruchamia treningu. Postępy i trofea z treningu nie trafiają do głównego profilu.
 - 💾 **[Co się zapisuje](docs/Profiles.md)**<br>Po prawidłowym zakończeniu treningu zachowasz ustawienia automatycznego biegu i napisów. Wyniki zmienione i trofea odblokowane bezpośrednio za pomocą kodów są zapisywane w wybranym profilu. Przed edycją wyników wyeksportuj profil. Aby wrócić do zwykłej gry, wyłącz wszystkie modyfikatory walki i ponownie uruchom grę.
 
-### Co działa w grze offline
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Zgłoś problem** · [Profile i przenoszenie ustawień](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
+
+### Co już działa
 
 Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64.
 
 | Funkcja | Co działa |
 | --- | --- |
-| ✅ **Kampania** | We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02. |
-| ✅ **Tryby gry** | Możesz grać we wszystkich trzech trybach offline. Wybierz „Operacje”, „Próby czasowe” lub „Wrogowie”. |
-| ✅ **Sterowanie** | Graj za pomocą klawiatury i myszy lub kontrolera. Możesz zmienić przypisania czynności, które w oryginale wymagały użycia ekranu dotykowego lub tylnego panelu dotykowego. |
-| ✅ **Grafika 3D** | Możesz zmienić rozdzielczość renderowania, ustawienia cieni i filtrowanie tekstur. Wersja 1.02 pozwala też dostosować szczegółowość tekstur i modeli. |
-| ✅ **Dźwięk i HUD** | Ustaw osobno głośność dialogów, efektów i muzyki. Sprawdź podgląd interfejsu w różnych trybach i zapisz własny układ. |
-| ✅ **Trening i kody** | W wersji 1.02 dostępnych jest osiem modyfikatorów walki. W osobnych testach potwierdzono [siedem z ośmiu efektów](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów). Ochrona sojuszników w walce wymaga jeszcze sprawdzenia. |
-| ✅ **Profile i trofea** | Każdy profil ma własne zapisy gry, ustawienia i lokalny rejestr trofeów. |
+| ✅ **[Kampania](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej)** | We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02. |
+| ✅ **[Tryby gry](docs/PLAYER.md#edytor-hud)** | Możesz grać we wszystkich trzech trybach offline. Wybierz „Operacje”, „Próby czasowe” lub „Wrogowie”. |
+| ✅ **[Sterowanie](docs/PLAYER.md#sterowanie)** | Graj za pomocą klawiatury i myszy lub kontrolera. Możesz zmienić przypisania czynności, które w oryginale wymagały użycia ekranu dotykowego lub tylnego panelu dotykowego. |
+| ✅ **[Grafika 3D](docs/PLAYER.md#grafika-i-wydajność)** | Możesz zmienić rozdzielczość renderowania, ustawienia cieni i filtrowanie tekstur. Wersja 1.02 pozwala też dostosować szczegółowość tekstur i modeli. |
+| ✅ **[Dźwięk i HUD](../../docs/guide/pl.md#dźwięk-odsłuch-i-synchronizacja)** | Ustaw osobno głośność dialogów, efektów i muzyki. Sprawdź podgląd interfejsu w różnych trybach i zapisz własny układ. |
+| ✅ **[Trening i kody](../../docs/guide/pl.md#kody-trening-i-zmiany-w-postępach-gry)** | W wersji 1.02 dostępnych jest osiem modyfikatorów walki. W osobnych testach potwierdzono [siedem z ośmiu efektów](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów). Ochrona sojuszników w walce wymaga jeszcze sprawdzenia. |
+| ✅ **[Profile i trofea](docs/Profiles.md#lokalne-trofea)** | Każdy profil ma własne zapisy gry, ustawienia i lokalny rejestr trofeów. |
 
-<sub>🌐 [Tryb wieloosobowy](docs/ROADMAP.md#tryb-wieloosobowy) może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android albo na etapie prac nad wersją na <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Synchronizacja trofeów <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation i oficjalne usługi sieciowe są niedostępne.</sub>
+🌐 [Tryb wieloosobowy](docs/ROADMAP.md#tryb-wieloosobowy) może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android albo na etapie prac nad wersją na <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Synchronizacja trofeów <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation i oficjalne usługi sieciowe są niedostępne.
+
+<strong>Zgłaszanie problemów.</strong> Wybierz odpowiedni formularz w serwisie <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Podaj wersję programu uruchamiającego, identyfikator tytułu, wersję gry i kroki pozwalające odtworzyć problem. Jeśli formularz dopuszcza fragmenty dziennika, podaj tylko potrzebne wiersze bez danych osobowych.
+
+🐞 **[Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Zaproponuj ulepszenie](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Znajdź zgłoszenia](docs/Reports.md#znajdź-istniejące-zgłoszenie) · [Znane ograniczenia](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów)
 
 ## Zgodność
 
@@ -136,7 +156,7 @@ Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><
 Sprawdź identyfikator gry lub [wyszukaj swój język](docs/Editions.md#znajdź-język-gry). W wersjach **1.00** i **1.02** można grać w zwykłym trybie. [Tryb treningowy offline](docs/Profiles.md#trening-offline-i-lokalne-wyniki) wymaga [aktualizacji **1.02** odpowiedniej dla Twojego wydania](docs/Installation.md#aktualizacje).
 
 | Identyfikator gry | Języki gry | Instalacja |
-| --- | --- | --- |
+| :--- | :--- | :---: |
 | PCSB00232 | <picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Русский · <picture><img src="../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polski | [1.00](docs/Setup.md#pcsb00232-100) · [1.02](docs/Setup.md#pcsb00232-102) |
 | PCSE00097 | <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English | [1.00](docs/Setup.md#pcse00097-100) · [1.02](docs/Setup.md#pcse00097-102) |
 | PCSB00213 | <picture><img src="../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English · <picture><img src="../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Deutsch · <picture><img src="../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Français · <picture><img src="../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano · <picture><img src="../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
@@ -165,8 +185,6 @@ Sprawdź pliki gry i oprogramowanie systemowe, a następnie przygotuj shadery. J
 | 🎛️ **Dostosowanie gry** | [Poradnik gracza](docs/PLAYER.md) · [Pomoc w launcherze](docs/Information.md) · [Znajdź ustawienie](docs/Settings.csv) · [Przenieś profil](docs/Profiles.md) |
 | 🛟 **Uzyskaj pomoc** | [Rozwiązania według objawów](SUPPORT.md#rozwiązania-według-objawów) · [Częste pytania](SUPPORT.md#częste-pytania) · [Zapytaj społeczność](docs/Community.md) |
 | 🧭 **Śledź rozwój** | [Plan rozwoju](docs/ROADMAP.md) · [Tablica projektu](https://github.com/users/VasyanVC/projects/1/views/2) · [Historia testów](CHANGELOG.md) · [Współpraca](CONTRIBUTING.md) |
-
-🐞 **[Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Zaproponuj ulepszenie](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Znajdź zgłoszenia](docs/Reports.md#znajdź-istniejące-zgłoszenie) · [Znane ograniczenia](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów)
 
 ## O projekcie
 
