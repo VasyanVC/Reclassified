@@ -114,12 +114,14 @@ Ogni prova ha campionato 240 fotogrammi all’inizio della prima missione. Le im
 
 ## Operazione 1
 
-Test precedente su <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, 6 dicembre 2026. Build 40124763, scala di rendering 2×, presentazione FIFO, obiettivo di 60 FPS. Il test comprendeva 42 prove con 18 combinazioni di impostazioni. Ogni prova ha misurato i fotogrammi 2201–2800, per un totale di 25.200 fotogrammi. Il confronto seguente considera i due estremi. Il portatile documentato per il progetto dispone di <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU con 8 GB di VRAM, 16 GB di RAM e <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Non sono disponibili benchmark di un sistema con 8 GB di RAM.
+Test precedente su <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, 6 dicembre 2026. Build 40124763, scala di rendering 2×, presentazione FIFO, obiettivo di 60 FPS. Il test comprendeva 42 prove con 18 combinazioni di impostazioni. Ogni prova ha misurato i fotogrammi 2201–2800, per un totale di 25.200 fotogrammi. Il confronto seguente considera i due estremi. Il portatile documentato per il progetto dispone di <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU con 8 GB di VRAM, 16 GB di RAM e <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Ogni cella riporta la mediana dei risultati delle singole prove. Il valore 1% low riflette i fotogrammi lenti. In una prova, il p99 è il tempo per fotogramma che il 99% dei campioni non ha superato. RSS misura la memoria residente del processo. L’uso della CPU di sistema include gli altri processi. Questi dati riguardano la scena di gioco, non il launcher eseguito da solo.
+🔎 **[8 GB di RAM](ROADMAP.md#4-misurare-le-prestazioni-su-un-pc-con-8-gb-di-ram)** · Non sono disponibili benchmark di un sistema con 8 GB di RAM.
 
-| Impostazioni della scena | Prove | FPS | 1% low | p99 ms | CPU di sistema | GPU 3D | RSS MiB | Memoria GPU dedicata (MiB) |
-|---|---|---|---|---|---|---|---|---|
+La seconda colonna indica il numero di prove per ciascuna configurazione. Le colonne successive riportano la mediana dei valori misurati nelle varie prove per ciascun parametro. Il valore 1% low riflette i fotogrammi lenti. In una prova, il p99 è il tempo per fotogramma che il 99% dei campioni non ha superato. RSS misura la memoria residente del processo. L’uso della CPU di sistema include gli altri processi. Questi dati riguardano la scena di gioco, non il launcher eseguito da solo.
+
+| Impostazioni della scena | Prove | FPS | 1% low (FPS) | p99 ms | CPU di sistema | GPU 3D | RSS MiB | Memoria GPU dedicata (MiB) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Massima | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
 | Minima | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 

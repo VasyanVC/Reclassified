@@ -114,12 +114,14 @@ Se midieron 240 fotogramas al inicio de la primera misión en cada ejecución. L
 
 ## Operación 1
 
-Prueba anterior en <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, 6 de diciembre de 2026. Compilación 40124763, escala de renderizado de 2×, presentación FIFO y objetivo de 60 FPS. Se hicieron 42 ejecuciones con 18 combinaciones de ajustes. Cada ejecución midió los fotogramas 2201–2800, con un total de 25.200 fotogramas. La comparación siguiente muestra los dos extremos. El portátil del proyecto tiene un <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, una <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU con 8 GB de VRAM, 16 GB de RAM y <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. No se dispone de una prueba de rendimiento en un equipo con 8 GB.
+Prueba anterior en <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, 6 de diciembre de 2026. Compilación 40124763, escala de renderizado de 2×, presentación FIFO y objetivo de 60 FPS. Se hicieron 42 ejecuciones con 18 combinaciones de ajustes. Cada ejecución midió los fotogramas 2201–2800, con un total de 25.200 fotogramas. La comparación siguiente muestra los dos extremos. El portátil del proyecto tiene un <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, una <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU con 8 GB de VRAM, 16 GB de RAM y <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Cada celda muestra la mediana de los resultados de las ejecuciones individuales. El indicador 1% low refleja los fotogramas lentos. En cada ejecución, p99 es el tiempo por fotograma que no superó el 99% de las muestras. RSS mide la memoria residente del proceso. El uso de CPU del sistema incluye otros procesos. Las cifras corresponden a la escena del juego, no al lanzador por separado.
+🔎 **[8 GB de RAM](ROADMAP.md#4-medir-el-rendimiento-en-un-pc-con-8-gb-de-ram)** · No se dispone de una prueba de rendimiento en un equipo con 8 GB de RAM.
 
-| Ajustes de la escena | Ejecuciones | FPS | 1% low | p99 ms | CPU del sistema | GPU 3D | RSS MiB | Memoria dedicada de la GPU en MiB |
-|---|---|---|---|---|---|---|---|---|
+La segunda columna indica el número de ejecuciones por configuración. Las siguientes muestran la mediana de cada métrica en esas ejecuciones. El indicador 1% low refleja los fotogramas lentos. En cada ejecución, p99 es el tiempo por fotograma que no superó el 99% de las muestras. RSS mide la memoria residente del proceso. El uso de CPU del sistema incluye otros procesos. Las cifras corresponden a la escena del juego, no al lanzador por separado.
+
+| Ajustes de la escena | Ejecuciones | FPS | 1% low (FPS) | p99 ms | CPU del sistema | GPU 3D | RSS MiB | Memoria dedicada de la GPU en MiB |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Máximo | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
 | Mínimo | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 

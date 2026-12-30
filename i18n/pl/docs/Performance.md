@@ -114,12 +114,14 @@ W każdej próbie zmierzono 240 klatek na początku pierwszej misji. Ustawienia 
 
 ## Operacja 1
 
-Wcześniejszy test w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows z 6 grudnia 2026 r. Kompilacja 40124763, skala renderowania 2×, tryb prezentacji FIFO, cel 60 FPS. Test obejmował 42 próby z 18 kombinacjami ustawień. W każdej próbie zmierzono klatki 2201–2800, łącznie 25 200 klatek. Poniżej porównano dwa skrajne zestawy ustawień. W dokumentacji projektu odnotowano laptop z procesorem <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, kartą <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU z 8 GB VRAM, 16 GB RAM i systemem <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Nie ma wyników testów na komputerze z 8 GB pamięci systemowej.
+Wcześniejszy test w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows z 6 grudnia 2026 r. Kompilacja 40124763, skala renderowania 2×, tryb prezentacji FIFO, cel 60 FPS. Test obejmował 42 próby z 18 kombinacjami ustawień. W każdej próbie zmierzono klatki 2201–2800, łącznie 25 200 klatek. Poniżej porównano dwa skrajne zestawy ustawień. W dokumentacji projektu odnotowano laptop z procesorem <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, kartą <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU z 8 GB VRAM, 16 GB RAM i systemem <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Każda komórka podaje medianę wyników poszczególnych prób. Wskaźnik 1% low opisuje wolne klatki. W danej próbie p99 to czas klatki, którego nie przekroczyło 99% próbek. RSS oznacza pamięć rezydentną procesu. Obciążenie CPU w całym systemie obejmuje także inne procesy. Dane dotyczą sceny w grze, bez osobnego pomiaru samego launchera.
+🔎 **[8 GB RAM](ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram)** · Nie ma wyników testów na komputerze z 8 GB pamięci systemowej.
 
-| Ustawienia sceny | Liczba prób | FPS | 1% low | p99 ms | Obciążenie CPU w systemie | GPU 3D | RSS MiB | Pamięć dedykowana GPU (MiB) |
-|---|---|---|---|---|---|---|---|---|
+Druga kolumna zawiera liczbę prób dla każdego zestawu ustawień. W kolejnych kolumnach podano mediany wyników dla poszczególnych wskaźników z tych prób. Wskaźnik 1% low opisuje wolne klatki. W danej próbie p99 to czas klatki, którego nie przekroczyło 99% próbek. RSS oznacza pamięć rezydentną procesu. Obciążenie CPU w całym systemie obejmuje także inne procesy. Dane dotyczą sceny w grze, bez osobnego pomiaru samego launchera.
+
+| Ustawienia sceny | Liczba prób | FPS | 1% low (FPS) | p99 ms | Obciążenie CPU w systemie | GPU 3D | RSS MiB | Pamięć dedykowana GPU (MiB) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Najwyższe | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
 | Najniższe | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 

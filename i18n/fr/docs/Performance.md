@@ -114,12 +114,14 @@ Chaque essai porte sur 240 images en début de première mission. Les paramètre
 
 ## Opération 1
 
-Test sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows du 6 décembre 2026. Build 40124763, échelle de rendu 2×, présentation FIFO, objectif de 60 FPS. Les 42 essais couvraient 18 combinaisons de réglages. Chaque essai mesurait les images 2201 à 2800, soit 25 200 images au total. La comparaison ci-dessous porte sur les deux extrêmes. Le portable utilisé pour les essais du projet est équipé d’un <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, d’un GPU <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop avec 8 GB de VRAM et de 16 GB de RAM, sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Aucun résultat de test sur un système doté de 8 GB de RAM n’est disponible.
+Test sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows du 6 décembre 2026. Build 40124763, échelle de rendu 2×, présentation FIFO, objectif de 60 FPS. Les 42 essais couvraient 18 combinaisons de réglages. Chaque essai mesurait les images 2201 à 2800, soit 25 200 images au total. La comparaison ci-dessous porte sur les deux extrêmes. Le portable utilisé pour les essais du projet est équipé d’un <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, d’un GPU <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop avec 8 Go de VRAM et de 16 Go de RAM, sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Chaque cellule donne la médiane des résultats des différents essais. Le « 1% low » reflète les images lentes. Pour chaque essai, le p99 est le temps par image que 99 % des mesures ne dépassent pas. Le RSS mesure la mémoire résidente du processus. La charge CPU du système inclut les autres processus. Ces chiffres concernent la scène en jeu et ne mesurent pas les performances du lanceur seul.
+🔎 **[8 GB RAM](ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram)** · Aucun résultat de test sur un système doté de 8 Go de RAM n’est disponible.
 
-| Paramètres de la scène | Essais | FPS | 1% low | p99 ms | Charge CPU du système | GPU 3D | RSS MiB | Mémoire GPU dédiée (MiB) |
-|---|---|---|---|---|---|---|---|---|
+La deuxième colonne indique le nombre d’essais par préréglage. Les colonnes suivantes donnent, pour chaque indicateur, la médiane des valeurs relevées lors de ces essais. Le « 1% low » reflète les images lentes. Pour chaque essai, le p99 est le temps par image que 99 % des mesures ne dépassent pas. Le RSS mesure la mémoire résidente du processus. La charge CPU du système inclut les autres processus. Ces chiffres concernent la scène en jeu et ne mesurent pas les performances du lanceur seul.
+
+| Paramètres de la scène | Essais | FPS | 1% low (FPS) | p99 ms | Charge CPU du système | GPU 3D | RSS MiB | Mémoire GPU dédiée (MiB) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Qualité maximale | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
 | Qualité minimale | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 

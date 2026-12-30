@@ -114,12 +114,14 @@
 
 ## 作戦 1
 
-2026 年 12 月 6 日に実施した過去の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows テストです。ビルドは 40124763、描画倍率は 2×、表示方式は FIFO、目標は 60 FPS でした。18 通りの設定の組み合わせで計 42 回テストし、毎回フレーム 2201–2800、合計 25,200 フレームを計測しました。以下では両端の 2 条件を比較します。記録上のテスト用ノート PC は <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS、<picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU（VRAM 8 GB）、メモリ 16 GB、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro の構成です。システムメモリ 8 GB での計測結果はありません。
+2026 年 12 月 6 日に実施した過去の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows テストです。ビルドは 40124763、描画倍率は 2×、表示方式は FIFO、目標は 60 FPS でした。18 通りの設定の組み合わせで計 42 回テストし、毎回フレーム 2201–2800、合計 25,200 フレームを計測しました。以下では両端の 2 条件を比較します。記録上のテスト用ノート PC は <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS、<picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU（VRAM 8 GB）、メモリ 16 GB、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro の構成です。
 
-各セルは個々の計測結果の中央値です。1% low は遅いフレームの傾向を示します。各回の p99 はサンプルの 99% がその値以下に収まったフレーム時間です。RSS はプロセスの常駐メモリを示します。システム全体の CPU 使用率には他のプロセスも含まれます。ここでの数値はゲーム内のシーンを計測したもので、ランチャー単体の数値とは異なります。
+🔎 **[8 GB RAM](ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)** · システムメモリ 8 GB での計測結果はありません。
 
-| シーンの設定 | 計測回数 | FPS | 1% low | p99（ms） | システム全体の CPU 使用率 | GPU 3D | RSS MiB | 専用 GPU メモリ（MiB） |
-|---|---|---|---|---|---|---|---|---|
+2 列目は設定ごとの計測回数です。3 列目以降は、同じ設定で計測した各指標の中央値です。1% low は遅いフレームの傾向を示します。各回の p99 はサンプルの 99% がその値以下に収まったフレーム時間です。RSS はプロセスの常駐メモリを示します。システム全体の CPU 使用率には他のプロセスも含まれます。ここでの数値はゲーム内のシーンを計測したもので、ランチャー単体の数値とは異なります。
+
+| シーンの設定 | 計測回数 | FPS | 1% low (FPS) | p99（ms） | システム全体の CPU 使用率 | GPU 3D | RSS MiB | 専用 GPU メモリ（MiB） |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 最高 | 5 | 60.00 | 52.38 | 17.90 | 10.38% | 36.62% | 921.16 | 794.18 |
 | 最低 | 3 | 59.90 | 40.48 | 19.20 | 10.06% | 33.48% | 937.67 | 822.61 |
 

@@ -114,12 +114,14 @@ Each run sampled 240 frames at the start of the first mission. The graphics sett
 
 ## Operation 1
 
-Historical <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows test, December 6, 2026. Build 40124763, 2× render scale, FIFO presentation, 60 FPS target. The test covered 42 runs across 18 settings combinations. Each run measured frames 2201–2800, giving 25,200 frames overall. The comparison below selects the two endpoints. The recorded project laptop has a <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU with 8 GB VRAM, 16 GB RAM and <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. No 8 GB system benchmark is available.
+Historical <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows test, December 6, 2026. Build 40124763, 2× render scale, FIFO presentation, 60 FPS target. The test covered 42 runs across 18 settings combinations. Each run measured frames 2201–2800, giving 25,200 frames overall. The comparison below selects the two endpoints. The recorded project laptop has a <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU with 8 GB VRAM, 16 GB RAM and <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Each cell is the median of the individual run results. The 1% low reflects slow frames. Within a run, p99 is the frame time at or below which 99% of the samples fell. RSS measures resident process memory. System CPU includes other processes. These figures are for the game scene, not the standalone launcher.
+🔎 **[8 GB RAM](ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram)** · No 8 GB system benchmark is available.
 
-| Scene settings | Runs | FPS | 1% low | p99 ms | System CPU | GPU 3D | RSS MiB | Dedicated GPU MiB |
-|---|---|---|---|---|---|---|---|---|
+The second column shows the number of runs for each preset. Each remaining column shows the median for that metric across those runs. The 1% low reflects slow frames. Within a run, p99 is the frame time at or below which 99% of the samples fell. RSS measures resident process memory. System CPU includes other processes. These figures are for the game scene, not the standalone launcher.
+
+| Scene settings | Runs | FPS | 1% low (FPS) | p99 ms | System CPU | GPU 3D | RSS MiB | Dedicated VRAM (MiB) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Highest | 5 | 60.00 | 52.38 | 17.90 | 10.38% | 36.62% | 921.16 | 794.18 |
 | Lowest | 3 | 59.90 | 40.48 | 19.20 | 10.06% | 33.48% | 937.67 | 822.61 |
 

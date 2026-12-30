@@ -114,12 +114,14 @@ Pro Durchlauf wurden beim Start der ersten Mission 240 Bilder erfasst. Grafikein
 
 ## Operation 1
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Test vom 6. Dezember 2026. Build 40124763, Renderskalierung 2×, FIFO-Ausgabemodus, Zielwert 60 FPS. In 42 Durchläufen wurden 18 Einstellungskombinationen getestet. Pro Durchlauf wurden die Bilder 2201 bis 2800 erfasst, insgesamt 25.200 Bilder. Der folgende Vergleich zeigt die höchste und die niedrigste Einstellung. Der dokumentierte Testlaptop verfügt über einen <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, eine <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU mit 8 GB VRAM, 16 GB RAM und <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Für ein System mit 8 GB RAM liegt kein Benchmark vor.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Test vom 6. Dezember 2026. Build 40124763, Renderskalierung 2×, FIFO-Ausgabemodus, Zielwert 60 FPS. In 42 Durchläufen wurden 18 Einstellungskombinationen getestet. Pro Durchlauf wurden die Bilder 2201 bis 2800 erfasst, insgesamt 25.200 Bilder. Der folgende Vergleich zeigt die höchste und die niedrigste Einstellung. Der dokumentierte Testlaptop verfügt über einen <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, eine <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU mit 8 GB VRAM, 16 GB RAM und <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro.
 
-Jede Zelle zeigt den Median der einzelnen Durchläufe. Der Wert „1% low“ gibt Aufschluss über langsame Bilder. Innerhalb eines Durchlaufs bezeichnet p99 die Bildzeit, die 99 % der Messwerte nicht überschreiten. RSS gibt den vom Prozess belegten physischen Speicher an. Die CPU-Auslastung des Systems umfasst auch andere Prozesse. Die Zahlen beziehen sich auf die Spielszene. Sie beschreiben nicht den Launcher im Einzelbetrieb.
+🔎 **[8 GB RAM](ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen)** · Für ein System mit 8 GB RAM liegt kein Benchmark vor.
 
-| Szeneneinstellungen | Durchläufe | FPS | 1% low | p99 ms | CPU-Auslastung im System | GPU 3D | RSS MiB | Dedizierter GPU-Speicher in MiB |
-|---|---|---|---|---|---|---|---|---|
+Die zweite Spalte zeigt die Anzahl der Durchläufe pro Grafikprofil. In den folgenden Spalten steht jeweils der Median der Messwerte aus diesen Durchläufen. Der Wert „1% low“ gibt Aufschluss über langsame Bilder. Innerhalb eines Durchlaufs bezeichnet p99 die Bildzeit, die 99 % der Messwerte nicht überschreiten. RSS gibt den vom Prozess belegten physischen Speicher an. Die CPU-Auslastung des Systems umfasst auch andere Prozesse. Die Zahlen beziehen sich auf die Spielszene. Sie beschreiben nicht den Launcher im Einzelbetrieb.
+
+| Grafikprofil | Durchläufe | FPS | 1% low (FPS) | p99 ms | CPU (System) | GPU 3D | RSS MiB | Dedizierter VRAM (MiB) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Höchste | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
 | Niedrigste | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 
