@@ -4,9 +4,9 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › [🧩 Documentación de referencia del proyecto](README.md#documentación-de-referencia-del-proyecto)</sub>
 
-Seleccione un componente para abrir su aviso en el [archivo original](../../../docs/NOTICES.txt). El archivo de texto sigue el orden de los 25 avisos en el lanzador interno. Los enlaces de abajo los agrupan por componente. Un listado identifica un componente utilizado en el desarrollo. No significa que el ZIP incluya ese componente. Compruebe qué licencia se aplica. · [Comprobar qué licencia se aplica](Rights.md#licencia-del-repositorio)
+Selecciona un componente para abrir su aviso en el [archivo original](../../../docs/NOTICES.txt). El archivo de texto sigue el orden de los 25 avisos del lanzador interno. Los enlaces siguientes los agrupan por componente. Que un componente figure en la lista indica que se usó durante el desarrollo. No significa que esté incluido en el ZIP. [Comprueba qué licencia se aplica](Rights.md#licencia-del-repositorio).
 
-¿Busca una licencia? [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilación) · [Fuentes](#fuentes) · [Herramientas de compilación](#compilador-y-herramientas-de-compilación) · [Lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#lanzador-para-windows) · [Gráficos](#plataforma-y-gráficos)
+**¿Buscas una licencia?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilación) · [Fuentes](#fuentes) · [Herramientas de compilación](#compilador-y-herramientas-de-compilación) · [Lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#lanzador-para-windows) · [Gráficos](#plataforma-y-gráficos)
 
 ## Recompilación
 
@@ -18,7 +18,7 @@ Seleccione un componente para abrir su aviso en el [archivo original](../../../d
 - [<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Roboto Condensed · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL OFL 1.1](../../../docs/NOTICES.txt#L468)
 - [<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Outfit · <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL OFL 1.1](../../../docs/NOTICES.txt#L564)
 
-## Interfaz, audio, entrada y renderización
+## Interfaz, audio, entrada y renderizado
 
 - [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Dear ImGui](../../../docs/NOTICES.txt#L660)
 - [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9](../../../docs/NOTICES.txt#L684)

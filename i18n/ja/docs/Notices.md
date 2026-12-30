@@ -4,9 +4,9 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🧩 プロジェクト資料](README.md#プロジェクト資料)</sub>
 
-[元のファイル](../../../docs/NOTICES.txt)で通知を開くコンポーネントを選択します。テキストファイルは、内部ランチャーで25の通知の順序に従います。下記のリンクは、コンポーネントによってそれらをグループ化します。リストは、開発で使用されるコンポーネントを識別します。ZIPにはそのコンポーネントが含まれているという意味ではありません。ライセンスが適用されるかご確認ください。 · [適用されるライセンスを確認](Rights.md#リポジトリのライセンス)
+コンポーネントを選ぶと、[元のファイル](../../../docs/NOTICES.txt)で該当する権利表記を開けます。テキストファイルでは内部テスト版ランチャーと同じ順序で 25 件の権利表記を掲載しています。以下のリンクはコンポーネント別に整理したものです。一覧にあるのは開発で使用したコンポーネントです。すべてが ZIP に含まれるわけではありません。[適用されるライセンスを確認](Rights.md#リポジトリのライセンス)してください。
 
-**ライセンスをお探しですか?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#再コンパイル) · [フォント](#フォント) · [ビルドツール](#コンパイラとビルドツール) · [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャー](#windows-版ランチャー) · [グラフィック](#プラットフォームとグラフィック)
+**ライセンスをお探しですか？** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#再コンパイル) · [フォント](#フォント) · [ビルドツール](#コンパイラとビルドツール) · [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャー](#windows-版ランチャー) · [グラフィック](#プラットフォームとグラフィック)
 
 ## 再コンパイル
 

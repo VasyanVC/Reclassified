@@ -12,15 +12,15 @@ Testy wewnętrzne obejmują wyłącznie <picture><img src="../../../docs/windows
 | --- | --- | --- |
 | ✅ **Zweryfikowano** | Wyniki wskazanego testu zostały udokumentowane. | [Pakiet dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-sprawdź-pakiet-dla-systemu-windows-x64) · [Wydania](#2-sprawdź-cztery-wydania-w-dwóch-wersjach) · [Testy wydajności](#3-porównaj-wyniki-testów-wydajności-w-operacji-1) |
 | 🔎 **Do weryfikacji** | Potrzebne są jeszcze testy lub przegląd. | [8 GB RAM](#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) · [Wibracje](#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Przejście całej gry](#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej) · [Kontrola przed wydaniem](#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu) |
-| 🗓️ **W planach** | Prace są w planach. Nie ustalono terminu wydania. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-oceń-działanie-na-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-zaplanuj-przeniesienie-gry-na-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-oceń-działanie-w-systemie-macos-na-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-oceń-możliwości-konsoli-nintendo-switch-pierwszej-generacji) |
+| 🗓️ **W planach** | Prace są w planach. Nie ustalono terminu wydania. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-oceń-działanie-w-systemie-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-zaplanuj-przeniesienie-gry-na-system-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-oceń-działanie-w-systemie-macos-na-komputerach-z-układami-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-oceń-możliwości-konsoli-nintendo-switch-pierwszej-generacji) |
 
-💭 **Do rozważenia** · Po zakończeniu prac nad wersją na Nintendo Switch być może rozważymy [przeniesienie gry na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#możliwość-przeniesienia-gry-na-wii-u). Nie zaplanowano jeszcze żadnych prac.
+💭 **Do rozważenia** · Po zakończeniu prac nad wersją na <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch możemy rozważyć [przeniesienie gry na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#możliwość-przeniesienia-gry-na-wii-u). Nie zaplanowano jeszcze żadnych prac.
 
 ## Tryb wieloosobowy
 
 🌐 Tryb wieloosobowy jest obecnie niedostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Wersja na <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows umożliwia obecnie grę lokalną. Nie potwierdzono jeszcze obsługi trybów sieciowych ani usług dobierania graczy.
 
-Plan nie gwarantuje przywrócenia oryginalnych serwerów, logowania do <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ani synchronizacji trofeów. [Obecny dostęp do sieci](TECHNOLOGY.md#lokalne-dane-i-dostęp-do-sieci) · [Trening offline](Profiles.md#trening-offline-i-lokalne-wyniki)
+Plan nie gwarantuje przywrócenia oryginalnych serwerów, logowania do <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ani synchronizacji trofeów. [Obecny dostęp do sieci](TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci) · [Trening offline](Profiles.md#trening-offline-i-lokalne-wyniki)
 
 ## Kolejność prac nad wersjami na poszczególne platformy
 
@@ -28,9 +28,9 @@ Plan nie gwarantuje przywrócenia oryginalnych serwerów, logowania do <picture>
 flowchart TD
     W["Windows x64 · Testy wewnętrzne"] --> P["Linux x86-64 + Android + mody"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
-    M --> S["Oryginalna Nintendo Switch"]
+    M --> S["Oryginalna konsola Nintendo Switch"]
     S -.-> U["Wii U · Do rozważenia"]
-    P -.-> MP["Możliwe uruchomienie gry wieloosobowej · bez daty"]
+    P -.-> MP["Możliwe uruchomienie trybu wieloosobowego · bez daty"]
     M -.-> MP
 ```
 
@@ -39,8 +39,8 @@ flowchart TD
 | Etap | Prace nad wersjami na poszczególne platformy | Prace równoległe |
 | --- | --- | --- |
 | 1 | <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86-64 i <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android | Planujemy rozwijać [modyfikacje](Profiles.md#modyfikacje-i-optymalizacja). Wśród pomysłów są nowe tryby kampanii i ulepszone przerywniki filmowe. Ostateczny wybór pozostaje otwarty. |
-| 2 | <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS na Apple Silicon | Planujemy dodać synchronizację za pośrednictwem Vita Sync. W obecnej wersji nie jest ona dostępna. |
-| 3 | Oryginalna <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Sprawdzimy wykorzystanie pamięci, grafikę i sterowanie na konsoli. |
+| 2 | <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS na komputerach z układami Apple Silicon | Planujemy dodać synchronizację za pośrednictwem Vita Sync. W obecnej wersji nie jest ona dostępna. |
+| 3 | Oryginalna konsola <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Sprawdzimy wykorzystanie pamięci, grafikę i sterowanie na konsoli. |
 | Możliwość późniejszego przeniesienia gry | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Nie zaplanowano jeszcze żadnych prac. |
 
 Linie przerywane wskazują dwa etapy, w których może się pojawić [tryb wieloosobowy](#tryb-wieloosobowy), oraz rozważaną wersję na konsolę. Nie oznaczają dat premier.
@@ -105,31 +105,31 @@ Dla każdej próby zapisz wydanie, wersję aktualizacji, operację oraz informac
 
 ## Planowane wersje na inne platformy
 
-### 7 Oceń działanie na Linux x86-64
+### 7 Oceń działanie w systemie Linux x86-64
 
 **W planach** · Platformy
 
-Planujemy prace nad wersją na <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux równolegle z wersją na <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android i modyfikacjami. Zaczniemy od <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Sprawdzimy <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, ścieżki do profili i obsługę urządzeń wejściowych.
+Planujemy prace nad wersjami na systemy <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android równolegle z modyfikacjami. Zaczniemy od <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Sprawdzimy <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, ścieżki do profili i obsługę urządzeń wejściowych.
 
 [Materiały potwierdzające i kontekst](Installation.md#platformy)
 
 <a name="after-nintendo-switch"></a>
 
-### 11 Zaplanuj przeniesienie gry na Android
+### 11 Zaplanuj przeniesienie gry na system Android
 
 **W planach** · Platformy
 
-Wersję na <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android planujemy rozwijać równolegle z wersją na <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i modyfikacjami. Lista obsługiwanych urządzeń, wymagania systemowe i data premiery nie zostały jeszcze ustalone.
+Wersję na system <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android planujemy rozwijać równolegle z wersją na system <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i modyfikacjami. Lista obsługiwanych urządzeń, wymagania systemowe i data premiery nie zostały jeszcze ustalone.
 
-[Przegląd platform](Installation.md#platformy) · [Równoległe zadanie 7](#7-oceń-działanie-na-linux-x86-64)
+[Przegląd platform](Installation.md#platformy) · [Równoległe zadanie 7](#7-oceń-działanie-w-systemie-linux-x86-64)
 
-### 8 Oceń działanie w systemie macOS na Apple Silicon
+### 8 Oceń działanie w systemie macOS na komputerach z układami Apple Silicon
 
 **W planach** · Platformy
 
 W kolejnym etapie zaplanujemy integrację z Vita Sync i przetestujemy wersję <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 z obsługą <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal na komputerze <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac z układem M1. Nie ustalono jeszcze minimalnej wersji <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS.
 
-[Materiały potwierdzające i kontekst](Installation.md#platformy) · [Pierwszy etap · Zadanie 7](#7-oceń-działanie-na-linux-x86-64) · [Zadanie 11](#11-zaplanuj-przeniesienie-gry-na-android)
+[Materiały potwierdzające i kontekst](Installation.md#platformy) · [Pierwszy etap · Zadanie 7](#7-oceń-działanie-w-systemie-linux-x86-64) · [Zadanie 11](#11-zaplanuj-przeniesienie-gry-na-system-android)
 
 <a name="after-the-linux-and-macos-ports"></a>
 
@@ -141,7 +141,7 @@ W kolejnym etapie zaplanujemy integrację z Vita Sync i przetestujemy wersję <p
 
 Po przeniesieniu gry na <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS planujemy wersję konsolową. Na konsoli <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch pierwszej generacji ocenimy wymagania dotyczące pamięci, grafikę i sterowanie. Sprawdzimy też warunki dystrybucji.
 
-[Materiały potwierdzające i kontekst](Installation.md#platformy) · [Poprzednie zadanie 8](#8-oceń-działanie-w-systemie-macos-na-apple-silicon)
+[Materiały potwierdzające i kontekst](Installation.md#platformy) · [Poprzednie zadanie 8](#8-oceń-działanie-w-systemie-macos-na-komputerach-z-układami-apple-silicon)
 
 <a name="after-android"></a>
 
@@ -149,7 +149,7 @@ Po przeniesieniu gry na <picture><img src="../../../docs/macos-mini.svg" width="
 
 **Do rozważenia** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-Po zakończeniu prac nad wersją na Nintendo Switch być może rozważymy przeniesienie gry na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U. Nie zobowiązujemy się do opracowania ani wydania tej wersji.
+Po zakończeniu prac nad wersją na <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch możemy rozważyć przeniesienie gry na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U. Nie zobowiązujemy się do opracowania ani wydania tej wersji.
 
 [Poprzednie zadanie 9](#9-oceń-możliwości-konsoli-nintendo-switch-pierwszej-generacji)
 

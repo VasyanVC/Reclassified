@@ -4,82 +4,82 @@
 
 <sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#primeros-pasos) › [Todas las guías](docs/README.md) › [🛠️ Cómo contribuir](docs/README.md#documentación-de-referencia-del-proyecto)</sub>
 
-[Sinopsis](README.md) · [Historial de pruebas](CHANGELOG.md)
+[Resumen](README.md) · [Historial de pruebas](CHANGELOG.md)
 
-Problemas de uso → Nuevo problema para una explicación perdida, entrada de compatibilidad incorrecta o enlace roto. Por favor escriba en inglés. Busque primero los informes existentes.
+Si falta una explicación, hay un error en la tabla de compatibilidad o un enlace no funciona, usa Issues → New issue. Escribe en inglés. Busca primero en los informes existentes.
 
-Enlace a la sección afectada, explique el problema y sugiera una corrección. Para preguntas de compatibilidad, incluya sólo el ID del título y la versión. No subir archivos de juego, claves, firmware, perfiles, capturas de pantalla que contengan información personal o registros no editados.
+Incluye un enlace a la sección afectada, explica el problema y propone una corrección. Para consultas de compatibilidad, indica solo el ID del título y la versión. No subas archivos del juego, claves, firmware, perfiles, capturas de pantalla con información personal ni registros sin censurar.
 
-Para una solicitud de extracción de documentación, utilice enlaces relativos, mantenga el resumen y hoja de ruta en sincronización y compruebe el README en un teléfono y escritorio. Mantenga los resultados observados separados del apoyo planificado.
+Si propones cambios en la documentación mediante una pull request, usa enlaces relativos, mantén sincronizados el resumen y la hoja de ruta y comprueba el README en un teléfono y en un ordenador. Distingue los resultados observados de la compatibilidad prevista.
 
 ## Confirmar un error sin escribir código
 
-Comienza con los [bichos abiertos](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Si ha autorizado el acceso a una versión, compruebe el informe original para la edición exacta, versión y escena. Skip any step that risks data loss. Responder al hilo original con uno de estos resultados.
+Empieza por los [errores abiertos](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Si tienes acceso autorizado a una versión, consulta el informe original para identificar la edición, la versión y la escena exactas. Omite cualquier paso que pueda provocar una pérdida de datos. Responde en el hilo original con uno de estos resultados.
 
 | Resultado | Qué añadir |
 | --- | --- |
-| Observados | Construcción, ID del título, versión del juego, intentos y primera diferencia visible |
-| No se observó | Mismos detalles más cualquier diferencia en configuración o hardware |
-| Incapaz de probar | Mencione un bloqueador sólo si usted puede aclarar el informe |
+| Se observó | Compilación, ID del título, versión del juego, intentos y primera diferencia visible |
+| No se observó | Los mismos datos y cualquier diferencia de configuración o de hardware |
+| No se pudo probar | Menciona el impedimento solo si ayuda a aclarar el informe |
 
-Un intento infructuoso no establece una solución. Para los cambios en la documentación o un parche futuro, consulte el número de problema en la solicitud de tirada. Guía de presentación de informes. · [Guía para enviar informes](docs/Reports.md)
+Que el error no se reproduzca una vez no demuestra que esté corregido. Si propones cambios en la documentación o un futuro parche, cita el número de la incidencia en la pull request. [Guía para enviar informes](docs/Reports.md).
 
 ## Clasificar informes y sugerencias
 
-Use bug para comportamiento inesperado, mejora para nuevas capacidades y documentación para guías. Revise todos los problemas antes de fusionar duplicados. Una propuesta con muchos comentarios no está programada automáticamente. Cuando una solución aterriza, registre la versión afectada y las condiciones de prueba en la historia de la prueba. · [todas las incidencias](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) · [historial de pruebas](CHANGELOG.md)
+Usa bug para comportamientos inesperados, enhancement para funciones nuevas y documentation para las guías. Revisa [todas las incidencias](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) antes de agrupar duplicados. Que una propuesta reciba muchos comentarios no significa que se vaya a implementar. Cuando se incorpore una corrección, anota la versión afectada y las condiciones de prueba en el [historial de pruebas](CHANGELOG.md).
 
-Grupos <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub fusionaron las solicitudes de tiradas por sus propias etiquetas para las notas de liberación generadas. Aplicar la etiqueta pertinente a la solicitud de tirada, así como el problema. Si un cambio abarca categorías, utilice el impacto principal del usuario. Mantenga los resultados de prueba privados separados de las reclamaciones de liberación pública.
+Para generar las notas de versión, <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub agrupa las pull requests integradas según sus propias etiquetas. Aplica la etiqueta pertinente tanto a la pull request como a la incidencia. Si el cambio abarca varias categorías, elige la que refleje su efecto principal en el usuario. Distingue los resultados de pruebas privadas de las afirmaciones sobre versiones públicas.
 
 ## Preparar los filtros de incidencias
 
-<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub sólo aplica etiquetas que ya existen. En la rama predeterminada, un encargado puede abrir Acciones → Preparar etiquetas de emisión → Ejecutar flujo de trabajo y salir Previsualmente seleccionado. El resumen enumera las etiquetas existentes y faltantes. La vista previa sólo ha leído el acceso.
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub solo aplica etiquetas existentes. En la rama predeterminada, quien mantenga el proyecto puede abrir Actions → Prepare issue labels → Run workflow y dejar seleccionada la opción Preview. El resumen enumera las etiquetas existentes y las que faltan. Preview solo tiene acceso de lectura.
 
-Elija Crear perdido en una ejecución manual separada para añadir etiquetas perdidas. Este modo necesita permiso para escribir problemas. Nunca renombra, recolora o elimina las etiquetas existentes y no cambia los problemas antiguos. Si una carrera se detiene en parte, previsualice de nuevo antes de volver a intentarlo. No hay flujo de trabajo en una presentación de jugadores.
+Elige Create missing en otra ejecución manual para añadir las etiquetas que faltan. Este modo necesita permiso de escritura en las incidencias. No cambia el nombre ni el color de las etiquetas existentes, no las elimina ni modifica incidencias anteriores. Si la ejecución se interrumpe, vuelve a usar Preview antes de reintentar. Los envíos de los jugadores no activan ningún flujo de trabajo.
 
-Si las acciones no están disponibles, cree los nombres perdidos manualmente de la [lista de etiquetas](../../.github/labels.py). Sin estas etiquetas, los jugadores todavía pueden buscar el [rastreador por título o síntoma](docs/Reports.md#buscar-un-informe-existente).
+Si Actions no está disponible, crea a mano las etiquetas que falten según la [lista de etiquetas](../../.github/labels.py). Incluso sin ellas, los jugadores pueden buscar en el [registro por título o síntoma](docs/Reports.md#buscar-un-informe-existente).
 
 ## Revisar un cambio en la documentación
 
-| Valoración en <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Qué verificar |
+| Revisión en <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Qué verificar |
 | --- | --- |
-| 📝 **Los archivos cambiaron** | Para una lista de verificación generada, revise el [generador](../../.github/setup_cards.py) junto con la salida. |
-| 👁️ **Rendered Markdown** | Abra el archivo en la rama propuesta. Amplíe cada sección editada y compruebe que las tablas, listas y bloques de código terminan donde está previsto. |
-| 🔗 **Navegación de lectura** | Comience en [Todas las guías](docs/README.md), siga el enlace editado, y luego vuelva a usar el pie de página. Para un formulario de incidencias, verifique la guía enlazada y los nombres exactos de las opciones. |
-| 🌐 **Traducciones de lanzadores** | Coincide con el tema de la información por su sección y propósito. Revise los ocho idiomas para los mismos requisitos, advertencias, números de versión y pasos. Actualizar las ocho guías y utilizar las etiquetas de menú que se muestran en cada idioma. · [Tema de información](docs/Information.md#secciones) |
+| 📝 **Files changed** | Comprueba la redacción y el alcance. Si la lista de comprobación se genera automáticamente, revisa tanto el [generador](../../.github/setup_cards.py) como el resultado. |
+| 👁️ **Vista previa de Markdown** | Abre el archivo en la rama propuesta. Despliega cada sección modificada y comprueba que las tablas, las listas y los bloques de código terminen donde corresponde. |
+| 🔗 **Navegación por la guía** | Empieza en [Todas las guías](docs/README.md), sigue el enlace modificado y vuelve desde el pie de página. Si se trata de un formulario de incidencias, verifica la guía enlazada y los nombres exactos de las opciones. |
+| 🌐 **Traducciones del lanzador** | Identifica el [tema de Información](docs/Information.md#secciones) por su sección y su finalidad. Comprueba que los requisitos previos, las advertencias, los números de versión y los pasos coincidan en los ocho idiomas. Actualiza las ocho guías y usa los nombres de menú que aparecen en cada idioma. |
 
-Para una solución que dependa de una vista particular, describa la página, sección y ancho de pantalla que comprobó. Evite incluir imágenes privadas.
+Si la corrección depende de una vista concreta, indica la página, la sección y el ancho de pantalla que comprobaste. Evita adjuntar capturas privadas.
 
-Abra la ficha de cheques de la solicitud de tirada e inspeccione los cheques de documentación. El trabajo comprueba caminos relativos, títulos y objetivos de notificación de componentes. También comprueba los requisitos de firmware declarados, enlaces de formularios de emisión y todos los 24 kits de configuración sin conexión con sus manifiestos <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Los usuarios también pueden ejecutarlo desde Acciones en la rama predeterminada. Un cheque de paso no puede confirmar el juego, sitios web externos o términos de licencia.
+Abre la pestaña Checks de la pull request y consulta Documentation checks. Esta tarea verifica las rutas relativas, los títulos y los destinos de los avisos sobre componentes. También comprueba los requisitos de firmware indicados, los enlaces a los formularios de incidencias y los 24 kits de instalación sin conexión con sus manifiestos <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Quienes mantienen el proyecto también pueden ejecutarla desde Actions en la rama predeterminada. Superarla no confirma el funcionamiento del juego, la disponibilidad de sitios externos ni las condiciones de las licencias.
 
 ## Mantener las tablas con función de búsqueda
 
-Mantén [Compatibility.csv](docs/Compatibility.csv) en la edición README orden con la versión base primero. Actualizar la guía de edición junto con cada cambio de evidencia. Mantenga las columnas de prueba de paquete, lanzador y Gameplay independientes. Grabar un lanzamiento sólo después de comprobar el ejecutable seleccionado, la sesión de juego y el regreso al mismo perfil. Grabar una misión sólo después de observar el juego. El flujo de trabajo de documentación compara las ocho filas con los guías y comprueba los seis grupos de tiempo de ejecución. · [guía de ediciones](docs/Editions.md)
+En [Compatibility.csv](docs/Compatibility.csv), respeta el orden de las ediciones del README y coloca primero la versión base. Actualiza la [guía de ediciones](docs/Editions.md) cuando cambien los resultados documentados. Mantén independientes las columnas Paquete, Prueba del lanzador y Resultados de las pruebas de juego. Registra un inicio solo tras comprobar el ejecutable seleccionado, la sesión de juego y el regreso al mismo perfil. Registra una misión solo si has observado una partida. El flujo de documentación compara las ocho filas con las guías y verifica los seis grupos de entornos de ejecución.
 
-Para [Settings.csv](docs/Settings.csv), utilice una tarea por fila. Incluye los términos que un jugador puede buscar, el menú y una acción concreta. Campos de citas que contienen comas. El flujo de trabajo rechaza llaves duplicadas, filas incompletas y prefijos de fórmula de hoja de cálculo. Verifique el ajuste real en el lanzador antes de cambiar su descripción.
+En [Settings.csv](docs/Settings.csv), incluye una tarea por fila. Añade los términos que podría buscar un jugador, el menú y una acción concreta. Pon entre comillas los campos que contengan comas. El flujo de trabajo rechaza claves duplicadas, filas incompletas y prefijos de fórmulas de hoja de cálculo. Comprueba el ajuste en el lanzador antes de modificar su descripción.
 
 ## Mantener sincronizadas las instrucciones de configuración
 
-Las [ocho listas de verificación](docs/Setup.md) provienen de la tabla de compatibilidad y del [generador de lista de verificación](../../.github/setup_cards.py). Después de revisar un cambio en los registros fuente, ejecute lo siguiente desde la raíz del repositorio e incluya la guía actualizada en la misma solicitud de tirada.
+Las [ocho listas de comprobación](docs/Setup.md) proceden de la tabla de compatibilidad y del [generador de listas](../../.github/setup_cards.py). Tras revisar un cambio en los registros de origen, ejecuta lo siguiente desde la raíz del repositorio e incluye la guía actualizada en la misma pull request.
 
 ```sh
 python3 -I .github/setup_cards.py --write
 python3 -I .github/setup_cards.py --check
 ```
 
-El trabajo de documentación rechaza una guía anticuada. El [flujo de trabajo manual](../../.github/workflows/setup.yml) lleva un ID del título, versión y formato de importación. Para los archivos, un recuento de byte opcional agrega una [estimación temporal del espacio](docs/Installation.md#comprobar-el-espacio-necesario-para-el-archivo) al resumen y lista de verificación. Mantenga el límite de 8 GiB y 256 MiB reserva en sincronía con el importador. El artefacto contiene exactamente cuatro archivos y solicita siete días de retención. Sus valores <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 se aplican a los archivos no editados dentro del ZIP. Ni trabajo necesita un juego, firmware o perfil de usuario.
+La tarea de documentación rechaza las guías desactualizadas. El [flujo de trabajo manual](../../.github/workflows/setup.yml) recibe el ID del título, la versión y el formato de importación. Para archivos comprimidos, puedes indicar el tamaño descomprimido en bytes para añadir una [estimación del espacio temporal](docs/Installation.md#comprobar-el-espacio-necesario-para-el-archivo) al resumen y a la lista de comprobación. Mantén el límite de 8 GiB y la reserva de 256 MiB en consonancia con el importador. El paquete generado contiene exactamente cuatro archivos y se solicita conservarlo durante siete días. Los valores <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 corresponden a los archivos sin modificar del ZIP. Ninguna de las dos tareas requiere el juego, el firmware ni un perfil de usuario.
 
 ## Formularios de debate
 
-La guía comunitaria vincula a tres categorías <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Para activar los formularios, habilitar Discusiones con Q&A en el formato de preguntas y respuestas y Ideas y Show y decir como discusiones abiertas. Sus slugs URL deben coincidir con los nombres de archivo de plantilla en la rama predeterminada. Las plantillas no crean categorías. · [guía de la comunidad](docs/Community.md)
+La [guía de la comunidad](docs/Community.md) enlaza a tres categorías de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Para activar los formularios, habilita Discussions y configura Q&A con el formato de preguntas y respuestas e Ideas y Show and tell como debates abiertos. Los identificadores de las categorías en la URL deben coincidir con los nombres de los archivos de plantilla de la rama predeterminada. Las plantillas no crean categorías.
 
-Si el nombre del repositorio o la categoría slugs cambian, actualice los enlaces y el selector de edición juntos. El cheque de documentación verifica objetivos locales. Confirme los formularios en vivo en <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub después de la publicación.
+Si cambia el nombre del repositorio o algún identificador de categoría en la URL, actualiza a la vez los enlaces y el selector de incidencias. La comprobación de la documentación verifica los destinos locales. Tras publicar, comprueba los formularios en <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
 
 ## Comunidad
 
 [Formatos de informe](docs/Community.md) · [Metodología de las pruebas de rendimiento](docs/Performance.md)
 
-Utilice el formulario de documentación para cambios de texto y enlace. El formulario de prueba es para las observaciones reproducibles de los testadores con acceso a la versión nombrada. Los binarios públicos no están disponibles. Mantenga todos los datos personales y de juego fuera de los informes.
+Usa el formulario de documentación para proponer cambios en textos y enlaces. El formulario de pruebas sirve para comunicar observaciones reproducibles de quienes tienen acceso a la versión indicada. No hay ejecutables públicos. No incluyas datos personales ni del juego en los informes.
 
 ## Fuentes y asistencia de IA
 
-Acredite cualquier material que reutiliza y vincule a su fuente y términos. Si AI ayudó, nombre la herramienta, identifique los archivos afectados y describa lo que se comprobó. Incluya los pasos no comprobados. Omitir avisos privados, credenciales y datos del juego. Véase orientación para la contribución. · [orientación de la contribución](docs/AI.md#cómo-contribuir-con-ia)
+Reconoce la autoría del material reutilizado y enlaza su fuente y sus condiciones de uso. Si usaste IA, indica la herramienta y los archivos afectados y describe qué comprobaste personalmente. Incluye los pasos que no probaste. Omite instrucciones privadas, credenciales y datos del juego. Consulta las [pautas para contribuir](docs/AI.md#cómo-contribuir-con-ia).

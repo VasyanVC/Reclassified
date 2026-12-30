@@ -35,14 +35,14 @@ The updated build averaged less than 60 FPS in every mission tested. The measure
 
 [Explore all 11 samples](Campaign.csv) · [Compare your own runs](Comparison.md#compare-two-runs)
 
-**Reading the chart.** Each dot shows the average interval. The white mark shows p99, the frame time at or below which 99% of the samples fell. Level IDs follow the capture order. A longer line means slower frames stand out more from the average.
+**Reading the chart.** Each dot shows the average frame time. The white mark shows p99, the frame time at or below which 99% of the samples fell. The chart lists level IDs in the order in which the measurements were taken. A longer line means slower frames stand out more from the average.
 
 <details>
 <summary>Find one mission or compare the two builds</summary>
 
 Open the CSV on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub and filter for <code>Mission_01</code>. Select a row number to share that measurement. Filter for <code>Updated</code> to exclude the baseline.
 
-Only the first mission has a baseline in this battery test. Its average moved from 12.391 to 12.411 FPS while p99 rose from 116.735 to 118.321 ms. One run per build with slightly different workloads cannot establish a speedup or a regression.
+Only the first mission has a baseline in this battery test. Its average frame rate rose from 12.391 to 12.411 FPS while p99 rose from 116.735 to 118.321 ms. One run per build with slightly different workloads cannot establish a speedup or a regression.
 
 </details>
 
@@ -65,7 +65,7 @@ December 15, 2026 · PCSB00232 · <picture><img src="marks/amd.svg" width="18" h
 | 1 | 11.98 | 11.84 | 14.93 | 0 of 720 |
 | 7 | 14.55 | 17.12 | 17.61 | 3 of 720 |
 
-**Mission 7** ran faster in both updated samples. **Mission 1** had different combat and camera movement. Its first updated run had a worse p95 frame time (118.38 ms versus 100.25 ms). Neither route sustained 60 FPS. These short tests cannot predict performance across the campaign or battery life.
+**Mission 7** ran faster in both updated samples. **Mission 1** differed between runs in both combat and camera movement. Its first updated run had a worse p95 frame time (118.38 ms versus 100.25 ms). Neither route sustained 60 FPS. These short tests cannot predict performance across the campaign or battery life.
 
 [Compare your own runs](Comparison.md#compare-two-runs) · [Report a regression](Reports.md#did-it-work-before)
 
@@ -73,7 +73,7 @@ December 15, 2026 · PCSB00232 · <picture><img src="marks/amd.svg" width="18" h
 
 **December 15, 2026 · Separate AC power test** · PCSB00232 · <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · integrated <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan
 
-Each run sampled 240 consecutive frames at the start of Mission 7 with scripted input and a warm shader cache. These runs used a separate baseline. Compare the three columns below with each other, not with the earlier mission samples.
+Each run sampled 240 consecutive frames at the start of Mission 7 with scripted input and a warm shader cache. These runs used a separate baseline. Compare the three columns below only with each other. Avoid comparisons with the earlier mission samples.
 
 | Metric | Baseline | Final build | Same build, repeated |
 | --- | ---: | ---: | ---: |
@@ -83,7 +83,7 @@ Each run sampled 240 consecutive frames at the start of Mission 7 with scripted 
 | GPU 3D utilization | 99.25% | 99.04% | 98.93% |
 | Process working set | 2,707 MiB | 2,559 MiB | 2,716 MiB |
 
-**What changed?** The two final runs averaged **15.53 FPS** together. Both missed the 16.67 ms frame budget for 60 FPS. The lower memory use in the first run did not carry over to the repeat. The camera ended at a different angle on the repeat, so these results do not establish a general speedup.
+**What changed?** The last two runs averaged **15.53 FPS** together. Both missed the 16.67 ms frame budget for 60 FPS. The lower memory use in the first run did not carry over to the repeat. The camera ended at a different angle on the repeat, so these results do not establish a general speedup.
 
 [How to compare builds](Comparison.md#compare-two-runs) · [Battery test chart](#radeon-campaign)
 

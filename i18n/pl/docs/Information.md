@@ -12,13 +12,13 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 📖 [Wersja tekstowa](Information.txt) · [Plan rozwoju](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy)
 
-**Szybkie linki** · [O autorze](Projects.md#programista) · [Wybierz wydanie](Editions.md#znajdź-język-gry) · [Wyszukaj ustawienia](Settings.csv) · [Zgłoś problem z tłumaczeniem](Feedback.md#zgłoś-problem-z-językiem-gry) · [Uzyskaj pomoc](../SUPPORT.md#rozwiązania-według-objawów)
+**Szybkie linki** · [O autorze](Projects.md#twórca) · [Wybierz wydanie](Editions.md#znajdź-język-gry) · [Wyszukaj ustawienia](Settings.csv) · [Zgłoś problem z tłumaczeniem](Feedback.md#zgłoś-problem-z-językiem-gry) · [Uzyskaj pomoc](../SUPPORT.md#rozwiązania-według-objawów)
 
 ## Sekcje
 
 [Przegląd](#przegląd-i-pierwsze-kroki) · [Zgodność](#zgodność-i-wydajność) · [Instalacja](#konfiguracja-i-uruchomienie) · [Ustawienia](#ustawienia-gry-na-pc) · [Nakładka](#nakładka-i-ustawienia-w-grze)
 
-[Profile](#profil-i-postępy) · [Programista](#moja-praca-nad-projektem) · [Technologia](#technologia-i-dane) · [Prawa](#prawa-i-warunki) · [Informacje licencyjne](#teksty-licencji-i-wymagane-informacje)
+[Profile](#profil-i-postępy) · [Twórca](#moja-praca-nad-projektem) · [Technologia](#technologia-i-dane) · [Prawa](#prawa-i-warunki) · [Informacje licencyjne](#teksty-licencji-i-wymagane-informacje)
 
 ## Przegląd i pierwsze kroki
 
@@ -27,7 +27,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
 | [Czym wersja na PC różni się od oryginału na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#co-zmieniło-się-względem-wersji-na-playstation-vita) | Porównaj sterowanie, profile i ustawienia obrazu w wersji na PC. |
-| [Przed pierwszym uruchomieniem](TECHNOLOGY.md#przed-pierwszym-uruchomieniem) | Porównaj identyfikator gry ze swoją kopią. Sprawdź osobno grę i oprogramowanie systemowe. |
+| [Przed pierwszym uruchomieniem](TECHNOLOGY.md#przed-pierwszym-uruchomieniem) | Porównaj identyfikator gry z identyfikatorem swojej kopii. Sprawdź osobno grę i oprogramowanie systemowe. |
 | [Sprawdzanie zmian w grze](PLAYER.md#sprawdzanie-zmian-w-grze) | W razie potrzeby najpierw wstrzymaj grę. Porównaj tę samą scenę przed zmianą jednego ustawienia i po niej. Sprawdź aktywny profil. |
 | [Diagnozowanie i zgłaszanie błędów](Profiles.md#gdy-wyniki-się-różnią) | Sprawdź, czy gra znów się przycina, i zanotuj, co się stało. |
 
@@ -42,7 +42,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | [Wydajność i czas klatki](Installation.md#wydajność-i-czas-klatki) | Pokonaj tę samą trasę dwa razy i sprawdź, czy czas klatki gwałtownie rośnie. |
 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Plan testów na Linuksie](Installation.md#plan-testów-na-linuksie) | **W planach** · Sprawdź konfigurację zaproponowaną do pierwszego testu. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS i <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-i-apple-silicon) | **W planach** · Sprawdź założenia dotyczące pamięci i shaderów oraz plany integracji z Vita Sync. |
-| [Oryginalna <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#oryginalna-nintendo-switch) | **W planach** · Poznaj różnicę między wersją na konsolę a podpowiedziami przycisków kontrolera na PC. |
+| [Oryginalna konsola <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](Installation.md#oryginalna-konsola-nintendo-switch) | **W planach** · Poznaj różnicę między wersją na konsolę a podpowiedziami przycisków kontrolera na PC. |
 
 ## Konfiguracja i uruchomienie
 
@@ -53,7 +53,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | [Pierwsze uruchomienie i personalizacja](Installation.md#pierwsze-uruchomienie-i-personalizacja) | Utwórz profil i wznów przerwaną konfigurację. |
 | [Cele i dystrybucja projektu](Projects.md#cele-i-dystrybucja-projektu) | Dowiedz się, dlaczego to środowisko wykonawcze nie obsługuje innych gier. |
 | [Dobrowolne wsparcie autora](Projects.md#dobrowolne-wsparcie-autora) | Sprawdź tożsamość twórcy i znajdź swój wpis na tablicy podziękowań. |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, Windows 10 i konfiguracja komputera](Installation.md#windows-11-windows-10-i-konfiguracja-komputera) | Sprawdź, co zawiera pakiet i co trzeba przygotować osobno. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 i konfiguracja komputera](Installation.md#windows-11-windows-10-i-konfiguracja-komputera) | Sprawdź, co zawiera pakiet i co trzeba przygotować osobno. |
 | [Utrzymanie projektu i jego aktualizacje](Projects.md#utrzymanie-projektu-i-jego-aktualizacje) | Przed zmianą wersji utwórz kopię zapasową profilu. |
 | [Twoja kopia gry i oprogramowanie systemowe](Installation.md#twoja-kopia-gry-i-oprogramowanie-systemowe) | Sprawdź zainstalowane pliki i znajdź ich kopie robocze. |
 | [Menu główne i kolejne etapy uruchamiania gry](Installation.md#menu-główne-i-kolejne-etapy-uruchamiania-gry) | Sprawdź, dlaczego opcja „Graj” jest niedostępna lub jak przewijać muzykę w menu. |
@@ -90,7 +90,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
 | [Otwieranie i zmiana rozmiaru nakładki](PLAYER.md#otwieranie-i-zmiana-rozmiaru-nakładki) | Otwórz nakładkę przypisanym skrótem i zmień rozmiar panelu niezależnie od rozmiaru HUD. |
-| [Skrót nakładki i urządzenie wejściowe](PLAYER.md#skrót-nakładki-i-urządzenie-wejściowe) | Ustaw osobny skrót dla każdego źródła sygnału wejściowego. |
+| [Skrót nakładki i urządzenie wejściowe](PLAYER.md#skrót-nakładki-i-urządzenie-wejściowe) | Ustaw osobny skrót dla każdego urządzenia wejściowego. |
 | [Akcje, przypisania i ikony](PLAYER.md#akcje-przypisania-i-ikony) | Sprawdź, jaki klawisz lub przycisk jest obecnie przypisany do akcji opisanej w poradniku. |
 | [Ekran, dźwięk i monitorowanie w grze](PLAYER.md#ekran-dźwięk-i-monitorowanie-w-grze) | Odśwież listę urządzeń podczas gry i sprawdź, które opcje wymagają wersji 1.02. |
 | [Postępy w zdobywaniu trofeów i poradniki](Profiles.md#postępy-w-zdobywaniu-trofeów-i-poradniki) | Sprawdź licznik i wyczyść oba filtry trofeów. |
@@ -130,7 +130,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | [Pamięć, wywołania systemowe i zgodność](TECHNOLOGY.md#pamięć-wywołania-systemowe-i-zgodność) | Zobacz, jak środowisko wykonawcze udostępnia usługi potrzebne grze. |
 | [Od polecenia rysowania do klatki](TECHNOLOGY.md#od-polecenia-rysowania-do-klatki) | Prześledź powstawanie jednej klatki od polecenia gry do wyrenderowania obrazu. |
 | [Inżynieria wsteczna i rekompilacja statyczna](TECHNOLOGY.md#inżynieria-wsteczna-i-rekompilacja-statyczna) | Poznaj różnicę między przekształcaniem kodu a odzyskiwaniem oryginalnego kodu źródłowego. |
-| [<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Jak działa](TECHNOLOGY.md#jak-działa) | Sprawdź, co odbywa się podczas kompilacji, a co przy przygotowywaniu gry na komputerze gracza. |
+| [Jak działa](TECHNOLOGY.md#jak-działa) | Sprawdź, co odbywa się podczas kompilacji, a co przy przygotowywaniu gry na komputerze gracza. |
 | [Pochodzenie kodu i narzędzia programistyczne](TECHNOLOGY.md#pochodzenie-kodu-i-narzędzia-programistyczne) | Sprawdź zależności środowiska wykonawczego i interfejsu oraz narzędzia potrzebne do kompilacji. |
 | [Kroje pisma w launcherze, na przyciskach i w interfejsie HUD](TECHNOLOGY.md#kroje-pisma-w-launcherze-na-przyciskach-i-w-interfejsie-hud) | Sprawdź, skąd pochodzą czcionki i kiedy używane są czcionki zastępcze. |
 | [Porównanie analizowanych projektów](Projects.md#porównanie-analizowanych-projektów) | Odróżnij materiały porównawcze od komponentów używanych w projekcie. |

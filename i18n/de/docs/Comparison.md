@@ -4,64 +4,64 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [📊 Tests](README.md#tests)</sub>
 
-[📊 Wählen Sie einen aufgezeichneten Test](Performance.md#einen-test-auswählen) · [🧮 Auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub berechnen](#auf-github-berechnen) · [🐞 Regression melden](#bei-einer-regression-in-einer-neuen-version)
+[📊 Einen dokumentierten Test auswählen](Performance.md#einen-test-auswählen) · [🧮 Auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub berechnen](#auf-github-berechnen) · [🐞 Regression melden](#bei-einer-regression-in-einer-neuen-version)
 
 ## Zwei Testläufe vergleichen
 
-Im [Batterietest](Performance.md#radeon-testreihe) hat nur Mission_01 Ergebnisse für beide Versionen. Die eingesteckten Retests decken die Missionen 1 und 7 ab. Vergleichen Sie Läufe der gleichen Mission mit der gleichen Stromquelle. Der Mission 7-Wiederholbarkeitstest hat seine eigene Baseline. · [Eingesteckte Retests](Performance.md#wiederholungstests-im-netzbetrieb) · [Wiederholbarkeitstest für Mission 7](Performance.md#reproduzierbarkeit-der-tests-in-mission-7)
+Im [Akkubetrieb](Performance.md#radeon-testreihe) liegen nur für Mission_01 Ergebnisse beider Builds vor. Die [Wiederholungstests im Netzbetrieb](Performance.md#wiederholungstests-im-netzbetrieb) umfassen die Missionen 1 und 7. Vergleiche Durchläufe derselben Mission bei gleicher Stromversorgung. Der [Wiederholbarkeitstest für Mission 7](Performance.md#reproduzierbarkeit-der-tests-in-mission-7) hat einen eigenen Ausgangswert.
 
-Verwenden Sie die gleiche [Edition und Patch](Editions.md), Szene, Kameraposition und Eingabesequenz. Ändere eine Variable. Für einen Versionsvergleich behalten Sie die gleichen Grafikeinstellungen bei. Für einen Einstellungsvergleich behalten Sie die gleiche Version.
+Verwende [dieselbe Edition und denselben Patch](Editions.md). Behalte Szene, Kameraposition und Eingabefolge bei. Ändere nur eine Variable. Vergleiche Builds mit identischen Grafikeinstellungen und Einstellungen mit demselben Build.
 
-| Fragestellung | Lauf A | Lauf B | Aufzeichnung |
+| Frage | Durchlauf A | Durchlauf B | Erfassen |
 | --- | --- | --- | --- |
-| Wird das Öffnen des Overlays geladen? | Titelbildschirm, Panel geschlossen | Gleicher Bildschirm, Trophäen geöffnet | CPU, GPU und Resident-Speicher für die gleichen Prozesse |
-| Beeinflusst die Navigation das Launcher-Programm? | Zuhause, sichtbar | Schalten Sie Tabs in einem stetigen Tempo | Shell und alle <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 Prozesse |
-| Ist eine Mission weniger reibungslos geworden? | Frühere Version | Neuere Version | Durchschnittlicher FPS, 1% niedrig und p99 Frame Time |
-| Hat ein Input aufgehört zu reagieren? | Arbeitsversion | Verdächtige Fassung | Profileinstellungen, Gerät, zugeordnete Aktion und beobachtetes Ergebnis |
+| Erzeugt das Öffnen des Overlays zusätzliche Last? | Titelbildschirm, Bedienfeld geschlossen | Gleicher Bildschirm, Trophäen geöffnet | CPU- und GPU-Auslastung sowie residenter Speicher derselben Prozesse |
+| Wie wirkt sich die Navigation auf den Launcher aus? | Startbildschirm sichtbar | In gleichmäßigen Abständen zwischen den Tabs wechseln | Shell und alle <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2-Prozesse |
+| Läuft eine Mission weniger flüssig? | Frühere Version | Neuere Version | Durchschnittliche FPS, 1% Low und p99-Bildzeit |
+| Reagiert das Spiel nicht mehr auf eine Eingabe? | Funktionierende Version | Vermutlich betroffene Version | Profileinstellungen, Gerät, zugeordnete Aktion und beobachtetes Ergebnis |
 
 ### Prüfung wiederholen
 
-1. Sichern Sie Ihr Profil, bevor Sie die Versionen wechseln. Verwenden Sie ein Einwegprofil für Tests, die den Fortschritt verändern könnten. Halten Sie Ihre Backups privat.
-2. Notieren Sie sich die Version, Titel ID, Spielversion, Treiber, Auflösung, Skala, Frame Cap, VSync und Power Mode. Halten Sie das Fenster sichtbar.
-3. Lassen Sie Shader Vorbereitung zu beenden. Führen Sie die Route einmal zum Aufwärmen aus. Für eine First-Run-Ausgabe notieren Sie diesen ersten Durchlauf separat.
-4. Wechseln Sie A, B, A, B mit gleichen Probenahmefenstern. Für den Overlay-Test überspringen Sie die ersten vier Sekunden nach jedem Umschalten und probieren Sie etwa zwölf Sekunden. · [Überlagerungstest](Performance.md#leistungseinbußen-durch-das-overlay)
-5. Halten Sie jedes Ergebnis. Wenn der Spread zwischen den Wiederholungen die scheinbare Veränderung übersteigt, beschreiben Sie die Variation. Vermeiden Sie einen allgemeinen Geschwindigkeitsanspruch.
+1. Sichere vor dem Versionswechsel dein Profil. Nutze für Tests, die den Spielfortschritt verändern könnten, ein entbehrliches Testprofil. Gib deine Sicherungen nicht weiter.
+2. Notiere Build, Titel-ID, Spielversion, Treiber, Auflösung, Skalierung, Bildratenlimit, VSync und Energiemodus. Lass das Fenster sichtbar.
+3. Warte, bis die Shader-Vorbereitung abgeschlossen ist. Lege die Strecke einmal zum Aufwärmen zurück. Bei Problemen im ersten Durchlauf erfasse diesen getrennt.
+4. Wechsle in der Reihenfolge A, B, A, B und verwende gleich lange Messfenster. Lass beim [Overlay-Test](Performance.md#leistungseinbußen-durch-das-overlay) nach jedem Umschalten die ersten vier Sekunden aus und miss dann etwa zwölf Sekunden lang.
+5. Halte alle Ergebnisse fest. Ist die Streuung zwischen den Wiederholungen größer als der beobachtete Unterschied, beschreibe die Schwankungen. Leite daraus keine allgemeine Leistungssteigerung ab.
 
 ## Auf GitHub berechnen
 
-Wenn Schreibzugriff und Aktionen aktiviert sind, öffnen Sie Aktionen → Vergleichen Sie zwei Durchläufe → Workflow ausführen. Der Workflow muss im Default Branch vorhanden sein. Wählen Sie einen vertrauenswürdigen Branch aus. Diese Berechnung verwendet nur gelieferte Zahlen. Es läuft nie das Spiel.
+Wenn du Schreibzugriff hast und Actions aktiviert ist, öffne Actions → Compare two runs → Run workflow. Der Workflow muss auf dem Standardbranch vorhanden sein. Wähle einen vertrauenswürdigen Branch. Die Berechnung verwendet nur die eingegebenen Zahlen und startet das Spiel nicht.
 
-1. Geben Sie ein oder mehrere Paare ein. Jedes Feld nimmt A, ein Leerzeichen, dann B. Verwenden Sie bis zu acht Stellen vor dem Komma und bis zu vier Dezimalstellen. Lassen Sie Einheiten und Tausende Separatoren weg. FPS und p99 müssen positiv sein. CPU und GPU akzeptieren 0-100, und der Speicher akzeptiert null oder mehr MiB. Lassen Sie nicht gemessene Zeilen leer. Personen mit Repository-Zugriff können Workflow-Eingaben und Protokolle sehen. Geben Sie nur die Messungen ein, die Sie teilen möchten.
-2. Geben Sie für das Beispiel Titelbildschirm <code>13.87 13.93</code> unter GPU und <code>811.7 813.3</code> unter Resident-Speicher ein. · [Title-Screen Beispiel](Performance.md#leistungseinbußen-durch-das-overlay)
-3. Öffnen Sie den abgeschlossenen Lauf und lesen Sie die Zusammenfassung. Das Beispiel zeigt +0.06 pp und +1.6 MiB aus den angezeigten Figuren. Kein Problem oder Kommentar wird automatisch veröffentlicht.
-4. Wählen Sie mit Ihren eigenen Daten Entwurf eines Vergleichs oder Entwurf einer Regression in der Zusammenfassung. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub öffnet ein editierbares Formular mit den Messungen im Ergebnisfeld. Bestätigen Sie die Einheiten, fügen Sie Versionskennungen und Wiederholungszählungen hinzu und überprüfen Sie dann den Bericht, bevor Sie ihn einreichen. Wenn das Feld leer ist, kopieren Sie die Tabelle aus der Zusammenfassung. Legen Sie das Beispiel niemals als neue Beobachtung vor.
+1. Gib ein oder mehrere Wertepaare ein. Schreibe in jedes Feld zuerst A, dann ein Leerzeichen und anschließend B. Verwende höchstens acht Stellen vor dem Dezimalpunkt und vier danach. Lass Einheiten und Tausendertrennzeichen weg. FPS und p99 müssen positiv sein. Für CPU und GPU gilt der Bereich 0–100, für Speicher sind Werte ab null MiB zulässig. Lass Zeilen ohne Messwerte leer. Personen mit Zugriff auf das Repository können Eingaben und Protokolle des Workflows einsehen. Gib nur Messwerte ein, die du teilen möchtest.
+2. Gib für das [Beispiel vom Titelbildschirm](Performance.md#leistungseinbußen-durch-das-overlay) unter GPU die Werte <code>13.87 13.93</code> und für den residenten Speicher <code>811.7 813.3</code> ein.
+3. Öffne den abgeschlossenen Durchlauf und lies die Angaben unter „Summary“. Im Beispiel ergeben sich aus den angezeigten Werten +0,06 pp und +1,6 MiB. Es wird weder ein Issue noch ein Kommentar automatisch veröffentlicht.
+4. Wenn du eigene Messwerte eingegeben hast, wähle in der Zusammenfassung „Draft a comparison“ oder „Draft a regression“. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub öffnet ein bearbeitbares Formular mit den Messwerten im Ergebnisfeld. Prüfe die Einheiten, ergänze die Build-Kennungen und die Anzahl der Wiederholungen und lies die Meldung vor dem Absenden durch. Ist das Feld leer, kopiere die Tabelle aus der Zusammenfassung. Reiche das Beispiel niemals als eigene neue Beobachtung ein.
 
-Verwenden Sie ohne Schreibzugriff direkt Performance-Vergleich oder [Regression nach einem Update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). · [Leistungsvergleich](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) · [Ein Formular auswählen](../SUPPORT.md#meldeformular-auswählen) · [Manuelle Berechnung](#messwerte-interpretieren).
+Ohne Schreibzugriff kannst du direkt „[Performance comparison](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml)“ oder „[Regression after an update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)“ verwenden. [Ein Formular auswählen](../SUPPORT.md#meldeformular-auswählen) · [Manuelle Berechnung](#messwerte-interpretieren).
 
 ## Messwerte interpretieren
 
-Beispiel aus [Mission 1](Performance.md#beleuchtungstest-in-mission-1). Mit der Nachverfolgung stieg der durchschnittliche FPS von 14.32 auf 15.24, während die p95-Rahmenzeit von 83.70 auf 88.15 ms stieg. Mehr Frames pro Sekunde können im Durchschnitt immer noch längere Wartezeiten für einige Frames bedeuten.
+Beispiel aus [Mission 1](Performance.md#beleuchtungstest-in-mission-1). Bei deaktiviertem Tracing stieg die durchschnittliche Bildrate von 14,32 auf 15,24 FPS, während die p95-Bildzeit von 83,70 auf 88,15 ms zunahm. Trotz höherer durchschnittlicher Bildrate können einzelne Bilder länger auf sich warten lassen.
 
-Subtrahieren Sie A von B. Ein GPU-Wert von 13.87%, gefolgt von 13.93% ändert sich um +0.06 Prozentpunkte. Eine höhere p99-Rahmenzeit bedeutet langsamere Frames in der Nähe des Schwanzes. Eine höhere 1% niedrig in der Regel zeigt eine glattere Lieferung. Vergleichen Sie bei einer Obergrenze von 60 FPS beide Metriken, auch wenn der Durchschnitt in der Nähe von 60 bleibt.
+Ziehe A von B ab. Steigt die GPU-Auslastung von 13,87% auf 13,93%, beträgt die Änderung +0,06 Prozentpunkte. Eine höhere p99-Bildzeit bedeutet längere Wartezeiten bei den langsamsten Bildern. Ein höherer Wert für 1% Low spricht meist für eine gleichmäßigere Bildausgabe. Vergleiche bei einem Limit von 60 FPS beide Kennzahlen, selbst wenn der Mittelwert nahe 60 liegt.
 
-Verwenden Sie den gleichen CPU Nenner durchweg. Ein Prozess mit einem vollständigen logischen Kern liest 100% in einem Pro-Core-Tool und etwa 8.33% einer 12-Thread-Maschine. Geben Sie maschinenweite Prozentsätze für Vergleiche ein. Lassen Sie fehlende Metriken leer.
+Verwende für die CPU-Auslastung immer dieselbe Bezugsgröße. Lastet ein Prozess einen logischen Kern vollständig aus, zeigt ein Messwerkzeug pro Kern 100% an. Auf einem System mit 12 Threads entspricht das etwa 8,33% der Gesamtleistung. Gib bei Vergleichen die prozentuale Auslastung des Gesamtsystems an. Lass fehlende Messwerte leer.
 
 ## Bei einer Regression in einer neuen Version
 
-Eine Regression ist ein Verhalten, das vorher funktioniert hat und jetzt fehlschlägt. Notieren Sie die letzte funktionierende Version, die Sie tatsächlich getestet haben, und die früheste fehlgeschlagene Version, die Sie getestet haben. Wenn es unerprobte Versionen dazwischen gibt, sagen Sie es. Wenn Sie nur eine Version haben, melden Sie einen Fehler. · [Melden Sie einen Bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
+Eine Regression liegt vor, wenn etwas früher funktioniert hat und jetzt ausfällt. Gib unter den tatsächlich getesteten Builds den letzten funktionierenden und den ersten fehlerhaften an. Nenne ungetestete Versionen dazwischen. Hast du nur einen Build, [melde einen Fehler](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
 
-**Beispiel** - Eine Eingabe funktionierte bei Version A und wurde bei Version D gestoppt. Wenn B und C nie getestet wurden, melden Sie A als die letzte funktionierende Version, die Sie ausprobiert haben, und D als den frühesten Fehler, den Sie beobachtet haben. Lassen Sie die Ursache offen. Es ist keine Herabstufung oder Wiederholung eines riskanten Schritts erforderlich.
+**Beispiel** — Eine Eingabe funktionierte in Build A und fiel in Build D aus. Hast du B und C nie geprüft, melde A als letzten getesteten Build mit funktionierender Eingabe und D als ersten beobachteten Ausfall. Lass die Ursache offen. Du musst weder eine ältere Version installieren noch einen riskanten Schritt wiederholen.
 
 [Offene Regressionen durchsuchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Regression melden](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Eine gemeldete Fehlerbehebung überprüfen](Reports.md#eine-gemeldete-fehlerbehebung-überprüfen)
 
-| Berichtsfeld | Einschließlich |
+| Berichtsfeld | Benötigte Angaben |
 | --- | --- |
-| Umwelt | Titel ID, Patch, OS, CPU, GPU, RAM, Treiber und Power Mode |
-| A und B | Build-Identifier, die einzelne Änderung und jede ungetestete Lücke |
-| Stufen | Szene, Einstellungen, Aktionen, erwartetes und tatsächliches Verhalten |
-| Nachweise | Beschreiben Sie für einen funktionalen Fehler die erste sichtbare Änderung. Für einen Referenzwert sind Wiederholungen, Einheiten, Probenahmedauer und Prozessumfang anzugeben. |
+| Systemumgebung | Titel-ID, Patch, Betriebssystem, CPU, GPU, RAM, Treiber und Energiemodus |
+| A und B | Build-Kennungen, die einzige Änderung und gegebenenfalls ungetestete Zwischenversionen |
+| Schritte | Szene, Einstellungen, Aktionen, erwartetes und tatsächliches Verhalten |
+| Nachweise | Beschreibe bei einem Funktionsfehler die erste sichtbare Abweichung. Nenne bei einer Leistungsmessung die Anzahl der Wiederholungen, Einheiten, Messdauer und erfassten Prozesse. |
 
-Entfernen Sie private Pfade und Kontonamen. Fügen Sie niemals Spielinhalte, Firmware, Schlüssel, Speicher oder Speicherabzüge an.
+Entferne private Pfade und Kontonamen. Hänge niemals Spielinhalte, Firmware, Schlüssel, Spielstände oder Speicherabbilder an.
 
 [Aufgezeichnete Messungen](Performance.md) · [Testverlauf](../CHANGELOG.md) · [Support](../SUPPORT.md)
 

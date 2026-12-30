@@ -4,7 +4,7 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-Select a component to open its notice in the [original file](NOTICES.txt). The text file follows the order of the 25 notices in the internal launcher. The links below group them by component. A listing identifies a component used in development. It does not mean the ZIP includes that component. [Check which license applies](Rights.md#repository-license).
+Select a component to open its notice in the [original file](NOTICES.txt). The file lists all 25 notices in the same order as the internal launcher. The links below group them by component. Some components are used only during development and may be absent from the ZIP. [Check which license applies](Rights.md#repository-license).
 
 **Looking for a license?** [<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilation) · [Fonts](#fonts) · [Build tools](#compiler-and-build-tools) · [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher](#windows-launcher) · [Graphics](#platform-and-graphics)
 

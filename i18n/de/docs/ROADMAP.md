@@ -14,13 +14,13 @@
 | 🔎 **Noch zu prüfen** | Tests oder eine Überprüfung stehen noch aus. | [8 GB RAM](#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Vibration](#5-vibration-an-einem-echten-controller-testen) · [Vollständige Spieldurchläufe](#6-spiel-für-jede-region-vollständig-durchspielen) · [Prüfung vor der Veröffentlichung](#10-vertriebsrechte-und-paketinhalt-prüfen) |
 | 🗓️ **Geplant** | Die Arbeiten sind geplant. Ein Veröffentlichungstermin steht noch nicht fest. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-linux-x86-64-evaluieren) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-portierung-auf-android-planen) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-macos-auf-apple-silicon-evaluieren) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-die-ursprüngliche-nintendo-switch-prüfen) |
 
-💭 **Offen** · Nach der Phase für Nintendo Switch könnten wir eine [Portierung auf <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#mögliche-portierung-auf-wii-u) prüfen. Arbeiten daran sind nicht eingeplant.
+💭 **Offen** · Nach der Phase für <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch könnten wir eine [Portierung auf <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#mögliche-portierung-auf-wii-u) prüfen. Arbeiten daran sind nicht eingeplant.
 
 ## Mehrspielermodus
 
 🌐 Der Mehrspielermodus ist derzeit nicht verfügbar. Er könnte während der Arbeiten an <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android und Mods oder in der Phase für <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. Die <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version unterstützt derzeit lokales Spielen. Online-Modi und Dienste zur Spielersuche sind noch nicht bestätigt.
 
-Wir sagen mit diesem Plan keine Wiederherstellung der ursprünglichen Server, der <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Anmeldung oder der Trophäensynchronisierung zu. [Aktueller Netzwerkzugriff](TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff) · [Offline-Training](Profiles.md#offline-training-und-lokale-ergebnisse)
+Dieser Plan enthält keine Zusage, die ursprünglichen Server, die <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Anmeldung oder die Trophäensynchronisierung wiederherzustellen. [Aktueller Netzwerkzugriff](TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff) · [Offline-Training](Profiles.md#offline-training-und-lokale-ergebnisse)
 
 ## Reihenfolge der Plattformen
 
@@ -30,7 +30,7 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Originale Nintendo Switch"]
     S -.-> U["Wii U · Offen"]
-    P -.-> MP["Möglicher Mehrspielerstart · kein Termin"]
+    P -.-> MP["Möglicher Start des Mehrspielermodus · kein Termin"]
     M -.-> MP
 ```
 
@@ -81,7 +81,7 @@ Die gemessenen Bildzeiten getrennt von den Mindestanforderungen und den Ergebnis
 
 **Noch zu prüfen** · Leistung
 
-Nach der Aufwärmphase der Shader dieselbe Strecke wiederholen. Das 99. Perzentil der Bildzeiten, die 1% Low FPS und den Speicherverbrauch messen. Für jeden Durchlauf [dieselbe Szene und dieselben Testbedingungen](Comparison.md#zwei-testläufe-vergleichen) verwenden.
+Nach der Aufwärmphase der Shader dieselbe Strecke wiederholen. Das 99. Perzentil der Bildzeiten, den FPS-Wert „1% low“ und den Speicherverbrauch messen. Für jeden Durchlauf [dieselbe Szene und dieselben Testbedingungen](Comparison.md#zwei-testläufe-vergleichen) verwenden.
 
 [Nachweise und Kontext](Performance.md) · [Verwandte Aufgabe 3](#3-benchmarks-für-operation-1-vergleichen)
 
@@ -149,7 +149,7 @@ Nach der Portierung auf <picture><img src="../../../docs/macos-mini.svg" width="
 
 **Offen** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-Nach Abschluss der Phase für Nintendo Switch könnten wir eine Portierung auf <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U in Betracht ziehen. Wir haben uns weder zur Entwicklung noch zur Veröffentlichung dieser Version verpflichtet.
+Nach Abschluss der Phase für <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch könnten wir eine Portierung auf <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U in Betracht ziehen. Wir haben uns weder zur Entwicklung noch zur Veröffentlichung dieser Version verpflichtet.
 
 [Vorherige Aufgabe 9](#9-die-ursprüngliche-nintendo-switch-prüfen)
 

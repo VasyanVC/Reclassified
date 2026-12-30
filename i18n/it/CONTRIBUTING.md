@@ -6,80 +6,80 @@
 
 [Panoramica](README.md) · [Cronologia dei test](CHANGELOG.md)
 
-Utilizzare problemi → Nuovo problema per una spiegazione mancante, voce di compatibilità errata o collegamento rotto. Si prega di scrivere in inglese. Cerca prima i rapporti esistenti.
+Usa Issues → New issue per segnalare una spiegazione mancante, un errore nella tabella di compatibilità o un link non funzionante. Scrivi in inglese. Prima cerca tra le segnalazioni esistenti.
 
-Link alla sezione interessata, spiegare il problema e suggerire una correzione. Per domande di compatibilità, includere solo il ID del titolo e la versione. Non caricare file di gioco, chiavi, firmware, profili, screenshot contenenti informazioni personali o log non rilevati.
+Inserisci il link alla sezione interessata, spiega il problema e proponi una correzione. Per le domande sulla compatibilità indica solo l’ID del titolo e la versione. Non caricare file di gioco, chiavi, firmware, profili, schermate con dati personali o registri da cui non hai rimosso i dati sensibili.
 
-Per una richiesta di pull di documentazione, utilizzare i link relativi, mantenere il riepilogo e la roadmap in sincronizzazione e controllare README su un telefono e desktop. Tenere i risultati osservati separati dal supporto pianificato.
+Nelle pull request relative alla documentazione usa link relativi, mantieni aggiornati sia il riepilogo sia il piano di sviluppo e controlla il README su telefono e computer. Tieni distinti i risultati osservati dal supporto previsto.
 
 ## Confermare un bug senza scrivere codice
 
-Inizia con i [bug aperti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Se hai autorizzato l'accesso a una versione, controlla il report originale per l'edizione esatta, la versione e la scena. Salta qualsiasi passo che rischi la perdita di dati. Rispondi al thread originale con uno di questi risultati.
+Parti dai [bug aperti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Se hai accesso autorizzato a una build, verifica nella segnalazione originale quali edizione, versione e scena usare. Salta i passaggi che rischiano di causare la perdita di dati. Rispondi nella discussione originale indicando uno dei seguenti esiti.
 
 | Risultato | Cosa aggiungere |
 | --- | --- |
-| Osservato | Costruire, ID del titolo, versione di gioco, tentativi e prima differenza visibile |
-| Non osservato | Stessi dettagli più eventuali differenze nelle impostazioni o nell'hardware |
-| Incapace di testare | Menzione di un blocco solo se è possibile chiarire la relazione |
+| Osservato | Build, ID del titolo, versione del gioco, numero di tentativi e prima differenza visibile |
+| Non osservato | Gli stessi dati ed eventuali differenze nelle impostazioni o nell’hardware |
+| Test impossibile | Indica cosa ti ha impedito di eseguire il test solo se aiuta a chiarire la segnalazione |
 
-Un tentativo infruttuoso non stabilisce una soluzione. Per le modifiche alla documentazione o a una patch futura, fare riferimento al numero di emissione nella richiesta pull. Guida di segnalazione. · [Guida alle segnalazioni](docs/Reports.md)
+Un solo tentativo in cui il problema non si ripresenta non basta a confermarne la risoluzione. Se modifichi la documentazione o prepari una futura patch, cita il numero della segnalazione nella pull request. [Guida alle segnalazioni](docs/Reports.md).
 
 ## Classificare segnalazioni e suggerimenti
 
-Utilizzare bug per comportamento inaspettato, il miglioramento per nuove funzionalità e la documentazione per le guide. Controllare tutti i problemi prima di unire i duplicati. Una proposta con molti commenti non è programmata automaticamente. Quando una terra fissa, registrare la versione interessata e le condizioni di prova nella storia di prova. · [tutte le segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) · [cronologia dei test](CHANGELOG.md)
+Usa bug per i comportamenti imprevisti, enhancement per le nuove funzioni e documentation per le guide. Esamina [tutte le segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) prima di unire i duplicati. Una proposta molto commentata non entra automaticamente nel piano di sviluppo. Quando una correzione viene integrata, annota nella [cronologia dei test](CHANGELOG.md) la build interessata e le condizioni di prova.
 
-I gruppi <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub si unirono alle richieste di estrazione da parte delle loro etichette per le note di rilascio generate. Applicare l'etichetta pertinente alla richiesta pull così come il problema. Se un cambiamento abbraccia le categorie, utilizzare l'impatto principale dell'utente. Tenere i risultati dei test privati separati dai reclami di rilascio pubblico.
+Quando genera le note di rilascio, <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub raggruppa le pull request integrate in base alle loro etichette. Applica l’etichetta pertinente sia alla pull request sia alla segnalazione. Se la modifica riguarda più categorie, scegli quella che descrive l’effetto principale per l’utente. Tieni separati i risultati dei test privati da quanto dichiari per le versioni pubbliche.
 
 ## Preparare i filtri per le segnalazioni
 
-<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub applica solo etichette che già esistono. Sul ramo predefinito, un manutentore può aprire Azioni → Preparare le etichette dei problemi → Eseguire il flusso di lavoro e lasciare Preview selezionato. Il riassunto elenca le etichette esistenti e mancanti. L'anteprima ha solo letto l'accesso.
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub applica solo le etichette già esistenti. Sul ramo predefinito, chi gestisce il repository può aprire Actions → Prepare issue labels → Run workflow e lasciare selezionato Preview. Il riepilogo elenca le etichette presenti e quelle mancanti. Preview ha accesso in sola lettura.
 
-Scegliere Crea mancante in un'esecuzione manuale separata per aggiungere etichette mancanti. Questa modalità ha bisogno del permesso di scrivere problemi. Non rinomina mai, ricolora o rimuove le etichette esistenti e non cambia i problemi più vecchi. Se una corsa si ferma a metà strada attraverso, anteprima di nuovo prima di riprovare. Nessun flusso di lavoro viene eseguito su una presentazione del giocatore.
+Per aggiungere le etichette mancanti, seleziona Create missing in una nuova esecuzione manuale. Questa modalità richiede permessi di scrittura sulle segnalazioni. Non rinomina, ricolora o elimina le etichette esistenti e non modifica le segnalazioni precedenti. Se l’esecuzione si interrompe, ripeti l’anteprima prima di riprovare. L’invio di una segnalazione da parte di un giocatore non avvia alcun flusso di lavoro.
 
-Se le azioni non sono disponibili, crea i nomi mancanti manualmente dall'elenco delle etichette. Senza queste etichette, i giocatori possono ancora cercare il [tracker per titolo o sintomo](docs/Reports.md#cerca-una-segnalazione-esistente). · [elenco etichette](../../.github/labels.py)
+Se Actions non è disponibile, crea a mano le etichette mancanti usando i nomi dell’[elenco delle etichette](../../.github/labels.py). Anche senza queste etichette, i giocatori possono cercare le [segnalazioni per titolo o sintomo](docs/Reports.md#cerca-una-segnalazione-esistente).
 
 ## Verificare una modifica alla documentazione
 
-| Recensione in <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Cosa verificare |
+| Revisione su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Cosa verificare |
 | --- | --- |
-| 📝 **I file sono cambiati** | Per una lista di controllo generata, controlla il [generator](../../.github/setup_cards.py)e accanto all'output. |
-| 👁️ **Contrassegnamento** | Aprire il file sul ramo proposto. Espandere ogni sezione modificata e controllare che le tabelle, le liste e i blocchi di codice finiscono dove previsto. |
-| 🔗 **Navigazione dei lettori** | Avviare a [Tutte le guide](docs/README.md), seguire il link modificato, quindi tornare utilizzando il piè di pagina. Per un modulo di segnalazione, verificare la guida collegata e i nomi delle opzioni esatte. |
-| 🌐 **Traduzioni di Launcher** | Abbina l'argomento Informazioni per la sua sezione e lo scopo. Controllare tutte le otto lingue per gli stessi prerequisiti, avvisi, numeri di versione e passi. Aggiornare tutte le otto guide e utilizzare le etichette dei menu mostrate in ogni lingua. · [Argomento delle informazioni](docs/Information.md#sezioni) |
+| 📝 **Files changed** | Verifica il testo e l’ambito della modifica. Per una lista di controllo generata automaticamente, esamina sia il [generatore](../../.github/setup_cards.py) sia il risultato. |
+| 👁️ **Anteprima del Markdown** | Apri il file sul ramo proposto. Espandi ogni sezione modificata e verifica che le tabelle, gli elenchi e i blocchi di codice terminino nel punto previsto. |
+| 🔗 **Navigazione tra le pagine** | Parti da [Tutte le guide](docs/README.md), segui il link modificato e torna indietro usando il piè di pagina. Per i moduli di segnalazione, verifica la guida collegata e i nomi esatti delle opzioni. |
+| 🌐 **Traduzioni del launcher** | Individua l’[argomento di Informazioni](docs/Information.md#sezioni) in base alla sezione e allo scopo. Verifica che prerequisiti, avvertenze, numeri di versione e passaggi coincidano nelle otto lingue. Aggiorna tutte e otto le guide usando le diciture dei menu nella rispettiva lingua. |
 
-Per una correzione che dipende da una particolare vista, descrivere la pagina, la sezione e la larghezza dello schermo che hai controllato. Evitare compresi gli screenshot privati.
+Se la correzione dipende da come viene visualizzata la pagina, indica la pagina, la sezione e la larghezza dello schermo usata per la verifica. Evita di includere schermate con contenuti privati.
 
-Aprire la scheda di controllo della richiesta di pull e ispezionare i controlli di documentazione. Il lavoro controlla i percorsi relativi, le voci e gli obiettivi di avviso dei componenti. Controlla anche i requisiti del firmware, i link del modulo di segnalazione e tutti i 24 kit di configurazione offline con i loro manifesti <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. I manutentori possono anche eseguirlo da Azioni sul ramo predefinito. Un controllo di passaggio non può confermare il gameplay, siti Web esterni o termini di licenza.
+Apri la scheda Checks della pull request e controlla Documentation checks. Questa procedura verifica i percorsi relativi, i titoli, le destinazioni dei link agli avvisi sui componenti, i requisiti dichiarati per il firmware, i link ai moduli di segnalazione e tutti i 24 kit di configurazione offline con i relativi manifesti <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Chi gestisce il repository può avviarla anche da Actions sul ramo predefinito. Il superamento dei controlli non conferma il funzionamento del gioco, la validità dei siti esterni o le condizioni delle licenze.
 
-## Mantenere le tabelle ricercabili
+## Aggiornare le tabelle consultabili
 
-Mantenere l'ordine [Compatibility.csv](docs/Compatibility.csv) in edizione README con la prima versione base. Aggiornare la guida dell'edizione a fianco di ogni cambiamento di prova. Tenere indipendente il pacchetto, il test del Launcher e le colonne di prova del gioco. Registra un lancio solo dopo aver controllato l'eseguibile selezionato, la sessione di gioco e il ritorno allo stesso profilo. Registra una missione solo dopo aver osservato il gameplay. Il flusso di lavoro della documentazione confronta le otto righe contro le guide e controlla i sei gruppi runtime. · [guida alle edizioni](docs/Editions.md)
+In [Compatibility.csv](docs/Compatibility.csv) mantieni le edizioni nell’ordine del README, con la versione base per prima. Aggiorna la [guida alle edizioni](docs/Editions.md) ogni volta che cambiano i riscontri. Tieni separate le colonne Pacchetto, Test del launcher e Riscontri in gioco. Registra un avvio solo dopo aver verificato l’eseguibile selezionato, la sessione di gioco e il ritorno allo stesso profilo. Registra una missione solo dopo aver osservato il gioco in azione. Il flusso di lavoro della documentazione confronta le otto righe con le guide e controlla i sei gruppi di runtime.
 
-Per [Settings.csv](docs/Settings.csv), utilizzare un'attività per riga. Includere i termini che un giocatore potrebbe cercare, il menu e un'azione concreta. Campi citati contenenti virgole. Il flusso di lavoro rifiuta le chiavi duplicate, le righe incomplete e i prefissi della formula del foglio di calcolo. Verificare l'effettiva impostazione del launcher prima di cambiare la sua descrizione.
+In [Settings.csv](docs/Settings.csv) dedica una riga a ogni attività. Includi i termini che un giocatore potrebbe cercare, il menu e un’azione concreta. Racchiudi tra virgolette i campi che contengono virgole. Il flusso di lavoro rifiuta chiavi duplicate, righe incomplete e prefissi delle formule dei fogli di calcolo. Prima di cambiare la descrizione di un’impostazione, verificala nel launcher.
 
 ## Mantenere sincronizzate le istruzioni di configurazione
 
-Le otto liste di controllo provengono dalla tabella di compatibilità e dal generatore della lista di controllo. Dopo aver esaminato una modifica ai record di origine, eseguire il seguente dalla root del repository e includere la guida aggiornata nella stessa richiesta pull. · [8 liste di controllo](docs/Setup.md) · [generatore di lista di controllo](../../.github/setup_cards.py)
+Le [otto liste di controllo](docs/Setup.md) derivano dalla tabella di compatibilità e dal [generatore di liste di controllo](../../.github/setup_cards.py). Dopo aver verificato una modifica ai dati di origine, esegui il comando seguente dalla cartella principale del repository e includi la guida aggiornata nella stessa pull request.
 
 ```sh
 python3 -I .github/setup_cards.py --write
 python3 -I .github/setup_cards.py --check
 ```
 
-Il lavoro di documentazione rifiuta una guida obsoleta. Il [flusso di lavoro manuale](../../.github/workflows/setup.yml) prende un ID del titolo, versione e formato di importazione. Per gli archivi, un numero di byte non imballato opzionale aggiunge una [stima temporanea dello spazio](docs/Installation.md#verifica-dello-spazio-necessario-per-larchivio) al riepilogo e alla lista di controllo. Tenere il limite 8 GiB e 256 MiB riserva in sincronizzazione con l'importatore. L'artefatto contiene esattamente quattro file e richiede sette giorni di conservazione. I suoi valori <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 si applicano ai file non editati all'interno dello ZIP. Né il lavoro ha bisogno di un gioco, un firmware o un profilo utente.
+Il controllo della documentazione rifiuta una guida non aggiornata. Il [flusso di lavoro manuale](../../.github/workflows/setup.yml) richiede l’ID del titolo, la versione e il formato di importazione. Per gli archivi puoi indicare la dimensione dei dati decompressi in byte per aggiungere una [stima dello spazio temporaneo](docs/Installation.md#verifica-dello-spazio-necessario-per-larchivio) al riepilogo e alla lista di controllo. Mantieni il limite di 8 GiB e la riserva di 256 MiB in linea con lo strumento di importazione. L’artefatto contiene esattamente quattro file e ne richiede la conservazione per sette giorni. I valori <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 si riferiscono ai file originali nello ZIP. Nessuna delle due procedure richiede il gioco, il firmware o un profilo utente.
 
-## Moduli di discussione
+## Moduli per le discussioni
 
-La guida comunitaria collega a tre categorie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Per attivare i moduli, attivare Discussione con Q&A nel formato domanda e risposta e idee e mostrare e dire come discussioni aperte. I loro slug URL devono corrispondere ai nomi dei file del modello sul ramo predefinito. I modelli non creano categorie. · [guida della comunità](docs/Community.md)
+La [guida della comunità](docs/Community.md) rimanda a tre categorie di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Per attivare i moduli, abilita Discussions e imposta Q&A come categoria di domande e risposte e Ideas e Show and tell come discussioni aperte. Gli identificativi delle categorie negli URL devono corrispondere ai nomi dei file dei modelli sul ramo predefinito. I modelli non creano le categorie.
 
-Se il nome del repository o le slitte di categoria cambiano, aggiorna i link e il selezionatore del problema insieme. Il controllo della documentazione verifica gli obiettivi locali. Confermare i moduli dal vivo in <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub dopo la pubblicazione.
+Se il nome del repository o gli identificativi delle categorie negli URL cambiano, aggiorna insieme i link e la schermata di scelta del tipo di segnalazione. Il controllo della documentazione verifica le destinazioni locali. Dopo la pubblicazione verifica i moduli direttamente su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
 
 ## Comunità
 
-[Formati di report](docs/Community.md) · [Metodologia dei benchmark](docs/Performance.md)
+[Formati delle segnalazioni](docs/Community.md) · [Metodologia dei benchmark](docs/Performance.md)
 
-Utilizzare il modulo di documentazione per le modifiche di testo e link. Il modulo di prova è per osservazioni riproducibili da parte dei tester con accesso alla versione denominata. I binari pubblici non sono disponibili. Tenere tutti i dati personali e di gioco fuori dai rapporti.
+Usa il modulo per la documentazione per proporre modifiche ai testi e ai link. Il modulo per i test è riservato alle osservazioni riproducibili di chi ha accesso alla build indicata. Non sono disponibili eseguibili pubblici. Non includere dati personali o di gioco nelle segnalazioni.
 
 ## Fonti e assistenza dell’IA
 
-Credito qualsiasi materiale riutilizzato e link alla sua fonte e termini. Se AI ha aiutato, nominare lo strumento, identificare i file colpiti e descrivere ciò che hai controllato te stesso. Includi eventuali passaggi non testati. Omettere richieste private, credenziali e dati di gioco. Consultare la guida ai contributi. · [Orientamento dei contributi](docs/AI.md#come-contribuire-con-lia)
+Indica l’autore di ogni materiale riutilizzato e inserisci i link alla fonte e alle condizioni d’uso. Se hai usato l’IA, indica lo strumento, i file interessati e le verifiche che hai svolto personalmente. Specifica anche i passaggi non verificati. Ometti prompt privati, credenziali e dati di gioco. Consulta le [linee guida per i contributi](docs/AI.md#come-contribuire-con-lia).

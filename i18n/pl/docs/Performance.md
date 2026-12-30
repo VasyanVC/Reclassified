@@ -6,254 +6,254 @@
 
 ## Wybierz test
 
-| Badanie | Co to pokazuje? | Zakres |
+| Test | Co pokazuje | Zakres |
 | --- | --- | --- |
-| 🪟 [Launcher dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#zużycie-zasobów-przez-launcher) | CPU i pamięć prywatna przed i po aktualizacji launchera | Strona główna, Informacje i zminimalizowane okno |
-| 🔋 [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon na akumulatorze](#testy-kampanii-na-karcie-radeon) | Ramka czasu przy wejściu na misję | Dziesięć misji, jeden punkt odniesienia |
-| 🔌 [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon na mocy AC](#powtórne-testy-przy-zasilaniu-sieciowym) | Różnica między biegami | Misje 1 i 7 |
-| 🔁 [Powtarzalność](#powtarzalność-wyników-w-misji-7) | Czy niższe wykorzystanie pamięci utrzymuje się | Misja 7, trzy biegi |
-| 💡 [Porównanie oświetlenia](#test-oświetlenia-w-misji-1) | Średnie i wolne ramki po zmianie renderowania | Misja 1, dwie pary |
-| 💻 [<picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GeForce RTX 4060 Laptop GPU](#operacja-1) | Szybkość ramki w dwóch ustawieniach | Historyczny test operacji 1 |
+| 🪟 [Launcher dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#zużycie-zasobów-przez-launcher) | Obciążenie CPU i prywatna pamięć przed aktualizacją launchera i po niej | Ekran główny, Informacje i zminimalizowane okno |
+| 🔋 [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon przy zasilaniu bateryjnym](#testy-kampanii-na-karcie-radeon) | Czasy klatek na początku misji | Dziesięć misji, jeden punkt odniesienia |
+| 🔌 [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon przy zasilaniu sieciowym](#powtórne-testy-przy-zasilaniu-sieciowym) | Różnice między próbami | Misje 1 i 7 |
+| 🔁 [Powtarzalność](#powtarzalność-wyników-w-misji-7) | Czy mniejsze zużycie pamięci utrzymało się w kolejnej próbie | Misja 7, trzy próby |
+| 💡 [Porównanie oświetlenia](#test-oświetlenia-w-misji-1) | Średnia i wyniki dla najwolniejszych klatek po zmianie renderowania | Misja 1, dwie pary prób |
+| 💻 [<picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GeForce RTX 4060 Laptop GPU](#operacja-1) | Liczba klatek na sekundę przy dwóch zestawach ustawień | Wcześniejszy test Operacji 1 |
 
-*Zacznij od dopasowania sprzętu. Wyniki z różnych GPU, trybów zasilania i wersji nie są bezpośrednio porównywalne.* · [dopasowanie sprzętu](Installation.md#porównaj-swój-komputer-ze-sprzętem-testowym)
+*Zacznij od [znalezienia podobnej konfiguracji sprzętowej](Installation.md#porównaj-swój-komputer-ze-sprzętem-testowym). Wyników z różnych GPU, trybów zasilania i kompilacji nie można porównywać bezpośrednio.*
 
-<sub>[Porównaj wyniki dwóch prób](Comparison.md) · [Nakładka](#obciążenie-związane-z-nakładką) · [Launcher](#pomiary-wydajności-launchera) · [Przechowywanie](#dane-na-dysku-lokalnym)</sub>
+<sub>[Porównaj wyniki dwóch prób](Comparison.md) · [Nakładka](#obciążenie-związane-z-nakładką) · [Launcher](#pomiary-wydajności-launchera) · [Miejsce na dysku](#dane-na-dysku-lokalnym)</sub>
 
-**Ile pamięci używa launcher?** Porównaj CPU i pamięć prywatną, podczas gdy launcher jest widoczny lub minimalizowany. Gra ma własne wymagania pamięci. We wcześniejszym teście, procesy przeglądarki zamknięto podczas rozgrywki. Pozostałe powłoki używane 24.8-25.9 MiB pamięci rezydenta, z wyłączeniem gry i jej pomocnika. [Zobacz wcześniejsze pomiary rozgrywki](#co-pozostaje-aktywne-po-wybraniu-opcji-graj). · [CPU i pamięć prywatna](#zużycie-zasobów-przez-launcher)
+**Ile pamięci zużywa launcher?** Porównaj [obciążenie CPU i zużycie pamięci prywatnej](#zużycie-zasobów-przez-launcher) przy widocznym i zminimalizowanym launcherze. Gra ma własne wymagania dotyczące pamięci. We wcześniejszym teście procesy przeglądarki zamknęły się na czas gry. Pozostała powłoka zajmowała 24,8–25,9 MiB pamięci rezydentnej, bez gry i jej procesu pomocniczego. [Zobacz wcześniejsze pomiary podczas gry](#co-pozostaje-aktywne-po-wybraniu-opcji-graj).
 
-**Czy nowa wersja zmieniła sposób działania gry?** [Porównaj tę samą scenę dwa razy](Comparison.md) i nagrywaj ostatnią wersję, która działa. Jedna wolna klatka jest warta zbadania, ale nie identyfikuje regresji.
+**Czy nowa wersja zmieniła sposób działania gry?** [Porównaj tę samą scenę dwa razy](Comparison.md) i zanotuj ostatnią prawidłowo działającą kompilację. Warto zbadać nawet pojedynczą wolną klatkę, ale sama w sobie nie świadczy ona o regresji.
 
 ## Testy kampanii na karcie Radeon
 
-15 grudnia 2026 r. · PCSB00232 · Laptop <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na baterii · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Radeon Grafika · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · 1920 × 1080
+15 grudnia 2026 r. · PCSB00232 · Laptop z systemem <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows przy zasilaniu bateryjnym · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · zintegrowany układ <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Radeon Graphics · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · 1920 × 1080
 
-**15.24 FPS** we wszystkich 2,400 klatkach · **65.61 ms** na ramę · **6 klatek** w obrębie celu 16.67 ms.
+Średnio **15,24 FPS** dla 2 400 klatek · **65,61 ms** na klatkę · **6 klatek** zmieściło się w limicie 16,67 ms.
 
-Zaktualizowana wersja wynosiła średnio mniej niż 60 FPS w każdej testowanej misji. Pomiary obejmują tylko kilka pierwszych momentów z dziesięciu misji. Nie ustalają one, że misje mogą zostać zakończone. W poprzednim teście operacji 1 zastosowano inny procesor graficzny i okno do pobierania próbek. · [wcześniejszy test operacji 1](#operacja-1)
+Po aktualizacji średnia liczba FPS w każdej testowanej misji była niższa niż 60. Pomiary obejmują tylko pierwsze chwile dziesięciu misji. Nie potwierdzają możliwości ukończenia tych misji. [Wcześniejszy test Operacji 1](#operacja-1) przeprowadzono na innym układzie graficznym i w innym przedziale pomiarowym.
 
 ![Średnia i 99. percentyl czasu klatki. Średnie odstępy między klatkami wynoszą od 56,7 do 80,6 ms.](Campaign.svg)
 
-[Zbadaj wszystkie 11 próbek](Campaign.csv) · [Porównaj wyniki własnych testów](Comparison.md#porównaj-wyniki-dwóch-prób)
+[Przejrzyj wszystkie 11 próbek](Campaign.csv) · [Porównaj wyniki własnych testów](Comparison.md#porównaj-wyniki-dwóch-prób)
 
-**Czytam kartę.** Każda kropka pokazuje średni odstęp. Biały znak pokazuje p99, czas ramki na lub poniżej, które 99% próbek spadł. Identyfikatory poziomu są zgodne z rozkazem przechwycenia. Dłuższa linia oznacza wolniejsze ramy wyróżniają się bardziej od średniej.
+**Jak czytać wykres.** Każda kropka oznacza średni odstęp między klatkami. Biały znacznik wskazuje p99, czyli czas klatki, którego nie przekroczyło 99% próbek. Identyfikatory poziomów podano w kolejności pomiarów. Im dłuższa linia, tym bardziej wolne klatki odbiegają od średniej.
 
 <details>
-<summary>Znajdź jedną misję lub porównaj dwie wersje</summary>
+<summary>Znajdź misję lub porównaj obie kompilacje</summary>
 
-Otwórz CSV na <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub i filtr dla <code>Mission_01</code>. Wybierz numer wiersza, aby podzielić się tym pomiarem. Filtr do aktualizacji, aby wykluczyć punkt odniesienia. · <code>Updated</code>
+Otwórz plik CSV w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub i ustaw filtr <code>Mission_01</code>. Wybierz numer wiersza, aby udostępnić dany pomiar. Aby wykluczyć wersję bazową, ustaw filtr <code>Zaktualizowana</code>.
 
-Tylko pierwsza misja ma punkt odniesienia w tym teście akumulatora. Przeciętna zmiana z 12.391 do 12.411 FPS podczas gdy p99 wzrosła z 116.735 do 118.321 ms. Jedna runda na wersję z nieco różnymi obciążeniami roboczymi nie może ustalić przyspieszenia lub regresji.
+W tym teście przy zasilaniu bateryjnym tylko pierwsza misja ma wynik bazowy. Średnia wzrosła z 12,391 do 12,411 FPS, a p99 z 116,735 do 118,321 ms. Pojedyncza próba dla każdej kompilacji przy nieco innych obciążeniach nie wystarcza do potwierdzenia przyspieszenia ani regresji.
 
 </details>
 
 <details>
-<summary>Warunki badania i wartości graniczne pomiarów</summary>
+<summary>Warunki testu i ograniczenia pomiarów</summary>
 
-- Przedrostkami wykonywalnymi <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 są <code>2e8afce3</code> (bazowy) i <code>acc91ec3</code> (zaktualizowany). Oba przebiegały bezpośrednio z izolowanym profilem, wyciszone audio, pominięte filmy i networking wyłączone.
-- Obie używane metody to: wygląd FIFO, skala renderowania 2 ×, poziom 2 <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA i filtrowanie anizotropowe 16 ×. <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR i generacja ramek były wyłączone.
-- Każdy wpis obejmuje ramki 2201- 2440. Okno kończy się przed ponownym wypróbowaniem ekranu na pierwszej trasie. Każda nowa rama gry liczy się raz. Ogólnie FPS dzieli liczbę klatek na całkowity czas, jaki upłynął.
-- CSV zawiera liczbę klatek w ramach budżetu, wykorzystanie GPU 3D i pamięć rezydenta procesu w MiB. GPU samo wykorzystanie nie może określić kosztu określonego efektu.
+- Początki sum <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 plików wykonywalnych to <code>2e8afce3</code> (wersja bazowa) i <code>acc91ec3</code> (po aktualizacji). Obie wersje uruchomiono bezpośrednio z odizolowanym profilem, wyciszonym dźwiękiem, pomijaniem filmów i wyłączoną siecią.
+- W obu użyto trybu prezentacji FIFO, skali renderowania 2×, <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA na poziomie 2 i filtrowania anizotropowego 16×. <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR i generowanie klatek były wyłączone.
+- Każdy wpis obejmuje klatki 2201–2440. Pomiar kończy się przed ekranem ponownej próby, który pojawia się później na pierwszej trasie. Każda nowa klatka gry liczy się raz. Łączną liczbę FPS obliczamy, dzieląc liczbę klatek przez całkowity czas pomiaru.
+- Plik CSV zawiera liczbę klatek mieszczących się w limicie czasu, obciążenie silnika 3D GPU i pamięć rezydentną procesu w MiB. Samo obciążenie GPU nie pozwala określić kosztu konkretnego efektu.
 
 </details>
 
 ## Powtórne testy przy zasilaniu sieciowym
 
-15 grudnia 2026 r. · PCSB00232 · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon zintegrowany · Moc AC · 2 × skala renderowania · Poziom <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA 2 · 1920 × 1080 okno. Każda próba próbkowana 240 klatek. Porównaj przez rząd. [Próbki baterii](#testy-kampanii-na-karcie-radeon) używały oddzielnego punktu odniesienia.
+15 grudnia 2026 r. · PCSB00232 · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · zintegrowany <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · zasilanie sieciowe · skala renderowania 2× · <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA na poziomie 2 · Okno 1920 × 1080. W każdej próbie zmierzono 240 klatek. Porównuj wyniki w obrębie jednego wiersza. [Pomiary przy zasilaniu bateryjnym](#testy-kampanii-na-karcie-radeon) miały inny punkt odniesienia.
 
-| Misja | Początkowe wartości FPS | Aktualizacja FPS | Powtórz FPS | W ramach 16.67 ms przez wszystkie trzy biegi |
+| Misja | FPS w wersji bazowej | FPS po aktualizacji | FPS w powtórnej próbie | Klatki w limicie 16,67 ms łącznie w trzech próbach |
 | --- | ---: | ---: | ---: | ---: |
-| 1 | 11.98 | 11.84 | 14.93 | 0 z 720 |
-| 7 | 14.55 | 17.12 | 17.61 | 3 z 720 |
+| 1 | 11,98 | 11,84 | 14,93 | 0 z 720 |
+| 7 | 14,55 | 17,12 | 17,61 | 3 z 720 |
 
-**Misja 7** przebiegała szybciej w obu zaktualizowanych próbkach. Misja 1 miała różne ruchy bojowe i kamery. Jego pierwszy zaktualizowany przebieg miał gorszy czas ramki p95 (118.38 ms versus 100.25 ms). Żadna z dróg nie wytrzymała 60 FPS. Te krótkie testy nie mogą przewidywać wydajności w całej kampanii lub żywotności baterii.
+**Misja 7** działała szybciej w obu próbach po aktualizacji. W misji 1 różniły się przebieg walki i ruch kamery. W pierwszej próbie po aktualizacji czas klatki p95 był gorszy (118,38 ms wobec 100,25 ms). Na żadnej trasie nie udało się utrzymać 60 FPS. Te krótkie testy nie pozwalają przewidzieć wydajności w całej kampanii ani czasu pracy na baterii.
 
 [Porównaj wyniki własnych testów](Comparison.md#porównaj-wyniki-dwóch-prób) · [Zgłoś regresję](Reports.md#czy-to-działało-wcześniej)
 
 ### Powtarzalność wyników w misji 7
 
-15 grudnia 2026 r. · Oddzielny test mocy AC · PCSB00232 · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon zintegrowany · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan
+15 grudnia 2026 r. · Osobny test przy zasilaniu sieciowym · PCSB00232 · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · zintegrowany <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan
 
-Na początku misji nr 7 pobrano próbki 240 kolejnych klatek ze skryptem wejściowym i ciepłym cieniem. Przebieg ten posłużył się oddzielnym punktem odniesienia. Porównaj trzy kolumny poniżej ze sobą, a nie z wcześniejszymi próbkami misji.
+W każdej próbie zmierzono 240 kolejnych klatek na początku misji 7. Sterowanie odbywało się za pomocą skryptu, a pamięć podręczna shaderów była już wypełniona. Ten test miał własny punkt odniesienia. Porównuj trzy poniższe kolumny wyłącznie ze sobą, bez uwzględniania wcześniejszych próbek z misji.
 
-| Metric | Bazowa | Wersja ostateczna | Ta sama wersja, powtórzona |
+| Wskaźnik | Bazowa | Końcowa kompilacja | Powtórzenie na tej samej kompilacji |
 | --- | ---: | ---: | ---: |
-| 🎞️ Średnia FPS | 15.35 | 15.55 | 15.51 |
-| Średni czas ramki | 65.16 ms | 64.31 ms | 64.48 ms |
-| 99th percentylowy czas ramki | 71.94 ms | 67.92 ms | 67.42 ms |
-| GPU Wykorzystanie 3D | 99.25% | 99.04% | 98.93% |
-| Zestaw roboczy procesu | 2,707 MiB | 2,559 MiB | 2,716 MiB |
+| 🎞️ Średnia liczba FPS | 15,35 | 15,55 | 15,51 |
+| Średni czas klatki | 65,16 ms | 64,31 ms | 64,48 ms |
+| 99. percentyl czasu klatki | 71,94 ms | 67,92 ms | 67,42 ms |
+| Obciążenie silnika 3D GPU | 99,25% | 99,04% | 98,93% |
+| Zestaw roboczy procesu | 2 707 MiB | 2 559 MiB | 2 716 MiB |
 
-**Co się zmieniło?** Dwa ostatnie biegi uśredniły 15.53 FPS razem. Obydwaj przeoczyli budżet na ramy 16.67 ms na 60 FPS. Niższe użycie pamięci podczas pierwszego biegu nie przeniosło się do powtórki. Aparat zakończył się pod innym kątem na powtórzeniu, więc wyniki te nie określają ogólnego przyspieszenia.
+**Co się zmieniło?** Łączna średnia z dwóch końcowych prób wyniosła 15,53 FPS. W obu przekroczono limit 16,67 ms na klatkę wymagany do osiągnięcia 60 FPS. Niższe zużycie pamięci z pierwszej próby nie utrzymało się w drugiej. Po powtórzeniu kamera była skierowana pod innym kątem, więc wyniki nie potwierdzają ogólnego przyspieszenia.
 
-[Jak porównywać wersje](Comparison.md#porównaj-wyniki-dwóch-prób) · [Schemat badania akumulatora](#testy-kampanii-na-karcie-radeon)
+[Jak porównywać kompilacje](Comparison.md#porównaj-wyniki-dwóch-prób) · [Wykres testu przy zasilaniu bateryjnym](#testy-kampanii-na-karcie-radeon)
 
 ## Test oświetlenia w misji 1
 
-15 grudnia 2026 r. · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · PCSB00232** · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon zintegrowany · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan FIFO · 2 × skala renderowania · Poziom <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA 2
+**15 grudnia 2026 r. · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · PCSB00232** · <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS · zintegrowany <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan FIFO · skala renderowania 2× · <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA na poziomie 2
 
-Na początku pierwszej misji pobrano próbki 240 klatek. Ustawienia graficzne i sekwencja wejściowa pozostały takie same. Liczba wywołań losowania nieznacznie się różniła. Druga para biegła w odwrotnej kolejności, z uaktualnioną wersją najpierw.
+W każdej próbie zmierzono 240 klatek na początku pierwszej misji. Ustawienia grafiki i sekwencja poleceń były takie same. Liczba wywołań rysowania nieznacznie się różniła. W drugiej parze odwrócono kolejność, zaczynając od kompilacji po aktualizacji.
 
-| Śledzenie ogrodzenia GPU | Średnia FPS | Średni czas ramki | Czas ramki p95 | Czas ramki p99 |
+| Śledzenie obiektów synchronizacji GPU (fence) | Średnia liczba FPS | Średni czas klatki | Czas klatki p95 | Czas klatki p99 |
 | --- | ---: | ---: | ---: | ---: |
-| On | 13.69 → 15.19 | 73.07 → 65.85 ms | 95.61 → 75.58 ms | 108.80 → 93.44 ms |
-| Wyłączony | 14.32 → 15.24 | 69.85 → 65.60 ms | 83.70 → 88.15 ms | 104.59 → 98.40 ms |
+| Wł. | 13,69 → 15,19 | 73,07 → 65,85 ms | 95,61 → 75,58 ms | 108,80 → 93,44 ms |
+| Wył. | 14,32 → 15,24 | 69,85 → 65,60 ms | 83,70 → 88,15 ms | 104,59 → 98,40 ms |
 
-**Przeczytaj każdy wiersz od wersji bazowej do zaktualizowanej.** Niższe czasy ramek są lepsze. Średnia poprawiła się w obu parach, ale z odnalezieniem, percentyl 95th wzrósł o 4.45 ms. Żadna z zaktualizowanych operacji nie stworzyła ram w ramach budżetu 16.67 ms na 60 FPS.
+**Czytaj każdy wiersz od wersji bazowej do zaktualizowanej.** Krótsze czasy klatek są lepsze. Średnia poprawiła się w obu parach, ale przy wyłączonym śledzeniu 95. percentyl wzrósł o 4,45 ms. W żadnej próbie po aktualizacji ani jedna klatka nie zmieściła się w limicie 16,67 ms wymaganym dla 60 FPS.
 
-<sub>Rezultat 15.24 FPS z odnalezieniem i tenmission bateria średnia runda do tej samej wartości. Pochodzą z różnych testów. · [średnia bateria 10-misji](#testy-kampanii-na-karcie-radeon)</sub>
+<sub>Wynik 15,24 FPS przy wyłączonym śledzeniu i [średnia z dziesięciu misji przy zasilaniu bateryjnym](#testy-kampanii-na-karcie-radeon) po zaokrągleniu są takie same. Pochodzą z dwóch różnych testów.</sub>
 
 ## Operacja 1
 
-Historyczny test <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, 6 grudnia 2026. Zbuduj 40124763, 2 × skalę renderowania, prezentację FIFO, 60 cel FPS. Test obejmował 42 przebiegi w 18 kombinacjach ustawień. Każda run zmierzona ramki 2201- 2800, dając 25,200 ramki ogólnie. Poniższe porównanie wybiera dwa punkty końcowe. Zapisany laptop projektu ma <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU z 8 GB VRAM, 16 GB RAM i <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Brak 8 punktów odniesienia dla systemu GB.
+Wcześniejszy test w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows z 6 grudnia 2026 r. Kompilacja 40124763, skala renderowania 2×, tryb prezentacji FIFO, cel 60 FPS. Test obejmował 42 próby z 18 kombinacjami ustawień. W każdej próbie zmierzono klatki 2201–2800, łącznie 25 200 klatek. Poniżej porównano dwa skrajne zestawy ustawień. W dokumentacji projektu odnotowano laptop z procesorem <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS, kartą <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RTX 4060 Laptop GPU z 8 GB VRAM, 16 GB RAM i systemem <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro. Nie ma wyników testów na komputerze z 8 GB pamięci systemowej.
 
-Każda komórka jest medianą poszczególnych wyników. Niska wartość 1% odzwierciedla powolne ramy. W trakcie biegu, p99 jest czas ramki na lub poniżej, które 99% próbek spadł. RSS mierzy pamięć procesową rezydenta. System CPU obejmuje inne procesy. Te dane są dla sceny gry, a nie samotnej launchera.
+Każda komórka podaje medianę wyników poszczególnych prób. Wskaźnik 1% low opisuje wolne klatki. W danej próbie p99 to czas klatki, którego nie przekroczyło 99% próbek. RSS oznacza pamięć rezydentną procesu. Obciążenie CPU w całym systemie obejmuje także inne procesy. Dane dotyczą sceny w grze, bez osobnego pomiaru samego launchera.
 
-| Ustawienia sceny | Biegi | FPS | 1% niski | p99 ms | System CPU | GPU 3D | RSS MiB | Dedykowane GPU MiB |
+| Ustawienia sceny | Liczba prób | FPS | 1% low | p99 ms | Obciążenie CPU w systemie | GPU 3D | RSS MiB | Pamięć dedykowana GPU (MiB) |
 |---|---|---|---|---|---|---|---|---|
-| Najwyższa | 5 | 60.00 | 52.38 | 17.90 | 10.38% | 36.62% | 921.16 | 794.18 |
-| Najniższy | 3 | 59.90 | 40.48 | 19.20 | 10.06% | 33.48% | 937.67 | 822.61 |
+| Najwyższe | 5 | 60,00 | 52,38 | 17,90 | 10,38% | 36,62% | 921,16 | 794,18 |
+| Najniższe | 3 | 59,90 | 40,48 | 19,20 | 10,06% | 33,48% | 937,67 | 822,61 |
 
-Najwyższe ustawienie wahało się od 57.41 do 60.00 FPS przez pięć przebiegów. Najsłabszym 1% niskim był 16.02 FPS. Te dwa presety miały różne liczby próbek i były ograniczone. Nie pokazuje to, że wyższa jakość jest szybsza.
+W pięciu próbach przy najwyższych ustawieniach uzyskano od 57,41 do 60,00 FPS. Najsłabszy wynik 1% low wyniósł 16,02 FPS. Oba zestawy ustawień testowano z limitem klatek, a liczba próbek była różna. Wyniki nie dowodzą, że wyższa jakość zapewnia większą szybkość.
 
 ## Obciążenie związane z nakładką
 
 ### Wielokrotny test na ekranie tytułowym
 
-15 grudnia 2026 r. · PCSB00232 1.02 · zaktualizowana wersja <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · 960 × 544 · FIFO · tłumiony dźwięk · Moc AC. Na laptopie <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS tester dwukrotnie przełączył się między ekranem tytularnym a panelem trofeów. Każdy stan wynosi średnio dwa okna po około 12 sekund. Pobieranie próbek pominięto cztery sekundy po każdym przełączeniu.
+15 grudnia 2026 r. · PCSB00232 1.02 · zaktualizowana kompilacja dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · 960 × 544 · FIFO · wyciszony dźwięk · Zasilanie sieciowe. Na laptopie z procesorem <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ryzen 5 7535HS tester dwukrotnie przechodził z ekranu tytułowego do panelu „Trofea” i z powrotem. Dla każdego stanu podano średnią z dwóch przedziałów po około 12 sekund. Po każdym przełączeniu pomijano pierwsze cztery sekundy.
 
-| Helper gry i konsoli | CPU | GPU | Zestaw roboczy | Prywatne zaangażowanie |
+| Gra i proces pomocniczy konsoli | CPU | GPU | Zestaw roboczy | Prywatna pamięć zadeklarowana |
 | --- | --- | --- | --- | --- |
-| Nakładka zamknięta | 2.89% | 13.87% | 811.7 MiB | 1306.9 MiB |
-| Trofea otwarte | 3.05% | 13.93% | 813.3 MiB | 1308.2 MiB |
+| Nakładka zamknięta | 2,89% | 13,87% | 811,7 MiB | 1306,9 MiB |
+| Otwarty panel trofeów | 3,05% | 13,93% | 813,3 MiB | 1308,2 MiB |
 
-CPU tutaj jest częścią całkowitej pojemności maszyny. Korzystając z wyświetlanych zaokrąglonych wartości, otwierając panel dodano punkty procentowe 0.16 CPU, 0.06 GPU i 1.6 MiB pamięci rezydenta. Oryginalne pomiary przed zaokrągleniem dają odpowiednio punkty 0.15, 0.06 i 1.5 MiB. To jest statyczny test menu. Nie może przewidzieć misji FPS ani żywotności baterii.
+Obciążenie CPU podano jako odsetek całkowitej mocy obliczeniowej procesora. Z wyświetlonych zaokrąglonych wartości wynika, że po otwarciu panelu obciążenie CPU wzrosło o 0,16 punktu procentowego, obciążenie GPU o 0,06 punktu, a zużycie pamięci rezydentnej o 1,6 MiB. Przed zaokrągleniem różnice wynoszą odpowiednio 0,15 punktu, 0,06 punktu i 1,5 MiB. To test statycznego menu. Nie pozwala przewidzieć liczby FPS w misji ani czasu pracy na baterii.
 
 ### Wcześniejszy pojedynczy pomiar
 
-15 grudnia 2026 r. · Jeden przed i po uruchomieniu na 960 × 544 z audio muted. Każdy stan był pobierany przez pięć sekund. Otwarty panel wyświetlał trofea na tym samym ekranie tytułu. CPU mierzy się dla całego procesu gry, z jednym logicznym rdzeniem równym 100%. Wcześniejszy punkt odniesienia dla sceny wykorzystuje cały system CPU.
+15 grudnia 2026 r. · Jedna próba przed zmianą i po niej w rozdzielczości 960×544 z wyciszonym dźwiękiem. Każdy stan mierzono przez pięć sekund. Otwarty panel pokazywał trofea na tym samym ekranie tytułowym. Obciążenie CPU zmierzono dla całego procesu gry, przy czym jeden rdzeń logiczny odpowiada 100%. We wcześniejszym teście sceny podano obciążenie CPU dla całego systemu.
 
 | Stan | CPU przed | CPU po | RSS przed (MiB) | RSS po (MiB) |
 | --- | --- | --- | --- | --- |
-| Zamknięte | 29.1% | 35.6% | 822.2 | 814.5 |
-| Otwarte | 46.9% | 34.4% | 862.0 | 817.7 |
-| Ponownie zamknięte | 35.0% | 27.5% | 853.4 | 817.7 |
+| Zamknięte | 29,1% | 35,6% | 822,2 | 814,5 |
+| Otwarte | 46,9% | 34,4% | 862,0 | 817,7 |
+| Ponownie zamknięte | 35,0% | 27,5% | 853,4 | 817,7 |
 
-Próbka openpanelowa używała mniej pamięci rezydenta w drugim biegu. Pierwszy zamykany panel CPU poszedł w górę, podczas gdy ostatni poszedł w dół. Ta krótka para nie może ustalić typowego oszczędzania CPU, zmiany frame- rate lub korzyści baterii.
+Przy otwartym panelu zużycie pamięci rezydentnej było niższe w drugiej próbie. Pierwszy odczyt obciążenia CPU przy zamkniętym panelu wzrósł, a ostatni spadł. Ta para krótkich prób nie wystarcza do ustalenia typowego spadku obciążenia CPU, zmiany liczby klatek na sekundę ani oszczędności energii.
 
 ## Pomiary wydajności launchera
 
 ### Zużycie zasobów przez launcher
 
-29 grudnia 2026 r. · Wewnętrzne wersje <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Te krótkie testy porównują poprzednią launcher z uaktualnioną na tym samym laptopie, podłączoną do zasilania AC. <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 używał zintegrowanego <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Radeon GPU z <picture><img src="../../../docs/marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Direct3D 11. W obu wersjach użyto pikseli 785 × 569 <picture><img src="../../../docs/marks/css3.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CSS w skali 140%. Każda wartość jest medianą czterech rund, pokazane jako poprzedni → zaktualizowane.
+29 grudnia 2026 r. · Wewnętrzne kompilacje dla <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. W krótkich testach porównano poprzednią i zaktualizowaną wersję launchera na tym samym laptopie przy zasilaniu sieciowym. <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 korzystał ze zintegrowanego GPU <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Radeon i <picture><img src="../../../docs/marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Direct3D 11. W obu kompilacjach obszar widoku miał 785 × 569 pikseli <picture><img src="../../../docs/marks/css3.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CSS przy skali 140%. Każda wartość to mediana z czterech prób. Kolejność wyników to wersja poprzednia → zaktualizowana.
 
-| Stan launchera | CPU (% jednego logicznego procesora) | Prywatna pamięć zadeklarowana (MiB) |
+| Stan launchera | CPU (% mocy jednego procesora logicznego) | Prywatna pamięć zadeklarowana (MiB) |
 | --- | --- | --- |
-| Ekran główny, muzyka włączona | 42.22% → 15.61% | 291.5 → 285.3 |
-| Ekran główny, muzyka wyciszona | 16.47% → 9.60% | 283.5 → 282.3 |
-| Informacje, 2–10 s | 7.12% → 3.80% | 371.9 → 390.4 |
-| Informacje, 12–20 s | 2.73% → 4.39% | 318.2 → 328.9 |
-| Okno zminimalizowane po opóźnionym żądaniu | 1.64% → 0.31% | 294.9 → 261.2 |
-| Ekran główny, muzyka ponownie włączona | 41.67% → 16.62% | 332.0 → 344.9 |
-| Informacje, ponowne otwarcie | 1.48% → 1.48% | 340.7 → 314.1 |
-| Ekran główny, muzyka ponownie wyciszona | 18.34% → 9.21% | 321.8 → 311.0 |
+| Ekran główny, muzyka włączona | 42,22% → 15,61% | 291,5 → 285,3 |
+| Ekran główny, muzyka wyciszona | 16,47% → 9,60% | 283,5 → 282,3 |
+| Informacje, 2–10 s | 7,12% → 3,80% | 371,9 → 390,4 |
+| Informacje, 12–20 s | 2,73% → 4,39% | 318,2 → 328,9 |
+| Okno zminimalizowane po opóźnionym żądaniu | 1,64% → 0,31% | 294,9 → 261,2 |
+| Ekran główny, muzyka ponownie włączona | 41,67% → 16,62% | 332,0 → 344,9 |
+| Informacje, ponowne otwarcie | 1,48% → 1,48% | 340,7 → 314,1 |
+| Ekran główny, muzyka ponownie wyciszona | 18,34% → 9,21% | 321,8 → 311,0 |
 
-Mediana zastosowania CPU spadła w 4 z 4 porównań ekranu domowego. Mediana prywatnych commit wzrosła w 3 z 8 zmierzonych stanów. Liczby te wykorzystują zaokrąglone mediany w tabeli. Pomiary obejmują pierwszą wizytę w Information i wizytę powrotną później na tej samej sesji.
+Mediana obciążenia CPU spadła w 4 z 4 porównań ekranu głównego. Mediana prywatnej pamięci zadeklarowanej wzrosła w 3 z 8 mierzonych stanów. Zestawienie opiera się na zaokrąglonych medianach z tabeli. Pomiary obejmują pierwsze otwarcie sekcji „Informacje” i powrót do niej w tej samej sesji.
 
-W oddzielnym teście, odtwarzacz menu zamknął swój kontekst audio o 15.0 sekund po tym jak go stłumiliśmy. Położenie odtwarzacza wciąż się przesuwało. Unmutting wznowił odtwarzanie w pobliżu oczekiwanej pozycji. Zamknięcie kontekstu audio nie gwarantuje natychmiastowego zmniejszenia wykorzystania pamięci <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Launcher ponownie sprawdza zawieszenie przeglądarki, jeśli oczekujące żądanie uniemożliwiło pierwszą próbę. Podczas pierwszego cyklu minimalizacji i przywracania, launcher zalogował zawieszenie <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 w 0 z 4 działa przed zmianą i 4 z 4 później.
+W osobnym teście odtwarzacz w menu zamknął kontekst dźwięku około 15,0 sekund po wyciszeniu. Pozycja odtwarzania nadal się przesuwała. Po przywróceniu dźwięku utwór był blisko oczekiwanej pozycji. Zamknięcie kontekstu dźwięku nie gwarantuje natychmiastowego spadku zużycia pamięci w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Launcher ponawia próbę wstrzymania przeglądarki, jeśli za pierwszym razem przeszkodziło w tym oczekujące żądanie. Podczas pierwszego cyklu minimalizacji i przywracania okna launcher zarejestrował wstrzymanie <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 w 0 z 4 prób przed zmianą i w 4 z 4 po niej.
 
 <details>
-<summary>Zakres próby i metoda badania</summary>
+<summary>Zakresy wyników i metoda testu</summary>
 
-| Stan launchera | Metric | Poprzedni zakres | Zaktualizowany zakres |
+| Stan launchera | Wskaźnik | Zakres przed aktualizacją | Zakres po aktualizacji |
 | --- | --- | --- | --- |
-| Ekran główny, muzyka włączona | CPU (%) | 35.73–43.33 | 14.98–16.69 |
-| Ekran główny, muzyka włączona | Prywatna pamięć zadeklarowana (MiB) | 290.4–292.3 | 283.9–286.4 |
-| Ekran główny, muzyka wyciszona | CPU (%) | 14.83–17.64 | 9.05–10.45 |
-| Ekran główny, muzyka wyciszona | Prywatna pamięć zadeklarowana (MiB) | 281.9–285.8 | 277.7–284.4 |
-| Informacje, 2–10 s | CPU (%) | 5.07–8.58 | 2.73–5.46 |
-| Informacje, 2–10 s | Prywatna pamięć zadeklarowana (MiB) | 309.8–427.4 | 356.9–423.5 |
-| Informacje, 12–20 s | CPU (%) | 1.76–9.17 | 1.76–8.39 |
-| Informacje, 12–20 s | Prywatna pamięć zadeklarowana (MiB) | 298.9–342.7 | 301.1–329.6 |
-| Okno zminimalizowane po opóźnionym żądaniu | CPU (%) | 0.78–2.50 | 0.16–0.78 |
-| Okno zminimalizowane po opóźnionym żądaniu | Prywatna pamięć zadeklarowana (MiB) | 290.1–297.2 | 253.0–269.5 |
-| Ekran główny, muzyka ponownie włączona | CPU (%) | 38.39–43.54 | 15.14–20.12 |
-| Ekran główny, muzyka ponownie włączona | Prywatna pamięć zadeklarowana (MiB) | 307.4–380.4 | 302.7–394.9 |
-| Informacje, ponowne otwarcie | CPU (%) | 1.09–4.53 | 0.78–3.28 |
-| Informacje, ponowne otwarcie | Prywatna pamięć zadeklarowana (MiB) | 326.8–391.4 | 312.9–316.9 |
-| Ekran główny, muzyka ponownie wyciszona | CPU (%) | 15.29–20.76 | 7.34–10.14 |
-| Ekran główny, muzyka ponownie wyciszona | Prywatna pamięć zadeklarowana (MiB) | 313.6–331.4 | 307.5–316.4 |
+| Ekran główny, muzyka włączona | CPU (%) | 35,73–43,33 | 14,98–16,69 |
+| Ekran główny, muzyka włączona | Prywatna pamięć zadeklarowana (MiB) | 290,4–292,3 | 283,9–286,4 |
+| Ekran główny, muzyka wyciszona | CPU (%) | 14,83–17,64 | 9,05–10,45 |
+| Ekran główny, muzyka wyciszona | Prywatna pamięć zadeklarowana (MiB) | 281,9–285,8 | 277,7–284,4 |
+| Informacje, 2–10 s | CPU (%) | 5,07–8,58 | 2,73–5,46 |
+| Informacje, 2–10 s | Prywatna pamięć zadeklarowana (MiB) | 309,8–427,4 | 356,9–423,5 |
+| Informacje, 12–20 s | CPU (%) | 1,76–9,17 | 1,76–8,39 |
+| Informacje, 12–20 s | Prywatna pamięć zadeklarowana (MiB) | 298,9–342,7 | 301,1–329,6 |
+| Okno zminimalizowane po opóźnionym żądaniu | CPU (%) | 0,78–2,50 | 0,16–0,78 |
+| Okno zminimalizowane po opóźnionym żądaniu | Prywatna pamięć zadeklarowana (MiB) | 290,1–297,2 | 253,0–269,5 |
+| Ekran główny, muzyka ponownie włączona | CPU (%) | 38,39–43,54 | 15,14–20,12 |
+| Ekran główny, muzyka ponownie włączona | Prywatna pamięć zadeklarowana (MiB) | 307,4–380,4 | 302,7–394,9 |
+| Informacje, ponowne otwarcie | CPU (%) | 1,09–4,53 | 0,78–3,28 |
+| Informacje, ponowne otwarcie | Prywatna pamięć zadeklarowana (MiB) | 326,8–391,4 | 312,9–316,9 |
+| Ekran główny, muzyka ponownie wyciszona | CPU (%) | 15,29–20,76 | 7,34–10,14 |
+| Ekran główny, muzyka ponownie wyciszona | Prywatna pamięć zadeklarowana (MiB) | 313,6–331,4 | 307,5–316,4 |
 
-W teście wykorzystano cztery pary biegów, przy czym każda wersja była pierwsza dwa razy. Każdy bieg używał nowego profilu lokalnego. Mierzyliśmy każdy stan domu i zminimalizowane okno przez 10 sekund. Podczas pierwszej wizyty w Information pobraliśmy dwie próbki po 8 sekund każda, od 2 do 10 sekund i od 12 do 20 sekund po otwarciu strony. Pierwsza mutowana próbka rozpoczęła się 17 sekund po zmutowaniu gracza. Aby przetestować powtórkę po zminimalizowaniu okna, skrypt zaplanował symulowaną odpowiedź na 5.1 sekund później. Po przywracaniu okna potwierdziliśmy, że symulowana prośba została zakończona w mniej niż 9 sekund. 10-sekundowa próbka rozpoczęła się dziewięć sekund po minimalizacji.
+Przeprowadziliśmy cztery pary prób. Każda kompilacja dwukrotnie była pierwsza. W każdej próbie użyliśmy nowego profilu lokalnego. Każdy stan ekranu głównego i zminimalizowane okno mierzyliśmy przez 10 sekund. Przy pierwszym otwarciu sekcji „Informacje” pobraliśmy dwie próbki po 8 sekund, od 2 do 10 i od 12 do 20 sekund po otwarciu strony. Pierwszy pomiar po wyciszeniu odtwarzacza rozpoczął się po 17 sekundach. Aby sprawdzić ponowienie próby po zminimalizowaniu okna, skrypt zaplanował symulowaną odpowiedź po 5,1 sekundy. Po przywróceniu okna potwierdziliśmy, że symulowane żądanie zakończyło się w mniej niż dziewięć sekund. Pomiar trwający 10 sekund rozpoczął się dziewięć sekund po minimalizacji.
 
-Po drugie zminimalizować i przywrócić cykl, skrypt mierzył kolejne 10 sekund w każdym stanie podczas odtwarzania muzyki w domu, czytania informacji i powrót do domu z muted muzyki. Pomiary te rozpoczęły się co najmniej 95 sekund po zakończeniu sesji. Ostatnia próbka rozpoczęła się 18 sekund po mutacji.
+Po drugim cyklu minimalizacji i przywracania okna skrypt mierzył przez kolejne 10 sekund każdy z trzech stanów — odtwarzanie muzyki na ekranie głównym, czytanie sekcji „Informacje” i powrót do ekranu głównego z wyciszoną muzyką. Pomiary rozpoczęły się po co najmniej 95 sekundach od początku sesji. Ostatni pomiar rozpoczął się 18 sekund po wyciszeniu.
 
-Pierwsza próbka ekranu domowego rozpoczęła się po 16-sekundowym ogrzaniu. Księgowość pracy <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows obejmowała komendę startową i jej potomków, w tym procesy krótkotrwałe, które rozpoczęły się i zakończyły między kontrolami. Odliczyliśmy czas testu CPU. Dla prywatnych zobowiązań, podsumowaliśmy prywatne bajty procesów dziecka komendy startowej i ich potomków raz na sekundę. Wyklucza to zawijanie poleceń i proces testowy. Wzięliśmy medianę dla każdego przejazdu, a następnie medianę tych czterech wyników. Prywatne commit różni się od pamięci rezydenta. Próbki te mogą ominąć krótkotrwałe procesy i szczyty. Zaokrąglony odczyt CPU z 0.00% nie wyklucza krótkiej aktywności. Wyjście audio było tłumione przez cały czas. Sprawdziliśmy stan gracza i pozycję na torze przed i po każdym pomiarze Home, w tym obie próbki mutowane.
+Pierwszy pomiar ekranu głównego rozpoczął się po rozgrzewce trwającej 16 sekund. Statystyki obiektu zadania w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows obejmowały polecenie uruchamiające oraz wszystkie jego procesy potomne, także te uruchomione i zakończone między odczytami. Odjęliśmy czas CPU samego procesu testowego. Aby ustalić prywatną pamięć zadeklarowaną, raz na sekundę sumowaliśmy prywatne bajty procesów uruchomionych przez polecenie oraz ich potomków. Pominęliśmy proces pośredniczący w uruchomieniu polecenia i proces testowy. Najpierw obliczyliśmy medianę dla każdej próby, a następnie medianę tych czterech wyników. Prywatna pamięć zadeklarowana różni się od pamięci rezydentnej. Próbkowanie może pominąć krótkotrwałe procesy i chwilowe szczyty. Zaokrąglony odczyt CPU równy 0,00% nie wyklucza krótkiej aktywności. Wyjście dźwięku było cały czas wyciszone. Przed każdym pomiarem ekranu głównego i po nim sprawdzaliśmy stan odtwarzacza oraz pozycję w utworze, również w obu próbach z wyciszonym odtwarzaczem.
 
-Przeprowadziliśmy każdą wersję z osobnej, zweryfikowanej kopii na nieaktywnym pulpicie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, aby wyodrębnić wejście wskaźnika. Okno na aktywnym pulpicie może używać różnych zasobów. Zadania podstawowe i warunki zasilania mogą mieć wpływ na pomiary, szczególnie w przypadku pokrywania się zakresów. Wyniki te nie są w stanie przewidzieć szybkości frame gry, całkowitego wykorzystania systemu CPU lub żywotności baterii.
+Każdą kompilację uruchamialiśmy z osobnej zweryfikowanej kopii na nieaktywnym pulpicie systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, aby wykluczyć wpływ ruchów wskaźnika. Okno na aktywnym pulpicie może zużywać inne ilości zasobów. Zadania w tle i warunki zasilania mogą wpływać na pomiary, zwłaszcza gdy zakresy się pokrywają. Wyniki nie pozwalają przewidzieć liczby klatek w grze, całkowitego obciążenia CPU w systemie ani czasu pracy na baterii.
 
 </details>
 
 
 <details>
-<summary>Ile pamięci używa launcher po zmianie strony?</summary>
+<summary>Ile pamięci zużywa launcher po przełączaniu stron?</summary>
 
-W oddzielnym teście warunków skrajnych, uruchomiliśmy każdą wersję dwa razy i odwiedziliśmy dziewięć stron w każdym języku launchera. Rozszerzyliśmy wszystkie 113 wpisów w Informacjach przed powrotem do domu. W obu wersjach użyliśmy tego samego PC i zredukowaliśmy ruch. Nie wymusiliśmy zbiórki śmieci.
+W osobnym teście obciążeniowym każdą kompilację uruchomiliśmy dwukrotnie i odwiedziliśmy dziewięć stron w każdym języku launchera. Przed powrotem do ekranu głównego rozwinęliśmy wszystkie 113 wpisów w sekcji „Informacje”. W obu kompilacjach użyliśmy tego samego komputera PC i ograniczyliśmy animacje. Nie wymuszaliśmy odśmiecania pamięci.
 
-| Kiedy pobraliśmy próbkę | Poprzednia Launcher (MiB) | Aktualizacja launchera (MiB) |
+| Moment pomiaru | Poprzednia wersja launchera (MiB) | Zaktualizowana wersja launchera (MiB) |
 | --- | ---: | ---: |
-| Po 72 wizytach stron | 1,050.5–1,051.0 | 1,076.2–1,098.5 |
-| Po 30 sekundach w domu | 539.1–551.9 | 548.8–556.6 |
-| Po kolejnych 30 sekundach zminimalizowanych | 422.8–431.1 | 402.7–410.9 |
-| 10 sekund po przywróceniu okna | 468.1–477.0 | 475.6–481.8 |
+| Po 72 odwiedzinach stron | 1,050,5–1,051,0 | 1,076,2–1,098,5 |
+| Po 30 sekundach na ekranie głównym | 539,1–551,9 | 548,8–556,6 |
+| Po kolejnych 30 sekundach ze zminimalizowanym oknem | 422,8–431,1 | 402,7–410,9 |
+| 10 sekund po przywróceniu okna | 468,1–477,0 | 475,6–481,8 |
 
-Każdy zakres pokazuje dwie obserwacje prywatnych zobowiązań w całym procesie launchera, w tym <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2. Prywatne commit różni się zarówno od fizycznego wykorzystania RAM jak i wykorzystania pamięci wideo. Obie wersje uwolniły pamięć po powrocie do domu. Zaktualizowana wersja używała więcej zaraz po nawigacji i mniej przy minimalizowaniu. Te krótkie kontrole nie mogą ustalić maksymalnego wykorzystania lub wykluczyć wycieku pamięci.
+Każdy zakres przedstawia dwa pomiary prywatnej pamięci zadeklarowanej przez procesy launchera, w tym <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2. To inna wielkość niż zużycie fizycznej pamięci RAM czy pamięci wideo. Obie kompilacje zwolniły pamięć po powrocie do ekranu głównego. Zaktualizowana kompilacja zużywała więcej pamięci tuż po przełączeniu stron, a mniej po zminimalizowaniu okna. Tak krótkie testy nie pozwalają ustalić szczytowego zużycia ani wykluczyć wycieku pamięci.
 
 </details>
 
 ### Co pozostaje aktywne po wybraniu opcji „Graj”
 
-Wcześniejsza wersja <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Ten test mierzył pamięć rezydenta. Policzył procesy przeglądarki, podczas gdy launcher był otwarty, a pozostała powłoka podczas rozgrywki.
+Wcześniejsza kompilacja dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. W teście zmierzono pamięć rezydentną. Przy otwartym launcherze uwzględniono procesy przeglądarki, a podczas gry pozostałą powłokę.
 
-| Stan | Policzone procesy | Pamięć rezydenta | CPU | GPU |
+| Stan | Uwzględnione procesy | Pamięć rezydentna | CPU | GPU |
 | --- | --- | --- | --- | --- |
-| Widok domu | Skorupa i sześć procesów <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 | 388.5 MiB | 0.36% | 0.07% |
-| Animowane zmiany w karcie | Te same siedem procesów | 486.0 MiB | 2.54% | 3.56% |
-| Zminimalizowane po nawigacji | Te same siedem procesów | 206.5 MiB | 0.03% | 0.00% |
-| Gra | Sama skorupa, 12 próbek | 24.8- 25.9 MiB | — | — |
-| Trening offline | Sama skorupa, 11 próbek | 16.4- 17.6 MiB | — | — |
+| Widoczny ekran główny | Powłoka i sześć procesów <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 | 388,5 MiB | 0,36% | 0,07% |
+| Animowane przełączanie kart | Te same siedem procesów | 486,0 MiB | 2,54% | 3,56% |
+| Okno zminimalizowane po przełączeniu kart | Te same siedem procesów | 206,5 MiB | 0,03% | 0,00% |
+| Podczas gry | Sama powłoka, 12 próbek | 24,8–25,9 MiB | — | — |
+| Trening offline | Sama powłoka, 11 próbek | 16,4–17,6 MiB | — | — |
 
-Pierwsze trzy rzędy obejmują jedno okno do pobierania próbek. Test nawigacyjny przełączył się między dźwiękami, trofeami, kontrolami i wyświetlaczami. W oddzielnym teście startowym, przeglądarka przechodzi proces po rozpoczęciu gry. Ostatnie dwa rzędy wykluczają grę i jej pomocnika. Deska rozdzielcza oznacza, że nie zarejestrowano żadnej wartości. Dodawanie zestawów roboczych może liczyć strony współdzielone więcej niż raz. Liczby te nie mogą ustalić minimalnego wymogu RAM.
+Każdy z pierwszych trzech wierszy obejmuje jeden przedział pomiarowy. Test nawigacji polegał na przełączaniu między sekcjami „Dźwięk”, „Trofea”, „Sterowanie” i „Ekran”. W osobnym teście uruchamiania procesy przeglądarki zakończyły działanie przy starcie gry. Dwa ostatnie wiersze pomijają grę i jej proces pomocniczy. Kreska oznacza brak pomiaru. Sumowanie zestawów roboczych może wielokrotnie uwzględniać te same współdzielone strony pamięci. Liczby te nie pozwalają określić minimalnej ilości RAM.
 
 ### Treść pomocy
 
-We wcześniejszej wersji, wczytanie czterech obrazów pomocy na żądanie zmniejszyło wpis launchera z 4.107.148 do 3.489.252 bajtów. W siedmiu odizolowanych próbkach <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 przy użyciu tej samej lokalizacji, mediana czasu do skonstruowania zawartości pomocy wzrosła z 25.5 do 10.6 ms. Pomiary te wykluczają malarstwo i nie mierzą całkowitego uruchomienia launchera. Pełny tekst licencji pozostaje do przeszukania.
+We wcześniejszej kompilacji wczytywanie na żądanie czterech ilustracji pomocy zmniejszyło dokument początkowy launchera z 4 107 148 do 3 489 252 bajtów. W siedmiu odizolowanych próbach <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 przy tym samym ustawieniu języka mediana czasu tworzenia treści pomocy spadła z 25,5 do 10,6 ms. Pomiary pomijają rysowanie obrazu i nie obejmują całego uruchamiania launchera. Nadal można przeszukiwać pełne teksty licencji.
 
-Inna wersja zmniejszyła dokument wejścia do 3,235,749 bajtów usuwając niewykorzystane ramki demo. Podgląd 29 grudnia używa 3 872,216 bajtów. Zawiera rozszerzony przewodnik, zaktualizowane tłumaczenia, profil dewelopera i tablicę wsparcia. Wcześniejsze pomiary czasu nie obejmują tych zmian.
+W innej kompilacji usunięto nieużywane klatki demonstracyjne, zmniejszając dokument początkowy do 3 235 749 bajtów. W wersji podglądowej z 29 grudnia dokument ma 3 872 216 bajtów. Zawiera rozszerzony poradnik, zaktualizowane tłumaczenia, profil twórcy i tablicę podziękowań. Wcześniejsze pomiary czasu nie obejmują tych zmian.
 
 ## Dane na dysku lokalnym
 
-Planowanie importu? Najpierw sprawdź przestrzeń tymczasową. Poniższe liczby opisują istniejącą bibliotekę. · [Najpierw sprawdź przestrzeń czasową.](Installation.md#sprawdzanie-ilości-miejsca-potrzebnego-do-rozpakowania-archiwum)
+**Planujesz import?** [Najpierw sprawdź miejsce na pliki tymczasowe](Installation.md#sprawdzanie-ilości-miejsca-potrzebnego-do-rozpakowania-archiwum). Poniższe liczby dotyczą istniejącej biblioteki.
 
-Logiczne rozmiary plików w MiB, z jednej biblioteki development 15 grudnia. Wiersze mogą obejmować dane robocze i nakładające się na siebie treści. Duże drzewo robocze PCSB00232 jest specyficzne dla tej biblioteki. Wartości te nie są wielkościami pobierania ani minimalnymi wymaganiami dotyczącymi dysku.
+Logiczne rozmiary plików w MiB z jednej biblioteki używanej podczas prac nad projektem, według stanu na 15 grudnia. Wiersze mogą obejmować dane robocze i częściowo te same pliki. Duży katalog roboczy PCSB00232 jest specyficzny dla tej biblioteki. Wartości nie określają rozmiaru pobieranych plików ani minimalnego miejsca na dysku.
 
-| Wydanie | Podstawa | Łata | Przygotowany z aktualizacją |
+| Wydanie | Wersja podstawowa | Aktualizacja | Po przygotowaniu z aktualizacją |
 |---|---|---|---|
-| PCSB00213 | 2286.6 | 425.1 | 2425.8 |
-| PCSB00232 | 3629.1 | 363.4 | 6410.3 |
-| PCSE00097 | 2239.6 | 380.2 | 2378.6 |
-| PCSG00135 | 2201.8 | 345.8 | 2341.5 |
+| PCSB00213 | 2286,6 | 425,1 | 2425,8 |
+| PCSB00232 | 3629,1 | 363,4 | 6410,3 |
+| PCSE00097 | 2239,6 | 380,2 | 2378,6 |
+| PCSG00135 | 2201,8 | 345,8 | 2341,5 |
 
-Wewnętrzny podgląd 29 grudnia zawiera 1,141 plików o wielkości logicznej 2.28 GiB. Obejmuje to sześć runtimes gry i mniej więcej 1.42 GiB zasobów internetowych launchera, z których większość obciążenia na żądanie. Musisz dostarczyć oryginalne dane gry i oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita oddzielnie. Całość obejmuje tylko folder podglądu. Wewnętrzny Launcher potrzebuje również plików wsparcia poza tym folderem, aby załadować profile i przygotować grę. Zezwalaj na dodatkowe miejsce na oryginalne archiwum, tymczasowe ekstrakcje, oprogramowanie firmowe, aparaty cieniowe i kopie zapasowe. Hard links może zmniejszyć przestrzeń użytą na dysku.
+Wewnętrzna wersja podglądowa z 29 grudnia zawiera 1 141 plików o łącznym rozmiarze logicznym około 2,28 GiB. Obejmuje sześć środowisk wykonawczych gry i około 1,42 GiB zasobów internetowego interfejsu launchera, w większości wczytywanych na żądanie. Oryginalne dane gry i oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita musisz dostarczyć osobno. Suma obejmuje tylko folder wersji podglądowej. Do wczytywania profili i przygotowania gry wewnętrzny launcher potrzebuje też plików pomocniczych spoza tego folderu. Zarezerwuj dodatkowe miejsce na oryginalne archiwum, tymczasowe rozpakowanie, oprogramowanie systemowe, pamięć podręczną shaderów i kopie zapasowe. Dowiązania twarde mogą zmniejszyć zajęte miejsce na dysku.
 
 ## Połączenia sieciowe i powtarzalność testów
 
-Przygotowana gra lokalna działa na Twoim PC bez dedykowanego serwera <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified. Launcher może pobrać oprogramowanie systemowe z <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony i pobrać listę kibiców z <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist. Ta wersja nie ma skonfigurowanego repozytorium aktualizacji. Zewnętrzne przewodniki otwarte w przeglądarce. [Multiplayer](ROADMAP.md#tryb-wieloosobowy) jest planowany, bez potwierdzonej daty uruchomienia. Nie są dostępne żadne pomiary zasobów serwera. · [lista zwolenników](TECHNOLOGY.md#lokalne-dane-i-dostęp-do-sieci)
+Po przygotowaniu możesz grać lokalnie na komputerze PC bez dedykowanego serwera <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified. Launcher może pobrać oprogramowanie systemowe od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony i [listę wspierających](TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci) z <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist. W tej kompilacji nie skonfigurowano repozytorium aktualizacji. Zewnętrzne poradniki otwierają się w przeglądarce. [Tryb wieloosobowy](ROADMAP.md#tryb-wieloosobowy) jest w planach bez potwierdzonej daty uruchomienia. Nie ma pomiarów zużycia zasobów serwera.
 
-Tytuł zapisu ID, patch, wersja, sterownik, rozdzielczość, cap, VSync i tryb zasilania. Ogrzej cienie i powtórz jedną trasę dwa razy. Na 30 FPS rama ma 33.3 ms, na 60 FPS około 16.7 ms. Zmień tylko jedno ustawienie dla porównania. Użyj formularza zgłoszeniowego w przewodniku dla społeczności.
+Zanotuj identyfikator gry, aktualizację, kompilację, sterownik, rozdzielczość, limit klatek, ustawienie VSync i tryb zasilania. Rozgrzej pamięć podręczną shaderów i pokonaj tę samą trasę dwa razy. Przy 30 FPS na klatkę przypada 33,3 ms, a przy 60 FPS około 16,7 ms. W każdym porównaniu zmieniaj tylko jedno ustawienie. Użyj formularza zgłoszeniowego z poradnika społeczności.
 
 ---
 
-[Pierwsze kroki](../README.md#pierwsze-kroki) · [Porównaj ustawienia graficzne](PLAYER.md#grafika-i-wydajność) · [Pomiary udziału](Community.md)
+[Pierwsze kroki](../README.md#pierwsze-kroki) · [Porównaj ustawienia grafiki](PLAYER.md#grafika-i-wydajność) · [Udostępnij wyniki pomiarów](Community.md)
 
 ---
 

@@ -56,7 +56,7 @@ Choose an area to see the most recently updated issues first. These filters use 
 - **An earlier build worked** — [Report a regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Give the last working and earliest failing builds you used. No benchmark is required.
 - **Only a setting changed** — [Compare measurements](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) if you have comparable runs. For a discussion about preferences, use [Show and tell](Community.md#choose-a-channel).
 
-Keep one issue per symptom. If an update coincided with a driver or settings change, mention both. Never risk saves or reinstall an older build solely to complete a report.
+Open a separate issue for each symptom. If an update coincided with a driver or settings change, mention both. Never risk saves or reinstall an older build solely to complete a report.
 
 <details><summary>📆 Example of a regression with a gap in testing</summary>
 
@@ -92,7 +92,7 @@ Enter **A** as the last working build and **C** as the earliest failing build yo
 
 > **[Bug] Audio stops after returning from the pause menu**
 >
-> During a mission I paused, opened Sound and resumed without changing the sliders. I expected dialogue and music to resume together. Music resumed but dialogue stayed silent. This happened once. I have not tried to repeat it.
+> During a mission I paused, opened Sound and resumed without changing the sliders. I expected dialogue and music to resume together. The music resumed, but the dialogue was still missing. This happened once. I have not tried to repeat it.
 
 Add your own build, title ID and game version in the form. Use **Unknown** if the launcher cannot open. Never share game content, firmware, keys, saves, memory dumps, account details or unedited logs.
 

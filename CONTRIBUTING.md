@@ -8,13 +8,13 @@
 
 Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.
 
-Link to the affected section, explain the problem, and suggest a correction. For compatibility questions, include only the title ID and version. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
+Link to the affected section, explain the problem, and suggest a correction. For compatibility questions, the title ID and game version are the only details we need to identify your edition. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
 
-For a documentation pull request, use relative links, keep the summary and roadmap in sync and check the README on a phone and desktop. Keep observed results separate from planned support.
+When preparing a documentation pull request, use relative links and keep the summary and roadmap in sync. Check the README on both a phone and a desktop computer. Keep observed results separate from planned support.
 
 ## Confirm a bug without writing code
 
-Start with [open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you have authorized access to a build, check the original report for the exact edition, version and scene. Skip any step that risks data loss. Reply to the original thread with one of these outcomes.
+Start with [open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you have authorized access to a build, check the original report for the exact edition, version and scene. Skip any step that risks data loss. Post your result in the original thread using one of the options below.
 
 | Outcome | What to add |
 | --- | --- |
@@ -22,7 +22,7 @@ Start with [open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Ais
 | Not observed | Same details plus any differences in settings or hardware |
 | Unable to test | Mention a blocker only if you can clarify the report |
 
-One unsuccessful attempt does not establish a fix. For changes to the documentation or a future patch, reference the issue number in the pull request. [Reporting guide](docs/Reports.md).
+If you can’t reproduce a bug on your first attempt, it may still be present. When proposing a documentation change or a patch, include the issue number in the pull request. [Reporting guide](docs/Reports.md).
 
 ## Triage reports and suggestions
 

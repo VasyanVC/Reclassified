@@ -4,7 +4,7 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-**[<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) develops <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified with AI assistance.** <picture><img src="glm-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GLM (<picture><img src="zcode-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ZCode) helped establish the technical foundation. <picture><img src="deepseek-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek (<picture><img src="opencode-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;OpenCode) provided most of the subsequent assistance with testing and improvements. <picture><img src="chatgpt-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ChatGPT (<picture><img src="codex-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Codex) also helped with individual tasks. The developer reviews changes and makes release decisions.
+**[<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) develops <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified with AI assistance.** <picture><img src="glm-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GLM (<picture><img src="zcode-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ZCode) helped establish the technical foundation. <picture><img src="deepseek-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek (<picture><img src="opencode-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;OpenCode) was the main tool for testing and refining the project. <picture><img src="chatgpt-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ChatGPT (<picture><img src="codex-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Codex) helped with specific tasks. The developer reviews changes and makes release decisions.
 
 ## Tools and responsibilities
 
@@ -24,7 +24,7 @@ The table identifies the tools documented in the launcher’s **Information** pa
 | Who developed the recompiler | See [<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ and its contributors](Projects.md#project-nativ-contributors) for the upstream work behind the port. |
 | Which tools helped with a change | Check the pull request’s **Sources and AI assistance** section for the tool, affected files and verification steps. |
 
-A provider profile identifies the organization behind a tool. A commit credit identifies work on a particular change. The [full credits](Projects.md#credits) also cover research and upstream work that happened outside this repository.
+A provider’s profile identifies the organization behind a tool. Commit credits identify the people who worked on a specific change. The [full credits](Projects.md#credits) also cover research and upstream work that happened outside this repository.
 
 ## What runs on your PC
 
@@ -36,7 +36,7 @@ The launcher does not send your inputs, profiles, saves or trophy records to the
 
 [📦 Package checks](Editions.md#how-to-read-the-results) · [🎮 Gameplay milestones](Community.md#which-test-stage-should-i-choose) · [📊 Measured performance](Performance.md#choose-a-test)
 
-A suggestion from a model is a starting point for a change. The project records separate evidence for different questions.
+A model’s suggestion is a starting point. Each claim needs its own supporting evidence.
 
 | Question | Evidence |
 | --- | --- |

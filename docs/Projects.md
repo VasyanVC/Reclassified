@@ -19,7 +19,7 @@ See the [component notices](NOTICES.txt) for licensing details. The project is i
 
 ## How other projects approach the problem
 
-These references describe other implementations. Listing a project here does not imply shared code, compatibility, endorsement or affiliation.
+These projects illustrate different approaches to recompilation, decompilation and emulation. Listing a project here does not imply shared code, compatibility, endorsement or affiliation.
 
 | Question | Further reading |
 | --- | --- |

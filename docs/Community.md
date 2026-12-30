@@ -37,7 +37,7 @@ Pick your edition and version in the [setup guide](Setup.md#choose-your-copy). C
 
 ### Which test stage should I choose?
 
-Choose the furthest point you personally observed. A short test is useful even if you stopped by choice.
+Choose the last stage you reached yourself. Even a short test is useful if you chose to stop early.
 
 | What you confirmed | Select in the form | Reports |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Choose the furthest point you personally observed. A short test is useful even i
 | You finished the entire campaign on this edition and version | **Full campaign completed** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
 | You checked a separate feature, such as a profile transfer | **Other check** | [Search](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
 
-<sub>Each search looks for the stage name in open and closed compatibility reports. Add your title ID and version (for example, <code>PCSB00232 1.02</code>) to narrow the results. An empty search means no matching reports were found.</sub>
+<sub>Each link searches for the stage name in open and closed compatibility reports. Add your title ID and version (for example, <code>PCSB00232 1.02</code>) to narrow the results. If the search returns no results, no reports matched your query.</sub>
 
 *Example* · “I entered Operation 1, moved around and paused. I ended the session there.” Choose **Mission or mode entered** and state where you stopped.
 

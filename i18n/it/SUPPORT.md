@@ -12,130 +12,130 @@
 
 ## Soluzioni per sintomo
 
-| Cos'e' successo? | Primi passi |
+| Cos’è successo? | Primi passi |
 | --- | --- |
 | Non riesco a selezionare Gioca | [Verifica il motivo del blocco](#perché-il-pulsante-gioca-è-bloccato) · [Errore di importazione o del firmware](#segnalazioni-sulla-configurazione) |
-| Il launcher è vuoto o il gioco non si aprirà | [Controlla la prima finestra](#problemi-di-avvio-e-schermate-nere) |
-| L'immagine sembra sbagliata | [Sfocatura, contorni luminosi o ritagli](#verifiche-visive) · [Movimento irregolare](docs/PLAYER.md#grafica-e-prestazioni) |
-| Un pulsante si comporta inaspettatamente | [Input doppi o indicazioni a schermo che cambiano](#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Rilevamento del controller](#verifiche-dei-dispositivi-di-input) |
-| Il suono manca o fuori dalla sincronizzazione | [Dialoghi, filmati e interruzioni audio](#audio-e-filmati) · [Correzione del ritardo audio](docs/PLAYER.md#correzione-del-ritardo-audio) |
-| Il progresso sembra mancare | [Controlla il tuo profilo prima di salvare di nuovo](docs/Profiles.md#progressi-mancanti) |
+| La finestra del launcher è vuota o il gioco non si avvia | [Controlla la prima finestra](#problemi-di-avvio-e-schermate-nere) |
+| L’immagine presenta anomalie | [Sfocatura, contorni luminosi o ritagli](#verifiche-visive) · [Movimento irregolare](docs/PLAYER.md#grafica-e-prestazioni) |
+| Un pulsante non si comporta come previsto | [Input doppi o indicazioni a schermo che cambiano](#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Rilevamento del controller](#verifiche-dei-dispositivi-di-input) |
+| L’audio è assente o fuori sincrono | [Dialoghi, filmati e interruzioni audio](#audio-e-filmati) · [Correzione ritardo audio](docs/PLAYER.md#correzione-ritardo-audio) |
+| I progressi sembrano scomparsi | [Controlla il tuo profilo prima di salvare di nuovo](docs/Profiles.md#progressi-mancanti) |
 
 ## Trova una risposta
 
 | Domanda | Guida |
 | --- | --- |
-| C'è un download? | [Disponibilità e FAQ](#domande-frequenti) |
+| Posso scaricare il gioco? | [Disponibilità e FAQ](#domande-frequenti) |
 | Di quale edizione ho bisogno? | [Trova la lingua, l’ID del titolo e la versione](docs/Editions.md#cerca-una-lingua-del-gioco) |
-| Perché il launcher e il gioco utilizzano lingue diverse? | [Controllare entrambe le impostazioni della lingua](docs/Editions.md#quale-impostazione-linguistica-dovrei-cambiare) |
-| Perché il launcher compila ombrelli? | [Codice del gioco e preparazione grafica](docs/TECHNOLOGY.md#cosa-viene-compilato-sul-mio-pc) |
-| Come importare una copia? | [Installazione e software di sistema](docs/Installation.md) |
-| Setup si è fermato mentre stavo creando un giocatore | [Riprendi o annulla la configurazione del profilo](docs/Profiles.md#riprendi-la-configurazione-del-profilo) |
-| Il mio soprannome è scomparso o un rinominato non è riuscito | [Controllare il nome salvato e gli strumenti del profilo](docs/Profiles.md#riprendi-la-configurazione-del-profilo) · [Segnala un problema con il profilo](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) |
-| Ho bisogno di una nuova versione, patch di gioco o firmware? | [Identifica l’aggiornamento e proteggi i salvataggi](docs/Installation.md#aggiornamenti) |
-| Perché l'elenco dei supporter è vuoto o non aggiornato? | [Controlla la bacheca dei sostenitori e la connessione](#bacheca-dei-sostenitori) |
-| Posso tenere i passaggi di configurazione offline? | [Ottieni la lista di controllo e un modulo di segnalazione vuoto](docs/Setup.md#crea-ununica-lista-di-controllo) |
-| Come posso trasferirmi in un altro PC? | [Trasferire un giocatore](docs/Profiles.md#trasferire-il-profilo-su-un-altro-pc) · [Verifica il file ZIP](docs/Profiles.md#verifica-il-file-zip-prima-dellimportazione) · [Verificare i progressi](docs/Profiles.md#verificare-il-trasferimento) |
-| Un reset rimuoverà il mio layout HUD? | [Confronta le opzioni di ripristino](docs/Profiles.md#prima-di-azzerare-i-progressi) |
+| Perché il launcher e il gioco utilizzano lingue diverse? | [Verifica entrambe le impostazioni della lingua](docs/Editions.md#quale-impostazione-della-lingua-devo-cambiare) |
+| Perché il launcher compila gli shader? | [Codice del gioco e preparazione grafica](docs/TECHNOLOGY.md#cosa-viene-compilato-sul-mio-pc) |
+| Come posso importare una copia? | [Installazione e software di sistema](docs/Installation.md) |
+| La configurazione si è interrotta mentre creavo un giocatore | [Riprendi o annulla la configurazione del profilo](docs/Profiles.md#riprendi-la-configurazione-del-profilo) |
+| Il mio soprannome è scomparso o non riesco a cambiarlo | [Controlla il nome salvato e gli strumenti del profilo](docs/Profiles.md#riprendi-la-configurazione-del-profilo) · [Segnala un problema con il profilo](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) |
+| Mi serve una nuova build, una patch del gioco o un aggiornamento del firmware? | [Identifica l’aggiornamento e proteggi i salvataggi](docs/Installation.md#aggiornamenti) |
+| Perché l’elenco dei sostenitori è vuoto o non aggiornato? | [Controlla la bacheca dei sostenitori e la connessione](#bacheca-dei-sostenitori) |
+| Posso consultare le istruzioni di configurazione offline? | [Ottieni la lista di controllo e un modulo di segnalazione vuoto](docs/Setup.md#crea-ununica-lista-di-controllo) |
+| Come passo a un altro PC? | [Trasferire un giocatore](docs/Profiles.md#trasferire-il-profilo-su-un-altro-pc) · [Verifica il file ZIP](docs/Profiles.md#verifica-il-file-zip-prima-dellimportazione) · [Verificare i progressi](docs/Profiles.md#verificare-il-trasferimento) |
+| Se azzero i progressi perdo il layout dell’HUD? | [Confronta le opzioni di ripristino](docs/Profiles.md#prima-di-azzerare-i-progressi) |
 | Dove sono i miei salvataggi e i miei trofei? | [Profili e backup](docs/Profiles.md) |
-| Come faccio a cambiare il legame di sovrapposizione? | [Overlay in gioco](docs/PLAYER.md#overlay-in-gioco) |
-| Cosa significano i numeri delle prestazioni? | [Metodologia dei benchmark](docs/Performance.md) |
-| Dov'è un ambiente? | [Filtra l'indice delle impostazioni](docs/Settings.csv) |
-| Quali sono le caratteristiche previste? | [Piano di sviluppo](docs/ROADMAP.md) |
+| Come cambio la scorciatoia dell’overlay? | [Overlay in gioco](docs/PLAYER.md#overlay-in-gioco) |
+| Cosa indicano i dati sulle prestazioni? | [Metodologia dei benchmark](docs/Performance.md) |
+| Dove trovo un’impostazione? | [Filtra l’indice delle impostazioni](docs/Settings.csv) |
+| Quali funzioni sono in programma? | [Piano di sviluppo](docs/ROADMAP.md) |
 
 ## Scegli un modulo di segnalazione
 
-Ricerca di problemi per sintomo prima. Aggiungi il ID del titolo e la versione di gioco se li conosci. Selezionare Nuovo problema e scegliere il modulo corrispondente. Se non è possibile accedere a Emissioni, mantenere una bozza locale. Lasciare le informazioni personali.
+Cerca prima il sintomo in Issues. Se li conosci, aggiungi l’ID del titolo e la versione del gioco. Seleziona New issue e scegli il modulo pertinente. Se non hai accesso a Issues, conserva una bozza in locale. Ometti i dati personali.
 
-| Cos'e' successo? | Formulario | Che cosa aiuta la maggior parte |
+| Che cosa è successo? | Modulo | Informazioni più utili |
 | --- | --- | --- |
-| Manca un salvataggio, un trofeo o un profilo | [Salvataggi e profili](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Controllare prima di scrivere nuovi dati](docs/Profiles.md#progressi-mancanti) |
-| Un incidente, congelare o altro difetto | [Segnalare un errore](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) | [Primi sintomi e segnalazione sicura](docs/Reports.md) |
-| Una guida è sbagliata o un link è rotto | [Feedback sulla documentazione](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) | Pagine, titolo e correzione proposta |
-| Importazione, controlli o lancio non possono essere finiti | [Configurazione del gioco e primo avvio](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) | Primo passo e formato sorgente senza successo · [Primo passo senza successo](#segnalazioni-sulla-configurazione) |
-| Lingua inglese, traduzione o caratteri mancanti | [Problema di lingua o di testo](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) | [Controlla la lingua e l'edizione](docs/Feedback.md#segnala-un-problema-linguistico) |
-| Il suono cade fuori o un film cade fuori dalla sincronizzazione | [Riproduzione di audio e filmati](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | [Identificare la scena e l'output](#audio-e-filmati) |
-| Un dispositivo, vincolante o prompt si comporta in modo errato | [Controlli e report dei dispositivi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | Controllare le fasi di ingresso e descrivere la prima differenza · [Verifica le fasi di elaborazione dell’input](#verifiche-dei-dispositivi-di-input) |
-| Una scena, un'icona o un menu sembra sbagliato | [Difetto grafico o dell’HUD](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) | Controlli visivi e scena esatta · [Verifiche visive](#verifiche-visive) |
-| Hai misurato due configurazioni | [Confronto delle prestazioni](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) | [Stessa scena e condizioni di campionamento](docs/Comparison.md) |
+| Manca un salvataggio, un trofeo o un profilo | [Salvataggi e profili](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Verifica prima di scrivere nuovi dati](docs/Profiles.md#progressi-mancanti) |
+| Chiusura improvvisa, blocco o altro malfunzionamento | [Segnalare un errore](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) | [Primi sintomi e segnalazione sicura](docs/Reports.md) |
+| Una guida contiene un errore o un link non funziona | [Feedback sulla documentazione](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) | Pagina, titolo e correzione proposta |
+| L’importazione, le verifiche o l’avvio non giungono a termine | [Configurazione del gioco e primo avvio](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) | [Primo passaggio non riuscito](#segnalazioni-sulla-configurazione) e formato di origine |
+| Lingua errata, errore di traduzione o caratteri mancanti | [Problema di lingua o di testo](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) | [Controlla la lingua e l’edizione](docs/Feedback.md#segnala-un-problema-linguistico) |
+| L’audio si interrompe o un filmato perde la sincronizzazione | [Riproduzione di audio e filmati](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | [Identifica la scena e l’uscita audio](#audio-e-filmati) |
+| Un dispositivo, un comando assegnato o un’indicazione a schermo non funziona come previsto | [Segnalazione su comandi e dispositivi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Verifica le fasi di elaborazione dell’input](#verifiche-dei-dispositivi-di-input) e descrivi la prima differenza |
+| Anomalie in una scena, un’icona o un menu | [Difetto grafico o dell’HUD](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) | [Controlli visivi e scena esatta](#verifiche-visive) |
+| Hai misurato due configurazioni | [Confronto delle prestazioni](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) | [Stessa scena e stesse condizioni di campionamento](docs/Comparison.md) |
 | Una funzione ha smesso di funzionare dopo un aggiornamento | [Regressione dopo un aggiornamento](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) | [Ultima versione funzionante e prima versione con il problema](docs/Comparison.md#quando-una-versione-presenta-una-regressione) |
-| Stai condividendo un risultato di test strutturato | [Rapporto di prova versione privata](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml) | Passi e comportamento atteso |
-| Un compito mancante o difficile | [Richiesta di una funzionalità](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | [Esigenza del giocatore e risultato verificabile](#richieste-di-funzionalità) |
+| Vuoi condividere i risultati di un test in formato strutturato | [Resoconto del test di una build privata](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml) | Passaggi e comportamento previsto |
+| Un’operazione è impossibile o difficile da eseguire | [Richiesta di una funzionalità](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | [Esigenza del giocatore e risultato verificabile](#richieste-di-funzionalità) |
 
-Se un difetto grafico è anche una regressione, file un rapporto di regressione e includere i controlli visivi. Chiunque abbia accesso al repository può leggere problemi, commenti e allegati. Descrivere il problema senza condividere i file da quella versione. Per le relazioni sensibili, seguire la [politica di sicurezza](SECURITY.md).
+Se il difetto grafico è anche una regressione, invia una sola segnalazione di regressione includendo le verifiche visive. Chiunque abbia accesso al repository può leggere segnalazioni, commenti e allegati. Descrivi il problema senza condividere file della build. Per le segnalazioni riservate segui la [politica di sicurezza](SECURITY.md).
 
 ## Segnalazioni sulla configurazione
 
-Utilizzare il proprio gioco legalmente acquistato e ufficiale, software di sistema <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. L'obiettivo è 3.74 o più tardi. Questa versione accetta solo 3.74. Se una PUP fallisce la verifica, segnala la versione e se la dimensione del file e <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 corrispondono. Tenere il file privato. · [software di sistema PS Vita ufficiale, non modificato](docs/Installation.md#4-configura-il-software-di-sistema)
+Usa la tua copia del gioco acquistata legalmente e [il software di sistema ufficiale di <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita senza modifiche](docs/Installation.md#4-configura-il-software-di-sistema). L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74. Se la verifica di un PUP fallisce, indica la versione e specifica se la dimensione del file e il valore <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 corrispondevano a quelli previsti. Non condividere il file.
 
-Inizia con la lista di controllo per la tua edizione. Segnala il primo passo che non è riuscito, anche se il sintomo finale è un pulsante Play non disponibile. · [checklist per la tua edizione](docs/Setup.md)
+Parti dalla [lista di controllo per la tua edizione](docs/Setup.md). Segnala il primo passaggio non riuscito, anche se alla fine l’unico sintomo è il pulsante Gioca disabilitato.
 
 ### Perché il pulsante Gioca è bloccato?
 
-La serratura si sgombera quando il launcher riconosce sia il software di gioco e di sistema e termina la preparazione di shader. Controllare le due righe sotto Giocare in ordine.
+Il pulsante si sblocca quando il launcher riconosce sia il gioco sia il software di sistema e termina la preparazione degli shader. Controlla in ordine le due righe sotto Gioca.
 
-| Che cosa vedi | Prossimo passo | Se fallisce ancora |
+| Che cosa vedi | Passaggio successivo | Se il problema persiste |
 | --- | --- | --- |
-| La configurazione del gioco è incompleta | Controllare il gioco di base e il software di patch e sistema opzionale separatamente. Dopo l'aggiunta di file o la scelta di una lingua, selezionare Controllare e applicare. Senza modifiche in sospeso, utilizzare Check. · [gioco base e patch opzionale](docs/Installation.md#3-importa-il-gioco) · [software di sistema](docs/Installation.md#4-configura-il-software-di-sistema) | Per le importazioni, includere il formato, gli ID del titolo e lo spazio libero sulle unità temporanee e librerie. |
-| Il launcher non può confermare il risultato | Controllare il profilo attivo e la selezione salvata prima di ripetere l'azione. · [profilo attivo e selezione salvata](docs/Profiles.md#riprendi-la-configurazione-del-profilo) | Se lo stesso passo ti blocca di nuovo, segnala l'ultima azione e il messaggio che hai visto. |
-| La cartella del software di sistema esiste ma la configurazione chiede ancora una PUP | [Reinstallare da <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o selezionare l'originale 3.74 PUP](docs/Installation.md#4-configura-il-software-di-sistema). Il launcher controlla tre file richiesti all'interno dell'installazione. | Conserva la cartella esistente. Indica la versione del launcher, il metodo usato e il messaggio visualizzato. Ometti i percorsi locali. |
-| Il setup è completo e la preparazione del shader è disponibile | Avviare la preparazione dell'ombrellone. Un autista o il cambio di edizione può richiedere un altro passaggio. · [cambio del driver o dell’edizione](docs/Installation.md#aggiornamenti) | Notare lo GPU, il driver e l'ultimo progresso visibile. |
-| La preparazione Shader è in esecuzione e il suo pulsante è disabilitato | Il pulsante rimane disattivato mentre il lavoro è in corso. | Se il progresso si ferma, includere quanto tempo il display è rimasto invariato e se il launcher ha risposto. |
-| <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows segnala l'errore 183 durante la preparazione | Controllare se è disponibile una libreria spostata di recente o un'unità esterna. Conservare i file esistenti e i link delle cartelle. Un obiettivo mancante per una cartella di cattura opzionale non dovrebbe più bloccare Play. | Segnala il problema di installazione sotto la preparazione di Shader. Includere il codice di errore e l'ultimo passo che ha funzionato. Ridurre i percorsi personali. · [Segnala il problema di configurazione](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) |
-| Entrambe le righe sono complete ma la serratura rimane | Controllare l'edizione attiva e la versione prima di cambiare le impostazioni. | Segnala entrambi gli stati di riga e qualsiasi messaggio vicino a Play. |
-| Il gioco è sbloccato ma il gioco non appare mai | Si noti se si apre una finestra e se si sente il suono. | [Trova il sintomo di avvio corrispondente](#problemi-di-avvio-e-schermate-nere). |
+| La configurazione del gioco è incompleta | Verifica separatamente il [gioco base con l’eventuale patch](docs/Installation.md#3-importa-il-gioco) e il [software di sistema](docs/Installation.md#4-configura-il-software-di-sistema). Dopo aver aggiunto file o scelto una lingua, seleziona Verifica e applica. Se non ci sono modifiche in sospeso, usa Verifica. | Indica quale indicatore segnala l’errore. Per le importazioni includi formato, ID dei titoli e spazio disponibile sulle unità usate per i file temporanei e per la libreria. |
+| Il launcher non riesce a confermare il risultato | Attendi l’aggiornamento dello stato. Verifica il [profilo attivo e la selezione salvata](docs/Profiles.md#riprendi-la-configurazione-del-profilo) prima di ripetere l’operazione. | Se ti blocchi di nuovo nello stesso punto, indica l’ultima azione e il messaggio visualizzato. |
+| La cartella del software di sistema esiste, ma la configurazione richiede ancora un PUP | [Reinstalla il software da <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o seleziona il PUP originale della versione 3.74](docs/Installation.md#4-configura-il-software-di-sistema). Il launcher verifica tre file necessari all’interno dell’installazione. | Conserva la cartella esistente. Indica la versione del launcher, il metodo usato e il messaggio visualizzato. Ometti i percorsi locali. |
+| La configurazione è completa e puoi preparare gli shader | Avvia la preparazione degli shader. Un [cambio del driver o dell’edizione](docs/Installation.md#aggiornamenti) può richiedere di ripeterla. | Annota la GPU, il driver e l’ultimo stato di avanzamento visibile. |
+| La preparazione degli shader è in corso e il pulsante è disabilitato | Attendi il completamento della procedura in corso. Il pulsante rimane disabilitato fino al termine. | Se l’avanzamento si interrompe, indica per quanto tempo la schermata è rimasta invariata e se il launcher rispondeva ai comandi. |
+| <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows segnala l’errore 183 durante la preparazione | Controlla se una libreria che hai spostato di recente o un’unità esterna è accessibile. Conserva i file e i collegamenti alle cartelle esistenti. Se manca la destinazione di una cartella di acquisizione facoltativa, Gioca non dovrebbe più bloccarsi. | [Segnala il problema di configurazione](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) scegliendo Shader preparation. Indica il codice di errore e l’ultimo passaggio riuscito. Oscura i percorsi personali. |
+| Entrambe le righe risultano complete, ma il pulsante resta bloccato | Prima di modificare le impostazioni controlla l’edizione e la versione attive. | Indica lo stato di entrambe le righe e gli eventuali messaggi accanto a Gioca. |
+| Gioca è abilitato, ma la finestra del gioco non compare | Nota se si apre una finestra e se senti l’audio. | [Cerca il sintomo corrispondente all’avvio](#problemi-di-avvio-e-schermate-nere). |
 
-Utilizzare problemi → Nuovo numero → Configurazione del gioco e primo lancio se i problemi sono disponibili. Se l'importazione si è fermata prima del rilevamento, scegliere Sconosciuto. Non inviare file, percorsi completi, account o registri. Per un errore nella lista di controllo stesso, scegli il feedback della documentazione.
+Se hai accesso a Issues, usa Issues → New issue → Game setup and first launch. Se l’importazione si è interrotta prima del rilevamento, scegli Unknown. Non inviare file, percorsi completi, account o registri. Per un errore nella lista di controllo scegli Documentation feedback.
 
 ### Problemi di avvio e schermate nere
 
-**Quale finestra hai visto l'ultima volta?** Uno schermo nero da solo non ci dice se il gioco si è schiantato. Usa la partita più vicina qui sotto. Se una versione precedente ha funzionato alle stesse condizioni, [segnalare una regressione](docs/Reports.md#prima-funzionava) invece di aprire due problemi.
+**Qual è l’ultima finestra che hai visto?** Una schermata nera da sola non basta a stabilire se il gioco si sia chiuso in modo anomalo. Scegli il caso più simile tra quelli elencati di seguito. Se una build precedente funzionava nelle stesse condizioni, [segnala una regressione](docs/Reports.md#prima-funzionava) senza aprire due segnalazioni.
 
-| Che cosa hai osservato | Cosa controllare o includere | Dove denunciarlo |
+| Che cosa hai osservato | Cosa controllare o includere | Dove segnalarlo |
 | --- | --- | --- |
-| 🪟 Il launcher si apre ma i suoi menu non appaiono mai | Controllare il requisito [<picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#requisiti). Menzione se i controlli del launcher sono apparsi. | Configurazione → Finestra o menu del launcher · [Installazione](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) |
-| 📂 <picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ segnala i file mancanti, o i profili smettere di caricare dopo una mossa | Inizia dall'installazione originale e completa. La cartella di anteprima da sola non può caricare un giocatore. Tenere intatti i profili e i backup. Menzione quale cartella hai spostato, senza condividere un percorso personale. | Configurazione → Finestra o menu del launcher · [Installazione](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) |
-| ▶️ Il gioco era disponibile, ma non è apparso nessuna finestra di gioco | Notare l'ultimo messaggio sotto Play e se il launcher è rimasto aperto o restituito. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → Gioca o prima finestra |
-| 🔊 La finestra di gioco rimane nera, ma il feedback del suono o del menu continua | Si noti ciò che si poteva sentire, se avete mai visto un'immagine, e la modalità GPU e visualizzazione in uso. | [Grafica](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → Schermo nero con feedback audio o input |
-| ⏳ La prima finestra rimane vuota senza alcun chiaro segno di progresso | Date il tempo approssimativo che avete aspettato. Se l'audio è stato disattivato, dire così. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → Gioca o prima finestra |
-| 🚪 La finestra di gioco si è chiusa inaspettatamente | Identificare l'ultima schermata che hai visto e se il launcher è tornato. Includi qualsiasi messaggio di errore breve e reciso. | [Bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) → Crash o uscita inaspettata |
+| 🪟 Il launcher si apre, ma i menu non compaiono | Verifica il [requisito relativo a <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#requisiti). Specifica se sono comparsi comandi del launcher. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 📂 <picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ segnala file mancanti o i profili non si caricano più dopo uno spostamento | Avvia il launcher dall’installazione originale completa. La sola cartella di anteprima non basta per caricare un giocatore. Lascia intatti profili e backup. Indica quale cartella hai spostato senza condividere percorsi personali. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| ▶️ Gioca era disponibile, ma non è comparsa la finestra del gioco | Annota l’ultimo messaggio sotto Gioca e indica se il launcher è rimasto aperto o è ricomparso. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
+| 🔊 La finestra del gioco resta nera, ma si sente l’audio o il menu risponde ai comandi | Indica cosa sentivi, se è mai comparsa un’immagine, la GPU e la modalità dello schermo in uso. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
+| ⏳ La prima finestra resta vuota senza segni evidenti di avanzamento | Indica all’incirca quanto hai atteso. Se l’audio era disattivato, specificalo. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
+| 🚪 La finestra del gioco si è chiusa all’improvviso | Indica l’ultima schermata che hai visto e se il launcher è ricomparso. Riporta eventuali brevi messaggi di errore dopo aver oscurato i dati sensibili. | [Bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) → **Crash or unexpected exit** |
 
-<sub>[Cerca segnalazioni precedenti di schermate nere](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22black+screen%22+sort%3Aupdated-desc) · [Verifica un problema durante un filmato](#audio-e-filmati) · [Salvare un report offline](docs/Community.md#modello-di-segnalazione)</sub>
+<sub>[Cerca segnalazioni precedenti di schermate nere](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22black+screen%22+sort%3Aupdated-desc) · [Verifica un problema durante un filmato](#audio-e-filmati) · [Salvare una segnalazione offline](docs/Community.md#modello-di-segnalazione)</sub>
 
-*Esempio* · “Ho selezionato Play. La finestra di gioco rimase nera per circa 30 secondi. Ho sentito la musica del menu e un suono quando ho spostato la selezione. La finestra è rimasta aperta.”
+*Esempio* · “Ho selezionato Gioca. La finestra del gioco è rimasta nera per circa 30 secondi. Sentivo la musica del menu e un suono quando spostavo la selezione. La finestra è rimasta aperta.”
 
-Non navigare in modo cieco, resettare il profilo o eliminare i salva per riprodurre il problema.
+Basta un’osservazione. Non navigare nei menu alla cieca, non azzerare il profilo e non eliminare i salvataggi per riprodurre il problema.
 
 ## Verifiche dei dispositivi di input
 
-Utilizzare un profilo di prova separato se è necessario modificare una configurazione di lavoro. Registra la versione e, se noto, il ID del titolo e la versione di gioco. Scegliere Non applicabile se non hai selezionato un gioco o Sconosciuto se il rilevamento non è riuscito. Se il modulo ha un'unica opzione per entrambi, selezionalo e spiega dove ti sei fermato.
+Se devi modificare una configurazione funzionante, usa un profilo di prova separato. Annota la build e, se li conosci, l’ID del titolo e la versione del gioco. Scegli Not applicable se non hai selezionato un gioco o Unknown se il rilevamento non è riuscito. Se il modulo prevede un’unica opzione per entrambi i casi, selezionala e spiega a che punto ti sei fermato.
 
 | Fase | Cosa controllare | Cosa includere |
 | --- | --- | --- |
-| Rilevazione | Il launcher vede il dispositivo prima di giocare? | Indica il modello, il tipo di connessione ed eventuali software di rimappatura dei comandi. Ometti gli identificativi dei dispositivi. |
-| Assegnazione | L'azione salvata corrisponde al tuo input? | Modalità attiva, azione assegnata e se sopravvive a un riavvio. |
-| Prompt | L'azione funziona mentre appare il simbolo sbagliato? | Il layout del simbolo selezionato, la lingua e l'ultimo dispositivo attivo. |
-| Overlay | Il suggerimento corrisponde alla scorciatoia assegnata? | Controllare il profilo attivo e utilizzare un pulsante chiave o controller. I pulsanti del mouse e gli assi del bastone non possono attivare l'overlay. |
-| Feedback | Un'azione funziona senza la sua risposta fisica prevista? | Descrivi la vibrazione o il movimento separatamente. La rilevazione da sola non conferma né una. |
+| Rilevamento | Il launcher rileva il dispositivo prima di avviare il gioco? | Indica il modello, il tipo di connessione ed eventuali software di rimappatura dei comandi. Ometti gli identificativi dei dispositivi. |
+| Assegnazione | L’azione salvata corrisponde al comando che hai usato? | Indica la modalità attiva, l’azione assegnata e se l’assegnazione viene mantenuta dopo un riavvio. |
+| Indicazione | L’azione funziona anche se compare il simbolo sbagliato? | Layout dei simboli selezionato, lingua e ultimo dispositivo attivo. |
+| Overlay | Il suggerimento corrisponde alla scorciatoia assegnata? | Controlla il profilo attivo e usa un tasto della tastiera o un pulsante del controller. I pulsanti del mouse e gli assi delle levette non possono aprire o chiudere l’overlay. |
+| Feedback | L’azione funziona, ma manca la risposta fisica prevista? | Descrivi separatamente la vibrazione e i comandi di movimento. Il solo rilevamento del dispositivo non conferma il funzionamento di nessuna delle due funzioni. |
 
-Per un simbolo sbagliato con un'azione di lavoro, utilizzare Controls e report del dispositivo. Per un'icona correttamente selezionata che viene ritagliata o disegnata nel posto sbagliato, utilizzare Grafica o difetto HUD. Se una versione precedente ha funzionato, utilizzare una Regressione dopo un rapporto di aggiornamento e includere i dettagli di input.
+Se l’azione funziona ma il simbolo è errato, usa Controls and device report. Se l’icona è quella giusta ma risulta tagliata o fuori posto, usa Graphics or HUD defect. Se una build precedente funzionava, invia una sola segnalazione con Regression after an update e includi i dettagli sui comandi.
 
-[Impostazioni di controllo](docs/PLAYER.md#comandi) · [Dispositivi verificati](docs/PLAYER.md#comandi-nella-versione-di-prova) · [Indice delle impostazioni](docs/Settings.csv)
+[Impostazioni dei comandi](docs/PLAYER.md#comandi) · [Dispositivi verificati](docs/PLAYER.md#comandi-nella-versione-di-prova) · [Indice delle impostazioni](docs/Settings.csv)
 
 ### Input doppi e indicazioni a schermo che cambiano
 
-In un menu con diverse righe, toccare una direzione una volta e rilasciarlo. Tenere la finestra a fuoco e lasciare il mouse ancora. Guarda la selezione e i simboli del pulsante separatamente.
+In un menu con più righe, premi brevemente un comando direzionale una sola volta e rilascialo. Mantieni attiva la finestra e non muovere il mouse. Osserva separatamente la selezione e i simboli dei pulsanti.
 
-| Che cosa vedi | Prossimo controllo |
+| Che cosa vedi | Verifica successiva |
 | --- | --- |
-| La selezione si muove due volte | Ripeti con un solo tocco di tastiera nello stesso menu. Si noti quale dispositivo ripete e se accade nel launcher, il gioco o entrambi. |
-| Una pressa innesca due azioni diverse | In [Controls](docs/PLAYER.md#comandi), confrontare i due incarichi nel profilo attivo. Se si utilizza un ripetitore, verificare se invia anche una chiave della tastiera. |
-| La selezione si muove una volta, ma i simboli commutano | In Auto, prova la tastiera e il controller a sua volta. Si prevede un cambiamento dopo l'accensione dei dispositivi. Notare se i simboli si spostano indietro mentre l'altro dispositivo è inattivo. |
-| L'azione funziona ma il simbolo rimane sbagliato | Confrontare il layout del simbolo selezionato con il prompt. Lasciare il legame di lavoro in atto. |
+| La selezione si muove due volte | Ripeti la prova nello stesso menu premendo una sola volta un tasto della tastiera. Annota quale dispositivo ripete il comando e se il problema si presenta nel launcher, nel gioco o in entrambi. |
+| Una sola pressione attiva due azioni diverse | In [Comandi](docs/PLAYER.md#comandi) confronta le due assegnazioni del profilo attivo. Se usi un software di rimappatura, controlla se invia anche la pressione di un tasto della tastiera. |
+| La selezione si sposta una sola volta, ma i simboli cambiano | In modalità Auto prova a usare prima la tastiera e poi il controller. È normale che i simboli cambino passando da un dispositivo all’altro. Nota se tornano quelli precedenti mentre l’altro dispositivo è inattivo. |
+| L’azione funziona, ma il simbolo resta errato | Confronta il layout dei simboli selezionato con l’indicazione a schermo. Lascia invariata l’assegnazione funzionante. |
 
 [Cerca segnalazioni sui comandi](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Ainput+sort%3Aupdated-desc) · [Segnala un problema con i comandi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
 
-<details><summary>Copia un breve confronto su un problema o un follow-up</summary>
+<details><summary>Copia un breve confronto in una segnalazione o in un commento di aggiornamento</summary>
 
 ```text
 Build e menu o scena:
@@ -151,103 +151,103 @@ Se non hai potuto effettuare un confronto, indica "non testato". Ometti i nomi d
 
 ### Verifiche del controller
 
-**Un pulsante, tre osservazioni.** In un menu è possibile utilizzare in modo sicuro, notare il pulsante fisico, l'azione assegnata in [Controls](docs/PLAYER.md#comandi), e ciò che effettivamente è accaduto. Se l'azione è corretta, ma l'icona differisce, registrare il layout del simbolo. Se una singola pressa si muove due volte, controllare i [doppi ingressi](#input-doppi-e-indicazioni-a-schermo-che-cambiano) prima.
+**Un pulsante, tre osservazioni.** In un menu che puoi usare senza rischi, annota il pulsante fisico, l’azione assegnata in [Comandi](docs/PLAYER.md#comandi) e ciò che è successo. Se l’azione è corretta ma l’icona è diversa, indica il layout dei simboli. Se con una sola pressione la selezione si sposta due volte, verifica prima gli [input doppi](#input-doppi-e-indicazioni-a-schermo-che-cambiano).
 
-**Cerca i rapporti precedenti** · [<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [Vibrazione](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
+**Cerca tra le segnalazioni precedenti** · [<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [Vibrazione](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
 
-Queste ricerche includono questioni chiuse. Una menzione di un dispositivo in un rapporto non dice nulla sul supporto ufficiale.
+Queste ricerche includono le segnalazioni chiuse. La menzione di un dispositivo in una segnalazione non implica che sia supportato ufficialmente.
 
-<details><summary>Il mio controller viene rilevato ma una funzione non riesce</summary>
+<details><summary>Il controller viene rilevato, ma una funzione non risponde</summary>
 
-Iniziare con un pulsante che si utilizza già. Controllare se risponde nel launcher e durante il gioco. Se solo un prompt sembra sbagliato, registrare il layout del simbolo attivo prima di cambiarlo.
+Inizia da un pulsante che usi abitualmente. Controlla se risponde nel launcher e durante la partita. Se è sbagliata solo l’indicazione a schermo, annota il layout dei simboli attivo prima di cambiarlo.
 
 | Sintomo | Un confronto utile |
 | --- | --- |
-| Una singola pressa si muove due volte | Se si utilizza un ripetitore e può tranquillamente fermarlo, confrontare la stessa azione del menu con un solo percorso di input attivo. Ripristinare la configurazione originale in seguito. |
-| Nessuna vibrazione | Con il launcher in messa a fuoco, prova la vibrazione di prova una volta ad una bassa resistenza sopra lo zero. Il pulsante era mancante, disattivato o disponibile? Segnala il tipo di connessione, poi descrivi un evento in-game separatamente. Smettila se l'effetto è scomodo. · [Verifica la vibrazione](docs/PLAYER.md#controller-levette-movimento-e-vibrazione) |
-| Il movimento manca. | Segnala il movimento separatamente dai pulsanti ordinari. Un controller può esporre i pulsanti attraverso uno strato di mappatura senza esporre i suoi sensori. |
-| Solo una connessione funziona | Se si utilizza già sia USB che <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth, confrontare la stessa azione sulla stessa versione e profilo. Lascia le connessioni non testate in bianco nelle tue note. |
+| Con una sola pressione la selezione si sposta due volte | Se usi un software di rimappatura e puoi sospenderlo senza rischi, confronta la stessa azione del menu lasciando attiva una sola sorgente di input. Dopodiché ripristina la configurazione originale. |
+| Nessuna vibrazione | Con la finestra del launcher attiva, usa [Prova vibrazione](docs/PLAYER.md#controller-levette-movimento-e-vibrazione) una sola volta con un’intensità bassa ma superiore a zero. Il pulsante era assente, disabilitato o disponibile? Indica il tipo di connessione, poi descrivi separatamente un evento durante la partita. Interrompi la prova se la vibrazione ti dà fastidio. |
+| Il movimento non viene rilevato | Segnala il movimento separatamente dai normali pulsanti. Un sistema di rimappatura può rendere disponibili i pulsanti del controller senza dare accesso ai sensori. |
+| Funziona un solo tipo di connessione | Se usi già sia USB sia <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth, confronta la stessa azione con la stessa build e lo stesso profilo. Nelle note lascia vuoti i campi delle connessioni che non hai provato. |
 
-**Esempio** · “ <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense sopra USB. Lo stesso pulsante funziona nel launcher e nel gioco. Con la finestra concentrata, l'azione funziona, ma non sento vibrazioni. Non ho testato <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth.”
+**Esempio** · “<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense via USB. Lo stesso pulsante funziona nel launcher e nel gioco. Con la finestra attiva l’azione funziona, ma non sento alcuna vibrazione. Non ho provato il <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth.”
 
 </details>
 
-[Segnala un problema con i comandi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) · [Condividi un test di successo](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)
+[Segnala un problema con i comandi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) · [Condividi l’esito positivo di un test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)
 
 ## Audio e filmati
 
-Tenere la riproduzione a un livello confortevole. Descrivi il primo cambiamento che hai notato. Non è necessario registrare.
+Mantieni il volume a un livello confortevole. Descrivi il primo cambiamento che hai notato. Non serve una registrazione.
 
-<details><summary>🎧 Il suono è scomparso dopo i dispositivi di commutazione</summary>
+<details><summary>🎧 L’audio è scomparso dopo aver cambiato dispositivo</summary>
 
-Controllare quale uscita <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows selezionato. Notare se altre applicazioni ancora giocare attraverso di esso e se il cambiamento è accaduto prima o dopo Play. Se l'anteprima del launcher e il gioco utilizzano uscite diverse, descrivere ciascuno separatamente.
+Controlla quale uscita ha selezionato <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Nota se le altre applicazioni continuano a usarla e se il cambio è avvenuto prima o dopo aver selezionato Gioca. Se l’anteprima del launcher e il gioco usano uscite diverse, descrivile separatamente.
 
-Dopo aver collegato o staccato le cuffie, aprire Audio nell'overlay. Aggiorna l'elenco con le frecce circolari. Auto segue l'output predefinito durante il gioco. Selezionare un dispositivo per nome per continuare a utilizzarlo. In Volume Mixer, controlla l'output del gioco, il volume e lo stato muto per quel dispositivo. [Ulteriori informazioni sull'output e sui tempi](docs/PLAYER.md#audio-campioni-e-sincronizzazione)
+**Dopo aver collegato o scollegato le cuffie**, apri Audio nell’overlay. Aggiorna l’elenco con le frecce circolari. Auto segue l’uscita predefinita durante il gioco. Per continuare a usare un determinato dispositivo, selezionalo per nome. Nel Mixer volume controlla l’uscita del gioco, il volume e se l’audio è disattivato per quel dispositivo. [Altre informazioni sull’uscita e sulla sincronizzazione](docs/PLAYER.md#audio-campioni-e-sincronizzazione)
 
-*Esempio* · “Ho passato dai diffusori a un auricolare <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth durante un film. Altre applicazioni hanno usato l'auricolare. Il film è andato in silenzio, ma il menu successivo aveva il suono.”
+*Esempio* · “Durante un filmato sono passato dagli altoparlanti alle cuffie <picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth. Le altre app usavano le cuffie. L’audio del filmato è scomparso, ma nel menu successivo si sentiva.”
 
-[Segnala un problema audio](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Controllare le impostazioni audio](docs/PLAYER.md#audio-e-sincronizzazione)
+[Segnala un problema audio](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) · [Controlla le impostazioni audio](docs/PLAYER.md#audio-e-sincronizzazione)
 
 </details>
 
-| Osservazione | Controllare prima della segnalazione |
+| Osservazione | Verifiche prima della segnalazione |
 | --- | --- |
-| Il dialogo è silenzioso ma la musica suona | Controllare i livelli di master e dialogo separatamente. Identificare la lingua di gioco selezionata e il ID del titolo. |
-| Un campione di menu differisce da una missione | Il campione vocale è russo nell'interfaccia russa e inglese altrimenti. Il dialogo nel gioco dipende dall'edizione e dalla lingua di gioco selezionata. Per il testo errato, utilizzare il feedback della lingua. · [osservazioni sulla lingua](docs/Feedback.md#segnala-un-problema-linguistico) |
-| La musica dello schermo di casa è silenziosa | Controllare il record, l'altoparlante e il volume nel menu. Se il giocatore è nascosto, chiudi il menu del profilo e ingrandisci la finestra. Se un trattino sostituisce la percentuale di volume, selezionare il record per riprovare. · [lettore del menu](docs/PLAYER.md#musica-del-menu) |
-| Solo un film suona diverso | Una colonna sonora può essere preimpostata. Nota se l'audio di gioco è normale prima e dopo il film. |
-| Il suono è costantemente presto o tardi | Provare la correzione di ritardo audio. Se questo è iniziato dopo l'uscita di commutazione, registrare il tipo di uscita e il valore originale in ms. · [Correzione del ritardo audio](docs/PLAYER.md#correzione-del-ritardo-audio) |
-| Un film inizia in sincronia e deriva | Confronta l'inizio e la fine dello stesso film. Notare quando il divario diventa evidente e se persiste quando il gameplay riprende. |
-| Spazzole sonore o tagli fuori | Tenere il ritardo invariato. Si noti se il discorso, la musica e gli effetti si rompono insieme. Controllare se l'immagine anche balbetta in quel momento utilizzando il frame pacing vista. · [cornice vista pavimentazione](docs/PLAYER.md#grafica-e-prestazioni) |
+| Si sente la musica ma non i dialoghi | Controlla separatamente il volume generale e quello dei dialoghi. Indica la lingua del gioco selezionata e l’ID del titolo. |
+| L’esempio audio del menu è diverso da quello di una missione | L’esempio della voce è in russo se l’interfaccia è in russo, altrimenti è in inglese. I dialoghi in gioco dipendono dall’edizione e dalla lingua del gioco selezionata. Per i testi errati usa il modulo per le [osservazioni sulla lingua](docs/Feedback.md#segnala-un-problema-linguistico). |
+| Non si sente la musica della schermata iniziale | Controlla il disco, l’altoparlante e il volume nel [lettore del menu](docs/PLAYER.md#musica-del-menu). Se il lettore è nascosto, chiudi il menu del profilo e ingrandisci la finestra. Se al posto della percentuale del volume compare un trattino, seleziona il disco per riprovare. |
+| L’audio cambia solo durante un filmato | La traccia audio può essere già mixata. Nota se l’audio del gioco è normale prima e dopo il filmato. |
+| L’audio è sempre in anticipo o in ritardo | Prova [Correzione ritardo audio](docs/PLAYER.md#correzione-ritardo-audio). Se il problema è iniziato dopo un cambio di uscita, annota il tipo di uscita e il valore originale in ms. |
+| Il filmato inizia in sincrono, poi l’audio si sfasa | Confronta l’inizio e la fine dello stesso filmato. Annota quando lo sfasamento diventa evidente e se persiste alla ripresa della partita. |
+| L’audio gracchia o si interrompe | Lascia invariato il ritardo. Nota se voci, musica ed effetti si interrompono insieme. Usa la [vista Cadenza dei fotogrammi](docs/PLAYER.md#grafica-e-prestazioni) per verificare se in quel momento anche l’immagine procede a scatti. |
 
 [Cerca segnalazioni aperte sulla riproduzione](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) · [Impostazioni audio](docs/PLAYER.md#audio-e-sincronizzazione) · [Invia una segnalazione sulla riproduzione](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml)
 
-Se una versione precedente ha funzionato, utilizzare il modulo di regressione una volta e includere i dettagli audio lì. · [forma di regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
+Se il problema non si presentava in una build precedente, compila una sola volta il [modulo per le regressioni](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) e includi lì i dettagli sull’audio.
 
 ## Verifiche visive
 
-Rivisitare la stessa vista in un profilo di prova. Tenere la fotocamera ancora e cambiare una impostazione alla volta. Registra il valore originale in modo da poterlo ripristinare.
+Torna alla stessa inquadratura con un profilo di prova. Tieni ferma la visuale e cambia un’impostazione alla volta. Annota il valore originale per poterlo ripristinare.
 
-| Che cosa vedi | Un confronto per fare |
+| Che cosa vedi | Confronto da fare |
 | --- | --- |
-| La scena sembra morbida ma la sovrapposizione è affilata | Mantenere la dimensione della finestra fissa. Confronta due impostazioni di risoluzione Render adiacenti su un bordo lontano. Si noti se i dettagli cambiano e controllano i tempi della cornice. · [tempi di cornice](docs/PLAYER.md#grafica-e-prestazioni) |
-| Profondi luminosi circondano gli oggetti | Disattiva <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR, porta la nitidezza <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS a zero e confronta lo stesso bordo. Lascia invariato l’antialiasing. |
-| <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA o affilatura è bloccata | Spegnere [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr) per regolare i controlli. |
-| Gli oggetti in movimento lasciano i sentieri | Confrontare lo stesso movimento della fotocamera in Qualità, Native AA e con <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR off. Mantenere la dimensione dell'uscita e il tappo del fotogramma fisso. |
-| Il launcher chiede una versione <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR | Scegli 3.1.6 o 2.3.4 in Grafica anche se <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR è disattivato. Salva e verifica che gli shader siano pronti. |
-| Un'etichetta HUD esegue lo schermo | Nell'[editor HUD](docs/PLAYER.md#editor-hud), selezionare la modalità e la scena corrispondenti. Confronta l'anteprima con lo stesso evento in gioco. Notare il bordo ritagliato, la lingua e il layout dei simboli. |
-| Solo la sovrapposizione è tagliata | Fare doppio clic sul bordo destro dell'overlay per ripristinare la sua larghezza al 100%. Il monitor delle prestazioni ha la sua dimensione impostata. · [bordo destro del sovrapposizione](docs/PLAYER.md#overlay-in-gioco) |
-| L'intero quadro è ritagliato | Tenere la risoluzione del render fisso e confrontare le viste finestrate e a schermo intero. Registrare la risoluzione di output e quali bordi sono mancanti in ogni vista. |
+| La scena è sfocata, ma l’overlay è nitido | Mantieni invariate le dimensioni della finestra. Osserva un bordo distante con due valori consecutivi di Risoluzione di rendering. Nota se cambia il livello di dettaglio e controlla i [tempi per fotogramma](docs/PLAYER.md#grafica-e-prestazioni). |
+| Intorno agli oggetti compaiono aloni luminosi | Disattiva <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR, porta la nitidezza <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS a zero e confronta lo stesso bordo. Lascia invariato l’antialiasing. |
+| I comandi per <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA o nitidezza sono bloccati | Disattiva [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr) per regolare questi parametri. |
+| Gli oggetti in movimento lasciano scie | Confronta lo stesso movimento della visuale in modalità Qualità, in Native AA e con <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR disattivato. Non cambiare le dimensioni dell’immagine in uscita né il limite FPS. |
+| Il launcher richiede una versione di <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR | Scegli 3.1.6 o 2.3.4 in Grafica anche se <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR è disattivato. Salva e verifica che gli shader siano pronti. |
+| Un’etichetta dell’HUD esce dallo schermo | Nell’[editor dell’HUD](docs/PLAYER.md#editor-dellhud) seleziona la modalità e la scena corrispondenti. Confronta l’anteprima con lo stesso evento in gioco. Annota il bordo tagliato, la lingua e il layout dei simboli. |
+| Solo l’overlay risulta tagliato | Fai doppio clic sul [bordo destro dell’overlay](docs/PLAYER.md#overlay-in-gioco) per ripristinarne la larghezza al 100%. L’indicatore delle prestazioni ha un’impostazione separata per le dimensioni. |
+| L’intera immagine risulta tagliata | Mantieni la stessa risoluzione di rendering e confronta le modalità in finestra e a schermo intero. Annota la risoluzione di uscita e quali bordi mancano in ciascuna modalità. |
 
-Segnala un numero di grafica o HUD con la versione, versione di gioco, GPU, driver e i due valori che hai confrontato. Se un pulsante funziona ma mostra il simbolo sbagliato, seguire i controlli di input. · [Segnala un problema grafico o dell’HUD](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) · [assegni di ingresso](#verifiche-dei-dispositivi-di-input)
+[Segnala un problema grafico o dell’HUD](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) indicando build, versione del gioco, GPU, driver e i due valori confrontati. Se un pulsante funziona ma mostra il simbolo sbagliato, segui le [verifiche dei dispositivi di input](#verifiche-dei-dispositivi-di-input).
 
 ## Bacheca dei sostenitori
 
-Aprire la scheda Supporter sulla schermata iniziale. In una finestra più grande, la scheda è già visibile. Puoi giocare senza un account <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty o un contributo.
+Apri la Bacheca dei sostenitori nella schermata iniziale. Nelle finestre più grandi la bacheca è già visibile. Puoi giocare anche senza un account <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty e senza versare contributi.
 
 | Che cosa vedi | Cosa fare |
 | --- | --- |
-| Caricamento dei sostenitori... | Il launcher è ancora in attesa della prima lista. Si può continuare a utilizzarlo. |
-| Il consiglio non ha nomi | Una volta visualizzati i nomi, espandere la scheda per cercare o selezionare un livello. |
-| La lista non è disponibile | Controllare la connessione e tornare alla schermata iniziale. Il launcher si attiva automaticamente. · [rimbalza automaticamente](docs/TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) |
-| Una lista più vecchia è visibile | Chiudere il codice QR ingrandito, quindi chiudere la scheda espansa per vedere qualsiasi aggiornamento in sospeso. Controllare la lista pubblica se è necessario confrontarla. · [elenco pubblico](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) |
-| Un soprannome sembra mancare | Cancellare la ricerca e controllare il gruppo giusto. <picture><img src="../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC aggiunge le voci manualmente. Un pagamento da solo non aggiorna la scheda. |
+| Caricamento dei sostenitori… | Il launcher attende ancora il primo elenco. Puoi continuare a usarlo. |
+| La bacheca non mostra alcun nome | Un elenco vuoto è valido. Quando compaiono i nomi, espandi la bacheca per effettuare una ricerca o scegliere un livello. |
+| L’elenco non è disponibile | Controlla la connessione e torna alla schermata iniziale. Il launcher [riprova automaticamente](docs/TECHNOLOGY.md#dati-locali-e-accesso-alla-rete). Puoi continuare a giocare in locale. |
+| Compare un elenco precedente | Chiudi il codice QR ingrandito, poi richiudi la bacheca espansa per visualizzare eventuali aggiornamenti in sospeso. Se vuoi fare un confronto, consulta l’[elenco pubblico](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). |
+| Sembra mancare un soprannome | Cancella la ricerca e verifica il gruppo corretto. <picture><img src="../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC aggiunge le voci a mano. Il pagamento da solo non aggiorna la bacheca. |
 
-<sub>[Come si organizza la lista](docs/Projects.md#bacheca-dei-sostenitori) · [Cosa scarica il launcher](docs/TECHNOLOGY.md#dati-locali-e-accesso-alla-rete)</sub>
+<sub>[Come è organizzato l’elenco](docs/Projects.md#bacheca-dei-sostenitori) · [Cosa scarica il launcher](docs/TECHNOLOGY.md#dati-locali-e-accesso-alla-rete)</sub>
 
-Mantenere le ricevute, i dettagli di pagamento e le informazioni di contatto personali dai rapporti <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
+Non includere ricevute, dati di pagamento o recapiti personali nelle segnalazioni su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
 
 ## Richieste di funzionalità
 
-Leggi prima la [roadmap](docs/ROADMAP.md) e i controlli attuali. Spiegare il compito e un modo per controllare il successo. Una richiesta di accessibilità utile può descrivere una barriera senza rivelare informazioni mediche. · [controlli correnti](docs/PLAYER.md#comandi)
+Leggi prima il [piano di sviluppo](docs/ROADMAP.md) e consulta i [comandi attuali](docs/PLAYER.md#comandi). Spiega cosa vuoi fare e come verificare il risultato. Una richiesta utile sull’accessibilità può descrivere un ostacolo senza rivelare informazioni mediche.
 
-Esempio di richiesta — Un giocatore che utilizza un display remoto ha bisogno di testo più grande in un menu. Un test utile è se l'etichetta più lunga rimane visibile dopo aver applicato la nuova scala e riaprire quel menu. Questo esempio non implica una funzione pianificata.
+**Esempio di richiesta** — un giocatore che usa uno schermo distante ha bisogno di testi più grandi in un menu. Una prova utile consiste nel verificare se l’etichetta più lunga resta visibile dopo aver modificato la scala e riaperto il menu. Questo esempio non implica che la funzione sia in programma.
 
 ## Scegli un canale
 
-Utilizzare [Discussioni](docs/Community.md#scegli-un-canale) per domande e idee. Per un errore nelle guide, identificare la pagina, la voce e la correzione suggerita. Solo i tester con accesso alla versione denominata devono presentare un rapporto di versione.
+Usa [Discussions](docs/Community.md#scegli-un-canale) per le domande e le idee. Per un errore nelle guide indica la pagina, il titolo e la correzione suggerita. Solo chi ha accesso alla build indicata dovrebbe inviare un resoconto dei test di quella build.
 
-Scrivi in inglese. Escludi informazioni private, file di gioco, chiavi e firmware. Seguire la [politica di sicurezza](SECURITY.md) per relazioni sensibili.
+Scrivi in inglese. Ometti dati privati, file di gioco, chiavi e firmware. Per le segnalazioni riservate segui la [politica di sicurezza](SECURITY.md).
 
 [Linee guida per contribuire](CONTRIBUTING.md) · [Torna al README](README.md#primi-passi)
 
@@ -255,45 +255,45 @@ Scrivi in inglese. Escludi informazioni private, file di gioco, chiavi e firmwar
 
 [Account e privacy](#account-privacy-e-dati-locali) · [Aggiornamenti e verifica dei file](#aggiornamenti-firme-e-file-pubblicati)
 
-**Posso scaricarlo o versione da fonte?**
-Questo repository contiene documentazione e risorse di progetto. Non include una versione giocabile, un installatore, o il codice sorgente completo. <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified è un progetto indipendente e non commerciale. Non è stata annunciata nessuna data di rilascio.
+**Posso scaricarlo o compilarlo dal codice sorgente?**
+Questo repository contiene documentazione e risorse del progetto. Non include una build giocabile, un programma di installazione o il codice sorgente completo. <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified è un progetto indipendente e senza fini commerciali. Non è stata annunciata una data di uscita.
 
 <details><summary>📦 Ho un file ZIP. Cosa contiene?</summary>
 
-| Da dove viene | Che cosa contiene | Cosa fare con esso |
+| Provenienza | Che cosa contiene | Come usarlo |
 | --- | --- | --- |
-| **Codice → Scarica ZIP** | Un'istantanea di questo repository | Apri l'indice di guida. Non c'è nessun programma di installazione di gioco. · [indice delle guide](docs/README.md) |
-| Artefatto di **Actions** denominato `Reclassified-setup-…` | Una lista di controllo offline, l'indice delle impostazioni, la bozza dei report e il manifesto di checksum | [Verificare i file della lista di controllo](docs/Setup.md#crea-ununica-lista-di-controllo) prima di modificarli. |
+| **Code → Download ZIP** | Una copia di questo repository al momento del download | Apri l’[indice delle guide](docs/README.md). Non c’è un programma di installazione del gioco. |
+| Artefatto di **Actions** denominato `Reclassified-setup-…` | Una lista di controllo offline, l’indice delle impostazioni, una bozza di segnalazione e un manifesto con le somme di controllo | [Verifica i file della lista di controllo](docs/Setup.md#crea-ununica-lista-di-controllo) prima di modificarli. |
 | **Esportazione del profilo** nel launcher | Dati personali del giocatore | Mantieni la riservatezza. Scopri [come trasferire un profilo](docs/Profiles.md#trasferire-il-profilo-su-un-altro-pc). |
 
-Nessuno di questi archivi è un rilascio giocabile. Se non è possibile identificare un ZIP, non importarlo come un gioco o un profilo.
+Nessuno di questi archivi contiene una versione giocabile. Se non riesci a identificare uno ZIP, non importarlo né come gioco né come profilo.
 
 </details>
 
-**Posso farlo funzionare sul mio dispositivo?**<br>
-La versione interna funziona su <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. I porti previsti iniziano con <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android insieme a mods, seguiti da <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS con Vita Sync e poi l'originale <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. Un porto <picture><img src="../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U rimane tentativo. Vedi la sequenza di sviluppo. Per confrontare il tuo PC con i test registrati, inizia con l'hardware e la modalità di alimentazione. · [porti pianificati](docs/Installation.md#piattaforme) · [Vedere la sequenza di sviluppo](docs/ROADMAP.md#ordine-di-sviluppo-per-piattaforma) · [modalità hardware e di potenza](docs/Installation.md#confronta-il-tuo-pc)
+**Posso eseguirlo sul mio dispositivo?**<br>
+La build interna funziona su <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. I [porting previsti](docs/Installation.md#piattaforme) iniziano con <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android, in parallelo con lo sviluppo delle mod. Seguiranno <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS con Vita Sync e poi la <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch originale. Il porting su <picture><img src="../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U è ancora da valutare. [Consulta le fasi dello sviluppo](docs/ROADMAP.md#ordine-di-sviluppo-per-piattaforma). Per confrontare il tuo PC con i test documentati, parti dall’[hardware e dalla modalità di alimentazione](docs/Installation.md#confronta-il-tuo-pc).
 
-**Posso usare <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified con un altro gioco <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita?**<br>
-<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified funziona solo <picture><img src="../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty: Black Ops Declassified. Controlla le [edizioni supportate](docs/Editions.md) per questo gioco. Per altri titoli, vedere [<picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ).
+**Posso usare <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified con un altro gioco per <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita?**<br>
+<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified esegue solo <picture><img src="../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty: Black Ops Declassified. Controlla le [edizioni supportate](docs/Editions.md) di questo gioco. Per altri titoli consulta [<picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ).
 
-**Ha bisogno di un account o di una connessione costante?**
-Il launcher utilizza profili locali. Una volta completata la configurazione, puoi giocare offline senza un account di progetto. La scheda di supporto, i controlli di rilascio configurati, i download di software di sistema e le pagine esterne utilizzano la rete. · [bacheca dei sostenitori](#bacheca-dei-sostenitori)
+**Servono un account o una connessione permanente?**
+Il launcher usa profili locali. Una volta completata la configurazione, puoi giocare offline senza un account del progetto. La [bacheca dei sostenitori](#bacheca-dei-sostenitori), la ricerca di nuove versioni se configurata, i download del software di sistema e le pagine esterne usano la rete.
 
 **Posso cambiare la lingua del menu senza cambiare le voci?**
-Si'. L'anteprima della voce utilizza il russo per l'interfaccia russa e l'inglese per le altre sette lingue. L'edizione di gioco selezionata e la lingua di gioco determinano il dialogo che si sente in gioco. L'applicazione di una lingua di gioco nella configurazione di gioco imposta anche il launcher e le lingue di sovrapposizione. È quindi possibile modificare la lingua di lancio e sovrapposizione condivisa nel menu del profilo senza cambiare la lingua di gioco.
+Sì. L’anteprima delle voci è in russo per l’interfaccia russa e in inglese per le altre sette lingue. I dialoghi che senti durante la partita dipendono dall’edizione e dalla lingua del gioco selezionate. Quando applichi una lingua in Configura gioco, imposti anche quella del launcher e dell’overlay. In seguito puoi cambiare la lingua comune del launcher e dell’overlay dal menu del profilo senza modificare quella del gioco.
 
-**Perché ci sono sei versioni per otto combinazioni?**
-Le quattro edizioni 1.00 <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;usano ciascuna un eseguibile separato. A 1.02 l'edizione US ha il suo eseguibile. Gli altri tre utilizzano un eseguibile condiviso con i rispettivi dati regionali.
+**Perché ci sono sei build per otto combinazioni?**
+Per la versione 1.00 ciascuna delle quattro edizioni usa un eseguibile distinto. Per la 1.02 l’edizione <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;statunitense ha un eseguibile dedicato. Le altre tre usano un eseguibile condiviso, ciascuna con i propri dati regionali.
 
-**Cambiare la HUD influisce sui miei salvataggi?**
-Una preimpostazione cambia il layout. La scelta di un'altra scena nell'editore non inizia una missione o un cambiamento che le missioni vengono sbloccate.
+**Cambiare l’HUD influisce sui salvataggi?**
+Una preimpostazione modifica il layout. Scegliere una scena diversa nell’editor non avvia una missione né modifica le missioni sbloccate.
 
 **Due persone possono condividere la stessa installazione?**
-Si'. Dare a ciascun giocatore un profilo separato. È possibile esportare un profilo senza esportare il gioco o le impostazioni di un altro giocatore.
+Sì. Crea un profilo separato per ogni giocatore. Puoi esportare un profilo senza includere il gioco o le impostazioni di un altro giocatore.
 
-**Perche' la mia pratica e' sparita?**
+**Perché sono scomparsi i progressi dell’allenamento?**
 
-La pratica offline su 1.02 utilizza un salvataggio temporaneo e trofei separati. Uscire dalla sessione, disabilitare tutti i modificatori di combattimento e lanciare di nuovo per tornare al salvataggio principale. Persistono modifiche dirette ai risultati del profilo. Se manca il normale progresso, controlla il profilo attivo e i filtri prima di importare un backup. · [Allenamento offline](docs/Profiles.md#esercitazioni-offline-e-registri-locali) · [controllare il profilo attivo e filtri](docs/Profiles.md#progressi-mancanti)
+Nella versione 1.02 l’[allenamento offline](docs/Profiles.md#esercitazioni-offline-e-registri-locali) usa un salvataggio temporaneo e trofei separati. Per tornare al salvataggio principale, esci dalla sessione, disattiva tutti i modificatori di combattimento e riavvia il gioco. Le modifiche dirette ai risultati del profilo restano valide. Se mancano i progressi della partita normale, [controlla il profilo attivo e i filtri](docs/Profiles.md#progressi-mancanti) prima di importare un backup.
 
 ## Account, privacy e dati locali
 
@@ -301,7 +301,7 @@ La pratica offline su 1.02 utilizza un salvataggio temporaneo e trofei separati.
 
 ### Accesso a Internet, registrazione e abbonamenti
 
-**Uso locale.** Una volta che il gioco e i componenti richiesti sono impostati, il gameplay single-player e la visualizzazione dei dati locali non richiedono alcuna connessione continua. Scaricare software di sistema, aggiornare la scheda di supporto, controllare per le versioni e visitare le pagine esterne utilizzare la connessione internet. È possibile continuare a utilizzare i file preparati durante le interruzioni del sito.
+**Uso locale.** Una volta configurati il gioco e i componenti necessari, puoi giocare in singolo e consultare i dati locali senza una connessione permanente. Il download del software di sistema, l’aggiornamento della bacheca dei sostenitori, la ricerca di nuove versioni e l’apertura di pagine esterne usano la connessione a Internet. Puoi continuare a usare i file già preparati anche quando i siti sono irraggiungibili.
 
 **Account.** <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified non richiede registrazione, indirizzo email, verifica telefonica, abbonamento o carta di pagamento. Il launcher non gestisce mailing list e non raccoglie indirizzi email. Ogni giocatore sceglie il nome del proprio profilo locale. Se intendi condividere screenshot, evita di inserire recapiti personali.
 
@@ -309,11 +309,11 @@ La pratica offline su 1.02 utilizza un salvataggio temporaneo e trofei separati.
 
 **Sul tuo PC.** Il launcher legge i file selezionati e le informazioni sui dispositivi. Salva in locale le impostazioni, il soprannome, l’avatar, i progressi, i trofei, il tempo di gioco e i contatori di gioco. Il monitoraggio usa le misurazioni delle prestazioni. I registri diagnostici possono includere percorsi dei file, versioni ed errori.
 
-**Trasferimenti dati.** Il launcher non invia statistiche di gioco, salva o archivi di profilo all'autore. Il gioco locale non richiede alcun caricamento del gioco su un server di progetto. Vedere [Aggiornamenti, download e siti esterni](#aggiornamenti-download-e-siti-esterni) per dettagli su richieste esterne.
+**Trasferimenti dati.** Il launcher non invia all’autore statistiche di gioco, salvataggi o archivi dei profili. Per giocare in locale non devi caricare il gioco su un server del progetto. Per i dettagli sulle richieste esterne consulta [Aggiornamenti, download e siti esterni](#aggiornamenti-download-e-siti-esterni).
 
-**Servizi di gioco.** Multiplayer non è attualmente disponibile. Può essere lanciato durante il lavoro sui porti e mod <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android, o durante la fase <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata nessuna data. [Piano multigiocatore](docs/ROADMAP.md#multigiocatore)
+**Servizi di gioco.** Il multigiocatore non è attualmente disponibile. Potrebbe arrivare durante lo sviluppo dei porting per <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android e delle mod, oppure nella fase dedicata a <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata alcuna data. [Piano per il multigiocatore](docs/ROADMAP.md#multigiocatore)
 
-La versione corrente non si connette ai server di gioco ufficiali, accedi a un account online o sincronizza i trofei <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. I trofei dei profili e i risultati riflettono il gioco locale.
+La build attuale non si collega ai server ufficiali del gioco, non accede ad account online e non sincronizza i trofei di <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. I trofei e i risultati del profilo riflettono le partite in locale.
 
 Prima di condividere una registrazione, controlla l’intestazione dell’overlay e le notifiche. Potrebbero essere visibili il tuo nome giocatore, il tuo avatar e i tuoi trofei. Per segnalare un errore, ritaglia l’immagine in modo da mostrare solo l’area interessata.
 
@@ -329,21 +329,21 @@ Prima di condividere una registrazione, controlla l’intestazione dell’overla
 
 ### Aggiornamenti, download e siti esterni
 
-**Shell.** [<picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) mappa l'indirizzo virtuale riclassificato.local alla directory locale di `LauncherWeb`. L'aiuto di lettura, la visualizzazione dei loghi e la ricerca del testo non richiedono alcun download del sito web. Scansione di un codice QR consente di aprire la corrispondente pagina <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub o <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty sul dispositivo. · `reclassified.local`
+**Shell.** [<picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) associa l’indirizzo virtuale `reclassified.local` alla cartella locale `LauncherWeb`. Per leggere la guida, visualizzare i loghi e cercare nel testo non occorre scaricare nulla da un sito. Scansionando un codice QR puoi aprire la pagina corrispondente di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub o <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty sul tuo dispositivo.
 
-**Sostenitore.** Il launcher controlla un elenco pubblico su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist quando si raggiunge la schermata iniziale. Mentre questa schermata è visibile, il launcher controlla di nuovo circa una volta all'ora e quando la connessione ritorna. Se un assegno fallisce, si ricarica dopo un minuto e gradualmente aumenta il ritardo a 15 minuti. Memorizza l'ultimo elenco valido localmente e non invia nessun profilo, salva o dati di pagamento con la richiesta. Vedi la risoluzione dei problemi del consiglio. · [risoluzione dei problemi della scheda](#bacheca-dei-sostenitori)
+**Bacheca dei sostenitori.** Quando arrivi alla schermata iniziale, il launcher consulta un elenco pubblico su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist. Finché questa schermata è visibile, ripete il controllo circa una volta all’ora e al ripristino della connessione. Se un controllo fallisce, riprova dopo un minuto e aumenta gradualmente l’attesa fino a 15 minuti. Conserva in locale l’ultimo elenco valido e non invia con la richiesta dati del profilo, salvataggi o dati di pagamento. Consulta la [risoluzione dei problemi della bacheca](#bacheca-dei-sostenitori).
 
-**<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Verifica della disponibilità di nuove versioni.** Se il pacchetto indica un repository per le versioni pubblicate, all’avvio il launcher può consultare [`api.github.com`](https://docs.github.com/en/rest) per verificare l’ultima versione disponibile. Il confronto delle versioni avviene in locale. La richiesta non include file del profilo, l’archivio del gioco o statistiche di gioco. Se non è configurato alcun repository, il launcher usa le informazioni sulla versione disponibili in locale.
+**Verifica della disponibilità di nuove versioni.** Se il pacchetto indica un repository per le versioni pubblicate, all’avvio il launcher può consultare [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) per verificare l’ultima versione disponibile. Il confronto delle versioni avviene in locale. La richiesta non include file del profilo, l’archivio del gioco o statistiche di gioco. Se non è configurato alcun repository, il launcher usa le informazioni sulla versione disponibili in locale.
 
-**Download su richiesta.** Scarica i contatti il sito web di <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony e il server di aggiornamento. Il launcher controlla la dimensione completa e [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) dell'aggiornamento scaricato 3.74 prima dell'installazione e rifiuta un errore. È possibile verificare la propria PUP compatibile offline.
+**Download su richiesta.** Il pulsante Scarica contatta il sito web e il server degli aggiornamenti di <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Prima dell’installazione, il launcher verifica la dimensione totale e il valore [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) dell’aggiornamento 3.74 scaricato e lo rifiuta in caso di mancata corrispondenza. Puoi verificare offline un tuo file PUP compatibile.
 
 **Servizi di terze parti.** Le guide esterne e le pagine del progetto si aprono nel browser su tua richiesta. Il sito può ricevere il tuo indirizzo di rete e le intestazioni tecniche della richiesta. A questo traffico si applicano le regole del sito. Questi dati sono distinti dalle statistiche di combattimento locali.
 
-Il menu del profilo mostra la versione installata. Questa versione non ha sorgente di aggiornamento configurata. Il repository del progetto contiene documentazione e risorse di supporto. Per aprirlo, accedi a un account <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub con accesso a questo repository privato. La sua ZIP non include una versione giocabile. Nelle versioni collegate a [GitHub Releases](https://github.com/VasyanVC/Reclassified/releases), selezionare Controllare gli aggiornamenti accanto alla versione. Se è disponibile un nuovo rilascio, Cosa c'è di nuovo? mostra le sue note e Download apre il rilascio su GitHub. Nulla viene installato automaticamente. · [archivio del progetto](https://github.com/VasyanVC/Reclassified)
+Il menu del profilo mostra la versione installata. Questa build non ha una fonte di aggiornamenti configurata. Il [repository del progetto](https://github.com/VasyanVC/Reclassified) contiene documentazione e risorse di supporto. Per aprirlo, accedi a <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub con un account autorizzato a consultare questo repository privato. Lo ZIP non include una build giocabile. Nelle build collegate a [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases](https://github.com/VasyanVC/Reclassified/releases) seleziona Cerca aggiornamenti accanto alla versione. Se è disponibile una versione più recente, Novità? ne mostra le note e Scarica apre la pagina della versione su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Non viene installato nulla automaticamente.
 
 ### Certificati, firme digitali e verifica dei file
 
-**Firma dell'editore.** `Launcher.exe`, `LauncherShell.exe` e `game_cascade.exe` nella versione ispezionata non avevano firma [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode). <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows può visualizzare un editore sconosciuto. Un nome di file, il logo o la versione da solo non possono stabilire la provenienza.
+Firma dell’editore. Nella build esaminata `Launcher.exe`, `LauncherShell.exe` e `game_cascade.exe` non avevano una firma [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode). <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows potrebbe indicare un autore sconosciuto. Il nome del file, il logo o la versione da soli non ne dimostrano la provenienza.
 
 **Versioni future.** Se una versione futura è firmata, apri le proprietà del file in <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows e controlla il firmatario e la validità della firma nella scheda Firme digitali. Se viene pubblicato un hash [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final), confrontalo con quello del file scaricato per quella stessa versione. Se non coincidono, interrompi l’installazione.
 
@@ -351,10 +351,10 @@ Il menu del profilo mostra la versione installata. Questa versione non ha sorgen
 
 ### Versioni pubblicate, codice sorgente e launcher di terze parti
 
-**Scegliere un file.** Quando viene pubblicata una versione, controlla il tag, le note e i beni nella pagina di rilascio [<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](https://github.com/VasyanVC/Reclassified/releases). Gli archivi di origine corrispondono a un tag di repository. Una versione <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows è un download separato se l'autore ne ha fornito uno. Un elenco <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub da solo non stabilisce diritti di provenienza o di ridistribuzione. · [archivi sorgente](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+**Scegliere un file.** Quando viene pubblicata una build, controlla il tag, le note e i file allegati nella [pagina delle versioni di <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](https://github.com/VasyanVC/Reclassified/releases). Gli [archivi dei sorgenti](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) corrispondono a un tag del repository. La build per <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, se fornita dall’autore, si scarica separatamente. La sola presenza su <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub non dimostra né la provenienza né il diritto di ridistribuzione.
 
-**Verifica di un download.** Confronta l’hash [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) del file scaricato con un riferimento attendibile indipendente dal sito mirror, come le note di rilascio dell’autore. Se la versione è immutabile e supporta la verifica dei rilasci di [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), segui la procedura indicata nel link. La corrispondenza degli hash conferma l’identità del file, ma non la sua sicurezza o il suo stato giuridico.
+**Verifica di un download.** Confronta l’hash [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) del file scaricato con un riferimento attendibile indipendente dal sito mirror, come le note di rilascio dell’autore. Se la versione è immutabile e supporta la [verifica dei rilasci di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), segui la procedura indicata nel link. La corrispondenza degli hash conferma l’identità del file, ma non la sua sicurezza o il suo stato giuridico.
 
 **Cataloghi e launcher.** Un launcher di terze parti può aprire la pagina delle versioni dell’autore. La ridistribuzione dei file è soggetta alle rispettive licenze. Indica chi fornisce gli aggiornamenti e l’assistenza. Descrivi separatamente i componenti aggiuntivi, le richieste di rete e le modalità di trattamento dei dati. Le informazioni sulla privacy di <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified riguardano l’applicazione stessa.
 
-**Versioni modificate.** Prima di riutilizzare il codice, verifica la licenza del repository e le condizioni dei singoli file. Indica modifiche, date e autori. Per i binari soggetti alla [<picture><img src="../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL v2](https://choosealicense.com/licenses/gpl-2.0/), rispetta la sezione 3 sul codice sorgente corrispondente. Un archivio del progetto originale privo delle tue modifiche potrebbe non essere sufficiente. Non presentare una modifica come una versione pubblicata da [<picture><img src="../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC). · [licenze di repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+**Versioni modificate.** Prima di riutilizzare il codice, verifica la [licenza del repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) e le condizioni dei singoli file. Indica modifiche, date e autori. Per i binari soggetti alla [<picture><img src="../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL v2](https://choosealicense.com/licenses/gpl-2.0/), rispetta la sezione 3 sul codice sorgente corrispondente. Un archivio del progetto originale privo delle tue modifiche potrebbe non essere sufficiente. Non presentare una modifica come una versione pubblicata da [<picture><img src="../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC).

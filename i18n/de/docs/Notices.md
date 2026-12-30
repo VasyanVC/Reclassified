@@ -4,9 +4,9 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🧩 Projektreferenz](README.md#projektreferenz)</sub>
 
-Wählen Sie eine Komponente aus, um ihre Benachrichtigung in der [Originaldatei](../../../docs/NOTICES.txt) zu öffnen. Die Textdatei folgt der Reihenfolge der 25 Mitteilungen im internen Launcher. Die Links unten gruppieren sie nach Komponenten. Eine Auflistung identifiziert eine Komponente, die in der Entwicklung verwendet wird. Es bedeutet nicht, dass der ZIP diese Komponente enthält. [Prüfen Sie, welche Lizenz gilt](Rights.md#repository-lizenz).
+Wähle eine Komponente aus, um den zugehörigen Hinweis in der [Originaldatei](../../../docs/NOTICES.txt) zu öffnen. Die Textdatei enthält die 25 Hinweise in derselben Reihenfolge wie der interne Launcher. Die folgenden Links sind nach Komponenten gruppiert. Ein Eintrag bedeutet, dass die Komponente bei der Entwicklung verwendet wurde. Sie muss deshalb nicht im ZIP-Archiv enthalten sein. [Prüfe, welche Lizenz gilt](Rights.md#repository-lizenz).
 
-Suchen Sie eine Lizenz? [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#rekompilation) · [Schriftarten](#schriftarten) · [Bauen Sie Werkzeuge](#compiler-und-build-werkzeuge) · [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher](#windows-launcher) · [Grafik](#plattform-und-grafik)
+**Suchst du eine Lizenz?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#rekompilation) · [Schriftarten](#schriftarten) · [Build-Werkzeuge](#compiler-und-build-werkzeuge) · [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher](#windows-launcher) · [Grafik](#plattform-und-grafik)
 
 ## Rekompilation
 
@@ -20,7 +20,7 @@ Suchen Sie eine Lizenz? [<picture><img src="../../../docs/nativ-mini.svg" width=
 
 ## Benutzeroberfläche, Audio, Eingabe und Rendering
 
-- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lieber ImGui](../../../docs/NOTICES.txt#L660)
+- [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Dear ImGui](../../../docs/NOTICES.txt#L660)
 - [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9](../../../docs/NOTICES.txt#L684)
 - [<picture><img src="../../../docs/marks/kenney.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Kenney · Input Prompts](../../../docs/NOTICES.txt#L708)
 - [<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monocypher](../../../docs/NOTICES.txt#L738)

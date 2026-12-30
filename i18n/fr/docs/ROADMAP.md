@@ -2,7 +2,7 @@
 
 [<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/ROADMAP.md) **[<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](ROADMAP.md)** [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/ROADMAP.md) [<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../../ja/docs/ROADMAP.md)
 
-<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#premiers-pas) › [Tous les guides](README.md) › [🧩 Référence du projet](README.md#référence-du-projet)</sub>
+<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#premiers-pas) › [Tous les guides](README.md) › [🧩 Documentation de référence](README.md#documentation-de-référence)</sub>
 
 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 est la seule plateforme actuellement testée en interne. Aucune date de sortie n’a été annoncée. Utilisez le tableau pour trouver une tâche selon son état. Les numéros identifient les tâches et n’indiquent pas l’ordre de sortie.
 
@@ -14,7 +14,7 @@
 | 🔎 **À vérifier** | Des tests ou une vérification restent nécessaires. | [8 GB RAM](#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) · [Vibrations](#5-tester-les-vibrations-sur-une-manette-physique) · [Parties complètes](#6-terminer-le-jeu-pour-chaque-région) · [Vérification avant publication](#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet) |
 | 🗓️ **Prévu** | Les travaux sont prévus, sans date de sortie fixée. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-évaluer-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-planifier-le-portage-vers-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-évaluer-macos-sur-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-évaluer-la-nintendo-switch-dorigine) |
 
-💭 **À l’étude** · Après la phase consacrée à la Nintendo Switch, nous pourrions étudier un [portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#portage-éventuel-sur-wii-u). Aucun travail n’est programmé.
+💭 **À l’étude** · Après la phase consacrée à la <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, nous pourrions étudier un [portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#portage-éventuel-sur-wii-u). Aucun travail n’est programmé.
 
 ## Multijoueur
 
@@ -45,7 +45,7 @@ flowchart TD
 
 Les pointillés indiquent deux périodes possibles pour le lancement du [mode multijoueur](#multijoueur) ainsi que le portage sur console encore à l’étude. Ils n’indiquent aucune date de sortie.
 
-<sub>[Configuration requise par plateforme](Installation.md#plateformes) · [Résultats consignés](Performance.md) · [Limites connues](Feedback.md#limites-connues-et-lacunes-des-tests)</sub>
+<sub>[Configuration requise par plateforme](Installation.md#plateformes) · [Résultats consignés](Performance.md) · [Limites connues](Feedback.md#limites-connues-et-points-restant-à-tester)</sub>
 
 [Suggérer une amélioration](Feedback.md#suggérer-une-amélioration) · [Propositions ouvertes](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Propositions les plus discutées](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
 
@@ -81,7 +81,7 @@ Présenter les temps par image mesurés séparément de la configuration minimal
 
 **À vérifier** · Performances
 
-Refaire le même trajet après le préchauffage des shaders. Mesurer le 99e centile du temps par image, les 1% low FPS et la mémoire utilisée. Conserver [la même scène et les mêmes conditions de test](Comparison.md#comparer-deux-essais) à chaque essai.
+Refaire le même parcours une fois le cache de shaders prêt. Mesurer le 99e centile du temps par image, l’indicateur « 1% low » en FPS et la consommation de mémoire. Conserver [la même scène et les mêmes conditions de test](Comparison.md#comparer-deux-essais) à chaque essai.
 
 [Éléments de preuve et contexte](Performance.md) · [Tâche connexe 3](#3-comparer-les-résultats-des-tests-de-performances-de-lopération-1)
 
@@ -89,7 +89,7 @@ Refaire le même trajet après le préchauffage des shaders. Mesurer le 99e cent
 
 **À vérifier** · Commandes
 
-Sur une manette physique, vérifier la détection, les indications de touches et le retour de la manette.
+Vérifier la détection, les indications de touches et les vibrations ressenties sur une manette physique.
 
 [Éléments de preuve et contexte](PLAYER.md#commandes) · [Tâche connexe 1](#1-vérifier-le-paquet-pour-windows-x64)
 
@@ -109,7 +109,7 @@ Pour chaque essai, noter l’édition, le correctif, l’opération et la reprod
 
 **Prévu** · Plateformes
 
-Planifier le portage vers <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux en parallèle du portage vers <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android et des mods. Commencer par <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Vérifier <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, les chemins d’accès aux profils et les entrées.
+Planifier le portage sur <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux en parallèle du portage sur <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android et du développement des mods. Commencer par <picture><img src="../../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS. Vérifier <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan, les chemins d’accès aux profils et les commandes.
 
 [Éléments de preuve et contexte](Installation.md#plateformes)
 
@@ -149,7 +149,7 @@ Après le portage vers <picture><img src="../../../docs/macos-mini.svg" width="1
 
 **À l’étude** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-Une fois la phase Nintendo Switch terminée, nous pourrions envisager un portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U. Nous ne nous engageons ni à développer ni à publier cette version.
+Une fois la phase <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch terminée, nous pourrions envisager un portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U. Nous ne nous engageons ni à développer ni à publier cette version.
 
 [Tâche précédente 9](#9-évaluer-la-nintendo-switch-dorigine)
 
@@ -169,4 +169,4 @@ Pour chaque fichier, vérifier la provenance, la licence, les obligations relati
 
 ---
 
-<sub>[↑ Retour à 🧩 Référence du projet](README.md#référence-du-projet) · [Tous les guides](README.md) · [Obtenir de l’aide](../SUPPORT.md#diagnostic-par-symptôme)</sub>
+<sub>[↑ Retour à la documentation de référence](README.md#documentation-de-référence) · [Tous les guides](README.md) · [Obtenir de l’aide](../SUPPORT.md#diagnostic-par-symptôme)</sub>

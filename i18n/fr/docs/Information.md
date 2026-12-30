@@ -16,7 +16,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Sections
 
-[Aperçu général](#vue-densemble-et-premiers-pas) · [Compatibilité](#compatibilité-et-performances) · [Installation](#configuration-et-lancement) · [Paramètres](#paramètres-de-jeu-sur-pc) · [Superposition](#superposition-et-réglages-en-jeu)
+[Vue d’ensemble](#vue-densemble-et-premiers-pas) · [Compatibilité](#compatibilité-et-performances) · [Installation](#configuration-et-lancement) · [Paramètres](#paramètres-de-jeu-sur-pc) · [Superposition](#superposition-et-réglages-en-jeu)
 
 [Profils](#profil-et-progression) · [Développeur](#mon-travail-sur-le-projet) · [Technologie](#technologie-et-données) · [Droits](#droits-et-conditions) · [Mentions légales](#textes-de-licence-et-mentions-légales)
 
@@ -27,7 +27,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Différences entre la version PC et le jeu original sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#ce-qui-a-changé-depuis-la-version-playstation-vita) | Comparer les commandes, les profils et les réglages d’image sur PC. |
-| [Avant le premier lancement](TECHNOLOGY.md#avant-le-premier-lancement) | Vérifier que l’ID du jeu correspond à votre exemplaire, puis contrôler séparément le jeu et le logiciel système. |
+| [Avant le premier lancement](TECHNOLOGY.md#avant-le-premier-lancement) | Vérifier que l’identifiant du titre correspond à votre exemplaire, puis contrôler séparément le jeu et le logiciel système. |
 | [Tester les réglages](PLAYER.md#tester-les-réglages) | Mettre d’abord le jeu en pause si nécessaire. Comparer l’effet d’une seule modification dans la même scène et vérifier le profil actif. |
 | [Diagnostiquer et signaler un problème](Profiles.md#en-cas-de-résultats-différents) | Vérifier si une saccade se reproduit et noter ce qui s’est passé. |
 
@@ -38,7 +38,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Plateformes et configuration requise](Installation.md#plateformes-et-configuration-requise) | Consulter la version actuelle et les [phases de développement](ROADMAP.md#ordre-des-portages). |
-| [Matériel pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#matériel-pour-windows) | **Version actuelle** · Comparer le PC testé avec 16 GB de RAM à la configuration visée de 8 GB de RAM, qui reste à tester. |
+| [Matériel pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#matériel-pour-windows) | **Version actuelle** · Comparer le PC testé avec 16 Go de RAM à la configuration visée de 8 Go de RAM, qui reste à tester. |
 | [Performances et temps de trame](Installation.md#performances-et-temps-de-trame) | Parcourir deux fois le même trajet et repérer les pics de temps de rendu par image. |
 | [Tests <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#tests-linux) | **Prévu** · Examiner la configuration proposée pour le premier test. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS et <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-et-apple-silicon) | **Prévu** · Consulter les objectifs concernant la mémoire et les shaders ainsi que les projets d’intégration de Vita Sync. |
@@ -52,15 +52,15 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 | --- | --- |
 | [Premier lancement et personnalisation](Installation.md#premier-lancement-et-personnalisation) | Créer un profil et reprendre une configuration interrompue. |
 | [Objectifs et diffusion du projet](Projects.md#objectifs-et-diffusion-du-projet) | Comprendre pourquoi un autre jeu ne peut pas utiliser cet environnement d’exécution. |
-| [Soutien volontaire à l’auteur](Projects.md#soutien-volontaire-à-lauteur) | Vérifier l’identité du créateur et retrouver votre nom dans la liste des soutiens. |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, Windows 10 et configuration du PC](Installation.md#windows-11-windows-10-et-configuration-du-pc) | Vérifier ce que contient le paquet et ce qu’il faut obtenir séparément. |
+| [Soutien volontaire à l’auteur](Projects.md#soutien-volontaire-à-lauteur) | Vérifier l’identité du créateur et retrouver votre nom sur le mur des soutiens. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 et configuration du PC](Installation.md#windows-11-windows-10-et-configuration-du-pc) | Vérifier ce que contient le paquet et ce qu’il faut obtenir séparément. |
 | [Maintenance et mises à jour du projet](Projects.md#maintenance-et-mises-à-jour-du-projet) | Sauvegarder votre profil avant de changer de version. |
 | [Votre jeu et le logiciel système](Installation.md#votre-jeu-et-le-logiciel-système) | Vérifier les fichiers installés et localiser les copies de travail. |
 | [Menu principal et étapes du lancement](Installation.md#menu-principal-et-étapes-du-lancement) | Comprendre pourquoi « Jouer » est indisponible ou comment avancer et reculer dans la musique du menu. |
 | [Configuration du jeu et vérification des versions](Installation.md#configuration-du-jeu-et-vérification-des-versions) | Sélectionner, importer ou changer d’édition sans mélanger les fichiers de différentes régions. |
 | [Importer des fichiers ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR et PKG](Installation.md#importer-des-fichiers-zip-7z-rar-et-pkg) | Choisir un dossier ou un paquet et traiter les archives imbriquées. |
 | [Limites d’importation et fichiers temporaires](Installation.md#limites-dimportation-et-fichiers-temporaires) | Vérifier le nombre maximal d’entrées, l’espace temporaire requis et le délai maximal d’extraction. |
-| [Téléchargement et installation du logiciel système](Installation.md#téléchargement-et-installation-du-logiciel-système) | Choisir « Télécharger » ou vérifier hors ligne un fichier PUP local. Cette version accepte uniquement la version 3.74. |
+| [Téléchargement et installation du logiciel système](Installation.md#téléchargement-et-installation-du-logiciel-système) | Choisir « Télécharger » ou vérifier hors ligne un fichier PUP local. Seule la version 3.74 est acceptée dans ce build. |
 | [Langue du lanceur, langue du jeu et région](Installation.md#langue-du-lanceur-langue-du-jeu-et-région) | Changer la langue des menus indépendamment des langues de dialogue disponibles. |
 | [Base de données, fichiers de travail et sauvegardes](Installation.md#base-de-données-fichiers-de-travail-et-sauvegardes) | Localiser les fichiers dans « Base de données » avant de les déplacer ou de les sauvegarder. |
 | [Shaders, cache et préparation au lancement](TECHNOLOGY.md#shaders-cache-et-préparation-au-lancement) | Consulter l’indicateur de disponibilité une fois le jeu préparé. |
@@ -108,7 +108,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 | [Temps de jeu et statistiques](Profiles.md#temps-de-jeu-et-statistiques) | Lire les totaux sans compter deux fois le même événement. |
 | [Collection et état des trophées](Profiles.md#collection-et-état-des-trophées) | Vérifier les trophées débloqués localement et le raccourci de la notification. |
 | [Comprendre les dates d’obtention des trophées et le temps de jeu](Profiles.md#comprendre-les-dates-dobtention-des-trophées-et-le-temps-de-jeu) | Interpréter les champs de date vides, les fuseaux horaires et les durées. |
-| [Liens vers les trophées et guides externes](Profiles.md#liens-vers-les-trophées-et-guides-externes) | Vérifier quel guide externe s’ouvre dans chaque interface. |
+| [Liens vers les trophées et guides externes](Profiles.md#liens-vers-les-trophées-et-guides-externes) | Vérifier quel guide externe s’ouvre selon la langue de l’interface. |
 | [Codes de triche, entraînement et modification de la progression](Profiles.md#codes-de-triche-entraînement-et-modification-de-la-progression) | Distinguer les effets temporaires des modifications durables des résultats. |
 | [Comment les modificateurs locaux sont appliqués](Profiles.md#comment-les-modificateurs-locaux-sont-appliqués) | Terminer l’entraînement et revenir à la sauvegarde principale. |
 
@@ -130,7 +130,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 | [Mémoire, appels système et compatibilité](TECHNOLOGY.md#mémoire-appels-système-et-compatibilité) | Comprendre comment l’environnement d’exécution fournit les services utilisés par le jeu. |
 | [De la commande de rendu à l’image](TECHNOLOGY.md#de-la-commande-de-rendu-à-limage) | Suivre la production d’une image, de la commande de rendu du jeu à l’image finale. |
 | [Rétro-ingénierie et recompilation statique](TECHNOLOGY.md#rétro-ingénierie-et-recompilation-statique) | Distinguer la traduction du code de la récupération du code source d’origine. |
-| [<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Fonctionnement](TECHNOLOGY.md#fonctionnement) | Distinguer les étapes de compilation de la préparation sur votre PC. |
+| [Fonctionnement](TECHNOLOGY.md#fonctionnement) | Distinguer les étapes de compilation de la préparation sur votre PC. |
 | [Origine du code et outils de développement](TECHNOLOGY.md#origine-du-code-et-outils-de-développement) | Identifier les dépendances de l’environnement d’exécution, de l’interface et de la compilation. |
 | [Polices du lanceur, du HUD et des boutons](TECHNOLOGY.md#polices-du-lanceur-du-hud-et-des-boutons) | Identifier l’origine des polices et les solutions de remplacement en cas d’indisponibilité. |
 | [Projets étudiés et différences entre eux](Projects.md#projets-étudiés-et-différences-entre-eux) | Distinguer les projets consultés comme références des composants utilisés dans le projet. |
@@ -147,7 +147,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
-| [Contenu du projet et éléments à obtenir séparément](Rights.md#contenu-du-projet-et-éléments-à-obtenir-séparément) | Distinguer les fichiers du dépôt, les éléments de la préversion et votre exemplaire du jeu. |
+| [Contenu du projet et éléments à obtenir séparément](Rights.md#contenu-du-projet-et-éléments-à-obtenir-séparément) | Distinguer les fichiers du dépôt, les éléments d’aperçu et votre exemplaire du jeu. |
 | [Contribuer au projet avec ou sans soutien financier](Rights.md#contribuer-au-projet-avec-ou-sans-soutien-financier) | Signaler un problème sans joindre de fichiers privés. |
 | [Usage privé et partage](Rights.md#usage-privé-et-partage) | Examiner les limites de l’usage personnel. |
 | [Rapports, vidéos et extensions](Rights.md#rapports-vidéos-et-extensions) | Vérifier les captures d’écran, les enregistrements et les fichiers avant de les publier. |
@@ -175,7 +175,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 <sub>[Lire cette section en texte brut](Information.txt#L2218)</sub>
 
-[Consulter les mentions légales des 25 composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
+[Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 
 ---
 

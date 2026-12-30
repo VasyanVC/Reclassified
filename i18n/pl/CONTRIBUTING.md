@@ -6,80 +6,80 @@
 
 [Przegląd](README.md) · [Historia testów](CHANGELOG.md)
 
-Use Issues → Nowy problem brakującego wyjaśnienia, nieprawidłowy wpis kompatybilności lub uszkodzony link. Proszę pisać po angielsku. Najpierw przeszukaj istniejące raporty.
+Jeśli brakuje wyjaśnienia, wpis o zgodności zawiera błąd lub link nie działa, wybierz „Issues → New issue”. Pisz po angielsku. Najpierw przeszukaj istniejące zgłoszenia.
 
-Link do dotkniętej sekcji, wyjaśnić problem i zasugerować korektę. W przypadku pytań dotyczących zgodności należy podać tylko tytuł ID i jego wersję. Nie wysyłaj plików gier, kluczy, oprogramowania firmowego, profili, zrzutów ekranu zawierających dane osobowe lub niezredagowanych dzienników.
+Podaj link do odpowiedniej sekcji, wyjaśnij problem i zaproponuj poprawkę. Przy pytaniach o zgodność podaj tylko identyfikator gry i wersję. Nie przesyłaj plików gry, kluczy, oprogramowania systemowego, profili, zrzutów ekranu z danymi osobowymi ani logów bez usunięcia poufnych informacji.
 
-Dla dokumentacji wyciągnąć wniosek, korzystać z relatywnych linków, zachować streszczenie i mapę drogową w synchronizacji i sprawdzić README na telefonie i pulpicie. Obserwowane wyniki należy przechowywać oddzielnie od zaplanowanego wsparcia.
+W pull requeście dotyczącym dokumentacji używaj linków względnych, zadbaj o zgodność podsumowania z planem rozwoju i sprawdź README na telefonie oraz komputerze. Oddziel wyniki testów od planów obsługi kolejnych funkcji i platform.
 
 ## Jak potwierdzić błąd bez pisania kodu
 
-Zacznij od otwartych robaków. Jeśli masz autoryzowany dostęp do wersji, sprawdź oryginalny raport dla dokładnej edycji, wersji i sceny. Pomiń każdy krok, który zagraża utracie danych. Odpowiedź na oryginalny wątek z jednym z tych wyników. · [nierozwiązane błędy](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+Zacznij od [nierozwiązanych błędów](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Jeśli masz uprawnienia do korzystania z danej wersji, sprawdź w pierwotnym zgłoszeniu dokładne wydanie, wersję i scenę. Pomiń każdy krok, który grozi utratą danych. W tym samym wątku podaj jeden z poniższych wyników.
 
 | Wynik | Co dodać |
 | --- | --- |
-| Obserwowane | Zbuduj, tytuł ID, wersja gry, próby i pierwsza widoczna różnica |
-| Nieobserwowane | Te same szczegóły oraz wszelkie różnice w ustawieniach lub sprzęcie |
-| Nie można przetestować | Wyznacz bloker tylko wtedy, gdy możesz wyjaśnić raport |
+| Problem wystąpił | Numer kompilacji, identyfikator gry, wersja gry, liczba prób i pierwsza widoczna różnica |
+| Problem nie wystąpił | Te same informacje oraz ewentualne różnice w ustawieniach lub sprzęcie |
+| Nie można przetestować | Opisz przeszkodę tylko wtedy, gdy pomoże to doprecyzować zgłoszenie |
 
-Jedna nieudana próba nie ustali rozwiązania. W przypadku zmian w dokumentacji lub przyszłym systemie transdermalnym należy podać numer wydania w żądaniu ciągnięcia. Przewodnik po raportach. · [Poradnik zgłaszania problemów](docs/Reports.md)
+Jedna nieudana próba odtworzenia błędu nie potwierdza jego usunięcia. W pull requeście dotyczącym zmian w dokumentacji lub przyszłej poprawki podaj numer zgłoszenia. [Poradnik zgłaszania problemów](docs/Reports.md).
 
 ## Ocena i klasyfikacja zgłoszeń i propozycji
 
-Użyj błędu do nieoczekiwanego zachowania, wzmocnienia dla nowych możliwości i dokumentacji dla przewodników. Sprawdź wszystkie problemy przed połączeniem duplikatów. Propozycja zawierająca wiele uwag nie jest automatycznie planowana. Gdy fix ląduje, rejestrować dotkniętą wersję i warunki testowe w historii badania. · [wszystkie zgłoszenia](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) · [historia testu](CHANGELOG.md)
+Oznaczaj nieoczekiwane zachowanie etykietą „bug”, nowe możliwości etykietą „enhancement”, a poradniki etykietą „documentation”. Przejrzyj [wszystkie zgłoszenia](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) przed połączeniem duplikatów. Duża liczba komentarzy nie oznacza, że propozycja trafiła do planu prac. Po wprowadzeniu poprawki zapisz w [historii testów](CHANGELOG.md) numer kompilacji i warunki testu.
 
-Grupy <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub połączyły żądania ciągnięcia za pomocą własnych etykiet dla wygenerowanych notatek do wydania. Zastosuj odpowiednią etykietę do wniosku o odciągnięcie oraz do wydania. Jeżeli zmiana obejmuje kategorie, użyj podstawowego wpływu użytkownika. Utrzymanie prywatnych wyników testów odrębnych od roszczeń o publikację.
+Podczas generowania informacji o wydaniu <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub grupuje scalone pull requesty według ich własnych etykiet. Zastosuj odpowiednią etykietę zarówno do pull requestu, jak i do zgłoszenia. Jeśli zmiana dotyczy kilku kategorii, wybierz tę, która najlepiej opisuje jej główny wpływ na użytkownika. Oddzielaj wyniki testów wewnętrznych od informacji o publicznych wydaniach.
 
 ## Przygotowanie filtrów zgłoszeń
 
-<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub stosuje tylko etykiety, które już istnieją. W domyślnej gałęzi, opiekun może otworzyć Działania → Przygotowanie etykiet wydania → Uruchom przepływ pracy i zostaw Preview wybrany. Podsumowanie zawiera listę istniejących i brakujących etykiet. Podgląd ma tylko dostęp do odczytu.
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub przypisuje tylko istniejące etykiety. Opiekun repozytorium może na domyślnej gałęzi wybrać „Actions → Prepare issue labels → Run workflow” i pozostawić zaznaczoną opcję „Preview”. Podsumowanie zawiera listę istniejących i brakujących etykiet. Tryb „Preview” ma wyłącznie dostęp do odczytu.
 
-Wybierz opcję Utwórz brakujące w oddzielnym uruchomieniu podręcznika, aby dodać brakujące etykiety. Tryb ten wymaga zgody na pisanie problemów. Nigdy nie zmienia nazwy, ponownie nie usuwa istniejących etykiet i nie zmienia starszych problemów. Jeśli bieg zatrzymuje się po części, podgląd ponownie przed ponowną próbą. Brak przepływu pracy na składaniu gracza.
+Aby dodać brakujące etykiety, uruchom zadanie ponownie ręcznie i wybierz „Create missing”. Ten tryb wymaga uprawnień do zapisu zgłoszeń. Nie zmienia nazw ani kolorów istniejących etykiet, nie usuwa ich i nie modyfikuje wcześniejszych zgłoszeń. Jeśli zadanie zostanie przerwane, przed kolejną próbą ponownie wyświetl podgląd. Wysłanie zgłoszenia przez gracza nie uruchamia żadnego zadania.
 
-Jeśli działania są niedostępne, należy ręcznie utworzyć brakujące nazwy z listy etykiet. Bez tych etykiet, gracze mogą nadal przeszukiwać tracker przez tytuł lub symptom. · [wykaz etykiet](../../.github/labels.py) · [tracker według tytułu lub objawów](docs/Reports.md#znajdź-istniejące-zgłoszenie)
+Jeżeli nie masz dostępu do Actions, utwórz brakujące etykiety ręcznie na podstawie [listy etykiet](../../.github/labels.py). Bez nich gracze wciąż mogą przeszukiwać [zgłoszenia według tytułu lub objawu](docs/Reports.md#znajdź-istniejące-zgłoszenie).
 
 ## Sprawdź zmiany w dokumentacji
 
-| Przegląd w <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Co sprawdzić |
+| Co otworzyć w serwisie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub | Co sprawdzić |
 | --- | --- |
-| 📝 **Zmieniono pliki** | Sprawdź brzmienie i zakres. Dla wygenerowanej listy kontrolnej, przeglądaj [generator](../../.github/setup_cards.py) obok wyjścia. |
-| 👁️ **Rendered Markdown** | Otwórz plik proponowanej gałęzi. Rozszerz każdą edytowaną sekcję i sprawdź, czy tabele, listy i bloki kodu kończą się tam, gdzie jest to zamierzone. |
-| 🔗 **Nawigacja czytnika** | Uruchom wszystkie przewodniki, podążaj za edytowanym linkiem, a następnie wróć używając strony stopki. Dla formularza wydania, zweryfikuj powiązany przewodnik i dokładne nazwy opcji. · [Wszystkie poradniki](docs/README.md) |
-| 🌐 **Tłumaczenia dla launcherów** | Dopasuj [temat informacyjny](docs/Information.md#sekcje) według jego sekcji i celu. Sprawdź wszystkie osiem języków na te same warunki wstępne, ostrzeżenia, numery wersji i kroki. Aktualizuj wszystkie osiem przewodników i używaj etykiet menu pokazanych w każdym języku. |
+| 📝 **Files changed** | Sprawdź treść i zakres zmian. W przypadku wygenerowanej listy kontrolnej sprawdź zarówno [generator](../../.github/setup_cards.py), jak i wynik jego pracy. |
+| 👁️ **Podgląd pliku Markdown** | Otwórz plik w gałęzi z proponowanymi zmianami. Rozwiń każdą zmienioną sekcję i sprawdź, czy tabele, listy i bloki kodu kończą się we właściwych miejscach. |
+| 🔗 **Nawigacja po poradnikach** | Zacznij od strony „[Wszystkie poradniki](docs/README.md)”, przejdź pod zmieniony link i wróć przez stopkę strony. W formularzu zgłoszenia sprawdź link do poradnika i dokładne nazwy opcji. |
+| 🌐 **Tłumaczenia launchera** | Znajdź odpowiedni [temat w sekcji „Informacje”](docs/Information.md#sekcje) na podstawie jego kategorii i przeznaczenia. Porównaj wymagania, ostrzeżenia, numery wersji i kolejność kroków we wszystkich ośmiu językach. Zaktualizuj wszystkie osiem poradników, używając nazw widocznych w menu danego języka. |
 
-Dla poprawki, która zależy od określonego widoku, należy opisać stronę, sekcję i szerokość ekranu, które zostały zaznaczone. Unikać w tym prywatne screenshots.
+Jeżeli poprawka zależy od widoku, podaj sprawdzoną stronę, sekcję i szerokość ekranu. Nie dołączaj prywatnych zrzutów ekranu.
 
-Otwórz kartę kontrolną wniosku o odciągnięcie i sprawdź dokumentację. Praca sprawdza względne ścieżki, nagłówki i cele w zakresie powiadomień o składnikach. Sprawdza również podane wymagania oprogramowania firmowego, drukuje linki i wszystkie 24 zestawy konfiguracji offline z ich manifestami <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Posiadacze mogą również uruchamiać go z Akcji w domyślnej gałęzi. Kontrola przejazdu nie może potwierdzić rozgrywki, zewnętrznych stron internetowych lub warunków licencji.
+Otwórz kartę „Checks” w pull requeście i sprawdź wynik zadania „Documentation checks”. Zadanie sprawdza ścieżki względne, nagłówki i cele odsyłaczy do informacji licencyjnych o składnikach. Weryfikuje też podane wymagania dotyczące oprogramowania systemowego, linki do formularzy zgłoszeń i wszystkie 24 zestawy do konfiguracji offline wraz z wykazami sum <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Opiekunowie repozytorium mogą je również uruchomić z poziomu Actions na domyślnej gałęzi. Pomyślny wynik nie potwierdza działania gry ani zewnętrznych witryn i nie rozstrzyga kwestii licencyjnych.
 
 ## Aktualizowanie tabel z funkcją wyszukiwania
 
-Zachowaj [Compatibility.csv](docs/Compatibility.csv) w porządku edycyjnym README z wersją bazową najpierw. Aktualizuj przewodnik edycyjny obok każdej zmiany dowodów. Utrzymuj niezależną kolumnę Pakiet, Test Launcher i Dowody Gameplay. Nagrać uruchomienie tylko po sprawdzeniu wybranego wykonywalnego, sesji gry i powrotu do tego samego profilu. Nagrać misję dopiero po obserwowaniu rozgrywki. Przepływ pracy dokumentacji porównuje osiem wierszy z przewodnikami i sprawdza sześć grup runtime. · [poradnik dotyczący wydań](docs/Editions.md)
+W pliku [Compatibility.csv](docs/Compatibility.csv) zachowaj kolejność wydań z README. Wersję podstawową każdego wydania umieść jako pierwszą. Przy każdej zmianie wyników zaktualizuj też [poradnik dotyczący wydań](docs/Editions.md). Wypełniaj niezależnie kolumny „Pakiet”, „Test launchera” i „Potwierdzony etap rozgrywki”. Odnotuj uruchomienie dopiero po sprawdzeniu wybranego pliku wykonywalnego, sesji gry i powrotu do tego samego profilu. Misję wpisz dopiero po zaobserwowaniu rozgrywki. Zadanie sprawdzające dokumentację porównuje osiem wierszy z poradnikami i weryfikuje sześć grup środowisk wykonawczych.
 
-Dla [Settings.csv](docs/Settings.csv), należy użyć jednego zadania w rzędzie. Dołącz do warunków, których może szukać gracz, menu i jedną konkretną akcję. Cytuj pola zawierające przecinki. Strumień pracy odrzuca duplikaty kluczy, niekompletne wiersze i przedrostki formuły arkusza kalkulacyjnego. Weryfikacja rzeczywistego ustawienia w launcherze przed zmianą opisu.
+W pliku [Settings.csv](docs/Settings.csv) przeznacz jeden wiersz na każde zadanie. Podaj słowa, których gracz może szukać, nazwę menu i jedną konkretną czynność. Pola zawierające przecinki ujmij w cudzysłów. Weryfikacja odrzuca zduplikowane klucze, niepełne wiersze i pola zaczynające się od znaków rozpoczynających formułę arkusza kalkulacyjnego. Przed zmianą opisu sprawdź dane ustawienie w launcherze.
 
 ## Zadbaj o spójność instrukcji konfiguracji
 
-[Osiem list kontrolnych](docs/Setup.md) pochodzi z tabeli kompatybilności i generatora listy kontrolnej. Po przejrzeniu zmiany w rekordach źródłowych, uruchom następujące czynności z głównego repozytorium i zamieść zaktualizowany przewodnik w tym samym żądaniu ciągnięcia. · [generator listy kontrolnej](../../.github/setup_cards.py)
+[Osiem list kontrolnych](docs/Setup.md) powstaje na podstawie tabeli zgodności i [generatora list kontrolnych](../../.github/setup_cards.py). Po sprawdzeniu zmian w danych źródłowych wykonaj poniższe polecenie w katalogu głównym repozytorium i dołącz zaktualizowany poradnik do tego samego pull requestu.
 
 ```sh
 python3 -I .github/setup_cards.py --write
 python3 -I .github/setup_cards.py --check
 ```
 
-Praca dokumentacji odrzuca przestarzały przewodnik. [Ręczny przepływ pracy](../../.github/workflows/setup.yml) ma tytuł ID, wersja i format importu. W przypadku archiwów opcjonalna liczba rozpakowanych bajtów dodaje tymczasowe szacunki przestrzeni do podsumowania i listy kontrolnej. Utrzymać limit 8 GiB i 256 MiB rezerwy w synchronizacji z importerem. Artefakt zawiera dokładnie cztery pliki i żąda siedmiu dni retencji. Jego wartości <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 odnoszą się do nieedytowanych plików wewnątrz ZIP. Żadna praca nie potrzebuje gry, oprogramowania firmowego ani profilu użytkownika. · [tymczasowe oszacowanie przestrzeni](docs/Installation.md#sprawdzanie-ilości-miejsca-potrzebnego-do-rozpakowania-archiwum)
+Zadanie sprawdzające dokumentację odrzuca nieaktualny poradnik. [Ręcznie uruchamiane zadanie](../../.github/workflows/setup.yml) przyjmuje identyfikator gry, wersję i format importu. W przypadku archiwum możesz podać rozmiar po rozpakowaniu w bajtach. Wtedy podsumowanie i lista kontrolna zawierają też [szacunkowe zapotrzebowanie na miejsce na pliki tymczasowe](docs/Installation.md#sprawdzanie-ilości-miejsca-potrzebnego-do-rozpakowania-archiwum). Limit 8 GiB i rezerwa 256 MiB muszą odpowiadać ustawieniom importera. Artefakt zawiera dokładnie cztery pliki. Zadanie ustawia wnioskowany okres przechowywania na siedem dni. Sumy <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 dotyczą niezmienionych plików w archiwum ZIP. Żadne z tych zadań nie wymaga gry, oprogramowania systemowego ani profilu użytkownika.
 
 ## Formularze dyskusji
 
-Przewodnik społeczności łączy się z trzema kategoriami <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Aby aktywować formularze, włącz Dyskusje z Q&A w formacie pytania i odpowiedzi oraz Pomysły i Pokaż i powiedzieć jako otwarte dyskusje. Ich ślimaki URL muszą dopasować nazwy plików szablonu w domyślnej gałęzi. Szablony nie tworzą kategorii. · [Przewodnik po społeczności](docs/Community.md)
+[Poradnik dla społeczności](docs/Community.md) zawiera linki do trzech kategorii <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Aby uruchomić formularze, włącz Discussions, wybierz dla „Q&A” format pytań i odpowiedzi, a dla „Ideas” i „Show and tell” format otwartej dyskusji. Identyfikatory kategorii w adresach URL muszą odpowiadać nazwom plików szablonów na domyślnej gałęzi. Szablony nie tworzą kategorii.
 
-Jeśli nazwa repozytorium lub kategoria ślimaków się zmieni, uaktualnij linki i numer wyboru razem. Kontrola dokumentacji weryfikuje lokalne cele. Potwierdzenie formularzy na żywo w <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub po publikacji.
+Po zmianie nazwy repozytorium lub identyfikatorów kategorii w adresach zaktualizuj jednocześnie linki i ekran wyboru zgłoszenia. Test dokumentacji sprawdza lokalne cele linków. Po publikacji sprawdź działanie formularzy w serwisie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
 
 ## Społeczność
 
 [Formaty zgłoszeń](docs/Community.md) · [Metodyka testów wydajności](docs/Performance.md)
 
-Użyj formularza dokumentacji dla zmian tekstowych i linków. Formularz testowy jest przeznaczony do powtarzalnych obserwacji testerów z dostępem do wymienionej wersji. Publiczne binaria są niedostępne. Utrzymuj wszystkie dane osobowe i gry z dala od raportów.
+Zmiany w tekście i linkach zgłaszaj przez formularz dokumentacji. Formularz testowy służy do opisywania powtarzalnych wyników przez osoby mające dostęp do wskazanej wersji. Pliki wykonywalne nie są publicznie dostępne. W zgłoszeniach pomiń wszystkie dane osobowe i dane gry.
 
 ## Źródła i pomoc AI
 
-Skorzystaj z wszelkich materiałów, które ponownie użyłeś i połącz się z ich źródłem i warunkami. Jeśli AI pomógł, nazwę narzędzia, zidentyfikować dotknięte pliki i opisać, co sprawdzić siebie. Włączyć nieprzetestowane kroki. Opuść prywatne podpowiedzi, referencje i dane o grze. Zob. [wytyczne dotyczące wkładu](docs/AI.md#jak-wspierać-projekt-z-pomocą-ai).
+Wskaż autorów wykorzystanych materiałów oraz podaj linki do źródeł i warunków użycia. Jeśli korzystasz z pomocy AI, podaj nazwę narzędzia, wymień pliki, których dotyczyła pomoc, i opisz, co udało Ci się samodzielnie sprawdzić. Wymień też pominięte testy. Nie dołączaj prywatnych poleceń, danych logowania ani danych gry. Zobacz [zasady współpracy](docs/AI.md#jak-wspierać-projekt-z-pomocą-ai).

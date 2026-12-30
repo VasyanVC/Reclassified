@@ -4,15 +4,15 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › [🎮 Primer inicio](README.md#primer-inicio)</sub>
 
-Encuentra el ID del título en tu tarjeta de juego o en los metadatos de la aplicación. Comience con su propia copia legalmente comprada del juego original 1.00. Para la versión 1.02, agregue la actualización con el mismo ID del título. La práctica sin conexión requiere esa actualización. Ambos caminos requieren un software oficial y no modificado del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. El objetivo es 3.74 o más tarde. Esta versión acepta sólo 3.74. · [Entrenamiento sin conexión](Profiles.md#práctica-sin-conexión-y-registros-locales) · [software oficial del sistema PS Vita sin modificar](Installation.md#4-configura-el-software-del-sistema)
+Busca el ID del título en la tarjeta del juego o en los metadatos de la aplicación. Empieza con tu propia copia del juego original 1.00 adquirida legalmente. Para la versión 1.02, añade la actualización con el mismo ID del título. La [práctica sin conexión](Profiles.md#práctica-sin-conexión-y-registros-locales) requiere esa actualización. Ambas versiones necesitan el [software oficial del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar](Installation.md#4-configura-el-software-del-sistema). El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la 3.74.
 
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
-[Comience con la lista de verificación de la versión exacta](Setup.md) · [¿Por qué cambia el tiempo de ejecución?](TECHNOLOGY.md#diagrama-de-inicio)
+[Empezar por la lista de comprobación de la versión exacta](Setup.md) · [Por qué cambia el entorno de ejecución](TECHNOLOGY.md#diagrama-de-inicio)
 
 ## Buscar un idioma del juego
 
-Elija un idioma, confirme el ID del título en su copia y abra la lista de verificación para su versión. Un parche debe coincidir con el juego base incluso cuando dos ediciones comparten un idioma.
+Elige un idioma, confirma el ID del título de tu copia y abre la lista de comprobación de tu versión. El parche debe corresponder al juego base aunque dos ediciones compartan un idioma.
 
 | Idiomas del juego | ID del juego | Configuración por versión |
 | --- | --- | --- |
@@ -25,79 +25,79 @@ Elija un idioma, confirme el ID del título en su copia y abra la lista de verif
 
 | Lo que quieres cambiar | Dónde buscar | Qué esperar |
 | --- | --- | --- |
-| 🌐 Menús de lanzamiento y mensajes | Selector de idiomas en el menú de perfil | Las notificaciones de señalización y trofeos locales siguen este ajuste. La vista previa de voz es rusa para la interfaz rusa y el inglés de otro modo. · [vista de voz](PLAYER.md#sonido-y-sincronización) |
-| 🎮 Menús de juego, diálogo o películas | Juego de configuración → edición y juego idioma → Revisar y aplicar | Los archivos en su copia determinan los idiomas disponibles. Aplicar un lenguaje de juego también establece el lanzador y los idiomas de superposición. Puedes cambiar el idioma de la interfaz después. |
+| 🌐 Menús y mensajes del lanzador | Selector de idioma del menú del perfil | La indicación para omitir vídeos y las notificaciones de trofeos locales usan este ajuste. La [muestra de voz](PLAYER.md#sonido-y-sincronización) está en ruso si la interfaz está en ruso y en inglés en los demás casos. |
+| 🎮 Menús, diálogos o vídeos del juego | **Preparar juego** → edición e idioma del juego → Comprobar y aplicar | Los archivos de tu copia determinan los idiomas disponibles. Al aplicar un idioma al juego, también cambian el lanzador y la superposición. Después puedes cambiar el idioma de la interfaz. |
 
 <details><summary>🌐 Mi copia incluye inglés. ¿Qué actualización necesito?</summary>
 
-Coincide con la actualización del ID del título en su copia. Tanto [PCSE00097](#pcse00097) como [PCSB00213](#pcsb00213) incluyen inglés, pero sus actualizaciones no son intercambiables. [Retroceda su perfil](Profiles.md#en-el-pc-original) antes de cambiar ediciones.
+Usa la actualización que corresponda al ID del título de tu copia. [PCSE00097](#pcse00097) y [PCSB00213](#pcsb00213) incluyen inglés, pero sus actualizaciones no son intercambiables. [Haz una copia de seguridad de tu perfil](Profiles.md#en-el-pc-original) antes de cambiar de edición.
 
-*Ejemplo* · Elija una copia <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US en la configuración del juego, aplique inglés y cambie el programa del lanzador al alemán. Los menús aparecen en alemán. Tanto la vista previa de voz como el diálogo de misión están en inglés. Si el diálogo es silencioso, compruebe la configuración de audio. · [comprobar la configuración de audio](../SUPPORT.md#sonido-y-vídeos)
+*Ejemplo* · Elige la edición <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense en Preparar juego, aplica el inglés y cambia el idioma del lanzador a alemán. Los menús aparecerán en alemán. La muestra de voz y los diálogos de las misiones estarán en inglés. Si no oyes los diálogos, [comprueba los ajustes de audio](../SUPPORT.md#sonido-y-vídeos).
 
 </details>
 
-**Lenguas de lanzamiento** · Inglés, ruso, alemán, francés, español, italiano, polaco y japonés.
+**Idiomas del lanzador** · Inglés, ruso, alemán, francés, español, italiano, polaco y japonés.
 
 [Informar de un problema de idioma](Feedback.md#informar-de-un-problema-de-idioma) · [Solicitar otro idioma](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)
 
 ## Buscar en los registros de pruebas
 
-Abre [Compatibility.csv](Compatibility.csv). Busque inglés para encontrar ambas ediciones que incluyen inglés, 1.02 para ediciones actualizadas o Operación 1 para la misión registrada. El grupo de tiempo de ejecución identifica el ejecutable utilizado por el paquete. Ediciones marcadas La actualización compartida todavía requiere el parche de su propia región.
+Abre [Compatibility.csv](Compatibility.csv). Busca Inglés para localizar las dos ediciones que lo incluyen, 1.02 para las ediciones actualizadas u Operación 1 para la misión documentada. El grupo de entorno de ejecución identifica el ejecutable que usa el paquete. Las ediciones marcadas como Actualización compartida siguen necesitando el parche de su propia región.
 
-Seleccione una versión en la lista de verificación de edición para enlaces de informe específicos a su copia. Para hacer referencia a una fila de tabla, seleccione su número en <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub y copie la dirección. Incluye el ID del título y la versión también, ya que las filas pueden moverse. · [Lista de verificación de la edición](Setup.md#elige-tu-copia)
+Selecciona una versión en la [lista de comprobación de la edición](Setup.md#elige-tu-copia) para ver los enlaces a informes específicos de tu copia. Para citar una fila de la tabla, selecciona su número en <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub y copia la dirección. Incluye también el ID del título y la versión, ya que las filas pueden cambiar de posición.
 
 ## Cómo leer los resultados
 
-Estos cheques se aplican a la versión interna <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Un ID del título identifica una edición del juego, no una plataforma de host compatible. Compruebe el estado de la plataforma. · [Estado de la plataforma de verificación](Installation.md#plataformas)
+Estas comprobaciones se refieren a la versión interna para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. El ID del título identifica una edición del juego, no una plataforma compatible. [Consulta el estado de las plataformas](Installation.md#plataformas).
 
-[Compare todas las ediciones y versiones](Setup.md#elige-tu-copia) · [Encontrar informes por etapa de prueba](Community.md#qué-etapa-de-prueba-debería-elegir)
+[Comparar todas las ediciones y versiones](Setup.md#elige-tu-copia) · [Encontrar informes por etapa de prueba](Community.md#qué-etapa-de-prueba-debería-elegir)
 
-| ¿Qué dice el disco? | Lo que un probador confirmó |
+| Qué indica el registro | Qué se confirmó en la prueba |
 | --- | --- |
-| 📦 **Paquete verificado** | El paquete incluía el ejecutable esperado para este ID del título y la versión. |
+| 📦 **Paquete verificado** | El paquete incluía el ejecutable previsto para ese ID del título y esa versión. |
 | 🚀 **Inicio y regreso verificados** | El lanzador inició el entorno de ejecución previsto, registró una sesión y volvió al mismo perfil de prueba. |
-| 🎮 **Se alcanzó la operación 1** | Una prueba separada alcanzó el juego en la primera operación en la edición especificada. |
+| 🎮 **Se alcanzó la operación 1** | En otra prueba se llegó a jugar la primera operación en la edición indicada. |
 
 ### Comprobaciones de inicio
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 29 de diciembre de 2026. El juego comenzó y regresó al mismo perfil de jugador en 30 sesiones.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64** · 29 de diciembre de 2026. El juego se inició y volvió al mismo perfil de jugador en 30 sesiones.
 
-- **18** con un idioma seleccionado, cubriendo todos los idiomas enumerados en 1.00 y 1.02
+- **18** con un idioma seleccionado, abarcando todos los idiomas indicados tanto en 1.00 como en 1.02
 - **8** con la selección inicial, una vez por edición y versión
-- **4** en la práctica offline en 1.02, una vez por edición
+- **4** de práctica sin conexión con la versión 1.02, una por edición
 
-| ID del juego | Idiomas de juego seleccionados en 1.00 y 1.02 | Selección inicial | Práctica sobre 1.02 | Comienzo |
+| ID del juego | Idiomas del juego seleccionados en 1.00 y 1.02 | Selección inicial | Práctica en la versión 1.02 | Inicios |
 | --- | --- | --- | --- | ---: |
 | PCSB00232 | <kbd><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Ruso</kbd> <kbd><picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polaco</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Ruso</kbd> | 7 |
-| PCSE00097 | <kbd><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (US)</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (US)</kbd> | 5 |
-| PCSB00213 | <kbd><picture><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (UK)</kbd> <kbd><picture><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Alemán</kbd> <kbd><picture><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Francés</kbd> <kbd><picture><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano</kbd> <kbd><picture><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (UK)</kbd> | 13 |
+| PCSE00097 | <kbd><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (EE. UU.)</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (EE. UU.)</kbd> | 5 |
+| PCSB00213 | <kbd><picture><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (Reino Unido)</kbd> <kbd><picture><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Alemán</kbd> <kbd><picture><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Francés</kbd> <kbd><picture><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano</kbd> <kbd><picture><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Inglés (Reino Unido)</kbd> | 13 |
 | PCSG00135 | <kbd><picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japonés</kbd> | Ambas versiones | <kbd><picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japonés</kbd> | 5 |
 
 <details>
-<summary>🔍 Cómo comprobamos cada lanzamiento</summary>
+<summary>🔍 Cómo comprobamos cada inicio</summary>
 
-Cada prueba utilizó un reproductor desechable, una copia preparada de la edición seleccionada y el software oficial del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 3.74. El lanzador detectó el ID del título, cargó su catálogo de trofeos, preparado shaders y recargado antes de Play. Los cheques confirmaron que el tiempo de ejecución esperado montaba la edición correcta, alcanzaba el fotograma 489 y grababa una nueva sesión. El lanzador volvió al mismo perfil sin pedir que los shaders prepararan de nuevo.
+Cada prueba usó un jugador desechable, una copia preparada de la edición elegida y el software oficial del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 3.74. El lanzador detectó el ID del título, cargó su catálogo de trofeos, preparó los shaders y se recargó antes de pulsar Jugar. Se confirmó que el entorno de ejecución previsto montó la edición correcta, llegó al fotograma 489 y registró una nueva sesión. El lanzador volvió al mismo perfil sin pedir que se prepararan de nuevo los shaders.
 
-Cada carrera utilizó una carpeta de trabajo separada, controles de teclado y ratón, audio mudo y una ventana de juego oculta. Revisamos el idioma seleccionado en el lanzador y si el juego comenzó. Estos cheques no confirman el idioma oído en el juego, la precisión del subtítulo, la calidad visual, el progreso de la misión o la terminación de la campaña. Las ocho combinaciones utilizaron archivos preparados, por lo que los resultados no cubren cada formato de importación.
+Cada prueba usó una carpeta de trabajo independiente, teclado y ratón, sonido silenciado y la ventana del juego oculta. Comprobamos el idioma seleccionado en el lanzador y si el juego se iniciaba. Estas pruebas no confirman el idioma que se oye en el juego, la fidelidad de los subtítulos, la calidad visual, el progreso en las misiones ni que se pueda completar la campaña. Se usaron archivos preparados para las ocho combinaciones, así que los resultados no cubren todos los formatos de importación.
 
 </details>
 
-[Cómo reportar un resultado de juego](Community.md#qué-etapa-de-prueba-debería-elegir)
+[Cómo comunicar el resultado de una partida](Community.md#qué-etapa-de-prueba-debería-elegir)
 
-[Prueba otra versión de esta edición](Comparison.md) · [Vea la historia de la prueba grabada](../CHANGELOG.md)
+[Probar otra compilación de esta edición](Comparison.md) · [Consultar el historial de pruebas](../CHANGELOG.md)
 
 ## PCSB00232
 
-<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Rusia y Polonia · Ruso, polaco
+<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Rusia y <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polonia · Ruso, polaco
 
 | Versión del juego | Archivos del juego necesarios | Cobertura de pruebas |
 | --- | --- | --- |
-| 1.00 | Juego base PCSB00232 | Paquete verificado. Lanzamiento y vuelta verificados |
-| 1.02 | Juego base PCSB00232 y parche PCSB00232 | Paquete verificado. Lanzamiento y retorno verificados. Operación 1 observada |
+| 1.00 | Juego base PCSB00232 | Paquete verificado. Inicio y regreso al lanzador verificados |
+| 1.02 | Juego base PCSB00232 y parche PCSB00232 | Paquete verificado. Inicio y regreso al lanzador verificados. Se observó la Operación 1 |
 
-Utilice esta edición para ruso o polaco. El registro de la Operación 1 se aplica a la versión 1.02. · [Operación 1 registro](../CHANGELOG.md#resultados-de-las-pruebas)
+Elige esta edición para jugar en ruso o polaco. El [registro de la Operación 1](../CHANGELOG.md#resultados-de-las-pruebas) corresponde a la versión 1.02.
 
-[Prepare esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
+[Preparar esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
 
 ## PCSE00097
 
@@ -105,12 +105,12 @@ Utilice esta edición para ruso o polaco. El registro de la Operación 1 se apli
 
 | Versión del juego | Archivos del juego necesarios | Cobertura de pruebas |
 | --- | --- | --- |
-| 1.00 | Juego base PCSE00097 | Paquete verificado. Lanzamiento y vuelta verificados |
-| 1.02 | Juego base PCSE00097 y parche PCSE00097 | Paquete verificado. Lanzamiento y vuelta verificados |
+| 1.00 | Juego base PCSE00097 | Paquete verificado. Inicio y regreso al lanzador verificados |
+| 1.02 | Juego base PCSE00097 y parche PCSE00097 | Paquete verificado. Inicio y regreso al lanzador verificados |
 
-La actualización <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US tiene su propio tiempo de ejecución. El parche europeo no puede sustituirlo.
+La actualización <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense tiene su propio entorno de ejecución. El parche europeo no puede sustituirla.
 
-[Prepare esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
+[Preparar esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
 
 ## PCSB00213
 
@@ -118,12 +118,12 @@ La actualización <picture><img src="../../../docs/marks/us.svg" width="21" heig
 
 | Versión del juego | Archivos del juego necesarios | Cobertura de pruebas |
 | --- | --- | --- |
-| 1.00 | Juego base PCSB00213 | Paquete verificado. Lanzamiento y vuelta verificados |
-| 1.02 | Juego base PCSB00213 y parche PCSB00213 | Paquete verificado. Lanzamiento y vuelta verificados |
+| 1.00 | Juego base PCSB00213 | Paquete verificado. Inicio y regreso al lanzador verificados |
+| 1.02 | Juego base PCSB00213 y parche PCSB00213 | Paquete verificado. Inicio y regreso al lanzador verificados |
 
-La otra edición europea, [PCSB00232](#pcsb00232), utiliza diferentes archivos de lenguaje. Mantenga las dos instalaciones separadas.
+La otra edición europea, [PCSB00232](#pcsb00232), usa archivos de idioma distintos. Mantén separadas las dos instalaciones.
 
-[Prepare esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
+[Preparar esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
 
 ## PCSG00135
 
@@ -131,29 +131,29 @@ La otra edición europea, [PCSB00232](#pcsb00232), utiliza diferentes archivos d
 
 | Versión del juego | Archivos del juego necesarios | Cobertura de pruebas |
 | --- | --- | --- |
-| 1.00 | Juego base PCSG00135 | Paquete verificado. Lanzamiento y vuelta verificados |
-| 1.02 | Juego base PCSG00135 y parche PCSG00135 | Paquete verificado. Lanzamiento y vuelta verificados |
+| 1.00 | Juego base PCSG00135 | Paquete verificado. Inicio y regreso al lanzador verificados |
+| 1.02 | Juego base PCSG00135 y parche PCSG00135 | Paquete verificado. Inicio y regreso al lanzador verificados |
 
-El lanzador puede mostrar inglés mientras el juego permanece en japonés. El lenguaje de interfaz no reemplaza el diálogo ni las películas.
+El lanzador puede mostrarse en inglés mientras el juego sigue en japonés. El idioma de la interfaz no sustituye los diálogos ni los vídeos.
 
-[Prepare esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
+[Preparar esta copia](Installation.md) · [Cifras de almacenamiento](Performance.md#almacenamiento-local) · [Enviar el resultado de una prueba](Community.md#plantilla-de-informe)
 
 ## Cambiar de edición
 
 > [!TIP]
-> Respaldar el perfil activo antes de cambiar las ediciones. Un lenguaje compartido no hace que las actualizaciones sean intercambiables. · [Retrocede el perfil activo](Profiles.md#en-el-pc-original)
+> [Haz una copia de seguridad del perfil activo](Profiles.md#en-el-pc-original) antes de cambiar de edición. Compartir un idioma no hace que las actualizaciones sean intercambiables.
 
-Retrocede el perfil activo antes de cambiar. Seleccione el nuevo ID del título, verifique los archivos, y luego compruebe la preparación del tono. Use perfiles separados para archivos de guardado independientes. Mantenga paquetes fuente y copias de seguridad de perfil privadas.
+Haz una copia de seguridad del perfil activo antes de cambiar de edición. Selecciona el nuevo ID del título, verifica los archivos y comprueba que los shaders estén listos. Usa perfiles separados para tener partidas independientes. Mantén en privado los paquetes originales y las copias de seguridad de los perfiles.
 
 [Primeros pasos](../README.md#primeros-pasos) · [¿Por qué hay seis ejecutables?](#cómo-leer-la-tabla)
 
 ## Cómo leer la tabla
 
-Busque su ID del título y la versión del juego juntos. Una actualización puede cambiar el código ejecutable incluso dentro de la misma edición. Un empaque comprueba el contenido del paquete de prueba local contra la salida de la versión. Una prueba de misión demuestra además una sesión observada para esa combinación exacta. La tabla de compatibilidad registra el embalaje, la puesta en marcha y el juego por separado. Elija la etapa más avanzada que puede confirmar para esa versión específica.
+Busca juntos el ID del título y la versión del juego. Una actualización puede cambiar el código ejecutable incluso dentro de la misma edición. La verificación del paquete compara el contenido del paquete de prueba local con el resultado de la compilación. Una prueba de misión acredita además que se observó una partida en esa combinación exacta. La tabla de compatibilidad registra por separado el paquete, el inicio y las pruebas de juego. Elige la etapa más avanzada que puedas confirmar para esa versión concreta.
 
-**Por qué seis ejecutables cubren ocho combinaciones.** Cada edición 1.00 tiene una versión dedicada. En 1.02 la edición <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US utiliza un ejecutable y los otros tres comparten un segundo ejecutable con archivos específicos de la región. Ambas versiones aprobaron cheques de paquete para los cuatro IDs de título. Utilice la actualización para su título exacto ID.
+**Por qué seis ejecutables cubren ocho combinaciones.** Cada edición 1.00 tiene su propio ejecutable. En la versión 1.02, la edición <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense usa uno y las otras tres comparten otro con archivos específicos de cada región. Ambas versiones superaron las comprobaciones del paquete para los cuatro ID de título. Usa la actualización que corresponda exactamente a tu ID del título.
 
-[Vea un ejemplo de selección de tiempo de ejecución](TECHNOLOGY.md#qué-se-compila-en-mi-pc) · [Volver a la compatibilidad](../README.md#compatibilidad)
+[Ver un ejemplo de selección del entorno de ejecución](TECHNOLOGY.md#qué-se-compila-en-mi-pc) · [Volver a la compatibilidad](../README.md#compatibilidad)
 
 ---
 

@@ -1,13 +1,13 @@
 Abschnitt,Suchbegriffe,Menüpfad,Vorgehen
 Overlay,Tastenkürzel Belegung öffnen schließen,Steuerung → Overlay-Taste,Wähle „Öffnen / schließen“ und weise dem aktiven Profil eine Taste auf der Tastatur oder dem Controller zu.
 Overlay,Sichtfeld FOV Sprachkanäle nicht verfügbar,Overlay im Spiel,"Um das Sichtfeld und die einzelnen Audiokanäle im Overlay einzustellen, brauchst du das Spielupdate 1.02."
-Overlay,Größe ändern Bedienfeld Breite,Overlay im Spiel,"Ziehe den rechten Rand, um die Breite zwischen 70% und 140% einzustellen. Ein Doppelklick auf den Rand stellt 100% wieder her."
-Overlay,Spiel pausieren Pause,Overlay im Spiel,"Pausiere bei Bedarf zuerst das Spiel separat, bevor du die Einstellungen änderst."
+Overlay,Größe ändern Bedienfeld Breite,Overlay im Spiel,"Ziehe am rechten Rand, um die Breite zwischen 70 % und 140 % einzustellen. Ein Doppelklick auf den Rand stellt 100 % wieder her."
+Overlay,Spiel pausieren Pause,Overlay im Spiel,"Pausiere bei Bedarf das Spiel, bevor du die Einstellungen änderst."
 Overlay,Änderungen speichern rückgängig abbrechen,Aktives Profil,"Änderungen im Overlay werden sofort gespeichert. Im Launcher nimmst du mit „Rückgängig“ die letzte Änderung zurück. Wähle im Dialog „Änderungen speichern“ die Option „Speichern“, um deine Änderungen zu behalten, oder „Abbrechen“, um die vorherigen Einstellungen wiederherzustellen und das Bedienfeld zu schließen."
 Overlay,neues Gerät Liste aktualisieren Monitor Kopfhörer,Overlay → Anzeige oder Audio,"Aktualisiere die Liste mit den kreisförmigen Pfeilen. Bewege den Mauszeiger über eine Zeile, um den vollständigen Gerätenamen zu lesen, und wähle das Gerät aus."
 Leistungsanzeige,FPS Zähler ausblenden,Launcher → Grafik → Leistungsanzeige,"Wähle „FPS“ für einen kleinen Zähler oder „Aus“, um ihn auszublenden."
 Leistungsanzeige,Bildabstände Ruckler Spitzen,Overlay → Anzeige → Leistungsanzeige,Wähle im Overlay „Bildabstände“ und wiederhole nach der Shader-Vorbereitung dieselbe Strecke.
-Leistungsanzeige,Größe Skalierung,Launcher → Grafik → Leistungsanzeige,"Stelle die Größe der Leistungsanzeige zwischen 75% und 150% ein, ohne die Breite des Overlays zu ändern."
+Leistungsanzeige,Größe Skalierung,Launcher → Grafik → Leistungsanzeige,"Stelle die Größe der Leistungsanzeige zwischen 75 % und 150 % ein, ohne die Breite des Overlays zu ändern."
 Leistungsanzeige,Position Zähler Minikarte Überlappung,Overlay → Anzeige → Leistungsanzeige,"Verschiebe den Zähler waagerecht oder senkrecht, damit die Minikarte sichtbar bleibt."
 Leistungsanzeige,CPU GPU Auslastung,Overlay → Anzeige → Leistungsanzeige,Vergleiche mit „System“ die Ressourcennutzung in derselben Szene.
 Leistungsanzeige,kompakt detailliert Zeitmessung,Overlay → Anzeige → Leistungsanzeige,"Wähle „Kompakt“ für ein übersichtliches HUD oder „Detailliert“, um die Zeitmessungen zu prüfen."
@@ -17,7 +17,7 @@ Grafik,FSR Geisterbilder Schlieren Pixel,Grafik → AMD FSR,Probiere „Qualitä
 Grafik,FSR SMAA CAS gesperrt,Grafik → AMD FSR,"Deaktiviere FSR, um SMAA und die CAS-Nachschärfung freizuschalten."
 Grafik,Qualität Voreinstellungen Schatten benutzerdefiniert,Grafik,Vergleiche zwei Optionen in derselben Szene. Verschiebe die Trennlinie und zoome vor dem Speichern auf 2× oder 4×.
 Grafik,Texturen Modelle fehlende Detailstufen,Grafik,Version 1.02 bietet für Texturen und Modelle jeweils fünf Detailstufen. In Version 1.00 fehlen diese Einstellungen.
-Grafik,Rendergerät GPU SwiftShader,Grafik,Verwende „Auto“ oder wähle die GPU aus. SwiftShader nutzt die CPU für die Diagnose.
+Grafik,Grafikgerät Rendergerät GPU SwiftShader,Grafik,Verwende „Auto“ oder wähle die GPU aus. SwiftShader nutzt die CPU für die Diagnose.
 Grafik,SMAA gezackte Kanten Treppeneffekt,Grafik,"Deaktiviere FSR und vergleiche feine Kanten mit den SMAA-Stufen 1–4, bevor du die Schärfe erhöhst."
 Grafik,CAS Schärfe Lichthöfe,Grafik,"Verringere die Nachschärfung bei hellen Konturen. Stelle sie auf null, um den Effekt zu deaktivieren."
 Grafik,Filterung Texturen,Grafik,Vergleiche die Oberflächen aus demselben Kamerawinkel. Die Filterung reicht bis 16×.
@@ -26,7 +26,7 @@ Anzeige,Farbe Voreinstellung Name Farbton rückgängig abbrechen,Anzeige,"Speich
 Anzeige,VSync Bildratenlimit FPS,Anzeige,"Lass die Zielbildrate und die Präsentationseinstellungen unverändert, wenn du andere Einstellungen vergleichst."
 Anzeige,Auto Hauptbildschirm Monitor festlegen,Anzeige,"„Auto“ folgt während des Spiels dem Hauptbildschirm von Windows. Wähle einen Bildschirm anhand seines Namens aus, um ihn dauerhaft zu verwenden."
 Launcher,Black Standard Menümusik stumm erneut versuchen spulen Wellenform Touch,Startbildschirm → Musikplayer,"Tippe auf die Schallplatte, um die Wiedergabe zu pausieren oder erneut zu versuchen. Das Lautsprechersymbol schaltet den Ton stumm. Ziehe die Wellenform mit einem Finger oder wähle sie aus und drücke eine Pfeiltaste, um eine Sekunde vor- oder zurückzuspringen."
-Launcher,Boosty QR Spende Spitzname,Startbildschirm → Unterstützerliste,"Sobald Namen in der Liste stehen, klappe sie auf, um nach einem Spitznamen zu suchen oder zu einer Gruppe zu springen."
+Launcher,Boosty QR Spende Spitzname,Startbildschirm → Ehrentafel,"Sobald Namen auf der Ehrentafel stehen, klappe sie auf, um nach einem Spitznamen zu suchen oder zu einer Gruppe zu springen."
 HUD,Layout Position Raster,HUD-Editor,"Wähle „Operationen“, „Zeitprüfungen“ oder „Feinde“. Wähle eine Szene und verschiebe ein Element auf dem Raster."
 HUD,Sichtbarkeit fehlender Hinweis,HUD-Editor,Prüfe das Augensymbol und löse im Spiel das zugehörige Ereignis aus.
 HUD,Favorit Voreinstellung,HUD-Editor,"Markiere Favoriten mit dem Stern. Vergleiche die Layouts, bevor du eine Voreinstellung speicherst."
@@ -49,18 +49,18 @@ Profile,Sicherung Spielstände Übertragung,Profilexport,Exportiere für jeden S
 Profile,Statistiken fehlender Spielfortschritt,Aktives Profil,"Prüfe den ausgewählten Spieler, bevor du die Ergebnisse verschiedener Sitzungen vergleichst."
 Profile,zurücksetzen Fortschritt Trophäen Statistiken Einstellungen,Aktives Profil,"Exportiere zuerst dein Profil. Das Zurücksetzen betrifft Spielstände, Trophäendaten, gesicherte Cheat-Werte, Spielzeit und Kampfzähler. Einstellungen und HUD-Layouts bleiben erhalten."
 Profile,Spieler wechseln Avatar Name,Profilmenü,"Beende das Spiel, bevor du den Spieler wechselst. Prüfe vor dem nächsten Start den Namen und das Porträt."
-Trophäen,Filter Stufe erhalten Status,Trophäen,"Prüfe beide Filter und das aktive Profil, bevor du davon ausgehst, dass ein Eintrag fehlt."
+Trophäen,Filter Rang freigeschaltet Status,Trophäen,"Prüfe beide Filter und das aktive Profil, bevor du davon ausgehst, dass ein Eintrag fehlt."
 Trophäen,Fortschritt gesperrt Leitfaden,Trophäen,Beachte sowohl den Zähler als auch das Schloss. Der Pfeil an einem gesperrten Eintrag öffnet den zugehörigen Leitfaden.
-Trophäen,Filter löschen Stufe Status gesperrt freigeschaltet,Overlay → Trophäen,"Bewege den Mauszeiger über den Zähler und wähle die erste Zeile, um alle Stufen anzuzeigen. Klicke erneut auf den aktiven Status, um den Filter aufzuheben."
+Trophäen,Filter zurücksetzen Rang Status gesperrt freigeschaltet,Overlay → Trophäen,"Bewege den Mauszeiger über den Zähler und wähle die erste Zeile, um alle Ränge anzuzeigen. Klicke erneut auf den aktiven Status, um den Filter aufzuheben."
 Cheats,Training 1.02 temporärer Spielstand Trophäen,Cheats → Spielen,"Verwende das passende Update auf 1.02 und aktiviere einen Kampfmodifikator. Spielstände und Trophäen für das Training werden separat gespeichert. Wenn du nur Videos überspringst, bleibst du im normalen Spielmodus."
 Cheats,zurück normales Spiel unverwundbare Verbündete,Cheats → Spielen,"Beende das Training, deaktiviere alle Kampfmodifikatoren einschließlich „Unverwundbare Verbündete“ und wähle erneut „Spielen“."
 Cheats,Ergebnisse bearbeiten Mission Sterne Punkte Zeiten Trophäen,Cheats,"Direkte Änderungen bleiben bestehen. Exportiere zuerst dein Profil. Wenn du einen gespeicherten Wert wiederherstellst, kann er ein neueres Ergebnis ersetzen."
 Cheats,Training Einladung wiederholen,Cheats → Training immer anbieten,"Aktiviere die Einladung, um das Training zu wiederholen, ohne dein Profil zurückzusetzen."
-Spieleinrichtung,Systemsoftware Update Spielpatch,Spieleinrichtung,Prüfe die Spielversion und die PUP-Datei von Sony getrennt. Ein Firmware-Update kann keinen Spielpatch ersetzen.
-Spieleinrichtung,Titel-ID Update Patch,Spieleinrichtung,Der Patch 1.02 muss dieselbe Titel-ID wie das Basisspiel 1.00 haben.
+Spiel einrichten,Systemsoftware Update Spielpatch,Spiel einrichten,Prüfe die Spielversion und die PUP-Datei von Sony getrennt. Ein Firmware-Update kann keinen Spielpatch ersetzen.
+Spiel einrichten,Titel-ID Update Patch,Spiel einrichten,Der Patch 1.02 muss dieselbe Titel-ID wie das Basisspiel 1.00 haben.
 Benutzeroberfläche,Sprache Menü Sprachprobe Trophäen Hinweis überspringen,Hauptfenster,Bei russischer Oberfläche wird eine russische Sprachprobe abgespielt. Alle anderen Sprachen verwenden die englische Hörprobe.
-Spieleinrichtung,Sprache Dialoge Videos Englisch Region,Spieleinrichtung,"Prüfe, ob die Titel-ID zu deiner Spielkopie passt, und wähle eine verfügbare Spielsprache aus, bevor du auf „Prüfen und anwenden“ klickst."
-Spieleinrichtung,Firmware 3.74 PUP,Spieleinrichtung,Wähle „Herunterladen“ oder eine unveränderte PUP-Datei von Sony. Geplant ist die Unterstützung ab 3.74. Diese Version von Reclassified akzeptiert nur 3.74.
-Spieleinrichtung,Shader Spielen nicht verfügbar,Spieleinrichtung,"Wähle bei ausstehenden Änderungen „Prüfen und anwenden“, für die aktuelle Konfiguration „Prüfen“. Schließe die Shader-Vorbereitung ab. Unter „Spielen“ siehst du die verbleibenden Schritte."
-Spieleinrichtung,installierte Edition wechseln Sprache Region,Spieleinrichtung,"Wähle eine installierte Edition und die Sprache aus. Klicke auf „Prüfen und anwenden“ und prüfe, ob die Shader bereit sind. Deine Auswahl wird im Profil gespeichert."
-Spieleinrichtung,PUP Import Reihenfolge Patch Paket,Spieleinrichtung,"Wähle die Dateien in beliebiger Reihenfolge aus. Falls eine PUP-Datei dabei ist, wird sie zuerst installiert. Das Basisspiel wird vor dem passenden Update installiert."
+Spiel einrichten,Sprache Dialoge Videos Englisch Region,Spiel einrichten,"Prüfe, ob die Titel-ID zu deiner Spielkopie passt, und wähle eine verfügbare Spielsprache aus, bevor du auf „Prüfen und anwenden“ klickst."
+Spiel einrichten,Firmware 3.74 PUP,Spiel einrichten,Wähle „Herunterladen“ oder eine unveränderte PUP-Datei von Sony. Geplant ist die Unterstützung ab 3.74. Diese Version von Reclassified akzeptiert nur 3.74.
+Spiel einrichten,Shader Spielen nicht verfügbar,Spiel einrichten,"Wähle bei ausstehenden Änderungen „Prüfen und anwenden“, für die aktuelle Konfiguration „Prüfen“. Schließe die Shader-Vorbereitung ab. Unter „Spielen“ siehst du die verbleibenden Schritte."
+Spiel einrichten,installierte Edition wechseln Sprache Region,Spiel einrichten,"Wähle eine installierte Edition und die Sprache aus. Klicke auf „Prüfen und anwenden“ und prüfe, ob die Shader bereit sind. Deine Auswahl wird im Profil gespeichert."
+Spiel einrichten,PUP Import Reihenfolge Patch Paket,Spiel einrichten,"Wähle die Dateien in beliebiger Reihenfolge aus. Falls eine PUP-Datei dabei ist, wird sie zuerst installiert. Das Basisspiel wird vor dem passenden Update installiert."

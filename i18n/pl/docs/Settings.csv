@@ -1,16 +1,16 @@
-Sekcja,Hasła do wyszukania,Gdzie szukać,Co zrobić
+Sekcja,Hasła do wyszukania,Gdzie szukać?,Co zrobić
 Nakładka,skrót przypisanie otwieranie zamykanie,Sterowanie → Przycisk otwierania i zamykania nakładki,Wybierz „Otwórz / zamknij” i przypisz klawisz lub przycisk kontrolera do tej akcji w aktywnym profilu.
 Nakładka,pole widzenia FOV głos kanały niedostępne,Nakładka w grze,"Aby zmieniać pole widzenia i głośność poszczególnych kanałów w nakładce, zaktualizuj grę do wersji 1.02."
 Nakładka,zmiana rozmiaru szerokość panelu,Nakładka w grze,"Przeciągnij prawą krawędź panelu, aby ustawić szerokość od 70% do 140%. Kliknij ją dwukrotnie, aby przywrócić 100%."
-Nakładka,pauza wstrzymanie gry,Nakładka w grze,"Jeśli sytuacja tego wymaga, przed zmianą ustawień osobno wstrzymaj grę."
-Nakładka,zapisz zmiany cofnij anuluj,Aktywny profil,"Zmiany w nakładce zapisują się od razu. W launcherze „Cofnij” odwraca ostatnią zmianę. W oknie zapisu zmian wybierz „Zapisz”, aby je zachować, lub „Anuluj”, aby przywrócić poprzednie ustawienia i zamknąć panel."
+Nakładka,pauza wstrzymanie gry,Nakładka w grze,"Jeśli sytuacja tego wymaga, ręcznie wstrzymaj grę przed zmianą ustawień."
+Nakładka,zapisz zmiany cofnij anuluj,Aktywny profil,"Nakładka zapisuje zmiany od razu. W launcherze „Cofnij” cofa ostatnią zmianę. Przy zamykaniu panelu wybierz „Zapisz”, aby zachować zmiany, lub „Anuluj”, aby przywrócić poprzednie ustawienia i zamknąć panel."
 Nakładka,nowe urządzenie odświeżanie listy monitor słuchawki,Nakładka → Ekran lub Dźwięk,"Kliknij ikonę strzałek w okręgu, aby odświeżyć listę. Najedź na wiersz, aby odczytać pełną nazwę urządzenia, a następnie je wybierz."
-Monitorowanie,licznik FPS ukrywanie,Launcher → Grafika → Monitorowanie,"Wybierz „Tylko FPS”, aby wyświetlić mały licznik, lub wyłącz monitorowanie, aby go ukryć."
+Monitorowanie,licznik FPS ukrywanie,Launcher → Grafika → Monitorowanie,"Wybierz „Tylko FPS”, aby wyświetlić mały licznik, lub „Wył.”, aby go ukryć."
 Monitorowanie,odstępy między klatkami przycięcia skoki czasu klatki,Nakładka → Ekran → Monitorowanie,W nakładce wybierz „Odstępy między klatkami”. Po przygotowaniu shaderów ponownie pokonaj tę samą trasę.
 Monitorowanie,rozmiar skala,Launcher → Grafika → Monitorowanie,Ustaw skalę wskaźników wydajności od 75% do 150% bez zmiany szerokości nakładki.
 Monitorowanie,pozycja licznika zasłonięta minimapa,Nakładka → Ekran → Monitorowanie,"Przesuń licznik w poziomie lub w pionie, aby nie zasłaniał minimapy."
-Monitorowanie,użycie CPU GPU,Nakładka → Ekran → Monitorowanie,"Wybierz widok systemowy, aby porównać zużycie zasobów w tej samej scenie."
-Monitorowanie,widok kompaktowy szczegółowy czasy przetwarzania,Nakładka → Ekran → Monitorowanie,"Wybierz widok kompaktowy, aby zachować czytelność HUD, lub szczegółowy, aby sprawdzić czasy przetwarzania."
+Monitorowanie,użycie CPU GPU,Nakładka → Ekran → Monitorowanie,"Wybierz „System”, aby porównać zużycie zasobów w tej samej scenie."
+Monitorowanie,widok kompaktowy szczegółowy czasy przetwarzania,Nakładka → Ekran → Monitorowanie,"Wybierz widok „Kompaktowy”, aby zachować czytelność HUD, lub „Szczegółowy”, aby sprawdzić czasy renderowania."
 Grafika,rozdzielczość spadki liczby klatek,Grafika,Zmniejsz rozdzielczość wewnętrzną o jeden poziom i powtórz tę samą scenę przy tym samym limicie klatek.
 Grafika,AMD FSR wersja ostrzeżenie o shaderach,Grafika → AMD FSR,"Wybierz wersję 3.1.6 lub 2.3.4, nawet jeśli FSR jest wyłączone. Zapisz ustawienia i sprawdź, czy shadery są gotowe."
 Grafika,FSR smużenie powidoki piksele,Grafika → AMD FSR,Wypróbuj tryb „Jakość” lub Native AA. Dla porównania powtórz ten sam ruch kamery przy wyłączonym FSR.
@@ -22,12 +22,12 @@ Grafika,SMAA postrzępione krawędzie,Grafika,"Wyłącz FSR i porównaj drobne k
 Grafika,CAS wyostrzanie jasne obwódki,Grafika,"Jeśli wokół krawędzi widać jasne obwódki, zmniejsz wyostrzanie. Ustaw je na zero, aby wyłączyć efekt."
 Grafika,filtrowanie tekstur,Grafika,Porównaj powierzchnie przy tym samym kącie ustawienia kamery. Filtrowanie można zwiększyć do 16×.
 Ekran,gamma cienie jasne partie obrazu,Ekran,Przesuń linię porównania w scenie z ciemnymi zakamarkami i jasnym niebem.
-Ekran,kolory nazwa ustawienia odcień cofnij anuluj,Ekran,"W każdym profilu możesz zapisać do pięciu nazw zestawów ustawień. „Cofnij” odwraca ostatnią zmianę. Jeśli przy wyjściu wybierzesz „Anuluj”, zwolnią się miejsca zajmowane wyłącznie przez odrzucone zestawy."
-Ekran,VSync limit FPS,Ekran,"Porównując inne ustawienia, nie zmieniaj docelowej liczby klatek na sekundę ani ustawień wyświetlania klatek."
+Ekran,kolory nazwa ustawienia odcień cofnij anuluj,Ekran,"W każdym profilu możesz zapisać do pięciu nazwanych zestawów ustawień. Polecenie „Cofnij” przywraca ostatnią zmienioną wartość. Jeśli przy wyjściu wybierzesz „Anuluj”, zwolnią się miejsca zajmowane wyłącznie przez odrzucone zestawy."
+Ekran,VSync limit FPS,Ekran,Podczas porównywania pozostałych ustawień zachowaj tę samą docelową liczbę klatek na sekundę i ten sam tryb wyświetlania.
 Ekran,Auto główny ekran monitor przypisanie,Ekran,"W trybie „Auto” gra korzysta z bieżącego ekranu głównego systemu Windows. Aby stale używać konkretnego ekranu, wybierz go z listy według nazwy."
 Launcher,Black Standard muzyka w menu wycisz ponów przewijanie wykres fali dotyk,Ekran główny → Odtwarzacz muzyki,"Naciśnij płytę, aby wstrzymać odtwarzanie lub ponowić próbę. Ikona głośnika wycisza dźwięk. Przeciągnij wykres fali jednym palcem albo zaznacz go i naciśnij klawisz strzałki, aby przesunąć odtwarzanie o sekundę."
 Launcher,Boosty QR wpłata pseudonim,Ekran główny → Tablica podziękowań,"Po załadowaniu listy rozwiń tablicę, aby wyszukać pseudonim lub przejść do wybranej grupy."
-HUD,układ pozycja siatka,Edytor HUD,"Wybierz tryb „Operacje”, „Próby czasowe” lub „Wrogowie”. Wybierz scenę i przeciągnij element na siatce."
+HUD,układ pozycja siatka,Edytor HUD,"Wybierz tryb „Operacje”, „Próby czasowe” lub „Wrogowie”. Następnie wskaż scenę i przeciągnij element na siatce."
 HUD,widoczność brak podpowiedzi,Edytor HUD,"Sprawdź ikonę oka i wywołaj w grze zdarzenie, przy którym element powinien się pojawić."
 HUD,ulubiony zestaw ustawień,Edytor HUD,"Kliknij gwiazdkę, aby dodać układ do ulubionych. Przed zapisaniem zestawu ustawień porównaj układy."
 HUD,zapis przywracanie ulubiony układ położenie panelu,Edytor HUD,"Otwórz ponownie ten sam profil. Zanim nadpiszesz układ, sprawdź zapisany pod daną nazwą zestaw ustawień oraz pływający panel."
@@ -35,19 +35,19 @@ HUD,reset aktywnego zestawu przywracanie układu,Edytor HUD,Przed zresetowaniem 
 Sterowanie,kółko myszy przewijanie,Sterowanie,Oba kierunki przewijania mają wspólne przypisanie. Naciśnięcie środkowego przycisku myszy to osobna akcja.
 Sterowanie,pad kontroler ikony symbole,Sterowanie,"Wybierz symbole Gaming Station, Play Box lub Portable Console, aby dopasować wygląd podpowiedzi do swoich preferencji."
 Sterowanie,Auto klawiatura pad przełączanie,Sterowanie,"Wybierz „Auto”, aby podpowiedzi zmieniały się wraz z aktywnym urządzeniem."
-Sterowanie,kontroler wibracje siła drgań,Sterowanie → Wibracje,"Pozostaw okno launchera aktywne. Włącz wibracje, ustaw niewielką siłę większą od zera i raz wybierz „Test wibracji”. Dostępność zależy od kontrolera i rodzaju połączenia."
-Sterowanie,dryf drążka martwa strefa żyroskop czujnik ruchu,Sterowanie,Przed zmianą czułości uruchom test drążków lub żyroskopu i porównaj odczyty w spoczynku oraz w ruchu.
+Sterowanie,kontroler wibracje siła drgań,Sterowanie → Wibracje,"Pozostaw okno launchera aktywne. Włącz wibracje, ustaw niewielką siłę większą od zera i raz kliknij „Przetestuj wibracje”. Dostępność tej funkcji zależy od kontrolera i rodzaju połączenia."
+Sterowanie,dryf drążka martwa strefa żyroskop czujnik ruchu,Sterowanie,Przed zmianą czułości wybierz „Przetestuj drążki” lub „Przetestuj żyroskop” i porównaj odczyty w spoczynku oraz w ruchu.
 Sterowanie,podświetlenie przód tył grupa akcji,Nakładka → Sterowanie,"Rozwiń widok konsoli z przodu lub z tyłu i kliknij podświetlony obszar, aby wyświetlić przypisane do niego akcje."
 Sterowanie,reset przypisania pojedynczy przycisk domyślne,Nakładka → Sterowanie,Kliknij zmieniony wiersz prawym przyciskiem myszy i wybierz „Resetuj przypisanie”.
 Sterowanie,pomijanie odliczanie,Podpowiedź na ekranie,"Przytrzymaj przypisany przycisk, aż pierścień się wypełni. Wcześniejsze zwolnienie przycisku anuluje odliczanie."
 Dźwięk,głośność muzyka efekty dialogi,Dźwięk,"Najpierw sprawdź głośność ogólną, a potem dostosuj głośność poszczególnych kanałów."
 Dźwięk,głos film dialogi,Dźwięk,Porównaj głosy podczas rozgrywki z głosami w filmie. Gotowa ścieżka dźwiękowa filmu może inaczej reagować na zmiany ustawień.
 Dźwięk,korekta opóźnienia dźwięku synchronizacja przesunięcie za wcześnie za późno,Dźwięk → Korekta opóźnienia dźwięku,"Zwiększ wartość, jeśli dźwięk pojawia się za wcześnie, lub zmniejsz ją, jeśli się spóźnia. Porównaj ten sam moment na tym samym urządzeniu wyjściowym."
-Dźwięk,słuchawki głośniki domyślne wyjście Auto przypisanie,Dźwięk lub Nakładka → Dźwięk,"W trybie „Auto” gra korzysta z bieżącego domyślnego wyjścia dźwięku w systemie Windows. Aby stale używać konkretnego urządzenia, wybierz je według nazwy. Sama zmiana ustawień dźwięku nie wymaga przygotowania shaderów."
+Dźwięk,słuchawki głośniki domyślne wyjście Auto przypisanie,Dźwięk lub Nakładka → Dźwięk,"W trybie „Auto” gra korzysta z domyślnego urządzenia audio systemu Windows i reaguje na jego zmianę. Aby zawsze używać tego samego urządzenia, wybierz je z listy według nazwy. Sama zmiana ustawień dźwięku nie wymaga przygotowania shaderów."
 Dźwięk,brak dźwięku po odłączeniu wyciszenie mikser głośności,Windows → Mikser głośności,"Sprawdź wyjście dźwięku gry, poziom głośności i stan wyciszenia dla wybranego urządzenia."
-Profile,kopia zapasowa zapisy gry przenoszenie,Eksport profilu,Wyeksportuj profil każdego gracza do osobnego pliku ZIP. Nie dołączaj do kopii zapasowej gry ani oprogramowania układowego.
+Profile,kopia zapasowa zapisy gry przenoszenie,Eksport profilu,Wyeksportuj profil każdego gracza do osobnego pliku ZIP. Nie dołączaj do kopii zapasowej gry ani oprogramowania systemowego.
 Profile,statystyki brak postępów,Aktywny profil,"Zanim porównasz wyniki z różnych sesji, sprawdź, który gracz jest wybrany."
-Profile,reset postępy trofea statystyki ustawienia,Aktywny profil,"Najpierw wyeksportuj profil. Reset obejmuje zapisy gry, dane o trofeach, migawki stanu kodów, czas gry i liczniki walki. Ustawienia i układy HUD pozostają bez zmian."
+Profile,reset postępy trofea statystyki ustawienia,Aktywny profil,"Najpierw wyeksportuj profil. Reset usuwa zapisy gry, dane o trofeach i migawki stanu kodów oraz zeruje czas gry i statystyki walki. Ustawienia i układy HUD pozostają bez zmian."
 Profile,zmiana gracza awatar nazwa,Menu profilu,Zakończ grę przed zmianą gracza. Przed ponownym uruchomieniem sprawdź nazwę i portret gracza.
 Trofea,filtr poziom trofeum stan zdobyte,Trofea,"Zanim uznasz, że brakuje wpisu, sprawdź oba filtry i aktywny profil."
 Trofea,postępy zablokowane poradnik,Trofea,"Sprawdź jednocześnie licznik i ikonę kłódki. Kliknij strzałkę przy zablokowanym trofeum, aby otworzyć poradnik."
@@ -56,11 +56,11 @@ Kody,trening 1.02 tymczasowy zapis trofea,Kody → Graj,Zainstaluj aktualizację
 Kody,powrót do zwykłej gry nietykalni sojusznicy,Kody → Graj,"Zakończ trening, wyłącz wszystkie modyfikatory walki, w tym opcję „Nietykalni sojusznicy”, a następnie ponownie wybierz „Graj”."
 Kody,edycja wyników misje gwiazdki punkty czasy trofea,Kody,Zmiany wprowadzone bezpośrednio w wynikach są trwałe. Najpierw wyeksportuj profil. Przywrócenie zapisanej wartości może nadpisać nowszy wynik.
 Kody,propozycja treningu powtarzanie,Kody → Zawsze proponuj trening,"Włącz wyświetlanie propozycji treningu, aby móc go powtórzyć bez resetowania profilu."
-Konfiguracja gry,oprogramowanie systemowe aktualizacja poprawka do gry,Konfiguracja gry,Sprawdź osobno wersję gry i plik PUP firmy Sony. Aktualizacja oprogramowania układowego nie zastępuje poprawki do gry.
-Konfiguracja gry,identyfikator gry aktualizacja poprawka,Konfiguracja gry,Dobierz aktualizację 1.02 do identyfikatora podstawowej wersji gry 1.00.
+Przygotowanie gry,oprogramowanie systemowe aktualizacja poprawka do gry,Przygotowanie gry,Sprawdź osobno wersję gry i plik PUP firmy Sony. Aktualizacja oprogramowania systemowego nie zastępuje aktualizacji gry.
+Przygotowanie gry,identyfikator gry aktualizacja poprawka,Przygotowanie gry,Dobierz aktualizację 1.02 do identyfikatora podstawowej wersji gry 1.00.
 Interfejs,język menu próbka głosu trofea podpowiedź pomijania,Okno główne,W rosyjskiej wersji interfejsu odtwarzana jest rosyjska próbka głosu. We wszystkich pozostałych wersjach językowych próbka jest po angielsku.
-Konfiguracja gry,język dialogi filmy angielski region,Konfiguracja gry,"Sprawdź, czy identyfikator gry odpowiada Twojej kopii. Wybierz dostępny język gry, a następnie kliknij „Sprawdź i zastosuj”."
-Konfiguracja gry,oprogramowanie układowe 3.74 PUP,Konfiguracja gry,Wybierz „Pobierz” lub wskaż niezmodyfikowany plik PUP firmy Sony. Docelowo planujemy obsługę wersji 3.74 i nowszych. Obecna kompilacja obsługuje tylko 3.74.
-Konfiguracja gry,shadery niedostępna opcja Graj,Konfiguracja gry,"Jeśli masz niezastosowane zmiany, wybierz „Sprawdź i zastosuj”. Aby sprawdzić obecną konfigurację, wybierz „Sprawdź”. Dokończ przygotowywanie shaderów. Pozostałe kroki znajdziesz pod przyciskiem „Graj”."
-Konfiguracja gry,zmiana zainstalowanego wydania język region,Konfiguracja gry,"Wybierz zainstalowane wydanie i język. Kliknij „Sprawdź i zastosuj” i sprawdź, czy shadery są gotowe. Wybór zostanie zapisany w profilu."
-Konfiguracja gry,PUP import kolejność aktualizacja pakiet,Konfiguracja gry,"Wybierz pliki w dowolnej kolejności. Jeśli wśród nich jest plik PUP, zostanie zainstalowany jako pierwszy. Podstawowa wersja gry zostanie zainstalowana przed pasującą do niej aktualizacją."
+Przygotowanie gry,język dialogi filmy angielski region,Przygotowanie gry,"Sprawdź, czy identyfikator gry odpowiada twojej kopii. Wybierz dostępny język gry, a następnie kliknij „Sprawdź i zastosuj”."
+Przygotowanie gry,oprogramowanie układowe 3.74 PUP,Przygotowanie gry,Wybierz „Pobierz” lub wskaż niezmodyfikowany plik PUP firmy Sony. Docelowo planujemy obsługę wersji 3.74 i nowszych. Obecna kompilacja obsługuje tylko 3.74.
+Przygotowanie gry,shadery niedostępna opcja Graj,Przygotowanie gry,"Jeśli są zmiany do zatwierdzenia, wybierz „Sprawdź i zastosuj”. Aby sprawdzić bieżącą konfigurację, wybierz „Sprawdź”. Dokończ przygotowywanie shaderów. Pozostałe kroki znajdziesz pod przyciskiem „Graj”."
+Przygotowanie gry,zmiana zainstalowanego wydania język region,Przygotowanie gry,"Wybierz zainstalowane wydanie i język. Kliknij „Sprawdź i zastosuj” i sprawdź, czy shadery są gotowe. Wybór zostanie zapisany w profilu."
+Przygotowanie gry,PUP import kolejność aktualizacja pakiet,Przygotowanie gry,"Wybierz pliki w dowolnej kolejności. Jeśli wśród nich jest plik PUP, zostanie zainstalowany jako pierwszy. Podstawowa wersja gry zostanie zainstalowana przed pasującą do niej aktualizacją."

@@ -56,11 +56,11 @@ These checks apply to the internal <picture><img src="windows-mini.svg" width="1
 | --- | --- |
 | 📦 **Package verified** | The package included the expected executable for this title ID and version. |
 | 🚀 **Launch and return verified** | The launcher started the expected runtime, recorded a session and returned to the same test profile. |
-| 🎮 **Operation 1 observed** | A separate test reached gameplay in the first operation on the specified edition. |
+| 🎮 **Operation 1 observed** | In a separate test, a player was able to start playing the first operation in this edition. |
 
 ### Launch checks
 
-<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · December 29, 2026.** The game started and returned to the same player profile in **30 sessions**.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · December 29, 2026.** In all **30 sessions**, the game started and the launcher returned to the same player profile.
 
 - **18** with a selected language, covering every listed language on both 1.00 and 1.02
 - **8** with the initial selection, once per edition and version

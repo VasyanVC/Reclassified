@@ -16,7 +16,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Secciones
 
-[Sinopsis](#resumen-y-primeros-pasos) · [Compatibilidad](#compatibilidad-y-rendimiento) · [Instalación](#configuración-e-inicio) · [Ajustes](#ajustes-del-juego-en-pc) · [Superposición](#interfaz-y-ajustes-en-el-juego)
+[Resumen](#resumen-y-primeros-pasos) · [Compatibilidad](#compatibilidad-y-rendimiento) · [Instalación](#configuración-e-inicio) · [Ajustes](#ajustes-del-juego-en-pc) · [Superposición](#interfaz-y-ajustes-en-el-juego)
 
 [Perfiles](#perfil-y-progreso) · [Desarrollador](#mi-trabajo-en-el-proyecto) · [Tecnología](#tecnología-y-datos) · [Derechos](#derechos-y-condiciones) · [Avisos](#textos-y-avisos-de-licencia)
 
@@ -53,7 +53,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 | [Inicio y personalización](Installation.md#inicio-y-personalización) | Crea un perfil y reanuda la configuración si se interrumpe. |
 | [Objetivos y distribución del proyecto](Projects.md#objetivos-y-distribución-del-proyecto) | Descubre por qué otros juegos no pueden usar este entorno de ejecución. |
 | [Apoyo voluntario al autor](Projects.md#apoyo-voluntario-al-autor) | Comprueba la identidad del creador y busca tu nombre en el panel de colaboradores. |
-| [Configuración del PC con <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 o Windows 10](Installation.md#configuración-del-pc-con-windows-11-o-windows-10) | Comprueba qué incluye el paquete y qué necesitas conseguir por separado. |
+| [Configuración del PC con <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 o <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10](Installation.md#configuración-del-pc-con-windows-11-o-windows-10) | Comprueba qué incluye el paquete y qué necesitas conseguir por separado. |
 | [Mantenimiento y actualizaciones del proyecto](Projects.md#mantenimiento-y-actualizaciones-del-proyecto) | Haz una copia de seguridad de tu perfil antes de cambiar de versión. |
 | [Tu copia del juego y el software del sistema](Installation.md#tu-copia-del-juego-y-el-software-del-sistema) | Verifica los archivos instalados y localiza las copias de trabajo. |
 | [Menú principal y pasos para iniciar el juego](Installation.md#menú-principal-y-pasos-para-iniciar-el-juego) | Descubre por qué Jugar no está disponible o cómo avanzar y retroceder en la música del menú. |
@@ -130,7 +130,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 | [Memoria, llamadas al sistema y compatibilidad](TECHNOLOGY.md#memoria-llamadas-al-sistema-y-compatibilidad) | Descubre cómo proporciona el entorno de ejecución los servicios que usa este juego. |
 | [De la llamada de dibujo al fotograma](TECHNOLOGY.md#de-la-llamada-de-dibujo-al-fotograma) | Sigue la creación de un fotograma desde una orden del juego hasta la imagen renderizada. |
 | [Ingeniería inversa y recompilación estática](TECHNOLOGY.md#ingeniería-inversa-y-recompilación-estática) | Distingue la traducción del código de la recuperación del código fuente original. |
-| [<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Cómo funciona](TECHNOLOGY.md#cómo-funciona) | Distingue las tareas de compilación de la preparación local. |
+| [Cómo funciona](TECHNOLOGY.md#cómo-funciona) | Distingue las tareas de compilación de la preparación local. |
 | [Procedencia del código y herramientas de desarrollo](TECHNOLOGY.md#procedencia-del-código-y-herramientas-de-desarrollo) | Identifica las dependencias del entorno de ejecución, de la interfaz y del proceso de compilación. |
 | [Tipografía del lanzador, del HUD y de los botones](TECHNOLOGY.md#tipografía-del-lanzador-del-hud-y-de-los-botones) | Averigua de dónde proceden las tipografías y cómo se sustituyen cuando faltan. |
 | [Proyectos analizados y sus diferencias](Projects.md#proyectos-analizados-y-sus-diferencias) | Distingue los proyectos de referencia de los componentes que se usan en el proyecto. |

@@ -4,13 +4,13 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>
 
-**Internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.
+**Internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.
 
 [📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)
 
 ## Choose your copy
 
-Normal play works on 1.00. Offline practice requires the matching 1.02 update. Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.
+Normal play works on 1.00. Offline practice requires the matching 1.02 update. Find your title ID and select the link under your game version to open the corresponding checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.
 
 | Title ID | Edition | Base 1.00 | Updated 1.02 |
 | --- | --- | --- | --- |
@@ -19,8 +19,8 @@ Normal play works on 1.00. Offline practice requires the matching 1.02 update. M
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe | [🚀 Launch](#pcsb00213-100) | [🚀 Launch](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan | [🚀 Launch](#pcsg00135-100) | [🚀 Launch](#pcsg00135-102) |
 
-🚀 **Launch** · The game started and returned to the launcher. Mission coverage is unknown.<br>
-🎮 **Mission** · A tester reached gameplay. Full playthroughs remain unverified.
+🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>
+🎮 **Mission** · A tester reached gameplay. Full playthroughs have yet to be verified.
 
 <sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>
 
@@ -34,15 +34,15 @@ A Content Manager backup is for recovery. A standalone patch cannot replace the 
 
 ## Build a single checklist
 
-With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.
+If you have write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. You can use the checklists below even if you don’t have access to Actions.
 
 **Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). Enter a positive integer with up to 19 digits, no leading zeros, and no separators. For example, enter `3221225472` for 3 GiB. If the size exceeds 8 GiB, the summary and offline checklist show a warning instead of a space estimate. Leave the field blank for Folder and PKG. The value is visible in the run. Never enter paths or upload files.
 
-**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).
+**Reporting a result?** Search for similar reports first. The links below suggest a title that includes your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).
 
 <details><summary>Download and verify the offline files</summary>
 
-When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.
+After a successful run, sign in with an account that has access to the repository. Open **Actions → Prepare a setup checklist** and find the run for your title ID, version and import format. Download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.
 
 Extract the ZIP. Open **Checklist.md** in a text editor, search **Settings.csv** for a setting and keep **Bug-report.txt** for your own notes. Check the files before editing them. In <picture><img src="marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell, from the extracted directory, run the following command.
 
@@ -50,7 +50,7 @@ Extract the ZIP. Open **Checklist.md** in a text editor, search **Settings.csv**
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\Settings.csv
 ```
 
-Compare each value with the same filename in the run summary. Letter case does not matter. The local **SHA256SUMS.txt** is a convenience copy. A match checks file integrity only. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.
+Compare each checksum with the value listed for the same file in the run summary. Ignore differences in capitalization. The local **SHA256SUMS.txt** is a convenience copy. A match confirms only that the file is intact. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.
 
 </details>
 
@@ -68,7 +68,7 @@ Compare each value with the same filename in the run summary. Letter case does n
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSB00232 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSB00232 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
@@ -87,7 +87,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -102,13 +102,13 @@ Review your notes before copying them into the issue form.
 
 **Offline practice** requires this matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. The test reached Operation 1. It did not verify the full campaign.
+**Evidence** · Package verified. Launch and return verified. The tester reached Operation 1. The test did not cover the full campaign.
 
 1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00232 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSB00232 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSB00232 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
@@ -127,7 +127,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -148,7 +148,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSE00097 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSE00097 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
@@ -167,7 +167,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -188,7 +188,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSE00097 1.02** update. Use the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US update for this edition.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSE00097 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSE00097 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
@@ -207,7 +207,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -228,7 +228,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSB00213 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSB00213 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
@@ -247,7 +247,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -268,7 +268,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00213 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSB00213 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSB00213 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
@@ -287,7 +287,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -308,7 +308,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSG00135 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSG00135 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
@@ -327,7 +327,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```
@@ -348,7 +348,7 @@ Review your notes before copying them into the issue form.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSG00135 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Verify the detected **PCSG00135 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.
+5. Check that the launcher detected **PCSG00135 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
@@ -367,7 +367,7 @@ Frequency or number of attempts:
 Windows version, device, and driver (if relevant):
 Earlier working build, if known:
 
-One occurrence is enough. Never repeat a step that risks your saves.
+You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.
 Omit account names, private paths, profiles, logs, game files and firmware.
 Review your notes before copying them into the issue form.
 ```

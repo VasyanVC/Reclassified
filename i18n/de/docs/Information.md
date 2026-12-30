@@ -27,7 +27,7 @@
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
 | [So unterscheidet sich die PC-Version vom Original für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#was-sich-seit-der-version-für-playstation-vita-geändert-hat) | PC-Steuerung, Profile und Bildeinstellungen vergleichen. |
-| [Vor dem ersten Start](TECHNOLOGY.md#vor-dem-ersten-start) | Titel-ID mit der eigenen Spielkopie abgleichen und Spiel und Systemsoftware getrennt prüfen. |
+| [Vor dem ersten Start](TECHNOLOGY.md#vor-dem-ersten-start) | Titel-ID mit der eigenen Spielkopie abgleichen. Spiel und Systemsoftware getrennt prüfen. |
 | [Änderungen im Spiel prüfen](PLAYER.md#änderungen-im-spiel-prüfen) | Bei Bedarf zuerst das Spiel pausieren. Die Wirkung einer einzelnen Änderung in derselben Szene vergleichen und das aktive Profil prüfen. |
 | [Fehler eingrenzen und melden](Profiles.md#wenn-ergebnisse-voneinander-abweichen) | Prüfen, ob ein Ruckler erneut auftritt, und den Ablauf festhalten. |
 
@@ -38,7 +38,7 @@
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
 | [Plattformen und Systemanforderungen](Installation.md#plattformen-und-systemanforderungen) | Die aktuelle Version und die [Entwicklungsphasen](ROADMAP.md#reihenfolge-der-plattformen) prüfen. |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Hardware](Installation.md#windows-hardware) | **Aktuelle Version** · Das Testsystem mit 16 GB RAM mit der noch ungeprüften Zielkonfiguration mit 8 GB RAM vergleichen. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Hardware](Installation.md#windows-hardware) | **Aktuelle Version** · Die getestete Konfiguration mit 16 GB RAM und die noch ungeprüfte Zielkonfiguration mit 8 GB RAM vergleichen. |
 | [Leistung und Framezeit](Installation.md#leistung-und-framezeit) | Dieselbe Strecke zweimal zurücklegen und auf Spitzen bei den Bildzeiten achten. |
 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux-Testplan](Installation.md#linux-testplan) | **Geplant** · Die vorgeschlagene Konfiguration für den ersten Test prüfen. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS und <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-und-apple-silicon) | **Geplant** · Die Ziele für Speicher und Shader sowie die Pläne für Vita Sync prüfen. |
@@ -52,8 +52,8 @@
 | --- | --- |
 | [Erster Start und Anpassung](Installation.md#erster-start-und-anpassung) | Ein Profil anlegen und eine unterbrochene Einrichtung fortsetzen. |
 | [Projektziele und Verbreitung](Projects.md#projektziele-und-verbreitung) | Erfahren, warum sich diese Laufzeitumgebung nicht für ein anderes Spiel eignet. |
-| [Freiwillige Unterstützung des Autors](Projects.md#freiwillige-unterstützung-des-autors) | Die Identität des Entwicklers prüfen und den eigenen Eintrag in der Unterstützerliste finden. |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, Windows 10 und PC-Einrichtung](Installation.md#windows-11-windows-10-und-pc-einrichtung) | Prüfen, was im Paket enthalten ist und was zusätzlich benötigt wird. |
+| [Freiwillige Unterstützung des Autors](Projects.md#freiwillige-unterstützung-des-autors) | Die Identität des Entwicklers prüfen und den eigenen Eintrag auf der Ehrentafel finden. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 und PC-Einrichtung](Installation.md#windows-11-windows-10-und-pc-einrichtung) | Prüfen, was im Paket enthalten ist und was zusätzlich benötigt wird. |
 | [Projektpflege und Updates](Projects.md#projektpflege-und-updates) | Vor dem Wechsel zu einer anderen Version das Profil sichern. |
 | [Dein Spiel und die Systemsoftware](Installation.md#dein-spiel-und-die-systemsoftware) | Installierte Dateien prüfen und die Arbeitskopien finden. |
 | [Hauptmenü und Startablauf](Installation.md#hauptmenü-und-startablauf) | Erfahren, warum „Spielen“ nicht verfügbar ist oder wie sich die Menümusik vor- und zurückspulen lässt. |
@@ -129,7 +129,7 @@
 | [Statische Rekompilierung Schritt für Schritt](TECHNOLOGY.md#statische-rekompilierung-schritt-für-schritt) | Nachvollziehen, wie die Prozessorbefehle der Konsole in nativen Code übersetzt werden. |
 | [Speicher, Systemaufrufe und Kompatibilität](TECHNOLOGY.md#speicher-systemaufrufe-und-kompatibilität) | Erfahren, wie die Laufzeitumgebung die vom Spiel benötigten Dienste bereitstellt. |
 | [Vom Zeichenbefehl zum Bild](TECHNOLOGY.md#vom-zeichenbefehl-zum-bild) | Die Entstehung eines Bildes vom Zeichenbefehl des Spiels bis zur fertigen Darstellung verfolgen. |
-| [Reverse Engineering und statische Rekompilierung](TECHNOLOGY.md#reverse-engineering-und-statische-rekompilierung) | Die Übersetzung von Code von der Wiederherstellung des ursprünglichen Quellcodes unterscheiden. |
+| [Reverse Engineering und statische Rekompilierung](TECHNOLOGY.md#reverse-engineering-und-statische-rekompilierung) | Codeübersetzung und Wiederherstellung des ursprünglichen Quellcodes unterscheiden. |
 | [So funktioniert <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](TECHNOLOGY.md#so-funktioniert-reclassified) | Die Arbeitsschritte beim Erstellen des Builds von der Vorbereitung auf dem eigenen PC unterscheiden. |
 | [Herkunft des Codes und Entwicklungswerkzeuge](TECHNOLOGY.md#herkunft-des-codes-und-entwicklungswerkzeuge) | Die Abhängigkeiten der Laufzeitumgebung, der Benutzeroberfläche und des Build-Prozesses nachvollziehen. |
 | [Schriften für Launcher, HUD und Tasten](TECHNOLOGY.md#schriften-für-launcher-hud-und-tasten) | Die Herkunft der Schriften und die verwendeten Ersatzschriften ermitteln. |

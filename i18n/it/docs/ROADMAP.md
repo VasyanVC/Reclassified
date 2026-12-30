@@ -49,7 +49,7 @@ Le linee tratteggiate indicano le due fasi in cui potrebbe uscire la [modalità 
 
 [Proporre un miglioramento](Feedback.md#proporre-un-miglioramento) · [Proposte aperte](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) · [Proposte più discusse](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+sort%3Acomments-desc)
 
-## Versione attuale
+## Build attuale
 
 ### 1 Verificare il pacchetto per Windows x64
 
@@ -63,7 +63,7 @@ Sul PC di prova l’installazione interna ha superato la verifica dei file, l’
 
 **Verificato** · Edizioni
 
-Tutte e otto le combinazioni hanno superato le verifiche del pacchetto e dell’avvio. Le partite complete vengono registrate separatamente. · [verifiche di avvio](Editions.md#verifiche-di-avvio)
+Tutte e otto le combinazioni hanno superato le verifiche del pacchetto e dell’[avvio](Editions.md#verifiche-di-avvio). Le partite complete vengono registrate separatamente.
 
 [Riscontri e contesto](../README.md#compatibilità)
 

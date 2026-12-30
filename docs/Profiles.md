@@ -17,7 +17,7 @@
 
 During [first launch](Installation.md#first-launch), enter a nickname and select **Next**. After the launcher saves the name, it can resume setup from the last saved step. Check which profile is active before you continue.
 
-**Seeing a generic profile name?** An older player can have saved progress without a nickname. The launcher shows the existing online ID if one is available. Otherwise, it shows **Profile** in the selected language. Changing the language or portrait leaves the saved name alone. Check your playtime and trophies before choosing a nickname.
+**Seeing a generic profile name?** A profile created in an earlier build may contain saved progress even if it has no nickname. The launcher shows the existing online ID if one is available. Otherwise, it shows **Profile** in the selected language. Changing the language or portrait leaves the saved name alone. Check your playtime and trophies before choosing a nickname.
 
 | Situation | What to do |
 | --- | --- |
@@ -40,7 +40,7 @@ During [first launch](Installation.md#first-launch), enter a nickname and select
 
 <details><summary>💾 Will importing a profile resume the exact moment I exported it?</summary>
 
-A profile ZIP is a backup of stored data. It does not capture the running game. Compare the last **saved checkpoint** with the checkpoint on the destination PC. The last scene you saw may have been later.
+A profile ZIP backs up saved data. It doesn’t capture a game in progress. Compare the last **saved checkpoint** with the checkpoint on the destination PC. The last scene you saw may have been later.
 
 | What you remember | What to compare |
 | --- | --- |
@@ -59,7 +59,7 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 ### On the original PC
 
 1. Finish the current session and return to the launcher. Confirm the selected player, title ID and game version.
-2. Note one save you can recognize, one HUD preset and the earned trophy count. Keep the notes private.
+2. Make a note of one recognizable save, one HUD preset and the number of trophies you’ve earned. Keep the notes private.
 3. Export the active profile to a new ZIP. The launcher suggests a timestamped filename. If that filename is already in use, choose a different one. Keep each player’s exports separate. Keep one copy away from the destination library.
 4. Treat the archive as personal data. It is **unencrypted** and may include the player name. Transfer it privately. Do not upload it to <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues, Discussions or Actions.
 
@@ -69,7 +69,7 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 2. [Check the transferred ZIP](#check-the-zip-before-import) if you have the original. Import your own unmodified profile ZIP through the profile controls. Game setup handles game packages separately.
 3. Check that the imported profile is selected. Confirm the edition before pressing Play and complete any pending preparation.
 
-**A number after the name is normal.** Imports create a separate player. For example, an older profile with no saved nickname is listed as `Default` in the archive and can appear as `Default (2)` after import. Your original profile keeps its name and progress.
+**A number after the name is normal.** Each import creates a separate player profile. For example, an older profile with no saved nickname is listed as `Default` in the archive and can appear as `Default (2)` after import. Your original profile keeps its name and progress.
 
 ### Check the ZIP before import
 

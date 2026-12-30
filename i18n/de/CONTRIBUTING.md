@@ -2,84 +2,84 @@
 
 [<kbd><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../CONTRIBUTING.md) [<kbd><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../ru/CONTRIBUTING.md) **[<kbd><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](CONTRIBUTING.md)** [<kbd><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../fr/CONTRIBUTING.md) [<kbd><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../es/CONTRIBUTING.md) [<kbd><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../it/CONTRIBUTING.md) [<kbd><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../pl/CONTRIBUTING.md) [<kbd><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](../ja/CONTRIBUTING.md)
 
-<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#erste-schritte) › [Alle Anleitungen](docs/README.md) › [🛠️ Beitrag](docs/README.md#projektreferenz)</sub>
+<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#erste-schritte) › [Alle Anleitungen](docs/README.md) › [🛠️ Mitwirken](docs/README.md#projektreferenz)</sub>
 
 [Übersicht](README.md) · [Testverlauf](CHANGELOG.md)
 
-Verwenden Sie Probleme → Neues Problem für eine fehlende Erklärung, einen falschen Kompatibilitätseintrag oder einen defekten Link. Bitte schreiben Sie auf Englisch. Suchen Sie zuerst nach vorhandenen Berichten.
+Fehlt eine Erklärung, ist ein Kompatibilitätseintrag falsch oder funktioniert ein Link nicht? Suche zuerst nach vorhandenen Meldungen. Nutze dann Issues → New issue und schreibe bitte auf Englisch.
 
-Verknüpfen Sie den betroffenen Abschnitt, erklären Sie das Problem und schlagen Sie eine Korrektur vor. Bei Kompatibilitätsfragen geben Sie nur den Titel ID und die Version an. Laden Sie keine Spieldateien, Schlüssel, Firmware, Profile, Screenshots mit persönlichen Informationen oder unredigierte Protokolle hoch.
+Verlinke den betroffenen Abschnitt, beschreibe das Problem und schlage eine Korrektur vor. Gib bei Kompatibilitätsfragen nur die Titel-ID und die Version an. Lade keine Spieldateien, Schlüssel, Firmware, Profile, Screenshots mit personenbezogenen Daten oder ungeschwärzte Protokolle hoch.
 
-Verwenden Sie für eine Dokumentations-Pull-Anfrage relative Links, halten Sie die Zusammenfassung und die Roadmap synchron und überprüfen Sie den README auf einem Telefon und Desktop. Halten Sie die beobachteten Ergebnisse von der geplanten Unterstützung getrennt.
+Verwende in Pull Requests zur Dokumentation relative Links. Stimme die Zusammenfassung mit dem Entwicklungsplan ab und prüfe die README auf dem Smartphone und am Desktop. Unterscheide beobachtete Ergebnisse von geplanter Unterstützung.
 
 ## Einen Fehler bestätigen, ohne Code zu schreiben
 
-Beginnen Sie mit offenen Bugs. Wenn Sie autorisierten Zugriff auf eine Version haben, überprüfen Sie den Originalbericht auf die genaue Edition, Version und Szene. Überspringen Sie jeden Schritt, der Datenverlust riskiert. Antworten Sie auf den ursprünglichen Thread mit einem dieser Ergebnisse. · [Offene Bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
+Sieh dir zuerst die [offenen Fehler](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) an. Wenn du zur Nutzung eines Builds berechtigt bist, entnimm der ursprünglichen Meldung die genaue Edition, Version und Szene. Überspringe jeden Schritt, bei dem Daten verloren gehen könnten. Antworte im ursprünglichen Thread mit einem der folgenden Ergebnisse.
 
-| Ergebnis | Was hinzuzufügen ist |
+| Ergebnis | Benötigte Angaben |
 | --- | --- |
-| Beobachtet | Build, Titel ID, Spielversion, Versuche und erster sichtbarer Unterschied |
-| Nicht beobachtet | Gleiche Details plus alle Unterschiede in den Einstellungen oder der Hardware |
-| Prüfung nicht möglich | Erwähnen Sie einen Blocker nur, wenn Sie den Bericht klären können |
+| Beobachtet | Build, Titel-ID, Spielversion, Anzahl der Versuche und erster sichtbarer Unterschied |
+| Nicht beobachtet | Dieselben Angaben sowie Abweichungen bei Einstellungen oder Hardware |
+| Prüfung nicht möglich | Nenne ein Hindernis nur, wenn es zum Verständnis der Meldung beiträgt. |
 
-Ein erfolgloser Versuch führt nicht zu einem Fix. Bei Änderungen an der Dokumentation oder einem zukünftigen Patch verweisen Sie auf die Ausgabenummer in der Pull-Anfrage. Meldeleitfaden. · [Leitfaden für Meldungen](docs/Reports.md)
+Wenn der Fehler bei einem Versuch ausbleibt, ist seine Behebung noch nicht belegt. Gib bei Änderungen an der Dokumentation oder einem künftigen Patch im Pull Request die Nummer des Issues an. [Leitfaden für Meldungen](docs/Reports.md).
 
 ## Fehlermeldungen und Vorschläge einordnen
 
-Verwenden Sie Fehler für unerwartetes Verhalten, Erweiterung für neue Funktionen und Dokumentation für Guides. Überprüfen Sie alle Probleme, bevor Sie Duplikate zusammenführen. Ein Vorschlag mit vielen Kommentaren wird nicht automatisch geplant. Wenn ein Fix landet, notieren Sie die betroffene Version und die Testbedingungen im Testverlauf. · [alle Issues](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) · [Prüfprotokoll](CHANGELOG.md)
+Kennzeichne unerwartetes Verhalten mit „bug“, neue Funktionen mit „enhancement“ und Anleitungen mit „documentation“. Prüfe [alle Issues](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue), bevor du doppelte Meldungen zusammenführst. Auch viele Kommentare führen nicht automatisch dazu, dass ein Vorschlag eingeplant wird. Sobald eine Korrektur übernommen ist, halte die betroffene Version und die Testbedingungen im [Testverlauf](CHANGELOG.md) fest.
 
-Für die automatisch erstellten Versionshinweise gruppiert <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub zusammengeführte Pull Requests nach ihren eigenen Labels. Vergeben Sie das passende Label sowohl für den Pull Request als auch für das Issue. Betrifft eine Änderung mehrere Kategorien, wählen Sie die mit der größten Auswirkung auf die Nutzer. Trennen Sie private Testergebnisse von öffentlichen Aussagen zur Version.
+Für automatisch erstellte Versionshinweise gruppiert <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub zusammengeführte Pull Requests nach ihren eigenen Labels. Vergib das passende Label sowohl für den Pull Request als auch für das Issue. Betrifft eine Änderung mehrere Kategorien, wähle die mit der größten Auswirkung auf die Nutzer. Trenne private Testergebnisse von öffentlichen Aussagen zur Version.
 
 ## Filter für Issues vorbereiten
 
-<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub wendet nur bereits vorhandene Labels an. Auf dem Standardzweig kann ein Maintainer Aktionen öffnen → Problembeschriftungen vorbereiten → Workflow ausführen und die Vorschau auswählen lassen. Die Zusammenfassung listet vorhandene und fehlende Etiketten auf. Preview hat nur Lesezugriff.
+<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub kann nur bestehende Labels zuweisen. Wer das Repository betreut, kann auf dem Standardbranch Actions → Prepare issue labels → Run workflow öffnen und „Preview“ ausgewählt lassen. Die Zusammenfassung nennt vorhandene und fehlende Labels. „Preview“ hat nur Lesezugriff.
 
-Wählen Sie Create missing in einer separaten manuellen Ausführung aus, um fehlende Labels hinzuzufügen. Dieser Modus benötigt die Berechtigung zum Schreiben von Problemen. Es benennt, färbt oder entfernt niemals bestehende Etiketten und ändert keine älteren Probleme. Wenn ein Lauf teilweise aufhört, sehen Sie sich die Vorschau erneut an, bevor Sie es erneut versuchen. Kein Workflow läuft auf einer Spielereingabe.
+Um fehlende Labels anzulegen, wähle „Create missing“ in einem separaten manuellen Durchlauf. Dieser Modus benötigt Schreibzugriff auf Issues. Er benennt vorhandene Labels weder um noch färbt er sie um oder löscht sie. Ältere Issues bleiben unverändert. Bricht ein Durchlauf ab, prüfe vor dem nächsten Versuch erneut die Vorschau. Meldungen von Spielern starten keinen Workflow.
 
-Wenn Aktionen nicht verfügbar sind, erstellen Sie die fehlenden Namen manuell aus der Beschriftungsliste. Ohne diese Etiketten können die Spieler den Tracker immer noch nach Titel oder Symptom durchsuchen. · [Etikettenliste](../../.github/labels.py) · [Tracker nach Titel oder Symptom](docs/Reports.md#eine-vorhandene-meldung-finden)
+Falls Actions nicht verfügbar ist, lege die fehlenden Namen anhand der [Label-Liste](../../.github/labels.py) von Hand an. Auch ohne diese Labels können Spieler den [Tracker nach Titel oder Symptom](docs/Reports.md#eine-vorhandene-meldung-finden) durchsuchen.
 
 ## Eine Änderung an der Dokumentation prüfen
 
-| Auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub prüfen | Was zu überprüfen ist |
+| Auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub prüfen | Prüfpunkte |
 | --- | --- |
-| 📝 **Dateien geändert** | Für eine generierte Checkliste überprüfen Sie den [Generator](../../.github/setup_cards.py) neben dem Ausgang. |
-| 👁️ **Rendered Markdown** | Öffnen Sie die Datei in der vorgeschlagenen Zweigstelle. Erweitern Sie jeden bearbeiteten Abschnitt und überprüfen Sie, ob Tabellen, Listen und Codeblöcke dort enden, wo sie vorgesehen sind. |
-| 🔗 **Lesenavigation** | Beginnen Sie bei [Alle Anleitungen](docs/README.md), folgen Sie dem bearbeiteten Link und kehren Sie dann mit der Seitenfußzeile zurück. Überprüfen Sie für ein Ausgabeformular den verknüpften Leitfaden und die genauen Optionsnamen. |
-| 🌐 **Launcher Übersetzungen** | Passen Sie das [Informationsthema](docs/Information.md#abschnitte) nach Abschnitt und Zweck an. Überprüfen Sie alle acht Sprachen auf die gleichen Voraussetzungen, Warnungen, Versionsnummern und Schritte. Aktualisieren Sie alle acht Anleitungen und verwenden Sie die Menübeschriftungen in jeder Sprache. |
+| 📝 **Files changed** | Prüfe Wortlaut und Umfang der Änderung. Vergleiche bei einer automatisch erstellten Checkliste die Ausgabe mit dem [Generator](../../.github/setup_cards.py). |
+| 👁️ **Gerendertes Markdown** | Öffne die Datei im vorgeschlagenen Branch. Klappe alle bearbeiteten Abschnitte auf und prüfe, ob Tabellen, Listen und Codeblöcke an der vorgesehenen Stelle enden. |
+| 🔗 **Navigation für Leser** | Beginne bei „[Alle Anleitungen](docs/README.md)“, folge dem geänderten Link und kehre über die Fußzeile zurück. Prüfe bei einem Meldeformular die verlinkte Anleitung und den genauen Wortlaut der Auswahlmöglichkeiten. |
+| 🌐 **Übersetzungen des Launchers** | Ordne das [Thema unter „Informationen“](docs/Information.md#abschnitte) anhand von Abschnitt und Zweck zu. Vergleiche in allen acht Sprachen die Voraussetzungen, Warnungen, Versionsnummern und Arbeitsschritte. Aktualisiere alle acht Anleitungen und verwende jeweils die Menübezeichnungen der betreffenden Sprache. |
 
-Für einen Fix, der von einer bestimmten Ansicht abhängt, beschreiben Sie die Seite, den Abschnitt und die Bildschirmbreite, die Sie überprüft haben. Vermeiden Sie private Screenshots.
+Hängt eine Korrektur von einer bestimmten Ansicht ab, nenne die geprüfte Seite, den Abschnitt und die Bildschirmbreite. Füge keine privaten Screenshots bei.
 
-Öffnen Sie die Registerkarte Checks der Pull-Anfrage und prüfen Sie die Dokumentationsprüfungen. Der Job überprüft relative Pfade, Überschriften und Komponentenmitteilungsziele. Es überprüft auch die angegebenen Firmware-Anforderungen, gibt Formularlinks und alle 24 Offline-Setup-Kits mit ihren <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256-Manifesten aus. Maintainer können es auch von Aktionen im Standardzweig ausführen. Ein Pass-Check kann das Gameplay, externe Websites oder Lizenzbedingungen nicht bestätigen.
+Öffne im Pull Request den Tab „Checks“ und prüfe „Documentation checks“. Der Job kontrolliert relative Pfade, Überschriften und Linkziele der Komponentenhinweise. Er prüft auch die angegebenen Firmware-Anforderungen, die Links zu den Meldeformularen und alle 24 Offline-Pakete zur Einrichtung samt <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256-Manifesten. Maintainer können ihn auf dem Standardbranch auch über Actions starten. Ein erfolgreicher Durchlauf bestätigt weder die Spielbarkeit noch die Erreichbarkeit externer Websites oder die Lizenzbedingungen.
 
 ## Durchsuchbare Tabellen pflegen
 
-Halten Sie [Compatibility.csv](docs/Compatibility.csv) in der README-Editionsreihenfolge mit der Basisversion zuerst. Aktualisieren Sie den [Edition Guide](docs/Editions.md) neben jeder Evidenzänderung. Halten Sie die Paket-, Launcher-Test- und Gameplay-Beweisspalten unabhängig. Nehmen Sie einen Start erst auf, nachdem Sie die ausgewählte ausführbare Datei, die Spielsitzung und die Rückkehr zum gleichen Profil überprüft haben. Nimm eine Mission erst auf, nachdem du das Gameplay beobachtet hast. Der Dokumentationsworkflow vergleicht die acht Zeilen mit den Guides und überprüft die sechs Laufzeitgruppen.
+Ordne die Editionen in [Compatibility.csv](docs/Compatibility.csv) wie in der README an, jeweils mit der Basisversion zuerst. Aktualisiere bei jeder Änderung der Nachweise auch den [Leitfaden zu den Editionen](docs/Editions.md). Führe die Spalten „Paket“, „Launcher-Test“ und „Dokumentierte Spieltests“ unabhängig voneinander. Erfasse einen Start erst, wenn du die ausgewählte ausführbare Datei, die Spielsitzung und die Rückkehr zum selben Profil geprüft hast. Erfasse eine Mission erst nach beobachtetem Spielgeschehen. Der Dokumentationsworkflow gleicht die acht Zeilen mit den Anleitungen ab und prüft die sechs Gruppen der Laufzeitumgebungen.
 
-Verwenden Sie für [Settings.csv](docs/Settings.csv) eine Aufgabe pro Zeile. Fügen sie die begriffe hinzu, nach denen ein spieler suchen könnte, das menü und eine konkrete aktion. Anführungsfelder mit Kommas. Der Workflow lehnt doppelte Schlüssel, unvollständige Zeilen und Tabellenkalkulationsformelpräfixe ab. Überprüfen Sie die tatsächliche Einstellung im Launcher-Programm, bevor Sie seine Beschreibung ändern.
+Trage in [Settings.csv](docs/Settings.csv) pro Zeile eine Aufgabe ein. Nenne mögliche Suchbegriffe, das Menü und einen konkreten Handlungsschritt. Setze Felder mit Kommas in Anführungszeichen. Der Workflow lehnt doppelte Schlüssel, unvollständige Zeilen und Präfixe für Tabellenformeln ab. Prüfe die Einstellung im Launcher, bevor du ihre Beschreibung änderst.
 
 ## Anleitungen zur Einrichtung aufeinander abstimmen
 
-Die [acht Checklisten](docs/Setup.md) stammen aus der Kompatibilitätstabelle und dem [Checklistengenerator](../../.github/setup_cards.py). Nachdem Sie eine Änderung an den Quelldatensätzen überprüft haben, führen Sie das Folgende aus der Repository-Root aus und fügen Sie das aktualisierte Handbuch in die gleiche Pull-Anforderung ein.
+Der [Checklistengenerator](../../.github/setup_cards.py) erstellt die [acht Checklisten](docs/Setup.md) aus der Kompatibilitätstabelle. Prüfe Änderungen an den Quelldaten, führe dann im Stammverzeichnis des Repositorys den folgenden Befehl aus und nimm die aktualisierte Anleitung in denselben Pull Request auf.
 
 ```sh
 python3 -I .github/setup_cards.py --write
 python3 -I .github/setup_cards.py --check
 ```
 
-Der Dokumentationsjob lehnt einen veralteten Leitfaden ab. Der manuelle Workflow nimmt einen Titel ID, Version und Importformat an. Für Archive fügt eine optionale ungepackte Bytezahl der Zusammenfassung und Checkliste eine temporäre Speicherplatzschätzung hinzu. Halten Sie das 8-Gib-Limit und die 256-Mib-Reserve synchron mit dem Importeur. Das Artefakt enthält genau vier Dateien und fordert sieben Tage Aufbewahrung. Seine <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256-Werte gelten für die unbearbeiteten Dateien innerhalb des ZIP. Kein Job benötigt ein Spiel, Firmware oder Benutzerprofil. · [manueller Workflow](../../.github/workflows/setup.yml) · [Temporäre Raumschätzung](docs/Installation.md#speicherplatz-für-das-archiv-prüfen)
+Die Dokumentationsprüfung lehnt veraltete Anleitungen ab. Der [manuelle Workflow](../../.github/workflows/setup.yml) erwartet Titel-ID, Version und Importformat. Gibst du bei Archiven zusätzlich die entpackte Größe in Byte an, enthalten Zusammenfassung und Checkliste eine [Schätzung des temporären Speicherbedarfs](docs/Installation.md#speicherplatz-für-das-archiv-prüfen). Stimme die Obergrenze von 8 GiB und die Reserve von 256 MiB mit dem Importprogramm ab. Das Artefakt enthält genau vier Dateien. Für die Aufbewahrung sind sieben Tage beantragt. Die <picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256-Werte gelten für die unveränderten Dateien im ZIP-Archiv. Keiner der beiden Jobs benötigt Spiel, Firmware oder Benutzerprofil.
 
 ## Diskussionsformulare
 
-Der [Community Guide](docs/Community.md) verlinkt auf drei <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions Kategorien. Um die Formulare zu aktivieren, aktivieren Sie Diskussionen mit Q&A im Frage- und Antwortformat und Ideen und Zeigen und Erzählen als offene Diskussionen. Ihre URL-Slugs müssen mit den Template-Dateinamen im Standardzweig übereinstimmen. Die Templates erstellen keine Kategorien.
+Der [Community-Leitfaden](docs/Community.md) verlinkt auf drei Kategorien in <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Discussions. Aktiviere für die Formulare „Discussions“ und richte „Q&A“ im Frage-Antwort-Format sowie „Ideas“ und „Show and tell“ als offene Diskussionen ein. Die Kategoriekennungen in den URLs müssen mit den Dateinamen der Vorlagen auf dem Standardbranch übereinstimmen. Die Vorlagen erstellen keine Kategorien.
 
-Wenn sich der Repository-Name oder die Kategorie-Slugs ändern, aktualisieren Sie die Links und die Problemauswahl zusammen. Die Dokumentationsprüfung überprüft lokale Ziele. Bestätigen Sie die Live-Formulare in <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nach Veröffentlichung.
+Wenn sich der Name des Repositorys oder die Kategoriekennungen in den URLs ändern, aktualisiere zugleich die Links und die Auswahl der Meldeformulare. Die Dokumentationsprüfung kontrolliert lokale Ziele. Prüfe die verfügbaren Formulare nach der Veröffentlichung direkt auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub.
 
 ## Community
 
-[Berichtsformate](docs/Community.md) · [Benchmark-Methodik](docs/Performance.md)
+[Formate für Meldungen](docs/Community.md) · [Benchmark-Methodik](docs/Performance.md)
 
-Verwenden Sie das Dokumentationsformular für Text- und Linkänderungen. Das Testformular ist für reproduzierbare Beobachtungen durch Tester mit Zugriff auf die benannte Version. Öffentliche Binärdateien sind nicht verfügbar. Halten Sie alle persönlichen und Spieldaten aus Berichten heraus.
+Verwende für Änderungen an Texten und Links das Dokumentationsformular. Das Testformular ist für reproduzierbare Beobachtungen von Testern mit Zugang zur genannten Version vorgesehen. Ausführbare Dateien sind nicht öffentlich verfügbar. Lass personenbezogene Daten und Spieldaten aus allen Meldungen heraus.
 
 ## Quellen und Unterstützung durch KI
 
-Kreditieren Sie jedes Material, das Sie wiederverwendet haben, und verlinken Sie auf die Quelle und die Bedingungen. Wenn AI geholfen hat, benennen Sie das Tool, identifizieren Sie die betroffenen Dateien und beschreiben Sie, was Sie selbst überprüft haben. Fügen Sie alle nicht getesteten Schritte hinzu. Lassen Sie private Eingabeaufforderungen, Anmeldeinformationen und Spieldaten weg. Siehe Beitragsleitfaden. · [Beitragsleitlinien](docs/AI.md#mit-ki-zum-projekt-beitragen)
+Nenne die Urheber aller übernommenen Inhalte und verlinke die Quellen und Nutzungsbedingungen. Falls dich KI unterstützt hat, nenne das Werkzeug und die betroffenen Dateien und beschreibe, was du selbst geprüft hast. Führe auch ungetestete Schritte auf. Lass private Prompts, Zugangsdaten und Spieldaten weg. Siehe [Hinweise zur Mitarbeit](docs/AI.md#mit-ki-zum-projekt-beitragen).

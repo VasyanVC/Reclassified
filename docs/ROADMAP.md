@@ -4,7 +4,7 @@
 
 <sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › [🧩 Project reference](README.md#project-reference)</sub>
 
-<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 is the only platform in internal testing.** No release dates have been announced. Use the table to find a task by status. Task numbers identify items and do not indicate release order.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 is the only platform in internal testing.** No release dates have been announced. Use the table to find a task by status. Task numbers are for reference only. They don’t indicate release order.
 
 [📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
 
@@ -20,7 +20,7 @@
 
 🌐 **Multiplayer is currently unavailable.** It may launch during work on <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and mods, or during the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. Online modes and matchmaking services have not been confirmed.
 
-This plan does not include a promise to restore the original servers, <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
+There are no guarantees that the project will restore the original servers, <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
 
 ## Platform sequence
 
@@ -43,7 +43,7 @@ flowchart TD
 | 3 | Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Check memory, graphics and controls on the console. |
 | Possible later port | <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No work is scheduled. |
 
-The dotted lines show two possible [multiplayer](#multiplayer) launch windows and the tentative console port. They do not indicate release dates.
+The dashed lines show two possible [multiplayer](#multiplayer) launch windows and the tentative console port. They do not indicate release dates.
 
 <sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 
@@ -71,7 +71,7 @@ All eight combinations passed package and [launch checks](Editions.md#launch-che
 
 **Verified** · Performance
 
-Separate recorded frame times from minimum requirements and other missions.
+Report frame times for each mission separately. Measurements alone cannot establish minimum system requirements.
 
 [Evidence and context](Performance.md)
 
@@ -97,7 +97,7 @@ Check detection, button prompts and feedback on physical hardware.
 
 **To verify** · Editions
 
-Record the edition, patch, operation and reproducibility for each run.
+For each run, record the edition, patch, operation and whether you could reproduce the result.
 
 [Evidence and context](Installation.md) · [Related task 2](#2-check-four-editions-at-two-versions)
 
@@ -127,7 +127,7 @@ We plan to develop the <picture><img src="android-mini.svg" width="18" height="1
 
 **Planned** · Platforms
 
-In the next phase, plan Vita Sync integration and test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
+In the next phase, we plan to integrate Vita Sync and test the <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 build with <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal on an M1 <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac. The minimum <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS version has yet to be determined.
 
 [Evidence and context](Installation.md#platforms) · [First phase · task 7](#7-evaluate-linux-x86-64) · [Task 11](#11-plan-the-android-port)
 

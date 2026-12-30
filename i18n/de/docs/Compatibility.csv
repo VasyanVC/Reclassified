@@ -1,4 +1,4 @@
-Titel-ID,Version,Edition,Spielsprachen,Erforderliche Spieldateien,Paket,Launcher-Test,Dokumentierte Spieltests,Gruppe der Laufzeitumgebung
+Titel-ID,Version,Edition,Spielsprachen,Erforderliche Spieldateien,Paket,Launcher-Test,Dokumentierte Spieltests,Laufzeitgruppe
 PCSB00232,1.00,Russland und Polen,"Russisch, Polnisch",Basisspiel PCSB00232,Paket geprüft,Start und Rückkehr geprüft,Kein Missionstest dokumentiert,PCSB00232
 PCSB00232,1.02,Russland und Polen,"Russisch, Polnisch",Basisspiel PCSB00232 und Patch PCSB00232,Paket geprüft,Start und Rückkehr geprüft,Operation 1 erreicht,Gemeinsames Update
 PCSE00097,1.00,Vereinigte Staaten,Englisch,Basisspiel PCSE00097,Paket geprüft,Start und Rückkehr geprüft,Kein Missionstest dokumentiert,PCSE00097

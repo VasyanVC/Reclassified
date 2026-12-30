@@ -4,207 +4,207 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primi-passi) › [Tutte le guide](README.md) › [🎛️ Impostazioni del giocatore](README.md#impostazioni-del-giocatore)</sub>
 
-<sub>Queste impostazioni si applicano alla versione <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows interna. Controllare la disponibilità della piattaforma o [trovare un'impostazione per parola chiave](Settings.csv). · [Controlla la disponibilità della piattaforma](Installation.md#piattaforme)</sub>
+<sub>Queste impostazioni si applicano alla build interna per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Controlla la disponibilità per piattaforma](Installation.md#piattaforme) o [cerca un’impostazione per parola chiave](Settings.csv).</sub>
 
-[Overlay](#overlay-in-gioco) · [Grafica](#grafica-e-prestazioni) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#editor-hud) · [Audio](#audio-e-sincronizzazione) · [Musica del menu](#musica-del-menu) · [Comandi](#comandi) · [Profili e trofei](Profiles.md)
+[Overlay](#overlay-in-gioco) · [Grafica](#grafica-e-prestazioni) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#editor-dellhud) · [Audio](#audio-e-sincronizzazione) · [Musica del menu](#musica-del-menu) · [Comandi](#comandi) · [Profili e trofei](Profiles.md)
 
 | Obiettivo | Dove andare |
 | --- | --- |
-| 🎛️ Cambiare la scorciatoia overlay | **Controlli → Pulsante overlay toggle → Apri / chiudi** · [Controllare la legatura](#se-la-scorciatoia-smette-di-funzionare) |
-| 📈 Mostra i tempi della cornice | **Grafica → Monitoraggio** nel launcher o Display → Monitoraggio nell'overlay · Selezionare Pacing Frame. |
-| 🖥️ Confronta due preset immagine | **Grafica** · Scegli una scena e trascina il divisore. Zoom per ispezionare lo stesso dettaglio su entrambi i lati. |
-| 🧩 Spostare un elemento HUD | [Editor HUD](#editor-hud) · Selezionare la modalità e la scena prima di cambiare il layout. |
-| ⌨️ Navigare il menu a casa | Utilizzare Up o Down per selezionare una voce di menu. Hovering sul tuo profilo apre il pannello dell'account. Il pulsante di conferma del controller apre ancora l'elemento selezionato. Per navigare nel pannello, spostare la concentrazione in esso. |
-| 🌐 Cambiare la lingua dell'interfaccia | Aprire il menu del profilo sulla schermata iniziale. Scegliere una lingua o utilizzare la freccia per vedere tutte le otto. La scelta appartiene al profilo attivo. [Cambiare la lingua di gioco separatamente](Editions.md#quale-impostazione-linguistica-dovrei-cambiare). |
+| 🎛️ Cambiare la scorciatoia dell’overlay | **Comandi → Pulsante per mostrare o nascondere l’overlay → Apri / chiudi** · [Verifica l’assegnazione](#se-la-scorciatoia-smette-di-funzionare) |
+| 📈 Mostrare i tempi per fotogramma | **Grafica → Monitoraggio** nel launcher o Schermo → Monitoraggio nell’overlay · Seleziona Cadenza dei fotogrammi. |
+| 🖥️ Confrontare due preimpostazioni dell’immagine | **Grafica** · Scegli una scena e trascina il divisore. Aumenta lo zoom per esaminare lo stesso dettaglio da entrambi i lati. |
+| 🧩 Spostare un elemento dell’HUD | [Editor dell’HUD](#editor-dellhud) · Seleziona la modalità e la scena prima di modificare il layout. |
+| ⌨️ Spostarsi nel menu principale | Usa Su o Giù per selezionare una voce del menu. Se passi il puntatore sul profilo si apre il pannello dell’account. Il pulsante di conferma del controller continua ad aprire la voce selezionata. Per spostarti nel pannello, porta il focus al suo interno. |
+| 🌐 Cambiare la lingua del launcher | Apri il menu del profilo nella schermata iniziale. Scegli una lingua o usa la freccia per visualizzarle tutte e otto. La scelta vale per il profilo attivo. [Cambia la lingua del gioco separatamente](Editions.md#quale-impostazione-della-lingua-devo-cambiare). |
 
 ## Cercare nella guida del launcher
 
-Aprire le informazioni sulla schermata iniziale. La guida contiene 88 argomenti di aiuto e 25 avvisi componenti. [Sfogliali in ordine launcher](Information.md). Puoi cercarli offline. Seguendo un link a un sito web richiede una connessione internet.
+Apri Informazioni nella schermata iniziale. La guida contiene 88 argomenti di assistenza e 25 avvisi sui componenti. [Sfogliali nell’ordine del launcher](Information.md). Puoi cercarli offline. Per aprire il link a un sito web serve una connessione a Internet.
 
-| A... | Nella casella di ricerca |
+| Per… | Nella casella di ricerca |
 | --- | --- |
 | Cercare un’impostazione | Inserisci alcune parole del titolo o della descrizione. Ogni risultato contiene tutte le parole in qualsiasi ordine. Nell’interfaccia inglese prova `audio delay`. |
-| Recensione di diversi match | Premere Invio per il prossimo risultato o <kbd>Shift</kbd> + Invio per quello precedente. È inoltre possibile utilizzare le frecce sullo schermo. La lista si avvolge in entrambe le direzioni. · <kbd>Enter</kbd> · <kbd>Enter</kbd> |
-| Torna agli argomenti che hai aperto | Cancellare la casella di ricerca o scegliere Contenuto. La guida ripristina le sezioni che sono state aperte prima di aver cercato. |
+| Scorrere più risultati | Premi <kbd>Enter</kbd> per il risultato successivo o <kbd>Shift</kbd> + <kbd>Enter</kbd> per quello precedente. Puoi anche usare le frecce a schermo. L’elenco si scorre in ciclo in entrambe le direzioni. |
+| Torna agli argomenti che hai aperto | Svuota la casella di ricerca o scegli Indice. La guida ripristina le sezioni che erano aperte prima della ricerca. |
 
-La ricerca utilizza la lingua del launcher selezionata. I [testi di licenza](Notices.md) rimangono nelle loro lingue originali. Se un termine tradotto non trova nulla in un avviso, provare il nome del componente, come `zlib`.
+La ricerca usa la lingua selezionata nel launcher. I [testi delle licenze](Notices.md) restano nelle lingue originali. Se un termine tradotto non dà risultati in un avviso, prova il nome del componente, ad esempio `zlib`.
 
 ## Impostazioni del gioco
 
 ### Overlay in gioco
 
-**L'overlay non mette in pausa il gameplay.** Pausa prima se necessario. Trascinare il bordo destro per ridimensionare il pannello dal 70% al 140%. Fare doppio clic sul bordo per ripristinare il 100%. La HUD mantiene la propria scala.
+**L’overlay non mette in pausa la partita.** Se necessario, mettila in pausa prima. Trascina il bordo destro per regolare le dimensioni del pannello dal 70% al 140%. Fai doppio clic sul bordo per tornare al 100%. La scala dell’HUD rimane indipendente.
 
-**Controlli → Pulsante overlay toggle → Apri / chiudi**
+**Comandi → Pulsante per mostrare o nascondere l’overlay → Apri / chiudi**
 
-Scegliere un pulsante chiave o controller per aprire e chiudere l'overlay. Tastiera, controller standard e binding controller personalizzati vengono salvati separatamente per ogni profilo.
+Scegli un tasto o un pulsante del controller per aprire e chiudere l’overlay. Le assegnazioni per tastiera, controller standard e controller personalizzato vengono salvate separatamente per ogni profilo.
 
-I pulsanti del mouse, la ruota di scorrimento e gli assi del bastone non possono attivarlo. Le modifiche di sovrapposizione salvano immediatamente il profilo attivo. Nel launcher, utilizzare Salva per mantenere le impostazioni ordinarie o Annulla per ripristinare le modifiche in sospeso.
+I pulsanti del mouse, la rotellina e gli assi delle levette non possono aprire o chiudere l’overlay. Le modifiche effettuate nell’overlay vengono salvate subito nel profilo attivo. Nel launcher usa Salva per conservare le normali impostazioni o Annulla per scartare le modifiche in sospeso.
 
-| Controlli di sovrapposizione | Gioco 1.00 | Gioco 1.02 |
+| Comandi dell’overlay | Gioco 1.00 | Gioco 1.02 |
 | --- | :---: | :---: |
-| Visualizzazione e uscita audio, colore, volume master e ritardo audio | ✓ | ✓ |
-| Campo di vista e livelli audio individuali | — | ✓ |
+| Schermo e uscita audio, colore, volume generale e ritardo audio | ✓ | ✓ |
+| Campo visivo e livelli audio individuali | — | ✓ |
 
-Scegliere il rendering GPU nel launcher prima di iniziare il gioco.
+Scegli nel launcher la GPU per il rendering prima di avviare il gioco.
 
-| Monitorare la vista | Quando usarlo |
+| Vista di monitoraggio | Quando usarla |
 | --- | --- |
-| FPS | Tenere un piccolo contatore visibile durante il gioco. |
-| Compatto | Controllare la pavimentazione senza coprire una gran parte della HUD. |
-| Pavimentazione del fotogramma | Cercare picchi quando il movimento si sente irregolare. |
-| Sistema | Confronta l'uso delle risorse durante la modifica delle impostazioni grafiche. |
-| Dettagli dettagli | Ispezionare tempi e prestazioni insieme in una scena ripetibile. |
+| FPS | Mantieni visibile un piccolo contatore durante la partita. |
+| Compatto | Controlla la regolarità dei fotogrammi senza coprire gran parte dell’HUD. |
+| Cadenza dei fotogrammi | Cerca eventuali picchi quando il movimento sembra irregolare. |
+| Sistema | Confronta l’uso delle risorse mentre modifichi le impostazioni grafiche. |
+| Dettagliato | Esamina insieme tempi e prestazioni in una scena ripetibile. |
 
-Selezionare Off per nascondere il monitor. La posizione del pannello e la scala appartengono al profilo.
+Seleziona Disattivato per nascondere il monitoraggio. Posizione e scala del pannello vengono salvate nel profilo.
 
 ### Grafica e prestazioni
 
-| Se cambiate... | Tienilo fermo. | Guarda per... |
+| Se cambi… | Mantieni invariati | Osserva… |
 | --- | --- | --- |
-| 🖥️ Dimensione della finestra | Bilancia del rifornimento | Menù ritagliati o HUD che si muove rispetto ai bordi |
-| 🔍 Risoluzione dei rifiuti | Dimensioni della finestra e posizione della fotocamera | Dettaglio nella scena 3D e cambiamenti nel tempo della cornice |
-| 🎛️ Larghezza di sovrapposizione | Dimensione della finestra e scala di rendering | Rivestimento del testo all'interno dell'overlay |
+| 🖥️ Dimensioni della finestra | Scala di rendering | Menu tagliati o spostamenti dell’HUD rispetto ai bordi |
+| 🔍 Risoluzione di rendering | Dimensioni della finestra e inquadratura | Livello di dettaglio della scena 3D e variazioni del tempo per fotogramma |
+| 🎛️ Larghezza dell’overlay | Dimensioni della finestra e scala di rendering | A capo del testo nell’overlay |
 
-Per un report grafico, dare sia la dimensione di uscita in pixel che la scala di render. Le dimensioni di uno screenshot non possono dirci la risoluzione di rendering interno. · [relazione grafica](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml)
+In una [segnalazione grafica](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) indica sia le dimensioni dell’immagine in uscita in pixel sia la scala di rendering. Le sole dimensioni di una schermata non rivelano la risoluzione di rendering interna.
 
-[Controllare una scena sfocata o clip HUD](../SUPPORT.md#verifiche-visive) · [Confronta due prove](Comparison.md#confronta-due-prove)
+[Verificare una scena sfocata o un HUD tagliato](../SUPPORT.md#verifiche-visive) · [Confronta due prove](Comparison.md#confronta-due-prove)
 
-Regolare le [preset di colore](#preimpostazioni-di-colore) sotto Display. Utilizzare Grafica per confrontare la qualità di rendering e monitorare i tempi di cornice.
+Regola le [preimpostazioni colore](#preimpostazioni-colore) in Schermo. Usa Grafica per confrontare la qualità del rendering e monitorare i tempi per fotogramma.
 
-Impostare la dimensione della performance di lettura fino al 75–150%. Questa impostazione è indipendente dalla larghezza di sovrapposizione. Per confrontare i tempi per fotogramma, ripetere un percorso due volte dopo la preparazione del shader con la stessa modalità di potenza e VSync. Ridurre la risoluzione di rendering un passo e ripetere prima di cambiare anti-aliasing.
+Regola le dimensioni dell’indicatore delle prestazioni tra il 75% e il 150%. Questa impostazione è indipendente dalla larghezza dell’overlay. Per confrontare i tempi per fotogramma, ripeti due volte un percorso dopo aver preparato gli shader, mantenendo invariati la modalità di alimentazione e VSync. Riduci la risoluzione di rendering di un livello e ripeti la prova prima di modificare l’antialiasing.
 
-Usa una scena come riferimento. Impostare l'obiettivo della cornice e la modalità finestra prima. Cambiare la risoluzione, filtrare e anti-aliasing uno alla volta. A 30 FPS una cornice ha circa 33.3 ms. A 60 FPS il budget è di circa 16.7 ms. Il launcher mostra i numeri di campione per organizzare il monitor. Misurare le prestazioni effettive in una missione.
+Usa una scena come riferimento. Imposta prima la frequenza dei fotogrammi desiderata e la modalità della finestra. Modifica risoluzione, filtraggio e antialiasing uno alla volta. A 30 FPS hai circa 33,3 ms per fotogramma, a 60 FPS circa 16,7 ms. Il launcher mostra valori di esempio per posizionare l’indicatore. Misura le prestazioni effettive in una missione.
 
-**Grafica** offre cinque preset di qualità e personalizzato. Il profilo e la voce identificano il preset attivo. Scegli una scena e due opzioni sopra l'immagine, quindi trascina il divisore sopra lo stesso dettaglio a 2× o 4× zoom. L'anteprima lascia invariate le impostazioni attive. Salvare le impostazioni che si desidera utilizzare in gioco.
+**Grafica** offre cinque preimpostazioni di qualità e la modalità Personalizzato. Il contorno e il titolo identificano la preimpostazione attiva. Scegli una scena e due opzioni sopra l’immagine, poi trascina il divisore sullo stesso dettaglio con uno zoom di 2× o 4×. L’anteprima non modifica le impostazioni attive. Salva quelle che vuoi usare in gioco.
 
 | Impostazione | Cosa cercare |
 | --- | --- |
-| Dispositivo di rendering | Inizia con Auto. Se necessario, scegliere un GPU integrato o discreto. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader rende lo CPU per la diagnostica. Scegli il monitor separatamente sotto Display. |
-| Ombre | **Minimo** e basso uso 1024 × 1024 mappe ombra. Basso ammorbidisce i bordi. Media utilizza 2048 × 2048 e usi massimi 3072 × 3072. |
-| Texture e modelli | La versione 1.02 aggiunge cinque livelli di dettaglio per ciascuno. Questi controlli non sono disponibili in 1.00. |
-| Filtraggio anisotropico | Confrontare i piani distanti con lo stesso angolo della fotocamera. Il filtraggio sale fino a 16× e può essere regolato indipendentemente da <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
-| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS | Con <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR off, confrontare i livelli <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA 1-4 sui bordi sottili. Ridurre l'affilatura <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS se compaiono i contorni luminosi. Impostarlo a zero per disabilitare l'affilatura. |
+| Dispositivo di rendering | Inizia con Auto. Se necessario, scegli una GPU integrata o dedicata. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader usa la CPU per il rendering a fini diagnostici. Scegli il monitor separatamente in Schermo. |
+| Ombre | **Minimo** e Basso usano mappe delle ombre da 1024 × 1024. Basso ammorbidisce i bordi. Medio usa 2048 × 2048 e Massimo 3072 × 3072. |
+| Texture e modelli | La versione 1.02 aggiunge cinque livelli di dettaglio per ciascuna voce. Questi comandi non sono disponibili nella 1.00. |
+| Filtraggio anisotropico | Confronta le superfici del pavimento in lontananza dalla stessa angolazione. Il filtraggio arriva fino a 16× e si può regolare indipendentemente da <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS | Con <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR disattivato, confronta i livelli <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA da 1 a 4 sui bordi sottili. Riduci la nitidezza <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS se compaiono aloni luminosi. Portala a zero per disattivarla. |
 
-**Un confronto pratico.** Scegli una scena salvata con angoli scuri e un cielo luminoso. Spostare il divisore di confronto durante la regolazione gamma, ombre e punti salienti. Successivamente, ispezionare bordi sottili con <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e affilare solo se necessario. Controllare il movimento in una missione con VSync e la vista frame-time. L'anteprima aiuta con il colore e la composizione, mentre il pannello in tensione mostra la tempistica effettiva.
+**Un confronto pratico.** Scegli una scena salvata con angoli bui e cielo luminoso. Sposta il divisore di confronto mentre regoli gamma, ombre e alte luci. Poi esamina i bordi sottili con <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e aumenta la nitidezza solo quanto basta. Controlla il movimento in una missione con VSync e la vista dei tempi per fotogramma. L’anteprima aiuta a valutare colore e composizione, mentre il pannello in gioco mostra i tempi effettivi.
 
-### Preimpostazioni di colore
+### Preimpostazioni colore
 
-In Display, utilizzare Original come riferimento. Ogni profilo può memorizzare fino a cinque preset nominati. I nomi rimangono come digitati quando si cambia la lingua dell'interfaccia. Un nome può usare fino a 64 byte in UTF-8. Lettere accentate e alcuni altri personaggi usano più di un byte.
+In Schermo usa Originale come riferimento. Ogni profilo può memorizzare fino a cinque preimpostazioni con nome. Quando cambi la lingua del launcher, i nomi restano come li hai inseriti. Un nome può occupare fino a 64 byte in UTF-8. Le lettere accentate e alcuni altri caratteri richiedono più di un byte.
 
-| A... | Scegli... |
+| Per… | Scegli… |
 | --- | --- |
-| Mantenere un nuovo preset o una modifica a uno esistente | **Salva** nella barra degli strumenti o nella finestra di dialogo di uscita. · [finestra di dialogo uscita](#salva-annulla-e-ripristina) |
-| Annullare un rinominamento mantenendo la regolazione della tinta precedente | **Undo** una volta. Un altro invertisce la regolazione della tinta. |
-| Lasciare senza tenere una nuova preimpostazione | **Cancel**lare nella finestra di dialogo di uscita. Una slot utilizzata solo dal preset scartato diventa nuovamente disponibile. |
-| Restituisce le impostazioni di visualizzazione alle loro impostazioni predefinite | Ripristina nella barra degli strumenti. Preimpostazioni salvate in precedenza rimangono disponibili. |
+| Conservare una nuova preimpostazione o una modifica a una esistente | **Salva** nella barra degli strumenti o nella [finestra di conferma all’uscita](#salva-annulla-e-ripristina). |
+| Annullare il cambio di nome mantenendo la regolazione della tinta appena effettuata | **Annulla** una volta. Se selezioni di nuovo Annulla, ripristini anche la tinta precedente. |
+| Uscire senza conservare una nuova preimpostazione | **Annulla** nella finestra di conferma all’uscita. Uno slot usato solo dalla preimpostazione scartata torna disponibile. |
+| Ripristinare le impostazioni predefinite dello schermo | **Ripristina** nella barra degli strumenti. Le preimpostazioni già salvate restano disponibili. |
 
-Se il launcher non può annullare una modifica, controllare il profilo attivo e riaprire Display prima di modificare di nuovo. Confronta il nome e i colori memorizzati con quello che ti aspettavi. Una nuova modifica potrebbe aver cambiato la stessa preimpostazione.
+Se il launcher non riesce ad annullare una modifica, controlla il profilo attivo e riapri Schermo prima di apportare altre modifiche. Confronta il nome e i colori memorizzati con quelli previsti. Una modifica più recente potrebbe aver interessato la stessa preimpostazione.
 
 ### AMD FSR
 
-**Grafica → <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR** inizia. Permette di selezionare Native AA. Scegliere [FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) o [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Entrambi utilizzano cornici precedenti per ricostruire l'immagine. Questa versione non genera frame intermedi.
+**Grafica → <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR** è inizialmente disattivato. Attivandolo si seleziona Native AA. Scegli [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) o [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Entrambi usano i fotogrammi precedenti per ricostruire l’immagine. Questa build non genera fotogrammi intermedi.
 
-| Modalità | Quota approssimativa di pixel di scena resi prima della ricostruzione |
+| Modalità | Percentuale approssimativa di pixel della scena renderizzati prima della ricostruzione |
 | --- | ---: |
-| Nativo AA | 100% |
+| Native AA | 100% |
 | Qualità | 44% |
-| Equilibrio | 35% |
+| Bilanciato | 35% |
 | Prestazioni | 25% |
 
-La dimensione di uscita rimane la stessa. Queste percentuali descrivono i conteggi dei pixel. I tempi per fotogramma dipendono dalla scena, CPU e GPU. Se gli oggetti in movimento lasciano i sentieri, prova Quality, Native AA o disattiva <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR.
+Le dimensioni dell’immagine in uscita non cambiano. Le percentuali si riferiscono al numero di pixel. I tempi per fotogramma dipendono da scena, CPU e GPU. Se gli oggetti in movimento lasciano scie, prova Qualità o Native AA oppure disattiva <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR.
 
-- <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR deve essere spento per regolare i controlli separati <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS. Il filtraggio anisotropico rimane disponibile in entrambi i casi. Impostazioni grafiche di commutazione mantiene le impostazioni <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR.
-- Se il launcher ti chiede di scegliere una versione <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR, selezionarne una anche se l'effetto è spento.
-- Dopo aver cambiato il monitor o il dispositivo di rendering, controllare la disponibilità di shader e ripetere la preparazione solo se richiesto. Cambiare l'uscita audio da solo non richiede alcuna preparazione shader.
+- Per regolare separatamente <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA e <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS devi disattivare <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. Il filtraggio anisotropico rimane disponibile in entrambi i casi. Cambiando preimpostazione grafica mantieni le impostazioni di <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR.
+- Se il launcher richiede una versione di <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR, scegline una anche se l’effetto è disattivato. Salva e verifica che gli shader siano pronti.
+- Dopo aver cambiato monitor o dispositivo di rendering, verifica lo stato degli shader e ripeti la preparazione solo se richiesto. Cambiare soltanto l’uscita audio non richiede la preparazione degli shader.
 
 [Verifica un problema grafico](../SUPPORT.md#verifiche-visive) · [Avvisi sui componenti](Notices.md#interfaccia-audio-input-e-rendering)
 
-### Editor HUD
+### Editor dell’HUD
 
-Scegliere Operazioni, Time Trials o Ostili, quindi selezionare una scena. Trascinare un elemento sull'anteprima e utilizzare la griglia per affinare il posizionamento. Confrontare entrambi i layout prima di salvare una preimpostazione. Cambiare un'anteprima non sblocca una missione.
+Scegli Operazioni, Prove a tempo oppure Ostili, poi seleziona una scena. Trascina un elemento sull’anteprima e usa la griglia per posizionarlo con precisione. Confronta entrambi i layout prima di salvare una preimpostazione. Cambiare anteprima non sblocca una missione.
 
-La stella aggiunge un favorito. L'occhio controlla la visibilità. Un prompt abilitato ha ancora bisogno di un evento di gameplay corrispondente. Lascia spazio per etichette più lunghe e icone di input quando si passano lingue o dispositivi. Il launcher traduce i nomi preimpostati incorporati. I tuoi nomi preimpostati HUD rimangono come li hai inseriti.
+La stella aggiunge un elemento ai preferiti. L’occhio ne controlla la visibilità. Un’indicazione abilitata compare solo se si verifica l’evento di gioco corrispondente. Lascia spazio per le etichette più lunghe e le icone dei comandi quando cambi lingua o dispositivo. Il launcher traduce i nomi delle preimpostazioni integrate. I nomi delle tue preimpostazioni dell’HUD restano come li hai inseriti.
 
 ### Audio e sincronizzazione
 
-Utilizzare il livello master per l'intera miscela. Regolare il dialogo, gli effetti e la musica in modo indipendente. Nuovi profili iniziano al 100% master volume. Il launcher conserva il valore salvato di un profilo esistente. Se solo una scena suona diversa, controlla se si tratta di un film con una colonna sonora prescelta.
+Usa il volume generale per l’intero mix. Regola separatamente dialoghi, effetti e musica. Nei nuovi profili il volume generale parte dal 100%. Il launcher mantiene il valore salvato nei profili esistenti. Se l’audio cambia solo in una scena, controlla se si tratta di un filmato con una traccia audio già mixata.
 
-Il launcher gioca un campione vocale russo nell'interfaccia russa e un campione inglese nelle altre sette lingue. Il gioco utilizza il dialogo disponibile per la tua edizione e la lingua di gioco selezionata.
+Il launcher riproduce un esempio vocale in russo nell’interfaccia russa e in inglese nelle altre sette lingue. Il gioco usa i dialoghi disponibili per l’edizione e la lingua del gioco selezionate.
 
 #### Musica del menu
 
-La schermata iniziale ha un giocatore separato per Black Standard da <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC. Il suo volume è indipendente dall'impostazione musicale del gioco. Se il giocatore scompare, torna alla schermata iniziale, chiudi il menu del profilo e ingrandisci la finestra. La riproduzione può continuare mentre i controlli sono nascosti.
+La schermata iniziale ha un lettore separato per Black Standard di <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC. Il suo volume è indipendente da quello della musica del gioco. Se il lettore scompare, torna alla schermata iniziale, chiudi il menu del profilo e ingrandisci la finestra. La riproduzione può continuare anche quando i comandi sono nascosti.
 
-| Controllo | Azione |
+| Comando | Azione |
 | --- | --- |
-| Registrazione | Pausa o riprendere la riproduzione. Se il caricamento non riesce, selezionare nuovamente il record per riprovare dall'ultima posizione. |
-| Forma d'onda | Fare clic o trascinare per cercare. Su un touchscreen, trascina con un dito e sollevalo per finire. Un secondo tocco dovrebbe lasciare l'anteprima in posizione. |
-| Tastiera o controller | Dal pulsante di registrazione, premere <kbd>Tab</kbd> per concentrare la forma d'onda. Utilizzare ← o → per spostare un secondo alla volta. Su un controller, concentrare la forma d'onda e premere Confirm. Premere a sinistra o a destra sul D-pad per cercare, quindi premere Conferma o Indietro per terminare. |
-| Relatore: | Disattiva o riattiva l’audio. La traccia continua ad avanzare anche quando l’audio è disattivato. |
-| Volume | Trascinare il cursore o scorrere il controllo. |
+| Dati da annotare | Metti in pausa o riprendi la riproduzione. Se il caricamento fallisce, seleziona di nuovo il disco per riprovare dall’ultima posizione. |
+| Forma d'onda | Fai clic o trascina per spostarti nel brano. Su uno schermo tattile trascina con un dito e sollevalo per terminare. Un secondo tocco dovrebbe lasciare ferma l’anteprima. |
+| Tastiera o controller | Dal pulsante del disco premi <kbd>Tab</kbd> per selezionare la forma d’onda. Usa ← o → per spostarti di un secondo alla volta. Con il controller, seleziona la forma d’onda e premi Conferma. Premi sinistra o destra sulla croce direzionale per spostarti nel brano, poi Conferma o Indietro per terminare. |
+| Altoparlante | Disattiva o riattiva l’audio. La traccia continua ad avanzare anche quando l’audio è disattivato. |
+| Volume | Trascina il cursore o usa la rotellina sul comando. |
 
-La musica del menu sbiadisce quando si apre il suono, ridurre al minimo il launcher o avviare il gioco. Se il launcher è tranquillo, ma si sente l'audio in una missione, prima controllare il lettore e il mixer volume <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per problemi di dialogo o di film, vedere Suoni e film. · [Audio e filmati](../SUPPORT.md#audio-e-filmati)
+La musica del menu sfuma quando apri Audio, riduci a icona il launcher o avvii il gioco. Se il launcher è silenzioso ma senti l’audio in missione, controlla prima il lettore e il mixer volume di <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per problemi con i dialoghi o i filmati consulta [Audio e filmati](../SUPPORT.md#audio-e-filmati).
 
-#### Correzione del ritardo audio
+#### Correzione ritardo audio
 
-Utilizzare Sound → Correzione di ritardo audio per un gap di temporizzazione coerente. Il launcher offre da −100 a +100 ms in passi 1 ms. A 0 ms il gioco ancora regola la tempistica automaticamente.
+Se lo sfasamento è costante, usa Audio → Correzione ritardo audio. Il launcher offre valori da −100 a +100 ms a intervalli di 1 ms. Anche a 0 ms il gioco regola automaticamente la sincronizzazione.
 
-| Che cosa si nota | Cosa provare |
+| Cosa noti | Cosa provare |
 | --- | --- |
-| Si sente il suono prima del movimento corrispondente | Aumentare il valore per ritardare il suono. |
-| Vedi il movimento prima di sentire il suono | Diminuire il valore per ridurre il ritardo aggiunto. |
-| Il divario cresce, o il suono si rompe | Lasciare il valore invariato e controllare la deriva o i dropout. · [controllare per la deriva o dropouts](../SUPPORT.md#audio-e-filmati) |
+| Senti il suono prima del movimento corrispondente | Aumenta il valore per ritardare il suono. |
+| Vedi il movimento prima di sentire il suono | Riduci il valore per diminuire il ritardo aggiunto. |
+| Lo sfasamento aumenta o l’audio si interrompe | Lascia il valore invariato e [controlla se l’audio si sfasa progressivamente o si interrompe](../SUPPORT.md#audio-e-filmati). |
 
-Notare il valore originale. Prova un piccolo cambiamento, seleziona Salva nel programma del launcher e ripeti lo stesso momento sullo stesso output. Ripristinare il valore originale se non aiuta. Controllare di nuovo dopo aver scambiato tra altoparlanti e cuffie.
+Annota il valore originale. Apporta una piccola modifica, seleziona Salva nel launcher e riprova lo stesso punto con la stessa uscita. Se non migliora, ripristina il valore originale. Controlla di nuovo quando passi dagli altoparlanti alle cuffie o viceversa.
 
-[Controllare il suono e la tempistica](../SUPPORT.md#audio-e-filmati) · [Segnala un problema di riproduzione](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml)
+[Verifica audio e sincronizzazione](../SUPPORT.md#audio-e-filmati) · [Segnala un problema di riproduzione](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml)
 
 ## Comandi
 
-[Controllare il rilevamento, i binding e i prompt](../SUPPORT.md#verifiche-dei-dispositivi-di-input) · [Input doppi o indicazioni a schermo che cambiano](../SUPPORT.md#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Che cosa è stato testato](#comandi-nella-versione-di-prova)
+[Verifica rilevamento, assegnazioni e indicazioni a schermo](../SUPPORT.md#verifiche-dei-dispositivi-di-input) · [Input doppi o indicazioni a schermo che cambiano](../SUPPORT.md#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Che cosa è stato testato](#comandi-nella-versione-di-prova)
 
 | Input | Comportamento |
 | --- | --- |
-| Tastiera e mouse | Assegnare azioni a chiavi, pulsanti del mouse o rotazione della ruota. Scrolling in entrambe le direzioni utilizza lo stesso binding. Middle-click è un ingresso separato. |
-| Controller | Scegliere i simboli <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box o <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console. Controllare il dispositivo rilevato prima di sintonizzare i bastoncini o le vibrazioni. |
-| Automobilistica | Prompts seguono l'ingresso attivo. Keyboard e il movimento controller non aggiungono insieme. |
+| Tastiera e mouse | Assegna le azioni ai tasti, ai pulsanti del mouse o alla rotazione della rotellina. Entrambi i sensi di scorrimento usano la stessa assegnazione. Il clic centrale è un comando separato. |
+| Controller | Scegli i simboli <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box o <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console. Verifica il dispositivo rilevato prima di regolare le levette o la vibrazione. |
+| Auto | Le indicazioni seguono il dispositivo attivo. I movimenti da tastiera e controller non si sommano. |
 
-I nomi dei layout descrivono i suggerimenti. Non possono aggiungere sensori o vibrazioni a un dispositivo. Per il prompt dei salti, tenere premuto il pulsante fino a quando l'anello non si riempie. Releasing cancella presto il conto alla rovescia.
+I nomi dei layout descrivono le indicazioni a schermo. Non possono aggiungere sensori o vibrazione a un dispositivo. Per saltare un filmato tieni premuto il pulsante indicato finché l’anello si riempie. Se lo rilasci prima, il conto alla rovescia si annulla.
 
 ## Comandi nella versione di prova
 
 | Input | Comportamento osservato |
 | --- | --- |
-| Tastiera e mouse | Utilizzato durante la sessione di Operazione 1 |
-| <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Detetto in un test <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Controllare un problema di input](../SUPPORT.md#verifiche-del-controller) |
+| Tastiera e mouse | Usati durante la sessione dell’operazione 1 |
+| <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Rilevato in una prova su <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Verifica un problema con i comandi](../SUPPORT.md#verifiche-del-controller) |
 
-<details><summary>Quali caratteristiche <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense sono stati testati?</summary>
+<details><summary>Quali funzioni di <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense sono state testate?</summary>
 
-Durante un test in modalità finestrato il 12 dicembre 2026, <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha riferito il supporto per il touchpad, il giroscopio e le vibrazioni su un controller <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense collegato. Il gioco ha usato gli eventi scritti in modalità controller.
+In una prova in modalità finestra il 12 dicembre 2026, <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha segnalato il supporto per touchpad, giroscopio e vibrazione su un controller <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense collegato. Il gioco ha usato eventi programmati in modalità controller.
 
-| Segnale | Prove | Ancora unverified da questo run |
+| Segnale | Riscontri | Cosa non è stato verificato in questa prova |
 | --- | --- | --- |
-| Connessione | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows ha segnalato un controller wireless <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Il nome da solo non può identificare USB o <picture><img src="../../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth |
-| Vibrazione | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha accettato dieci comandi di output | Ciò che il giocatore sentiva, intensità e tempismo |
-| Sensori | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha segnalato un gyro e touchpad | Precisione del movimento e gesti di tocco durante il gioco |
+| Connessione | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows ha identificato un <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense Wireless Controller | Il nome da solo non distingue una connessione USB da una <picture><img src="../../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth |
+| Vibrazione | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha accettato dieci comandi di output | Sensazione percepita dal giocatore, intensità e tempi di risposta |
+| Sensori | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha segnalato un giroscopio e un touchpad | Precisione del rilevamento dei movimenti e gesti sul touchpad durante la partita |
 
-Per un utile follow-up, includere la connessione che hai usato e la risposta che hai osservato. · [Controlla le segnalazioni esistenti](../SUPPORT.md#verifiche-del-controller)
+Per un aggiornamento utile indica la connessione usata e la risposta osservata. [Controlla le segnalazioni esistenti](../SUPPORT.md#verifiche-del-controller).
 
 </details>
 
-Questi controlli descrivono la versione interna e possono cambiare. Il risultato del controller non stabilisce la parità delle caratteristiche.
+Questi comandi si riferiscono alla build interna e potrebbero cambiare. Il risultato della prova con il controller non dimostra l’equivalenza di tutte le funzioni.
 
 ## Profili e audio
 
-I test hanno usato un profilo locale separato. Campo di visualizzazione, volume e impostazioni di visualizzazione sono stati modificati nel gioco e controllati nel launcher. I nuovi valori del launcher sono stati poi controllati dopo il riavvio. Registrazioni audio testato menu musica, effetti e dialogo in modo indipendente.
+I test hanno usato un profilo locale separato. Campo visivo, volume e impostazioni dello schermo sono stati modificati in gioco e verificati nel launcher. I nuovi valori impostati nel launcher sono stati poi controllati dopo il riavvio. Le registrazioni audio hanno permesso di verificare separatamente musica del menu, effetti e dialoghi.
 
 ## Se la scorciatoia smette di funzionare
 
-1. Controllare l'avatar e il nome del profilo attivo nel programma launcher.
-2. In Controls, scegliere il pulsante chiave o controller che apre e chiude l'overlay.
-3. Avviare il gioco e controllare il suggerimento. Il suggerimento scompare automaticamente. Un contatore FPS visibile può rimanere sullo schermo dopo che va via.
-4. Se il prompt sembra sbagliato, confrontare il layout del pulsante selezionato con il dispositivo rilevato. Un layout cambia simboli, mentre il binding cambia l'ingresso.
+1. Controlla l’avatar e il nome del profilo attivo nel launcher.
+2. In Comandi scegli il tasto o il pulsante del controller che apre e chiude l’overlay.
+3. Avvia il gioco e controlla l’indicazione a schermo. L’indicazione scompare automaticamente. Il contatore degli FPS può restare visibile anche dopo la sua scomparsa.
+4. Se l’indicazione è errata, confronta il layout dei pulsanti selezionato con il dispositivo rilevato. Il layout cambia i simboli, l’assegnazione cambia il comando da usare.
 
 ## Guida di riferimento del launcher
 
@@ -212,23 +212,23 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 #### Aprire e ridimensionare l’overlay
 
-<p>Quando il gioco inizia, cercare il suggerimento di sovrapposizione. Mostra la chiave o il pulsante assegnato al dispositivo di ingresso corrente. Utilizzare quel controllo per aprire l'overlay e premere di nuovo per chiuderlo. Le cinque schede sono Trofei, Display, Audio, Controlli e Trucchi.</p>
+<p>All’avvio del gioco cerca l’indicazione dell’overlay. Mostra il tasto o il pulsante assegnato al dispositivo di input attuale. Usalo per aprire l’overlay e premilo di nuovo per chiuderlo. Le cinque schede sono Trofei, Schermo, Audio, Comandi e Trucchi.</p>
 
 <p>Il gioco continua mentre il pannello è aperto. Se necessario, metti prima il gioco in pausa. L’intestazione mostra l’avatar, il nome giocatore, la lingua e il dispositivo di input attivo.</p>
 
 <p>Trascina il bordo destro per regolare la scala del pannello dal 70% al 140%. Fai doppio clic sullo stesso bordo per tornare al 100%. Le dimensioni dell’HUD restano invariate.</p>
 
-<p>Modalità di visualizzazione a schermo intero e finestrato. Exit game chiede la conferma. I progressi non salvati possono essere persi. Scorrere con la ruota sul contenuto della scheda. Fare clic su una voce con una freccia per espanderla o collassarla. Prova Display → Monitoraggio.</p>
+<p>In finestra e Schermo intero cambiano la modalità di visualizzazione. Esci dal gioco richiede una conferma. Potresti perdere i progressi non salvati. Usa la rotellina sul contenuto della scheda per scorrere. Fai clic su un titolo con una freccia per espandere o comprimere la sezione. Prova Schermo → Monitoraggio.</p>
 
 #### Schermo, audio e monitoraggio durante la partita
 
-<p>Le modifiche di sovrapposizione si applicano immediatamente e vengono salvate al profilo attivo. Dopo l'uscita, apri quel profilo nel programma del launcher. Non è necessario alcun salvataggio separato.</p>
+<p>Le modifiche nell’overlay si applicano subito e vengono salvate nel profilo attivo. Dopo l’uscita, apri lo stesso profilo nel launcher. Non occorre salvare separatamente.</p>
 
-<p>Utilizzare Display in sovrapposizione per la calibrazione e il monitoraggio. La versione 1.02 permette anche di regolare il campo di vista qui. Nel programma del launcher, il monitoraggio è sotto la grafica. Scegliere il rendering GPU nel launcher prima di iniziare il gioco.</p>
+<p>Nell’overlay usa Schermo per la calibrazione e il monitoraggio. Nella versione 1.02 puoi regolare qui anche il campo visivo. Nel launcher trovi Monitoraggio in Grafica. Scegli la GPU per il rendering nel launcher prima di avviare il gioco.</p>
 
-<p>Nell'overlay, Audio controlla l'output, il volume master e il ritardo. La versione 1.02 aggiunge livelli di canale individuali. Nel programma launcher, aprire Sound e selezionare l'altoparlante per testare un canale. Reset colpisce solo quella impostazione. Il livello master predefinito è 100%. Se il discorso è difficile da sentire, abbassare la musica o gli effetti prima.</p>
+<p>Nell’overlay, Audio regola l’uscita, il volume generale e il ritardo. La versione 1.02 aggiunge i livelli dei singoli canali. Nel launcher apri Audio e seleziona l’altoparlante per provare un canale. Ripristina agisce solo su quella impostazione. Il volume generale predefinito è al 100%. Se fatichi a sentire le voci, abbassa prima la musica o gli effetti.</p>
 
-<p><strong>Collegato un monitor o cuffie durante il gioco?</strong> Aprire Display o Audio e selezionare le frecce circolari accanto all'elenco dei dispositivi. Passare su una riga per vedere il nome completo, quindi selezionare il dispositivo. La scelta viene salvata al profilo con cui hai lanciato.</p>
+<p><strong>Hai collegato un monitor o le cuffie durante la partita?</strong> Apri Schermo o Audio e seleziona le frecce circolari accanto all’elenco dei dispositivi. Passa il puntatore su una riga per vedere il nome completo, poi seleziona il dispositivo. La scelta viene salvata nel profilo usato per avviare il gioco.</p>
 
 #### Verificare le modifiche durante la partita
 
@@ -242,16 +242,16 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 <p>Nella barra degli strumenti del launcher, «Annulla» elimina l’ultima modifica e «Ripristina» riporta la sezione ai valori predefiniti. Per ripristinare un solo valore, usa l’icona accanto al valore, se presente.</p>
 
-<p>La finestra di dialogo Salva modifiche non ha limiti di tempo. Scegliere Salva per mantenere le modifiche o Annulla per ripristinare le impostazioni precedenti e lasciare la pagina. Premere <kbd>Esc</kbd> o utilizzare l'azione Back del controller per rimanere sulla pagina. Se stavi digitando in un campo di numero, la messa a fuoco torna a quel campo in modo da poter continuare a modificare.</p>
+<p>La finestra Salva modifiche non ha limiti di tempo. Scegli Salva per mantenere le modifiche o Annulla per ripristinare le impostazioni precedenti e lasciare la pagina. Premi <kbd>Esc</kbd> o usa Indietro sul controller per restare nella pagina. Se stavi inserendo un numero, il cursore torna nel campo per permetterti di continuare.</p>
 
-<p>In Cheats, l'effetto di distinzione passa dai cambiamenti di progresso. Prima di cambiare un record, controlla il profilo attivo e aspetta che il pulsante di conferma diventi disponibile. Esporta il tuo profilo prima di sperimentare.</p>
+<p>In Trucchi distingui gli interruttori degli effetti dalle modifiche ai progressi. Prima di modificare un risultato, verifica il profilo attivo e attendi che il pulsante di conferma sia disponibile. Esporta il profilo prima di fare esperimenti.</p>
 </details>
 
-<details open><summary><strong>🖥️ Visualizzazione, grafica e tempistica della cornice</strong></summary>
+<details open><summary><strong>🖥️ Schermo, grafica e tempi per fotogramma</strong></summary>
 
 #### Schermo, frequenza dei fotogrammi e campo visivo
 
-<p><strong>Finestra di gioco.</strong> Lo schermo intero cambia come viene presentato il gioco. Auto segue il display <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows primario durante il gioco. Selezionare un display per nome per continuare a utilizzarlo. L'elenco mostra rapporto aspetto, risoluzione e frequenza di aggiornamento. Monitor di aggiornamento in Hz descrive gli aggiornamenti del display, mentre fps misura cornici prodotte dal gioco. Un display 144 Hz non solleva automaticamente un limite di 60 fps.</p>
+<p><strong>Finestra di gioco.</strong> La modalità a schermo intero cambia il modo in cui viene visualizzato il gioco. Auto segue lo schermo principale di <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows durante la partita. Seleziona un monitor per nome per continuare a usarlo. L’elenco mostra proporzioni, risoluzione e frequenza di aggiornamento. La frequenza in Hz indica quante volte si aggiorna lo schermo, mentre gli fps misurano i fotogrammi prodotti dal gioco al secondo. Un monitor a 144 Hz non aumenta automaticamente un limite di 60 fps.</p>
 
 <p><strong>Frequenza dei fotogrammi e sincronizzazione.</strong> L’obiettivo originale era di 30 fps. A 60 fps il sistema deve preparare i fotogrammi più spesso. La sincronizzazione verticale coordina la presentazione dei fotogrammi con la frequenza di aggiornamento dello schermo e può influire sulla latenza dei comandi.</p>
 
@@ -261,21 +261,21 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 #### Grafica, filtraggio e nitidezza
 
-<p>Scegli il dispositivo di rendering e la preimpostazione di qualità separatamente dal display. Inizia con Auto. La versione 1.02 aggiunge cinque livelli di dettaglio ciascuno per texture e modelli. Per la ricostruzione temporale, vedere <a href="#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a>. · <a href="#grafica-e-prestazioni">dispositivo di rendering e preimpostazione di qualità</a></p>
+<p>Scegli il <a href="#grafica-e-prestazioni">dispositivo di rendering e la preimpostazione di qualità</a> separatamente dallo schermo. Inizia con Auto. La versione 1.02 aggiunge cinque livelli di dettaglio per le texture e altrettanti per i modelli. Per la ricostruzione temporale consulta <a href="#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a>.</p>
 
 <p><strong>Risoluzione interna.</strong> Il gioco esegue il rendering della scena alla risoluzione selezionata e mostra il risultato nella finestra. Aumentare la risoluzione può migliorare i dettagli più fini e aumentare il carico sulla GPU. Se cambi la scala, potrebbe essere necessario preparare di nuovo gli shader.</p>
 
-<p><strong>Filtraggio e antialiasing.</strong> Per valutare il filtro anisotropico, osserva le texture del terreno in lontananza. Il livello di <a href="https://github.com/iryoku/smaa"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> regola il trattamento dei bordi ad alto contrasto nell’immagine renderizzata. Controlla le linee sottili e le diagonali. Il livello di SMAA non è un moltiplicatore della risoluzione.</p>
+<p><strong>Filtraggio e antialiasing.</strong> Per valutare il filtro anisotropico, osserva le texture del terreno in lontananza. Il livello di <a href="https://github.com/iryoku/smaa"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> regola il trattamento dei bordi ad alto contrasto nell’immagine renderizzata. Controlla le linee sottili e le diagonali. Il livello di <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA non è un moltiplicatore della risoluzione.</p>
 
-<p><a href="https://gpuopen.com/fidelityfx-cas/"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX</a> <strong>(Sharpness).</strong> Il filtro utilizza l'algoritmo di affilare il contrasto-adaptive (<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS). Confrontare entrambe le metà di una singola cornice. Se si manifestano grandi rumori o rumori, ridurre il valore. Affilatura sottolinea i bordi esistenti e non riesce a recuperare i dettagli della texture mancanti.</p>
+<p><a href="https://gpuopen.com/fidelityfx-cas/"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX</a> (Nitidezza). Il filtro usa l’algoritmo <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS, che regola la nitidezza in base al contrasto. Confronta le due metà dello stesso fotogramma. Se compaiono aloni luminosi o rumore, riduci il valore. La nitidezza accentua i bordi esistenti e non può recuperare dettagli mancanti nelle texture.</p>
 
-<p>Filtraggio può essere spento o impostato a 2×, 4×, 8× o 16×. Con <a href="#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR</a> off, scegliere un livello <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA da 1 a 4 o spegnerlo. Un livello di nitidezza di 0% disabilita <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS. La qualità dell'ombra può essere impostata in modo indipendente.</p>
+<p>Puoi disattivare il filtraggio o impostarlo su 2×, 4×, 8× o 16×. Con <a href="#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR</a> disattivato, scegli un livello <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA da 1 a 4 oppure disattivalo. Una nitidezza dello 0% disattiva <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FidelityFX <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS. La qualità delle ombre si regola separatamente.</p>
 
 #### Scelta delle impostazioni dell'immagine
 
 <p><strong>Ordine consigliato.</strong> Controlla prima le impostazioni della finestra e gli FPS desiderati. Misura il tempo per fotogramma nella stessa scena. Regola separatamente risoluzione interna, filtraggio e <a href="https://github.com/iryoku/smaa"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a>, poi la nitidezza. Così distinguerai le variazioni di dettaglio da quelle del contrasto dei bordi.</p>
 
-<p><strong>Come funziona <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA.</strong> L'algoritmo rileva i bordi dalle differenze di luminanza, quindi utilizza bordi vicini e tabelle di ricerca per calcolare i pesi di miscelazione. Il passaggio finale fonde i pixel vicini con quei pesi. Applicare forte affilare in seguito può accentuare i bordi di nuovo.</p>
+<p><strong>Come funziona <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA.</strong> L’algoritmo rileva i bordi dalle differenze di luminanza, poi usa i bordi vicini e le tabelle di consultazione per calcolare i pesi di miscelazione. Il passaggio finale combina i pixel vicini secondo questi pesi. Un forte aumento della nitidezza applicato in seguito può accentuare di nuovo i bordi.</p>
 
 <p><strong>Limiti di confronto.</strong> L’anteprima permette di esaminare i dettagli di un’immagine fissa. Avvia un livello per valutare il movimento, la latenza e gli eventuali rallentamenti. I valori nell’anteprima sono esempi e non misurano le prestazioni del tuo PC.</p>
 
@@ -294,17 +294,17 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 #### Audio, campioni e sincronizzazione
 
-<p><strong>Uscita.</strong> Auto segue l'output <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows predefinito durante il gioco. Se la connessione delle cuffie cambia in modo predefinito, il suono cambia senza riavviare. L'icona mostra il tipo di dispositivo. Per continuare a usare un output, sceglilo per nome. Utilizzare le frecce per aggiornare la lista.</p>
+<p><strong>Uscita.</strong> Auto segue l’uscita predefinita di <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows durante il gioco. Se collegando le cuffie cambia l’uscita predefinita, l’audio passa alle cuffie senza riavvio. L’icona mostra il tipo di dispositivo. Per continuare a usare un’uscita specifica, sceglila per nome. Usa le frecce per aggiornare l’elenco.</p>
 
-<p><strong>Livelli di volume.</strong> Il volume master controlla il livello complessivo. Effetti, voci e musica hanno controlli separati. Aumentare una categoria non può ripristinare il suono mentre il livello master è zero. Dopo aver scollegato le cuffie, controlla l'output del gioco e l'impostazione mute in Volume Mixer. Ogni uscita può avere uno stato muto diverso.</p>
+<p><strong>Livelli di volume.</strong> Il volume generale regola il livello complessivo. Effetti, voci e musica hanno comandi separati. Alzare il volume di una categoria non ripristina l’audio se il volume generale è a zero. Dopo aver scollegato le cuffie, controlla nel Mixer volume quale uscita usa il gioco e se l’audio è disattivato. Lo stato può essere diverso per ogni uscita.</p>
 
-<p><strong>Anteprima.</strong> Utilizzare i pulsanti di altoparlante per confrontare le categorie. L'interfaccia russa utilizza un campione vocale russo. Tutte le altre lingue di interfaccia utilizzano il campione inglese. L'anteprima audio lascia invariata la lingua di gioco. Una colonna sonora del film può già mescolare il discorso, la musica e gli effetti insieme.</p>
+<p><strong>Anteprima.</strong> Usa i pulsanti con l’altoparlante per confrontare le categorie. L’interfaccia russa usa un esempio vocale in russo. Tutte le altre lingue dell’interfaccia usano quello inglese. L’anteprima audio non cambia la lingua del gioco. La traccia audio di un filmato può già contenere voci, musica ed effetti mixati insieme.</p>
 
-<p><strong>Sincronizzazione.</strong> L'offset sposta l'audio rispetto al video in millisecondi. Fare piccoli aggiustamenti e confrontare lo stesso evento. Controllare di nuovo dopo aver cambiato il dispositivo di uscita. La <a href="#musica-del-menu">musica del menu</a> ha un proprio volume. Muting il giocatore mantiene la pista in esecuzione.</p>
+<p><strong>Sincronizzazione.</strong> La correzione sposta l’audio rispetto al video di un intervallo espresso in millisecondi. Apporta piccole modifiche e confronta lo stesso evento. Ripeti la verifica dopo aver cambiato il dispositivo di uscita. La <a href="#musica-del-menu">musica del menu</a> ha un volume indipendente. Anche se disattivi l’audio del lettore, il brano continua ad avanzare.</p>
 
 #### Impostazioni di gioco su PC
 
-<p>Visualizza seleziona lo <strong>schermo</strong> per la finestra. Il dispositivo di rendering disegna le cornici. La risoluzione del mittente imposta la dimensione dell'immagine prima che raggiunga il display.</p>
+<p>In <strong>Schermo</strong> scegli il monitor per la finestra. Il dispositivo di rendering genera i fotogrammi. La risoluzione di rendering determina le dimensioni dell’immagine prima che raggiunga lo schermo.</p>
 
 <p><strong>Schermo e grafica.</strong> In Schermo puoi regolare modalità finestra, frequenza dei fotogrammi, campo visivo e colore. In Grafica puoi impostare risoluzione di rendering, filtraggio delle texture, antialiasing e nitidezza.</p>
 
@@ -317,7 +317,7 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 <p><strong>Profili.</strong> Ogni giocatore ha impostazioni, salvataggi, trofei locali e statistiche separati. Per trasferire il profilo, esportalo. I modificatori di gioco possono influire sui progressi, quindi fai prima una copia di sicurezza del profilo.</p>
 </details>
 
-<details open><summary><strong>🎮 Bilance e prompt dei dispositivi</strong></summary>
+<details open><summary><strong>🎮 Assegnazioni e indicazioni per i dispositivi</strong></summary>
 
 #### Scorciatoia dell’overlay e dispositivo di input
 
@@ -336,11 +336,11 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 <p>Se un’indicazione non corrisponde, controlla il profilo e l’ultimo dispositivo usato in modalità «Auto». Confronta «Comandi» con l’HUD. L’overlay ha un’azione «Apri / chiudi» separata.</p>
 </details>
 
-<details open><summary><strong>🧩 Dispositivi di ingresso, HUD e prompt dei pulsanti</strong></summary>
+<details open><summary><strong>🧩 Dispositivi di input, HUD e indicazioni sui pulsanti</strong></summary>
 
 #### Tastiera, mouse e indicazioni a schermo
 
-<p><strong>Riassegnazione dei comandi.</strong> Scegliere un dispositivo di input e azione, quindi premere il tasto desiderato o pulsante. Ruotare la ruota per legare lo scorrimento. Entrambe le direzioni condividono un legame. Middle-click è un ingresso separato. Controllare che le azioni correlate rimangano accessibili dopo le modifiche.</p>
+<p><strong>Riassegnazione dei comandi.</strong> Scegli un dispositivo di input e un’azione, poi premi il tasto o il pulsante desiderato. Ruota la rotellina per assegnare lo scorrimento. Entrambe le direzioni condividono la stessa assegnazione. Il clic centrale è un comando separato. Verifica che le azioni correlate restino accessibili dopo le modifiche.</p>
 
 <p><strong>Contesto dell’azione.</strong> Una pressione breve o prolungata può attivare azioni diverse, come ricaricare o interagire. Sulla tastiera puoi assegnare un tasto specifico per sdraiarti.</p>
 
@@ -348,23 +348,23 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 <p>«Auto» passa al dispositivo in uso. Premi un tasto o muovi il mouse, poi premi un pulsante del controller o sposta una levetta. Osserva come cambiano le indicazioni. I movimenti di dispositivi diversi non si sommano. Per un dispositivo non standard scegli «Dispositivo personalizzato» e assegna i pulsanti ed entrambe le direzioni di ogni asse.</p>
 
-<p>Nella sovrapposizione, espandere la vista della console anteriore o posteriore e fare clic su un'area evidenziata per saltare al suo gruppo di azione. Per ripristinare un solo binding, fare clic con il pulsante destro del mouse sulla riga modificata e selezionare Reset binding.</p>
+<p>Nell’overlay espandi la vista anteriore o posteriore della console e fai clic su un’area evidenziata per raggiungere il gruppo di azioni corrispondente. Per ripristinare una sola assegnazione, fai clic con il pulsante destro sulla riga modificata e scegli Ripristina assegnazione.</p>
 
 #### Controller, levette, movimento e vibrazione
 
 <p><strong>Disposizione.</strong> <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box e <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console cambiano i simboli dei pulsanti. Il colore selezionato indica la connessione e le funzioni disponibili. Quando premi un pulsante, si evidenziano le azioni assegnate. Il diagramma mostra il movimento delle levette.</p>
 
-| Famiglia simbolica | Esempi |
+| Famiglia di simboli | Esempi |
 | --- | --- |
-| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stazione di gioco | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualShock 3, DualShock 4, DualSense |
-| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Scatola di gioco | <picture><img src="../../../docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox 360, Xbox One, Xbox Series |
-| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Console portatile | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Switch Pro, Joy-Con (L/R), <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller |
+| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualShock 3, DualShock 4, DualSense |
+| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box | <picture><img src="../../../docs/marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox 360, Xbox One, Xbox Series |
+| <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Switch Pro, Joy-Con (L/R), <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller |
 
 <p><strong>Informazioni sul dispositivo.</strong> Per selezionare il controller attivo, il launcher usa <a href="https://github.com/libsdl-org/SDL"><picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL</a> per leggerne l’ID, la famiglia e il tipo di connessione e verificare il supporto per la vibrazione e il giroscopio. La diagnostica usa i valori degli assi e lo stato dei pulsanti. Il test del giroscopio misura la velocità angolare su tre assi. Questi dati vengono elaborati sul PC del giocatore.</p>
 
-<p><strong>Test di input.</strong> In Controls, selezionare il controller collegato. Utilizzare i bastoncini di prova con i bastoncini a riposo, quindi spostarli attraverso la loro gamma completa. Se il giroscopio di prova è disponibile, controlla le letture mentre il controller è ancora, quindi inclinalo. Cambiare il layout del pulsante non può abilitare un sensore mancante.</p>
+<p><strong>Test di input.</strong> In Comandi seleziona il controller collegato. Usa Prova levette con le levette a riposo, poi muovile per tutta la loro escursione. Se Prova giroscopio è disponibile, controlla i valori con il controller fermo, poi inclinalo. Cambiare il layout dei pulsanti non può attivare un sensore assente.</p>
 
-<p><strong>Vibrazione.</strong> Mantenere il launcher incentrato. Abilitare le vibrazioni, scegliere una bassa forza sopra lo zero e selezionare Test vibrazione una volta. Attendere che il pulsante venga nuovamente disponibile. Se scompare quando si passano le connessioni, verificare se la nuova connessione segnala il supporto alle vibrazioni. Confrontare il test con uno specifico evento in-game e <a href="../SUPPORT.md#verifiche-del-controller">segnalare i due risultati separatamente</a>. La forza si applica agli eventi di gioco locali. Il supporto motore ed effetto dipende dal controllore e dalla connessione.</p>
+<p><strong>Vibrazione.</strong> Mantieni attiva la finestra del launcher. Abilita la vibrazione, scegli un’intensità bassa ma superiore a zero e seleziona Prova vibrazione una volta. Attendi che il pulsante torni disponibile. Se scompare quando cambi connessione, controlla se la nuova connessione segnala il supporto per la vibrazione. Confronta il test con un evento specifico in gioco e <a href="../SUPPORT.md#verifiche-del-controller">riporta i due risultati separatamente</a>. L’intensità si applica agli eventi di gioco locali. Il supporto per motori ed effetti dipende dal controller e dalla connessione.</p>
 
 <p>I nomi indicano il tipo di disposizione dei pulsanti. Gli assi, i pulsanti e i sensori disponibili dipendono da ciò che rilevano <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows e <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U richiede un driver o un adattatore compatibile. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> non ha una seconda levetta. Usa una coppia di Joy-Con riconosciuta come un unico controller.</p>
 
@@ -378,7 +378,7 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 <p><strong>Indicazioni e pulsanti.</strong> Controlla le dimensioni e l’opacità dei pulsanti, i messaggi di interazione e l’indicazione per saltare le scene. Confronta le etichette brevi con quelle lunghe. Anche con la visibilità attivata, alcuni avvisi compaiono solo quando si verifica l’evento corrispondente.</p>
 
-<p><strong>Salvare un layout.</strong> Dare al layout un nome, quindi riaprire l'editor HUD nello stesso profilo. Controllare il nome preimpostato, i preferiti e la posizione del pannello galleggiante. Se il launcher non può confermare un salvataggio, controllare il profilo selezionato prima di provare di nuovo. Tenere la preimpostazione precedente fino a sapere quale layout è attivo. Prima di reset, confermare quale preimpostazione è selezionata.</p>
+<p><strong>Salvare un layout.</strong> Assegna un nome al layout, poi riapri l’editor dell’HUD nello stesso profilo. Controlla il nome della preimpostazione, i preferiti e la posizione del pannello mobile. Se il launcher non riesce a confermare il salvataggio, verifica il profilo selezionato prima di riprovare. Mantieni la preimpostazione precedente finché non sai quale layout è attivo. Prima di un ripristino, verifica quale preimpostazione è selezionata.</p>
 
 #### Eventi dell’HUD e come saltare i filmati
 
@@ -386,21 +386,21 @@ I test hanno usato un profilo locale separato. Campo di visualizzazione, volume 
 
 <p><strong>Elementi transitori.</strong> I cambi di equipaggiamento, gli avvisi e le interazioni dipendono dagli eventi di gioco. Un elemento abilitato può apparire quando si verifica l’evento corrispondente. L’editor può tenere visibile un esempio per permetterti di posizionarlo.</p>
 
-<p><strong>Video.</strong> Tenere premuto il pulsante indicato fino a quando l'anello non si riempie per saltare la sequenza corrente. Releasing cancella presto il conto alla rovescia. Tenerlo di nuovo porta un prompt nascosto indietro in vista.</p>
+<p><strong>Video.</strong> Per saltare la sequenza attuale tieni premuto il pulsante indicato finché l’anello si riempie. Se lo rilasci prima, il conto alla rovescia si annulla. Tenendolo premuto di nuovo fai ricomparire un’indicazione nascosta.</p>
 </details>
 
 ## Capire le statistiche mancanti
 
-Un trattino può significare che non c'è valore registrato. Un vecchio salvataggio può predire un contatore. Un timestamp mancante non viene sostituito con la data di importazione. Non aggiungere una ripartizione al totale che descrive.
+Un trattino può indicare che non è stato registrato alcun valore. Un vecchio salvataggio può essere precedente all’introduzione di un contatore. Una data mancante non viene sostituita con quella di importazione. Non sommare i valori di dettaglio al totale che descrivono.
 
-[Leggi i dati e la rete](TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) · [Segnala un errore nella documentazione](../CONTRIBUTING.md)
-
----
-
-[Primi passi](../README.md#primi-passi) · [Gestione dei profili](Profiles.md) · [Traccia i trofei](Profiles.md#trofei-locali)
-
-[Controlli e report dei dispositivi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+[Informazioni sui dati e sull’uso della rete](TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) · [Segnala un errore nella documentazione](../CONTRIBUTING.md)
 
 ---
 
-<sub>[↑ Torna alle impostazioni del giocatore](README.md#impostazioni-del-giocatore) · [Tutte le guide](README.md) · [Ricevere assistenza](../SUPPORT.md#soluzioni-per-sintomo)</sub>
+[Primi passi](../README.md#primi-passi) · [Gestisci i profili](Profiles.md) · [Segui i progressi dei trofei](Profiles.md#trofei-locali)
+
+[Segnalazione su comandi e dispositivi](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)
+
+---
+
+<sub>[↑ Torna a 🎛️ Impostazioni del giocatore](README.md#impostazioni-del-giocatore) · [Tutte le guide](README.md) · [Ricevere assistenza](../SUPPORT.md#soluzioni-per-sintomo)</sub>

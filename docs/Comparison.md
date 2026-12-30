@@ -31,7 +31,7 @@ Use the same [edition and patch](Editions.md), scene, camera position and input 
 
 With write access and Actions enabled, open **Actions → Compare two runs → Run workflow**. The workflow must exist on the default branch. Select a trusted branch. This calculation uses supplied numbers only. It never runs the game.
 
-1. Enter one or more pairs. Each field takes A, a space, then B. Use up to eight digits before the decimal point and up to four decimal places. Omit units and thousands separators. FPS and p99 must be positive. CPU and GPU accept 0–100, and memory accepts zero or more MiB. Leave unmeasured rows blank. People with repository access may see workflow inputs and logs. Enter only the measurements you intend to share.
+1. Enter one or more pairs. In each field, enter A and B separated by a space. Use up to eight digits before the decimal point and up to four decimal places. Omit units and thousands separators. FPS and p99 must be positive. CPU and GPU accept 0–100, and memory accepts zero or more MiB. Leave unmeasured rows blank. People with repository access may see workflow inputs and logs. Enter only the measurements you intend to share.
 2. For the [title-screen example](Performance.md#overlay-cost), enter <code>13.87 13.93</code> under GPU and <code>811.7 813.3</code> under resident memory.
 3. Open the completed run and read **Summary**. The example gives **+0.06 pp** and **+1.6 MiB** from the displayed figures. No issue or comment is posted automatically.
 4. With your own data, choose **Draft a comparison** or **Draft a regression** in the summary. <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub opens an editable form with the measurements in the results field. Confirm the units, add build identifiers and repetition counts, then review the report before submitting. If the field is empty, copy the table from the summary. Never submit the example as a new observation.
@@ -42,15 +42,15 @@ Without write access, use [Performance comparison](https://github.com/VasyanVC/R
 
 **Example from [Mission 1](Performance.md#mission-1-lighting-test).** With tracing off, average FPS rose from 14.32 to 15.24 while p95 frame time increased from 83.70 to 88.15 ms. More frames per second on average can still mean longer waits for some frames.
 
-Subtract A from B. A GPU reading of 13.87% followed by 13.93% changes by **+0.06 percentage points**. A higher p99 frame time means slower frames near the tail. A higher 1% low usually indicates smoother delivery. At a 60 FPS cap, compare both metrics even when the average stays near 60.
+Subtract A from B. A rise in GPU usage from 13.87% to 13.93% is a change of **+0.06 percentage points**. A higher p99 frame time means that the slowest frames take longer to render. A higher 1% low usually indicates smoother delivery. At a 60 FPS cap, compare both metrics even when the average stays near 60.
 
-Use the same CPU denominator throughout. A process using one full logical core reads 100% in a per-core tool and about 8.33% of a 12-thread machine. Enter machine-wide percentages for comparisons. Leave missing metrics blank.
+Measure CPU usage on the same scale throughout. A process using one full logical core reads 100% in a per-core tool and about 8.33% of a 12-thread machine. Enter machine-wide percentages for comparisons. Leave missing metrics blank.
 
 ## When a build regresses
 
-A regression is behavior that worked before and fails now. Record the last working build you actually tested and the earliest failing build you tested. If there are untested versions in between, say so. If you have only one build, [report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+A regression occurs when a feature that worked in an earlier build stops working. Record the last working build you actually tested and the earliest failing build you tested. If there are untested versions in between, say so. If you have only one build, [report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
 
-**Example** — An input worked on build A and stopped on build D. If B and C were never tested, report A as the last working build you tried and D as the earliest failure you observed. Leave the cause open. No downgrade or repeat of a risky step is necessary.
+**Example** — A control worked in build A and stopped working in build D. If B and C were never tested, report A as the last working build you tried and D as the earliest failure you observed. Leave the cause open. You don’t need to downgrade or repeat a risky step.
 
 [Search open regressions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Submit a regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Check a reported fix](Reports.md#check-a-reported-fix)
 

@@ -4,9 +4,9 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primi-passi) › [Tutte le guide](README.md) › [🧩 Documentazione di riferimento del progetto](README.md#documentazione-di-riferimento-del-progetto)</sub>
 
-Selezionare un componente per aprire il suo avviso nel [file originale](../../../docs/NOTICES.txt). Il file di testo segue l'ordine dei 25 avvisi nel launcher interno. I link sottostanti li raggruppano per componente. Un elenco identifica un componente utilizzato nello sviluppo. Non significa che la ZIP include quel componente. [Controllare quale licenza si applica](Rights.md#licenza-del-repository).
+Seleziona un componente per aprire il relativo avviso nel [file originale](../../../docs/NOTICES.txt). Il file di testo segue l’ordine dei 25 avvisi del launcher interno. I link seguenti li raggruppano per componente. L’elenco indica quali componenti sono stati usati nello sviluppo. Non implica che lo ZIP li contenga. [Verifica quale licenza si applica](Rights.md#licenza-del-repository).
 
-Alla ricerca di una licenza? [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#ricompilazione) · [Caratteri tipografici](#caratteri-tipografici) · [Strumenti di compilazione](#compilatore-e-strumenti-di-compilazione) · [Launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#launcher-per-windows) · [Grafica](#piattaforma-e-grafica)
+**Cerchi una licenza?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#ricompilazione) · [Caratteri tipografici](#caratteri-tipografici) · [Strumenti di compilazione](#compilatore-e-strumenti-di-compilazione) · [Launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#launcher-per-windows) · [Grafica](#piattaforma-e-grafica)
 
 ## Ricompilazione
 

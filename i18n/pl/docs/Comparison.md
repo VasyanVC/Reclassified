@@ -4,66 +4,66 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#pierwsze-kroki) › [Wszystkie poradniki](README.md) › [📊 Testy](README.md#testy)</sub>
 
-[📊 Wybrać zarejestrowany test](Performance.md#wybierz-test) · [🧮 Obliczenia na <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubie](#obliczenia-na-githubie) · [🐞 Zgłoś regresję](#gdy-w-nowej-wersji-wystąpi-regresja)
+[📊 Wybierz udokumentowany test](Performance.md#wybierz-test) · [🧮 Obliczenia na <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubie](#obliczenia-na-githubie) · [🐞 Zgłoś regresję](#gdy-w-nowej-wersji-wystąpi-regresja)
 
 ## Porównaj wyniki dwóch prób
 
-W teście akumulatora tylko Mission_01 ma wyniki dla obu wersji. Podłączony retest obejmuje misje 1 i 7. Porównaj przebieg tej samej misji przy użyciu tego samego źródła zasilania. Test powtarzalności misji 7 ma swój własny punkt odniesienia. · [badanie akumulatora](Performance.md#testy-kampanii-na-karcie-radeon) · [plugged- in retests](Performance.md#powtórne-testy-przy-zasilaniu-sieciowym) · [Badanie powtarzalności misji 7](Performance.md#powtarzalność-wyników-w-misji-7)
+W [teście na baterii](Performance.md#testy-kampanii-na-karcie-radeon) tylko Mission_01 ma wyniki dla obu kompilacji. [Powtórne testy przy zasilaniu sieciowym](Performance.md#powtórne-testy-przy-zasilaniu-sieciowym) obejmują misje 1 i 7. Porównuj próby z tej samej misji przy tym samym źródle zasilania. [Test powtarzalności wyników misji 7](Performance.md#powtarzalność-wyników-w-misji-7) ma własny punkt odniesienia.
 
-Użyj tej samej edycji i patch, sceny, pozycji kamery i sekwencji wejścia. Zmień jedną zmienną. Dla porównania wersji zachować te same ustawienia graficzne. Dla porównania ustawień zachować tę samą wersję. · [wydanie i patch](Editions.md)
+Zachowaj [to samo wydanie, tę samą aktualizację](Editions.md), scenę, pozycję kamery i kolejność poleceń. Zmieniaj tylko jeden czynnik. Porównując kompilacje, zachowaj te same ustawienia grafiki. Porównując ustawienia, używaj tej samej kompilacji.
 
-| Pytanie | Uruchom A | Uruchom B | Zapis |
+| Pytanie | Próba A | Próba B | Co zanotować |
 | --- | --- | --- | --- |
-| Czy otwarcie nakładki zwiększa obciążenie? | Ekran tytułu, panel zamknięty | Ten sam ekran, Trofea otwarte | CPU, GPU i pamięć rezydenta dla tych samych procesów |
-| Czy nawigacja wpływa na launcher? | Strona główna, widoczna | Przełączanie zakładek w stałym tempie | Powłoka i wszystkie procesy <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 |
-| Czy misja stała się mniej gładka? | Wcześniejsza wersja | Nowsza wersja | Średni czas ramek FPS, 1% niski i p99 |
-| Czy dane wejściowe przestały odpowiadać? | Wersja robocza | Podejrzewana wersja | Ustawienia profilu, urządzenie, przypisane działanie i obserwowany wynik |
+| Czy otwarcie nakładki zwiększa obciążenie? | Ekran tytułowy, panel zamknięty | Ten sam ekran z otwartym panelem trofeów | Obciążenie CPU i GPU oraz pamięć rezydentna tych samych procesów |
+| Czy przełączanie kart wpływa na wydajność launchera? | Widoczna strona główna | Przełączanie kart w stałym tempie | Powłoka i wszystkie procesy <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 |
+| Czy gra w misji straciła na płynności? | Wcześniejsza kompilacja | Nowsza kompilacja | Średnia liczba FPS, 1% low i czas klatki p99 |
+| Czy gra przestała reagować na polecenie? | Kompilacja, w której sterowanie działa | Kompilacja, w której podejrzewasz błąd | Ustawienia profilu, urządzenie, przypisana czynność i zaobserwowany efekt |
 
 ### Powtórz test
 
-1. Backup swój profil przed przełączeniem wersji. Użyj jednorazowego profilu do testów, które mogą zmienić postęp. Zachowaj swoje kopie zapasowe w tajemnicy.
-2. Zapisz wersję, tytuł ID, wersję gry, sterownik, rozdzielczość, skalę, klatkę, tryb VSync i tryb zasilania. Utrzymuj widoczność okna.
-3. Pozwolić na przygotowanie shaderów do końca. Przejedź raz trasę, żeby się rozgrzać. Dla pierwszego wydania, nagrać, że pierwszy przejść oddzielnie.
-4. Alternatywny A, B, A, B z równymi oknami do pobierania próbek. W przypadku badania nakładki należy pominąć pierwsze cztery sekundy po każdym przełączeniu i pobrać próbkę około dwunastu sekund. · [Badanie nawierzchni](Performance.md#obciążenie-związane-z-nakładką)
-5. Zachowaj każdy wynik. Jeżeli rozpiętość między powtórzeniami przekracza widoczną zmianę, należy opisać zmianę. Unikaj ogólnego żądania prędkości.
+1. Przed zmianą kompilacji utwórz kopię zapasową profilu. Jeśli test może zmienić postępy w grze, użyj tymczasowego profilu. Nie udostępniaj kopii zapasowych.
+2. Zanotuj numer kompilacji, identyfikator gry, wersję gry i sterownika, rozdzielczość, skalę, limit klatek, ustawienie VSync i tryb zasilania. Okno powinno być widoczne przez cały czas.
+3. Poczekaj na zakończenie przygotowywania shaderów. Przejdź trasę raz na rozgrzewkę. Jeśli problem występuje przy pierwszym uruchomieniu, zapisz wyniki pierwszego przejścia osobno.
+4. Testuj warianty na przemian w kolejności A, B, A, B. Za każdym razem mierz przez taki sam czas. Jeśli wykonujesz [test nakładki](Performance.md#obciążenie-związane-z-nakładką), po każdej zmianie pomiń pierwsze cztery sekundy, a następnie zbieraj dane przez około dwanaście sekund.
+5. Zachowaj każdy wynik. Jeśli rozrzut wyników kolejnych prób jest większy niż zaobserwowana zmiana, opisz te wahania. Unikaj ogólnych wniosków o szybkości działania.
 
 ## Obliczenia na GitHubie
 
-Przy włączonym dostępie do zapisu i działaniach, otwórz działania → Porównaj dwa uruchomienia → Uruchom przepływ pracy. Przepływ pracy musi istnieć w domyślnej gałęzi. Wybierz zaufany oddział. Obliczenie to wykorzystuje tylko dostarczone numery. To nigdy nie prowadzi gry.
+Jeśli masz uprawnienia do zapisu, a funkcja Actions jest włączona, wybierz Actions → Compare two runs → Run workflow. Procedura musi być dostępna w domyślnej gałęzi repozytorium. Wybierz zaufaną gałąź. Procedura wykonuje obliczenia wyłącznie na podstawie podanych liczb. Nigdy nie uruchamia gry.
 
-1. Wprowadź jedną lub więcej par. Każde pole bierze A, przestrzeń, a następnie B Zużyć do ośmiu cyfr przed punktem dziesiętnym i do czterech miejsc po przecinku. Jednostki i tysiące separatorów. FPS i p99 muszą być dodatnie. CPU i GPU akceptują 0- 100, a pamięć akceptuje zero lub więcej MiB. Pozostawić niezmierzone wiersze puste. Osoby z dostępem do repozytorium mogą widzieć wejścia i logi przepływu pracy. Wprowadź tylko pomiary, które masz zamiar podzielić.
-2. Dla przykładu ekranu tylnego wpisz <code>13.87 13.93</code> pod GPU i <code>811.7 813.3</code> pod pamięcią rezydenta. · [Przykład ekranu tyle- screen](Performance.md#obciążenie-związane-z-nakładką)
-3. Otwórz zakończony bieg i przeczytaj Streszczenie. Przykład daje + 0.06 pp i + 1.6 MiB z wyświetlanych liczb. Żaden problem ani komentarz nie jest automatycznie publikowany.
-4. Z własnych danych, wybierz Draft porównania lub Draft regresji w podsumowaniu. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub otwiera edytowalną formę z pomiarami w polu wyników. Potwierdź jednostki, dodaj identyfikatory wersji i ilość powtórzeń, a następnie przeglądaj raport przed złożeniem. Jeśli pole jest puste, należy skopiować tabelę z podsumowania. Nigdy nie podawaj przykładu jako nowej obserwacji.
+1. Wprowadź co najmniej jedną parę wyników. W każdym polu wpisz wartość A, spację i wartość B. Możesz podać do ośmiu cyfr przed kropką dziesiętną i do czterech po niej. Pomiń jednostki i separatory tysięcy. Wartości FPS i p99 muszą być dodatnie. Dla CPU i GPU dopuszczalny zakres to 0–100, a dla pamięci dowolna nieujemna liczba MiB. Pola bez pomiarów pozostaw puste. Osoby z dostępem do repozytorium mogą widzieć wprowadzone dane i dzienniki procedury. Podawaj tylko te wyniki, które chcesz udostępnić.
+2. Aby odtworzyć [przykład z ekranu tytułowego](Performance.md#obciążenie-związane-z-nakładką), w polu GPU wpisz <code>13.87 13.93</code>, a w polu pamięci rezydentnej <code>811.7 813.3</code>.
+3. Otwórz wyniki zakończonej procedury i przejdź do sekcji Summary. W tym przykładzie różnice obliczone na podstawie wyświetlonych wartości wynoszą +0,06 pp i +1,6 MiB. Procedura nie publikuje automatycznie zgłoszeń ani komentarzy.
+4. Jeśli używasz własnych danych, wybierz w podsumowaniu Draft a comparison lub Draft a regression. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub otworzy edytowalny formularz z pomiarami w polu wyników. Sprawdź jednostki, dodaj identyfikatory kompilacji i liczbę powtórzeń, a następnie przejrzyj zgłoszenie przed wysłaniem. Jeśli pole jest puste, skopiuj tabelę z podsumowania. Nigdy nie przedstawiaj przykładu jako nowej obserwacji.
 
-Bez dostępu do zapisu, użyj porównania wydajności lub regresji po aktualizacji bezpośrednio. · [Porównanie wydajności](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) · [Regresja po aktualizacji](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Wybierz formularz](../SUPPORT.md#wybierz-formularz-zgłoszenia) · Ręczna kalkulacja. · [Obliczanie ręczne](#jak-interpretować-dane-liczbowe)
+Jeśli nie masz uprawnień do zapisu, skorzystaj bezpośrednio z formularza [Performance comparison](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) lub [Regression after an update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). [Wybierz formularz](../SUPPORT.md#wybierz-formularz-zgłoszenia) · [Obliczenia ręczne](#jak-interpretować-dane-liczbowe).
 
 ## Jak interpretować dane liczbowe
 
-Przykład z misji 1. Z odnalezieniem, średnia FPS wzrosła z 14.32 do 15.24, podczas gdy p95 czas ramki wzrosła z 83.70 do 88.15 ms. Przeciętnie więcej klatek na sekundę może oznaczać dłuższe czekanie na klatkę. · [Misja 1](Performance.md#test-oświetlenia-w-misji-1)
+Przykład z [misji 1](Performance.md#test-oświetlenia-w-misji-1). Po wyłączeniu śledzenia średnia liczba FPS wzrosła z 14,32 do 15,24, a czas klatki p95 z 83,70 do 88,15 ms. Nawet przy wyższej średniej liczbie klatek na sekundę na niektóre klatki można czekać dłużej.
 
-Odjąć A od B GPU odczyt 13.87%, po którym następuje zmiana 13.93% o + 0.06 punktów procentowych. Wyższy czas ramki p99 oznacza wolniejsze ramy w pobliżu ogona. Wyższy poziom 1% zazwyczaj wskazuje na łagodniejszą dostawę. Na 60 FPS cap, porównać oba wskaźniki, nawet jeśli średnia pozostaje blisko 60.
+Odejmij A od B. Wzrost obciążenia GPU z 13,87% do 13,93% oznacza zmianę o +0,06 punktu procentowego. Wyższy czas klatki p99 oznacza, że na najwolniejsze klatki trzeba czekać dłużej. Wyższa wartość 1% low zwykle oznacza płynniejszy obraz. Przy limicie 60 FPS porównuj oba wskaźniki, nawet jeśli średnia utrzymuje się blisko 60.
 
-Użyj tego samego mianownika CPU w całym. Proces wykorzystujący jeden pełny rdzeń logiczny odczytuje 100% w narzędziu okołorowym i około 8.33% maszyny 12-nitkowej. Wprowadź ogólne wartości procentowe dla porównań. Brak danych pomiarowych pozostaw puste.
+Zawsze obliczaj obciążenie CPU względem tej samej wartości odniesienia. Proces zajmujący w pełni jeden rdzeń logiczny pokaże 100% w narzędziu mierzącym obciążenie pojedynczego rdzenia i około 8,33% w skali całego komputera z 12 wątkami. Do porównań podawaj wartości procentowe dla całego komputera. Pola bez pomiarów pozostaw puste.
 
 ## Gdy w nowej wersji wystąpi regresja
 
-Regresja to zachowanie, które działało wcześniej i teraz zawodzi. Nagrać ostatnią wersję roboczą, którą rzeczywiście testowałeś i najwcześniejszą wersję, którą testowałeś. Jeśli są nietestowane wersje pomiędzy, powiedz to. Jeśli masz tylko jedną wersję, zgłoś błąd. · [zgłoszenie błędu](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
+Regresja występuje wtedy, gdy coś wcześniej działało poprawnie, a teraz przestało. Spośród faktycznie sprawdzonych kompilacji podaj ostatnią działającą prawidłowo oraz najwcześniejszą, w której wystąpił błąd. Wspomnij o ewentualnych niesprawdzonych wersjach pomiędzy nimi. Jeśli masz tylko jedną kompilację, [zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
 
-**Przykład** - Wejście przepracowane na wersji A i zatrzymane na wersji D. Jeśli B i C nigdy nie były testowane, zgłoś A jako ostatnią wersję roboczą, którą próbowałeś, a D jako najwcześniejszą porażkę, którą zaobserwowałeś. Zostaw sprawę otwartą. Nie jest konieczne obniżanie lub powtarzanie ryzykownego kroku.
+**Przykład** — Gra reagowała na polecenie w kompilacji A, a w D przestała. Jeśli kompilacje B i C nie były testowane, podaj A jako ostatnią sprawdzoną kompilację, w której sterowanie działało, a D jako pierwszą sprawdzoną z błędem. Nie przesądzaj o przyczynie. Nie musisz wracać do starszej wersji ani powtarzać ryzykownej czynności.
 
-[Szukaj otwartych regresji](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Prześlij regresję](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Sprawdź zgłoszoną poprawkę](Reports.md#sprawdź-zgłoszoną-poprawkę)
+[Wyszukaj otwarte zgłoszenia regresji](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Zgłoś regresję](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Sprawdź zgłoszoną poprawkę](Reports.md#sprawdź-zgłoszoną-poprawkę)
 
-| Pole sprawozdania | Dołącz |
+| Pole zgłoszenia | Co podać |
 | --- | --- |
-| Środowisko | Tytuł ID, patch, OS, CPU, GPU, RAM, tryb sterujący i tryb zasilania |
-| A i B | Zbuduj identyfikatory, jedną zmianę i każdą niesprawdzoną lukę |
-| Kroki | Scena, ustawienia, działania, spodziewane i rzeczywiste zachowanie |
-| Materiały potwierdzające | W przypadku błędu funkcjonalnego należy opisać pierwszą widoczną zmianę. W przypadku wskaźnika referencyjnego należy podać powtórzenia, jednostki, czas trwania pobierania próbek i zakres procesu. |
+| Środowisko | Identyfikator gry, aktualizacja, system operacyjny, CPU, GPU, RAM, sterownik i tryb zasilania |
+| A i B | Identyfikatory kompilacji, jedna różnica między wariantami i ewentualne niesprawdzone wersje pośrednie |
+| Kroki | Scena, ustawienia, czynności oraz oczekiwane i rzeczywiste zachowanie |
+| Materiały potwierdzające | W przypadku błędu działania opisz pierwszą widoczną zmianę. W przypadku testu wydajności podaj liczbę powtórzeń, jednostki, czas pomiaru i uwzględnione procesy. |
 
-Usuwanie prywatnych ścieżek i nazw kont. Nigdy nie załączaj zawartości gry, oprogramowania firmowego, kluczy, zapisów lub wysypisk pamięci.
+Usuń prywatne ścieżki i nazwy kont. Nigdy nie załączaj zawartości gry, oprogramowania systemowego, kluczy, zapisów gry ani zrzutów pamięci.
 
-[Pomiary rejestrowane](Performance.md) · [Historia testów](../CHANGELOG.md) · [Pomoc](../SUPPORT.md)
+[Wyniki pomiarów](Performance.md) · [Historia testów](../CHANGELOG.md) · [Pomoc](../SUPPORT.md)
 
 ---
 

@@ -63,13 +63,13 @@ En el PC de prueba se verificaron los archivos de la instalación interna, se in
 
 **Verificado** · Ediciones
 
-Las ocho combinaciones superaron las comprobaciones del paquete y del inicio del juego. Las partidas completas se registran por separado. · [comprobaciones de inicio](Editions.md#comprobaciones-de-inicio)
+Las ocho combinaciones superaron las comprobaciones del paquete y del [inicio del juego](Editions.md#comprobaciones-de-inicio). Las partidas completas se registran por separado.
 
 [Pruebas y contexto](../README.md#compatibilidad)
 
 ### 3 Comparar las pruebas de rendimiento de la Operación 1
 
-**Verificado** · Desempeño
+**Verificado** · Rendimiento
 
 Distinguir los tiempos por fotograma registrados de los requisitos mínimos y de los resultados de otras misiones.
 
@@ -79,7 +79,7 @@ Distinguir los tiempos por fotograma registrados de los requisitos mínimos y de
 
 ### 4 Medir el rendimiento en un PC con 8 GB de RAM
 
-**Por verificar** · Desempeño
+**Por verificar** · Rendimiento
 
 Repite el mismo recorrido después de precalentar los shaders. Mide el percentil 99 del tiempo por fotograma, los FPS del 1% más lento y el uso de memoria. Mantén [la misma escena y las mismas condiciones](Comparison.md#comparar-dos-pruebas) en cada prueba.
 

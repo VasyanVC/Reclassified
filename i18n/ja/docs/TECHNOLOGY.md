@@ -4,13 +4,13 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🧩 プロジェクト資料](README.md#プロジェクト資料)</sub>
 
-[起動の流れ](#起動の流れ) · [用語集](#用語集) · [オリジナル版](#オリジナル版) · [クレジットおよび関連プロジェクト](Projects.md#クレジット)
+[起動の流れ](#起動の流れ) · [用語集](#用語集) · [オリジナル版](#オリジナル版) · [クレジットと関連プロジェクト](Projects.md#クレジット)
 
-<sub>このページでは、内部の<picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windowsバージョンについて説明します。 将来のポートについては、プラットフォームのロードマップを参照してください。 · [プラットフォームロードマップ](ROADMAP.md#プラットフォーム別の開発順序)</sub>
+<sub>このページでは <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版について説明します。今後の移植予定は[プラットフォーム別のロードマップ](ROADMAP.md#プラットフォーム別の開発順序)を参照してください。</sub>
 
 ## 起動の流れ
 
-開発者は、ゲームコードを翻訳し、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsの実行可能バージョンを前もって翻訳します。ランチャーは、タイトルIDとゲームバージョンにマッチするランタイムを選択します。[システムソフトウェアターゲット](Installation.md#4-システムソフトウェアを設定する)は3.74以降です。各リリースは、検証済みの元の<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sonyファイルが必要です。このバージョンでは、SonyのPUPバージョンの3.74のみの修正を受け付けています。ランチャーはPCにグラフィックパイプラインを準備します。
+開発者はあらかじめゲームコードを変換し、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用の実行ファイルをビルドします。ランチャーはタイトル ID とゲームのバージョンに合ったランタイムを選びます。[システムソフトウェアの対応目標](Installation.md#4-システムソフトウェアを設定する)は 3.74 以降です。バージョンごとに <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の元ファイルを検証する必要があります。このビルドでは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の 3.74 用 PUP のみ使用できます。ランチャーはお使いの PC でグラフィックスパイプラインを準備します。
 
 ```mermaid
 flowchart TD
@@ -26,115 +26,115 @@ flowchart TD
     B --> C
 ```
 
-[エディションをチェックする](Setup.md) · [ステージをテーブルとして読む](#起動の流れを順に追う) · [シェーダーの準備](#シェーダーの準備)
+[エディションを確認する](Setup.md) · [各段階を表で確認する](#起動の流れを順に追う) · [シェーダーの準備](#シェーダーの準備)
 
 ## 起動の流れを順に追う
 
-| ステージ | 何が起こるか | 確認項目 |
+| 段階 | 処理内容 | 確認項目 |
 | --- | --- | --- |
-| 開発者側でのビルド | ゲームの指示は、時間の前に翻訳され、ランタイムでコンパイルされます。 | [コンポーネントの構築](Projects.md#reclassified-が使用する技術) |
-| エディションセレクション | ランチャーはタイトルをペアリングします ID 6つのパッケージ化されたランタイムの1つとバージョン。 | [8 検証済みのパッケージ](Editions.md) |
-| ローカルの準備 | ゲームファイルとシステムソフトウェアは別々に検証されます。 | [インポートとファームウェア](Installation.md) |
-| グラフィックの準備 | 選択したグラフィック設定では、どのパイプラインが準備する必要があるかを決定します。 | [シェーダーキャッシュ](#シェーダーの準備) |
-| ゲームプレイ | ランタイムサービスゲームは、グラフィックワークを呼び出して送信します。 | [フレームの時間および記憶](Performance.md) |
+| 開発者側でのビルド | ゲームの機械語命令を事前に変換し、ランタイムとともにコンパイルします。 | [ビルドの構成要素](Projects.md#reclassified-が使用する技術) |
+| エディションの選択 | ランチャーはタイトル ID とバージョンに応じて、同梱の 6 つのランタイムから 1 つを選びます。 | [検証済みの 8 つのパッケージ](Editions.md) |
+| PC 上での準備 | ゲームファイルとシステムソフトウェアは別々に検証されます。 | [インポートとファームウェア](Installation.md) |
+| グラフィックの準備 | 準備が必要なパイプラインは選択したグラフィック設定によって決まります。 | [シェーダーキャッシュ](#シェーダーの準備) |
+| ゲームプレイ | ランタイムがゲームからの呼び出しを処理し、描画コマンドを送信します。 | [フレーム時間とメモリ](Performance.md) |
 
 ## 自分の PC でコンパイルされるのは何ですか？
 
-ランチャーは、GPUのグラフィックパイプラインを用意します。ゲームコードは既にコンパイル済みです。ドライバーの更新後、準備が再び実行されている場合は、ゲームのインポート前にシェーダーの信頼性を確認してください。 · [シェーダーのreadiness](Installation.md#更新)
+ランチャーがお使いの GPU 向けにグラフィックスパイプラインを準備します。ゲームコードはすでにコンパイルされています。ドライバーの更新後に準備が再び始まった場合は、ゲームを再インポートする前に[シェーダーの準備状況](Installation.md#更新)を確認してください。
 
-| 質問 | ソリューション |
+| 質問 | 回答 |
 | --- | --- |
-| 静的なrecompilerは何ですか。 | Vita CPUの指示をCに翻訳する[<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativのツール](https://github.com/TheLostPantheon/nativ)。 |
-| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassifiedとは? | 静的な recompilation を使用して造られるゲーム固有の港。ランチャーは、[エディションとバージョン](Setup.md#手持ちのエディションを選ぶ)のプレビルド実行可能を選択します。 |
-| このリポジトリからゲームをコンパイルできますか? | リポジトリには、ドキュメントとプロジェクトリソースのみが含まれています。実行可能でソースバージョンキットも含まれません。 |
+| 静的再コンパイラとは何ですか？ | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita の CPU 命令を C 言語に変換する [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ のツール](https://github.com/TheLostPantheon/nativ)です。 |
+| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified とは何ですか？ | 静的再コンパイルを使って特定のゲームを移植したものです。ランチャーがお持ちの[エディションとバージョン](Setup.md#手持ちのエディションを選ぶ)に対応するビルド済みの実行ファイルを選びます。 |
+| このリポジトリからゲームをコンパイルできますか？ | このリポジトリにあるのはドキュメントとプロジェクトの資料だけです。実行ファイルも、ソースからのビルドに必要なキットも含まれていません。 |
 
-<details><summary>🔎 作業例 · ゲームのアップデートをインストールすると、どのような変更がありますか?</summary>
+<details><summary>🔎 具体例 · ゲームの更新データをインストールすると何が変わりますか？</summary>
 
-タイトルID PCSE00097で<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USコピーを検討してください。 タイトルIDは、ゲームバージョンの変更時に同じままになります。
+タイトル ID が PCSE00097 の<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版を例にします。ゲームのバージョンが変わってもタイトル ID は変わりません。
 
-| あなたのコピー | ランチャーが選ばれるもの | チェックリスト |
+| お持ちのゲーム | ランチャーが選ぶもの | チェックリスト |
 | --- | --- | --- |
-| ベースゲームのみ | PCSE00097バージョン1.00のランタイム | [ゲーム本編](Setup.md#pcse00097-100) |
-| マッチング1.02アップデートでベースゲーム | バージョン1.02の<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USランタイム | [更新されたゲーム](Setup.md#pcse00097-102) |
+| ゲーム本編のみ | PCSE00097 のバージョン 1.00 用ランタイム | [ゲーム本編](Setup.md#pcse00097-100) |
+| 本編に対応する更新データ 1.02 を適用済み | <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版のバージョン 1.02 用ランタイム | [更新後のゲーム](Setup.md#pcse00097-102) |
 
-開発者は既に両方のランタイムをコンパイルしました。ランチャーがシェーダーを再び準備するように要求する場合、そのステップはPCにグラフィックを懸念します。ゲームの実行可能を再構築しません。他のエディションがランタイムを共有する方法を参照してください。 · [他のエディションがランタイムを共有する方法を見る](Editions.md#表の見方)
+両方のランタイムは開発者がすでにコンパイルしています。ランチャーがシェーダーの再準備を求めた場合、それはお使いの PC での描画に関する処理です。ゲームの実行ファイルをビルドし直すわけではありません。[他のエディション間でのランタイムの共用](Editions.md#表の見方)についてもご覧ください。
 
 </details>
 
 ## プレイ前に
 
-1. **入力選択。** タイトルIDとバージョンは、特定のテストに使用するゲーム実行を識別します。
-2. **静的翻訳。**ツールチェーンは、<picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARMと親指のコードをCに翻訳します。
-3. **ホストコンパイル。**コンパイラは、ネイティブ<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64コードを生成します。パッケージングチェックは、テストパッケージで実行可能で結果を比較します。
+1. **変換対象の選択。**タイトル ID とバージョンで、各テストに使用するゲームの実行ファイルを特定します。
+2. **静的変換。**ツールチェーンが <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM と Thumb のコードをあらかじめ C 言語に変換します。
+3. **ホスト向けのコンパイル。**コンパイラが <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 用のネイティブコードを生成します。パッケージの検証では、生成した結果をテスト用パッケージの実行ファイルと比較します。
 
 ## プレイ中
 
-[📊 フレームの時間を測定して下さい](Performance.md#テストの選択) · [💡 照明結果の比較](Performance.md#ミッション-1-のライティングテスト) · [🎛️ グラフィックを調節して下さい](PLAYER.md#グラフィックとパフォーマンス)
+[📊 フレーム時間を計測する](Performance.md#テストの選択) · [💡 ライティングの結果を比較する](Performance.md#ミッション-1-のライティングテスト) · [🎛️ グラフィックを調整する](PLAYER.md#グラフィックとパフォーマンス)
 
-| コンポーネント | 責任について |
+| コンポーネント | 役割 |
 | --- | --- |
-| ランタイム | 翻訳されたプログラムコールの<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vitaサービスを提供します |
-| グラフィックレイヤー | 地図 <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM グラフィックスは、<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU と <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan を介してホスト GPU に動作します |
-| デスクトップランチャー | プロファイルを選択し、ローカル設定を管理します |
-| ゲーム内メニュー | 実行中のセッションで設定を露出し、ランチャーで共有 |
+| ランタイム | 変換したプログラムが呼び出す <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のサービスを提供する |
+| グラフィック層 | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita の <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM による描画処理を、<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU と <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan を介してホスト側の GPU の処理に対応付ける |
+| デスクトップランチャー | プロフィールを選択し、ローカル設定を管理する |
+| ゲーム内メニュー | プレイ中に設定を操作できるようにし、ランチャーと設定を共有する |
 
-成功したコンパイラテストは、翻訳とツールチェーンをテストします。パッケージチェックでは、想定したファイルが存在することを確認します。[起動テスト](Editions.md#起動テスト)では、選択したランタイム、セッション録画、およびランチャーに戻ります。ミッションセッションは、ゲームプレイ中に入力とレンダリングを練習します。各結果は異なる質問に答えます。
+コンパイルの成功から確認できるのはコード変換とツールチェーンの動作です。パッケージの検証では必要なファイルがそろっているかを確認します。[起動テスト](Editions.md#起動テスト)の対象は選択されたランタイム、セッションの記録、ランチャーへの復帰です。ミッションをプレイすると実際の操作と描画を確認できます。各テストで分かることは異なります。
 
 ## シェーダーの準備
 
-<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ は <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP プログラムを <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V に翻訳します。グラフィックパイプラインは、描画に必要なレンダリング状態とシェーダーを組み合わせます。ランチャーは、選択したゲームとレンダーの設定のために準備されたバリアントをチェックします。ドライバーまたはキャッシュの変更は、シーンを遅くする最初の訪問をすることができます。
+<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ は対応する <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP プログラムを <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V に変換します。グラフィックスパイプラインはシェーダーと描画に必要な状態を組み合わせたものです。ランチャーは、選択したゲームと描画設定に対応する組み合わせが準備済みかを確認します。準備済みでも、ドライバーやキャッシュの変更後に初めて訪れる場面では処理が遅くなる場合があります。
 
 ## ローカルデータとネットワークアクセス
 
-| アクション | データフロー |
+| 操作内容 | データフロー |
 | --- | --- |
-| 情報を検索したり、プロフィールを表示したり | <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2インターフェイスはローカルコンテンツを読み込みます。 |
-| オフラインで再生 | アクティブなプロファイルは、PCで設定、保存、ローカルレコードを保存します。 |
-| [サポーターボード](Projects.md#サポーターボード)をリフレッシュ | ランチャーは、署名なしで<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubから公開されたJSONファイルを読み込みます。 これは、ローカルで最後の有効なリストを保持します。 |
-| システムソフトウェアをダウンロード | ダウンロードを選択すると、ランチャーが<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sonyに連絡し、インストールする前にファイルを検証します。オリジナルのPUPもご用意できます。 |
-| アップデートをチェックする | インストールしたバージョンをローカルで読み込みます。更新リポジトリの設定により、ランチャーは最新の公開リリースで<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubをチェックすることができます。ダウンロードボタンは、お使いのブラウザでリリースを開きます。 |
-| 外部ガイドを開く | システムブラウザは、選択したサイトに接続します。 |
-| プロフィールをエクスポートする | ランチャーは、暗号化されていないZIPを選択した宛先に書きます。 |
+| 「情報」を検索する、またはプロフィールを表示する | <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 の画面は PC 上のコンテンツを読み込みます。 |
+| オフラインでプレイする | 設定、セーブデータ、ローカルの記録は使用中のプロフィールごとに PC に保存されます。 |
+| [支援者一覧](Projects.md#支援者一覧)を更新する | ランチャーはサインインせずに <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub から公開 JSON ファイルを読み込み、最後に正常に取得した一覧を PC に保管します。 |
+| システムソフトウェアをダウンロード | 「ダウンロード」を選ぶとランチャーが <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony に接続し、取得したファイルをインストール前に検証します。お手持ちの未改変の PUP も指定できます。 |
+| 更新を確認 | このビルドはインストール済みのバージョンを PC 上で読み取ります。更新用リポジトリが設定されている場合は、ランチャーから <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の最新公開リリースを確認できます。ダウンロードボタンでリリースページがブラウザーに開きます。 |
+| 外部ガイドを開く | 既定のブラウザーが選択したサイトに接続します。 |
+| プロフィールをエクスポートする | ランチャーは指定した保存先に暗号化されていない ZIP を作成します。 |
 
-ランチャーは、ホーム画面を開いたら、表示されている時間と接続が返したときに、リストを初めて確認します。チェックが失敗すると、最初の再試行は1分後に行われます。さらに、15分間隔で試行錯誤を繰り返す。自宅の画面が隠されている間、一時停止をチェックします。
+ランチャーはホーム画面を初めて開いたとき、表示中は約 1 時間ごと、さらに接続が復旧したときに一覧を確認します。確認に失敗した場合は 1 分後に再試行します。失敗が続くと間隔は段階的に延び、最長で 15 分になります。ホーム画面が非表示の間は確認を一時停止します。
 
-ローカルコピーには、ニックネーム、サブスクリプションティア、ルーブルのワンタイムの量が含まれています。ランチャーは、QRのコードを検索またはスキャンしながら、読み込まれているリストを残します。拡大されたコードと拡張されたボードを閉じて、保留中の更新を確認します。
+PC に保存される一覧には、ニックネーム、定期購読のプラン、1 回限りの寄付額（ルーブル）が含まれます。検索中や QR コードの読み取り中は、閲覧中の一覧が維持されます。保留中の更新を表示するには、拡大したコードと展開中の一覧を閉じます。
 
-ローカルのニックネーム、ゲームファイル、プロフィール、または支払いの詳細を要求しません。ホストはネットワークアドレスとヘッダを見ることができます。欠落または無効な応答は再生をブロックしません。
+リクエストにはローカルのニックネーム、ゲームファイル、プロフィール、決済情報は含まれません。接続先からはネットワークアドレスとリクエストヘッダーが見えます。応答がない場合や無効な応答が返った場合でもプレイできます。
 
-ローカルプロファイルは、各プレイヤーの設定を別々に保ちます。他の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsのユーザーは、アンダーリーティングファイルにアクセスして、それらを読み込むことができます。
+ローカルプロフィールではプレイヤーごとに設定を分けて保存します。保存先のファイルへのアクセス権を持つ他の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows ユーザーは、その内容を読める場合があります。
 
 ## クレジットとプロジェクトの範囲
 
-[Project Nativ](https://github.com/TheLostPantheon/nativ)の<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassifiedバージョン。ホスト技術については、[<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL](https://www.libsdl.org/)と[<picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](https://www.vulkan.org/)を参照してください。このドキュメントリポジトリは、ランタイムやサードパーティのゲームコンテンツを配布しません。
+<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) を基盤としています。ホスト側の技術については [<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL](https://www.libsdl.org/) と [<picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](https://www.vulkan.org/) を参照してください。このドキュメント用リポジトリでは、ランタイムや第三者のゲームコンテンツを配布していません。
 
 <details>
-<summary>トピックで<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativを調べる</summary>
+<summary>トピック別に <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ を調べる</summary>
 
-| 質問 | <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativ ドキュメント |
+| 質問 | <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativ のドキュメント |
 | --- | --- |
-| <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vitaコードがネイティブプログラムになるにはどうすればよいですか? | [建築設計](https://github.com/TheLostPantheon/nativ/blob/main/docs/architecture.md) |
-| ゲームがコンソールから期待するサービスは何ですか? | [ランタイム](https://github.com/TheLostPantheon/nativ/blob/main/docs/runtime.md) |
-| コンパイラがグラフィックプログラムをどのように翻訳するのですか? | [シェーダーコンパイラ](https://github.com/TheLostPantheon/nativ/blob/main/docs/shader-compiler.md) |
-| <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativが結果を確認するにはどうすればよいですか? | [検証](https://github.com/TheLostPantheon/nativ/blob/main/docs/verification.md) |
+| <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のコードはどのようにネイティブプログラムになりますか？ | [アーキテクチャ](https://github.com/TheLostPantheon/nativ/blob/main/docs/architecture.md) |
+| ゲームが本体に要求するサービスは何が提供しますか？ | [ランタイム](https://github.com/TheLostPantheon/nativ/blob/main/docs/runtime.md) |
+| コンパイラは描画用プログラムをどのように変換しますか？ | [シェーダーコンパイラ](https://github.com/TheLostPantheon/nativ/blob/main/docs/shader-compiler.md) |
+| <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativ は変換結果をどのように検証しますか？ | [検証](https://github.com/TheLostPantheon/nativ/blob/main/docs/verification.md) |
 
-これらのガイドは、<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativのメインブランチに従います。 ここでテストされた特定のバージョンとエディションについては、[<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../CHANGELOG.md#テスト結果)のテスト履歴を参照してください。
+これらのガイドは <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nativ の main ブランチに対応しています。ここでテストしたビルドやエディションについては、[<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のテスト履歴](../CHANGELOG.md#テスト結果)を参照してください。
 
 </details>
 
 ## 用語集
 
-| 用語集 | このプロジェクトの意味 |
+| 用語 | このプロジェクトでの意味 |
 | --- | --- |
-| AOT | 起動前のゲームコードのAhead-of-timeの翻訳とコンパイル。 |
-| <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARMと親指 | オリジナルのCPUプログラムで使用される指示セット。 |
-| ABI | 関数が引数を受け取り、結果を返す方法を決定するコールルール。 |
-| HLE | 翻訳プログラムに必要なシステムサービスの高レベルのエミュレーション。 |
-| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM | レンダリング作業を提出するために使用される<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vitaグラフィックインターフェイス。 |
-| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita GPU 翻訳パスで処理されたプログラム形式。 |
-| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V | <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkanで使われるシェーダープログラムの中間表現。 |
-| タイトル ID | PCSE00097などの地域識別子。マッチングゲームのアップデートで同じ値を保持します。 |
-| PKGとPUP | ゲームまたはパッチパッケージとシステムソフトウェアの更新、それぞれ。 |
+| AOT | ゲームのコードを起動前に変換し、コンパイルしておくこと。 |
+| <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM と Thumb | 原作の CPU 用プログラムで使われる命令セット。 |
+| ABI | 関数が引数を受け取り、結果を返す方法を定めた呼び出し規約。 |
+| HLE | 変換したプログラムが必要とするシステムサービスの高水準エミュレーション。 |
+| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM | 描画処理を送信するための <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のグラフィックスインターフェース。 |
+| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP | 変換処理の対象となる <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita の GPU 用プログラムの形式。 |
+| <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V | <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan で使用するシェーダープログラムの中間表現。 |
+| タイトル ID | PCSE00097 など、ゲームの地域版を識別する ID。対応する更新データを適用しても変わりません。 |
+| PKG と PUP | PKG はゲーム本編や更新データのパッケージ、PUP はシステムソフトウェアの更新ファイル。 |
 
 ---
 
@@ -142,11 +142,11 @@ flowchart TD
 
 ## Reclassified について
 
-<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativは、その<picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARMと親指の指示をCに翻訳し、その時間を先取りします。ネイティブコンパイラでPCを実行可能。起動時に、<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassifiedは選択したエディションをランタイムにマッチし、ファイルを確認し、プロファイルをロードします。別の<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vitaエミュレータをインストールしたり、オンラインアカウントを作成したりすることなく、ローカルで再生することができます。
+<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ はゲームの <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM 命令と Thumb 命令をあらかじめ C 言語に変換します。次にネイティブコンパイラで PC 用の実行ファイルをビルドします。起動時に <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified が選択したエディションに合うランタイムを選び、ファイルを確認してプロフィールを読み込みます。別途 <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita エミュレーターをインストールしたり、オンラインアカウントを作成したりせずにローカルでプレイできます。
 
-**PCの変更点**[<picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC)は、デスクトップランチャーとゲーム内オーバーレイでランタイムを統合しました。複数のプレーヤーのための1つの取付けを使用して下さい、それぞれは保存、制御を救います、 HUD トロフィーの歴史。マウスからコントローラーへ切り替え、HUD要素を移動、またはグラフィック変更前後のフレーム時間を比較します。起動プログラムに戻ると、同じプロファイルを確認することができます。
+**PC 版の変更点。**[<picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) がランタイムをデスクトップランチャーとゲーム内オーバーレイに統合しました。1 回のインストールで複数のプレイヤーが利用でき、セーブデータ、操作設定、HUD、トロフィーの履歴はプレイヤーごとに分かれています。マウスからコントローラーに切り替えたり、HUD の要素を移動したり、グラフィック設定の変更前後でフレーム時間を比較したりできます。ランチャーに戻っても同じプロフィールを確認できます。
 
-<details open><summary><strong>🖥️ <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VitaからPCへ</strong></summary>
+<details open><summary><strong>🖥️ <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita から PC へ</strong></summary>
 
 #### PlayStation Vita 版からの変更点
 
@@ -163,13 +163,13 @@ flowchart TD
 
 ## オリジナル版
 
-[<picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified)は2012年に<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vitaでリリースされました。ハンドヘルドプレイのために、その短いミッションが設計されました。オペレーションには10つのミッションが含まれている、タイムトライアルは、成功的な波に耐えることができる5つの課題と敵対テストを提供します。オリジナルのマルチプレイも登場。
+[<picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) は 2012 年に <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita 向けに発売されました。短いミッションは携帯機でのプレイを想定したものです。「作戦」には 10 のミッション、「タイムトライアル」には時間を競う 5 つの課題があり、「敵部隊」では次々と押し寄せる敵にどこまで耐えられるかを試します。原作にはマルチプレイもありました。
 
-現在のバージョンではローカルプレイをサポートしています。[マルチプレイ](ROADMAP.md#マルチプレイ)は2つの起動フェーズと確認済みの日付がありません。このプロジェクトは、公式のゲームサーバーに接続せず、オンラインアカウントにログインしたり、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation トロフィーを同期したりしません。オリジナルのモードと<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vitaのトロフィーリストを参照してください。 · [オリジナルモード](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) · [Vita トロフィーリスト](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies)
+現在のビルドではローカルプレイが可能です。[マルチプレイ](ROADMAP.md#マルチプレイ)の提供を開始する可能性がある段階は 2 つあり、日程は未定です。現時点では公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation トロフィーの同期は行いません。[原作のモード](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/)と [<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のトロフィー一覧](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies)を参照してください。
 
 ## ランチャーの解説
 
-<details open><summary><strong>⚙️ <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARMの指示からレンダリングされたフレームへ</strong></summary>
+<details open><summary><strong>⚙️ <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM 命令から画面に描画されるフレームまで</strong></summary>
 
 #### 静的再コンパイルの手順
 
@@ -194,7 +194,7 @@ flowchart TD
 <p>キャッシュがあると準備済みのデータを再利用できます。GPU やドライバーを変更したら、ランチャーでシェーダーの準備状況を確認してください。シェーダーを再度準備しても、セーブデータは消えません。</p>
 </details>
 
-<details open><summary><strong>🎨 <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM 翻訳、シェーダーの準備、キャッシュ</strong></summary>
+<details open><summary><strong>🎨 <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM 命令の変換、シェーダーの準備とキャッシュ</strong></summary>
 
 #### リバースエンジニアリングと静的再コンパイル
 
@@ -232,22 +232,22 @@ flowchart TD
 
 <p><strong>「シェーダー準備完了」の意味。</strong> 既知のモジュールとコンパイルに成功したものを照合し、選択した倍率で省略したバリエーションは別に扱います。パイプラインの作成状況、エラー、ローカルの warm.txt を確認します。準備完了の表示は確認した設定にのみ適用されます。</p>
 
-<p><strong>シェーダーの再準備が必要な場合。</strong>読みやすさは、実行可能値、シェーダーリスト、レンダリングスケールに関する情報を記録します。ローカルエントリには、ファイルパス、サイズ、変更回数が含まれます。ドライバーは、キャッシュされたエントリを緩和できます。読みやすさの記録をコピーする代わりに、宛先PCにシェーダーを用意します。バージョン警告が表示された場合、効果がオフであっても、グラフィックスを開き、<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6または2.3.4を選択します。変更を保存し、再び準備をしてください。</p>
+<p><strong>シェーダーの再準備が必要な場合。</strong> 準備状況の記録には、実行ファイル、シェーダー一覧、描画倍率の情報が含まれます。ファイルのパス、サイズ、更新日時が PC 上に記録される場合もあります。ドライバーがキャッシュの一部を削除することがあります。準備完了の記録をコピーせず、移行先の PC でシェーダーを準備してください。バージョンに関する警告が出たら、効果がオフでも「グラフィック」を開いて <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6 または 2.3.4 を選びます。変更を保存し、準備状況を再確認してください。</p>
 </details>
 
-<details open><summary><strong>🧰 ツール、フォント、コンポーネントのバージョンの構築</strong></summary>
+<details open><summary><strong>🧰 ビルドツール、フォント、コンポーネントのバージョン</strong></summary>
 
 #### コードの出所と開発ツール
 
-<p><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版。 <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python</a> と <a href="https://learn.microsoft.com/powershell/"><picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell</a> のスクリプトが準備とビルドを制御します。ネイティブコードのコンパイルには <a href="https://llvm.org/"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm</a>-mingw の LLVM と <a href="https://clang.llvm.org/"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Clang</a> を使います。<a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> 製のシェルは .<a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">NET 8</a> と <a href="https://learn.microsoft.com/dotnet/desktop/winforms/">Windows Forms</a> を利用し、<a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a> がローカルの <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> で構成された画面を表示します。 · <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a></p>
+<p><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版。 <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python</a> と <a href="https://learn.microsoft.com/powershell/"><picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell</a> のスクリプトが準備とビルドを制御します。ネイティブコードのコンパイルには <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a> の <a href="https://llvm.org/"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a> と <a href="https://clang.llvm.org/"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Clang</a> を使います。<a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> 製のシェルは <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET 8</a> と <a href="https://learn.microsoft.com/dotnet/desktop/winforms/"><picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows Forms</a> を利用し、<a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> がローカルの <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><picture><img src="../../../docs/marks/html5.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HTML</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><picture><img src="../../../docs/marks/css3.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CSS</a>、<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><picture><img src="../../../docs/marks/javascript.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;JavaScript</a> で構成された画面を表示します。</p>
 
-<p><strong>グラフィックとメディア。</strong><a href="https://github.com/libsdl-org/SDL"><picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> と <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> を使ったプロジェクトです。<a href="https://github.com/iryoku/smaa"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a>は、公開されたシェーダーコードとルックアップテーブルの上に描画します。<a href="PLAYER.md#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR</a>は、以前のフレームから情報を使用します。現在のバージョンでは、FSR 3.1.6と2.3.4をフレーム生成せずにサポートしています。<a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>の在庫は、Vgmstreamの<a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../../../docs/marks/ffmpeg.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a>メディアデコード、<a href="https://github.com/Thealexbarney/LibAtrac9"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9</a>、<picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HE-VAG係数もリストしています。実際のパッケージの内容は、プラットフォームやバージョンに依存します。 · <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a></p>
+<p><strong>グラフィックとメディア。</strong> このプロジェクトでは <a href="https://github.com/libsdl-org/SDL"><picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> と <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> を使用します。<a href="https://github.com/iryoku/smaa"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA</a> は公開されているシェーダーコードとルックアップテーブルを利用します。<a href="PLAYER.md#amd-fsr"><picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR</a> は過去のフレームの情報を使います。現在のビルドは FSR 3.1.6 と 2.3.4 に対応し、フレーム生成は行いません。<a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> の構成要素一覧には、<a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../../../docs/marks/ffmpeg.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a> によるメディアのデコード、<a href="https://github.com/Thealexbarney/LibAtrac9"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9</a>、<picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;vgmstream 由来の <a href="https://github.com/vgmstream/vgmstream"><picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HE‑VAG</a> 係数も記載されています。実際のパッケージの内容はプラットフォームとビルドによって異なります。</p>
 
-<p><strong>出典とライセンス表記。</strong> 元のプロジェクトの <a href="https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md">THIRD_PARTY.md</a> には、<a href="https://github.com/Vita3K/Vita3K"><picture><img src="../../../docs/marks/vita3k.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>、<a href="https://github.com/vitasdk"><picture><img src="../../../docs/marks/vitasdk.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> の識別子データベース、補助ライブラリに由来する部分が記載されています。<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL には <a href="https://www.zlib.net/"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> ライセンス、<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9 には <a href="https://opensource.org/license/mit"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a> ライセンスが適用されます。対象のバージョン、条件、必要な表記は各コンポーネントの資料で確認してください。</p>
+<p><strong>出典とライセンス表記。</strong> 元のプロジェクトの <a href="https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md"><code>THIRD_PARTY.md</code></a> には、<a href="https://github.com/Vita3K/Vita3K"><picture><img src="../../../docs/marks/vita3k.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>、<a href="https://github.com/vitasdk"><picture><img src="../../../docs/marks/vitasdk.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> の識別子データベース、補助ライブラリに由来する部分が記載されています。<picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL には <a href="https://www.zlib.net/"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> ライセンス、<picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LibAtrac9 には <a href="https://opensource.org/license/mit"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a> ライセンスが適用されます。対象のバージョン、条件、必要な表記は各コンポーネントの資料で確認してください。</p>
 
 #### ランチャー、HUD、ボタンの書体
 
-<p><a href="https://fonts.google.com/specimen/Onest"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest</a><strong>.</strong> メイン画面にはランチャーに組み込んだ可変フォント Onest を使っています。一部のオーバーレイも同じ書体です。キーの表示には Onest を基に作成した字形セットを使います。© 2021 The Onest Project Authors. <a href="https://openfontlicense.org/open-font-license-official-text/"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL Open Font License 1.1</a>.</p>
+<p><a href="https://fonts.google.com/specimen/Onest"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest</a><strong>.</strong> メイン画面にはランチャーに組み込んだ可変フォント <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest を使っています。一部のオーバーレイも同じ書体です。キーの表示には <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest を基に作成した字形セットを使います。© 2021 The <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest Project Authors. <a href="https://openfontlicense.org/open-font-license-official-text/"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL Open Font License 1.1</a>.</p>
 
 <p><strong>システムフォント。</strong> エディション ID と一部の数値の表示には等幅フォントを使い、利用できる場合は <a href="https://learn.microsoft.com/en-us/typography/font-list/consolas"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Consolas</a> を使います。代替フォントには <a href="https://learn.microsoft.com/en-us/typography/font-list/segoe-ui"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Segoe UI</a> と汎用のサンセリフ体が含まれます。不足する字形は <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows が補うことがあります。インストール済みフォントを参照しても、そのフォントファイルを再配布する権利は得られません。</p>
 
@@ -257,13 +257,13 @@ flowchart TD
 
 #### コンポーネントのバージョンと利用条件
 
-<p><strong>ビルドツール。</strong> <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a> ツールチェーンには <a href="https://llvm.org/">LLVM</a>/Clang、<a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python 3.14</a>、<a href="https://github.com/libffi/libffi"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;libffi</a> が含まれます。ここには LLVM 例外条項付き <a href="https://www.apache.org/licenses/LICENSE-2.0"><picture><img src="../../../docs/marks/apache.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apache 2.0</a> を含む開発パッケージのライセンス表記を掲載しています。ビルド済みアプリの実行にこれらの開発ツールを別途インストールする必要はありません。</p>
+<p><strong>ビルドツール。</strong> <a href="https://github.com/mstorsjo/llvm-mingw"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;llvm-mingw</a> ツールチェーンには <a href="https://llvm.org/"><picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a>/Clang、<a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python 3.14</a>、<a href="https://github.com/libffi/libffi"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;libffi</a> が含まれます。ここには <picture><img src="../../../docs/marks/llvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;LLVM 例外条項付き <a href="https://www.apache.org/licenses/LICENSE-2.0"><picture><img src="../../../docs/marks/apache.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apache 2.0</a> を含む開発パッケージのライセンス表記を掲載しています。ビルド済みアプリの実行にこれらの開発ツールを別途インストールする必要はありません。</p>
 
-<p><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーのシェル。x64バージョンでは、<a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft .NET</a> 8.0.34と<a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> SDK 1.0.4370.26を使用しています。SDKはシェルをインターフェイスに接続します。インストールされた<a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2ランタイム</a>のアップデートは別々で、異なるバージョンを持つ場合があります。バージョンとライセンステキストのコンポーネントの通知を参照してください。 · <a href="Notices.md">各コンポーネントの権利表記</a></p>
+<p><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーのシェル。 x64 ビルドでは <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft <picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> 8.0.34 と <a href="https://developer.microsoft.com/microsoft-edge/webview2/">Microsoft Edge <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> SDK 1.0.4370.26 を使用します。SDK はシェルと画面をつなぎます。インストール済みの <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> は別に更新されるため、バージョンが異なる場合があります。バージョンとライセンス本文については<a href="Notices.md">各コンポーネントの権利表記</a>を参照してください。</p>
 
-<p><a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>. ここでは外部の圧縮・展開ソフト 7-Zip 26.05 を取り上げています。コードの大部分には <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"><picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU LGPL</a>、一部には <a href="https://opensource.org/license/bsd-3-clause"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;BSD 3-Clause</a> が適用されます。また、一部のコードには、互換性のある RAR 圧縮ソフトの開発に関する制限など、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;un<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR の制限が適用されます。インストールしたバージョンが異なる場合は、その版の License.txt を確認してください。</p>
+<p><a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>. ここでは外部の圧縮・展開ソフト <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip 26.05 を取り上げています。コードの大部分には <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"><picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU LGPL</a>、一部には <a href="https://opensource.org/license/bsd-3-clause"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;BSD 3-Clause</a> が適用されます。また、一部のコードには、互換性のある <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR 圧縮ソフトの開発に関する制限など、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;unRAR の制限が適用されます。インストールしたバージョンが異なる場合は、その版の License.txt を確認してください。</p>
 
-<p><strong>画像、圧縮、オーディオ。</strong> ソースツリーには画像入出力用の <a href="https://github.com/nothings/stb"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image</a> と <picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image_write が含まれ、<a href="https://opensource.org/license/mit"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a> ライセンスまたはパブリックドメインの扱いを選べます。<a href="https://www.zlib.net/"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> 1.3.1 のライセンス表記には Jean-loup Gailly と Mark Adler が定めた条件が記載されています。vgmstream 由来の <a href="https://github.com/vgmstream/vgmstream"><picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HE-VAG</a> 係数には <a href="https://opensource.org/license/isc"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ISC</a> ライセンスを適用しています。</p>
+<p><strong>画像、圧縮、オーディオ。</strong> ソースツリーには画像入出力用の <a href="https://github.com/nothings/stb"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image</a> と <picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;stb_image_write が含まれ、<a href="https://opensource.org/license/mit"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MIT</a> ライセンスまたはパブリックドメインの扱いを選べます。<a href="https://www.zlib.net/"><picture><img src="../../../docs/marks/library.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;zlib</a> 1.3.1 のライセンス表記には Jean-loup Gailly と Mark Adler が定めた条件が記載されています。<picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;vgmstream 由来の <a href="https://github.com/vgmstream/vgmstream"><picture><img src="../../../docs/marks/vgmstream.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;HE-VAG</a> 係数には <a href="https://opensource.org/license/isc"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ISC</a> ライセンスを適用しています。</p>
 </details>
 
 ---

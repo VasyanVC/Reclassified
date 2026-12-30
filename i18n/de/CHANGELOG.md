@@ -4,88 +4,88 @@
 
 <sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#erste-schritte) › [Alle Anleitungen](docs/README.md) › [📊 Tests](docs/README.md#tests)</sub>
 
-[Aktuelle Kompatibilität](README.md#kompatibilität) · [Vor dem Wechsel der Versionen](docs/Installation.md#aktualisierungen) · [Was jede Überprüfung bedeutet](docs/Editions.md#ergebnisse-richtig-einordnen)
+[Aktuelle Kompatibilität](README.md#kompatibilität) · [Vor dem Versionswechsel](docs/Installation.md#aktualisierungen) · [Aussagekraft der einzelnen Prüfungen](docs/Editions.md#ergebnisse-richtig-einordnen)
 
-[Offene Regressionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Hinzufügen eines Follow-ups zu einem Problem](docs/Reports.md#kommentar-zur-nachverfolgung-kopieren) · [Wie man die letzten Änderungen überprüft](docs/Feedback.md#letzte-verbesserungen-überprüfen) · [Was noch getestet werden muss](docs/Feedback.md#bekannte-einschränkungen-und-testlücken)
+[Offene Regressionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Eine Meldung auf GitHub ergänzen](docs/Reports.md#vorlage-für-eine-rückmeldung-kopieren) · [Letzte Änderungen überprüfen](docs/Feedback.md#letzte-verbesserungen-überprüfen) · [Was noch getestet werden muss](docs/Feedback.md#bekannte-einschränkungen-und-testlücken)
 
 ## Testergebnisse
 
 29. Dezember 2026 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher · Interne Version 0.0.1
 
-| Fläche | Lokal verifiziert | Verbleibende Kontrollen |
+| Bereich | Lokal geprüft | Ausstehende Prüfungen |
 | --- | --- | --- |
-| [Game Startup](docs/Editions.md#startprüfungen) | Alle 30 Starts in vier Editionen erreichten Frame 489 und kehrten zum Launcher-Programm zurück. Jeder Durchlauf verwendete die passenden Datendateien für 1.00 oder 1.02. | Spielbare Missionen und vollständige Playthroughs für jede Version |
-| [Archivauswahl](docs/Installation.md#3-spiel-importieren) | Die gleichen 40 Metadatenbeispiele ergaben konsistente Ergebnisse in Ordnern, ZIP, <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z und <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. Die 44 <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Archivauswahlen umfassten kyrillische und japanische Pfade. | Andere Komprimierungsmethoden und Archivierungswerkzeuge |
-| [Spiel-Updates](docs/Installation.md#3-spiel-importieren) | Installiert das japanische Basisspiel von ZIP, <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z und Einzelvolumen <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5. Wendete das passende 1.02-Update im gleichen Format an. Überprüfen Sie die Installation nach jedem Neustart. | Installation aus anderen Editionen und eigenständigen PKG-Dateien |
-| [Erster Start nach einem Update](docs/Editions.md#startprüfungen) | In einem separaten ZIP-Test bereitete der installierte Launcher Shader vor, führte 1.02 aus den aktualisierten Dateien aus und zeichnete eine Sitzung bei der Rückkehr auf. | Eine komplette Mission nach dem Upgrade |
-| [Profile](docs/Profiles.md#profileinrichtung-fortsetzen) | Ein Profilschalter blockierte veraltete Reset-, Lösch- und Editionsänderungen. Die unterbrochene Einrichtung wurde nach einem Neustart wieder aufgenommen. | Breitere Migrationstests mit älteren Profilen |
-| [Farbvoreinstellungen](docs/PLAYER.md#farbvoreinstellungen) | Checked Undo, Cancel, Reset und Slot Wiederverwendung nach dem Neustart Simuliert verpasste Antworten und widersprüchliche Bearbeitungen. | Mehr Profile aus älteren Versionen importiert |
-| [Benutzeroberfläche](docs/PLAYER.md) | Zwölf Bildschirme in acht Sprachen und fünf Fenstergrößen. Alle 120 QR Checks in Information stimmten mit ihren Zielen überein. | Zusätzliche Displays, physische Controller und Sprachüberprüfung |
-| [Führersuche](docs/PLAYER.md#im-launcher-leitfaden-suchen) | Suchte nach allen 113 Überschriften in acht Sprachen bei zwei Fenstergrößen. Überprüfen Sie die sichtbare Überschrift, die Tastenkombinationen und die offenen Themen nach dem Löschen der Suche. | Mehr Eingabemethoden und Screenreader |
-| [Unterstützerliste](docs/Projects.md#unterstützerliste) | Überprüfen Sie die öffentliche Liste und testeten Sie die Suche, das Scrollen und die Verbindung mit simulierten Einträgen. | Zukünftige Live-Änderungen an der Unterstützerliste |
-| [Versionsprüfung](docs/Installation.md#aktualisierungen) | Nach einer simulierten verlorenen Antwort wurde die nächste Anfrage abgeschlossen und das Launcher-Programm meldete den Status der lokalen Version. Wir haben Remote-Reaktionen simuliert. Diese Version hat keine Update-Quelle. | Ende-zu-Ende-Update-Check gegen ein echtes Release |
-| [Ressourcen](docs/Performance.md#ressourcenverbrauch-des-launchers) | Vergleichte CPU und privaten Speicher auf dem gleichen PC und wiederholte den Minimierungs- und Wiederherstellungstest. | Eine 8 GB PC und längere Sitzungen |
+| [Spielstart](docs/Editions.md#startprüfungen) | Bei allen 30 Starts mit vier Editionen erreichte das Spiel Frame 489 und kehrte zum Launcher zurück. Jeder Durchlauf verwendete die passenden Dateien für 1.00 oder 1.02. | Spielbare Missionen und vollständige Spieldurchläufe je Version |
+| [Archivauswahl](docs/Installation.md#3-spiel-importieren) | Dieselben 40 Metadatenbeispiele lieferten in Ordnern und in ZIP-, <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z- und <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR-Archiven übereinstimmende Ergebnisse. Unter <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows wurden 44 Archive ausgewählt, darunter auch solche mit kyrillischen oder japanischen Zeichen im Pfad. | Andere Komprimierungsmethoden und Archivierungswerkzeuge |
+| [Spiel-Updates](docs/Installation.md#3-spiel-importieren) | Das japanische Basisspiel wurde aus ZIP-, <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z- und einteiligen <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5-Archiven installiert. Das passende Update auf 1.02 wurde jeweils im selben Format eingespielt. Nach jedem Neustart wurde die Installation geprüft. | Installation anderer Editionen und einzelner PKG-Dateien |
+| [Erster Start nach einem Update](docs/Editions.md#startprüfungen) | In einem separaten ZIP-Test bereitete der installierte Launcher die Shader vor, startete Version 1.02 mit den aktualisierten Dateien und erfasste bei der Rückkehr eine Sitzung. | Eine vollständige Mission nach dem Update |
+| [Profile](docs/Profiles.md#profileinrichtung-fortsetzen) | Nach einem Profilwechsel wurden frühere Anfragen zum Zurücksetzen, Löschen oder Wechseln der Edition blockiert. Eine unterbrochene Einrichtung ließ sich nach dem Neustart fortsetzen. | Umfangreichere Migrationstests mit älteren Profilen |
+| [Farbvoreinstellungen](docs/PLAYER.md#farbvoreinstellungen) | Geprüft wurden „Rückgängig“, „Abbrechen“, „Zurücksetzen“ und die Wiederverwendung von Speicherplätzen nach dem Neustart. Ausbleibende Antworten und widersprüchliche Änderungen wurden simuliert. | Weitere Importe von Profilen aus älteren Versionen |
+| [Benutzeroberfläche](docs/PLAYER.md) | Zwölf Ansichten in acht Sprachen und fünf Fenstergrößen. Alle 120 geprüften QR-Codes unter „Informationen“ führten zum vorgesehenen Ziel. | Weitere Bildschirme, echte Controller und sprachliche Prüfung |
+| [Suche im Leitfaden](docs/PLAYER.md#im-launcher-leitfaden-suchen) | Die Suche nach allen 113 Überschriften wurde in acht Sprachen bei zwei Fenstergrößen getestet. Nach dem Leeren des Suchfelds wurden die sichtbare Überschrift, Tastenkürzel und geöffneten Themen geprüft. | Mehr Eingabemethoden und Screenreader |
+| [Ehrentafel](docs/Projects.md#ehrentafel) | Die öffentliche Liste wurde geprüft. Mit simulierten Einträgen wurden Suche, Scrollen und das Wiederherstellen der Verbindung getestet. | Künftige Änderungen an der öffentlichen Unterstützerliste |
+| [Versionsprüfung](docs/Installation.md#aktualisierungen) | Nach einem simulierten Antwortverlust war die nächste Anfrage erfolgreich und der Launcher meldete den lokalen Versionsstand. Die Serverantworten wurden simuliert. Für diese Version ist keine Updatequelle eingerichtet. | Vollständige Updateprüfung mit einer tatsächlich veröffentlichten Version |
+| [Ressourcen](docs/Performance.md#ressourcenverbrauch-des-launchers) | Auf demselben PC wurden CPU-Auslastung und privater Speicherverbrauch verglichen. Der Test zum Minimieren und Wiederherstellen des Fensters wurde wiederholt. | Ein PC mit 8 GB RAM und längere Sitzungen |
 
-Die 30 Startprüfungen verwendeten vorbereitete lokale Dateien und separate Testprofile. Die Importprüfungen verwendeten eine separate Kopie der japanischen Ausgabe und zuvor verifizierte Systemkomponenten. ZIP und <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 speicherten die Dateien ohne Komprimierung. Die <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z-Archive verwendeten Komprimierung. Das Repository enthält nur Dokumentations- und Projektressourcen.
+Für die 30 Startprüfungen wurden vorbereitete lokale Dateien und separate Testprofile verwendet. Die Importtests liefen mit einer eigenen Kopie der japanischen Edition und zuvor geprüften Systemkomponenten. In ZIP und <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 lagen die Dateien unkomprimiert vor, in <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z komprimiert. Das Repository enthält nur Dokumentation und Projektressourcen.
 
-- **Firmware-Prüfungen** · Der Launcher überprüft eine ausgewählte Datei vor der Installation erneut. Die [Überprüfung der Systemsoftware](docs/Installation.md#4-systemsoftware-einrichten) erfordert eine unveränderte offizielle <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. Das Ziel ist 3.74 oder höher. Diese Version akzeptiert nur 3.74.
-- <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon Leistung · Plugged-in-Retests zeigten gemischte Ergebnisse. Ein [separater Mission 7-Test](docs/Performance.md#reproduzierbarkeit-der-tests-in-mission-7) durchschnittlich 15.53 FPS über die beiden letzten Läufe. Keines von beiden hat 60 FPS aufrechterhalten. · [Wiederholungstests im Netzbetrieb](docs/Performance.md#wiederholungstests-im-netzbetrieb)
+- **Firmware-Prüfungen** · Vor der Installation prüft der Launcher die ausgewählte Datei erneut. Die [Systemsoftware](docs/Installation.md#4-systemsoftware-einrichten) lässt sich nur mit einer unveränderten offiziellen PUP-Datei von <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony verifizieren. Geplant ist die Unterstützung ab 3.74. Diese Version akzeptiert nur 3.74.
+- <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon-Leistung · Die [Wiederholungstests im Netzbetrieb](docs/Performance.md#wiederholungstests-im-netzbetrieb) ergaben ein gemischtes Bild. Ein [separater Test in Mission 7](docs/Performance.md#reproduzierbarkeit-der-tests-in-mission-7) erreichte über die letzten beiden Durchläufe hinweg im Mittel 15,53 FPS. Keiner der beiden Durchläufe hielt durchgehend 60 FPS.
 
-Private Entwicklungsversion · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Test-Schnappschuss vom 15. Dezember 2026
+Private Entwicklungsversion · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Teststand vom 15. Dezember 2026
 
-| Fläche | Beobachtet in der Testversion | Was bleibt offen |
+| Bereich | Beobachtungen in der Testversion | Offene Fragen |
 | --- | --- | --- |
-| Kampagne | Operation 1 lief am PCSB00232 mit Update 1.02. Ein separater <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon-Test beprobt zehn Missionseingänge. · [Radeon-Prüfung](docs/Performance.md#radeon-testreihe) | Abschluss der vollständigen Kampagne |
-| Editionen | Verifizierte die Paketdateien, die von allen acht Editions- und Versionskombinationen verwendet wurden | Vollständige Playthroughs über Regionen hinweg |
-| Input | Tastatur und Maus in einer Mission, <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense Erkennung | Physikalische Vibration, Motion Input und ein Full Controller Playthrough |
-| Einstellungen | Lautstärke, Sichtfeld und Anzeigemodus blieben nach dem Neustart zwischen Spiel und Launcher bestehen | Abdeckung über mehr Displays und PCs |
-| Overlay | Bestätigt, dass eine In-Game-Bindungsänderung im Launcher-Programm aufgetreten ist | Andere physische Controller und benutzerdefinierte Layouts |
-| Leistung | Umgeschaltet zwischen fünf Monitoransichten und Aus | Leistung über verschiedene PCs hinweg |
-| Lokale Trophäen | Erhielt eine Bronzetrophäe und bestätigte sie nach dem Neustart | Jede Trophäenbedingung |
-| Audio | Unabhängige Mute-Checks für Stimmen, Effekte und Menümusik | Hörqualität während des gesamten Spiels |
+| Kampagne | Operation 1 lief in der Edition PCSB00232 mit Update 1.02. Ein separater [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon-Test](docs/Performance.md#radeon-testreihe) erfasste den Beginn von zehn Missionen. | Abschluss der vollständigen Kampagne |
+| Editionen | Paketdateien aller acht Kombinationen aus Edition und Version geprüft | Vollständige Spieldurchläufe in den verschiedenen Regionen |
+| Eingabe | Tastatur und Maus in einer Mission, Erkennung des <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Spürbare Vibration, Bewegungssteuerung und ein vollständiger Spieldurchlauf mit Controller |
+| Einstellungen | Lautstärke, Sichtfeld und Anzeigemodus blieben nach dem Neustart im Spiel und im Launcher erhalten | Tests auf weiteren Bildschirmen und PCs |
+| Overlay | Eine im Spiel geänderte Tastenbelegung war anschließend im Launcher sichtbar | Andere physische Controller und benutzerdefinierte Layouts |
+| Leistung | Wechsel zwischen fünf Ansichten der Leistungsanzeige und „Aus“ geprüft | Leistung auf verschiedenen PCs |
+| Lokale Trophäen | Bronzetrophäe freigeschaltet und nach dem Neustart erneut geprüft | Alle Freischaltbedingungen für Trophäen |
+| Audio | Stimmen, Effekte und Menümusik einzeln stummgeschaltet und geprüft | Hörqualität während des gesamten Spiels |
 
-[Messwerte vergleichen](docs/Comparison.md) · [Wie man Paketprüfungen liest](docs/Editions.md#die-tabelle-lesen)
+[Messwerte vergleichen](docs/Comparison.md) · [Paketprüfungen einordnen](docs/Editions.md#die-tabelle-lesen)
 
 ## 2026-12-29
 
-- Das Spiel-Setup unterscheidet nun ein fehlendes Spiel, fehlende Systemsoftware, Shader-Vorbereitung und ein startbereites Spiel. Eine unvollständige Firmware-Installation zählt nicht mehr als fertig. · [Spieleinrichtung](docs/Installation.md)
-- Die [Dateiauswahl](docs/Installation.md#3-spiel-importieren) überprüft nun jedes Basisspiel und aktualisiert in einem Archiv, bevor die Auswahl akzeptiert wird. Zurück und Nächster Aufenthalt nach einem unterbrochenen Schritt im Setup-Assistenten verfügbar.
-- Profil- und Archiv-Wiederherstellung hält unfertige Einrichtung getrennt von abgeschlossenen Profilen. Durch das Auffrischen des aktiven Spielers wird eine vorherige Bestätigung für einen anderen Spieler ungültig. Bestehende Exporte sind vor versehentlichem Ersatz geschützt. · [Profil- und Archivwiederherstellung](docs/Profiles.md)
-- Der Startbildschirm hält das Supporter Board und den Multiplayer-Hinweis sichtbar, wenn sich das Kontomenü öffnet. Eine fehlgeschlagene Aktualisierung hat eine eigene Nachricht, getrennt von einer leeren Liste. · [Home Bildschirm](docs/Projects.md#unterstützerliste)
-- [Menümusik](docs/PLAYER.md#menümusik) aktualisiert den Fortschrittsindikator seltener, während sie stummgeschaltet ist. Wenn das Laden nach einer Zeit der Stille fehlschlägt, behält das Wiederholen jetzt Ihren Platz in der Strecke. Wenn Sie mit Berührung suchen, steuert nur der erste Finger die Vorschau. Das Abbrechen eines Drags behält Ihre ursprüngliche Position bei.
-- [Einstellungen](docs/PLAYER.md#speichern-abbrechen-und-zurücksetzen) warten auf eine ausstehende Speicherung oder Stornierung, bevor Sie weitere Änderungen vornehmen können. Das Wechseln der Sprachen, wenn Sie zum Menü zurückkehren, speichert nun Ihre Auswahl.
-- Mit der [Anzeige](docs/PLAYER.md#farbvoreinstellungen) können Sie nun einen Umnamen rückgängig machen, ohne eine vorherige Farbanpassung zu verlieren. Stornierung bei Exit Frees Slots, die nur von nicht gespeicherten Presets verwendet werden.
-- Benutzerdefinierte Namen bleiben beim Sprachenwechsel so, wie Sie sie eingegeben haben, auch wenn ein Spitzname oder ein voreingestellter Name mit einem Menübefehl übereinstimmt. · [Zollrechtliche Bezeichnungen](docs/Profiles.md#profileinrichtung-fortsetzen)
-- HUD-Layouts prüfen nun auf die gespeicherte Voreinstellung, wenn das Launcher-Programm die Speicherbestätigung verliert. Der Vibrationstest blockiert auch doppelte Klicks, während er auf eine Antwort wartet. · [HUD Layouts](docs/PLAYER.md#hud-editor)
-- Zu den [Informationen](docs/Projects.md#entwickler) gehören das Entwicklerprofil, die [AI-Tools und ihre Rollen](docs/AI.md#werkzeuge-und-verantwortlichkeiten), Supportoptionen und aktuelle Funktionsbeschränkungen in allen acht Launcher-Sprachen. Die [Suchergebnisse](docs/PLAYER.md#im-launcher-leitfaden-suchen) halten nun die ausgewählte Überschrift sichtbar, wenn eine lange Lizenz geladen wird. Versionsnotizen behalten ihren ursprünglichen Wortlaut bei.
-- Diese Version unterstützt nur lokales Spielen, siehe den aktuellen Multiplayer-Plan. · [Aktueller Multiplayer-Plan](docs/ROADMAP.md#mehrspielermodus)
+- Die [Spieleinrichtung](docs/Installation.md) unterscheidet nun vier Fälle. Das Spiel fehlt, die Systemsoftware fehlt, die Shader werden vorbereitet oder das Spiel ist startbereit. Eine unvollständige Firmware-Installation gilt nicht mehr als startbereit.
+- Die [Dateiauswahl](docs/Installation.md#3-spiel-importieren) prüft nun jedes Basisspiel und jedes Update im Archiv, bevor sie die Auswahl übernimmt. Auch nach einem unterbrochenen Schritt im Einrichtungsassistenten bleiben „Zurück“ und „Weiter“ verfügbar.
+- Bei der [Wiederherstellung von Profilen und Archiven](docs/Profiles.md) bleiben unvollständige Einrichtungen von fertigen Profilen getrennt. Wird der aktive Spieler aktualisiert, verfällt eine frühere Bestätigung für einen anderen Spieler. Bestehende Exporte sind vor versehentlichem Überschreiben geschützt.
+- Auf dem [Startbildschirm](docs/Projects.md#ehrentafel) bleiben die Ehrentafel und der Hinweis zum Mehrspielermodus auch bei geöffnetem Kontomenü sichtbar. Schlägt die Aktualisierung fehl, erscheint eine andere Meldung als bei einer leeren Liste.
+- Bei stummgeschalteter [Menümusik](docs/PLAYER.md#menümusik) wird die Fortschrittsanzeige seltener aktualisiert. Scheitert das Laden nach einer stillen Phase, bleibt die Position im Titel beim erneuten Versuch erhalten. Beim Spulen per Touch steuert nur der erste Finger die Vorschau. Brichst du das Ziehen ab, bleibt die ursprüngliche Position erhalten.
+- Weitere Änderungen an den [Einstellungen](docs/PLAYER.md#speichern-abbrechen-und-zurücksetzen) sind erst möglich, wenn das Speichern oder Abbrechen abgeschlossen ist. Ein Sprachwechsel bei der Rückkehr ins Menü wird jetzt gespeichert.
+- Unter „[Anzeige](docs/PLAYER.md#farbvoreinstellungen)“ lässt sich eine Umbenennung nun rückgängig machen, ohne eine vorherige Farbanpassung zu verlieren. „Abbrechen“ beim Verlassen gibt Plätze frei, die nur von ungespeicherten Voreinstellungen belegt waren.
+- [Eigene Namen](docs/Profiles.md#profileinrichtung-fortsetzen) bleiben bei einem Sprachwechsel unverändert, auch wenn ein Spitzname oder der Name einer Voreinstellung mit einem Menübefehl übereinstimmt.
+- Bei [HUD-Layouts](docs/PLAYER.md#hud-editor) wird jetzt geprüft, ob die Voreinstellung gespeichert wurde, falls der Launcher keine Speicherbestätigung erhält. Der Vibrationstest blockiert weitere Klicks, solange er auf eine Antwort wartet.
+- Unter „[Informationen](docs/Projects.md#entwickler)“ findest du in allen acht Launcher-Sprachen das Entwicklerprofil, die [KI-Werkzeuge und ihre Aufgaben](docs/AI.md#werkzeuge-und-verantwortlichkeiten), Möglichkeiten zur Unterstützung und aktuelle Funktionseinschränkungen. Beim Laden eines langen Lizenztexts bleibt die gewählte Überschrift in den [Suchergebnissen](docs/PLAYER.md#im-launcher-leitfaden-suchen) sichtbar. Versionshinweise behalten ihren ursprünglichen Wortlaut.
+- Diese Version unterstützte ausschließlich lokales Spielen. Siehe die [aktuellen Pläne für den Mehrspielermodus](docs/ROADMAP.md#mehrspielermodus).
 
 ## 2026-12-15
 
 ### Reproduzierbare Vergleiche
 
-- Titel-Screen-Test mit zwei Fenstern pro Staat und einer separaten Launcher-Handoff-Prüfung. Siehe die Vergleichsanleitung, um die Überprüfungen zu wiederholen. · [Titelscreen-Test](docs/Performance.md#leistungseinbußen-durch-das-overlay) · [Prüfung der Übergabe durch den Launcher](docs/Performance.md#messungen-am-launcher) · [Leitfaden zum Vergleich](docs/Comparison.md)
+- [Test am Titelbildschirm](docs/Performance.md#leistungseinbußen-durch-das-overlay) mit zwei Messfenstern pro Zustand und einer separaten [Prüfung der Übergabe durch den Launcher](docs/Performance.md#messungen-am-launcher). Der [Leitfaden zum Vergleich](docs/Comparison.md) erklärt, wie sich die Prüfungen wiederholen lassen.
 
 ### Messungen am Launcher und am Overlay
 
-- Der Launcher lädt bei Bedarf vier Hilfebilder. Die Desktop- und Kompaktprüfungen beinhalteten Lizenztext, Navigation und Start.
-- Vorher und nachher Messungen umfassen CPU und Resident-Speicher auf dem Titelbildschirm. Der Szene-Benchmark weiter oben auf dieser Seite verwendete eine andere Version. · [Vor und nach den Messungen](docs/Performance.md#leistungseinbußen-durch-das-overlay)
+- Der Launcher lädt vier Bilder der Hilfe bei Bedarf. In der Desktop- und der Kompaktansicht wurden Lizenztexte, Navigation und Start geprüft.
+- [Vorher-Nachher-Messungen](docs/Performance.md#leistungseinbußen-durch-das-overlay) am Titelbildschirm erfassen CPU-Auslastung und residenten Speicher. Der Szenentest weiter oben auf der Seite lief mit einer anderen Version.
 
 ### Bedienelemente für Overlay und Profile
 
-- Der Launcher spiegelte eine Änderung der im Spiel vorgenommenen Overlay-Bindung wider.
-- Tastatur- und Controller-Eingabeaufforderungen spiegeln die gespeicherte Verknüpfung wider. Das Standard-Master-Volume ist jetzt 100% für neue Einstellungen. Bestehende explizite Volumenauswahlen bleiben erhalten.
-- Der Kompaktstarter-Test umfasste Shortcut-Erfassung und -Wiederherstellung, Trophäendarstellung und Navigation. Software-Eingabetests überprüften 26 Controller-Button-Slots und Trigger. Sie messen keine physische Vibration oder Bewegungserfassung.
-- Alle sechs Laufzeitversionen stimmten mit ihren verpackten Pendants überein. Diese Prüfungen erweitern die Missionsabdeckung nicht auf andere Editionen.
+- Die im Spiel geänderte Overlay-Taste wurde im Launcher korrekt angezeigt.
+- Die Tastenhinweise für Tastatur und Controller entsprechen der gespeicherten Belegung. Bei neuen Einstellungen beträgt die Gesamtlautstärke standardmäßig 100%. Bereits gewählte Lautstärkewerte bleiben erhalten.
+- Der Test der Kompaktansicht des Launchers umfasste das Erfassen und Wiederherstellen von Tastenkürzeln, die Trophäenanzeige und die Navigation. Softwaretests prüften 26 Belegungsplätze für Controller-Tasten sowie die Trigger. Sie messen weder die tatsächliche Vibration noch die Bewegungserkennung.
+- Alle sechs erstellten Laufzeitversionen stimmten mit den entsprechenden Dateien im Paket überein. Damit sind keine Missionstests für weitere Editionen belegt.
 
 ## 2026-12-14
 
-- Paketintegrität - sechs ausführbare <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Dateien stimmten mit den entsprechenden Versionsa<picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;usgaben überein. Vier dedizierte ausführbare Dateien decken 1.00 ab. Zwei ausführbare Dateien decken 1.02 für alle vier Editionen ab, eine für die US und eine, die von den verbleibenden drei geteilt wird.
-- **Operation 1** — PCSB00232 1.02 mit einem isolierten Profil getestet. Angepasste Tastatur und Maus, die Overlay-Verknüpfung und Anzeige ändert sich.
-- **Profil-Persistenz** - verifiziertes Sichtfeld, Lautstärke und Anzeigemodus im Launcher-Programm und im Spiel nach einem Neustart.
-- **Sound** — erfasst <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows Audio-Ausgabe, während stummschalten Dialog, Effekte und Menü-Musik separat. Die subjektive Hörqualität bleibt unbewertet.
-- Überwachung — geprüft FPS, Detailliert, Frame Pacing, System, Compact und Off. Vergewissert, dass der Shortcut-Hinweis gelöscht wurde, während der Monitor sichtbar blieb.
-- **Trophäen** - bestätigt, dass eine Bronzetrophäe, die während des Offline-Spiels verdient wurde, nach dem Neustart erhalten blieb.
-- **Praxis** - 14 Skript-Sitzungen lieferten Beweise für sieben von acht getesteten Effekten. Der Schutzeffekt der Verbündeten wurde nicht bestätigt.
+- **Paketintegrität** — sechs ausführbare <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Dateien stimmten mit den jeweiligen Build-Ergebnissen überein. Für 1.00 gibt es vier eigene ausführbare Dateien. Bei 1.02 decken zwei Dateien alle vier Editionen ab, eine für die <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USA und eine gemeinsame für die übrigen drei.
+- **Operation 1** — PCSB00232 1.02 wurde mit einem isolierten Profil getestet. Geprüft wurden Tastatur, Maus, die Overlay-Taste und Änderungen an den Anzeigeeinstellungen.
+- **Gespeicherte Profileinstellungen** — nach dem Neustart wurden Sichtfeld, Lautstärke und Anzeigemodus im Launcher und im Spiel geprüft.
+- **Ton** — die <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Audioausgabe wurde aufgezeichnet, während Dialoge, Effekte und Menümusik einzeln stummgeschaltet wurden. Die subjektive Hörqualität wurde nicht beurteilt.
+- **Leistungsanzeige** — geprüft wurden „FPS“, „Detailliert“, „Bildabstände“, „System“, „Kompakt“ und „Aus“. Der Tastenhinweis verschwand wie vorgesehen, während die Leistungsanzeige sichtbar blieb.
+- **Trophäen** — eine offline freigeschaltete Bronzetrophäe blieb nach dem Neustart erhalten.
+- **Training** — in 14 skriptgesteuerten Sitzungen gab es Hinweise auf sieben der acht getesteten Effekte. Der Schutz von Verbündeten ließ sich nicht bestätigen.
 
-Dieses Protokoll zeichnet Änderungen an internen Versionen auf. Noch ist keine öffentliche Version verfügbar.
+Dieses Protokoll dokumentiert Änderungen an internen Versionen. Eine öffentliche Version ist noch nicht verfügbar.

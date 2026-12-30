@@ -1,4 +1,4 @@
-Poziom,Wersja,Numer wpisu,Klatki,FPS,Średnia (ms),P95 (ms),P99 (ms),Klatki w limicie czasu,GPU 3D %,RSS MiB
+Poziom,Wersja,Kolejność wejścia do misji,Klatki,FPS,Średnia (ms),P95 (ms),P99 (ms),Klatki w limicie czasu,"Obciążenie GPU 3D, %",RSS MiB
 Mission_01,Bazowa,1,240,12.391,80.703,93.741,116.735,0,98.515,2574.602
 Mission_01,Zaktualizowana,1,240,12.411,80.571,98.072,118.321,0,98.493,2633.952
 Mission_11,Zaktualizowana,2,240,16.143,61.947,85.839,121.439,3,98.92,2563.998

@@ -27,11 +27,11 @@ Pantalla,VSync límite de fotogramas,Pantalla,Mantén fijos el objetivo de FPS y
 Pantalla,Auto pantalla principal monitor fijar,Pantalla,Auto usa la pantalla principal de Windows durante la partida. Selecciona una pantalla por su nombre para seguir usándola.
 Lanzador,Black Standard música menú silenciar reintentar desplazarse forma de onda táctil,Pantalla de inicio → Reproductor de música,Pulsa el disco para pausar o volver a intentarlo. Usa el altavoz para silenciar la música. Arrastra la forma de onda con un dedo o sitúa el foco en ella y pulsa una tecla de dirección para avanzar o retroceder un segundo.
 Lanzador,Boosty QR donación apodo,Pantalla de inicio → Panel de colaboradores,"Cuando se haya cargado la lista, amplía el panel para buscar un apodo o ir a un grupo."
-HUD,diseño posición cuadrícula,Editor HUD,"Selecciona Operaciones, Contrarreloj o Enemigos. Elige una escena y arrastra un elemento por la cuadrícula."
-HUD,visibilidad falta indicación,Editor HUD,Comprueba el icono del ojo y activa el evento correspondiente en el juego.
-HUD,preajuste favorito,Editor HUD,Usa la estrella para marcar favoritos. Compara los diseños antes de guardar un preajuste.
-HUD,guardar restaurar favorito diseño posición panel,Editor HUD,Vuelve a abrir el mismo perfil. Comprueba el preajuste guardado con ese nombre y el panel flotante antes de sobrescribir un diseño.
-HUD,restablecer preajuste activo restaurar diseño,Editor HUD,Comprueba el preajuste y el perfil seleccionados antes de restablecerlos. Cambiar los favoritos no afecta a la visibilidad.
+HUD,diseño posición cuadrícula,Editor del HUD,"Selecciona Operaciones, Contrarreloj o Enemigos. Elige una escena y arrastra un elemento por la cuadrícula."
+HUD,visibilidad falta indicación,Editor del HUD,Comprueba el icono del ojo y activa el evento correspondiente en el juego.
+HUD,preajuste favorito,Editor del HUD,Usa la estrella para marcar favoritos. Compara los diseños antes de guardar un preajuste.
+HUD,guardar restaurar favorito diseño posición panel,Editor del HUD,Vuelve a abrir el mismo perfil. Comprueba el preajuste guardado con ese nombre y el panel flotante antes de sobrescribir un diseño.
+HUD,restablecer preajuste activo restaurar diseño,Editor del HUD,Comprueba el preajuste y el perfil seleccionados antes de restablecerlos. Cambiar los favoritos no afecta a la visibilidad.
 Controles,ratón rueda desplazamiento,Controles,Ambos sentidos de giro de la rueda comparten una asignación. El clic central es una entrada independiente.
 Controles,mando gamepad iconos símbolos,Controles,"Elige los símbolos de Gaming Station, Play Box o Portable Console según las indicaciones que prefieras ver en pantalla."
 Controles,Auto teclado mando cambio,Controles,Usa Auto para que las indicaciones se adapten al dispositivo activo.
@@ -56,11 +56,11 @@ Trucos,práctica 1.02 partida guardada temporal trofeos,Trucos → Jugar,"Usa la
 Trucos,volver partida normal aliados invulnerables,Trucos → Jugar,"Sal de la práctica, desactiva todos los modificadores de combate, incluido Aliados invulnerables, y vuelve a seleccionar Jugar."
 Trucos,editar registros misión estrellas puntuaciones tiempos trofeos,Trucos,Las modificaciones directas se conservan. Exporta primero el perfil. Al restaurar un valor guardado puedes sustituir un resultado más reciente.
 Trucos,entrenamiento invitación repetir,Trucos → Ofrecer siempre el entrenamiento,Activa la invitación para repetir el entrenamiento sin restablecer tu perfil.
-Configuración del juego,software del sistema actualización parche juego,Configuración del juego,Comprueba por separado la versión del juego y el archivo PUP de Sony. Una actualización del firmware no sustituye a un parche del juego.
-Configuración del juego,ID del título actualización parche,Configuración del juego,Usa el parche 1.02 que corresponda al ID del título del juego base 1.00.
+Preparar juego,software del sistema actualización parche juego,Preparar juego,Comprueba por separado la versión del juego y el archivo PUP de Sony. Una actualización del firmware no sustituye a un parche del juego.
+Preparar juego,ID del título actualización parche,Preparar juego,Usa el parche 1.02 que corresponda al ID del título del juego base 1.00.
 Interfaz,idioma menú muestra de voz trofeos indicación omitir,Ventana principal,La interfaz en ruso usa una muestra de voz en ruso. Los demás idiomas usan la muestra en inglés.
-Configuración del juego,idioma diálogos vídeos inglés región,Configuración del juego,Comprueba que el ID del título coincida con el de tu copia y elige un idioma disponible en el juego antes de seleccionar Comprobar y aplicar.
-Configuración del juego,firmware 3.74 PUP,Configuración del juego,Pulsa Descargar o selecciona un archivo PUP de Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la versión 3.74.
-Configuración del juego,shaders Jugar no disponible,Configuración del juego,Selecciona Comprobar y aplicar si hay cambios pendientes o Comprobar para revisar la configuración actual. Termina de preparar los shaders. Lee los pasos restantes debajo de Jugar.
-Configuración del juego,cambiar edición instalada idioma región,Configuración del juego,Elige una edición instalada y un idioma. Selecciona Comprobar y aplicar y comprueba que los shaders estén listos. El perfil recuerda tu selección.
-Configuración del juego,PUP orden importación parche paquete,Configuración del juego,"Selecciona los archivos en cualquier orden. Si se incluye el PUP, se instala primero. El juego base se instala antes que la actualización correspondiente."
+Preparar juego,idioma diálogos vídeos inglés región,Preparar juego,Comprueba que el ID del título coincida con el de tu copia y elige un idioma disponible en el juego antes de seleccionar Comprobar y aplicar.
+Preparar juego,firmware 3.74 PUP,Preparar juego,Pulsa Descargar o selecciona un archivo PUP de Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la versión 3.74.
+Preparar juego,shaders Jugar no disponible,Preparar juego,Selecciona Comprobar y aplicar si hay cambios pendientes o Comprobar para revisar la configuración actual. Termina de preparar los shaders. Lee los pasos restantes debajo de Jugar.
+Preparar juego,cambiar edición instalada idioma región,Preparar juego,Elige una edición instalada y un idioma. Selecciona Comprobar y aplicar y comprueba que los shaders estén listos. El perfil recuerda tu selección.
+Preparar juego,PUP orden importación parche paquete,Preparar juego,"Selecciona los archivos en cualquier orden. Si se incluye el PUP, se instala primero. El juego base se instala antes que la actualización correspondiente."

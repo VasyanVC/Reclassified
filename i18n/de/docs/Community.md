@@ -4,28 +4,28 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🛟 Fehlerbehebung](README.md#fehlerbehebung)</sub>
 
-Verwenden Sie [Diskussionen](https://github.com/VasyanVC/Reclassified/discussions) für Fragen und Ideen oder Probleme für einen bestimmten Fehler oder eine Feature-Anfrage. · [Support](../SUPPORT.md#fehler-nach-symptom-suchen) · [Themen](../SUPPORT.md#meldeformular-auswählen)
+Lies zuerst den Abschnitt „[Support](../SUPPORT.md#fehler-nach-symptom-suchen)“. Nutze [Discussions](https://github.com/VasyanVC/Reclassified/discussions) für Fragen und Ideen und [Issues](../SUPPORT.md#meldeformular-auswählen) für konkrete Fehler oder Funktionswünsche.
 
 ## Einen Kanal auswählen
 
-| Was Sie tun möchten | Wohin zu gehen | Welche Angaben gehören in die Meldung? |
+| Dein Anliegen | Anlaufstelle | Welche Angaben gehören in die Meldung? |
 | --- | --- | --- |
-| 🗺️ Nach einer geplanten Portierung fragen | [Roadmap für die Plattform](ROADMAP.md#reihenfolge-der-plattformen) | Überprüfen Sie zuerst den Status. Beschreiben Sie für eine neue Idee, was Sie auf diesem Gerät tun möchten. |
-| 💬 Hilfe zur Einrichtung oder zu einem Profil erhalten | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | Eine einzige Frage, der Leitfaden, den Sie verwendet haben und der letzte Schritt, der funktioniert hat |
-| 💡 Vergleichen Sie mögliche Verbesserungen | [Ideen](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | Der Spieler braucht, Alternativen und einen Kompromiss |
-| 📊 HUD-Layout, Einstellungen oder Messwert teilen | [Projekte vorstellen](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Einstellungen im Text, der Szene, dem Ergebnis und etwaigen Einschränkungen |
-| 🐞 Beschreiben Sie einen Fehler oder eine Regression | [Themen](../SUPPORT.md#meldeformular-auswählen) | Der erste Fehler, erwartetes Verhalten und betroffene Version, falls bekannt |
-| 🛠️ Vorschlag für eine spezifische Änderung | [Funktionswunsch](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | Ein konkretes Ergebnis und eine Möglichkeit, es zu überprüfen |
+| 🗺️ Nach einer geplanten Portierung fragen | [Entwicklungsplan für die Plattformen](ROADMAP.md#reihenfolge-der-plattformen) | Prüfe zuerst den aktuellen Stand. Beschreibe bei einer neuen Idee, was du auf dem Gerät tun möchtest. |
+| 💬 Hilfe zur Einrichtung oder zu einem Profil erhalten | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | Eine konkrete Frage, die verwendete Anleitung und der letzte erfolgreiche Schritt |
+| 💡 Verbesserungsmöglichkeiten vergleichen | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | Bedarf aus Spielersicht, Alternativen und ein möglicher Zielkonflikt |
+| 📊 HUD-Layout, Einstellungen oder Messwert teilen | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | Einstellungen in Textform, Szene, Ergebnis und etwaige Einschränkungen |
+| 🐞 Einen Fehler oder eine Regression beschreiben | [Issues](../SUPPORT.md#meldeformular-auswählen) | Erster Fehler, erwartetes Verhalten und, falls bekannt, betroffener Build |
+| 🛠️ Eine konkrete Änderung vorschlagen | [Funktionswunsch](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | Ein konkretes Ergebnis und eine Möglichkeit, es zu überprüfen |
 
-Markieren Sie in Q&A die Antwort, die Ihr Problem gelöst hat, als Antwort. Wenn eine Idee zu einer konkreten Anfrage wird, öffnen Sie ein einzelnes Problem und verlinken Sie auf die Diskussion. Für einen vermuteten Defekt, fügen Sie neue Beweise für das bestehende Problem, wenn möglich. Befolgen Sie die Sicherheitspolitik für private Anliegen. · [Sicherheitsrichtlinie](../SECURITY.md)
+Markiere in Q&A den Beitrag, der dein Problem gelöst hat, als Antwort. Wird aus einer Idee ein konkreter Wunsch, eröffne ein einziges Issue und verlinke die Diskussion. Ergänze bei einem vermuteten Fehler nach Möglichkeit das bestehende Issue um neue Beobachtungen. Beachte bei vertraulichen Anliegen die [Sicherheitsrichtlinie](../SECURITY.md).
 
 ## Beispiele
 
-**Q&A** · „Wie behalte ich meine HUD-Voreinstellung beim Umzug in eine andere PC? Erwähnen Sie, ob Sie das Profil exportiert und dieselbe Edition ausgewählt haben. Überprüfen Sie die Transferanleitung vor dem Posten. Halten Sie den ZIP privat. · [Anleitung zur Übertragung lesen](Profiles.md)
+**Q&A** · „Wie behalte ich beim Wechsel auf einen anderen PC meine HUD-Voreinstellung?“ Gib an, ob du das Profil exportiert und dieselbe Edition gewählt hast. Lies vor dem Posten die [Anleitung zur Übertragung](Profiles.md). Gib das ZIP-Archiv nicht weiter.
 
-**Ideen** · „Welche Änderungen sollte eine Layoutvorschau hervorheben? Erläutern Sie die Aufgabe und vergleichen Sie Optionen, bevor Sie eine bestimmte Implementierung anfordern.
+**Ideas** · „Welche Änderungen sollte die Layoutvorschau hervorheben?“ Beschreibe die Aufgabe und vergleiche die Möglichkeiten, bevor du um eine bestimmte Umsetzung bittest.
 
-**Projekte vorstellen** · „Ich habe Compact und Frame Pacing in derselben Szene verglichen. Listen Sie die beiden Konfigurationen, die Anzeigeskala und das, was lesbar geblieben ist, auf. Für ein Performance-Ergebnis folgen Sie der [Vergleichsmethode](Comparison.md). Ein kurzer Test auf einer Maschine sagt nicht jedes System voraus.
+**Show and tell** · „Ich habe in derselben Szene die Ansichten ‚Kompakt‘ und ‚Bildabstände‘ verglichen.“ Nenne beide Konfigurationen und die Anzeigeskalierung und beschreibe, was lesbar blieb. Nutze für Leistungsmessungen die [Vergleichsmethode](Comparison.md). Ein kurzer Test auf einem PC erlaubt keine Vorhersage für alle Systeme.
 
 [Offene Vorschläge prüfen](Feedback.md#verbesserung-vorschlagen) · [Fehler melden](Reports.md) · [Sprachfeedback](Feedback.md#ein-sprachproblem-melden)
 
@@ -33,32 +33,32 @@ Markieren Sie in Q&A die Antwort, die Ihr Problem gelöst hat, als Antwort. Wenn
 
 **[Testergebnisse durchsuchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+sort%3Aupdated-desc)** · [Dokumentierten Testumfang prüfen](Setup.md#eigene-spielkopie-auswählen) · [Testverlauf ansehen](../CHANGELOG.md#testergebnisse)
 
-Wählen Sie Ihre Edition und Version in der Setup-Anleitung aus. Überprüfen Sie zuerst einen vorhandenen Bericht. Wählen Sie ein Testergebnis freigeben, um eine erfolgreiche Sitzung oder eine Teilprüfung aufzuzeichnen. Bestätigen Sie den Titel ID und die Version im Formular und beenden Sie den vorgeschlagenen Titel mit der Szene oder Aktion. · [Aufstellführung](Setup.md#eigene-spielkopie-auswählen)
+Wähle in der [Anleitung zur Einrichtung](Setup.md#eigene-spielkopie-auswählen) deine Edition und Version. Suche zuerst nach vorhandenen Meldungen. Wähle „Ein Testergebnis teilen“, um eine erfolgreiche Sitzung oder eine Teilprüfung zu dokumentieren. Bestätige im Formular die Titel-ID und Version und ergänze den vorgeschlagenen Titel um die Szene oder Aktion.
 
 ### Welche Testphase sollte ich wählen?
 
-Wählen Sie den am weitesten entfernten Punkt, den Sie persönlich beobachtet haben. Ein kurzer Test ist nützlich, auch wenn Sie nach Wahl stehen bleiben.
+Wähle die am weitesten fortgeschrittene Phase, die du selbst beobachtet hast. Auch ein kurzer Test hilft, selbst wenn du ihn freiwillig beendet hast.
 
-| Was Sie bestätigt haben | Im Formular auswählen | Berichte |
+| Was du bestätigt hast | Im Formular auswählen | Meldungen |
 | --- | --- | --- |
-| Der Launcher öffnete oder überprüfte die Dateien | **Nur Launcher oder Setup** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Launcher+or+setup+only%22+sort%3Aupdated-desc) |
-| Der eigene Titelbildschirm oder das Menü des Spiels erschien | **Titelbildschirm oder Menüs** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Title+screen+or+menus%22+sort%3Aupdated-desc) |
-| Sie könnten den Charakter in einer Mission oder einem Modus steuern | **Eingetretene Mission oder Art** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+entered%22+sort%3Aupdated-desc) |
-| Sie haben das Ende einer Mission oder eines Modus erreicht | **Mission oder Modus abgeschlossen** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+completed%22+sort%3Aupdated-desc) |
-| Sie haben die gesamte Kampagne mit dieser Edition und Version abgeschlossen | **Vollständige Kampagne abgeschlossen** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
-| Sie haben eine separate Funktion überprüft, z. B. eine Profilübertragung | **Sonstige Kontrollen** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
+| Der Launcher wurde geöffnet oder hat die Dateien geprüft | **Launcher or setup only** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Launcher+or+setup+only%22+sort%3Aupdated-desc) |
+| Der Titelbildschirm oder ein Menü des Spiels war sichtbar | **Title screen or menus** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Title+screen+or+menus%22+sort%3Aupdated-desc) |
+| Du konntest die Spielfigur in einer Mission oder einem Modus steuern | **Mission or mode entered** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+entered%22+sort%3Aupdated-desc) |
+| Du hast das Ende einer Mission oder eines Modus erreicht | **Mission or mode completed** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+completed%22+sort%3Aupdated-desc) |
+| Du hast die gesamte Kampagne mit dieser Edition und Version abgeschlossen | **Full campaign completed** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
+| Du hast eine einzelne Funktion wie die Profilübertragung geprüft | **Other check** | [Suchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
 
-<sub>Jede suche sucht nach dem stufennamen in offenen und geschlossenen kompatibilitätsberichten. Fügen Sie Ihren Titel ID und die Version (z. B. <code>PCSB00232 1.02</code>) hinzu, um die Ergebnisse einzugrenzen. Eine leere Suche bedeutet, dass keine übereinstimmenden Berichte gefunden wurden.</sub>
+<sub>Die Suche erfasst den Namen der jeweiligen Testphase in offenen und geschlossenen Kompatibilitätsmeldungen. Ergänze deine Titel-ID und Version (z. B. <code>PCSB00232 1.02</code>), um die Treffer einzugrenzen. Eine leere Ergebnisliste bedeutet, dass keine passenden Meldungen gefunden wurden.</sub>
 
-*Beispiel* · „Ich trat in Operation 1 ein, bewegte mich herum und hielt an. Ich habe die Sitzung dort beendet. Wählen Sie Mission oder den eingegebenen Modus und geben Sie an, wo Sie aufgehört haben.
+*Beispiel* · „Ich habe Operation 1 gestartet, mich bewegt und das Spiel pausiert. Dort habe ich die Sitzung beendet.“ Wähle „Mission or mode entered“ und gib an, wo du aufgehört hast.
 
-Wenn ein Defekt bereits einen Thread hat, antworten Sie dort. Um einen neuen Fehler zu melden, verwenden Sie die Bugformulare. Die Anmerkungen der Gemeinschaft ändern nicht automatisch die Tabelle über die geprüfte Kompatibilität. · [Antwort dort](Reports.md#kommentar-zur-nachverfolgung-kopieren) · [Bug-Formen](../SUPPORT.md#meldeformular-auswählen) · [geprüfte Kompatibilitätstabelle](Compatibility.csv)
+Gibt es zu einem Fehler schon eine Diskussion, [antworte dort](Reports.md#vorlage-für-eine-rückmeldung-kopieren). Nutze für neue Fehler die [Meldeformulare für Fehler](../SUPPORT.md#meldeformular-auswählen). Beobachtungen aus der Community ändern die [geprüfte Kompatibilitätstabelle](Compatibility.csv) nicht automatisch.
 
 ## Berichtsvorlage
 
-**Wählen Sie das richtige Format.** Verwenden Sie diesen Entwurf für Beobachtungen. Für einen gemessenen Vergleich notieren Sie beide Läufe. Für private Informationen, folgen Sie der Sicherheitspolitik. · [Aufzeichnen beider Läufe](Comparison.md#zwei-testläufe-vergleichen) · [Sicherheitsrichtlinie](../SECURITY.md)
+**Wähle das passende Format.** Nutze diesen Entwurf für Beobachtungen. Für einen Messvergleich [dokumentiere beide Durchläufe](Comparison.md#zwei-testläufe-vergleichen). Bei vertraulichen Angaben gilt die [Sicherheitsrichtlinie](../SECURITY.md).
 
-Kopieren Sie den Text, entfernen Sie irrelevante Zeilen und überprüfen Sie ihn, bevor Sie ihn teilen.
+Kopiere den Text, streiche nicht benötigte Zeilen und prüfe ihn vor der Weitergabe.
 
 ```text
 Build, Titel-ID und Spielversion
@@ -70,11 +70,11 @@ Erwartetes und tatsächliches Ergebnis
 Anzahl der Wiederholungen, FPS und Bildzeit
 ```
 
-Ausschließen von Spieldateien, Updates, Schlüsseln, Firmware, Speicher-Dumps, übersetztem Code, Archiven und persönlichen Pfaden. Überprüfen Sie die Ecken von Screenshots auf Benachrichtigungen und Kontonamen.
+Lass Spieldateien, Updates, Schlüssel, Firmware, Speicherabbilder, übersetzten Code, Spielstandarchive und persönliche Pfade weg. Prüfe die Ecken von Screenshots auf Benachrichtigungen und Kontonamen.
 
 ---
 
-[Erste Schritte](../README.md#erste-schritte) · [Beitragsleitlinien](../CONTRIBUTING.md) · [Sicherheitsrichtlinie](../SECURITY.md)
+[Erste Schritte](../README.md#erste-schritte) · [Hinweise zur Mitarbeit](../CONTRIBUTING.md) · [Sicherheitsrichtlinie](../SECURITY.md)
 
 ---
 

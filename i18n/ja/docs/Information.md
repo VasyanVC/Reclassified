@@ -53,7 +53,7 @@
 | [初回設定とカスタマイズ](Installation.md#初回設定とカスタマイズ) | プロフィールを作成し、中断したセットアップを再開します。 |
 | [プロジェクトの目的と配布条件](Projects.md#プロジェクトの目的と配布条件) | 他のゲームでこのランタイムを使えない理由を確認します。 |
 | [作者への任意の支援](Projects.md#作者への任意の支援) | 作者本人であることを確認し、支援者一覧で自分の名前を探します。 |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11、Windows 10、PC の設定](Installation.md#windows-11windows-10pc-の設定) | パッケージに含まれるものと、別途用意するものを確認します。 |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10、PC の設定](Installation.md#windows-11windows-10pc-の設定) | パッケージに含まれるものと、別途用意するものを確認します。 |
 | [プロジェクトのメンテナンスとアップデート](Projects.md#プロジェクトのメンテナンスとアップデート) | ビルドを切り替える前にプロフィールをバックアップします。 |
 | [お手持ちのゲームとシステムソフトウェア](Installation.md#お手持ちのゲームとシステムソフトウェア) | インストール済みのファイルを確認し、作業用コピーの保存先を調べます。 |
 | [メインメニューと起動の流れ](Installation.md#メインメニューと起動の流れ) | 「プレイ」を選べない理由や、メニュー音楽の再生位置を変える方法を確認します。 |
@@ -130,7 +130,7 @@
 | [メモリ、システムコール、互換性](TECHNOLOGY.md#メモリシステムコール互換性) | ゲームが使うサービスをランタイムが提供する仕組みを確認します。 |
 | [描画命令からフレームの生成まで](TECHNOLOGY.md#描画命令からフレームの生成まで) | ゲームが命令を出してから 1 フレームの画像が描画されるまでの流れをたどります。 |
 | [リバースエンジニアリングと静的再コンパイル](TECHNOLOGY.md#リバースエンジニアリングと静的再コンパイル) | コードの変換と元のソースコードの復元の違いを確認します。 |
-| [<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;仕組み](TECHNOLOGY.md#仕組み) | ビルド時に行う作業と、プレイヤーの PC で行う準備を区別します。 |
+| [仕組み](TECHNOLOGY.md#仕組み) | ビルド時に行う作業と、プレイヤーの PC で行う準備を区別します。 |
 | [コードの出所と開発ツール](TECHNOLOGY.md#コードの出所と開発ツール) | ランタイムやインターフェースの依存関係と、ビルドに必要なツールを確認します。 |
 | [ランチャー、HUD、ボタンの書体](TECHNOLOGY.md#ランチャーhudボタンの書体) | フォントの入手元と、代替フォントに切り替わる条件を確認します。 |
 | [調査したプロジェクトの比較](Projects.md#調査したプロジェクトの比較) | 参考にした資料と、プロジェクトで実際に使用するコンポーネントの違いを確認します。 |

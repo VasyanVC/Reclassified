@@ -4,66 +4,66 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primi-passi) › [Tutte le guide](README.md) › [📊 Test](README.md#test)</sub>
 
-[📊 Scegli un test registrato](Performance.md#scegli-un-test) · [🧮 Calcola su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](#calcola-su-github) · [🐞 Segnala una regressione](#quando-una-versione-presenta-una-regressione)
+[📊 Scegli un test documentato](Performance.md#scegli-un-test) · [🧮 Calcola su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](#calcola-su-github) · [🐞 Segnala una regressione](#quando-una-versione-presenta-una-regressione)
 
 ## Confronta due prove
 
-Nel test della batteria, solo Mission_01 ha risultati per entrambe le versioni. I retisti plugged-in coprono le missioni 1 e 7. Confrontare le prove della stessa missione utilizzando la stessa fonte di energia. Il test di ripetibilità Mission 7 ha una propria linea di base. · [prova della batteria](Performance.md#test-della-campagna-su-radeon) · [retisti plug-in](Performance.md#nuovi-test-con-alimentazione-da-rete) · [Mission 7 test di ripetibilità](Performance.md#ripetibilità-dei-risultati-della-missione-7)
+Nel [test a batteria](Performance.md#test-della-campagna-su-radeon) solo Mission_01 ha risultati per entrambe le build. Le [nuove prove con alimentazione da rete](Performance.md#nuovi-test-con-alimentazione-da-rete) riguardano le missioni 1 e 7. Confronta prove della stessa missione con la stessa alimentazione. Il [test di ripetibilità della missione 7](Performance.md#ripetibilità-dei-risultati-della-missione-7) ha un proprio riferimento.
 
-Utilizzare la stessa [edizione e patch](Editions.md), scena, posizione della fotocamera e sequenza di input. Cambiare una variabile. Per un confronto di versione mantenere le stesse impostazioni grafiche. Per un confronto delle impostazioni mantenere la stessa versione.
+Usa la stessa [edizione e patch](Editions.md), la stessa scena, la stessa inquadratura e la stessa sequenza di comandi. Cambia una sola variabile. Per confrontare due build mantieni le stesse impostazioni grafiche. Per confrontare due impostazioni usa la stessa build.
 
-| Domanda | Correre | Correre B | Registrazione |
+| Domanda | Prova A | Prova B | Dati da annotare |
 | --- | --- | --- | --- |
-| L'apertura dell'overlay aggiunge il carico? | Schermo titolo, pannello chiuso | Stesso schermo, Trofei aperto | CPU, GPU e memoria residente per gli stessi processi |
-| La navigazione influisce sul launcher? | Home, visibile | Passare le schede a un ritmo costante | Shell e tutti i processi <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 |
-| Una missione si e' fatta meno liscia? | Versione precedente | Versione più recente | Tempo medio FPS, 1% basso e p99 |
-| Un input ha smesso di rispondere? | Versione di lavoro | Versione sospetta | Impostazioni del profilo, dispositivo, azione assegnata e risultato osservato |
+| Aprire l’overlay aumenta il carico? | Schermata del titolo con pannello chiuso | Stessa schermata con la sezione Trofei aperta | CPU, GPU e memoria residente per gli stessi processi |
+| La navigazione influisce sul launcher? | Schermata iniziale visibile | Cambia scheda a ritmo costante | Shell e tutti i processi di <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 |
+| Una missione è diventata meno fluida? | Build precedente | Build più recente | FPS medi, 1% low e tempo per fotogramma al p99 |
+| Un comando ha smesso di rispondere? | Build funzionante | Build in cui sospetti il problema | Impostazioni del profilo, dispositivo, azione assegnata e risultato osservato |
 
 ### Ripeti la verifica
 
-1. Riavviare il profilo prima di cambiare le versioni. Utilizzare un profilo usa e getta per i test che potrebbero cambiare i progressi. Tieni i tuoi rinforzi privati.
-2. Scrivere la versione, ID del titolo, versione di gioco, driver, risoluzione, scala, frame cap, VSync e la modalità di potenza. Tieni visibile la finestra.
-3. Consentire la preparazione dell'ombrellone per finire. Eseguire il percorso una volta per riscaldarsi. Per un problema di prima corsa, registrare quel primo passaggio separatamente.
-4. Alternate A, B, A, B con finestre di campionamento uguali. Per il [test di sovrapposizione](Performance.md#impatto-delloverlay-sulle-prestazioni), saltare i primi quattro secondi dopo ogni toggle e campione circa dodici secondi.
-5. Tenere ogni risultato. Se la diffusione tra ripetizioni supera il cambiamento apparente, descrivere la variazione. Evitare un reclamo generale di velocità.
+1. Prima di cambiare build esegui un backup del profilo. Se il test potrebbe modificare i progressi, usa un profilo di prova temporaneo. Non condividere i backup.
+2. Annota build, ID del titolo, versione del gioco, driver, risoluzione, scala, limite FPS, VSync e modalità di alimentazione. Mantieni visibile la finestra.
+3. Attendi che termini la preparazione degli shader. Percorri una volta il tragitto prima delle misurazioni. Se il problema riguarda il primo avvio, registra separatamente questo primo passaggio.
+4. Alterna A, B, A, B usando intervalli di campionamento di uguale durata. Per il [test dell’overlay](Performance.md#impatto-delloverlay-sulle-prestazioni) ignora i primi quattro secondi dopo ogni apertura o chiusura e raccogli dati per circa dodici secondi.
+5. Conserva ogni risultato. Se le differenze tra ripetizioni superano il cambiamento apparente, descrivi la variabilità. Evita conclusioni generali sulla velocità.
 
 ## Calcola su GitHub
 
 Se hai accesso in scrittura e Actions è abilitato, apri Actions → Compare two runs → Run workflow. Il flusso di lavoro deve essere presente nel ramo predefinito. Seleziona un ramo attendibile. Il calcolo usa solo i numeri forniti e non avvia mai il gioco.
 
-1. Inserire una o più coppie. Ogni campo prende A, uno spazio, poi B. Utilizzare fino a otto cifre prima del punto decimale e fino a quattro punti decimali. Unità di omissione e migliaia di separatori. FPS e p99 devono essere positivi. CPU e GPU accettano 0–100, e la memoria accetta zero o più MiB. Lasciare le righe non misurate in bianco. Le persone con accesso al repository possono vedere input e log del flusso di lavoro. Inserisci solo le misure che intendi condividere.
-2. Per l'esempio del titolo, immettere <code>13.87 13.93</code> sotto GPU e <code>811.7 813.3</code> sotto memoria residente. · [esempio di schermo del titolo](Performance.md#impatto-delloverlay-sulle-prestazioni)
-3. Aprire l'esecuzione completata e leggere Riepilogo. L'esempio dà +0.06 pp e +1.6 MiB dalle figure visualizzate. Nessun problema o commento viene pubblicato automaticamente.
-4. Con i propri dati, scegliere Progetto di un confronto o Progetto di una regressione nel sommario. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub apre un modulo modificabile con le misure nel campo dei risultati. Confermare le unità, aggiungere identificatori di versione e conteggi di ripetizione, quindi rivedere il rapporto prima di presentare. Se il campo è vuoto, copiare la tabella dal sommario. Non sottoporre mai l'esempio come nuova osservazione.
+1. Inserisci una o più coppie. In ogni campo scrivi A, uno spazio e poi B. Usa al massimo otto cifre prima del punto decimale e quattro dopo. Ometti le unità e i separatori delle migliaia. FPS e p99 devono essere positivi. Per CPU e GPU sono ammessi valori da 0 a 100, per la memoria valori in MiB maggiori o uguali a zero. Lascia vuote le righe senza misurazioni. Chi ha accesso al repository potrebbe vedere i dati inseriti e i log del flusso di lavoro. Inserisci solo le misurazioni che vuoi condividere.
+2. Per l’[esempio della schermata del titolo](Performance.md#impatto-delloverlay-sulle-prestazioni) inserisci <code>13.87 13.93</code> nel campo della GPU e <code>811.7 813.3</code> in quello della memoria residente.
+3. Apri l’esecuzione completata e leggi Summary. Dai valori visualizzati nell’esempio si ottengono +0,06 pp e +1,6 MiB. Non viene pubblicata automaticamente alcuna segnalazione né alcun commento.
+4. Per usare i tuoi dati, scegli Draft a comparison o Draft a regression nel riepilogo. <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub apre un modulo modificabile con le misurazioni nel campo dei risultati. Conferma le unità, aggiungi gli identificativi delle build e il numero di ripetizioni, quindi rileggi la segnalazione prima di inviarla. Se il campo è vuoto, copia la tabella dal riepilogo. Non inviare mai l’esempio come se fosse una nuova osservazione.
 
-Senza l'accesso alla scrittura, utilizzare il [confronto delle prestazioni](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) o la [regressione dopo un aggiornamento](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) direttamente. · [Scegli un modulo](../SUPPORT.md#scegli-un-modulo-di-segnalazione) · [Calcolo manuale](#interpretare-i-dati).
+Se non hai accesso in scrittura, usa direttamente [Performance comparison](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) o [Regression after an update](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). [Scegli un modulo](../SUPPORT.md#scegli-un-modulo-di-segnalazione) · [Calcolo manuale](#interpretare-i-dati).
 
 ## Interpretare i dati
 
-Esempio della [missione 1](Performance.md#test-di-illuminazione-della-missione-1). Con la tracciatura off, la media FPS è passata da 14.32 a 15.24 mentre il tempo della cornice p95 è aumentato da 83.70 a 88.15 ms. Più fotogrammi al secondo in media possono ancora significare attese più lunghe per alcuni frame.
+Esempio dalla [missione 1](Performance.md#test-di-illuminazione-della-missione-1). Con il tracciamento disattivato, gli FPS medi sono saliti da 14,32 a 15,24, mentre il tempo per fotogramma al p95 è aumentato da 83,70 a 88,15 ms. Anche se in media vengono prodotti più fotogrammi al secondo, per alcuni l’attesa può aumentare.
 
-Sottratto A da B. A GPU lettura di 13.87% seguito da 13.93% modifiche di +0.06 punti percentuali. Un maggiore tempo di fotogramma p99 significa cornici più lente vicino alla coda. Un più alto 1% basso di solito indica la consegna più liscia. Con un tappo 60 FPS, confrontare entrambe le metriche anche quando la media rimane vicino a 60.
+Sottrai A da B. Se l’uso della GPU passa dal 13,87% al 13,93%, la variazione è di +0,06 punti percentuali. Un tempo per fotogramma più alto al p99 indica un rallentamento tra i fotogrammi più lenti. Un valore più alto di 1% low indica in genere una maggiore fluidità. Con un limite di 60 FPS confronta entrambe le metriche anche se la media resta vicina a 60.
 
-Utilizzare lo stesso denominatore CPU in tutto. Un processo che utilizza un nucleo logico completo legge il 100% in uno strumento per-core e circa 8.33% di una macchina da 12-thread. Inserire percentuali a livello di macchina per i confronti. Lasciare le metriche mancanti in bianco.
+Usa sempre lo stesso riferimento per l’utilizzo della CPU. Un processo che occupa per intero un core logico risulta al 100% in uno strumento che misura il singolo core e a circa l’8,33% su un computer con 12 thread. Per i confronti inserisci le percentuali rispetto all’intero sistema. Lascia vuote le metriche mancanti.
 
 ## Quando una versione presenta una regressione
 
-Una regressione è un comportamento che ha funzionato prima e non riesce ora. Registra l'ultima versione di lavoro che hai effettivamente testato e la prima versione fallita che hai testato. Se ci sono versioni non testate in mezzo, dire così. Se hai una sola versione, segnala un bug. · [segnalare un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
+Una regressione si verifica quando qualcosa che prima funzionava ora non funziona più. Indica l’ultima build funzionante e la prima con il problema tra quelle che hai effettivamente provato. Se non hai provato alcune versioni intermedie, specificalo. Se hai una sola build, [segnala un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
 
-**Esempio** — Un input lavorato sulla versione A e fermato sulla versione D. Se B e C non sono mai stati testati, segnala A come l'ultima versione di lavoro che hai provato e D come il primo fallimento che hai osservato. Lascia aperta la causa. Nessun downgrade o ripetizione di un passo rischioso è necessario.
+**Esempio** — un comando funzionava nella build A e ha smesso di funzionare nella D. Se non hai mai provato B e C, indica A come ultima build funzionante provata e D come prima build in cui hai osservato il problema. Non trarre conclusioni sulla causa. Non occorre tornare a una versione precedente né ripetere un’operazione rischiosa.
 
-[Ricerca di regressioni aperte](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Inviare una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Verificare una correzione segnalata](Reports.md#verificare-una-correzione-segnalata)
+[Cerca regressioni aperte](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) · [Segnala una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) · [Verificare una correzione segnalata](Reports.md#verificare-una-correzione-segnalata)
 
-| Campo di segnalazione | Includere |
+| Campo della segnalazione | Cosa includere |
 | --- | --- |
-| Ambiente | ID del titolo, patch, OS, CPU, GPU, RAM, modalità driver e potenza |
-| A e B | Costruire gli identificatori, il singolo cambiamento e qualsiasi gap non testato |
-| Passi | Scena, impostazioni, azioni, comportamento atteso e reale |
-| Prove | Per un bug funzionale, descrivere il primo cambiamento visibile. Per un benchmark, includere ripetizioni, unità, durata di campionamento e portata di processo. |
+| Ambiente | ID del titolo, patch, sistema operativo, CPU, GPU, RAM, driver e modalità di alimentazione |
+| A e B | Identificativi delle build, unica modifica ed eventuali versioni intermedie non provate |
+| Passaggi | Scena, impostazioni, azioni, comportamento atteso e reale |
+| Riscontri | Per un errore funzionale descrivi il primo cambiamento visibile. Per un benchmark indica ripetizioni, unità di misura, durata del campionamento e processi inclusi. |
 
 Rimuovi i percorsi privati e i nomi degli account. Non allegare mai contenuti di gioco, firmware, chiavi, salvataggi o dump di memoria.
 
-[Misure registrate](Performance.md) · [Cronologia dei test](../CHANGELOG.md) · [Assistenza](../SUPPORT.md)
+[Misurazioni registrate](Performance.md) · [Cronologia dei test](../CHANGELOG.md) · [Assistenza](../SUPPORT.md)
 
 ---
 

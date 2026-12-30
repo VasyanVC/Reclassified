@@ -4,25 +4,25 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primeros-pasos) › [Todas las guías](README.md) › [🛟 Solución de problemas](README.md#solución-de-problemas)</sub>
 
-**Un error puede valer la pena reportar incluso si sucedió sólo una vez.** Si el progreso parece faltar, deténgase antes de sobrescribir un guardado, importar una copia de seguridad o restablecer un perfil. Preserve una copia privada separada si es posible. No se arriesgue a perder datos para reproducir un error.
+**Un error puede merecer un informe aunque solo haya ocurrido una vez.** Si parece faltar parte del progreso, detente antes de sobrescribir una partida guardada, importar una copia de seguridad o restablecer un perfil. Si puedes, conserva una copia privada aparte. No arriesgues tus datos para reproducir un error.
 
-[Informar de un error](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Elija un formulario de informe](../SUPPORT.md#elegir-un-formulario-de-incidencias) · [Orientación sobre seguridad privada](../SECURITY.md)
+[Informar de un error](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Elegir un formulario de informe](../SUPPORT.md#elegir-un-formulario-de-incidencias) · [Cómo notificar problemas de seguridad en privado](../SECURITY.md)
 
-[Compruebe los límites conocidos](Feedback.md#límites-conocidos-y-pruebas-pendientes) · [Informar de un texto incorrecto](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Proponer un cambio](Feedback.md#proponer-una-mejora)
+[Consultar las limitaciones conocidas](Feedback.md#límites-conocidos-y-pruebas-pendientes) · [Informar de un texto incorrecto](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Proponer un cambio](Feedback.md#proponer-una-mejora)
 
-[Proteger un guardado existente](Profiles.md#progreso-perdido) · [Haga una pregunta](Community.md#elegir-un-canal)
+[Proteger una partida guardada](Profiles.md#progreso-perdido) · [Hacer una pregunta](Community.md#elegir-un-canal)
 
 [Verificar una corrección anunciada](#verificar-una-corrección-anunciada) · [Copiar un comentario de seguimiento](#copiar-un-comentario-de-seguimiento)
 
 ## Buscar un informe existente
 
-Busque un síntoma distintivo o el nombre del menú afectado. En las [listas de verificación de edición](Setup.md#elige-tu-copia), Esta versión busca su ID del título y parche juntos. Elija Todas las versiones para buscar por ID del título solo. Ambas búsquedas incluyen temas cerrados y trabajo sin etiquetas.
+Busca un síntoma distintivo o el nombre del menú afectado. En las [listas de comprobación por edición](Setup.md#elige-tu-copia), Esta versión busca juntos el ID del título y el parche. Elige Todas las versiones para buscar solo por ID del título. Ambas búsquedas incluyen incidencias cerradas y funcionan sin etiquetas.
 
-<details><summary>Examine los informes por área</summary>
+<details><summary>Consultar informes por área</summary>
 
-Elige una zona para ver primero los problemas más recientes actualizados. Estos filtros usan etiquetas. Para informes antiguos o un repositorio sin etiquetas, busque todos los problemas por síntoma en su lugar.
+Elige un área para ver primero las incidencias actualizadas más recientemente. Estos filtros usan etiquetas. Para buscar informes antiguos o en un repositorio sin etiquetas, busca en todas las incidencias por síntoma.
 
-| Zona | Abierto | Cerrado |
+| Área | Abierto | Cerrado |
 | --- | --- | --- |
 | Configuración e inicio | [Abierto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [Cerrado](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
 | Gráficos y HUD | [Abierto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [Cerrado](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
@@ -39,83 +39,83 @@ Elige una zona para ver primero los problemas más recientes actualizados. Estos
 | Qué encontrar | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
 | Todos los informes, incluidos los cerrados | [Buscar en todas las incidencias](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
-| Informes marcados como errores | [Abrir errores](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Insectos cerrados](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
+| Informes marcados como errores | [Errores abiertos](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Errores cerrados](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
 | Por edición | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
-| Regresos por título | [Abierto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Cerrado](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Cómo comparar versiones](Comparison.md#cuando-una-versión-presenta-una-regresión) |
-| Problemas que has abierto | [Mis informes](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) cuando se firmaron |
+| Regresiones por título | [Abierto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Cerrado](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Cómo comparar versiones](Comparison.md#cuando-una-versión-presenta-una-regresión) |
+| Incidencias que abriste | [Mis informes](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) al iniciar sesión |
 
-- **El mismo problema, aún abierto.** Añada un comentario con la versión, edición y un detalle de la falta de hilo. Use Suscribirse para seguir las actualizaciones.
-- **Informe cerrado.** Lea el comentario de cierre. Un cierre puede significar un duplicado, una decisión o una solución. Si una versión posterior lo trae de vuelta, reporte una regresión y haga referencia al tema anterior. · [informar de una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- **No hay coincidencia.** Usar un problema por problema. Un accidente y una falla de audio separada pertenecen a diferentes informes.
+- **El mismo problema sigue abierto.** Añade un comentario con la compilación, la edición y algún detalle que falte en el hilo. Usa Subscribe para recibir novedades.
+- **Informe cerrado.** Lee el comentario de cierre. Puede tratarse de un duplicado, una decisión o una corrección. Si reaparece en una versión posterior, [informa de una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) y cita la incidencia anterior.
+- **Sin coincidencias.** Abre una incidencia por problema. Un cierre inesperado y un fallo de audio independiente requieren informes distintos.
 
-<sub>¿Prueba una versión sin reportar un defecto? Encuentre los resultados por etapa de prueba o comparta sus observaciones. · [Encontrar resultados por etapa de prueba](Community.md#qué-etapa-de-prueba-debería-elegir) · [compartir sus observaciones](Community.md#compartir-un-resultado-de-compatibilidad)</sub>
+<sub>¿Estás probando una versión sin informar de un error? [Busca resultados por etapa de prueba](Community.md#qué-etapa-de-prueba-debería-elegir) o [comparte tus observaciones](Community.md#compartir-un-resultado-de-compatibilidad).</sub>
 
 ## ¿Funcionaba antes?
 
-- **Sólo una versión probada** — Reportar un error. Una sola ocurrencia es suficiente. · [Informar de un error](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
-- **Una versión anterior funcionó** — Informe una regresión. Dar las últimas versiones de trabajo y fallas más tempranas que usaste. No se requiere ningún parámetro de referencia. · [Informar de una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- **Sólo un entorno cambió** — Compare las mediciones si tiene pruebas comparables. Para una discusión sobre las preferencias, utilice Mostrar y contar. · [Comparar mediciones](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) · [Show and tell](Community.md#elegir-un-canal)
+- [Solo has probado una versión — informa de un error. Basta con que haya ocurrido una vez](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+- **Funcionaba en una versión anterior** — [informa de una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Indica la última versión que probaste con éxito y la primera en la que observaste el fallo. No hace falta medir el rendimiento.
+- **Solo cambió un ajuste** — [compara las mediciones](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) si las pruebas son comparables. Para hablar de preferencias, usa [Show and tell](Community.md#elegir-un-canal).
 
-Mantenga un problema por síntoma. Si una actualización coincidió con un controlador o cambio de configuración, mencione ambas cosas. Nunca se corre el riesgo de guardar o reinstalar una versión anterior únicamente para completar un informe.
+Mantén una sola incidencia por síntoma. Si una actualización coincidió con un cambio de controlador o de ajustes, menciona ambos. Nunca arriesgues tus partidas guardadas ni reinstales una versión anterior solo para completar un informe.
 
-<details><summary>📆 Ejemplo de una regresión con una brecha en las pruebas</summary>
+<details><summary>📆 Ejemplo de regresión con una versión intermedia sin probar</summary>
 
 | Compilación | Observación |
 | --- | --- |
-| A | El preset HUD cargado correctamente. |
-| B | No está probado. |
-| C | El mismo preset cargado con un elemento perdido. |
+| A | El preajuste del HUD se cargó correctamente. |
+| B | No se probó. |
+| C | El mismo preajuste se cargó sin uno de sus elementos. |
 
-Introduzca A como la última versión de trabajo y C como la versión de fallo más temprana que probó. El cambio podría haber ocurrido en B o C. Si sólo sabes las fechas, dalas en su lugar. Mantenga el preset guardado privado.
+Indica A como la última versión que funcionó y C como la primera que probaste en la que se produjo el fallo. El cambio pudo ocurrir en B o en C. Si solo conoces las fechas, indícalas en su lugar. Mantén en privado el preajuste guardado.
 
 </details>
 
-**¿Escribir fuera de línea?** Elija su [edición y versión](Setup.md#elige-tu-copia), amplíe Copia un informe de error para esta versión y copie el bloque en una nota privada. Cuando vuelvas en línea, busca el síntoma antes de enviar. No se necesita acceso a Acciones.
+**¿Escribes sin conexión?** Elige tu [edición y versión](Setup.md#elige-tu-copia), despliega Copiar un informe de error para esta versión y copia el bloque en una nota privada. Cuando recuperes la conexión, busca el síntoma antes de enviar el informe. No necesitas acceso a Actions.
 
 ## Qué incluir
 
-**¿Cambió de escenario?** Utilice el [índice de configuración](Settings.csv) para encontrar su nombre, luego reporte el valor de su perfil. Por ejemplo, “La escala de Render era 2× y VSync estaba en”. Si usted no conoce los defectos, elija Desconocido. Mantenga el perfil intacto.
+**¿Cambiaste un ajuste?** Busca su nombre en el [índice de ajustes](Settings.csv) e indica el valor de tu perfil. Por ejemplo, "La escala de renderizado era de 2× y VSync estaba activado". Si desconoces los valores predeterminados, elige Unknown. Conserva el perfil intacto.
 
-Para un problema de rendimiento, identifique el escenario de prueba y mencione el GPU, fuente de alimentación, escena y longitud de muestra. Si el problema ocurrió sólo una vez, describa lo que vio. Un punto de referencia es opcional. · [identificar el escenario de prueba](Performance.md#elegir-una-prueba)
+**Para un problema de rendimiento**, [identifica el escenario de prueba](Performance.md#elegir-una-prueba) e indica la GPU, la fuente de alimentación, la escena y la duración de la muestra. Si solo ocurrió una vez, describe lo que viste. Medir el rendimiento es opcional.
 
 | Síntoma | Observación más útil |
 | --- | --- |
-| [Controlador o teclado](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Check input](../SUPPORT.md#comprobaciones-del-mando). Incluya la conexión, cualquier remapper y donde funciona la entrada. |
-| Inflamación o congelación | Última pantalla visible, última acción y si el sonido o la entrada continuaron |
-| La Misión deja de progresar | Misión, objetivo, puesto de control y el primer evento desaparecido |
-| Salve o trofeo perdido | Si el jugador local seleccionado cambió, qué registro falta y si los filtros están activos. Omitir el nombre del jugador. |
-| [Progreso perdido](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | Comprueba el jugador y los filtros. Describe el último registro visible sin adjuntar partidas guardadas. · [Revise el reproductor y los filtros](Profiles.md#progreso-perdido) |
-| [Diálogo silencioso](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Juego o película, lenguaje afectado y si la música y los efectos todavía juegan |
-| Restablecimientos de configuración de superposición | Que escenario, donde lo cambiaste y si el cambio sobrevivió a un reinicio |
+| [Mando o teclado](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Comprueba los controles](../SUPPORT.md#comprobaciones-del-mando). Indica la conexión, si usas algún programa de reasignación y dónde funciona el control. |
+| Cierre inesperado o bloqueo | Última pantalla visible, última acción y si seguía oyéndose el sonido o respondían los controles |
+| La misión no avanza | Misión, objetivo, punto de control y primer evento que no se produjo |
+| Falta una partida guardada o un trofeo | Indica si cambió el jugador local seleccionado, qué registro falta y si hay filtros activos. Omite el nombre del jugador. |
+| [Progreso perdido](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Comprueba el jugador y los filtros](Profiles.md#progreso-perdido). Describe el último registro visible sin adjuntar partidas guardadas. |
+| [No se oyen los diálogos](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Si ocurre en una partida o en un vídeo, idioma afectado y si se siguen oyendo la música y los efectos |
+| Un ajuste de la superposición se restablece solo | Qué ajuste era, dónde lo cambiaste y si el cambio se conservó tras reiniciar |
 
-**Informe ilustrativo** · El ejemplo a continuación describe un problema hipotético.
+**Informe ilustrativo** · El siguiente ejemplo describe un problema hipotético.
 
-> [**Bug] Audio se detiene después de regresar del menú de pausas**
+> **[Bug] El audio se detiene al volver del menú de pausa**
 >
-> Durante una misión me detuve, abrí Sonido y reanudé sin cambiar los deslizadores. Esperaba que el diálogo y la música se reanudaran juntos. La música se reanudó pero el diálogo permaneció en silencio. Esto pasó una vez. No he intentado repetirlo.
+> Durante una misión hice una pausa, abrí Sonido y reanudé la partida sin tocar los controles de volumen. Esperaba volver a oír los diálogos y la música a la vez. Volvió la música, pero los diálogos siguieron sin oírse. Ocurrió una vez. No he intentado repetirlo.
 
-Agregue su propia versión, el ID del título y la versión del juego en el formulario. Use Desconocido si el lanzador no puede abrirse. Nunca comparta contenido de juego, firmware, claves, archivos de guardado, volcados de memoria, detalles de cuenta o registros no editados.
+Indica en el formulario tu compilación, el ID del título y la versión del juego. Elige Unknown si el lanzador no se abre. Nunca compartas contenido del juego, firmware, claves, partidas guardadas, volcados de memoria, datos de cuentas ni registros sin editar.
 
 ## Verificar una corrección anunciada
 
-Abrir errores con una solicitud de tirada vinculada muestra cambios propuestos. Compruebe si la solicitud de tirador se fusionó y qué versión lo incluye antes de volver a probar. · [Insectos abiertos con una solicitud de tirada vinculada](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)
+Los [errores abiertos con una pull request vinculada](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc) muestran los cambios propuestos. Antes de repetir la prueba, comprueba si se integró la pull request y en qué versión se incluyó.
 
-Comience con los informes cerrados como completados. Lea el comentario de cierre y compruebe qué versión contiene el cambio. Un asunto cerrado por sí solo no establece que la solución está en su copia. · [los informes concluidos](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)
+Empieza por los [informes cerrados como completados](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc). Lee el comentario de cierre y comprueba qué versión contiene el cambio. Que la incidencia esté cerrada no garantiza que tu copia incluya la corrección.
 
-1. Coincide con el ID del título, la versión del juego, la escena y los ajustes pertinentes. Grabar cualquier diferencia que no puede evitar.
-2. Use un perfil separado si es necesario. Omita cualquier paso que pueda sobrescribir el progreso o exponer datos privados.
-3. Compare la misma acción en las versiones más recientes y afectadas cuando ambas estén disponibles. Si usted tiene sólo una versión, digamos.
+1. Usa el mismo ID del título, la misma versión del juego, la misma escena y los mismos ajustes pertinentes. Anota cualquier diferencia inevitable.
+2. Usa un perfil aparte si hace falta. Omite cualquier paso que pueda sobrescribir el progreso o revelar datos privados.
+3. Si tienes ambas versiones, compara la misma acción en la afectada y en la más reciente. Si solo tienes una, indícalo.
 
 | ¿Qué pasó? | Dónde escribir |
 | --- | --- |
-| El síntoma ocurrió de nuevo | Responder al hilo original con el primer paso que aún falla. |
-| No puedes reproducirlo. | Responder con la versión y el número de intentos. Una carrera limpia no puede establecer una solución para todos. |
-| El problema desapareció y regresó más tarde | [Presentar una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) y vincular el tema anterior. |
-| Un síntoma diferente apareció | Busque ese síntoma antes de abrir un informe separado. · [Buscar ese síntoma](#buscar-un-informe-existente) |
+| El síntoma se repitió | Responde en el hilo original e indica el primer paso que sigue fallando. |
+| No pudiste reproducirlo | Responde con la compilación y el número de intentos. Una prueba sin fallos no demuestra que se haya corregido para todos. |
+| El problema desapareció y regresó más tarde | [Informa de una regresión](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) y enlaza la incidencia anterior. |
+| Apareció otro síntoma | [Busca ese síntoma](#buscar-un-informe-existente) antes de abrir otro informe. |
 
 ### Copiar un comentario de seguimiento
 
-Copia este bloque en el problema existente y eliminar líneas no utilizadas. Si la conversación está bloqueada, compruebe un reemplazo vinculado antes de presentar un nuevo informe.
+Copia este bloque en la incidencia existente y elimina las líneas que no uses. Si el hilo está bloqueado, comprueba si hay un enlace a otro que lo sustituya antes de abrir un informe.
 
 ```text
 Resultado: volvió a ocurrir / no volvió a ocurrir / no se pudo comprobar sin riesgos
@@ -127,15 +127,15 @@ Se observó en __ de __ intentos:
 Diferencias respecto a la configuración original:
 ```
 
-[Mis informes](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Panes en los que participé](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Historial de pruebas](../CHANGELOG.md)
+[Mis informes](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Hilos en los que participé](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Historial de pruebas](../CHANGELOG.md)
 
 ## Después del envío
 
-Mantener el número de edición y suscribirse al hilo. Cuando una nueva versión está disponible, compruebe la solución reportada antes de presentar otro informe. · [Revisar la corrección reportada](#verificar-una-corrección-anunciada)
+Conserva el número de la incidencia y suscríbete al hilo. Cuando haya otra versión disponible, [comprueba la corrección anunciada](#verificar-una-corrección-anunciada) antes de enviar otro informe.
 
-Si el rastreador no está disponible, mantén un borrador del informe local. La palabra “privada” en una descripción de la versión no hace un tema confidencial. · [proyecto de informe](Community.md#plantilla-de-informe)
+Si el registro de incidencias no está disponible, guarda un [borrador local del informe](Community.md#plantilla-de-informe). Que la descripción de una versión diga "privada" no hace que una incidencia sea confidencial.
 
-[Cobertura de prueba conocida](../CHANGELOG.md#resultados-de-las-pruebas) · [Respaldos de perfil](Profiles.md#transferir-el-perfil-a-otro-pc) · [Volver al README](../README.md#primeros-pasos)
+[Alcance conocido de las pruebas](../CHANGELOG.md#resultados-de-las-pruebas) · [Copias de seguridad de perfiles](Profiles.md#transferir-el-perfil-a-otro-pc) · [Volver al README](../README.md#primeros-pasos)
 
 ---
 

@@ -4,83 +4,83 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#premiers-pas) › [Tous les guides](README.md) › [🎛️ Paramètres du joueur](README.md#paramètres-du-joueur)</sub>
 
-<sub>Ces étapes couvrent les transferts de profils <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Les futurs plans de plate-forme n'impliquent pas que les sauvegardes se transféreront entre les plates-formes. · [Plans des futures plates-formes](ROADMAP.md#ordre-des-portages)</sub>
+<sub>Ces instructions concernent les transferts de profils sous <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Les [portages prévus](ROADMAP.md#ordre-des-portages) ne garantissent pas que les sauvegardes seront transférables d’une plateforme à l’autre.</sub>
 
 > [!WARNING]
-> **Des progrès manquants ?** Vérifiez le joueur sélectionné et le titre ID avant de réinitialiser, supprimer ou importer quoi que ce soit. Gardez votre dernière sauvegarde de travail séparée. Ne jamais l'écraser pour reproduire un bug.
+> **Votre progression a disparu ?** Vérifiez le joueur sélectionné et l’identifiant du titre avant toute réinitialisation, suppression ou importation. Conservez à part votre dernière sauvegarde fonctionnelle. Ne l’écrasez jamais pour reproduire un bug.
 
-[Reprendre la configuration](#reprendre-la-configuration-du-profil) · [Changer les versions](Installation.md#mises-à-jour) · [Transférer un profil vers un autre PC](#transférer-un-profil-vers-un-autre-pc) · [Vérifier un transfert](#vérifier-le-transfert) · [Comparer les options de réinitialisation](#avant-la-réinitialisation) · [Signaler une progression manquante](#progression-manquante)
+[Reprendre la configuration](#reprendre-la-configuration-du-profil) · [Changer de version](Installation.md#mises-à-jour) · [Transférer un profil vers un autre PC](#transférer-un-profil-vers-un-autre-pc) · [Vérifier un transfert](#vérifier-le-transfert) · [Comparer les options de réinitialisation](#avant-la-réinitialisation) · [Signaler une progression manquante](#progression-manquante)
 
 [Entraînement hors ligne](#entraînement-hors-ligne-et-résultats-locaux) · [Trophées locaux](#trophées-locaux) · [Statistiques](PLAYER.md#comprendre-les-statistiques-manquantes)
 
 ## Reprendre la configuration du profil
 
-Lors du [premier lancement](Installation.md#premier-lancement), saisissez un surnom et sélectionnez Suivant. Après que le lanceur enregistre le nom, il peut reprendre la configuration à partir de la dernière étape enregistrée. Vérifiez quel profil est actif avant de continuer.
+Au [premier lancement](Installation.md#premier-lancement), saisissez un pseudo et sélectionnez « Suivant ». Une fois le nom enregistré, le lanceur peut reprendre la configuration à la dernière étape sauvegardée. Vérifiez le profil actif avant de continuer.
 
-**Vous voyez un nom de profil générique ?** Un joueur plus âgé peut avoir enregistré des progrès sans surnom. Le lanceur affiche le ID en ligne existant si celui-ci est disponible. Sinon, il affiche Profil dans la langue sélectionnée. Changer la langue ou le portrait laisse le nom enregistré seul. Vérifiez votre temps de jeu et les trophées avant de choisir un surnom.
+**Vous voyez un nom de profil générique ?** Un ancien profil peut contenir une progression enregistrée sans avoir de pseudo. Le lanceur affiche l’identifiant en ligne existant, s’il est disponible. Sinon, il affiche « Profil » dans la langue choisie. Changer de langue ou de portrait ne modifie pas le nom enregistré. Vérifiez votre temps de jeu et vos trophées avant de choisir un pseudo.
 
-| Situation actuelle | Marche à suivre |
+| Situation | Marche à suivre |
 | --- | --- |
-| Création de votre premier joueur | Remplissez les étapes pour ce profil. Il n'y a pas de joueur précédent à revenir. |
-| Création d'un autre lecteur | Dactylographier un nom à lui seul ne crée pas de profil. Sélectionnez Suivant pour l'enregistrer. Pour quitter l'installation, choisissez Annuler. Continuer vous ramène à l'installation. Après deux secondes, Stop devient disponible. Il rejette le profil inachevé. Vérifiez quel joueur est actif à votre retour. |
-| Retour vers le HUD depuis la configuration du jeu | Fermez d'abord la liste linguistique ou la base de données. Une fois l'étape prête, sélectionnez Retour pour revenir au HUD. Si un changement est encore enregistré, attendez le résultat avant de revenir en arrière. |
-| Ne sait pas si l'importation est terminée | Vérifiez le joueur sélectionné et la liste des profils avant d'importer à nouveau. Importer le même ZIP deux fois peut créer une seconde copie. |
-| Le lanceur n'a pas pu confirmer une sélection de fichiers | Restez sur la même marche. Vérifiez l'édition, la langue et l'état après la mise à jour. Si les fichiers manquent, reconnectez le lecteur ou sélectionnez-les à nouveau. Si les paramètres corrects sont déjà là, continuez. · [édition, langue et statut](Installation.md#5-vérifier-et-jouer) |
-| Un réglage n'a pas été enregistré | Vérifiez le profil sélectionné, essayez de nouveau Enregistrer et vérifiez la valeur après la réouverture du lanceur. Si l'erreur retourne, signalez-la sans joindre votre profil. · [le rapporter](../SUPPORT.md#diagnostic-par-symptôme) |
-| Mon surnom n'a pas sauvé | Gardez le profil actuel. Si l'éditeur affiche une erreur, vérifiez le joueur sélectionné et le nom affiché après la réouverture du lanceur. Si d'autres changements de profil échouent également, vérifiez que l'[installation interne](Installation.md#premier-lancement) inclut l'interpréteur <picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python et les scripts de support. Ne pas réinitialiser le profil pour corriger un renommé échoué. |
+| Création du premier profil de joueur | Terminez les étapes de configuration de ce profil. Il n’existe aucun profil précédent auquel revenir. |
+| Création d’un autre profil de joueur | La saisie du nom ne suffit pas à créer un profil. Sélectionnez « Suivant » pour l’enregistrer. Pour quitter la configuration, choisissez « Annuler ». « Continuer » vous ramène à la configuration. Au bout de deux secondes, « Interrompre » devient disponible et permet de supprimer le profil inachevé. À votre retour, vérifiez quel joueur est actif. |
+| Retour au HUD depuis « Préparer le jeu » | Fermez d’abord la liste des langues ou la base de données. Une fois l’étape prête, sélectionnez « Retour » pour revenir au HUD. Si une modification est en cours d’enregistrement, attendez le résultat avant de revenir en arrière. |
+| Vous ignorez si l’importation est terminée | Vérifiez le joueur sélectionné et la liste des profils avant de relancer l’importation. Importer deux fois la même archive ZIP peut créer un doublon. |
+| Le lanceur n’a pas pu confirmer la sélection de fichiers | Restez à la même étape. Après l’actualisation de la configuration, vérifiez l’[édition, la langue et l’état](Installation.md#5-vérifier-et-jouer). Si les fichiers manquent, reconnectez le disque ou sélectionnez-les à nouveau. Si les bons paramètres sont déjà en place, continuez. |
+| Un réglage n’a pas été enregistré | Vérifiez le profil sélectionné, choisissez à nouveau « Enregistrer », puis contrôlez la valeur après avoir rouvert le lanceur. Si l’erreur se reproduit, [signalez-la](../SUPPORT.md#diagnostic-par-symptôme) sans joindre votre profil. |
+| Mon pseudo n’a pas été enregistré | Conservez le profil actuel. Si l’éditeur affiche une erreur, rouvrez le lanceur et vérifiez le joueur sélectionné et le nom affiché. Si d’autres modifications du profil échouent aussi, vérifiez que l’[installation interne](Installation.md#premier-lancement) comprend l’interpréteur <picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python et les scripts auxiliaires. Ne réinitialisez pas le profil pour résoudre un problème de changement de nom. |
 
 ## De quels fichiers ai-je besoin ?
 
-| Objet | Comment le déplacer | À quoi s'attendre |
+| Élément | Méthode de transfert | À quoi s'attendre |
 | --- | --- | --- |
-| Joueur local | Exporter le profil sélectionné en tant que ZIP privé | L'exportation peut inclure des sauvegardes, paramètres, presets HUD, temps de jeu, statistiques et trophées locaux. |
-| Jeu et mise à jour optionnelle | Préparez [votre édition](Setup.md) séparément | Correspondez au titre ID et à la version utilisée sur le PC original. Un jeu ZIP et un profil ZIP ont des finalités différentes. |
-| Logiciel système <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita | Utiliser la [configuration du jeu](Installation.md#4-configurer-le-logiciel-système) sur la destination | Le profil n'inclut pas l'installateur de firmware. |
-| Préparation des graphiques | Vérifier que les shaders sont prêts sur le PC de destination | Un pilote ou une édition graphique modifié peut nécessiter une mise à jour du cache. |
+| Joueur local | Exportez le profil sélectionné dans une archive ZIP à conserver en privé | L’export peut contenir les sauvegardes, les paramètres, les préréglages du HUD, le temps de jeu, les statistiques et les trophées locaux. |
+| Jeu et mise à jour facultative | Préparez [votre édition](Setup.md) séparément | Utilisez le même identifiant de titre et la même version que sur le PC d’origine. Une archive ZIP du jeu et une archive ZIP de profil ont des usages différents. |
+| Logiciel système de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita | Sur le PC de destination, ouvrez « [Préparer le jeu](Installation.md#4-configurer-le-logiciel-système) » | Le profil ne contient pas le programme d’installation du logiciel système. |
+| Préparation du rendu graphique | Vérifier que les shaders sont prêts sur le PC de destination | Changer de pilote graphique ou d’édition peut nécessiter une actualisation du cache. |
 
-<details><summary>💾 L'importation d'un profil reprendra-t-elle le moment exact où je l'ai exporté?</summary>
+<details><summary>💾 L’importation d’un profil me permet-elle de reprendre la partie à l’instant précis de l’exportation ?</summary>
 
-Un profil ZIP est une sauvegarde de données stockées. Il ne capture pas le jeu en cours d'exécution. Comparez le dernier point de contrôle enregistré avec le point de contrôle sur la destination PC. La dernière scène que vous avez vue est peut-être plus tard.
+L’archive ZIP d’un profil sauvegarde les données enregistrées. Elle ne capture pas la partie en cours. Comparez le dernier point de contrôle enregistré à celui du PC de destination. Vous avez peut-être atteint une scène ultérieure depuis ce point de contrôle.
 
 | Ce dont vous vous souvenez | À comparer |
 | --- | --- |
-| Une scène que vous avez atteinte | Le dernier point de contrôle que tu connais a été sauvé. |
-| Une notification de trophée | L'entrée dans la [liste des trophées locaux](#trophées-locaux) du même joueur |
-| Un changement de HUD | Le préréglage enregistré pour le même mode et la même scène |
+| Une scène que vous avez atteinte | Le dernier point de contrôle dont vous êtes sûr qu’il a été sauvegardé |
+| Une notification de trophée | L’entrée correspondante dans la [liste des trophées locaux](#trophées-locaux) du même joueur |
+| Une modification du HUD | Le préréglage enregistré pour le même mode et la même scène |
 
-Si un point de contrôle précédemment enregistré est manquant, protéger le profil original avant de continuer. Ne rejouez pas une mission pour prouver la perte. · [protéger le profil d'origine](#progression-manquante)
+Si un point de contrôle déjà enregistré a disparu, [protégez le profil d’origine](#progression-manquante) avant de continuer. Ne rejouez pas une mission pour prouver cette perte.
 
 </details>
 
 ## Transférer un profil vers un autre PC
 
-**Ce qu'on a testé.** Sur un PC, le lanceur a exporté un profil de test, a refusé d'écraser le ZIP, l'a importé comme un joueur distinct et a conservé ce joueur sélectionné après un redémarrage. Lorsque vous vous déplacez vers un autre PC, comparez vos sauvegardes et trophées avant de retirer le profil original. · [comparez vos épargnes et trophées](#vérifier-le-transfert)
+**Ce que nous avons testé.** Sur un même PC, le lanceur a exporté un profil de test, refusé d’écraser l’archive ZIP, importé le profil comme joueur distinct et conservé la sélection de ce joueur après redémarrage. Si vous changez de PC, [comparez vos sauvegardes et vos trophées](#vérifier-le-transfert) avant de supprimer le profil d’origine.
 
 ### Sur le PC d’origine
 
-1. Finissez la session en cours et retournez au lanceur. Confirmez le joueur sélectionné, le titre ID et la version du jeu.
-2. Notez qu'une sauvegarde vous pouvez reconnaître, un préréglage HUD et le nombre de trophées gagnés. Gardez les notes privées.
-3. Exporter le profil actif vers un nouveau ZIP. Le lanceur suggère un nom de fichier horodaté. Si ce nom de fichier est déjà utilisé, choisissez un autre nom. Gardez les exportations de chaque joueur séparément. Gardez une copie loin de la bibliothèque de destination.
-4. Traiter les archives comme des données personnelles. Il n'est pas chiffré et peut inclure le nom du joueur. Transférez-le en privé. Ne le téléchargez pas sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues, Discussions ou Actions.
+1. Terminez la session en cours et revenez au lanceur. Vérifiez le joueur sélectionné, l’identifiant du titre et la version du jeu.
+2. Notez une sauvegarde reconnaissable, un préréglage du HUD et le nombre de trophées obtenus. Gardez ces notes confidentielles.
+3. Exportez le profil actif dans une nouvelle archive ZIP. Le lanceur propose un nom de fichier horodaté. Si ce nom est déjà utilisé, choisissez-en un autre. Conservez séparément les exports de chaque joueur. Gardez une copie en dehors de la bibliothèque de destination.
+4. Traitez l’archive comme une donnée personnelle. Elle n’est pas chiffrée et peut contenir le nom du joueur. Transférez-la en privé. Ne la publiez pas sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues, Discussions ou Actions.
 
 ### Sur le PC de destination
 
-1. Confirmez les exigences de [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#configuration). Préparez l'édition de jeu correspondante, patch si utilisé et le logiciel système. Si la destination a déjà progressé, sauvegardez d'abord ces profils.
-2. Vérifiez le ZIP transféré si vous avez l'original. Importez votre propre profil non modifié ZIP à travers les contrôles de profil. Configuration du jeu gère les paquets de jeu séparément. · [Vérifier l’archive ZIP transférée](#vérifier-larchive-zip-avant-limportation)
-3. Vérifiez que le profil importé est sélectionné. Confirmez l'édition avant d'appuyer sur Play et terminez toute préparation en attente.
+1. Vérifiez la [configuration requise sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#configuration). Préparez l’édition correspondante du jeu, le correctif éventuel et le logiciel système. Si des profils contiennent déjà une progression sur le PC de destination, sauvegardez-les d’abord.
+2. [Vérifiez l’archive ZIP transférée](#vérifier-larchive-zip-avant-limportation) si vous disposez de l’original. Importez l’archive ZIP non modifiée de votre propre profil depuis les commandes de gestion des profils. La rubrique « Préparer le jeu » traite séparément les paquets du jeu.
+3. Vérifiez que le profil importé est sélectionné. Confirmez l’édition et terminez les étapes de préparation en attente avant de choisir « Jouer ».
 
 **Un numéro après le nom est normal.** L’importation crée un joueur distinct. Par exemple, un ancien profil sans pseudo enregistré figure sous le nom `Default` dans l’archive et peut apparaître sous le nom `Default (2)` après l’importation. Le profil d’origine conserve son nom et sa progression.
 
 ### Vérifier l’archive ZIP avant l’importation
 
 <details>
-<summary>Le fichier a-t-il changé entre les PC? Comparez les deux copies sans les ouvrir.</summary>
+<summary>Le fichier a-t-il changé d’un PC à l’autre ? Comparez les deux copies sans les ouvrir.</summary>
 
-Comparez l'exportation originale avec la copie que vous avez transférée. Deux exportations distinctes peuvent différer même lorsque le joueur n'a pas fait de progrès.
+Comparez le fichier exporté d’origine à la copie transférée. Deux exports distincts peuvent différer même si le joueur n’a pas progressé.
 
-1. Sur la PC originale, ouvrez la <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell dans le dossier contenant l'exportation. Remplacez la `Profile.zip` par le nom de fichier réel.
-2. Exécutez la même commande sur la destination PC dans le dossier contenant la copie transférée.
-3. Comparer les résultats complets en privé. La commande lit le fichier sans l'extraire ou l'envoyer n'importe où.
+1. Sur le PC d’origine, ouvrez <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell dans le dossier contenant le fichier exporté. Remplacez `Profile.zip` par le nom réel du fichier.
+2. Sur le PC de destination, exécutez la même commande dans le dossier contenant la copie transférée.
+3. Comparez les résultats complets en privé. La commande lit le fichier sans l’extraire ni l’envoyer où que ce soit.
 
 ```powershell
 (Get-FileHash -LiteralPath '.\Profile.zip' -Algorithm SHA256 -ErrorAction Stop).Hash
@@ -88,100 +88,100 @@ Comparez l'exportation originale avec la copie que vous avez transférée. Deux 
 
 | Résultat | Prochaine étape |
 | --- | --- |
-| Les deux valeurs correspondent | Le contenu du fichier correspond. Confirmez que vous avez choisi l'exportation du bon joueur, puis vérifiez les progrès importés. · [vérifier les progrès importés](#vérifier-le-transfert) |
-| Les valeurs diffèrent | Arrêtez avant d'importer. Conservez l'original et copiez-le à nouveau sous un nouveau nom. Comparez la nouvelle copie avec l'original. |
-| Aucun résultat ou erreur | Vérifiez le nom et le dossier du fichier et attendez que le transfert soit terminé. Un résultat manquant ne vous dit rien sur l'intégrité du fichier. |
+| Les deux valeurs correspondent | Le contenu des deux fichiers est identique. Assurez-vous d’avoir choisi l’export du bon joueur, puis [vérifiez la progression importée](#vérifier-le-transfert). |
+| Les valeurs diffèrent | N’importez pas le fichier. Conservez l’original, copiez-le à nouveau sous un autre nom et comparez la nouvelle copie à l’original. |
+| Aucun résultat ou erreur | Vérifiez le nom du fichier et le dossier, puis attendez la fin du transfert. L’absence de résultat ne permet pas de conclure sur l’intégrité du fichier. |
 
-Une correspondance ne peut pas vous dire si l'exportation originale était complète ou provenait d'une source de confiance. Si le lanceur rejette une copie correspondante, vérifiez les exigences d'archive. Dans un rapport, la part n'a été qu'apparie, différait ou n'a pas été vérifiée. Gardez le ZIP, noms de fichiers, chemins et hachages privés. · [vérifier les besoins en archives](#si-larchive-est-rejetée)
+Même si les valeurs correspondent, rien ne garantit que l’export d’origine soit complet ou provienne d’une source fiable. Si le lanceur refuse une copie identique, [vérifiez les conditions d’importation de l’archive](#si-larchive-est-refusée). Dans votre signalement, indiquez uniquement « identiques », « différentes » ou « non vérifiées ». Gardez confidentiels l’archive ZIP, les noms de fichiers, les chemins et les empreintes.
 
 </details>
 
 ## Vérifier le transfert
 
-Utilisez le PC d'origine comme référence. Gardez-le intact jusqu'à ce que tous les contrôles pertinents passent.
+Prenez le PC d’origine comme référence. N’y changez rien tant que toutes les vérifications utiles n’ont pas abouti.
 
 | Vérifier | Comparer | Si quelque chose diffère |
 | --- | --- | --- |
-| Identité | Joueur actif et titre ID | Sélectionnez le profil attendu avant de modifier les fichiers. |
-| Progrès accomplis | Une sauvegarde ou un point de contrôle familier | Arrêtez avant de créer une sauvegarde de remplacement. Vérifiez l'édition et la version originales. |
-| Mise en page | Votre préréglage HUD enregistré dans le même mode | Comparez le même mode et la même scène dans l'[éditeur HUD](PLAYER.md#éditeur-hud). |
-| Trophées | Nombre de gains et une entrée connue | Vérifiez la qualité et les filtres d'état. Les enregistrements locaux appartiennent au joueur sélectionné. |
-| Préférences | Volume, mode d'affichage et une liaison d'entrée | Vérifiez l'appareil sélectionné et si le changement a été enregistré. |
+| Identité | Joueur actif et identifiant du titre | Sélectionnez le profil attendu avant de modifier les fichiers. |
+| Progression | Une sauvegarde ou un point de contrôle familier | Ne créez pas de sauvegarde de remplacement. Vérifiez l’édition et la version d’origine. |
+| Disposition | Votre préréglage du HUD enregistré pour le même mode | [Comparez le même mode et la même scène dans l’éditeur du HUD](PLAYER.md#éditeur-hud). |
+| Trophées | Nombre de trophées obtenus et une entrée connue | Vérifiez les filtres de grade et d’état. Les données locales sont propres au joueur sélectionné. |
+| Préférences | Volume, mode d’affichage et affectation d’une commande | Vérifiez le périphérique sélectionné et assurez-vous que la modification a été enregistrée. |
 
-### Si l'archive est rejetée
+### Si l’archive est refusée
 
-Le manifeste enregistre la version format, le titre ID, le nom du profil, les tailles et les hachages <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. L'importateur vérifie les dossiers requis et rejette les entrées dupliquées ou inattendues. Les contrôleurs ne peuvent établir qui a créé une archive.
+Le manifeste indique la version du format, l’identifiant du titre, le nom du profil, les tailles et les empreintes <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. L’outil d’importation vérifie les fichiers requis et refuse les entrées en double ou inattendues. Les sommes de contrôle ne permettent pas d’identifier l’auteur d’une archive.
 
-Gardez la copie rejetée séparée. Comparez-le avec le ZIP original avant d'exporter à nouveau. Si les deux copies correspondent et que le lecteur original a encore les progrès attendus, faites une nouvelle exportation sous un nom différent. Laissez le manifeste intact. Enregistrez la première erreur dans vos propres mots si l'échec persiste. · [Comparer avec l’archive ZIP d’origine](#vérifier-larchive-zip-avant-limportation)
+Conservez la copie refusée à part. [Comparez-la à l’archive ZIP d’origine](#vérifier-larchive-zip-avant-limportation) avant de relancer l’exportation. Si les deux copies sont identiques et que le joueur d’origine a toujours la progression attendue, faites un nouvel export sous un autre nom. Laissez le manifeste intact. Si le problème persiste, décrivez la première erreur avec vos propres mots.
 
 ## Avant la réinitialisation
 
-| Décision | Portée | Que faire d'abord |
+| Action | Portée | Première précaution |
 | --- | --- | --- |
-| Restaurer un réglage | Le panneau de paramètres sélectionné | Utilisez ceci pour les modifications graphiques, audio ou d'entrée. Enregistrez la valeur actuelle. |
-| Effacer les progrès | Enregistre, trophées locaux, temps de jeu, compteurs et instantanés de modification | Exportez d'abord le lecteur actif. Les préférences des lanceurs et les mises en page HUD restent séparées. |
-| Supprimer un profil | Tout le joueur local sélectionné | Vérifier une sauvegarde indépendante. Le lanceur nécessite un autre profil avant que le dernier puisse être supprimé. |
+| Restaurer un réglage | Le panneau de paramètres sélectionné | Utilisez cette option pour modifier les graphismes, le son ou les commandes. Notez la valeur actuelle. |
+| Réinitialiser la progression | Sauvegardes, trophées locaux, temps de jeu, compteurs et instantanés des modificateurs | Exportez d’abord le profil du joueur actif. Les préférences du lanceur et les dispositions du HUD restent distinctes. |
+| Supprimer un profil | Toutes les données du joueur local sélectionné | Vérifiez une copie de sauvegarde indépendante. Le lanceur exige un autre profil avant d’autoriser la suppression du dernier. |
 
-Les exportations antérieures sont des fichiers séparés. Une réinitialisation de progression ne les mettra pas à jour. Gardez la copie faite avant la réinitialisation.
+Les exports antérieurs sont des fichiers distincts. Réinitialiser la progression ne les modifie pas. Conservez la copie effectuée avant la réinitialisation.
 
 ## Progression manquante
 
-**Pause avant la prochaine écriture.** Si le jeu est encore en train de sauver, laissez-le finir. Conserver le PC original et toute exportation antérieure intacte. Sautez toute vérification qui pourrait remplacer les données.
+**Évitez toute nouvelle écriture.** Si une sauvegarde est en cours, laissez-la se terminer. Conservez le PC d’origine et tous les exports antérieurs en l’état. Évitez les vérifications susceptibles d’écraser des données.
 
-| Qu'est-ce qui ne va pas | Vérifier sans créer de nouvelle sauvegarde |
+| Anomalie constatée | Vérifier sans créer de nouvelle sauvegarde |
 | --- | --- |
-| Un point de contrôle semble plus vieux | Comparez le joueur sélectionné, le titre ID et la version du jeu avec votre dernière session. Évitez de commencer un nouveau jeu dans cette fente. |
-| Un transfert arrêté | Conserver le ZIP rejeté inchangé. Notez si l'échec s'est produit avant ou après la sélection du joueur. Examiner la liste de contrôle pour le transfert. · [Consulter la liste de contrôle du transfert](#vérifier-le-transfert) |
-| Le nombre de trophées diffère | Effacer les filtres de grade et d'état. Comparez le total gagné avec le nombre visible dans la liste. Consultez les trophées locaux. · [Examiner les trophées locaux](#trophées-locaux) |
-| Une mise en page HUD modifiée | Vérifiez le profil, nommé préréglage et mode de jeu. Si une sauvegarde a été interrompue, rouvrez l'éditeur et vérifiez le nom, les favoris et l'emplacement du panneau avant d'écraser quoi que ce soit. · [Nommé preset](PLAYER.md#éditeur-du-hud-favoris-et-préréglages) |
+| Un point de contrôle semble antérieur à celui attendu | Comparez le joueur sélectionné, l’identifiant du titre et la version du jeu avec ceux de votre dernière session. Évitez de commencer une nouvelle partie dans cet emplacement. |
+| Un transfert s’est interrompu | Conservez l’archive ZIP refusée en l’état. Notez si l’échec est survenu avant ou après la sélection du joueur. [Consultez la liste de contrôle du transfert](#vérifier-le-transfert). |
+| Le nombre de trophées diffère | Effacez les filtres de grade et d’état. Comparez le total des trophées obtenus au nombre de trophées visibles dans la liste. [Consultez les trophées locaux](#trophées-locaux). |
+| La disposition du HUD a changé | Vérifiez le profil, le [préréglage nommé](PLAYER.md#éditeur-du-hud-favoris-et-préréglages) et le mode de jeu. Si un enregistrement a été interrompu, rouvrez l’éditeur et vérifiez le nom du préréglage, les favoris et la position du panneau avant d’écraser quoi que ce soit. |
 
 [Rechercher les signalements ouverts](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) · [Signaler un problème de sauvegarde ou de profil](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml)
 
-<details><summary>Exemple de rapport qui n'a pas besoin de pièces jointes</summary>
+<details><summary>Exemple de signalement sans pièce jointe</summary>
 
-> Après avoir importé un profil sur un second PC, le même point de contrôle apparaît sur les deux machines. L'original montre 12 trophées gagnés et le joueur importé montre 9 avec les deux filtres nettoyés. J'ai arrêté avant de commencer une autre session. L'exportation originale est intacte.
+> Après l’importation d’un profil sur un second PC, le même point de contrôle apparaît sur les deux machines. Le profil d’origine indique 12 trophées obtenus et le profil importé 9, une fois les deux filtres effacés. Je me suis arrêté avant de lancer une autre session. L’export d’origine est intact.
 
-Inclure seulement ce que vous avez déjà observé. Un rapport ne peut pas restaurer une sauvegarde.
+Indiquez uniquement ce que vous avez déjà observé. Un signalement ne permet pas de restaurer une sauvegarde.
 
 </details>
 
-Un horodatage blanc peut signifier qu'aucun temps n'a été enregistré. Les sauvegardes plus anciennes peuvent précéder un compteur. Lisez les statistiques manquantes avant de conclure qu'un dossier a disparu. · [Lisez à propos des statistiques manquantes](PLAYER.md#comprendre-les-statistiques-manquantes)
+Un champ d’horodatage vide peut indiquer qu’aucune heure n’a été enregistrée. Certaines sauvegardes peuvent être antérieures à l’ajout d’un compteur. [Consultez la rubrique sur les statistiques manquantes](PLAYER.md#comprendre-les-statistiques-manquantes) avant de conclure à la disparition d’une donnée.
 
-Pour une question, utilisez [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) quand disponible.
+Pour poser une question, utilisez la rubrique [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) si elle est disponible.
 
-Inclure la version du lanceur, le titre ID, la version du jeu, la dernière étape réussie et le type d'enregistrement affecté. Laissez les noms des joueurs, les chemins privés, les exportations, les sauvegardes, les clés et les journaux complets.
+Indiquez la version du lanceur, l’identifiant du titre, la version du jeu, la dernière étape réussie et le type de donnée touché. Excluez les noms de joueurs, les chemins privés, les exports, les sauvegardes, les clés et les journaux complets.
 
 [Guide de la communauté](Community.md) · [Guide de signalement](Reports.md) · [Retour au fichier README](../README.md#premiers-pas)
 
 ## Trouver des fichiers dans la base de données
 
-Ouvrir la configuration du jeu → Base de données pour localiser les fichiers d'une édition installée. Choisissez Afficher pour un fichier ou Ouvrir pour un dossier.
+Ouvrez « Préparer le jeu » → « Base de données » pour retrouver les fichiers d’une édition installée. Choisissez « Afficher » pour un fichier ou « Ouvrir » pour un dossier.
 
-Dans une petite fenêtre, les boutons d'édition et la section relient chaque défilement horizontalement. Utilisez les barres de défilement ou appuyez sur Tab et Maj + Tab pour se déplacer entre les commandes. La section surlignée suit le dossier ou le fichier focalisé.
+Dans une petite fenêtre, les boutons des éditions et les liens des sections défilent horizontalement dans deux zones distinctes. Utilisez les barres de défilement ou les touches Tab et Maj+Tab pour passer d’une commande à l’autre. La section en surbrillance correspond au dossier ou au fichier sélectionné.
 
 ## Progression et trophées
 
 ### Entraînement hors ligne et résultats locaux
 
-**La pratique nécessite la mise à jour du jeu 1.02.** Dans Cheats, activez au moins un modificateur de combat et sélectionnez Play. La pratique utilise une sauvegarde temporaire et des dossiers de trophée séparés. Éteignez chaque modificateur de combat avant de revenir au jeu normal. Sauter les coulisses seules laisse le jeu normal actif.
+**L’entraînement nécessite la mise à jour 1.02 du jeu.** Dans « Codes de triche », activez au moins un modificateur de combat et sélectionnez « Jouer ». L’entraînement utilise une sauvegarde temporaire et un suivi distinct des trophées. Désactivez tous les modificateurs de combat avant de reprendre une partie normale. Le seul fait de passer les cinématiques laisse le mode normal actif.
 
-Les modifications directes à votre niveau, accès à la mission, étoiles, scores, temps ou trophées persistent dans le profil sélectionné. Exportez votre profil avant d'éditer les enregistrements. Un trophée local reflète le profil actuel et n'établit pas qu'une playthrough n'était pas modifiée.
+Les modifications directes du niveau, de l’accès aux missions, des étoiles, des scores, des temps ou des trophées persistent dans le profil sélectionné. Exportez votre profil avant de modifier ces données. Un trophée local reflète l’état du profil actuel et ne prouve pas qu’une partie s’est déroulée sans modifications.
 
 ### Trophées locaux
 
-Une carte trophée montrant 3 / 5 a besoin de deux étapes supplémentaires. Vérifiez la serrure pour voir si elle a été gagnée. Platinum suit les 33 autres trophées. La flèche sous un trophée verrouillé ouvre son guide.
+Si la fiche d’un trophée affiche 3 / 5, il reste deux étapes. Le cadenas indique si vous avez obtenu le trophée. Le trophée de platine tient compte des 33 autres trophées. La flèche sous un trophée verrouillé ouvre son guide.
 
-Le lanceur lit le catalogue des trophées pour l'édition montrée dans la configuration du jeu. Le progrès appartient au profil actif. Si la liste semble erronée, confirmez l'édition et la langue et vérifiez le profil avant de signaler un trophée manquant. · [confirmer l'édition et la langue](Installation.md#5-vérifier-et-jouer)
+Le lanceur lit le catalogue de trophées de l’édition affichée dans « Préparer le jeu ». La progression est propre au profil actif. Si la liste semble incorrecte, [confirmez l’édition et la langue](Installation.md#5-vérifier-et-jouer) et vérifiez le profil avant de signaler un trophée manquant.
 
-[<picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [<picture><img src="../../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Trophies de PlayStation](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
+[<picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege](https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies) · [<picture><img src="../../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStationTrophies](https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/)
 
-Les 34 trophées <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita comprennent 18 bronze, 11 argent, quatre or et un platine. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified conserve un enregistrement séparé pour chaque joueur local. Ouvrir les trophées, filtrer par grade ou statut gagné, puis sélectionner une entrée pour ses exigences. Une notification apparaît dans le langage de l'interface. Lorsqu'un horodatage est disponible, le lanceur l'affiche dans votre fuseau horaire <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.
+Les 34 trophées <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita se répartissent en 18 trophées de bronze, 11 d’argent, quatre d’or et un de platine. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified suit séparément les résultats de chaque joueur local. Ouvrez « Trophées », filtrez par grade ou par état d’obtention, puis sélectionnez un trophée pour consulter ses conditions. Une notification apparaît dans la langue du lanceur. Lorsqu’un horodatage est disponible, le lanceur l’affiche dans le fuseau horaire de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.
 
-Pour vérifier la progression après un transfert, passez au profil importé et effacez les deux filtres. Un rendez-vous manquant reste vide. Les enregistrements édités manuellement peuvent affecter la liste. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ne soumet pas ces enregistrements à <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
+Pour vérifier la progression après un transfert, passez au profil importé et effacez les deux filtres. En l’absence de date, le champ reste vide. Les modifications manuelles des données peuvent influer sur la liste. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ne transmet pas ces données au <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.
 
-## Référence du lanceur
+## Guide de référence du lanceur
 
-<details open><summary><strong>🏆 Lecture de l'avancement des trophées et comparaison des sessions</strong></summary>
+<details open><summary><strong>🏆 Lire la progression des trophées et comparer les sessions</strong></summary>
 
 #### Progression et guides des trophées
 
@@ -191,24 +191,24 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 <p>La flèche sous la coupe ouvre le guide du trophée verrouillé. Elle disparaît dès que vous obtenez le trophée. « Guides » ouvre la liste complète. Dans la superposition, cette liste s’ouvre sur <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
-<p><strong>Il manque un prix ?</strong> Faites défiler les cartes. Passez par le compteur de grades et sélectionnez la première ligne pour afficher toutes les grades. Cliquez à nouveau sur le filtre d'état actif pour l'effacer. Changer de filtre renvoie la liste en haut.</p>
+<p><strong>Il manque un trophée ?</strong> Faites défiler les fiches. Survolez le compteur des grades et sélectionnez la première ligne pour afficher tous les grades. Cliquez à nouveau sur le filtre d’état actif pour l’effacer. Tout changement de filtre ramène la liste en haut.</p>
 
 #### En cas de résultats différents
 
 <p>Des affectations ou des trophées manquent ? Vérifiez le pseudo, la région du jeu et la disposition active. Sauvegardez le profil séparément avant toute importation ou réinitialisation. Une réinitialisation peut modifier des données utiles au diagnostic.</p>
 
-<p>Si le jeu bégaie, rejouez la même scène après avoir préparé des shaders. Notez la résolution, le capuchon FPS et quand le bégaiement se produit. Vérifiez si cela n'arrive que la première fois ou sur chaque passe. Si vous êtes sûr, vérifiez si le problème se reproduit après le redémarrage. Dans votre <a href="Reports.md#informations-à-fournir">rapport de bogue</a>, incluez la version du lanceur, le titre ID, la version du jeu, les étapes, le résultat attendu et ce qui s'est passé. Laissez les sauvegardes, les archives de profil et les fichiers de jeu.</p>
+<p>Si le jeu présente des saccades, rejouez la même scène après avoir préparé les shaders. Notez la résolution, la limite de FPS et le moment où les saccades apparaissent. Vérifiez si elles se produisent uniquement au premier passage ou à chaque fois. Si vous pouvez le faire sans risque, vérifiez si le problème se reproduit après un redémarrage. Dans votre <a href="Reports.md#informations-à-fournir">signalement de bug</a>, indiquez la version du lanceur, l’identifiant du titre, la version du jeu, les étapes, le résultat attendu et le résultat observé. Ne joignez ni sauvegardes, ni archives de profil, ni fichiers du jeu.</p>
 </details>
 
 <details open><summary><strong>💾 Exportations, réinitialisations et statistiques</strong></summary>
 
 #### Profils, archives et réinitialisation
 
-<p><strong>Profil actif.</strong> Choisissez parmi 27 avatars. Vérifiez le nom du joueur et le portrait dans le lanceur et superposition. Quitter le jeu avant de changer de profil. Les commandes, l'image, l'audio, les mises en page HUD, les résultats et les sauvegardes appartiennent au profil sélectionné. Les profils sur le même PC peuvent utiliser des fichiers de jeu préparés partagés.</p>
+<p><strong>Profil actif.</strong> Choisissez parmi 27 avatars. Vérifiez le nom et le portrait du joueur dans le lanceur et dans la superposition. Quittez le jeu avant de changer de profil. Les commandes, l’image, le son, les dispositions du HUD, les résultats et les sauvegardes sont propres au profil sélectionné. Les profils d’un même PC peuvent partager les fichiers du jeu déjà préparés.</p>
 
-<p><a href="#reprendre-la-configuration-du-profil">Reprendre l'installation</a>. Lors de l'ajout d'un autre profil, sélectionnez Suivant pour enregistrer le nom. Si la configuration est interrompue après cela, le lanceur reprend à la dernière étape enregistrée. Sélectionnez Annuler, puis choisissez Continuer à reprendre la configuration ou arrêter de jeter le profil inachevé. Après avoir importé un profil, vérifiez la liste des lecteurs avant d'ouvrir à nouveau la même archive.</p>
+<p><a href="#reprendre-la-configuration-du-profil">Reprendre la configuration</a>. Lors de l’ajout d’un profil, sélectionnez « Suivant » pour enregistrer son nom. Si la configuration est ensuite interrompue, le lanceur la reprend à la dernière étape enregistrée. Sélectionnez « Annuler », puis « Continuer » pour reprendre la configuration ou « Interrompre » pour supprimer le profil inachevé. Après avoir importé un profil, vérifiez la liste des joueurs avant de rouvrir la même archive.</p>
 
-<p><strong>Exportation et importation.</strong> Exporter crée un profil ZIP. Choisissez un nouveau nom de fichier. Les archives existantes sont laissées intactes. Il peut contenir des préférences personnelles, le nom et le progrès. Gardez-le comme une sauvegarde privée. Vérifiez la source d'une archive avant d'importer et vérifiez que vos sauvegardes et vos préréglages sont toujours disponibles.</p>
+<p><strong>Exportation et importation.</strong> L’exportation crée une archive ZIP du profil. Choisissez un nouveau nom de fichier. Les archives existantes restent intactes. L’archive peut contenir vos préférences, votre nom et votre progression. Conservez-la comme copie de sauvegarde privée. Vérifiez sa provenance avant l’importation, puis assurez-vous que vos sauvegardes et vos préréglages sont toujours disponibles.</p>
 
 <p><strong>Réinitialiser et supprimer.</strong> La réinitialisation de la progression concerne les résultats et les trophées. Réinitialisez les paramètres individuels dans leurs menus respectifs. La suppression efface tout le profil sélectionné. Créez un autre profil avant de supprimer le dernier.</p>
 
@@ -222,7 +222,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Effets de la réinitialisation de la progression
 
-<p><strong>Données concernées.</strong> Une réinitialisation affecte les sauvegardes, les dossiers trophées, les clichés de triche locaux, le temps de jeu et les compteurs de combat pour le profil actif. Confirmez d'abord le joueur sélectionné.</p>
+<p><strong>Données concernées.</strong> Une réinitialisation touche les sauvegardes, les données des trophées, les instantanés locaux des codes de triche, le temps de jeu et les compteurs de combat du profil actif. Vérifiez d’abord le joueur sélectionné.</p>
 
 <p><strong>Données conservées.</strong> La réinitialisation de la progression préserve la configuration du lanceur et les fichiers de disposition du HUD. Pour rétablir les graphismes, le son ou les commandes, ouvrez le panneau de réglages correspondant.</p>
 
@@ -237,11 +237,11 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 <p><strong>Limites.</strong> Certaines valeurs nécessitent de nouveaux événements en jeu. Les anciennes sauvegardes ne contiennent pas toujours les compteurs nécessaires pour reconstituer tout l’historique. La réinitialisation ou la modification des résultats peut fausser les comparaisons.</p>
 </details>
 
-<details open><summary><strong>📅 Dates du trophée et guides externes</strong></summary>
+<details open><summary><strong>📅 Dates d’obtention des trophées et guides externes</strong></summary>
 
 #### Collection et état des trophées
 
-<p>La notification affiche votre raccourci de superposition actuel sur la droite. Utilisez-le pour ouvrir le panneau, puis sélectionnez Trophies pour examiner le prix.</p>
+<p>Le raccourci actuel de la superposition s’affiche à droite de la notification. Utilisez-le pour ouvrir le panneau, puis sélectionnez « Trophées » pour consulter le trophée obtenu.</p>
 
 <p><strong>Collection.</strong> Ouvrez « Trophées » dans le profil actif. Filtrez les trophées par état et par grade. Si une entrée semble manquer, vérifiez d’abord les filtres et le profil.</p>
 
@@ -251,7 +251,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Comprendre les dates d’obtention des trophées et le temps de jeu
 
-<p><strong>Quand tu as gagné un trophée.</strong> Les dates et heures utilisent votre fuseau horaire <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et la langue que vous avez sélectionnée dans le lanceur. Si vous changez de fuseau horaire, un trophée gagné vers minuit peut montrer une date différente.</p>
+<p><strong>Date d’obtention d’un trophée.</strong> Les dates et heures suivent le fuseau horaire de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et la langue choisie dans le lanceur. Si vous changez de fuseau horaire, un trophée obtenu vers minuit peut s’afficher à une autre date.</p>
 
 <p><strong>Dates manquantes.</strong> Si l’horodatage est absent ou invalide, le champ de date reste vide. Le lanceur n’y inscrit ni la date du jour, ni celle de l’importation du profil, ni celle de la publication d’un guide. Un trophée peut apparaître comme obtenu sans date précise.</p>
 
@@ -261,7 +261,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Liens vers les trophées et guides externes
 
-<p><strong>Des guides de trophées.</strong> Dans le lanceur, des liens russes ouvrent <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>. Les sept autres langues ouvrent le guide anglais sur <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/"><picture><img src="../../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStationTrophies</a>. Si le guide s'ouvre en haut, recherchez le nom du trophée anglais. La superposition en jeu se connecte à <picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege dans toutes les langues.</p>
+<p><strong>Guides des trophées.</strong> Dans le lanceur en russe, les liens ouvrent <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>. Dans les sept autres langues, ils ouvrent le guide anglais de <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/"><picture><img src="../../../docs/marks/trophy.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStationTrophies</a>. Si le guide s’ouvre en haut de page, recherchez le nom anglais du trophée. La superposition en jeu renvoie à <picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege dans toutes les langues.</p>
 
 <p><strong>Conditions de publication des liens.</strong> Ces liens sont fournis à titre informatif. L’<a href="https://github.com/VasyanVC">auteur de <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> n’a conclu aucun accord promotionnel avec ces sites, ne perçoit aucune commission de recommandation et ne représente pas leurs exploitants.</p>
 
@@ -270,11 +270,11 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 <p><strong>Règles des sites externes.</strong> Lorsque vous ouvrez le lien, le navigateur se connecte au site choisi. Son exploitant définit les conditions d’utilisation, le traitement des requêtes et les règles relatives aux cookies. Les auteurs des guides et les autres titulaires de droits conservent leurs droits sur les contenus. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ne contrôle ni les publications, ni la publicité, ni la disponibilité du site, ni l’exactitude des conseils.</p>
 </details>
 
-<details open><summary><strong>🎯 Pratique, progrès et mods prévus</strong></summary>
+<details open><summary><strong>🎯 Entraînement, progression et mods prévus</strong></summary>
 
 #### Codes de triche, entraînement et modification de la progression
 
-<p><strong>Jeu.</strong> Sur 1.02, activez un modificateur de combat dans Cheats et sélectionnez Play pour commencer à pratiquer avec une sauvegarde temporaire et des trophées séparés. Les progrès de cette session ne sont pas transférés à votre sauvegarde principale. Sauter des coulisses à elle seule ne commence pas une séance de pratique.</p>
+<p><strong>Jeu.</strong> En version 1.02, activez un modificateur de combat dans « Codes de triche » et sélectionnez « Jouer » pour lancer un entraînement avec une sauvegarde temporaire et des trophées distincts. La progression de cette session ne se transfère pas à votre sauvegarde principale. Passer les cinématiques ne suffit pas à lancer un entraînement.</p>
 
 <p><strong>Résultats.</strong> Le niveau, les missions accessibles, les étoiles, les scores, les temps et les trophées sont enregistrés dans le profil sélectionné. Vérifiez le profil actif avant de confirmer. Utilisez un profil distinct pour vos essais.</p>
 
@@ -284,13 +284,13 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Comment les modificateurs locaux sont appliqués
 
-<p>Sans recul ni dispersion. À l’entraînement hors ligne, utilisez la superposition pour activer ou désactiver le recul et la dispersion au tir à la hanche ou en visant.</p>
+<p><strong>Ni recul ni dispersion.</strong> À l’entraînement hors ligne, utilisez la superposition pour activer ou désactiver le recul et la dispersion au tir à la hanche ou en visant.</p>
 
-<p><strong>Opérations.</strong> Les alliés invulnérables sont destinés à protéger les alliés contre les dommages ordinaires. Son effet au combat doit encore être vérifié. Les événements scriptés peuvent supprimer les caractères. Sauter des vidéos s'applique aux dix vidéos Operations. Les séquences du jeu et les résultats de la mission restent visibles.</p>
+<p><strong>Opérations.</strong> L’option « Alliés invulnérables » vise à protéger les alliés des dégâts ordinaires. Son effet en combat reste à vérifier. Les événements programmés peuvent faire disparaître des personnages. « Passer les vidéos » s’applique aux dix vidéos du mode Opérations. Les séquences en jeu et les résultats des missions restent visibles.</p>
 
 <p><strong>Options à activer ou à désactiver.</strong> Le lanceur enregistre les valeurs des modificateurs de jeu dans les paramètres du profil. Au lancement, l’environnement d’exécution les applique pour changer le comportement du jeu. L’effet peut varier selon le mode et selon que la scène fait appel ou non à la mécanique concernée.</p>
 
-<p><strong>Retour à un jeu normal.</strong> Exécutez la pratique et éteignez tous les modificateurs de combat, y compris les alliés invulnérables, avant de sélectionner Play à nouveau. Les modifications directes aux enregistrements de profil persistent. Examiner les résultats et restaurer les dossiers individuels ou utiliser une exportation antérieure au besoin. Les opérations de profil ne visent pas à modifier les dossiers officiels des services en ligne.</p>
+<p><strong>Retour au jeu normal.</strong> Quittez l’entraînement et désactivez tous les modificateurs de combat, y compris « Alliés invulnérables », avant de sélectionner à nouveau « Jouer ». Les modifications directes des données du profil persistent. Vérifiez les résultats et rétablissez les données une par une ou utilisez un export antérieur si nécessaire. Les opérations sur les profils ne sont pas conçues pour modifier les données des services en ligne officiels.</p>
 
 #### Modifications et optimisation
 
@@ -300,7 +300,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 <p><strong>Mods prévus par l’auteur.</strong> Je compte proposer mes mods gratuitement, sans contribution obligatoire. Je prévois de stocker les extensions séparément et d’appliquer les modifications au lancement tout en préservant les fichiers d’origine fournis par l’utilisateur. Je documenterai les formats des paquets, les étapes d’activation et les versions compatibles avant la publication.</p>
 
-<p>Les idées pour les mods incluent de nouveaux modes de campagne et des scénarios de réduction améliorés. La sélection finale est toujours ouverte. Nous prévoyons développer des mods aux côtés des ports <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. <a href="ROADMAP.md#ordre-des-portages">Phases de développement</a></p>
+<p>Parmi les idées de mods figurent de nouveaux modes de campagne et des cinématiques améliorées. Le choix définitif reste ouvert. Nous prévoyons de développer les mods en parallèle des portages sur <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android. <a href="ROADMAP.md#ordre-des-portages">Phases de développement</a></p>
 
 <p><strong>Compatibilité et progression.</strong> Les gains de performances varient selon la scène, le matériel et le pilote. Sauvegardez votre profil avant tout essai. Désactiver un réglage n’annule ni les résultats enregistrés, ni les modifications des sauvegardes, ni les trophées obtenus.</p>
 

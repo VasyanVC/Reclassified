@@ -45,7 +45,7 @@
 
 ## Choose an issue form
 
-Search **Issues** by symptom first. Add the title ID and game version if you know them. Select **New issue** and choose the matching form. If you cannot access Issues, keep a local draft. Leave out personal information.
+Start by searching **Issues** for the symptom. Add the title ID and game version if you know them. Select **New issue** and choose the matching form. If you cannot access Issues, keep a local draft. Do not include personal information.
 
 | What happened? | Form | What helps most |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ The lock clears when the launcher recognizes both the game and system software a
 
 | What you see | Next step | If it still fails |
 | --- | --- | --- |
-| Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. After adding files or choosing a language, select **Check and apply**. With no pending changes, use **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
+| Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. After adding files or choosing a language, select **Check and apply**. If you haven’t changed anything, use **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
 | The launcher cannot confirm the result | Wait for the status to refresh. Check the [active profile and saved selection](docs/Profiles.md#resume-profile-setup) before repeating the action. | If the same step blocks you again, report the last action and the message you saw. |
 | The system software folder exists but setup still asks for a PUP | [Reinstall from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | Keep the existing folder. Report the launcher version, which method you used and the on-screen message. Omit local paths. |
 | Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
@@ -89,7 +89,7 @@ Use **Issues → New issue → Game setup and first launch** if Issues is availa
 
 ### Startup and black screens
 
-**Which window did you see last?** A black screen alone does not tell us whether the game crashed. Use the closest match below. If an earlier build worked under the same conditions, [report a regression](docs/Reports.md#did-it-work-before) instead of opening two issues.
+**Which window did you see last?** A black screen alone does not mean the game crashed. Use the closest match below. If an earlier build worked under the same conditions, [report a regression](docs/Reports.md#did-it-work-before) instead of opening two issues.
 
 | What you observed | What to check or include | Where to report it |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ Use **Issues → New issue → Game setup and first launch** if Issues is availa
 | 📂 <picture><img src="docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ reports missing files, or profiles stop loading after a move | Start from the original, complete installation. The preview folder alone cannot load a player. Keep your profiles and backups intact. Mention which folder you moved, without sharing a personal path. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ Play was available, but no game window appeared | Note the last message under **Play** and whether the launcher stayed open or returned. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 The game window stays black, but sound or menu feedback continues | Note what you could hear, whether you ever saw a picture, and the GPU and display mode in use. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
-| ⏳ The first window stays blank with no clear sign of progress | Give the approximate time you waited. If audio was muted, say so. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
+| ⏳ The first window stays blank with no clear sign of progress | Say roughly how long you waited. If audio was muted, say so. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🚪 The game window closed unexpectedly | Identify the last screen you saw and whether the launcher returned. Include any short, redacted error message. | [Bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) → **Crash or unexpected exit** |
 
 <sub>[Search previous black screen reports](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22black+screen%22+sort%3Aupdated-desc) · [Check a problem during a movie](#sound-and-movies) · [Save a report offline](docs/Community.md#report-template)</sub>
@@ -145,13 +145,13 @@ One tap on the keyboard:
 Symbols before and after:
 ```
 
-Use “untested” for a comparison you could not make. Omit profile names and device IDs.
+Write “untested” for any comparison you could not make. Omit profile names and device IDs.
 
 </details>
 
 ### Controller checks
 
-**One button, three observations.** In a menu you can use safely, note the physical button, the action assigned in [Controls](docs/PLAYER.md#controls), and what actually happened. If the action is correct but the icon differs, record the symbol layout. If a single press moves twice, check [double inputs](#double-inputs-and-changing-prompts) first.
+**One button, three observations.** In a menu you can use safely, note the physical button, the action assigned in [Controls](docs/PLAYER.md#controls), and what actually happened. If the action is correct but the icon is wrong, note the selected symbol layout. If a single press moves twice, check [double inputs](#double-inputs-and-changing-prompts) first.
 
 **Search previous reports** · [<picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [<picture><img src="docs/marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [<picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [Vibration](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
 
@@ -163,12 +163,12 @@ Start with a button you already use. Check whether it responds in the launcher a
 
 | Symptom | One useful comparison |
 | --- | --- |
-| A single press moves twice | If you use a remapper and can safely pause it, compare the same menu action with only one input path active. Restore the original setup afterward. |
+| The selection moves twice after one press | If you use a remapper and can safely pause it, compare the same menu action with only one input path active. Restore the original setup afterward. |
 | No vibration | With the launcher in focus, try [Test vibration](docs/PLAYER.md#controller-sticks-motion-and-vibration) once at a low strength above zero. Was the button missing, disabled or available? Report the connection type, then describe one in-game event separately. Stop if the effect is uncomfortable. |
 | Motion is missing | Report motion separately from ordinary buttons. A controller can expose buttons through a mapping layer without exposing its sensors. |
 | Only one connection works | If you already use both USB and <picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth, compare the same action on the same build and profile. Leave untested connections blank in your notes. |
 
-**Example** · “<picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense over USB. The same button works in the launcher and in the game. With the window focused, the action works, but I feel no vibration. I haven’t tested <picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth.”
+**Example** · “<picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense over USB. The same button works in the launcher and in the game. With the window in focus, the action works, but I feel no vibration. I haven’t tested <picture><img src="docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth.”
 
 </details>
 
@@ -195,7 +195,7 @@ Check which output <picture><img src="docs/windows-mini.svg" width="18" height="
 | Dialogue is silent but music plays | Check master and dialogue levels separately. Identify the selected game language and title ID. |
 | A menu sample differs from a mission | The voice sample is Russian in the Russian interface and English otherwise. In-game dialogue depends on the edition and selected game language. For incorrect text, use [language feedback](docs/Feedback.md#report-a-language-problem). |
 | Home screen music is silent | Check the record, speaker and volume in the [menu player](docs/PLAYER.md#menu-music). If the player is hidden, close the profile menu and enlarge the window. If a dash replaces the volume percentage, select the record to retry. |
-| Only a movie sounds different | A soundtrack can be premixed. Note whether gameplay audio is normal before and after the movie. |
+| Only a movie sounds different | A movie may use a premixed soundtrack. Note whether gameplay audio is normal before and after the movie. |
 | Sound is consistently early or late | Try [Audio delay correction](docs/PLAYER.md#audio-delay-correction). If this started after switching outputs, record the output type and the original value in ms. |
 | A movie starts in sync and drifts | Compare the start and end of the same movie. Note when the gap first becomes obvious and whether it persists when gameplay resumes. |
 | Sound crackles or cuts out | Keep the delay unchanged. Note whether speech, music and effects break up together. Check whether the picture also stutters at that moment using the [frame pacing view](docs/PLAYER.md#graphics-and-performance). |
@@ -228,10 +228,10 @@ Open **Supporter board** on the home screen. In a larger window, the board is al
 | What you see | What to do |
 | --- | --- |
 | Loading supporters… | The launcher is still waiting for the first list. You can continue using it. |
-| The board has no names | An empty list is valid. Once names appear, expand the board to search or select a tier. |
+| No names appear on the board | The list may simply be empty. Once names appear, expand the board to search or select a tier. |
 | The list is unavailable | Check your connection and return to the home screen. The launcher [retries automatically](docs/TECHNOLOGY.md#local-data-and-network-access). Local play still works. |
 | An older list is visible | Close the enlarged QR code, then close the expanded board to see any pending update. Check the [public list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) if you need to compare it. |
-| A nickname seems to be missing | Clear the search and check the right group. <picture><img src="docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC adds entries manually. A payment alone does not update the board. |
+| A nickname seems to be missing | Clear the search and check the right group. <picture><img src="docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC adds entries manually. Making a payment does not automatically update the board. |
 
 <sub>[How the list is organized](docs/Projects.md#supporter-board) · [What the launcher downloads](docs/TECHNOLOGY.md#local-data-and-network-access)</sub>
 
@@ -335,7 +335,7 @@ Check the overlay header and notifications before sharing a recording. Your nick
 
 **Release checks.** When the package specifies a release repository, startup can query [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.
 
-**On-demand download.** Download contacts <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s website and update server. The launcher checks the complete size and [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) of downloaded update 3.74 before installation and rejects a mismatch. You can verify your own compatible PUP offline.
+**On-demand download.** Selecting **Download** sends a request to <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s website and update server. The launcher checks the file size and [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) checksum of the downloaded 3.74 update before installation. It rejects the file if either value differs. You can verify your own compatible PUP offline.
 
 **Third-party services.** External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.
 

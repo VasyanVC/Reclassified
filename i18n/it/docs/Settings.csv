@@ -27,11 +27,11 @@ Schermo,VSync limite fotogrammi,Schermo,Mantieni invariati gli FPS di riferiment
 Schermo,Auto schermo principale monitor fissare,Schermo,Auto segue lo schermo principale di Windows durante la partita. Seleziona uno schermo per nome per continuare a usarlo.
 Launcher,Black Standard musica menu disattivare audio riprovare spostarsi forma d’onda tocco,Schermata iniziale → Lettore musicale,Premi il disco per mettere in pausa o riprovare. Usa l’altoparlante per disattivare l’audio. Trascina la forma d’onda con un dito oppure portaci il focus e premi un tasto freccia per avanzare o arretrare di un secondo.
 Launcher,Boosty QR donazione soprannome,Schermata iniziale → Bacheca dei sostenitori,"Una volta caricato l’elenco, espandi la bacheca per cercare un soprannome o passare a un gruppo."
-HUD,layout posizione griglia,Editor HUD,"Seleziona Operazioni, Prove a tempo o Ostili. Scegli una scena e trascina un elemento sulla griglia."
-HUD,visibilità indicazione mancante,Editor HUD,Controlla l’icona dell’occhio e attiva l’evento corrispondente nel gioco.
-HUD,preimpostazione preferita,Editor HUD,Usa la stella per aggiungere elementi ai preferiti. Confronta i layout prima di salvare una preimpostazione.
-HUD,salvare ripristinare preferito layout posizione pannello,Editor HUD,Riapri lo stesso profilo. Controlla la preimpostazione salvata con quel nome e il pannello mobile prima di sovrascrivere un layout.
-HUD,azzerare preimpostazione attiva ripristinare layout,Editor HUD,Verifica la preimpostazione e il profilo selezionati prima del ripristino. Cambiare i preferiti non modifica la visibilità.
+HUD,layout posizione griglia,Editor dell’HUD,"Seleziona Operazioni, Prove a tempo o Ostili. Scegli una scena e trascina un elemento sulla griglia."
+HUD,visibilità indicazione mancante,Editor dell’HUD,Controlla l’icona dell’occhio e attiva l’evento corrispondente nel gioco.
+HUD,preimpostazione preferita,Editor dell’HUD,Usa la stella per aggiungere elementi ai preferiti. Confronta i layout prima di salvare una preimpostazione.
+HUD,salvare ripristinare preferito layout posizione pannello,Editor dell’HUD,Riapri lo stesso profilo. Controlla la preimpostazione salvata con quel nome e il pannello mobile prima di sovrascrivere un layout.
+HUD,azzerare preimpostazione attiva ripristinare layout,Editor dell’HUD,Verifica la preimpostazione e il profilo selezionati prima del ripristino. Cambiare i preferiti non modifica la visibilità.
 Comandi,mouse rotellina scorrimento,Comandi,Le due direzioni di scorrimento condividono la stessa assegnazione. Il clic centrale è un comando separato.
 Comandi,gamepad controller icone simboli,Comandi,"Scegli i simboli di Gaming Station, Play Box o Portable Console in base alle indicazioni che preferisci vedere a schermo."
 Comandi,Auto tastiera gamepad cambio,Comandi,Usa Auto per adattare le indicazioni al dispositivo attivo.
@@ -56,11 +56,11 @@ Trucchi,esercitazione 1.02 salvataggio temporaneo trofei,Trucchi → Gioca,"Usa 
 Trucchi,tornare partita normale alleati invulnerabili,Trucchi → Gioca,"Esci dall’esercitazione, disattiva tutti i modificatori di combattimento, compreso Alleati invulnerabili, poi seleziona di nuovo Gioca."
 Trucchi,modificare registri missione stelle punteggi tempi trofei,Trucchi,Le modifiche dirette restano memorizzate. Esporta prima il profilo. Ripristinare un valore salvato può sostituire un risultato più recente.
 Trucchi,allenamento invito ripetere,Trucchi → Proponi sempre l’allenamento,Attiva l’invito per ripetere l’allenamento senza azzerare il profilo.
-Configurazione del gioco,software di sistema aggiornamento patch gioco,Configurazione del gioco,Verifica separatamente la versione del gioco e il file PUP di Sony. Un aggiornamento del firmware non può sostituire una patch del gioco.
-Configurazione del gioco,ID del titolo aggiornamento patch,Configurazione del gioco,Usa la patch 1.02 corrispondente all’ID del titolo del gioco base 1.00.
+Configura gioco,software di sistema aggiornamento patch gioco,Configura gioco,Verifica separatamente la versione del gioco e il file PUP di Sony. Un aggiornamento del firmware non può sostituire una patch del gioco.
+Configura gioco,ID del titolo aggiornamento patch,Configura gioco,Usa la patch 1.02 corrispondente all’ID del titolo del gioco base 1.00.
 Interfaccia,lingua menu anteprima vocale trofei indicazione per saltare,Finestra principale,L’interfaccia in russo usa un campione vocale in russo. Tutte le altre lingue usano il campione in inglese.
-Configurazione del gioco,lingua dialoghi filmati inglese regione,Configurazione del gioco,Verifica che l’ID del titolo corrisponda alla tua copia e scegli una lingua disponibile per il gioco prima di selezionare Verifica e applica.
-Configurazione del gioco,firmware 3.74 PUP,Configurazione del gioco,Premi Scarica o seleziona un file PUP di Sony non modificato. L’obiettivo è supportare la versione 3.74 e quelle successive. Questa build accetta solo la versione 3.74.
-Configurazione del gioco,shader Gioca non disponibile,Configurazione del gioco,Seleziona Verifica e applica se ci sono modifiche in sospeso o Verifica per controllare la configurazione attuale. Completa la preparazione degli shader. Leggi i passaggi rimanenti sotto Gioca.
-Configurazione del gioco,cambiare edizione installata lingua regione,Configurazione del gioco,Scegli un’edizione installata e una lingua. Seleziona Verifica e applica e controlla che gli shader siano pronti. Il profilo memorizza la scelta.
-Configurazione del gioco,PUP ordine importazione patch pacchetto,Configurazione del gioco,"Seleziona i file in qualsiasi ordine. Se è incluso il PUP, viene installato per primo. Il gioco base viene installato prima dell’aggiornamento corrispondente."
+Configura gioco,lingua dialoghi filmati inglese regione,Configura gioco,Verifica che l’ID del titolo corrisponda alla tua copia e scegli una lingua disponibile per il gioco prima di selezionare Verifica e applica.
+Configura gioco,firmware 3.74 PUP,Configura gioco,Premi Scarica o seleziona un file PUP di Sony non modificato. L’obiettivo è supportare la versione 3.74 e quelle successive. Questa build accetta solo la versione 3.74.
+Configura gioco,shader Gioca non disponibile,Configura gioco,Seleziona Verifica e applica se ci sono modifiche in sospeso o Verifica per controllare la configurazione attuale. Completa la preparazione degli shader. Leggi i passaggi rimanenti sotto Gioca.
+Configura gioco,cambiare edizione installata lingua regione,Configura gioco,Scegli un’edizione installata e una lingua. Seleziona Verifica e applica e controlla che gli shader siano pronti. Il profilo memorizza la scelta.
+Configura gioco,PUP ordine importazione patch pacchetto,Configura gioco,"Seleziona i file in qualsiasi ordine. Se è incluso il PUP, viene installato per primo. Il gioco base viene installato prima dell’aggiornamento corrispondente."

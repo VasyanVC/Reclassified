@@ -14,7 +14,7 @@
 | 🔎 **要検証** | 今後、テストまたはレビューが必要です。 | [8 GB RAM](#4-メモリ-8-gb-の-pc-で性能を測定する) · [振動](#5-実機のコントローラーで振動をテストする) · [全編の通しプレイ](#6-地域版ごとに最後まで通してプレイする) · [リリース前の確認](#10-配布権とパッケージの内容を確認する) |
 | 🗓️ **計画中** | 開発を予定しています。リリース日は未定です。 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-linux-x86-64-での動作を評価する) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-android-への移植を計画する) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-apple-silicon-搭載機で-macos-版を評価する) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-初代-nintendo-switch-への移植の可能性を評価する) |
 
-💭 **未定** · Nintendo Switch 版の開発後に [<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植](#wii-u-への移植の可能性)を検討する可能性があります。現時点で作業予定はありません。
+💭 **未定** · <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版の開発後に [<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植](#wii-u-への移植の可能性)を検討する可能性があります。現時点で作業予定はありません。
 
 ## マルチプレイ
 
@@ -127,7 +127,7 @@ flowchart TD
 
 **計画中** · プラットフォーム
 
-次の段階では Vita Sync との連携を計画し、M1 搭載の Mac で Metal を使って <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 版をテストします。必要な <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS の最低バージョンは未定です。
+次の段階では Vita Sync との連携を計画し、M1 搭載の <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mac で <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal を使って <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM64 版をテストします。必要な <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS の最低バージョンは未定です。
 
 [根拠と背景](Installation.md#プラットフォーム) · [第 1 段階 · タスク 7](#7-linux-x86-64-での動作を評価する) · [タスク 11](#11-android-への移植を計画する)
 
@@ -149,7 +149,7 @@ flowchart TD
 
 **未定** · <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U
 
-Nintendo Switch 版の開発が完了した後に <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植を検討する可能性があります。このバージョンの開発やリリースを約束するものではありません。
+<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版の開発が完了した後に <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植を検討する可能性があります。このバージョンの開発やリリースを約束するものではありません。
 
 [前のタスク 9](#9-初代-nintendo-switch-への移植の可能性を評価する)
 

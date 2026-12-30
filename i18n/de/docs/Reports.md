@@ -4,30 +4,30 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🛟 Fehlerbehebung](README.md#fehlerbehebung)</sub>
 
-**Ein Bug kann es wert sein, gemeldet zu werden, auch wenn er nur einmal passiert ist.** Wenn der Fortschritt zu fehlen scheint, hören Sie auf, bevor Sie ein Speichern überschreiben, ein Backup importieren oder ein Profil zurücksetzen. Bewahren Sie eine separate private Kopie, wenn möglich. Riskieren Sie nicht, Daten zu verlieren, um einen Fehler zu reproduzieren.
+**Auch einen einmalig aufgetretenen Fehler zu melden kann sinnvoll sein.** Scheint Spielfortschritt zu fehlen, überschreibe keinen Spielstand, importiere keine Sicherung und setze kein Profil zurück. Bewahre möglichst eine separate private Kopie auf. Riskiere keinen Datenverlust, um einen Fehler nachzustellen.
 
-[Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Meldeformular auswählen](../SUPPORT.md#meldeformular-auswählen) · [Private Sicherheitsvorkehrungen](../SECURITY.md)
+[Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Meldeformular auswählen](../SUPPORT.md#meldeformular-auswählen) · [Sicherheitsprobleme vertraulich melden](../SECURITY.md)
 
 [Bekannte Einschränkungen prüfen](Feedback.md#bekannte-einschränkungen-und-testlücken) · [Fehlerhaften Text melden](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Änderung vorschlagen](Feedback.md#verbesserung-vorschlagen)
 
-[Schützen Sie ein bestehendes Save](Profiles.md#fehlender-spielfortschritt) · [Eine Frage stellen](Community.md#einen-kanal-auswählen)
+[Vorhandenen Spielstand schützen](Profiles.md#fehlender-spielfortschritt) · [Eine Frage stellen](Community.md#einen-kanal-auswählen)
 
-[Eine gemeldete Fehlerbehebung überprüfen](#eine-gemeldete-fehlerbehebung-überprüfen) · [Kommentar zur Nachverfolgung kopieren](#kommentar-zur-nachverfolgung-kopieren)
+[Eine gemeldete Fehlerbehebung überprüfen](#eine-gemeldete-fehlerbehebung-überprüfen) · [Vorlage für eine Rückmeldung kopieren](#vorlage-für-eine-rückmeldung-kopieren)
 
 ## Eine vorhandene Meldung finden
 
-Suchen Sie nach einem unverwechselbaren Symptom oder dem Namen des betroffenen Menüs. In den [Editions-Checklisten](Setup.md#eigene-spielkopie-auswählen) sucht diese Version nach Ihrem Titel ID und patcht zusammen. Wählen Sie Alle Versionen aus, um nach Titel ID allein zu suchen. Beide Suchanfragen beinhalten geschlossene Themen und arbeiten ohne Labels.
+Suche nach einem auffälligen Symptom oder dem Namen des betroffenen Menüs. In den [Editionschecklisten](Setup.md#eigene-spielkopie-auswählen) sucht „Diese Version“ nach Titel-ID und Patch zusammen. Mit „Alle Versionen“ suchst du nur nach der Titel-ID. Beide Suchen schließen geschlossene Issues ein und funktionieren ohne Labels.
 
 <details><summary>Meldungen nach Bereich durchsuchen</summary>
 
-Wählen Sie einen Bereich aus, um zuerst die zuletzt aktualisierten Probleme anzuzeigen. Diese Filter verwenden Etiketten. Für ältere Berichte oder ein Repository ohne Labels suchen Sie stattdessen alle Probleme nach Symptomen.
+Wähle einen Bereich aus, um die zuletzt aktualisierten Issues zuerst zu sehen. Diese Filter verwenden Labels. Bei älteren Meldungen oder in einem Repository ohne Labels durchsuche alle Issues nach dem Symptom.
 
-| Fläche | Offen | Geschlossen |
+| Bereich | Offen | Geschlossen |
 | --- | --- | --- |
 | Einrichtung und Start | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
 | Grafik und HUD | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
 | Steuerung | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Ainput+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Ainput+sort%3Aupdated-desc) |
-| Speichern und Profile | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aprogress+sort%3Aupdated-desc) |
+| Spielstände und Profile | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aprogress+sort%3Aupdated-desc) |
 | Ton und Videos | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aaudio-video+sort%3Aupdated-desc) |
 | Sprache und Text | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Alanguage+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Alanguage+sort%3Aupdated-desc) |
 | Regressionen | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) | [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aregression+sort%3Aupdated-desc) |
@@ -36,86 +36,86 @@ Wählen Sie einen Bereich aus, um zuerst die zuletzt aktualisierten Probleme anz
 
 </details>
 
-| Was zu finden ist | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
+| Gesucht | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
 | Alle Meldungen, auch abgeschlossene | [Alle Issues durchsuchen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
-| Berichte als Bugs gekennzeichnet | [Offene Fehler](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Geschlossene Bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
-| Nach Ausgabe | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
-| Regressionen nach Titel | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Wie man Versionen vergleicht](Comparison.md#bei-einer-regression-in-einer-neuen-version) |
-| Themen, die Sie geöffnet haben | [Meine Berichte](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) bei der Anmeldung |
+| Als Fehler gekennzeichnete Meldungen | [Offene Fehler](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Geschlossene Fehlermeldungen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
+| Nach Edition | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
+| Regressionen nach Titel | [Offen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Geschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Versionen vergleichen](Comparison.md#bei-einer-regression-in-einer-neuen-version) |
+| Von dir erstellte Issues | [Meine Meldungen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) bei bestehender Anmeldung |
 
-- **Das gleiche Problem, immer noch offen.** Fügen Sie einen Kommentar mit der Version, Edition und einem Detail hinzu, das dem Thread fehlt. Verwenden Sie Subscribe, um Updates zu folgen.
-- **geschlossener Bericht.** Lesen Sie den Schlusskommentar. Eine Schließung kann ein Duplikat, eine Entscheidung oder einen Fix bedeuten. Wenn eine spätere Version es zurückbringt, melden Sie eine Regression und verweisen Sie auf das frühere Problem. · [eine Regression melden](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- Ein Absturz und ein separater Audiofehler gehören in verschiedene Berichte.
+- **Dasselbe Problem ist noch offen.** Ergänze einen Kommentar mit Build, Edition und einem Detail, das im Thread fehlt. Mit „Subscribe“ erhältst du Benachrichtigungen zu Änderungen.
+- **Geschlossene Meldung.** Lies den abschließenden Kommentar. Grund für die Schließung kann ein Duplikat, eine Entscheidung oder eine Fehlerbehebung sein. Tritt das Problem in einem späteren Build erneut auf, [melde eine Regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) und verweise auf das frühere Issue.
+- **Kein Treffer.** Erstelle für jedes Problem ein eigenes Issue. Ein Absturz und ein davon unabhängiger Tonfehler gehören in getrennte Meldungen.
 
-<sub>Testen einer Version, ohne einen Defekt zu melden? Finden Sie Ergebnisse nach Testphasen oder [teilen Sie Ihre Beobachtungen](Community.md#ein-kompatibilitätsergebnis-teilen). · [Ergebnisse nach Testphase suchen](Community.md#welche-testphase-sollte-ich-wählen)</sub>
+<sub>Du testest einen Build und möchtest keinen Fehler melden? [Suche Ergebnisse nach Testphase](Community.md#welche-testphase-sollte-ich-wählen) oder [teile deine Beobachtungen](Community.md#ein-kompatibilitätsergebnis-teilen).</sub>
 
 ## Hat es vorher funktioniert?
 
-- **Nur eine getestete Version** — [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml). Ein einzelnes Ereignis reicht aus.
-- **Eine frühere Version funktionierte** - Melden Sie eine Regression. Geben Sie die letzten funktionierenden und frühesten fehlgeschlagenen Versionen an, die Sie verwendet haben. Es ist kein Benchmark erforderlich. · [Regression melden](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- Nur eine Einstellung geändert - Vergleichen Sie Messungen, wenn Sie vergleichbare Läufe haben. Für eine diskussion über vorlieben, verwenden sie [show and tell](Community.md#einen-kanal-auswählen). · [Messwerte vergleichen](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml)
+- [Nur ein Build getestet — Melde einen Fehler. Ein einmaliges Auftreten genügt](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+- **Ein früherer Build funktionierte** — [Melde eine Regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Nenne von den getesteten Builds den letzten funktionierenden und den ersten mit dem Fehler. Ein Benchmark ist nicht erforderlich.
+- **Nur eine Einstellung geändert** — [Vergleiche die Messwerte](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml), wenn die Durchläufe vergleichbar sind. Für eine Diskussion über persönliche Vorlieben nutze „[Show and tell](Community.md#einen-kanal-auswählen)“.
 
-Halten Sie ein Problem pro Symptom. Wenn ein Update mit einem Treiber zusammenfällt oder sich die Einstellungen ändern, erwähnen Sie beides. Riskieren Sie niemals, eine ältere Version zu speichern oder neu zu installieren, nur um einen Bericht zu vervollständigen.
+Bleib bei einem Issue je Symptom. Fiel ein Update mit einem Treiberwechsel oder einer Einstellungsänderung zusammen, erwähne beides. Riskiere keine Spielstände und installiere keinen älteren Build neu, nur um eine Meldung zu vervollständigen.
 
 <details><summary>📆 Beispiel einer Regression mit einer Testlücke</summary>
 
 | Build | Beobachtung |
 | --- | --- |
-| A | Das HUD Preset wurde korrekt geladen. |
+| A | Die HUD-Vorlage wurde korrekt geladen. |
 | B | Nicht getestet. |
-| C | Das gleiche Preset wird mit einem fehlenden Element geladen. |
+| C | Beim Laden derselben Vorlage fehlte ein Element. |
 
-Geben Sie A als letzte funktionierende Version und C als früheste fehlgeschlagene Version ein, die Sie getestet haben. Die Änderung könnte in B oder C stattgefunden haben. Wenn Sie nur die Daten kennen, geben Sie diese stattdessen an. Halten Sie das gespeicherte Preset privat.
+Gib A als letzten funktionierenden Build und C als ersten von dir getesteten Build mit dem Fehler an. Die Änderung könnte in B oder C erfolgt sein. Kennst du nur die Datumsangaben, nenne diese. Behalte die gespeicherte Vorlage für dich.
 
 </details>
 
-**Offline schreiben?** Wählen Sie Ihre [Edition und Version](Setup.md#eigene-spielkopie-auswählen), erweitern Sie das Kopieren eines Fehlerberichts für diese Version und kopieren Sie den Block in eine private Notiz. Wenn Sie wieder online sind, suchen Sie nach dem Symptom, bevor Sie es einreichen. Es ist kein Zugriff auf Aktionen erforderlich.
+**Du schreibst offline?** Wähle [Edition und Version](Setup.md#eigene-spielkopie-auswählen), klappe „Fehlermeldung für diese Version kopieren“ auf und kopiere den Textblock in eine private Notiz. Suche vor dem Einreichen nach dem Symptom, sobald du wieder online bist. Zugriff auf GitHub Actions ist nicht erforderlich.
 
 ## Welche Angaben gehören in die Meldung?
 
-**Ein Setting geändert?** Verwenden Sie den [Einstellungsindex](Settings.csv), um seinen Namen zu finden, und melden Sie dann den Wert aus Ihrem Profil. Zum Beispiel „Renderskala war 2x und VSync war eingeschaltet. Wenn Sie die Standardwerte nicht kennen, wählen Sie Unbekannt. Halten Sie das Profil intakt.
+**Hast du eine Einstellung geändert?** Schlage ihren Namen im [Einstellungsverzeichnis](Settings.csv) nach und gib den Wert aus deinem Profil an. Ein Beispiel wäre „Die Renderskalierung lag bei 2× und VSync war aktiviert.“ Kennst du die Standardwerte nicht, wähle „Unknown“. Lass dein Profil unverändert.
 
-Identifizieren Sie bei einem Leistungsproblem das Testszenario und nennen Sie GPU, Stromquelle, Szene und Probenlänge. Wenn das Problem nur einmal aufgetreten ist, beschreiben Sie, was Sie gesehen haben. Ein Benchmark ist optional. · [Ermittlung des Testszenarios](Performance.md#einen-test-auswählen)
+**Bei einem Leistungsproblem** [beschreibe das Testszenario](Performance.md#einen-test-auswählen) und nenne GPU, Stromversorgung, Szene und Messdauer. Trat das Problem nur einmal auf, beschreibe deine Beobachtung. Ein Benchmark ist optional.
 
 | Symptom | Nützlichste Beobachtung |
 | --- | --- |
-| [Controller oder Tastatur](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | Eingabe überprüfen: Fügen Sie die Verbindung, jeden Remapper und den Ort, an dem die Eingabe funktioniert, hinzu. · [Eingaben prüfen](../SUPPORT.md#controller-überprüfen) |
-| Absturz oder Einfrieren | Letzter sichtbarer Bildschirm, letzte Aktion und ob Ton oder Eingabe fortgesetzt |
-| Mission stoppt den Fortschritt | Mission, Ziel, Checkpoint und das erste fehlende Ereignis |
-| Fehlende Save oder Trophäe | Ob sich der ausgewählte lokale Spieler geändert hat, welcher Eintrag fehlt und ob Filter aktiv sind. Den Spielernamen weglassen. |
-| [Fehlender Spielfortschritt](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | Überprüfen Sie den Player und die Filter. Beschreiben Sie den letzten sichtbaren Datensatz, ohne Speicher anzubringen. · [Spieler und Filter prüfen](Profiles.md#fehlender-spielfortschritt) |
-| [Stiller Dialog](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Gameplay oder Film, betroffene Sprache und ob Musik und Effekte noch spielen |
-| Zurücksetzen der Überlagerung | Welche Einstellung, wo Sie es geändert haben und ob die Änderung einen Neustart überlebt hat |
+| [Controller oder Tastatur](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Eingaben prüfen](../SUPPORT.md#controller-überprüfen). Gib die Verbindungsart und gegebenenfalls das Programm zur Tastenbelegung an. Beschreibe, wo die Eingabe funktioniert. |
+| Absturz oder Einfrieren | Letzter sichtbarer Bildschirm, letzte Aktion und ob der Ton weiterlief oder Eingaben noch funktionierten |
+| Die Mission geht nicht weiter | Mission, Ziel, Kontrollpunkt und das erste ausgebliebene Ereignis |
+| Fehlender Spielstand oder fehlende Trophäe | Ob sich der ausgewählte lokale Spieler geändert hat, welcher Eintrag fehlt und ob Filter aktiv sind. Den Spielernamen weglassen. |
+| [Fehlender Spielfortschritt](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Prüfe Spieler und Filter](Profiles.md#fehlender-spielfortschritt). Beschreibe den letzten sichtbaren Eintrag, ohne Spielstände anzuhängen. |
+| [Dialoge ohne Ton](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Spielszene oder Video, betroffene Sprache und ob Musik und Effekte noch zu hören sind |
+| Eine Overlay-Einstellung setzt sich zurück | Welche Einstellung du wo geändert hast und ob die Änderung nach einem Neustart erhalten blieb |
 
-**Beispielhafter Bericht** · Das folgende Beispiel beschreibt ein hypothetisches Problem.
+**Beispielmeldung** · Das folgende Beispiel beschreibt ein hypothetisches Problem.
 
-> [**Bug] Audio stoppt nach der Rückkehr aus dem Pausenmenü**
+> **[Bug] Ton setzt nach der Rückkehr aus dem Pausenmenü aus**
 >
-> Während einer Mission pausierte ich, öffnete Sound und nahm wieder auf, ohne die Schieberegler zu wechseln. Ich erwartete, dass Dialog und Musik zusammen wieder aufgenommen würden. Die Musik wurde wieder aufgenommen, aber der Dialog blieb still. Das ist einmal passiert. Ich habe nicht versucht, es zu wiederholen.
+> Ich habe während einer Mission pausiert, „Ton“ geöffnet und das Spiel fortgesetzt, ohne die Regler zu verändern. Ich hatte erwartet, dass Dialoge und Musik gemeinsam wieder einsetzen. Die Musik lief weiter, die Dialoge blieben stumm. Das ist einmal passiert. Ich habe nicht versucht, den Fehler nachzustellen.
 
-Fügen Sie Ihre eigene Version, den Titel ID und die Spielversion im Formular hinzu. Verwenden Sie Unbekannt, wenn das Launcher-Programm nicht geöffnet werden kann. Teilen Sie niemals Spielinhalte, Firmware, Schlüssel, Speicher, Speicherabzüge, Kontodetails oder unbearbeitete Protokolle.
+Ergänze im Formular deinen Build, die Titel-ID und die Spielversion. Lässt sich der Launcher nicht öffnen, wähle „Unknown“. Gib niemals Spielinhalte, Firmware, Schlüssel, Spielstände, Speicherabbilder, Kontodaten oder unbearbeitete Protokolle weiter.
 
 ## Eine gemeldete Fehlerbehebung überprüfen
 
-Offene Bugs mit einer verknüpften Pull Request zeigen vorgeschlagene Änderungen. Überprüfen Sie, ob die Pull-Anforderung zusammengeführt wurde und welche Version sie enthält, bevor Sie erneut testen. · [Offene Fehler mit verknüpftem Pull Request](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)
+[Offene Fehler mit verknüpftem Pull Request](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc) zeigen vorgeschlagene Änderungen. Prüfe vor einem erneuten Test, ob der Pull Request übernommen wurde und welcher Build die Änderungen enthält.
 
-Beginnen Sie mit abgeschlossenen Berichten. Lesen Sie den Schlusskommentar und prüfen Sie, welche Version die Änderung enthält. Ein geschlossenes Problem allein stellt nicht fest, dass sich der Fix in Ihrer Kopie befindet. · [Berichte als abgeschlossen abgeschlossen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)
+Beginne mit den [als erledigt geschlossenen Meldungen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc). Lies den abschließenden Kommentar und prüfe, welcher Build die Änderung enthält. Ein geschlossenes Issue allein belegt nicht, dass die Korrektur in deiner Kopie enthalten ist.
 
-1. Passen Sie den Titel ID, die Spielversion, die Szene und die relevanten Einstellungen an. Notieren Sie jeden Unterschied, den Sie nicht vermeiden können.
-2. Verwenden sie bei bedarf ein separates profil Überspringen sie jeden schritt, der den fortschritt überschreiben oder private daten preisgeben könnte.
-3. Vergleichen Sie die gleiche Aktion für die betroffenen und neueren Versionen, wenn beide verfügbar sind.
+1. Verwende dieselbe Titel-ID, Spielversion und Szene sowie dieselben relevanten Einstellungen. Notiere unvermeidbare Unterschiede.
+2. Nutze bei Bedarf ein separates Profil. Überspringe jeden Schritt, der Spielfortschritt überschreiben oder private Daten offenlegen könnte.
+3. Vergleiche dieselbe Aktion im betroffenen und im neueren Build, sofern beide verfügbar sind. Hast du nur einen Build, gib das an.
 
-| Was ist passiert? | Wo zu schreiben |
+| Was ist passiert? | Wo du antworten kannst |
 | --- | --- |
-| Das Symptom trat erneut auf | Antworten Sie auf den ursprünglichen Thread mit dem ersten Schritt, der immer noch fehlschlägt. |
-| Sie konnten es nicht reproduzieren | Antworten Sie auf die Version und die Anzahl der Versuche. |
-| Das Problem verschwand und kehrte später zurück | [Datei eine Regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) und verknüpfen Sie das frühere Problem. |
-| Ein anderes Symptom erschien | Suchen Sie nach diesem Symptom, bevor Sie einen separaten Bericht öffnen. · [Nach diesem Symptom suchen](#eine-vorhandene-meldung-finden) |
+| Das Symptom trat erneut auf | Antworte im ursprünglichen Thread und nenne den ersten Schritt, der noch fehlschlägt. |
+| Du konntest das Problem nicht nachstellen | Nenne in deiner Antwort den Build und die Zahl der Versuche. Ein einzelner fehlerfreier Durchlauf belegt nicht, dass das Problem bei allen behoben ist. |
+| Das Problem verschwand und kehrte später zurück | [Melde eine Regression](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) und verlinke das frühere Issue. |
+| Ein anderes Symptom trat auf | [Suche nach diesem Symptom](#eine-vorhandene-meldung-finden), bevor du eine eigene Meldung erstellst. |
 
-### Kommentar zur Nachverfolgung kopieren
+### Vorlage für eine Rückmeldung kopieren
 
-Kopieren Sie diesen Block in das bestehende Problem und entfernen Sie nicht verwendete Zeilen. Wenn die konversation gesperrt ist, suchen sie nach einem verknüpften ersatz, bevor sie einen neuen bericht einreichen.
+Kopiere diesen Block in das bestehende Issue und entferne nicht benötigte Zeilen. Ist die Diskussion gesperrt, prüfe vor einer neuen Meldung, ob ein Nachfolge-Issue verlinkt ist.
 
 ```text
 Ergebnis: erneut beobachtet / nicht beobachtet / kein sicherer Test möglich
@@ -127,15 +127,15 @@ Bei __ von __ Versuchen beobachtet:
 Abweichungen von der ursprünglichen Konfiguration:
 ```
 
-[Meine Berichte](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Threads, an denen ich teilgenommen habe](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Testverlauf](../CHANGELOG.md)
+[Meine Meldungen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Threads, an denen ich teilgenommen habe](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Testverlauf](../CHANGELOG.md)
 
 ## Nach dem Absenden
 
-Behalten Sie die Ausgabenummer und abonnieren Sie den Thread. Wenn eine neue Version verfügbar ist, [überprüfen Sie den gemeldeten Fix](#eine-gemeldete-fehlerbehebung-überprüfen), bevor Sie einen anderen Bericht einreichen.
+Notiere die Issue-Nummer und abonniere den Thread. Sobald ein neuer Build verfügbar ist, [prüfe die gemeldete Korrektur](#eine-gemeldete-fehlerbehebung-überprüfen), bevor du eine weitere Meldung einreichst.
 
-Wenn der Tracker nicht verfügbar ist, behalten Sie einen lokalen Berichtsentwurf. Das Wort "privat" in einer Versionsbeschreibung macht ein Problem nicht vertraulich. · [Lokaler Berichtsentwurf](Community.md#berichtsvorlage)
+Ist der Tracker nicht erreichbar, speichere einen [lokalen Entwurf deiner Meldung](Community.md#berichtsvorlage). Die Bezeichnung „privat“ in der Beschreibung eines Builds macht ein Issue nicht vertraulich.
 
-[Bekannte Testabdeckung](../CHANGELOG.md#testergebnisse) · [Profil-Backups](Profiles.md#auf-einen-anderen-pc-umziehen) · [Zurück zur README](../README.md#erste-schritte)
+[Bekannte Testabdeckung](../CHANGELOG.md#testergebnisse) · [Profilsicherungen](Profiles.md#auf-einen-anderen-pc-umziehen) · [Zurück zur README](../README.md#erste-schritte)
 
 ---
 

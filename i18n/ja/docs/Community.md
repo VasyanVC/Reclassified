@@ -4,61 +4,61 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🛟 トラブルシューティング](README.md#トラブルシューティング)</sub>
 
-[サポート](../SUPPORT.md#症状別の対処法)を最初にチェックします。質問やアイデア、または特定のバグや機能リクエストの課題については、[ディスカッション](https://github.com/VasyanVC/Reclassified/discussions)を使用してください。 · [Issues](../SUPPORT.md#報告フォームを選ぶ)
+まず[サポート](../SUPPORT.md#症状別の対処法)を確認してください。質問やアイデアには [Discussions](https://github.com/VasyanVC/Reclassified/discussions)、具体的な不具合や機能の要望には [Issues](../SUPPORT.md#報告フォームを選ぶ) を使います。
 
-## チャンネルを選択
+## 投稿先を選ぶ
 
-| やりたいこと | どこへ行くか | 報告に含める情報 |
+| やりたいこと | 投稿先 | 報告に含める情報 |
 | --- | --- | --- |
-| 🗺️ 未来の港について尋ねて下さい | [プラットフォームロードマップ](ROADMAP.md#プラットフォーム別の開発順序) | ステータスを最初にチェックします。新しいアイデアでは、そのデバイスでやりたいことを記述します。 |
-| 💬 セットアップまたはプロファイルでヘルプを入手する | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | 単一の質問、あなたが使用したガイドと働いた最後のステップ |
-| 💡 可能な改善の比較 | [アイデア](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | プレーヤーの必要性、代替品およびトレードオフ |
-| 📊 HUDのレイアウト、設定、または測定を共有する | [成果の紹介](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | テキスト、シーン、結果、制限の設定 |
-| 🐞 障害または退会を記述する | [Issues](../SUPPORT.md#報告フォームを選ぶ) | 既知の場合の最初の失敗、予想される行動および影響を受けたバージョン |
+| 🗺️ 今後の移植予定について質問する | [プラットフォーム別のロードマップ](ROADMAP.md#プラットフォーム別の開発順序) | まず対応状況を確認します。新しいアイデアがあれば、その機器で何をしたいのかを説明してください。 |
+| 💬 セットアップやプロフィールについて相談する | [Q&A](https://github.com/VasyanVC/Reclassified/discussions/categories/q-a) | 質問を 1 つ、参照したガイド、最後に成功した手順 |
+| 💡 改善案を比較する | [Ideas](https://github.com/VasyanVC/Reclassified/discussions/categories/ideas) | プレイヤーの要望、代替案、それぞれの利点と欠点 |
+| 📊 HUD レイアウト、設定、測定結果を共有する | [Show and tell](https://github.com/VasyanVC/Reclassified/discussions/categories/show-and-tell) | 設定内容を文章で記載し、シーン、結果、制約事項を添える |
+| 🐞 不具合やリグレッションを報告する | [Issues](../SUPPORT.md#報告フォームを選ぶ) | 最初に失敗した操作、期待した動作、分かれば問題が起きたビルド |
 | 🛠️ 特定の変更を提案する | [機能の要望](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | 具体的な結果とそれを検証する方法 |
 
-Q&Aでは、答えとしてあなたの問題を解決した応答を印を付けて下さい。アイデアが具体的なリクエストになる場合は、単一の問題を開き、ディスカッションに戻ってリンクします。疑わしい欠陥のために、可能な既存の問題に新しい証拠を加えて下さい。個人情報に関する[セキュリティポリシー](../SECURITY.md)に従ってください。
+Q&A では、問題を解決した返信を回答としてマークしてください。アイデアが具体的な要望にまとまったら、Issue を 1 件作成し、元の議論へのリンクを添えます。不具合の疑いがある場合は、できる限り既存の Issue に新しい情報を追加します。非公開で扱うべき内容は[セキュリティポリシー](../SECURITY.md)に従ってください。
 
 ## 記入例
 
-**Q&A** · 「別のPCに移行するとき、HUDプリセットを維持するにはどうすればよいですか? プロファイルをエクスポートし、同じエディションを選択したかどうかの言及。投稿前に転送ガイドをチェックしてください。ZIPをプライベートに保ちます。 · [転送ガイドをチェックする](Profiles.md)
+**Q&A** · 「別の PC に移行するときに HUD プリセットを引き継ぐには？」プロフィールをエクスポートしたか、同じエディションを選んだかを記載します。投稿前に[移行ガイドを確認](Profiles.md)してください。ZIP は共有しないでください。
 
-**アイデア** · 「変更がレイアウトのプレビューハイライトでなければなりませんか?」タスクを説明し、特定の実装を求める前にオプションを比較します。
+**Ideas** · 「レイアウトのプレビューでどの変更を強調表示すべきですか？」具体的な実装を要望する前に、目的を説明して候補を比較してください。
 
-**成果の紹介** · 「同じシーンでコンパクトでフレームパッシングを比べました。」2つの構成、表示スケール、読みやすいものをリストします。パフォーマンスの結果については、[比較方法](Comparison.md)に従ってください。1台の機械の短いテストはシステム毎に予測しません。
+**Show and tell** · 「同じシーンで『コンパクト』と『フレーム間隔』を比較しました。」両方の設定、表示倍率、どの項目が引き続き読めたかを記載します。性能測定の結果を報告する場合は[比較方法](Comparison.md)に従ってください。1 台の PC での短時間のテストから、すべての環境の結果を予測することはできません。
 
-[検討中の提案を確認](Feedback.md#改善を提案) · [不具合を報告](Reports.md) · [言語のフィードバック](Feedback.md#言語に関する問題を報告する)
+[検討中の提案を確認](Feedback.md#改善を提案) · [不具合を報告](Reports.md) · [言語に関する報告](Feedback.md#言語に関する問題を報告する)
 
 ## 互換性テストの結果を共有する
 
 **[テスト結果の閲覧](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+sort%3Aupdated-desc)** · [これまでの検証範囲を確認](Setup.md#手持ちのエディションを選ぶ) · [テスト履歴を見る](../CHANGELOG.md#テスト結果)
 
-[セットアップガイド](Setup.md#手持ちのエディションを選ぶ)でエディションとバージョンを選択します。既存のレポートを最初に確認します。成功セッションまたは部分的なチェックを記録するために、テスト結果を共有するを選択します。フォームのタイトルIDとバージョンを確認し、提案されたタイトルをシーンやアクションで仕上げます。
+[セットアップガイド](Setup.md#手持ちのエディションを選ぶ)でエディションとバージョンを選び、まず既存の報告を確認します。正常に終了したセッションや一部だけの確認結果を記録するには「テスト結果を共有」を選びます。フォームでタイトル ID とバージョンを確認し、入力済みの件名の末尾にシーンや操作を追記してください。
 
 ### どのテスト段階を選べばよいですか？
 
-あなたが個人的に観察した最も毛皮のポイントを選択します。 あなたが選択を中止しても短いテストは便利です。
+自分で確認した最も先の到達地点を選んでください。途中で自分から終了した短いテストでも参考になります。
 
-| 確認した内容 | フォームで選ぶ | レポート |
+| 確認した内容 | フォームで選ぶ | 報告 |
 | --- | --- | --- |
-| ランチャーが開いたか、ファイルをチェックする | **ランチャーまたはセットアップのみ** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Launcher+or+setup+only%22+sort%3Aupdated-desc) |
-| ゲーム独自のタイトル画面やメニューが登場 | **タイトル画面またはメニュー** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Title+screen+or+menus%22+sort%3Aupdated-desc) |
-| キャラクターをミッションやモードで制御できます。 | **ミッションまたはモード入力** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+entered%22+sort%3Aupdated-desc) |
-| 1つのミッションまたはモードの終了に達しました | **ミッションまたはモード完了** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+completed%22+sort%3Aupdated-desc) |
-| このエディションとバージョンでキャンペーン全体が終了しました | **キャンペーン完了** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
-| プロファイル転送などの別の機能をチェックします。 | **その他のチェック** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
+| ランチャーが開いた、またはファイルを検証した | **Launcher or setup only** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Launcher+or+setup+only%22+sort%3Aupdated-desc) |
+| ゲーム本体のタイトル画面やメニューが表示された | **Title screen or menus** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Title+screen+or+menus%22+sort%3Aupdated-desc) |
+| ミッションまたはモードでキャラクターを操作できた | **Mission or mode entered** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+entered%22+sort%3Aupdated-desc) |
+| 1 つのミッションまたはモードを最後までプレイした | **Mission or mode completed** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Mission+or+mode+completed%22+sort%3Aupdated-desc) |
+| このエディションとバージョンでキャンペーンを最後までクリアした | **Full campaign completed** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Full+campaign+completed%22+sort%3Aupdated-desc) |
+| プロフィールの移行など、個別の機能を確認した | **Other check** | [検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+label%3Acompatibility+in%3Abody+%22Other+check%22+sort%3Aupdated-desc) |
 
-<sub>各検索は、オープンとクローズドの互換性レポートでステージ名を検索します。タイトルIDとバージョン(たとえば、<code>PCSB00232 1.02</code>)を追加して、結果を絞り込みます。マッチングレポートが見つかりませんでした。</sub>
+<sub>各検索では、未解決とクローズ済みの両方の互換性報告から、該当するテスト段階の名称を探します。タイトル ID とバージョン（例：<code>PCSB00232 1.02</code>）を加えると結果を絞り込めます。結果が空の場合は、条件に一致する報告が見つからなかったという意味です。</sub>
 
-*例* · 「作戦 1に入ったら、周りを移動してパユースした。」セッションを終了しました。 ミッションまたはモードの入力と停止した状態を選択します。
+*例* · 「作戦 1 を開始して少し移動し、一時停止しました。そこでセッションを終えました。」この場合は「Mission or mode entered」を選び、どこで終了したかを記載してください。
 
-欠陥がすでにスレッドを持っている場合は、そこに返信します。新しい失敗を報告するには、[バグフォーム](../SUPPORT.md#報告フォームを選ぶ)を使用してください。コミュニティの観察は確認された両立性テーブルを自動的に変更しません。 · [お問い合わせ](Reports.md#追加コメントをコピーする) · [検証された互換性テーブル](Compatibility.csv)
+すでに該当する不具合のスレッドがあれば、[そこに返信](Reports.md#追加コメントをコピーする)してください。新しい不具合には[不具合報告フォーム](../SUPPORT.md#報告フォームを選ぶ)を使います。コミュニティからの報告だけで[検証済みの互換性一覧](Compatibility.csv)が自動的に変更されることはありません。
 
 ## 報告用テンプレート
 
-**正しい形式を選択します。**観察のためにこの草案を使用してください。測定された比較のために、[両方の操業を記録して下さい](Comparison.md#2-回のテスト結果を比較する)。個人情報については、[セキュリティポリシー](../SECURITY.md)に従います。
+**適切な形式を選んでください。**確認したことを記録するにはこのひな形を使います。実測値を比較する場合は[両方の測定結果を記録](Comparison.md#2-回のテスト結果を比較する)してください。非公開情報は[セキュリティポリシー](../SECURITY.md)に従って扱ってください。
 
-テキストをコピーし、関連する行を削除し、共有する前にそれを見直します。
+テキストをコピーし、不要な行を削除して、共有前に内容を確認してください。
 
 ```text
 ビルドとタイトル ID / ゲームのバージョン
@@ -70,7 +70,7 @@ OS、CPU、GPU、RAM、ドライバー
 繰り返した回数、FPS、フレーム時間
 ```
 
-ゲームファイル、更新、キー、ファームウェア、メモリダンプ、翻訳コード、保存アーカイブ、個人的なパスを除外します。通知とアカウント名用のスクリーンショットのコーナーをチェックします。
+ゲームファイル、アップデート、キー、ファームウェア、メモリダンプ、変換済みコード、セーブデータのアーカイブ、個人情報を含むパスは除いてください。スクリーンショットの隅に通知やアカウント名が写っていないか確認してください。
 
 ---
 

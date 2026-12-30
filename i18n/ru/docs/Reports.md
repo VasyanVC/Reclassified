@@ -6,116 +6,116 @@
 
 **Об ошибке стоит сообщить, даже если она возникла всего один раз.** При потере прогресса не перезаписывайте сохранение, не импортируйте резервную копию и не сбрасывайте профиль. По возможности сделайте отдельную копию данных для себя. Не рискуйте данными ради повторения ошибки.
 
-[Сообщить об ошибке](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Выберите форму отчета](../SUPPORT.md#выбрать-форму-обращения) · [Частное руководство по безопасности](../SECURITY.md)
+[Сообщить об ошибке](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Выберите форму отчёта](../SUPPORT.md#выбрать-форму-обращения) · [Как отправить конфиденциальное сообщение](../SECURITY.md)
 
-[Проверьте известные лимиты](Feedback.md#известные-ограничения-и-пробелы-в-проверках) · [Сообщить неправильный текст](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Предложите изменение](Feedback.md#предложить-улучшение)
+[Проверить известные ограничения](Feedback.md#известные-ограничения-и-непроверенные-функции) · [Сообщите об ошибке в тексте](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Предложить изменение](Feedback.md#предложить-улучшение)
 
-[Защита существующего сейфа](Profiles.md#пропал-прогресс) · [Задать вопрос](Community.md#куда-обратиться)
+[Защитить текущее сохранение](Profiles.md#пропал-прогресс) · [Задать вопрос](Community.md#куда-обратиться)
 
-[Проверить зарегистрированное исправление](#проверить-зарегистрированное-исправление) · [Копия последующего комментария](#копия-последующего-комментария)
+[Проверить заявленное исправление](#проверить-заявленное-исправление) · [Скопировать шаблон комментария](#скопировать-шаблон-комментария)
 
 ## Найти похожее обращение
 
-Ищите отличительный симптом или название пострадавшего меню. В контрольных списках издания эта версия ищет Код игры и патч вместе. Выберите все версии для поиска по названию ID. Оба поиска включают закрытые вопросы и работу без ярлыков. · [Редакция контрольных списков](Setup.md#выберите-свою-копию)
+Ищите по характерному признаку или названию меню. В [контрольных списках изданий](Setup.md#выберите-издание) ссылка «Эта версия» ищет по коду игры и обновлению вместе, а «Все версии» — только по коду игры. Оба варианта включают закрытые обращения и работают без меток.
 
-<details><summary>Просмотреть отчеты по регионам</summary>
+<details><summary>Найти обращения по теме</summary>
 
-Выберите область, чтобы сначала увидеть самые последние обновленные проблемы. Эти фильтры используют этикетки. Для более старых отчетов или репозитория без ярлыков ищите все проблемы по симптомам.
+Выберите тему, чтобы сначала увидеть обращения с недавними изменениями. Эти фильтры работают по меткам. Для старых отчётов или репозитория без меток ищите по признаку среди всех обращений.
 
-| район | Открыть | Закрытый |
+| Область проверки | Открыт | Закрыт |
 | --- | --- | --- |
-| Подготовка и запуск | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
-| Графика и HUD | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
-| Управление | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Ainput+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Ainput+sort%3Aupdated-desc) |
-| Экономия и профили | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aprogress+sort%3Aupdated-desc) |
-| Звук и видеоролики | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aaudio-video+sort%3Aupdated-desc) |
-| Язык и текст | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Alanguage+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Alanguage+sort%3Aupdated-desc) |
-| Регрессии | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aregression+sort%3Aupdated-desc) |
-| Сравнение показателей деятельности | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aperformance+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aperformance+sort%3Aupdated-desc) |
-| Испытания на совместимость | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility+sort%3Aupdated-desc) | [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Acompatibility+sort%3Aupdated-desc) |
+| Подготовка и запуск | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
+| Графика и HUD | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
+| Управление | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Ainput+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Ainput+sort%3Aupdated-desc) |
+| Сохранения и профили | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aprogress+sort%3Aupdated-desc) |
+| Звук и видеоролики | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aaudio-video+sort%3Aupdated-desc) |
+| Язык и текст | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Alanguage+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Alanguage+sort%3Aupdated-desc) |
+| Регрессии | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aregression+sort%3Aupdated-desc) |
+| Сравнения производительности | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aperformance+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aperformance+sort%3Aupdated-desc) |
+| Проверки совместимости | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility+sort%3Aupdated-desc) | [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Acompatibility+sort%3Aupdated-desc) |
 
 </details>
 
 | Что нужно найти | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
-| Все отчеты, в том числе закрытые | [Поиск по всем вопросам](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
-| Отчеты, помеченные как баги | [Открытые баги](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Закрытые жуки](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
-| Издание | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
-| Регрессии по названию | [Открыть](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Закрытый](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Как сравнивать версии](Comparison.md#если-новая-сборка-работает-хуже) |
-| Вопросы, которые вы открыли | Мои отчеты, когда они были подписаны · [Мои доклады](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) |
+| Все обращения, включая закрытые | [Поиск по всем обращениям](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
+| Обращения с меткой ошибки | [Открытые сообщения об ошибках](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Закрытые сообщения об ошибках](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
+| По изданиям | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
+| Регрессии по заголовку | [Открыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Закрыт](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Как сравнивать сборки](Comparison.md#если-новая-сборка-работает-хуже) |
+| Созданные вами обращения | [Мои обращения](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) после входа в аккаунт |
 
-- **Та же проблема, все еще открыта.** Добавьте комментарий с версией, изданием и одной деталью, которой не хватает. Используйте подписку, чтобы следить за обновлениями.
-- **Закрытый отчет.** Прочитайте заключительный комментарий. Закрытие может означать дубликат, решение или исправление. Если более поздняя версия возвращает его, сообщите о регрессии и сослайтесь на более раннюю проблему. · [сообщать о регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- Используйте по одной проблеме, авария и отдельная неисправность звука в разных отчетах.
+- **Такая проблема уже открыта.** Укажите в комментарии сборку, издание и новое наблюдение. Нажмите Subscribe, чтобы следить за обновлениями.
+- **Обращение закрыто.** Прочитайте последний комментарий. Причиной закрытия может быть дубликат, принятое решение или исправление. Если проблема вернулась в новой сборке, [сообщите о регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) и дайте ссылку на прежнее обращение.
+- Совпадений нет. Создавайте отдельное обращение для каждой проблемы. Например, вылет и независимый сбой звука требуют двух отчётов.
 
-<sub>Тестирование версии без сообщения о дефекте? Найдите результаты по стадии тестирования или [поделитесь своими наблюдениями](Community.md#поделиться-результатом-проверки-совместимости). · [Найти результаты на тестовом этапе](Community.md#какой-этап-проверки-выбрать)</sub>
+<sub>Проверяете сборку и не нашли ошибок? [Найдите результаты по этапу проверки](Community.md#какой-этап-проверки-выбрать) или [поделитесь своими наблюдениями](Community.md#поделиться-результатом-проверки-совместимости).</sub>
 
 ## Раньше это работало?
 
-- **Проверена только одна версия** — сообщите об ошибке. Достаточно одного случая. · [Сообщить об ошибке](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
-- Сработала более ранняя версия — доложить о регрессии. Дайте последнюю рабочую и самую раннюю неудачную версию, которую вы использовали. Никаких эталонов не требуется. · [Сообщить о регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- Изменилась только настройка — сравните измерения, если у вас есть сопоставимые прогоны. Для обсуждения предпочтений используйте Show и Tell. · [Сравнение измерений](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) · [Показать и рассказать](Community.md#куда-обратиться)
+- [Проверена только одна сборка — сообщите об ошибке. Достаточно одного случая](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+- **Предыдущая сборка работала** — [сообщите о регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Укажите последнюю рабочую и первую неисправную сборки из тех, что проверили. Замеры производительности не нужны.
+- **Изменилась только настройка** — [сравните замеры](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml), если условия запусков сопоставимы. Обсудить личные предпочтения можно в [Show and tell](Community.md#куда-обратиться).
 
-Держите одну проблему на один симптом. Если обновление совпало с изменением драйвера или настроек, упомяните оба. Никогда не рискуйте сохранить или переустановить старую версию только для завершения отчета.
+Для каждого признака достаточно одного обращения. Если одновременно с обновлением сменился драйвер или параметры, укажите оба изменения. Не рискуйте сохранениями и не переустанавливайте старую сборку только ради отчёта.
 
 <details><summary>📆 Пример регрессии с пробелом в тестировании</summary>
 
 | Сборка | Наблюдение |
 | --- | --- |
-| А. | Предустановленный HUD загружен правильно. |
-| В. | Не проверено. |
-| C | Тот же предустановленный, загруженный недостающим элементом. |
+| A | Макет HUD загрузился правильно. |
+| B | Не проверено. |
+| C | Тот же макет загрузился без одного из элементов. |
 
-Введите A как последнюю рабочую версию и C как самую раннюю неудачную версию, которую вы протестировали. Изменения могли произойти в B или C. Если вы знаете только даты, дайте их вместо этого. Держите сохраненный предустановленный приватным.
+Укажите A как последнюю рабочую сборку, а C — как первую со сбоем среди проверенных. Изменение могло появиться в B или C. Если знаете только даты, укажите их. Сохранённый макет не публикуйте.
 
 </details>
 
-**Писать оффлайн?** Выберите свое издание и версию, расширьте отчет об ошибке для этой версии и скопируйте блок в приватную заметку. Когда вы вернетесь в Интернет, ищите симптом перед отправкой. Доступ к действиям не требуется. · [издание и версия](Setup.md#выберите-свою-копию)
+**Пишете без доступа к сети?** Выберите [издание и версию](Setup.md#выберите-издание), разверните «Скопировать отчёт об ошибке для этой версии» и перенесите текст в личную заметку. После подключения к сети поищите похожие обращения перед отправкой. Доступ к Actions не требуется.
 
 ## Что указать
 
-**Изменили обстановку?** Используйте [индекс настроек](Settings.csv), чтобы найти его имя, а затем сообщите о значении из своего профиля. Например, «Шкала Рендера была 2×, а VSync был включен». Если вы не знаете по умолчанию, выберите Неизвестный. Держите профиль нетронутым.
+**Изменили настройку?** Найдите её название в [списке настроек](Settings.csv) и укажите значение из своего профиля. Например, «Масштаб рендеринга был 2×, VSync включена». Если исходные значения неизвестны, выберите Unknown. Профиль оставьте без изменений.
 
-Для проблемы производительности идентифицируйте сценарий теста и укажите GPU, источник питания, сцену и длину образца. Если проблема возникла только один раз, опишите, что вы видели. Контрольный показатель является факультативным. · [Определить сценарий теста](Performance.md#выберите-проверку)
+**При проблеме с производительностью** [укажите сценарий проверки](Performance.md#выберите-проверку), видеокарту, источник питания, сцену и длительность замера. Если проблема возникла один раз, опишите увиденное. Замеры необязательны.
 
-| симптом | Самые полезные наблюдения |
+| Признак | Самое полезное наблюдение |
 | --- | --- |
-| [Контроллер или клавиатура](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | Проверьте ввод. Включите соединение, любой ремейппер и где работает ввод. · [Проверить вход](../SUPPORT.md#проверка-геймпада) |
-| Столкновение или замораживание | Последний видимый экран, последнее действие и продолжается ли звук или ввод |
-| Миссия перестает прогрессировать | Миссия, цель, контрольно-пропускной пункт и первое пропущенное событие |
-| Недостающее спасение или трофей | Изменился ли выбранный локальный игрок, какая запись отсутствует и активны ли фильтры. |
-| [Пропал прогресс](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Проверьте плеер и фильтры](Profiles.md#пропал-прогресс). Опишите последнюю видимую запись без прикрепления сейвов. |
-| [Молчаливый диалог](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Геймплей или фильм, влияющий на язык и на то, играют ли музыка и эффекты |
-| Перезагрузка настроек Overlay Setting Resets | Какая установка, где вы ее изменили и пережили ли изменения перезапуск |
+| [Геймпад или клавиатура](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Проверьте ввод](../SUPPORT.md#проверка-геймпада). Укажите тип подключения, программы переназначения и где ввод работает. |
+| Вылет или зависание | Последний видимый экран, последнее действие и сохранились ли звук или реакция на ввод |
+| Не удаётся продвинуться в миссии | Миссия, цель, контрольная точка и первое событие, которое не произошло |
+| Пропало сохранение или трофей | Укажите, менялся ли активный профиль, какая запись пропала и включены ли фильтры. Не сообщайте имя игрока. |
+| [Пропал прогресс](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Проверьте выбранного игрока и фильтры](Profiles.md#пропал-прогресс). Опишите последнюю видимую запись. Сохранения не прикладывайте. |
+| [Не слышно диалогов](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | В игре или в ролике, на каком языке, слышны ли музыка и эффекты |
+| Настройка оверлея сбрасывается | Какая настройка, где её изменили и сохранилось ли значение после перезапуска |
 
-**Иллюстративный доклад** · Приведенный ниже пример описывает гипотетическую проблему.
+**Пример отчёта** · Ниже описана вымышленная ситуация.
 
-> [**Буг] Аудио останавливается после возвращения из меню паузы**
+> **[Bug] Звук пропадает после возврата из меню паузы**
 >
-> Во время миссии я сделал паузу, открыл Звук и возобновил, не меняя ползунков. Я ожидал, что диалог и музыка возобновятся вместе. Музыка возобновилась, но диалог замолчал. Это случилось однажды. Я не пытался повторить это.
+> В миссии я поставил игру на паузу, открыл «Звук» и продолжил игру, не трогая ползунки. Я ожидал, что диалоги и музыка возобновятся одновременно. Музыка вернулась, но диалоги не были слышны. Это произошло один раз. Повторить я не пробовал.
 
-Добавьте свою собственную версию, Код игры и игровую версию в форме. Неизвестно, если Лаунчер не может открыться. Никогда не делитесь игровым контентом, прошивкой, ключами, сохранениями, сбросами памяти, деталями учетной записи или неотредактированными журналами.
+Укажите в форме свою сборку, код и версию игры. Если лаунчер не открывается, выберите Unknown. Никогда не публикуйте материалы игры, прошивку, ключи, сохранения, дампы памяти, данные учётной записи или необработанные журналы.
 
-## Проверить зарегистрированное исправление
+## Проверить заявленное исправление
 
-Открытые баги со связанным запросом на вытягивание показывают предлагаемые изменения. Проверьте, был ли запрос на вытягивание объединен, и какая версия включает его перед повторным тестированием. · [Открытые баги со связанным запросом на тягу](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)
+[Открытые сообщения об ошибках со связанными запросами на изменение](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc) показывают предлагаемые исправления. Перед повторной проверкой уточните, принят ли запрос и в какой сборке появилось изменение.
 
-Начните с отчетов, закрытых по мере завершения. Прочитайте заключительный комментарий и проверьте, какая версия содержит изменения. Одна только закрытая проблема не устанавливает, что исправление находится в вашей копии. · [Завершенные доклады](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)
+Начните с [обращений, закрытых как выполненные](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc). Прочитайте комментарий при закрытии и уточните, в какую сборку вошло исправление. Сам факт закрытия не гарантирует, что исправление есть в вашей копии.
 
-1. Сопоставьте Код игры, версию игры, сцену и соответствующие настройки. Запишите любую разницу, которую вы не можете избежать.
-2. При необходимости используйте отдельный профиль. Пропустите любой шаг, который может перезаписать прогресс или раскрыть личные данные.
-3. Сравните одно и то же действие с затронутой и более новой версиями, когда обе доступны. Если у вас есть только одна версия, скажите так.
+1. Используйте тот же код игры, версию, сцену и существенные для проверки настройки. Отметьте неизбежные отличия.
+2. При необходимости создайте отдельный профиль. Пропускайте шаги, которые могут перезаписать прогресс или раскрыть личные данные.
+3. Если доступны обе сборки, сравните одно действие в проблемной и более новой сборках. Если доступна только одна, укажите это.
 
-| Что случилось? | Где писать |
+| Что случилось? | Куда написать |
 | --- | --- |
-| Симптом возник снова | Ответ на исходный поток с первым шагом, который все еще не удается. |
-| Вы не можете воспроизвести его | Ответ с версией и количеством попыток. Один чистый запуск не может установить исправление для всех. |
-| Проблема исчезла, а потом вернулась. | Напишите регрессию и свяжите более раннюю проблему. · [Файл регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) |
-| Появился другой симптом | [Ищите этот симптом](#найти-похожее-обращение), прежде чем открывать отдельный отчет. |
+| Симптом возник снова | Ответьте в исходной теме и укажите первый шаг, на котором всё ещё возникает ошибка. |
+| Повторить ошибку не удалось | Укажите в ответе номер сборки и число попыток. Один успешный запуск не доказывает, что проблема решена для всех. |
+| Проблема исчезла, а потом вернулась. | [Сообщите о регрессии](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) и приложите ссылку на прежнее обращение. |
+| Появился другой симптом | [Поищите этот признак](#найти-похожее-обращение) в существующих обращениях, прежде чем создавать новое. |
 
-### Копия последующего комментария
+### Скопировать шаблон комментария
 
-Скопируйте этот блок в существующую проблему и удалите неиспользуемые строки. Если разговор заблокирован, проверьте наличие связанной замены перед подачей нового отчета.
+Скопируйте этот блок в существующее обращение и удалите ненужные строки. Если обсуждение заблокировано, проверьте, нет ли ссылки на новую тему, прежде чем создавать отчёт.
 
 ```text
 Результат — повторилось / не повторилось / безопасная проверка невозможна
@@ -127,16 +127,16 @@
 Отличия от исходной конфигурации:
 ```
 
-[Мои доклады](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Трубы, в которых я участвовал](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [История проверок](../CHANGELOG.md)
+[Мои обращения](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Обсуждения, в которых я участвовал](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [История проверок](../CHANGELOG.md)
 
 ## После отправки
 
-Сохраните номер выпуска и подпишитесь на поток. Когда новая версия доступна, проверьте исправление, прежде чем подавать другой отчет. · [Проверить зарегистрированное исправление](#проверить-зарегистрированное-исправление)
+Сохраните номер обращения и подпишитесь на тему. Когда выйдет новая сборка, [проверьте заявленное исправление](#проверить-заявленное-исправление), прежде чем создавать ещё один отчёт.
 
-Если трекер недоступен, сохраните проект локального отчета. Слово «частный» в описании версии не делает проблему конфиденциальной. · [Проект местного доклада](Community.md#шаблон-отчёта)
+Если доступ к обращениям закрыт, сохраните [черновик отчёта](Community.md#шаблон-отчёта) у себя. Пометка «private» в описании сборки не делает обращение конфиденциальным.
 
-[Известный тестовый охват](../CHANGELOG.md#результаты-тестов) · [Резервное копирование профиля](Profiles.md#переезд-на-другой-пк) · [Вернуться в README](../README.md#с-чего-начать)
+[Что уже проверено](../CHANGELOG.md#результаты-тестов) · [Резервные копии профиля](Profiles.md#перенос-на-другой-пк) · [Вернуться в README](../README.md#с-чего-начать)
 
 ---
 
-<sub>[↑ Вернуться к разделу 🛟 Решение проблем](README.md#решение-проблем) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>
+<sub>[↑ Назад к разделу «🛟 Решение проблем»](README.md#решение-проблем) · [Все руководства](README.md) · [Получить помощь](../SUPPORT.md#найти-решение-по-симптому)</sub>

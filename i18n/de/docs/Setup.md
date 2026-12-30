@@ -4,71 +4,71 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#erste-schritte) › [Alle Anleitungen](README.md) › [🎮 Erster Start](README.md#erster-start)</sub>
 
-**Interne <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version.** Es ist keine Public Game Executable verfügbar. Verwenden Sie Ihr eigenes legal gekauftes Spiel und ein unverändertes <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. Ziel 3.74 oder höher. Diese Version akzeptiert nur 3.74. Halten Sie alle Dateien auf Ihrem PC.
+**Interne <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version.** Es ist keine ausführbare Spieldatei öffentlich verfügbar. Verwende dein eigenes rechtmäßig erworbenes Spiel und eine unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Angestrebt ist die Unterstützung für 3.74 oder neuer. Dieser Build akzeptiert nur 3.74. Behalte alle Dateien auf deinem PC.
 
-[📦 Importmethoden](#importmethoden) · [📋 Offline-Checkliste](#eine-einzige-checkliste-erstellen) · [🛟 Einrichtungshilfe](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[📦 Importmethoden](#importmethoden) · [📋 Offline-Checkliste](#einzelne-checkliste-erstellen) · [🛟 Einrichtungshilfe](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 ## Eigene Spielkopie auswählen
 
-Normales Spiel funktioniert auf 1.00. Die Offline-Praxis erfordert das passende 1.02-Update. Passen Sie Ihren Titel ID an und wählen Sie die Zelle unter Ihrer Spielversion aus, um die Checkliste zu öffnen. Wählen Sie den ID für [Spielsprachen](Editions.md#eine-spielsprache-finden) und Dateianforderungen.
+Zum normalen Spielen reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02. Suche deine Titel-ID und wähle die Zelle unter deiner Spielversion, um die Checkliste zu öffnen. Über die ID gelangst du zu den [Spielsprachen](Editions.md#eine-spielsprache-finden) und den Anforderungen an die Dateien.
 
-| Titel-ID | Edition | Basis 1.00 | Aktualisiert 1.02 |
+| Titel-ID | Edition | Basisspiel 1.00 | Mit Update 1.02 |
 | --- | --- | --- | --- |
-| [PCSB00232](Editions.md#pcsb00232) | <picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und Polen | [🚀 Start](#pcsb00232-100) | [🎮 Mission](#pcsb00232-102) |
-| [PCSE00097](Editions.md#pcse00097) | <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Vereinigte Staaten | [🚀 Start](#pcse00097-100) | [🚀 Start](#pcse00097-102) |
+| [PCSB00232](Editions.md#pcsb00232) | <picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polen | [🚀 Start](#pcsb00232-100) | [🎮 Mission](#pcsb00232-102) |
+| [PCSE00097](Editions.md#pcse00097) | Vereinigte Staaten | [🚀 Start](#pcse00097-100) | [🚀 Start](#pcse00097-102) |
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europa | [🚀 Start](#pcsb00213-100) | [🚀 Start](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan | [🚀 Start](#pcsg00135-100) | [🚀 Start](#pcsg00135-102) |
 
-🚀 **Start** · Das Spiel begann und kehrte zum Launcher-Programm zurück.<br>
-🎮 **Mission** · Ein Tester hat das Gameplay erreicht. Vollständige Playthroughs bleiben ungeprüft.
+🚀 **Start** · Das Spiel startete und kehrte zum Launcher zurück. Welche Missionen getestet wurden, ist unbekannt.<br>
+🎮 **Mission** · Ein Tester gelangte ins Spielgeschehen. Vollständige Spieldurchläufe sind noch nicht bestätigt.
 
 <sub>[Testprotokolle ansehen](Compatibility.csv) · [Nachweise lesen](Editions.md#ergebnisse-richtig-einordnen) · [Ergebnis teilen](Community.md#ein-kompatibilitätsergebnis-teilen)</sub>
 
 ## Importmethoden
 
-- **Ordner** — wählen Sie den Spielordner aus, der `sce_sys` direkt enthält. Behalten Sie die Ordnerstruktur bei und speichern Sie das Update separat.
-- **PKG** - Wählen Sie Paket aus, um eine unterstützte PKG-Datei zu importieren. Sie können die Basis und das passende Update in beiden Reihenfolgen auswählen. Der Launcher installiert die Basis vor dem Update. Es besteht keine Notwendigkeit, den PKG in einen ZIP zu wickeln.
-- **Archiv** — für ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z und <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR verwendet dieser Build <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip unter `C:/Program Files/7-Zip/7z.exe`. Jedes Archiv darf nur eine Edition mit höchstens 50.000 Einträgen und insgesamt 8 GiB entpackten Daten enthalten. Zusätzlich zum Platz für die Bibliothek benötigen Sie auf dem temporären Laufwerk die entpackte Größe plus 256 MiB. Entpacken Sie verschachtelte Archive vor dem Import separat. Das Zeitlimit für das Entpacken beträgt fünf Minuten.
+- **Ordner** — Wähle den Spielordner, der `sce_sys` direkt enthält. Behalte die Ordnerstruktur bei. Bewahre den Patch in einem separaten Ordner auf.
+- **PKG** — Wähle „Paket“, um eine unterstützte PKG-Datei zu importieren. Du kannst Basisspiel und passendes Update in beliebiger Reihenfolge auswählen. Der Launcher installiert zuerst das Basisspiel und dann das Update. Du musst die PKG-Datei nicht in ein ZIP-Archiv packen.
+- **Archiv** — Für ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z und <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR nutzt dieser Build <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip unter `C:/Program Files/7-Zip/7z.exe`. Jedes Archiv darf nur eine Edition mit höchstens 50.000 Einträgen und einer entpackten Gesamtgröße von maximal 8 GiB enthalten. Plane zusätzlich zum Platz für die Bibliothek auf dem Laufwerk für temporäre Dateien die entpackte Größe plus 256 MiB ein. Entpacke verschachtelte Archive vor dem Import separat. Das Zeitlimit für das Entpacken beträgt fünf Minuten.
 
-Ein Content Manager-Backup dient der Wiederherstellung. Ein Standalone-Patch kann das Basisspiel nicht ersetzen. · [Überprüfen Sie die unterstützten Layouts](Installation.md#2-privatkopie-anfertigen)
+Eine Sicherung aus dem Content Manager dient der Wiederherstellung. Ein Patch allein ersetzt das Basisspiel nicht. [Prüfe die unterstützten Dateistrukturen](Installation.md#2-privatkopie-anfertigen).
 
-## Eine einzige Checkliste erstellen
+## Einzelne Checkliste erstellen
 
-Mit Schreibzugriff öffnen Sie eine Setup-Checkliste vorbereiten und wählen Sie Workflow auf dem Standardzweig ausführen aus. Wählen Sie den Titel ID, Version und Importformat. Die unten stehenden Checklisten funktionieren auch ohne Zugriff auf Aktionen. · [Erstellen Sie eine Setup-Checkliste](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml)
+Mit Schreibzugriff kannst du „[Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml)“ öffnen und im Standardbranch „Run workflow“ wählen. Gib Titel-ID, Version und Importformat an. Die folgenden Checklisten funktionieren auch ohne Zugriff auf GitHub Actions.
 
-**Nur Archivieren** · Optional geben Sie die [unkomprimierte Größe in Bytes](Installation.md#speicherplatz-für-das-archiv-prüfen) ein. Geben Sie eine positive ganze Zahl mit bis zu 19 Ziffern, keine führenden Nullen und keine Trennzeichen ein. Geben Sie beispielsweise `3221225472` für 3 GiB ein. Wenn die Größe 8 GiB übersteigt, zeigen die Zusammenfassung und die Offline-Checkliste eine Warnung anstelle einer Platzschätzung an. Lassen Sie das Feld für Ordner und PKG leer. Der Wert ist im Lauf sichtbar. Geben Sie niemals Pfade ein oder laden Sie Dateien hoch.
+**Nur bei Archiven** · Optional kannst du die [unkomprimierte Größe in Byte](Installation.md#speicherplatz-für-das-archiv-prüfen) angeben. Gib eine positive ganze Zahl mit höchstens 19 Ziffern ohne führende Nullen oder Trennzeichen ein, etwa `3221225472` für 3 GiB. Bei mehr als 8 GiB erscheint in der Zusammenfassung und der Offline-Checkliste eine Warnung anstelle der Speicherplatzschätzung. Lass das Feld bei Folder und PKG leer. Der Wert ist im Workflow-Durchlauf sichtbar. Gib niemals Pfade ein und lade keine Dateien hoch.
 
-**Ein Ergebnis melden?** Suchen Sie zuerst. Die folgenden Links schlagen einen Titel mit Ihrer Edition und Version vor. Bestätigen Sie beides im Formular und fügen Sie das Symptom oder die Testszene hinzu. Halten Sie Dateien und Protokolle privat. Wie zu berichten. · [Wie man berichtet](Reports.md)
+**Du möchtest ein Ergebnis melden?** Suche zuerst nach vorhandenen Meldungen. Die folgenden Links schlagen einen Titel mit deiner Edition und Version vor. Bestätige beide Angaben im Formular und ergänze das Symptom oder die Testszene. Behalte Dateien und Protokolle für dich. [Anleitung zum Melden](Reports.md).
 
 <details><summary>Offline-Dateien herunterladen und prüfen</summary>
 
-Wenn ein Lauf erfolgreich ist, können angemeldete Leser mit Repository-Zugriff Aktionen öffnen → Eine Setup-Checkliste vorbereiten, den Lauf für ihren Titel ID, Version und Format auswählen und den ZIP unter Artefakte herunterladen, bevor er abläuft. Der Artefaktname enthält alle drei Optionen. Es ist keine spielbare Version enthalten.
+Nach einem erfolgreichen Durchlauf kannst du mit angemeldetem Konto und Zugriff auf das Repository „Actions → Prepare a setup checklist“ öffnen. Wähle den Durchlauf für deine Titel-ID, Version und dein Format und lade das ZIP-Archiv vor Ablauf der Frist unter „Artifacts“ herunter. Der Artefaktname enthält alle drei Angaben. Eine spielbare Version ist nicht enthalten.
 
-Extrahieren Sie den ZIP. Öffnen Sie Checklist.md in einem Texteditor, suchen Sie Settings.csv nach einer Einstellung und behalten Sie Bug-report.txt für Ihre eigenen Notizen. Überprüfen Sie die Dateien, bevor Sie sie bearbeiten. Führen Sie in <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell aus dem extrahierten Verzeichnis den folgenden Befehl aus.
+Entpacke das ZIP-Archiv. Öffne Checklist.md in einem Texteditor, suche in Settings.csv nach einer Einstellung und nutze Bug-report.txt für eigene Notizen. Prüfe die Dateien, bevor du sie bearbeitest. Führe im entpackten Ordner in <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell den folgenden Befehl aus.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\Settings.csv
 ```
 
-Vergleichen Sie jeden Wert mit dem gleichen Dateinamen in der Zusammenfassung. Letter Case spielt keine Rolle. Die lokale SHA256SUMS.txt ist eine Convenience-Kopie. Ein Match prüft nur die Integrität der Dateien. Wenn die Werte vor dem Bearbeiten abweichen, bestätigen Sie den Ablauf und laden Sie ihn erneut herunter. Laden Sie niemals Spieldateien, Firmware, Protokolle oder Profilarchive in diesen Workflow hoch.
+Vergleiche jeden Wert mit dem Eintrag für denselben Dateinamen in der Zusammenfassung des Durchlaufs. Groß- und Kleinschreibung spielen keine Rolle. Die lokale SHA256SUMS.txt dient als praktische Kopie. Eine Übereinstimmung bestätigt nur die Dateiintegrität. Weichen die Werte schon vor dem Bearbeiten ab, prüfe den gewählten Durchlauf und lade das Archiv erneut herunter. Lade niemals Spieldateien, Firmware, Protokolle oder Profilarchive in diesen Workflow hoch.
 
 </details>
 
 ## PCSB00232 1.00
 
-<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und Polen · Russisch, Polnisch
+<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polen · Russisch, Polnisch
 
 **Erforderliche Spieldateien** · Basisspiel PCSB00232
 
-Das normale Spielen funktioniert mit 1.00. Offline-Übungen erfordern das passende 1.02-Update.
+Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSB00232 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Um Version 1.00 auszuführen, lassen Sie das Update nicht ausgewählt.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSB00232 1.00. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Wähle für Version 1.00 kein Update aus.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00232 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
@@ -96,19 +96,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 ## PCSB00232 1.02
 
-<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und Polen · Russisch, Polnisch
+<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russland und <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Polen · Russisch, Polnisch
 
 **Erforderliche Spieldateien** · Basisspiel PCSB00232 und Patch PCSB00232
 
-Die Offline-Praxis erfordert dieses passende 1.02-Update.
+Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Der Test erreichte Operation 1. Es wurde nicht die vollständige Kampagne verifiziert.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Der Test erreichte Operation 1. Die vollständige Kampagne wurde dabei nicht geprüft.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSB00232 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Fügen Sie das PCSB00232 1.02-Update hinzu: Auch wenn sich zwei Editionen eine ausführbare Datei teilen, verwenden Sie das Update, das Ihrem Titel ID entspricht.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSB00232 1.02. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Füge das Update PCSB00232 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00232 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
@@ -136,19 +136,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 ## PCSE00097 1.00
 
-<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Vereinigte Staaten · Englisch
+Vereinigte Staaten · Englisch
 
 **Erforderliche Spieldateien** · Basisspiel PCSE00097
 
-Das normale Spielen funktioniert mit 1.00. Offline-Übungen erfordern das passende 1.02-Update.
+Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSE00097 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Um Version 1.00 auszuführen, lassen Sie das Update nicht ausgewählt.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSE00097 1.00. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Wähle für Version 1.00 kein Update aus.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSE00097 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
@@ -176,19 +176,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 ## PCSE00097 1.02
 
-<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Vereinigte Staaten · Englisch
+Vereinigte Staaten · Englisch
 
 **Erforderliche Spieldateien** · Basisspiel PCSE00097 und Patch PCSE00097
 
-Die Offline-Praxis erfordert dieses passende 1.02-Update.
+Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSE00097 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Fügen Sie das PCSE00097 1.02-Update hinzu und verwenden Sie das <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Update für diese Edition.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSE00097 1.02. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Füge das Update PCSE00097 1.02 hinzu. Verwende für diese Edition das <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Update.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSE00097 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
@@ -220,15 +220,15 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 **Erforderliche Spieldateien** · Basisspiel PCSB00213
 
-Das normale Spielen funktioniert mit 1.00. Offline-Übungen erfordern das passende 1.02-Update.
+Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSB00213 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Um Version 1.00 auszuführen, lassen Sie das Update nicht ausgewählt.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSB00213 1.00. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Wähle für Version 1.00 kein Update aus.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00213 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
@@ -260,15 +260,15 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 **Erforderliche Spieldateien** · Basisspiel PCSB00213 und Patch PCSB00213
 
-Die Offline-Praxis erfordert dieses passende 1.02-Update.
+Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSB00213 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Fügen Sie das PCSB00213 1.02-Update hinzu: Auch wenn sich zwei Editionen eine ausführbare Datei teilen, verwenden Sie das Update, das Ihrem Titel ID entspricht.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSB00213 1.02. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Füge das Update PCSB00213 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00213 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
@@ -300,15 +300,15 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 **Erforderliche Spieldateien** · Basisspiel PCSG00135
 
-Das normale Spielen funktioniert mit 1.00. Offline-Übungen erfordern das passende 1.02-Update.
+Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSG00135 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Um Version 1.00 auszuführen, lassen Sie das Update nicht ausgewählt.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSG00135 1.00. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Wähle für Version 1.00 kein Update aus.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSG00135 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
@@ -340,15 +340,15 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 **Erforderliche Spieldateien** · Basisspiel PCSG00135 und Patch PCSG00135
 
-Die Offline-Praxis erfordert dieses passende 1.02-Update.
+Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket verifiziert. Start und Rückgabe verifiziert. Gameplay für diese Kombination bleibt unbestätigt.
+**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstellen oder wählen Sie im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil und öffnen Sie die Spieleinrichtung.
-2. Importieren Sie Ihr eigenes, legal gekauftes PCSG00135 1.00-Basisspiel. Wählen Sie eine Importmethode. · [Importmethode wählen](#importmethoden)
-3. Fügen Sie das PCSG00135 1.02-Update hinzu: Auch wenn sich zwei Editionen eine ausführbare Datei teilen, verwenden Sie das Update, das Ihrem Titel ID entspricht.
-4. Verwenden Sie Download oder wählen Sie eine unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Wenn Sie einen PUP einschließen, installiert das Launcher-Programm ihn zuerst. Das Projekt zielt auf 3.74 oder höher ab, aber diese Version akzeptiert nur 3.74.
-5. Überprüfen Sie den erkannten PCSG00135 1.02. Wählen Sie eine Spielsprache und wählen Sie Check and apply. Während der ersten Einrichtung wendet Next auch Änderungen an. Wenn sich nichts geändert hat, wählen Sie Check. Bereiten Sie Shader vor, wenn Sie dazu aufgefordert werden, und überprüfen Sie alle Schritte unter Play.
+1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
+3. Füge das Update PCSG00135 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
+4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSG00135 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 

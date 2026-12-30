@@ -4,75 +4,75 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🎮 初回起動](README.md#初回起動)</sub>
 
-**内部 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows バージョン。**パブリックゲームの実行はできません。法的に購入されたゲームと変更されていない<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUPを使用してください。3.74以降をターゲットとする。本バージョンは3.74のみとなります。PCにすべてのファイルを保存します。
+**<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版が対象です。**ゲームの実行ファイルはまだ公開されていません。ご自身で正規に購入したゲームと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP を使用してください。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。すべてのファイルはご自身の PC に保管してください。
 
-[📦 インポート方法](#インポート方法) · [📋 オフラインチェックリスト](#チェックリストを-1-つにまとめる) · [🛟 セットアップのヘルプ](../SUPPORT.md#セットアップに関する報告)
+[📦 インポート方法](#インポート方法) · [📋 オフライン用チェックリスト](#チェックリストを-1-つにまとめる) · [🛟 セットアップのヘルプ](../SUPPORT.md#セットアップに関する報告)
 
 ## 手持ちのエディションを選ぶ
 
-1.00で通常のプレイ作品。オフライン練習では、マッチング1.02アップデートが必要です。タイトルのIDにマッチし、ゲーム版の下にセルを選択し、チェックリストを開きます。[ゲーム言語](Editions.md#ゲームの対応言語を調べる)とファイル要件のIDを選択します。
+通常のプレイには 1.00 で十分です。オフライン練習には対応する更新データ 1.02 が必要です。お持ちのタイトル ID の行で、ゲームのバージョンに対応するセルを選ぶとチェックリストが開きます。[ゲームの対応言語](Editions.md#ゲームの対応言語を調べる)と必要なファイルを確認するには ID を選んでください。
 
-| タイトル ID | エディション | ベース1.00 | 1.02の更新 |
+| タイトル ID | エディション | 本編 1.00 | 更新後 1.02 |
 | --- | --- | --- | --- |
-| [PCSB00232](Editions.md#pcsb00232) | ロシアとポーランド | [🚀 起動](#pcsb00232-100) | [🎮 ミッション](#pcsb00232-102) |
+| [PCSB00232](Editions.md#pcsb00232) | <picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシアと<picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ポーランド | [🚀 起動](#pcsb00232-100) | [🎮 ミッション](#pcsb00232-102) |
 | [PCSE00097](Editions.md#pcse00097) | <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;アメリカ合衆国 | [🚀 起動](#pcse00097-100) | [🚀 起動](#pcse00097-102) |
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ヨーロッパ | [🚀 起動](#pcsb00213-100) | [🚀 起動](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;日本 | [🚀 起動](#pcsg00135-100) | [🚀 起動](#pcsg00135-102) |
 
-🚀 **起動** · スタートし、ランチャーに戻りました。ミッションカバレッジは不明です。<br>
+🚀 **起動** · ゲームを起動し、ランチャーに戻るところまで確認しました。ミッションをどこまでプレイできるかは未確認です。<br>
 🎮 **ミッション** · テスターがゲームプレイまで進みました。最後まで通してプレイできるかは未確認です。
 
-<sub>[テストレコードを見る](Compatibility.csv) · [証拠を読む](Editions.md#結果の読み方) · [結果を共有する](Community.md#互換性テストの結果を共有する)</sub>
+<sub>[テスト記録を見る](Compatibility.csv) · [検証内容を読む](Editions.md#結果の読み方) · [結果を共有する](Community.md#互換性テストの結果を共有する)</sub>
 
 ## インポート方法
 
 - **フォルダー** — `sce_sys` が直下にあるゲームフォルダーを選びます。フォルダー構成は変えず、更新データは別のフォルダーに保存してください。
-- **PKG** — サポートされているPKGファイルをインポートするためのパッケージを選択します。ベースとマッチングの更新をどちらかの順番で選択できます。ランチャーは、更新前にベースをインストールします。ZIPではPKGをラップする必要はありません。
+- **PKG** — 「パッケージ」を選ぶと、対応する PKG ファイルをインポートできます。本編と対応する更新データは、どちらを先に選んでも構いません。ランチャーは本編をインストールしてから更新データを適用します。PKG を ZIP にまとめる必要はありません。
 - **アーカイブ** — このビルドでは ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR の展開に <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip（`C:/Program Files/7-Zip/7z.exe`）を使用します。アーカイブはエディションごとに分けてください。上限は 1 アーカイブあたり 50,000 項目、展開後の合計サイズは 8 GiB です。ライブラリ用の空き容量とは別に、一時ドライブに展開後のサイズと追加の 256 MiB を確保してください。入れ子のアーカイブはインポート前に個別に展開します。展開処理の制限時間は 5 分です。
 
-コンテンツマネージャのバックアップは回復のためにあります。スタンドアローンパッチは、ベースゲームを置き換えることができません。サポートされているレイアウトを確認します。 · [サポートされているレイアウトを確認する](Installation.md#2-個人用のコピーを作成する)
+コンテンツ管理のバックアップは復元用です。更新データだけでは本編の代わりになりません。[対応するフォルダー構成を確認](Installation.md#2-個人用のコピーを作成する)してください。
 
 ## チェックリストを 1 つにまとめる
 
-書き込みアクセスで、セットアップチェックリストを用意し、デフォルトのブランチでワークフローを実行します。タイトルID、バージョン、インポート形式を選択します。以下のチェックリストは、アクションアクセスなしでも機能します。 · [セットアップチェックリストを用意する](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml)
+書き込み権限があれば「[Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml)」を開き、既定のブランチで「Run workflow」を選びます。タイトル ID、バージョン、インポート形式を指定してください。以下のチェックリストは Actions の利用権限がなくても使えます。
 
-**アーカイブのみ** · 必要に応じて、非圧縮サイズをバイトに入力します。最大19桁、先頭ゼロなし、セパレータなしで正の整数を入力します。たとえば、`3221225472`を3 GiBに入力します。サイズが8 GiBを超える場合、要約とオフラインのチェックリストは、スペース見積りの代わりに警告を表示します。フォルダとPKGのフィールドブランクを残します。実行中の値が見えます。パスを入力するか、ファイルをアップロードしないでください。 · [バイトの非圧縮サイズ](Installation.md#アーカイブの展開に必要な空き容量を確認する)
+**アーカイブのみ** · 任意で[展開後のサイズをバイト単位で](Installation.md#アーカイブの展開に必要な空き容量を確認する)入力できます。先頭のゼロや桁区切り記号を付けずに、19 桁以内の正の整数で入力してください。例えば 3 GiB なら `3221225472` です。8 GiB を超える場合、実行結果の概要とオフライン用チェックリストには必要な空き容量の目安に代わって警告が表示されます。Folder または PKG の場合は空欄にしてください。入力した値は実行結果に表示されます。パスの入力やファイルのアップロードは絶対にしないでください。
 
-**結果報告?**まずは検索してください。以下のリンクは、あなたのエディションとバージョンでタイトルを提案します。フォームで確認し、symptomやtestシーンを追加します。ファイルを保存し、個人をログに記録します。[報告方法](Reports.md)。
+**結果を報告しますか？** まず既存の報告を検索してください。以下のリンクでは、お持ちのエディションとバージョンを含む件名が提案されます。フォームで両方を確認し、症状やテストした場面を追記します。ファイルやログは公開しないでください。[報告方法](Reports.md)はこちらです。
 
-<details><summary>オフラインファイルのダウンロードと検証</summary>
+<details><summary>オフライン用ファイルのダウンロードと検証</summary>
 
-実行が成功すると、リポジトリアクセスの署名入りリーダーはアクションを開くことができます → セットアップチェックリストを用意し、そのタイトルの実行を選択 ID, バージョンとフォーマット, そして、それが期限切れ前にアーティファクトの下でZIPをダウンロード.遺物名には3つの選択肢がすべて含まれています。再生可能なバージョンは含まれていません。
+ワークフローが成功したら、リポジトリの閲覧権限があるアカウントでサインインし、「Actions → Prepare a setup checklist」を開きます。タイトル ID、バージョン、形式が一致する実行結果を選び、保存期限内に「Artifacts」から ZIP をダウンロードしてください。成果物の名前には 3 つの選択内容がすべて含まれます。プレイできるビルドは含まれません。
 
-ZIPを抽出します。テキストエディタでChecklist.mdを開き、Settings.csvを検索して、自分のノートにBug-report.txtを保存します。ファイルを編集する前にチェックします。<picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShellでは、抽出されたディレクトリから、次のコマンドを実行します。
+ZIP を展開します。テキストエディタで Checklist.md を開き、設定を探すときは Settings.csv を検索します。Bug-report.txt は自分用のメモにお使いください。編集前にファイルを検証します。展開先のフォルダーで <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell を開き、次のコマンドを実行してください。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\Settings.csv
 ```
 
-実行サマリーで同じファイル名で各値を比較します。手紙のケースは問題ありません。ローカルSHA256SUMS.txtはコンビニエンスコピーです。マッチはファイルの完全性だけをチェックします。編集前の値が異なる場合は、実行を確認し、再度ダウンロードしてください。ゲームファイル、ファームウェア、ログ、またはプロファイルのアーカイブをこのワークフローにアップロードしないでください。
+各値を実行結果の概要にある同名ファイルの値と照合します。英字の大文字と小文字は区別しません。手元の SHA256SUMS.txt は確認用の控えです。値の一致で確認できるのはファイルの完全性だけです。編集前に値が異なる場合は実行結果を確認し、ダウンロードし直してください。このワークフローにはゲームファイル、ファームウェア、ログ、プロフィールのアーカイブを絶対にアップロードしないでください。
 
 </details>
 
 ## PCSB00232 1.00
 
-ロシアとポーランド · ロシア語、ポーランド語
+<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシアと<picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ポーランド · ロシア語、ポーランド語
 
 **必要なゲームファイル** · PCSB00232 のゲーム本編
 
-通常の再生は1.00で動作します。オフラインの練習では、マッチング1.02アップデートが必要です。
+**通常のプレイ**には 1.00 で十分です。オフライン練習には対応する更新データ 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSB00232 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSB00232 1.00を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSB00232 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsb00232) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsb00232) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -96,23 +96,23 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 ## PCSB00232 1.02
 
-ロシアとポーランド · ロシア語、ポーランド語
+<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシアと<picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ポーランド · ロシア語、ポーランド語
 
 **必要なゲームファイル** · PCSB00232 のゲーム本編と PCSB00232 のアップデート
 
 **オフライン練習**には、このエディションに対応するアップデート 1.02 が必要です。
 
-**根拠** · パッケージ検証済み。 検証済みの起動とリターン。 テストは、作戦 1に達しました。 完全なキャンペーンを検証しませんでした。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。テストでは作戦 1 まで進みました。キャンペーン全編の確認はしていません。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSB00232 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
-3. 追加する PCSB00232 1.02 更新。 2つのエディションが実行可能を共有する場合でも、タイトルに一致する更新を使用してください。 ID .
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSB00232 1.02を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
+3. 更新データ PCSB00232 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSB00232 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsb00232) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsb00232) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -140,19 +140,19 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **必要なゲームファイル** · PCSE00097 のゲーム本編
 
-通常の再生は1.00で動作します。オフラインの練習では、マッチング1.02アップデートが必要です。
+**通常のプレイ**には 1.00 で十分です。オフライン練習には対応する更新データ 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSE00097 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSE00097 1.00を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSE00097 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcse00097) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcse00097) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -182,17 +182,17 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **オフライン練習**には、このエディションに対応するアップデート 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSE00097 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
-3. PCSE00097 1.02アップデートを追加します。 このエディションの<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USアップデートを使用してください。
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSE00097 1.02を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
+3. 更新データ PCSE00097 1.02 を追加します。このエディションには<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版の更新データを使ってください。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSE00097 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcse00097) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcse00097) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -220,19 +220,19 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **必要なゲームファイル** · PCSB00213 のゲーム本編
 
-通常の再生は1.00で動作します。オフラインの練習では、マッチング1.02アップデートが必要です。
+**通常のプレイ**には 1.00 で十分です。オフライン練習には対応する更新データ 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSB00213 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSB00213 1.00を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSB00213 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsb00213) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsb00213) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -262,17 +262,17 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **オフライン練習**には、このエディションに対応するアップデート 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSB00213 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
-3. 追加する PCSB00213 1.02 更新。 2つのエディションが実行可能を共有する場合でも、タイトルに一致する更新を使用してください。 ID .
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSB00213 1.02を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
+3. 更新データ PCSB00213 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSB00213 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsb00213) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsb00213) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -300,19 +300,19 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **必要なゲームファイル** · PCSG00135 のゲーム本編
 
-通常の再生は1.00で動作します。オフラインの練習では、マッチング1.02アップデートが必要です。
+**通常のプレイ**には 1.00 で十分です。オフライン練習には対応する更新データ 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSG00135 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSG00135 1.00を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSG00135 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsg00135) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsg00135) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 
@@ -342,17 +342,17 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **オフライン練習**には、このエディションに対応するアップデート 1.02 が必要です。
 
-**根拠** · パッケージ検証。 起動し、検証を戻します。 この組み合わせのためのGameplayは、未確認のままです。
+**根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部の<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsランチャーで、ローカルプロファイルを作成または選択し、Gameセットアップを開きます。
-2. 法的に購入したPCSG00135 1.00ベースゲームをインポートします。 インポート方法を選択します。 · [インポート方法の選択](#インポート方法)
-3. 追加する PCSG00135 1.02 更新。 2つのエディションが実行可能を共有する場合でも、タイトルに一致する更新を使用してください。 ID .
-4. Sonyから<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUPをダウンロードまたは選択してください。PUP を含めると、ランチャーが最初にインストールされます。このプロジェクトは3.74以降を対象としていますが、このバージョンは3.74のみを受け入れます。
-5. 検出されたPCSG00135 1.02を確認します。ゲーム言語を選択し、チェックと適用を選択します。初期設定時、次は変更を加えます。何も変更されていない場合は、[チェック] を選択します。プロンプトが表示され、再生の下の任意のステップを見直した場合、シェーダーを準備します。
+1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
+3. 更新データ PCSG00135 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
+4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
+5. 検出結果が PCSG00135 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。求められた場合はシェーダーを準備し、「プレイ」の下に表示された手順を確認してください。
 
 報告を検索 · [このバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [すべてのバージョン](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
-[エディションの詳細](Editions.md#pcsg00135) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョン変更](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
+[エディションの詳細](Editions.md#pcsg00135) · [PUP を検証](Installation.md#4-システムソフトウェアを設定する) · [バージョンを切り替える](#手持ちのエディションを選ぶ) · [セットアップの問題を報告](../SUPPORT.md#セットアップに関する報告)
 
 <details><summary>このバージョンの不具合報告をコピー</summary>
 

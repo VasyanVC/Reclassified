@@ -8,4 +8,4 @@
 
 Zgłoszenia zawierające poufne informacje przekazuj prywatnie. Jeśli w sekcji „Security” na <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubie widzisz opcję „Report a vulnerability”, skorzystaj z niej. W przeciwnym razie zaczekaj na ogłoszenie prywatnego kanału zgłoszeń. W sekcjach Issues i Discussions nie publikuj szczegółów wykorzystania podatności, kluczy, danych osobowych, zrzutów pamięci, plików gry, oprogramowania układowego ani pełnych dzienników.
 
-[Wsparcie ogólne](SUPPORT.md)
+[Pomoc ogólna](SUPPORT.md)

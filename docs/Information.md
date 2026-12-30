@@ -6,9 +6,9 @@
 
 📚 [Full guide](guide/en.md)
 
-Open **Information** on the home screen. The ten sections below follow the same order as the launcher. Choose a topic to open the corresponding guide for the internal build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
+Open **Information** on the home screen. The ten sections below appear in the same order as in the launcher. Choose a topic to open its guide for the internal build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
 
-**Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. External pages require a connection.
+**Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. You’ll need an internet connection to open external links.
 
 📖 [Read the full English text](Information.txt) · [Development roadmap](ROADMAP.md#platform-sequence)
 

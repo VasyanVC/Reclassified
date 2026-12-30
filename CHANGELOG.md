@@ -14,22 +14,22 @@
 
 | Area | Verified locally | Remaining checks |
 | --- | --- | --- |
-| [Game startup](docs/Editions.md#launch-checks) | All 30 launches across four editions reached frame 489 and returned to the launcher. Each run used the matching data files for 1.00 or 1.02. | Playable missions and full playthroughs for each version |
-| [Archive selection](docs/Installation.md#3-import-the-game) | The same 40 metadata examples gave consistent results in folders, ZIP, <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. The 44 <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows archive selections included Cyrillic and Japanese paths. | Other compression methods and archive tools |
+| [Game startup](docs/Editions.md#launch-checks) | In all 30 tests across four editions, the game reached frame 489 and returned to the launcher. Each run used the matching data files for 1.00 or 1.02. | Playable missions and full playthroughs for each version |
+| [Archive selection](docs/Installation.md#3-import-the-game) | All 40 metadata samples produced consistent results in folders, ZIP, <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR. The 44 <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows archive selections included Cyrillic and Japanese paths. | Other compression methods and archive tools |
 | [Game updates](docs/Installation.md#3-import-the-game) | Installed the Japanese base game from ZIP, <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and single-volume <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5. Applied the matching 1.02 update in the same format. Verified the installation after each restart. | Installation from other editions and standalone PKG files |
 | [First launch after an update](docs/Editions.md#launch-checks) | In a separate ZIP test, the installed launcher prepared shaders, ran 1.02 from the updated files and recorded one session on return. | A complete mission after upgrading |
-| [Profiles](docs/Profiles.md#resume-profile-setup) | A profile switch blocked stale reset, deletion and edition changes. Interrupted setup resumed after a restart. | Broader migration testing with older profiles |
-| [Color presets](docs/PLAYER.md#color-presets) | Checked Undo, Cancel, Reset and slot reuse after restart. Simulated missed replies and conflicting edits. | More profiles imported from older builds |
-| [Interface](docs/PLAYER.md) | Twelve screens across eight languages and five window sizes. All 120 QR checks in Information matched their destinations. | Additional displays, physical controllers and language review |
+| [Profiles](docs/Profiles.md#resume-profile-setup) | Switching profiles invalidated pending requests to reset, delete or change the edition for the previous profile. Interrupted setup resumed after a restart. | Broader migration testing with older profiles |
+| [Color presets](docs/PLAYER.md#color-presets) | We checked Undo, Cancel, Reset and slot reuse after a restart. We also simulated lost responses and conflicting edits. | More profiles imported from older builds |
+| [Interface](docs/PLAYER.md) | We checked 12 screens in eight languages at five window sizes. All 120 QR checks in Information matched their destinations. | Additional displays, physical controllers and language review |
 | [Guide search](docs/PLAYER.md#searching-the-launcher-guide) | Searched for all 113 headings in eight languages at two window sizes. Checked the visible heading, keyboard shortcuts and the open topics after clearing the search. | More input methods and screen readers |
 | [Supporter board](docs/Projects.md#supporter-board) | Checked the public list and tested search, scrolling and reconnects with simulated entries. | Future live changes to the supporter list |
-| [Version check](docs/Installation.md#updates) | After a simulated lost reply, the next request completed and the launcher reported the local version status. We simulated remote responses. This build has no update source. | End-to-end update check against a real release |
+| [Version check](docs/Installation.md#updates) | After one simulated response was lost, the next request succeeded and the launcher showed the local version status. The test used simulated server responses because this build has no update source. | End-to-end update check against a real release |
 | [Resources](docs/Performance.md#launcher-resource-use) | Compared CPU and private memory on the same PC and repeated the minimize and restore test. | An 8 GB PC and longer sessions |
 
 The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 stored the files without compression. The <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z archives used compression. The repository contains documentation and project resources only.
 
 - **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
-- <picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither sustained 60 FPS.
+- <picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither run sustained 60 FPS.
 
 **Private development build · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Test snapshot of December 15, 2026**
 
@@ -58,7 +58,7 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **[Custom names](docs/Profiles.md#resume-profile-setup)** stay as you entered them when you change languages, even if a nickname or preset name matches a menu command.
 - **[HUD layouts](docs/PLAYER.md#hud-editor)** now check for the saved preset if the launcher loses the save confirmation. The vibration test also blocks duplicate clicks while it waits for a response.
 - **[Information](docs/Projects.md#developer)** includes the developer profile, [AI tools and their roles](docs/AI.md#tools-and-responsibilities), support options and current feature limitations in all eight launcher languages. The [search results](docs/PLAYER.md#searching-the-launcher-guide) now keep the selected heading visible when a long license loads. Version notes retain their original wording.
-- This build supported local play only. See the [current multiplayer plan](docs/ROADMAP.md#multiplayer).
+- This build supported only local play. See the [current multiplayer plan](docs/ROADMAP.md#multiplayer).
 
 ## 2026-12-15
 
@@ -88,4 +88,4 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **Trophies** — confirmed that a bronze trophy earned during offline play remained after restarting.
 - **Practice** — 14 scripted sessions produced evidence for seven of eight tested effects. The ally protection effect was not confirmed.
 
-This log records changes to internal builds. No public build is available yet.
+This log records changes to internal builds. There is no public build yet.

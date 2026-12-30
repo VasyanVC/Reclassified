@@ -1,4 +1,4 @@
-ID du jeu,Version,Édition,Langues du jeu,Fichiers du jeu requis,Paquet,Test du lanceur,Tests en jeu documentés,Groupe d’environnement d’exécution
+Identifiant du titre,Version,Édition,Langues du jeu,Fichiers du jeu requis,Paquet,Test du lanceur,Tests en jeu documentés,Groupe d’environnements d’exécution
 PCSB00232,1.00,Russie et Pologne,"Russe, polonais",Jeu de base PCSB00232,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSB00232
 PCSB00232,1.02,Russie et Pologne,"Russe, polonais",Jeu de base PCSB00232 et correctif PCSB00232,Paquet vérifié,Lancement et retour vérifiés,Opération 1 atteinte,Mise à jour partagée
 PCSE00097,1.00,États-Unis,Anglais,Jeu de base PCSE00097,Paquet vérifié,Lancement et retour vérifiés,Aucun test de mission consigné,PCSE00097

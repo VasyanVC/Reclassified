@@ -5,65 +5,65 @@
 [<kbd><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</kbd>](../../../docs/README.md) [<kbd><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</kbd>](../../ru/docs/README.md) [<kbd><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</kbd>](../../de/docs/README.md) [<kbd><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</kbd>](../../fr/docs/README.md) [<kbd><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</kbd>](../../es/docs/README.md) [<kbd><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</kbd>](../../it/docs/README.md) [<kbd><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</kbd>](../../pl/docs/README.md) **[<kbd><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</kbd>](README.md)**
 
 > [!NOTE]
-> **公開版はありません。**ZIPには、ドキュメントとプロジェクトリソースが含まれています。これらの手順は、内部<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64バージョンをカバーしています。[ダウンロードとZIPファイル](../SUPPORT.md#よくある質問)
+> **公開ビルドはまだありません。**ZIP に含まれるのはドキュメントとプロジェクトの資料です。ここでは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 の内部テスト版の手順を説明します。[ダウンロードと ZIP ファイル](../SUPPORT.md#よくある質問)
 
-| どこから始めますか? | 次の手順 |
+| どこから始めますか？ | 次の手順 |
 | --- | --- |
-| 🗺️ 再生できるタイミングを知りたい | [プラットフォームのステータス](Installation.md#プラットフォーム) · [ポートシーケンス](ROADMAP.md#プラットフォーム別の開発順序) · [テスト履歴](../CHANGELOG.md) |
-| 🎮 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windowsバージョンにアクセスする | [要件をチェックする](Installation.md#動作環境) · [あなたのエディションを識別する](Editions.md#ゲームの対応言語を調べる) · [チェックリストを開く](Setup.md#手持ちのエディションを選ぶ) |
-| 🐞 私は問題に遭遇しました | [症状を見つける](../SUPPORT.md#症状別の対処法) · [既存のレポートをチェックする](Reports.md#既存の報告を探す) · [フォームを選択](../SUPPORT.md#報告フォームを選ぶ) |
+| 🗺️ いつプレイできるか知りたい | [各プラットフォームの対応状況](Installation.md#プラットフォーム) · [移植の順序](ROADMAP.md#プラットフォーム別の開発順序) · [テスト履歴](../CHANGELOG.md) |
+| 🎮 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版を利用できる | [動作要件を確認する](Installation.md#動作環境) · [お持ちのエディションを確認する](Editions.md#ゲームの対応言語を調べる) · [チェックリストを開く](Setup.md#手持ちのエディションを選ぶ) |
+| 🐞 問題が起きた | [症状を探す](../SUPPORT.md#症状別の対処法) · [既存の報告を確認](Reports.md#既存の報告を探す) · [フォームを選択](../SUPPORT.md#報告フォームを選ぶ) |
 
-[📖 ランチャーのヘルプ](Information.md) · [🎮 セットアップ](#初回起動) · [🎛️ プレイ](#プレイヤー設定) · [🛟 連絡方法](#トラブルシューティング) · [📊 テスト](#テスト) · [🧩 プロジェクト](#プロジェクト資料)
+[📖 ランチャーのヘルプ](Information.md) · [🎮 セットアップ](#初回起動) · [🎛️ プレイ](#プレイヤー設定) · [🛟 ヘルプ](#トラブルシューティング) · [📊 テスト](#テスト) · [🧩 プロジェクト](#プロジェクト資料)
 
 ## 初回起動
 
-| 私は持っている... | はじめに | それから点検して下さい |
+| 手元にあるもの | はじめに | 次に確認すること |
 | --- | --- | --- |
-| **<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita コピー** | [動作環境](Installation.md#動作環境) · [IDのタイトルを見つける](Installation.md#1-手持ちのゲームのエディションを確認する) | [ゲームの言語](Editions.md#ゲームの対応言語を調べる) |
-| **フォルダ、PKG、アーカイブ** | [インポート方法の選択](Setup.md#インポート方法) | [エディションとバージョンによるチェックリスト](Setup.md#手持ちのエディションを選ぶ) |
-| **更新ファイル** | [ゲームパッチやシステムソフトウェア?](Installation.md#更新) | [公式PUPを検証する](Installation.md#4-システムソフトウェアを設定する) |
-| **既存のプロファイル** | [別の PC への移行](Profiles.md#別の-pc-への移行) | [ZIPファイルを比較する](Profiles.md#インポート前に-zip-を確認する) · [進行状況を確認](Profiles.md#移行結果を確認する) |
+| **<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 版のゲーム** | [動作環境](Installation.md#動作環境) · [タイトル ID を確認する](Installation.md#1-手持ちのゲームのエディションを確認する) | [ゲームの言語](Editions.md#ゲームの対応言語を調べる) |
+| **フォルダー、PKG、アーカイブ** | [インポート方法を選択](Setup.md#インポート方法) | [エディション・バージョン別のチェックリスト](Setup.md#手持ちのエディションを選ぶ) |
+| **更新ファイル** | [ゲームの更新データとシステムソフトウェアのどちらですか？](Installation.md#更新) | [公式 PUP を検証する](Installation.md#4-システムソフトウェアを設定する) |
+| **既存のプロフィール** | [別の PC への移行](Profiles.md#別の-pc-への移行) | [ZIP ファイルを比較する](Profiles.md#インポート前に-zip-を確認する) · [進行状況を確認](Profiles.md#移行結果を確認する) |
 
-<sub>オフラインで動作する?接続中に個人チェックリストを用意します。ワークフローは、選択を使用しており、ゲームファイルを必要としません。 · [個人的なチェックリストを用意する](Setup.md#チェックリストを-1-つにまとめる)</sub>
+<sub>オフラインで作業する場合は、接続中に[自分用のチェックリストを用意](Setup.md#チェックリストを-1-つにまとめる)してください。ワークフローでは選択内容だけを使い、ゲームファイルは必要ありません。</sub>
 
 ## プレイヤー設定
 
-**コントロールを探す** · 設定のインデックスを検索するか、[プレーヤーガイド](PLAYER.md)を開きます。 選択した言語でヘルプのためのランチャーを検索します。 · [設定インデックスを検索する](Settings.csv) · [ランチャー内を検索](PLAYER.md#ランチャーのガイド内を検索する)
+**設定項目を探す** · [設定一覧を検索](Settings.csv)するか、[プレイヤーガイド](PLAYER.md)を開きます。選択した言語でヘルプを読むには[ランチャー内を検索](PLAYER.md#ランチャーのガイド内を検索する)してください。
 
-| エリア | 調節して下さい | 何かが間違っている場合 |
+| 項目 | 調整する項目 | 問題がある場合 |
 | --- | --- | --- |
-| 🎮 入力 | [操作](PLAYER.md#操作) · [オーバーレイのショートカット](PLAYER.md#ゲーム内オーバーレイ) | [二重入力または誤った記号](../SUPPORT.md#入力の二重認識と操作ガイドの切り替わり) |
-| 🖥️ プロフィール | [グラフィック](PLAYER.md#グラフィックとパフォーマンス) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](PLAYER.md#amd-fsr) · [HUDエディタ](PLAYER.md#hudエディタ) | [Blurまたはクロップされたエッジ](../SUPPORT.md#表示の確認) |
-| 🔊 サウンド | [音量](PLAYER.md#サウンドと同期) · [メニューの音楽](PLAYER.md#メニューの音楽) · [遅延補正](PLAYER.md#音声の遅延補正) | [セリフ、ムービー、音切れ](../SUPPORT.md#音声とムービー) |
-| 🏆 ソリューション | [ローカルトロフィー](Profiles.md#ローカルトロフィー) · [統計データ](PLAYER.md#一部の統計が表示されない理由) | [進行状況が見つからない場合](Profiles.md#進行状況が見つからない場合) |
+| 🎮 入力 | [操作](PLAYER.md#操作) · [オーバーレイのショートカット](PLAYER.md#ゲーム内オーバーレイ) | [二重入力やボタン表示の誤り](../SUPPORT.md#入力の二重認識と操作ガイドの切り替わり) |
+| 🖥️ 映像 | [グラフィック](PLAYER.md#グラフィックとパフォーマンス) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](PLAYER.md#amd-fsr) · [HUDエディタ](PLAYER.md#hudエディタ) | [ぼやけや画面端の見切れ](../SUPPORT.md#表示の確認) |
+| 🔊 サウンド | [音量](PLAYER.md#サウンドと同期) · [メニューの音楽](PLAYER.md#メニューの音楽) · [遅延補正](PLAYER.md#音声遅延の補正) | [セリフ、ムービー、音切れ](../SUPPORT.md#音声とムービー) |
+| 🏆 進行状況 | [ローカルトロフィー](Profiles.md#ローカルトロフィー) · [統計データ](PLAYER.md#一部の統計が表示されない理由) | [進行状況が見つからない場合](Profiles.md#進行状況が見つからない場合) |
 
 ## トラブルシューティング
 
 > [!IMPORTANT]
-> **保存ミス?**最後の作業バックアップをそのまま保持します。新しいゲームをインポート、リセット、または開始する前に、プレーヤーとエディションを確認してください。 · [プレーヤーとエディションをチェックする](Profiles.md#進行状況が見つからない場合)
+> **セーブデータが見つかりませんか？** 最後に正常に使えたバックアップはそのまま残してください。インポートやリセット、新しいゲームの開始前に、[プレイヤーとエディションを確認](Profiles.md#進行状況が見つからない場合)してください。
 
-- 再生はロックされています → 2つの準備手順を確認してください。 · [2つの準備手順をチェックする](../SUPPORT.md#プレイを選べないのはなぜですか)
-- ブランクランチャーまたは黒い画面? → 見た最後のウィンドウを選択します。 · [あなたが見た最後のウィンドウを選択します](../SUPPORT.md#起動時の問題と画面の暗転)
-- **何かが間違っていた** → [症状を選択してください](../SUPPORT.md#症状別の対処法) · [既知の制限](Feedback.md#既知の制限と未検証の項目) · 既存のレポートを検索します。 · [既存の報告を探す](Reports.md#既存の報告を探す)
-- **報告する準備はできましたか?** → 問題のフォームを選択してください · [報告フォームを選ぶ](../SUPPORT.md#報告フォームを選ぶ) · 修正をフォローしてください。 · [修正をフォローアップ](Reports.md#報告された修正を検証する)
-- **質問やアイデアがありますか?** → ディスカッションを選択してください · [ディスカッションを選ぶ](Community.md#チャンネルを選択) · 変更を提案します。 · [変更を提案する](Feedback.md#改善を提案)
+- **「プレイ」が選べない** → [2 つの準備項目を確認](../SUPPORT.md#プレイを選べないのはなぜですか)してください。
+- [ランチャーが空白、または画面が真っ黒ですか？ → 最後に表示されたウィンドウを選んでください](../SUPPORT.md#起動時の問題と画面の暗転)。
+- **問題が起きた** → [症状を選ぶ](../SUPPORT.md#症状別の対処法) · [既知の制限](Feedback.md#既知の制限と未検証の項目) · [既存の報告を探す](Reports.md#既存の報告を探す)。
+- **報告の準備ができましたか？** → [報告フォームを選ぶ](../SUPPORT.md#報告フォームを選ぶ) · [修正結果を確認する](Reports.md#報告された修正を検証する)。
+- **質問や提案がありますか？** → [ディスカッションを選ぶ](Community.md#投稿先を選ぶ) · [変更を提案します](Feedback.md#改善を提案)。
 
 ## テスト
 
-*パッケージチェック、[起動テスト](Editions.md#起動テスト)、短いミッションサンプルとフルプレイスルーは、さまざまな質問に答えます。*
+*パッケージの検証、[起動テスト](Editions.md#起動テスト)、ミッション中の短時間の計測、全編の通しプレイでは、それぞれ確認できることが異なります。*
 
 | 質問 | 根拠 | 自分で試してみる |
 | --- | --- | --- |
-| **どのエディションがチェックされていましたか?** | [互換性レコード](Compatibility.csv) · [それらを読む方法](Editions.md#結果の読み方) | [テスト結果を共有](Community.md#互換性テストの結果を共有する) |
-| **どれくらい速く走ったのですか?** | [シナリオで結果をテストする](Performance.md#テストの選択) · [フレームデータ](Campaign.csv) · [フレームタイムチャート](Campaign.svg) | [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub で 2 回のテスト結果を比較](Comparison.md#githubで計算する) |
-| **変更点は?** | [テスト履歴](../CHANGELOG.md) · [確認のための変更](Feedback.md#最近の改善点の確認) | [回帰のチェック](Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
+| **どのエディションを検証しましたか？** | [互換性の検証記録](Compatibility.csv) · [記録の見方](Editions.md#結果の読み方) | [テスト結果を共有](Community.md#互換性テストの結果を共有する) |
+| **どの程度の速度で動作しましたか？** | [条件別のテスト結果](Performance.md#テストの選択) · [フレームデータ](Campaign.csv) · [フレーム時間のグラフ](Campaign.svg) | [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub で 2 回のテスト結果を比較](Comparison.md#github-で計算する) |
+| **何が変わりましたか？** | [テスト履歴](../CHANGELOG.md) · [確認すべき変更点](Feedback.md#最近の改善点の確認) | [リグレッションの有無を確認](Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
 
 ## プロジェクト資料
 
-- **導入事例** · [ロードマップ](ROADMAP.md) · [貢献する方法](../CONTRIBUTING.md) · [セキュリティポリシー](../SECURITY.md)
+- **開発** · [ロードマップ](ROADMAP.md) · [貢献する方法](../CONTRIBUTING.md) · [セキュリティポリシー](../SECURITY.md)
 - **テクノロジー** · [起動の流れ](TECHNOLOGY.md#起動の流れ) · [ランタイムとグラフィック](TECHNOLOGY.md#プレイ中) · [用語集](TECHNOLOGY.md#用語集)
-- **人や道具** · [開発者](Projects.md#開発者) · [クレジット](Projects.md#クレジット) · [サポーターボード](Projects.md#サポーターボード) · [関連プロジェクト](Projects.md#他のプロジェクトでの取り組み) · [AI の使用](AI.md)
+- **開発者とツール** · [開発者](Projects.md#開発者) · [クレジット](Projects.md#クレジット) · [支援者一覧](Projects.md#支援者一覧) · [関連プロジェクト](Projects.md#他のプロジェクトでの取り組み) · [AI の使用](AI.md)
 - **配布** · [権利とライセンス](Rights.md) · [各コンポーネントの権利表記](Notices.md) · [ローカルデータとネットワークアクセス](TECHNOLOGY.md#ローカルデータとネットワークアクセス)
-- **プライバシーとアップデート** · [口座とローカルデータ](../SUPPORT.md#アカウントプライバシーローカルデータ) · [外部リクエスト](../SUPPORT.md#更新ダウンロード外部サイト) · [ファイルを検証](../SUPPORT.md#証明書デジタル署名ファイル検証)
+- **プライバシーとアップデート** · [アカウントとローカルデータ](../SUPPORT.md#アカウントプライバシーローカルデータ) · [外部への通信](../SUPPORT.md#更新ダウンロード外部サイト) · [ファイルを検証](../SUPPORT.md#証明書デジタル署名ファイル検証)
 
 <sub>[↑ 初回起動に戻る](#初回起動) · [ドキュメントの誤りを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · [リポジトリの概要](../README.md#はじめに)</sub>

@@ -62,7 +62,7 @@ def card(row, source=None, space=""):
         ("**Offline practice** requires this matching 1.02 update." if updated else
          "**Normal play** works on 1.00. Offline practice requires the matching 1.02 update."), "",
         f"**Evidence** · {package}. {startup}. " + (
-            "The test reached Operation 1. It did not verify the full campaign." if evidence == "Operation 1 observed"
+            "The tester reached Operation 1. The test did not cover the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
         ), "",
         "1. In the internal Windows launcher, create or select a local profile and open **Game setup**.",
@@ -72,7 +72,7 @@ def card(row, source=None, space=""):
             else "Use the US update for this edition."
         ) if updated else "3. To run version 1.00, leave the update unselected.",
         "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
-        f"5. Verify the detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. Prepare shaders if prompted and review any steps beneath **Play**.",
+        f"5. Check that the launcher detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.",
         "",
     ]
     result.extend([report_links(code, version), ""])
@@ -89,7 +89,7 @@ def incident(row):
         "Build or approximate date:", "Scene or menu and last action:",
         "Expected result:", "Actual result:", "Frequency or number of attempts:",
         "Windows version, device, and driver (if relevant):", "Earlier working build, if known:", "",
-        "One occurrence is enough. Never repeat a step that risks your saves.",
+        "You can report a problem after a single occurrence. Never repeat a step that could put your saves at risk.",
         "Omit account names, private paths, profiles, logs, game files and firmware.",
         "Review your notes before copying them into the issue form.", "",
     ])
@@ -195,13 +195,13 @@ def guide():
         "# First launch by edition", "",
         language_buttons(), "",
         "<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>", "",
-        "**Internal Windows build.** No public game executable is available. Use your own legally purchased game and an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
+        "**Internal Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",
-        "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Match your title ID and select the cell under your game version to open its checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
+        "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Find your title ID and select the link under your game version to open the corresponding checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
-        "🚀 **Launch** · The game started and returned to the launcher. Mission coverage is unknown.<br>",
-        "🎮 **Mission** · A tester reached gameplay. Full playthroughs remain unverified.", "",
+        "🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>",
+        "🎮 **Mission** · A tester reached gameplay. Full playthroughs have yet to be verified.", "",
         *(["📦 **Package** · Only the package was checked.", ""] if any(row[6] == "No launch record" for row in rows) else []),
         "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
     ]
@@ -210,14 +210,14 @@ def guide():
         parts.append(f"- **{source}** — {note}")
     parts.extend(["", "A Content Manager backup is for recovery. A standalone patch cannot replace the base game. [Review the supported layouts](Installation.md#2-make-a-private-copy).", "",
                   "## Build a single checklist", "",
-                  "With write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. The checklists below also work without Actions access.", "",
+                  "If you have write access, open [Prepare a setup checklist](https://github.com/VasyanVC/Reclassified/actions/workflows/setup.yml) and select **Run workflow** on the default branch. Choose the title ID, version and import format. You can use the checklists below even if you don’t have access to Actions.", "",
                   "**Archive only** · Optionally enter the [uncompressed size in bytes](Installation.md#archive-space-check). Enter a positive integer with up to 19 digits, no leading zeros, and no separators. For example, enter `3221225472` for 3 GiB. If the size exceeds 8 GiB, the summary and offline checklist show a warning instead of a space estimate. Leave the field blank for Folder and PKG. The value is visible in the run. Never enter paths or upload files.", ""])
-    parts.extend(["**Reporting a result?** Search first. The links below suggest a title with your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).", ""])
+    parts.extend(["**Reporting a result?** Search for similar reports first. The links below suggest a title that includes your edition and version. Confirm both in the form and add the symptom or test scene. Keep files and logs private. [How to report](Reports.md).", ""])
     parts.extend(["<details><summary>Download and verify the offline files</summary>", "",
-                  "When a run succeeds, signed-in readers with repository access can open **Actions → Prepare a setup checklist**, choose the run for their title ID, version and format, and download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.", "",
+                  "After a successful run, sign in with an account that has access to the repository. Open **Actions → Prepare a setup checklist** and find the run for your title ID, version and import format. Download the ZIP under **Artifacts** before it expires. The artifact name includes all three choices. No playable build is included.", "",
                   "Extract the ZIP. Open **Checklist.md** in a text editor, search **Settings.csv** for a setting and keep **Bug-report.txt** for your own notes. Check the files before editing them. In PowerShell, from the extracted directory, run the following command.", "",
                   "```powershell", "Get-FileHash -Algorithm SHA256 -LiteralPath .\\Checklist.md, .\\Bug-report.txt, .\\Settings.csv", "```", "",
-                  "Compare each value with the same filename in the run summary. Letter case does not matter. The local **SHA256SUMS.txt** is a convenience copy. A match checks file integrity only. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.", "",
+                  "Compare each checksum with the value listed for the same file in the run summary. Ignore differences in capitalization. The local **SHA256SUMS.txt** is a convenience copy. A match confirms only that the file is intact. If the values differ before editing, confirm the run and download again. Never upload game files, firmware, logs or profile archives to this workflow.", "",
                   "</details>", ""])
     parts.extend(card(row) for row in rows)
     parts.extend(["<sub>[↑ Back to editions](#choose-your-copy) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>", ""])

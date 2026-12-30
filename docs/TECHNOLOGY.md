@@ -6,7 +6,7 @@
 
 [Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
 
-<sub>This page describes the internal <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
+<sub>This guide covers the internal <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
 
 ## Launch diagram
 
@@ -36,7 +36,7 @@ flowchart TD
 | Edition selection | The launcher pairs the title ID and version with one of six packaged runtimes. | [Eight verified packages](Editions.md) |
 | Local preparation | Game files and system software are verified separately. | [Import and firmware](Installation.md) |
 | Graphics preparation | The selected graphics settings determine which pipelines need to be ready. | [Shader cache](#shader-preparation) |
-| Gameplay | The runtime services game calls and submits graphics work. | [Frame times and memory](Performance.md) |
+| Gameplay | The runtime handles requests from the game and sends rendering commands to the GPU. | [Frame times and memory](Performance.md) |
 
 ## What gets compiled on my PC?
 
@@ -45,8 +45,8 @@ The launcher prepares graphics pipelines for your GPU. The game code has already
 | Question | Answer |
 | --- | --- |
 | What is the static recompiler? | The [tool in <picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) that translates <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita CPU instructions into C. |
-| What is <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | A game-specific port built using static recompilation. The launcher selects a prebuilt executable for your [edition and version](Setup.md#choose-your-copy). |
-| Can I compile the game from this repository? | The repository contains documentation and project resources only. It includes neither the executable nor a source build kit. |
+| What is <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | A port of one game, built using static recompilation. The launcher selects a prebuilt executable for your [edition and version](Setup.md#choose-your-copy). |
+| Can I compile the game from this repository? | The repository contains documentation and project resources only. It includes neither the game executable nor the tools and source files needed to build it. |
 
 <details><summary>🔎 Worked example · What changes when I install a game update?</summary>
 
@@ -63,7 +63,7 @@ The developer has already compiled both runtimes. If the launcher asks you to pr
 
 ## Before play
 
-1. **Input selection.** A title ID and version identify the game executable used for a particular test.
+1. **Input selection.** The title ID and game version determine which executable a test uses.
 2. **Static translation.** The toolchain translates <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM and Thumb code into C ahead of time.
 3. **Host compilation.** A compiler produces native <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 code. Packaging checks compare the result with the executable in the test package.
 
@@ -78,11 +78,11 @@ The developer has already compiled both runtimes. If the launcher asks you to pr
 | Desktop launcher | Selects a profile and manages local settings |
 | In-game menu | Exposes settings in the running session and shares them with the launcher |
 
-A successful compile tests the translation and toolchain. A package check confirms the expected files are present. A [launch test](Editions.md#launch-checks) checks the selected runtime, session recording and return to the launcher. A mission session exercises input and rendering during gameplay. Each result answers a different question.
+A successful build shows that the toolchain can translate and compile the code. A package check confirms the expected files are present. A [launch test](Editions.md#launch-checks) checks the selected runtime, session recording and return to the launcher. A mission session exercises input and rendering during gameplay. Each result answers a different question.
 
 ## Shader preparation
 
-<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ translates supported <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP programs to <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V. A graphics pipeline combines shaders with the rendering state needed for a draw. The launcher checks prepared variants for the selected game and render settings. A driver or cache change can still make a first visit to a scene slower.
+<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ translates supported <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP programs to <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V. A graphics pipeline combines shaders with the rendering state needed for a draw. The launcher checks whether the required variants are ready for the selected edition and graphics settings. After a driver or cache change, a scene may take longer to render the first time you visit it.
 
 ## Local data and network access
 
@@ -96,9 +96,9 @@ A successful compile tests the translation and toolchain. A package check confir
 | Open an external guide | The system browser connects to the selected site. |
 | Export a profile | The launcher writes an unencrypted ZIP to the chosen destination. |
 
-The launcher checks the list the first time you open the home screen, about once an hour while it is visible and when your connection returns. If a check fails, the first retry is a minute later. Further attempts are spaced up to 15 minutes apart. Checks pause while the home screen is hidden.
+The launcher checks the list when you first open the home screen, about once an hour while it stays open and whenever your connection is restored. If a check fails, the launcher tries again after one minute. The interval between retries gradually increases to 15 minutes. Checks pause while the home screen is hidden.
 
-The local copy contains nicknames, subscription tiers and one-time amounts in rubles. The launcher leaves the list you are reading in place while you search or scan a QR code. Close the enlarged code and the expanded board to see a pending update.
+The local copy lists nicknames, subscription tiers and the amounts of one-time donations in rubles. The displayed list stays the same while you search or scan a QR code. Close the enlarged QR code and collapse the board to see any pending updates.
 
 The request does not include your local nickname, game files, profile or payment details. The host can see the network address and request headers. A missing or invalid response does not block play.
 
@@ -134,7 +134,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 | <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP | The <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita GPU program format handled by the translation path. |
 | <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V | An intermediate representation for shader programs used with <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
 | Title ID | A regional identifier such as PCSE00097. It stays the same across matching game updates. |
-| PKG and PUP | A game or patch package and a system software update, respectively. |
+| PKG and PUP | A PKG contains a game or game update. A PUP contains a system software update. |
 
 ---
 
@@ -142,9 +142,9 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 ## About <picture><img src="marks/reclassified.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Reclassified
 
-<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ translates its <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM and Thumb instructions into C ahead of time. A native compiler then builds the PC executable. At launch, <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified matches the selected edition to its runtime, checks the files and loads your profile. You can play locally without installing a separate <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita emulator or creating an online account.
+<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ translates the game’s <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM and Thumb instructions into C ahead of time. A native compiler then builds the PC executable. At launch, <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified matches the selected edition to its runtime, checks the files and loads your profile. You can play locally without installing a separate <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita emulator or creating an online account.
 
-**What changes on PC.** [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) integrated the runtime with a desktop launcher and an in-game overlay. Use one installation for several players, each with their own saves, controls, HUD and trophy history. Switch from mouse to controller, move a HUD element, or compare the frame time before and after a graphics change. You can check the same profile when you return to the launcher.
+**What changes on PC.** [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) integrated the runtime with a desktop launcher and an in-game overlay. Several players can share one installation while keeping separate saves, controls, HUD layouts and trophy histories. Switch between a mouse and a controller, move a HUD element or compare frame times before and after changing a graphics setting. The same profile stays selected when you return to the launcher.
 
 <details open><summary><strong>🖥️ From <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita to PC</strong></summary>
 
@@ -165,7 +165,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 [<picture><img src="marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) was released for <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita in 2012. Its short missions were designed for handheld play. **Operations** contains ten missions, **Time Trials** offers five timed challenges and **Hostiles** tests how long you can withstand successive waves. The original also featured multiplayer.
 
-The current build supports local play. [Multiplayer](ROADMAP.md#multiplayer) has two possible launch phases and no confirmed date. The project does not currently connect to official game servers, sign in to an online account or sync <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [<picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
+The current build supports local play. [Multiplayer](ROADMAP.md#multiplayer) may launch in one of two development phases. No date has been confirmed. The project does not currently connect to official game servers, sign in to an online account or sync <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [<picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
 
 ## Launcher reference
 
@@ -232,7 +232,7 @@ The current build supports local play. [Multiplayer](ROADMAP.md#multiplayer) has
 
 <p><strong>What Shaders ready means.</strong> The check compares known modules with successful builds, accounting separately for variants skipped at the selected scale. It checks pipeline completion, errors and the local warm.txt record. Readiness refers to this check for a particular configuration.</p>
 
-<p><strong>When to prepare again.</strong> Readiness records information about the executables, shader list and rendering scale. Some local entries include file paths, sizes and modification times. Drivers can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness record. If a version warning appears, open <strong>Graphics</strong> and select <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR <strong>3.1.6</strong> or <strong>2.3.4</strong>, even if the effect is off. Save your changes and check readiness again.</p>
+<p><strong>When to prepare shaders again.</strong> The launcher records which executables, shader list and render scale were used during preparation. Some local entries include file paths, sizes and modification times. Drivers can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness record. If a version warning appears, open <strong>Graphics</strong> and select <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR <strong>3.1.6</strong> or <strong>2.3.4</strong>, even if the effect is off. Save your changes and check readiness again.</p>
 </details>
 
 <details open><summary><strong>🧰 Build tools, fonts and component versions</strong></summary>

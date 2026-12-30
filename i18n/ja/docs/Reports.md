@@ -4,118 +4,118 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🛟 トラブルシューティング](README.md#トラブルシューティング)</sub>
 
-**一度だけ起きても、バグが報告する価値があります。**進行が見つからない場合は、保存を上書きする前に止まり、バックアップをインポートしたり、プロファイルをリセットしたりします。必要に応じて別のプライベートコピーを保存します。バグを再現するためにデータを失うことは危険にさらないでください。
+**一度しか起きていない不具合でも、報告する価値があります。**進行状況が見つからない場合は、セーブデータを上書きしたり、バックアップをインポートしたり、プロフィールをリセットしたりする前に中断してください。可能なら自分専用のコピーを別に保管します。再現のためにデータを失う危険を冒さないでください。
 
 [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [報告フォームを選ぶ](../SUPPORT.md#報告フォームを選ぶ) · [セキュリティ上の問題を非公開で報告する方法](../SECURITY.md)
 
-[既知の制限を確認](Feedback.md#既知の制限と未検証の項目) · [誤ったテキストを報告する](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [変更を提案](Feedback.md#改善を提案)
+[既知の制限を確認](Feedback.md#既知の制限と未検証の項目) · [誤ったテキストを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [変更を提案](Feedback.md#改善を提案)
 
-[既存のセーブデータを保護](Profiles.md#進行状況が見つからない場合) · [質問する](Community.md#チャンネルを選択)
+[既存のセーブデータを保護](Profiles.md#進行状況が見つからない場合) · [質問する](Community.md#投稿先を選ぶ)
 
 [報告された修正を検証する](#報告された修正を検証する) · [追加コメントをコピーする](#追加コメントをコピーする)
 
 ## 既存の報告を探す
 
-影響を受けたメニューの特定の症状または名前を検索します。版のチェックリストでは、このバージョンは、あなたのタイトルIDとパッチを一緒に検索します。タイトルIDだけで検索するすべてのバージョンを選択します。両方の検索には、ラベルのないクローズドの問題と作業が含まれます。 · [エディション別のチェックリスト](Setup.md#手持ちのエディションを選ぶ)
+特徴的な症状や、問題が起きたメニューの名前で検索します。[エディション別のチェックリスト](Setup.md#手持ちのエディションを選ぶ)で「このバージョン」を選ぶと、タイトル ID と更新データのバージョンを組み合わせて検索できます。タイトル ID だけで検索するには「すべてのバージョン」を選びます。どちらもクローズ済みの Issue を含み、ラベルがなくても検索できます。
 
-<details><summary>地域別レポートの閲覧</summary>
+<details><summary>分野別に報告を見る</summary>
 
-最近更新された問題を最初に確認するためにエリアを選択します。これらのフィルターはラベルを使用します。ラベルのない古いレポートやリポジトリについては、代わりにsymptomですべての問題を検索します。
+分野を選ぶと、最近更新された Issue から順に表示されます。絞り込みにはラベルを使います。古い報告を探す場合やリポジトリにラベルがない場合は、全 Issue を対象に症状で検索してください。
 
-| エリア | 開いた状態 | 閉じた状態 |
+| 項目 | 開いた状態 | 閉じた状態 |
 | --- | --- | --- |
 | セットアップと起動 | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
-| グラフィックとHUD | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
+| グラフィックと HUD | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
 | 操作 | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Ainput+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Ainput+sort%3Aupdated-desc) |
 | セーブデータとプロフィール | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aprogress+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aprogress+sort%3Aupdated-desc) |
 | 音声とムービー | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aaudio-video+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aaudio-video+sort%3Aupdated-desc) |
 | 言語とテキスト | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Alanguage+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Alanguage+sort%3Aupdated-desc) |
-| 退会について | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aregression+sort%3Aupdated-desc) |
+| リグレッション | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aregression+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aregression+sort%3Aupdated-desc) |
 | 性能比較 | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Aperformance+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Aperformance+sort%3Aupdated-desc) |
 | 互換性テスト | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Acompatibility+sort%3Aupdated-desc) | [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Acompatibility+sort%3Aupdated-desc) |
 
 </details>
 
-| 何が見つけられるか | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
+| 探すもの | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
-| クローズドワンを含むすべてのレポート | [すべての報告を検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
-| バグとしてマークされたレポート | [未解決の不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [クローズ済みの不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
-| 作者:エディション | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
-| タイトルによる回帰 | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [バージョン間の比較方法](Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
-| あなたが開いた問題 | 署名されたときの私のレポート · [自分の報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) |
+| クローズ済みを含むすべての報告 | [すべての報告を検索](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
+| 不具合のラベルが付いた報告 | [未解決の不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [クローズ済みの不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
+| エディション別 | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
+| タイトル別のリグレッション | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [バージョン間の比較方法](Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
+| 自分が作成した Issue | [自分の報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me)（サインイン時） |
 
-- **同じ問題は、まだ開きます。**バージョン、エディション、および1つの詳細にコメントを追加 スレッドが欠けています。購読して最新情報を入手してください。
-- **休館日のお知らせ**最後のコメントを読んでください。クロージャは、重複、決定、または修正を意味します。後ほどのバージョンが戻ってくると、回帰を報告し、以前の問題について参照してください。 · [リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- 一致しません。問題ごとの1つの問題を使用して下さい。クラッシュおよび別の可聴周波欠陥は別のレポートで属します。
+- **同じ問題が未解決の場合。**ビルド、エディション、スレッドにまだない情報を 1 つコメントに追加します。更新通知を受け取るには「Subscribe」を選びます。
+- **クローズ済みの場合。**終了時のコメントを読んでください。重複、対応方針の決定、修正などの理由でクローズされることがあります。後のビルドで再発した場合は[リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)し、以前の Issue を参照してください。
+- **該当する報告がない場合。**問題ごとに 1 件の Issue を作成します。クラッシュとそれとは別の音声の不具合は、別々に報告してください。
 
-<sub>欠陥を報告せずにバージョンをテストしますか?テスト段階から結果を検索するか、観察を共有します。 · [テスト段階別に結果を検索](Community.md#どのテスト段階を選べばよいですか) · [あなたの観察を共有する](Community.md#互換性テストの結果を共有する)</sub>
+<sub>不具合の報告ではなくビルドのテストをしていますか？ [テスト段階別に結果を検索](Community.md#どのテスト段階を選べばよいですか)したり、[確認したことを共有](Community.md#互換性テストの結果を共有する)したりできます。</sub>
 
 ## 以前は動作していましたか？
 
-- 1つのバージョンだけテスト — バグを報告します。 1つの発生は十分です。 · [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
-- **以前のバージョンが機能しました**。 — 回帰を報告します。使用したバージョンに失敗する最後の動作と最も早いバージョンを与えます。ベンチマークは必要ありません。 · [リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)
-- 設定のみ変更 — 比較可能な実行がある場合に測定値を比較します。好みについての議論のために、ショーを使用し、指示して下さい。 · [測定値の比較](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) · [成果の紹介](Community.md#チャンネルを選択)
+- **テストしたビルドが 1 つだけ** → [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)します。発生が 1 回だけでも構いません。
+- **以前のビルドでは動作した** → [リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)します。試した中で最後に動作したビルドと最初に失敗したビルドを記載してください。ベンチマークは不要です。
+- **変更したのは設定だけ** → 比較できる条件で計測した場合は[結果を比較](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml)してください。好みの設定について話し合うには「[Show and tell](Community.md#投稿先を選ぶ)」を使います。
 
-症状につき1つの問題を保ちましょう。ドライバや設定の変更と更新が一致した場合、両方に言及します。レポートを完了するために、古いバージョンを単独で保存または再インストールするリスクは決してありません。
+症状ごとに 1 件の Issue を作成してください。更新と同時にドライバーや設定も変えた場合は、両方を記載します。報告を完成させるためだけにセーブデータを危険にさらしたり、古いビルドを再インストールしたりしないでください。
 
-<details><summary>📆 試験のギャップによる回帰の例</summary>
+<details><summary>📆 途中に未検証のビルドがあるリグレッションの例</summary>
 
-| ビルド | 展望室 |
+| ビルド | 確認した症状 |
 | --- | --- |
-| とりあえず | 正しく読み込まれたHUDプリセット。 |
-| ツイート | テストされていない。 |
-| ツイート | 同じプリセットが欠けている要素で読み込まれます。 |
+| A | HUD プリセットが正常に読み込まれた。 |
+| B | 未検証。 |
+| C | 同じプリセットを読み込むと要素が 1 つ欠けていた。 |
 
-最終バージョンとして A を入力すると、C がテストした初期のバージョンに失敗します。変更は B または C で起こった可能性があります。日が分かっているだけなら、代わりにそれらを与えます。保存されたプリセットをプライベートに保ちます。
+テストした中で最後に正常動作したビルドに A、最初に失敗したビルドに C を記入します。変化が起きたのは B か C です。日付しか分からなければ日付を記載してください。保存済みのプリセットは公開しないでください。
 
 </details>
 
-**オフラインで書く?**[エディションとバージョン](Setup.md#手持ちのエディションを選ぶ)を選択し、このバージョンのバグレポートをコピーし、ブロックをプライベートノートにコピーします。オンラインに戻ってから、送信する前に症状を検索します。アクションアクセスは必要ありません。
+**オフラインで下書きしますか？** [エディションとバージョン](Setup.md#手持ちのエディションを選ぶ)を選び、「このバージョンの不具合報告をコピー」を展開して、内容を自分専用のメモにコピーします。接続が戻ったら、送信前に症状を検索してください。Actions の利用権限は不要です。
 
 ## 報告に含める情報
 
-**設定を変更しましたか?**[設定インデックス](Settings.csv)を使用して、その名前を見つけ、プロフィールから値を報告します。たとえば、「レンダースケールは2×とVSyncが上にあった」という。デフォルトがわからない場合は、不明な値を選択してください。プロフィールをそのまま保って下さい。
+**設定を変更しましたか？** [設定一覧](Settings.csv)で項目名を確認し、プロフィールに保存されている値を報告してください。例えば「描画倍率は 2×、垂直同期（VSync）はオンでした」と記載します。初期値が分からない場合は「Unknown」を選びます。プロフィールは変更しないでください。
 
-パフォーマンスの問題については、テストシナリオを識別し、GPU、電源、シーン、サンプルの長さを言及します。問題が一度だけ起こったら、見たことを記述して下さい。ベンチマークはオプションです。 · [テストシナリオを識別する](Performance.md#テストの選択)
+**パフォーマンスの問題**では、[テスト条件を特定](Performance.md#テストの選択)し、GPU、電源、シーン、計測時間を記載します。一度しか起きていない場合は、確認した現象を説明してください。ベンチマークは任意です。
 
-| シンプトム | ほとんどの有用な観察 |
+| 症状 | 特に役立つ情報 |
 | --- | --- |
-| [コントローラーまたはキーボード](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | 入力を点検して下さい。関係、remapperおよび入力が働く場所を含んで下さい。 · [入力の確認](../SUPPORT.md#コントローラーの確認) |
-| クラッシュまたは凍結 | 最後の目に見える画面、最後のアクションと音や入力が続くかどうか |
-| ミッションは進行を停止します | ミッション、目的、チェックポイント、および最初の欠落イベント |
-| 保存かトロフィーを欠くこと | 選択したローカルプレーヤーが変更されたかどうか、レコードが欠落しているか、フィルターがアクティブかどうか。プレイヤー名を省略します。 |
-| [進行状況が見つからない場合](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | プレーヤーとフィルタをチェックします。 保存を添付せずに、最後の表示されたレコードを記述します。 · [プレイヤーとフィルターを確認](Profiles.md#進行状況が見つからない場合) |
-| [セリフが聞こえない](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | ゲームプレイや映画、影響を受けた言語、音楽やエフェクトがまだ再生されているかどうか |
-| オーバーレイ設定リセット | どの設定で変更したか、変更が再起動されたか |
+| [コントローラーまたはキーボード](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [入力の確認](../SUPPORT.md#コントローラーの確認)。接続方法、使用中のキー割り当て変更ツール、入力が機能する場所を記載します。 |
+| クラッシュまたはフリーズ | 最後に表示された画面、最後の操作、音声や入力が続いたかどうか |
+| ミッションが進まない | ミッション、目標、チェックポイント、最初に発生しなかったイベント |
+| セーブデータやトロフィーが見つからない | 選択中のローカルプレイヤーが変わったか、どの記録が見つからないか、フィルターが有効かを記載します。プレイヤー名は載せないでください。 |
+| [進行状況が見つからない場合](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [プレイヤーとフィルターを確認](Profiles.md#進行状況が見つからない場合)します。セーブデータは添付せず、最後に表示された記録を説明してください。 |
+| [セリフが聞こえない](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | プレイ中かムービー中か、問題が起きる言語、音楽や効果音が引き続き聞こえるかどうか |
+| オーバーレイの設定が元に戻る | どの設定をどこで変更したか、再起動後も変更が残ったか |
 
-**イラストレポート** · 下の例では、仮説の問題について説明します。
+**報告例** · 以下は架空の問題を使った例です。
 
-> [**バグ] ポーズメニューから戻った後に音声が止まります。**
+> **[Bug] ポーズメニューから戻ると音声が止まる**
 >
-> ミッション中には、スライダを変更することなく、音を開いたり再開したりしました。対話や音楽を一緒に再開するつもりです。音楽は再開しましたが、対話はサイレントにとどまりました。一度に起きました。繰り返してみました。
+> ミッション中に一時停止し、「サウンド」を開いてスライダーを変えずに再開しました。セリフと音楽が一緒に再開すると予想しましたが、音楽だけが再開し、セリフは聞こえないままでした。発生は 1 回で、再現は試していません。
 
-フォームに独自のバージョン、タイトルID、ゲームバージョンを追加します。起動プログラムが開かない場合は不明です。ゲームコンテンツ、ファームウェア、キー、保存、メモリダンプ、アカウントの詳細、または未編集ログを共有しないでください。
+フォームにお使いのビルド、タイトル ID、ゲームのバージョンを記入してください。ランチャーが開かない場合は「Unknown」を使います。ゲームの内容、ファームウェア、キー、セーブデータ、メモリダンプ、アカウント情報、未編集のログは絶対に共有しないでください。
 
 ## 報告された修正を検証する
 
-リンクされたプルショーでバグを開く 提案された変更。プルリクエストがマージされたかどうかを確認し、再試行する前にバージョンに含まれています。 · [プルリクエストが関連付けられた未解決の不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)
+[プルリクエストが関連付けられた未解決の不具合報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)では、提案中の変更を確認できます。再テストする前に、プルリクエストがマージされたか、どのビルドに含まれるかを確認してください。
 
-レポートを閉じてから始めましょう。最後のコメントを読んで、どのバージョンが変更を含んでいるかを確認してください。クローズドの問題だけでは、修正があなたのコピーにあることを確立しません。 · [完了としてクローズされた報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)
+[完了としてクローズされた報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)から調べます。終了時のコメントを読み、どのビルドに変更が含まれているか確認してください。Issue がクローズされただけでは、お使いのビルドに修正が含まれているかは分かりません。
 
-1. タイトルID、ゲームバージョン、シーン、および関連する設定を一致させます。 あなたが避けることができない任意の違いを記録してください。
-2. 必要に応じて別のプロファイルを使用します。 進捗を上書きしたり、プライベートデータを露出したりできる任意のステップをスキップします。
-3. 影響を受けたバージョンと、両方のバージョンが利用可能な場合、同じアクションを比較します。 1つのバージョンしかない場合は、そうしてください。
+1. タイトル ID、ゲームのバージョン、シーン、関連設定をそろえ、避けられない違いを記録します。
+2. 必要に応じて別のプロフィールを使います。進行状況を上書きしたり個人情報が漏れたりするおそれのある手順は省いてください。
+3. 問題が起きたビルドと新しいビルドの両方がある場合は、同じ操作を比較します。1 つしかない場合はその旨を記載してください。
 
-| 何が起こったのか? | どこに書き込むか |
+| 何が起きましたか？ | 報告先 |
 | --- | --- |
-| 症状が再び起きた | まだ失敗する最初のステップで元のスレッドに返信します。 |
-| 再現できない | バージョンと試行回数に応答します。 1つのクリーンランは、すべての人のための修正を確立することはできません。 |
-| 問題が消えて、後に返された | 退会を提出し、以前の問題にリンクします。 · [リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) |
-| 異なる症状が現れた | 別のレポートを開く前に、その症状を検索します。 · [その症状を検索する](#既存の報告を探す) |
+| 症状が再び起きた | 元のスレッドに、引き続き失敗する最初の手順を返信します。 |
+| 再現できない | ビルドと試行回数を返信してください。1 回正常に動いたことだけでは、すべての環境で修正されたとは言えません。 |
+| 一度解消した問題が再発した | [リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)し、以前の Issue へのリンクを添えます。 |
+| 異なる症状が現れた | 別の報告を作成する前に、[その症状を検索](#既存の報告を探す)してください。 |
 
 ### 追加コメントをコピーする
 
-このブロックを既存の問題にコピーし、未使用の行を削除します。会話がロックされている場合は、新しいレポートを提出する前にリンクされた置換を確認してください。
+この内容を既存の Issue にコピーし、不要な行を削除してください。スレッドがロックされている場合は、新たに報告する前に後継の Issue へのリンクがないか確認します。
 
 ```text
 結果：再発した / 再発しなかった / 安全にテストできなかった
@@ -131,9 +131,9 @@
 
 ## 報告の送信後
 
-問題番号を保ち、スレッドを購読します。新しいバージョンが利用可能な場合、別のレポートを提出する前に、報告された修正を確認してください。 · [報告された修正をチェックする](#報告された修正を検証する)
+Issue 番号を控え、スレッドを購読します。新しいビルドが利用できるようになったら、別の報告を作成する前に[修正結果を確認](#報告された修正を検証する)してください。
 
-トラッカーが利用できなくなった場合は、ローカルレポートのドラフトを保持します。バージョン記述の「プライベート」という言葉は、問題の機密性を生じさせません。 · [ローカルに保存した報告の下書き](Community.md#報告用テンプレート)
+Issue トラッカーが利用できない場合は、[ローカルに保存した報告の下書き](Community.md#報告用テンプレート)を残してください。ビルドの説明に「private」とあっても、Issue の内容が機密扱いになるわけではありません。
 
 [確認済みのテスト範囲](../CHANGELOG.md#テスト結果) · [プロフィールのバックアップ](Profiles.md#別の-pc-への移行) · [README に戻る](../README.md#はじめに)
 

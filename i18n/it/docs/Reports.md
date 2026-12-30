@@ -4,25 +4,25 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primi-passi) › [Tutte le guide](README.md) › [🛟 Risoluzione dei problemi](README.md#risoluzione-dei-problemi)</sub>
 
-**Un bug può valere la pena segnalare anche se è successo solo una volta.** Se il progresso sembra mancare, fermarsi prima di sovrascrivere un salvataggio, importare un backup o ripristinare un profilo. Conservare una copia privata separata, se possibile. Non rischiare di perdere i dati per riprodurre un bug.
+**Può valere la pena segnalare un bug anche se si è verificato una volta sola.** Se sembrano mancare progressi, fermati prima di sovrascrivere un salvataggio, importare un backup o azzerare un profilo. Se possibile, conserva una copia privata separata. Non rischiare di perdere dati per riprodurre un bug.
 
-[Segnalare un errore](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Scegli un modulo di report](../SUPPORT.md#scegli-un-modulo-di-segnalazione) · [Guida alla sicurezza privata](../SECURITY.md)
+[Segnalare un errore](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [Scegli un modulo di segnalazione](../SUPPORT.md#scegli-un-modulo-di-segnalazione) · [Istruzioni per segnalazioni di sicurezza riservate](../SECURITY.md)
 
-[Controllare i limiti noti](Feedback.md#limiti-noti-e-test-mancanti) · [Segnala testo errato](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Proporre un cambiamento](Feedback.md#proporre-un-miglioramento)
+[Consulta i limiti noti](Feedback.md#limiti-noti-e-test-mancanti) · [Segnala un testo errato](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) · [Proponi una modifica](Feedback.md#proporre-un-miglioramento)
 
-[Proteggere un salvataggio esistente](Profiles.md#progressi-mancanti) · [Fai una domanda](Community.md#scegli-un-canale)
+[Proteggi un salvataggio esistente](Profiles.md#progressi-mancanti) · [Fai una domanda](Community.md#scegli-un-canale)
 
 [Verificare una correzione segnalata](#verificare-una-correzione-segnalata) · [Copia un commento di aggiornamento](#copia-un-commento-di-aggiornamento)
 
 ## Cerca una segnalazione esistente
 
-Cercare un sintomo distintivo o il nome del menu interessato. Nelle [liste di controllo edizione](Setup.md#scegli-la-tua-copia), Questa versione cerca il tuo ID del titolo e patch insieme. Scegliere Tutte le versioni da cercare per ID del titolo da solo. Entrambe le ricerche includono questioni chiuse e lavoro senza etichette.
+Cerca un sintomo caratteristico o il nome del menu interessato. Nelle [liste di controllo delle edizioni](Setup.md#scegli-la-tua-copia), Questa versione cerca insieme l’ID del titolo e la patch. Scegli Tutte le versioni per cercare solo l’ID del titolo. Entrambe le ricerche includono le segnalazioni chiuse e funzionano senza etichette.
 
-<details><summary>Sfoglia i report per area</summary>
+<details><summary>Sfoglia le segnalazioni per area</summary>
 
-Scegli un'area per vedere i problemi più recenti aggiornati prima. Questi filtri usano le etichette. Per i rapporti più vecchi o un repository senza etichette, cercare tutti i problemi per sintomo invece.
+Scegli un’area per vedere prima le segnalazioni aggiornate più di recente. Questi filtri usano le etichette. Per le segnalazioni meno recenti o per un repository senza etichette, cerca il sintomo tra tutte le segnalazioni.
 
-| Area geografica | Aperto | Chiuso |
+| Ambito | Aperto | Chiuso |
 | --- | --- | --- |
 | Configurazione e avvio | [Aperto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Asetup+sort%3Aupdated-desc) | [Chiuso](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Asetup+sort%3Aupdated-desc) |
 | Grafica e HUD | [Aperto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Agraphics+sort%3Aupdated-desc) | [Chiuso](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Agraphics+sort%3Aupdated-desc) |
@@ -38,84 +38,84 @@ Scegli un'area per vedere i problemi più recenti aggiornati prima. Questi filtr
 
 | Cosa trovare | <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues |
 | --- | --- |
-| Tutti i rapporti, compresi quelli chiusi | [Cerca in tutte le segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
-| Rapporti contrassegnati come bug | [Apri bug](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Insetti chiusi](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
-| In edizione | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
-| Regressioni per titolo | [Aperto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Chiuso](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Come confrontare le versioni](Comparison.md#quando-una-versione-presenta-una-regressione) |
-| Problemi che hai aperto | [I miei rapporti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) quando sono firmati |
+| Tutte le segnalazioni, incluse quelle chiuse | [Cerca in tutte le segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) |
+| Segnalazioni contrassegnate come bug | [Bug aperti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) · [Bug chiusi](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+label%3Abug) |
+| Per edizione | [PCSB00232](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00232) · [PCSE00097](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSE00097) · [PCSB00213](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSB00213) · [PCSG00135](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+PCSG00135) |
+| Regressioni per titolo | [Aperto](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [Chiuso](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [Come confrontare le build](Comparison.md#quando-una-versione-presenta-una-regressione) |
+| Segnalazioni che hai aperto | [Le mie segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me) dopo l’accesso |
 
-- **Stesso problema, ancora aperto.** Aggiungi un commento con la versione, l'edizione e un dettaglio il thread manca. Utilizzare Iscriviti per seguire gli aggiornamenti.
-- **Rapporto chiuso.** Leggi il commento di chiusura. Una chiusura può significare un duplicato, una decisione o una correzione. Se una versione successiva lo riporta, [segnalare una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) e fare riferimento al problema precedente.
-- Utilizzare un problema per problema. Un crash e un guasto audio separato appartengono a rapporti diversi.
+- **Stesso problema, ancora aperto.** Aggiungi un commento con la build, l’edizione e un dettaglio che manca nella discussione. Usa Subscribe per seguire gli aggiornamenti.
+- **Segnalazione chiusa.** Leggi il commento di chiusura. Una segnalazione può essere stata chiusa perché duplicata, per una decisione o per una correzione. Se il problema si ripresenta in una build successiva, [segnala una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) e cita la segnalazione precedente.
+- **Nessuna corrispondenza.** Apri una sola segnalazione per problema. Un arresto anomalo e un problema audio distinto richiedono segnalazioni separate.
 
-<sub>Testare una versione senza segnalare un difetto? [Trova i risultati per fase di prova](Community.md#quale-fase-di-prova-dovrei-scegliere) o condividere le tue osservazioni. · [Condividi le tue osservazioni](Community.md#condividere-un-risultato-di-compatibilità)</sub>
+<sub>Stai provando una build senza segnalare un difetto? [Cerca i risultati per fase del test](Community.md#quale-fase-del-test-devo-scegliere) o [condividi le tue osservazioni](Community.md#condividere-il-risultato-di-una-prova-di-compatibilità).</sub>
 
 ## Prima funzionava?
 
-- **Solo una versione testata** — Segnala un bug. Un singolo evento è sufficiente. · [Segnalare un errore](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)
-- **Una versione precedente ha funzionato** — [Segnala una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Dai l'ultima versione funzionante e le prime versioni fallite che hai usato. Non è richiesto alcun benchmark.
-- Solo un'impostazione modificata — [Confronta le misurazioni](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) se hai delle prove comparabili. Per una discussione sulle preferenze, utilizzare [Mostra e racconta](Community.md#scegli-un-canale)re.
+- [Hai provato una sola build — segnala un bug. Basta che si sia verificato una volta](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml).
+- **Una build precedente funzionava** — [segnala una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml). Tra le build provate, indica l’ultima funzionante e la prima con il problema. Non serve un benchmark.
+- **È cambiata solo un’impostazione** — [confronta le misurazioni](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) se le prove sono comparabili. Per discutere delle preferenze usa [Show and tell](Community.md#scegli-un-canale).
 
-Tenere un problema per sintomo. Se un aggiornamento coincide con un driver o le impostazioni cambiano, menzionare entrambi. Non rischiare mai di salvare o reinstallare una versione precedente solo per completare un rapporto.
+Apri una sola segnalazione per sintomo. Se un aggiornamento ha coinciso con un cambio di driver o di impostazioni, indica entrambi. Non rischiare i salvataggi né reinstallare una build precedente solo per completare una segnalazione.
 
-<details><summary>📆 Esempio di una regressione con un gap nel test</summary>
+<details><summary>📆 Esempio di regressione con una build intermedia non provata</summary>
 
 | Build | Osservazione |
 | --- | --- |
-| A | Il preset HUD caricato correttamente. |
-| B. | Non testato. |
-| C | Lo stesso preimpostato caricato con un elemento mancante. |
+| A | La preimpostazione dell’HUD è stata caricata correttamente. |
+| B | Non testata. |
+| C | Al caricamento della stessa preimpostazione mancava un elemento. |
 
-Inserire A come ultima versione di lavoro e C come la prima versione di fallimento che hai testato. Il cambiamento potrebbe essere avvenuto in B o C. Se conoscete solo le date, date quelle invece. Tenere il preimpostato salvato privato.
+Indica A come ultima build funzionante e C come prima build con il problema tra quelle che hai provato. Il cambiamento potrebbe essere avvenuto in B o in C. Se conosci solo le date, indica quelle. Non condividere la preimpostazione salvata.
 
 </details>
 
-**Scrivere offline?** Scegli la tua [edizione e versione](Setup.md#scegli-la-tua-copia), espandere Copia un bug report per questa versione e copiare il blocco in una nota privata. Quando torna on-line, cerca il sintomo prima di presentarsi. Non è necessario l'accesso alle azioni.
+**Scrivi offline?** Scegli [edizione e versione](Setup.md#scegli-la-tua-copia), espandi Copia una segnalazione di bug per questa versione e copia il blocco in una nota privata. Quando torni online, cerca il sintomo prima di inviare la segnalazione. Non serve l’accesso ad Actions.
 
 ## Cosa includere
 
-**Hai cambiato impostazione?** Usa l'[indice delle impostazioni](Settings.csv) per trovare il suo nome, quindi segnala il valore dal tuo profilo. Per esempio, “la scala di rimborso era 2× e VSync era su.” Se non si conosce i valori predefiniti, scegliere Sconosciuto. Tenere il profilo intatto.
+**Hai cambiato un’impostazione?** Usa l’[indice delle impostazioni](Settings.csv) per trovarne il nome, poi indica il valore nel tuo profilo. Ad esempio, “La scala di rendering era 2× e VSync era attivo.” Se non conosci i valori predefiniti, scegli Unknown. Lascia intatto il profilo.
 
-**Per un problema di prestazioni**, identificare lo scenario di prova e menzionare lo GPU, fonte di energia, scena e lunghezza del campione. Se il problema è successo solo una volta, descrivere quello che hai visto. Un benchmark è facoltativo. · [identificare lo scenario di test](Performance.md#scegli-un-test)
+**Per un problema di prestazioni** [identifica lo scenario di test](Performance.md#scegli-un-test) e indica GPU, alimentazione, scena e durata del campionamento. Se il problema si è verificato una volta sola, descrivi ciò che hai visto. Il benchmark è facoltativo.
 
 | Sintomo | Osservazione più utile |
 | --- | --- |
-| [Controller o tastiera](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Controllare l'ingresso](../SUPPORT.md#verifiche-del-controller). Includere la connessione, qualsiasi ripetitore e dove l'ingresso funziona. |
-| Schiacciare o congelare | Ultimo schermo visibile, ultima azione e se il suono o l'ingresso continua |
-| La missione smette di progredire | Missione, obiettivo, checkpoint e il primo evento mancante |
-| Salvataggio mancante o trofeo | Indica se è cambiato il giocatore locale selezionato, quale voce manca e se sono attivi dei filtri. Ometti il nome del giocatore. |
-| [Progressi mancanti](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | Controlla il giocatore e i filtri. Descrivi l’ultima voce visibile senza allegare salvataggi. · [Controllare il giocatore e i filtri](Profiles.md#progressi-mancanti) |
-| [Dialogo silenzioso](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Gameplay o film, lingua interessata e se la musica e gli effetti ancora giocano |
-| Ripristino delle impostazioni di sovrapposizione | Quale impostazione, dove l'hai cambiata e se il cambiamento è sopravvissuto a un riavvio |
+| [Controller o tastiera](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) | [Controlla i comandi](../SUPPORT.md#verifiche-del-controller). Indica il tipo di connessione, eventuali software di rimappatura e dove funziona il comando. |
+| Arresto anomalo o blocco | Ultima schermata visibile, ultima azione e se l’audio o la risposta ai comandi sono proseguiti |
+| La missione non prosegue | Missione, obiettivo, checkpoint e primo evento mancante |
+| Salvataggio o trofeo mancante | Indica se è cambiato il giocatore locale selezionato, quale voce manca e se sono attivi dei filtri. Ometti il nome del giocatore. |
+| [Progressi mancanti](https://github.com/VasyanVC/Reclassified/issues/new?template=progress.yml) | [Controlla il giocatore e i filtri](Profiles.md#progressi-mancanti). Descrivi l’ultima voce visibile senza allegare salvataggi. |
+| [Dialoghi senza audio](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) | Partita o filmato, lingua interessata e se la musica e gli effetti si sentono ancora |
+| Un’impostazione dell’overlay torna al valore precedente | Quale impostazione hai modificato, dove e se la modifica è rimasta dopo un riavvio |
 
-**Relazione illustrativa** · L'esempio seguente descrive un problema ipotetico.
+**Esempio di segnalazione** · L'esempio seguente descrive un problema ipotetico.
 
-> [**Bug] L'audio si ferma dopo il ritorno dal menu di pausa**
+> **[Bug] L’audio si interrompe al ritorno dal menu di pausa**
 >
-> Durante una missione ho messo in pausa, aperto il suono e ripreso senza cambiare i cursori. Mi aspettavo un dialogo e una musica per riprendere insieme. La musica riprese ma il dialogo rimase in silenzio. E' successo una volta. Non ho cercato di ripeterlo.
+> Durante una missione ho messo il gioco in pausa, aperto Audio e ripreso la partita senza modificare i cursori. Mi aspettavo che i dialoghi e la musica riprendessero insieme. La musica è ripartita, ma i dialoghi sono rimasti muti. È successo una volta sola. Non ho provato a riprodurre il problema.
 
-Aggiungi la tua versione, ID del titolo e versione di gioco nel modulo. Utilizzare Sconosciuto se il launcher non può aprire. Non condividere contenuti di gioco, firmware, chiavi, salva, dump di memoria, dettagli dell'account o log non modificati.
+Indica nel modulo la tua build, l’ID del titolo e la versione del gioco. Usa Unknown se il launcher non si apre. Non condividere mai contenuti del gioco, firmware, chiavi, salvataggi, dump di memoria, dati degli account o registri integrali.
 
 ## Verificare una correzione segnalata
 
-Apri bug con una richiesta pull linkata mostra modifiche proposte. Controllare se la richiesta pull è stata fusa e quale versione lo include prima di ricollegarsi. · [Apri bug con una richiesta di pull collegata](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc)
+I [bug aperti con una pull request collegata](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug+linked%3Apr+sort%3Aupdated-desc) mostrano le modifiche proposte. Prima di ripetere il test, controlla se la pull request è stata integrata e quale build contiene la modifica.
 
-Iniziare con i rapporti chiusi come completato. Leggi il commento di chiusura e controlla quale versione contiene la modifica. Un problema chiuso da solo non stabilisce che la correzione è nella tua copia. · [relazioni chiuse, completate](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc)
+Parti dalle [segnalazioni chiuse come completate](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted+label%3Abug+sort%3Aupdated-desc). Leggi il commento di chiusura e verifica in quale build è inclusa la modifica. Il fatto che una segnalazione sia chiusa non dimostra che la tua copia contenga la correzione.
 
 1. Usa lo stesso ID del titolo, la stessa versione del gioco, la stessa scena e le stesse impostazioni rilevanti. Annota le differenze inevitabili.
-2. Utilizzare un profilo separato se necessario. Salta qualsiasi passo che potrebbe sovrascrivere il progresso o esporre i dati privati.
-3. Confrontare la stessa azione sulle versioni interessate e più recenti quando entrambi sono disponibili. Se avete una sola versione, dire così.
+2. Se necessario usa un profilo separato. Salta i passaggi che potrebbero sovrascrivere i progressi o esporre dati privati.
+3. Se hai accesso a entrambe, confronta la stessa azione nella build interessata e in quella più recente. Se hai una sola build, specificalo.
 
-| Cos'e' successo? | Dove scrivere |
+| Che cosa è successo? | Dove scrivere |
 | --- | --- |
-| Il sintomo si è verificato di nuovo | Rispondi al thread originale con il primo passo che ancora non riesce. |
-| Non si poteva riprodurre | Rispondi con la versione e il numero di tentativi. Una corsa pulita non può stabilire una correzione per tutti. |
-| Il problema scomparve e poi ritornò | Compilare una regressione e collegare il problema precedente. · [File a regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) |
-| Un sintomo diverso è apparso | Cercate quel sintomo prima di aprire un rapporto separato. · [Cercare quel sintomo](#cerca-una-segnalazione-esistente) |
+| Il sintomo si è verificato di nuovo | Rispondi nella discussione originale indicando il primo passaggio che continua a non riuscire. |
+| Non sei riuscito a riprodurre il problema | Rispondi indicando la build e il numero di tentativi. Una sola prova riuscita non conferma che il problema sia risolto per tutti. |
+| Il problema è scomparso e poi si è ripresentato | [Segnala una regressione](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) e inserisci il link alla segnalazione precedente. |
+| È comparso un sintomo diverso | [Cerca quel sintomo](#cerca-una-segnalazione-esistente) prima di aprire una segnalazione separata. |
 
 ### Copia un commento di aggiornamento
 
-Copiare questo blocco nel problema esistente e rimuovere le linee inutilizzate. Se la conversazione è bloccata, controllare un sostituto collegato prima di archiviare un nuovo rapporto.
+Copia questo blocco nella segnalazione esistente ed elimina le righe non utilizzate. Se la discussione è bloccata, verifica se esiste un link a una segnalazione sostitutiva prima di aprirne una nuova.
 
 ```text
 Risultato: si è ripresentato / non si è ripresentato / impossibile eseguire il test in sicurezza
@@ -127,16 +127,16 @@ Riscontrato in __ tentativi su __:
 Differenze rispetto alla configurazione originale:
 ```
 
-[I miei rapporti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Discussioni a cui ho partecipato](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Cronologia dei test](../CHANGELOG.md)
+[Le mie segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me+sort%3Aupdated-desc) · [Discussioni a cui ho partecipato](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+involves%3A%40me+sort%3Aupdated-desc) · [Cronologia dei test](../CHANGELOG.md)
 
 ## Dopo l’invio
 
-Mantenere il numero di emissione e abbonarsi al thread. Quando è disponibile una nuova versione, controllare la correzione riportata prima di archiviare un altro rapporto. · [controllare la correzione segnalata](#verificare-una-correzione-segnalata)
+Conserva il numero della segnalazione e iscriviti alla discussione. Quando è disponibile una nuova build, [verifica la correzione segnalata](#verificare-una-correzione-segnalata) prima di aprire un’altra segnalazione.
 
-Se il tracker non è disponibile, mantenere una bozza di report locale. La parola “privato” in una descrizione della versione non rende un problema confidenziale. · [Progetto di relazione locale](Community.md#modello-di-segnalazione)
+Se il sistema di segnalazione non è accessibile, conserva una [bozza della segnalazione in locale](Community.md#modello-di-segnalazione). La parola “privata” nella descrizione di una build non rende riservata una segnalazione.
 
-[Copertura di prova conosciuta](../CHANGELOG.md#risultati-dei-test) · [Backup dei profili](Profiles.md#trasferire-il-profilo-su-un-altro-pc) · [Torna al README](../README.md#primi-passi)
+[Test documentati](../CHANGELOG.md#risultati-dei-test) · [Backup dei profili](Profiles.md#trasferire-il-profilo-su-un-altro-pc) · [Torna al README](../README.md#primi-passi)
 
 ---
 
-<sub>[↑ Torna alla risoluzione dei problemi](README.md#risoluzione-dei-problemi) · [Tutte le guide](README.md) · [Ricevere assistenza](../SUPPORT.md#soluzioni-per-sintomo)</sub>
+<sub>[↑ Torna a 🛟 Risoluzione dei problemi](README.md#risoluzione-dei-problemi) · [Tutte le guide](README.md) · [Ricevere assistenza](../SUPPORT.md#soluzioni-per-sintomo)</sub>

@@ -14,8 +14,8 @@
 | 📈 Show frame times | **Graphics → Monitoring** in the launcher or **Display → Monitoring** in the overlay · Select *Frame pacing*. |
 | 🖥️ Compare two image presets | **Graphics** · Pick a scene and drag the divider. Zoom in to inspect the same detail on both sides. |
 | 🧩 Move a HUD element | [HUD editor](#hud-editor) · Select the mode and scene before changing the layout. |
-| ⌨️ Navigate the home menu | Use **Up** or **Down** to select a menu item. Hovering over your profile opens the account panel. The controller’s confirm button still opens the selected item. To navigate the panel, move focus into it. |
-| 🌐 Change the launcher language | Open the profile menu on the home screen. Choose a language or use the arrow to see all eight. The choice belongs to the active profile. [Change the game language separately.](Editions.md#which-language-setting-should-i-change) |
+| ⌨️ Navigate the home menu | Use **Up** or **Down** to select a menu item. Hovering over your profile opens the account panel. Pressing the confirm button on your controller still opens the selected item. To navigate the panel, move focus into it. |
+| 🌐 Change the launcher language | Open the profile menu on the home screen. Choose a language or use the arrow to see all eight. The launcher saves your choice in the active profile. [Change the game language separately.](Editions.md#which-language-setting-should-i-change) |
 
 ## Searching the launcher guide
 
@@ -23,11 +23,11 @@ Open **Information** on the home screen. The guide contains **88 help topics** a
 
 | To… | In the search box |
 | --- | --- |
-| Find a setting | Enter a few words from the heading or description. Each result contains all the words, in any order. Try `audio delay` in English. |
+| Find a setting | Enter a few words from the heading or description. Each result contains all your search terms, in any order. Try `audio delay` in English. |
 | Review several matches | Press <kbd>Enter</kbd> for the next result or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. You can also use the on-screen arrows. The list wraps in both directions. |
 | Return to the topics you opened | Clear the search box or choose **Contents**. The guide restores the sections that were open before you searched. |
 
-Search uses the selected launcher language. [License texts](Notices.md) remain in their original languages. If a translated term finds nothing in a notice, try the component name, such as `zlib`.
+Search uses the selected launcher language. [License texts](Notices.md) remain in their original languages. If you can’t find a translated term in a notice, try the component name, such as `zlib`.
 
 ## Game settings
 
@@ -39,7 +39,7 @@ Search uses the selected launcher language. [License texts](Notices.md) remain i
 
 Choose a key or controller button to open and close the overlay. Keyboard, standard controller and custom controller bindings are saved separately for each profile.
 
-Mouse buttons, the scroll wheel and stick axes cannot toggle it. Overlay changes save immediately to the active profile. In the launcher, use **Save** to keep ordinary settings or **Cancel** to revert pending edits.
+You can’t use mouse buttons, the scroll wheel or stick movements to toggle the overlay. The overlay saves changes to the active profile immediately. In the launcher, use **Save** to keep your settings or **Cancel** to revert pending edits.
 
 | Overlay controls | Game 1.00 | Game 1.02 |
 | --- | :---: | :---: |
@@ -56,7 +56,7 @@ Choose the rendering GPU in the launcher before starting the game.
 | System | Compare resource use while changing graphics settings. |
 | Detailed | Inspect timing and performance together in a repeatable scene. |
 
-Select **Off** to hide the monitor. The panel position and scale belong to the profile.
+Select **Off** to hide the monitor. Each profile stores the panel’s position and scale.
 
 ### Graphics and performance
 
@@ -66,17 +66,17 @@ Select **Off** to hide the monitor. The panel position and scale belong to the p
 | 🔍 Render resolution | Window size and camera position | Detail in the 3D scene and changes in frame time |
 | 🎛️ Overlay width | Window size and render scale | Text wrapping inside the overlay |
 
-For a [graphics report](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml), give both the output size in pixels and the render scale. A screenshot's dimensions alone cannot tell us the internal rendering resolution.
+For a [graphics report](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml), give both the output size in pixels and the render scale. The dimensions of a screenshot alone don’t tell us the internal rendering resolution.
 
 [Check a blurry scene or clipped HUD](../SUPPORT.md#visual-checks) · [Compare two runs](Comparison.md#compare-two-runs)
 
 Adjust [color presets](#color-presets) under **Display**. Use **Graphics** to compare rendering quality and monitor frame times.
 
-Set the size of the performance readout to 75–150%. This setting is independent of the overlay width. To compare frame times, repeat a route twice after shader preparation with the same power mode and VSync. Lower render resolution one step and repeat before changing anti-aliasing.
+Set the size of the performance readout to 75–150%. This setting is independent of the overlay width. To compare frame times, follow the same route twice after preparing shaders. Keep the power mode and VSync settings the same for both runs. Lower render resolution one step and repeat before changing anti-aliasing.
 
-Use one scene as a reference. Set the frame target and window mode first. Change resolution, filtering and anti-aliasing one at a time. At 30 FPS a frame has about 33.3 ms. At 60 FPS the budget is about 16.7 ms. The launcher shows sample numbers for arranging the monitor. Measure actual performance in a mission.
+Use one scene as a reference. Set the frame target and window mode first. Change resolution, filtering and anti-aliasing one at a time. At 30 FPS, the time budget per frame is about 33.3 ms. At 60 FPS, it’s about 16.7 ms. The launcher shows sample values so you can position the performance readout. Measure actual performance in a mission.
 
-**Graphics** offers five quality presets and **Custom**. The outline and heading identify the active preset. Pick a scene and two options above the image, then drag the divider over the same detail at 2× or 4× zoom. The preview leaves the active settings unchanged. Save the settings you want to use in play.
+**Graphics** offers five quality presets and **Custom**. The outline and heading identify the active preset. Pick a scene and two options above the image, then drag the divider over the same detail at 2× or 4× zoom. The preview leaves the active settings unchanged. Save the settings you want to use in the game.
 
 | Setting | What to look for |
 | --- | --- |
@@ -90,7 +90,7 @@ Use one scene as a reference. Set the frame target and window mode first. Change
 
 ### Color presets
 
-In **Display**, use **Original** as a reference. Each profile can store up to five named presets. Names stay as typed when you change the launcher language. A name can use up to 64 bytes in UTF-8. Accented letters and some other characters use more than one byte.
+In **Display**, use **Original** as a reference. Each profile can store up to five named presets. Changing the launcher language leaves your preset names intact. A name can be up to 64 bytes long when encoded in UTF-8. Accented letters and some other characters use more than one byte.
 
 | To… | Choose… |
 | --- | --- |
@@ -103,7 +103,7 @@ If the launcher cannot undo a change, check the active profile and reopen **Disp
 
 ### <picture><img src="marks/amd.svg" width="20" height="20" align="absmiddle" alt=""/></picture>AMD FSR
 
-**Graphics → <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR** starts off. Enabling it selects **Native AA**. Choose [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) or [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Both use earlier frames to reconstruct the image. This build does not generate intermediate frames.
+**Graphics → <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR** is off by default. Turning it on selects **Native AA**. Choose [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) or [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/). Both use earlier frames to reconstruct the image. This build does not generate intermediate frames.
 
 | Mode | Approximate share of scene pixels rendered before reconstruction |
 | --- | ---: |
@@ -298,7 +298,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Volume levels.</strong> Master volume controls the overall level. Effects, voices and music have separate controls. Raising one category cannot restore sound while the master level is zero. After unplugging headphones, check the game’s output and mute setting in <strong>Volume Mixer</strong>. Each output can have a different mute state.</p>
 
-<p><strong>Preview.</strong> Use the speaker buttons to compare categories. The Russian interface uses a Russian voice sample. All other interface languages use the English sample. Previewing audio leaves the game language unchanged. A movie soundtrack may already mix speech, music and effects together.</p>
+<p><strong>Preview.</strong> Use the speaker buttons to compare categories. The Russian interface uses a Russian voice sample. All other interface languages use the English sample. Previewing audio leaves the game language unchanged. A movie may already have speech, music and effects mixed into a single track.</p>
 
 <p><strong>Synchronization.</strong> The offset shifts audio relative to video in milliseconds. Make small adjustments and compare the same event. Check again after changing the output device. <a href="#menu-music">Menu music</a> has its own volume. Muting the player keeps the track running.</p>
 
@@ -391,7 +391,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 ## Understanding missing statistics
 
-A dash can mean there is no recorded value. An old save may predate a counter. A missing timestamp is not replaced with the import date. Do not add a breakdown to the total it describes.
+A dash can mean there is no recorded value. An old save may predate a counter. Importing a profile leaves missing timestamps blank. The total already includes the individual values in the breakdown.
 
 [Read about data and networking](TECHNOLOGY.md#local-data-and-network-access) · [Report a documentation issue](../CONTRIBUTING.md)
 
