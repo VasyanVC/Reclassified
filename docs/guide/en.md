@@ -1,6 +1,6 @@
 # Reclassified · Information
 
-<p align="center">🌐&nbsp; <a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../../README.md">🏠&nbsp;Project</a> · <a href="#contents">📑&nbsp;Contents</a> · <a href="../ROADMAP.md#platform-sequence">🗺️&nbsp;Roadmap</a> · <a href="../README.md">🧭&nbsp;All guides</a></sub></p>
 
@@ -146,6 +146,12 @@
 
 <p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p>
 
+<p><strong>Phase 1.</strong> On <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux, we’ll test shader compilation, audio and input, then compare frame times with <picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows in the same mission. On <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android, we’ll start with launch checks and longer play sessions. Supported devices are still to be determined.</p>
+
+<p><strong>Phase 2.</strong> On <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS, we’ll compare <picture><img src="../marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Metal performance with 8 GB and 16 GB of unified memory. For <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync, we’ll need to test progress transfers between devices and what happens when two saves conflict.</p>
+
+<p><strong>Phase 3.</strong> On the original <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, we’ll compare handheld and TV modes. We’ll check memory use, image quality and input response. We’ll decide whether to pursue a <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after this phase.</p>
+
 <sub>Related topics · <a href="#windows-hardware-guide">Windows hardware guide</a> · <a href="#linux-test-plan">Linux test plan</a> · <a href="#macos-and-apple-silicon">macOS and Apple Silicon</a> · <a href="#original-nintendo-switch">Original Nintendo Switch</a></sub>
 
 ### Windows hardware guide
@@ -254,7 +260,17 @@
 
 <p>Equal access. Access to the application, features and updates is independent of contributions. Contributing does not grant rights to the game, priority support or a guarantee that a feature will be added.</p>
 
-<p>Subscriptions help fund this project and future work. I list your nickname under your tier. From highest to lowest, the tiers are Marshal, General, Captain, Sergeant and Private.</p>
+<p>Subscriptions help fund this project and future work. I list your nickname under your tier. Monthly subscription prices as of December 30, 2026.</p>
+
+<p><strong>Marshal</strong> — 5 000 ₽ · 65.00 USD · 61.00 EUR</p>
+
+<p><strong>General</strong> — 2 500 ₽ · 33.00 USD · 31.00 EUR</p>
+
+<p><strong>Captain</strong> — 1 000 ₽ · 13.00 USD · 12.20 EUR</p>
+
+<p><strong>Sergeant</strong> — 500 ₽ · 6.50 USD · 6.10 EUR</p>
+
+<p><strong>Private</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
 <p>The supporter board lists one-time donations in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically.</p>
 
@@ -1159,6 +1175,10 @@
 <p>Participation in development and testing is voluntary. I plan no sales, paid activation, subscriptions or donor privileges for my add-ons. Releasing a third-party add-on in the project’s name requires separate approval from the author.</p>
 
 <p>Ideas for mods include new campaign modes and improved cutscenes. The final selection is still open. We plan to develop mods alongside the <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ports.</p>
+
+<p><strong>Campaign.</strong> One idea is to replay a mission against the clock or with a limited selection of weapons. Before choosing a mode, we’ll need to check mission objectives, checkpoints and how results are saved to each profile.</p>
+
+<p><strong>Cutscenes.</strong> For higher-quality videos, we’ll need to keep dialogue and subtitles in sync, preserve scene skipping and let players switch back to the original videos. Both ideas are still under consideration.</p>
 
 <sub>Related topics · <a href="#add-on-rights-and-publication-terms">Add-on rights</a> · <a href="#publishing-outside-github">Distribution</a></sub>
 

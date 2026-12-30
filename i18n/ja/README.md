@@ -1,17 +1,46 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="../../docs/cover.svg" width="100%" alt="Reclassified · GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified · Project Nativ ベース · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · ロシアより愛をこめて · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Boosty でプロジェクトを支援 · boosty.to/vasyanvc"></picture></a></p>
 
-<p align="center">🌐&nbsp; <a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../ru/README.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../README.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/README.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/README.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/README.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/README.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/README.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="README.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
 
-<p align="center">作者&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;使用技術&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="../../docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI による支援:&nbsp;<a href="https://github.com/zai-org"><img src="../../docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="../../docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)、<a href="https://github.com/deepseek-ai"><img src="../../docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="../../docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)、<a href="https://chatgpt.com/"><img src="../../docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="../../docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)<br>👤&nbsp;<a href="docs/Projects.md#開発者">開発者について</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Boosty で支援</a></p>
+<p align="center">作者&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;使用技術&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="../../docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI による支援:&nbsp;<a href="https://github.com/zai-org"><img src="../../docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="../../docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)、<a href="https://github.com/deepseek-ai"><img src="../../docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="../../docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)、<a href="https://chatgpt.com/"><img src="../../docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="../../docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
 <p align="left"><a href="https://github.com/VasyanVC"><picture><img src="../../docs/author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · 居住地 ロシア連邦&nbsp;<img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / クリメア共和国&nbsp;<img src="../../docs/marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / 英雄都市セヴァストポリ&nbsp;<img src="../../docs/marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/>。私は 20～35 歳の個人開発者です。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は私にとって初めてのプロジェクトです。 経済学と金融を専門に学びました。<br><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../docs/nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、<a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版『<a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../../docs/marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>』をほかのプラットフォームに移植します。</p>
+
+## Boostyでの支援
+
+<p align="center">👤&nbsp;<a href="docs/Projects.md#開発者">開発者について</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Boosty で支援</a></p>
+
+🎖️ 月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。 支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。
+
+📅 **月額支援の料金（2026年12月30日時点）**
+
+| 🎖️ ランチャーでのランク | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **元帥** | 5 000 | 65.00 | 61.00 |
+| **将軍** | 2 500 | 33.00 | 31.00 |
+| **大尉** | 1 000 | 13.00 | 12.20 |
+| **軍曹** | 500 | 6.50 | 6.10 |
+| **二等兵** | 250 | 3.30 | 3.10 |
+
+<sub>支払う前に<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで金額と通貨をご確認ください。</sub>
+
+<details>
+<summary>🤝 支援者一覧の仕組み</summary>
+
+₽ **1 回限りの寄付** · ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。
+
+[支援者の公開リスト](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)は私が手動で更新しています。支払い後に名前が自動で追加されることはありません。ランチャーはホーム画面で一覧を確認し、オフラインではキャッシュを表示できます。詳しくは[ネットワークアクセス](docs/TECHNOLOGY.md#ローカルデータとネットワークアクセス)と[トラブルシューティング](SUPPORT.md#支援者一覧)を参照してください。公開の報告に決済情報や領収書を含めないでください。
+
+🎖️ [支援者一覧](docs/Projects.md#支援者一覧) · 🔒 [セキュリティポリシー](SECURITY.md)
+
+</details>
 
 > [!IMPORTANT]
 > **初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br><picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版は現在、内部テスト中です。リポジトリの ZIP ファイルにはドキュメントとプロジェクトの関連資料のみが含まれています。 [ダウンロードできるものは？](SUPPORT.md#よくある質問)
 >
 > **ゲームとファームウェアは付属しません。** [ご自身で正規に購入したゲームのコピー](docs/Installation.md#1-手持ちのゲームのエディションを確認する)と[未改変の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)を使用してください。将来は 3.74 以降への対応を目指していますが、現行版で使用できるのは **3.74 のみ**です。
 
-<p align="center"><sub><a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#オフラインでプレイできる内容">✅&nbsp;オフラインでプレイできる内容</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#boostyでの支援">🤝&nbsp;Boostyでの支援</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
+<p align="center"><sub><a href="#boostyでの支援">🤝&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#オフラインでプレイできる内容">✅&nbsp;オフラインでプレイできる内容</a> · <a href="#互換性">🖥️&nbsp;互換性</a> · <a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
 ## PC 版の変更点
 
@@ -81,9 +110,22 @@
 | <picture><img src="../../docs/nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Nintendo Switch**<br><sub>第3段階</sub> | 計画中 | <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発後に、[初代 Nintendo Switch](docs/ROADMAP.md#9-初代-nintendo-switch-への移植の可能性を評価する) への移植を計画しています。本体でメモリ使用量、描画、操作を確認する予定です。 |
 | <picture><img src="../../docs/wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Wii U**<br><sub>検討中</sub> | 未定 | <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版の開発後に、[Wii U への移植を検討する](docs/ROADMAP.md#wii-u-への移植の可能性)可能性があります。 |
 
+### Mod の案
+
 🧩 **[Mod](docs/Profiles.md#mod-と最適化)** · 第1段階<br>キャンペーンの新モードやカットシーンの改善などの案があります。採用する内容はまだ決まっていません。
 
+- 🎯 <strong>キャンペーン。</strong>制限時間や使用できる武器の種類を設定してミッションに再挑戦する案があります。モードを決める前に、ミッションの目標、チェックポイント、プロフィールごとの結果の保存方法を確認する必要があります。
+- 🎬 <strong>カットシーン。</strong>映像を高画質化する場合も、台詞と字幕のタイミングを合わせ、シーンのスキップや元の映像への切り替えができるようにする必要があります。どちらの案も検討中です。
+
+### 各段階で確認すること
+
+- 🖥️ <strong>第1段階。</strong><picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux ではシェーダーのコンパイル、サウンド、操作を確認し、同じミッションで <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows とのフレーム時間の差を調べます。<picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ではまず起動と長時間プレイ時の安定性を確認します。対応機種は未定です。
+- 💻 <strong>第2段階。</strong><picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ではユニファイドメモリが 8 GB と 16 GB の環境で <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal の性能を比較します。<picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync では、端末間で進行状況を引き継げるか、セーブデータが競合したときにどう動作するかを検証する予定です。
+- 🎮 <strong>第3段階。</strong>初代 <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch で携帯モードと TV モードを比較します。メモリ使用量、画質、操作への応答を確認します。<picture><img src="../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版に取り組むかどうかは、この段階が終わってから判断します。
+
 <sub>他のプラットフォームでの公開日はまだ発表されていません。 [開発の順序](docs/ROADMAP.md#プラットフォーム別の開発順序) · [各プラットフォームの詳細](docs/Installation.md#プラットフォーム) · [テスト履歴](CHANGELOG.md#テスト結果)</sub>
+
+### 結果と今後の検証
 
 ✅ **検証済み** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](docs/ROADMAP.md#1-windows-x64-版のパッケージを検証する) · [エディション](docs/ROADMAP.md#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](docs/ROADMAP.md#3-作戦-1-のベンチマーク結果を比較する)<br>
 🔎 **要検証** · [8 GB RAM](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する) · [振動](docs/ROADMAP.md#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする) · [リリース前の確認](docs/ROADMAP.md#10-配布権とパッケージの内容を確認する)<br>
@@ -125,28 +167,6 @@
 | 🧭 **開発状況** | [ロードマップ](docs/ROADMAP.md) · [プロジェクトボード](https://github.com/users/VasyanVC/projects/1/views/2) · [テスト履歴](CHANGELOG.md) · [貢献する](CONTRIBUTING.md) |
 
 🐞 **[不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[改善を提案](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [報告を検索](docs/Reports.md#既存の報告を探す) · [既知の制限](docs/Feedback.md#既知の制限と未検証の項目)
-
-## Boostyでの支援
-
-[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [支援者一覧](docs/Projects.md#支援者一覧) · [セキュリティポリシー](SECURITY.md)
-
-支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。
-
-| 🎖️ ランチャーでのランク | 月額 |
-| --- | ---: |
-| **元帥** | 5 000 ₽ |
-| **将軍** | 2 500 ₽ |
-| **大尉** | 1 000 ₽ |
-| **軍曹** | 500 ₽ |
-| **二等兵** | 250 ₽ |
-
-<sub>2026年12月30日時点のルーブル建て料金です。支払う前に<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで金額と通貨をご確認ください。</sub>
-
-₽ **1 回限りの寄付** · ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。
-
-🎖️ 月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。
-
-[支援者の公開リスト](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)は私が手動で更新しています。支払い後に名前が自動で追加されることはありません。ランチャーはホーム画面で一覧を確認し、オフラインではキャッシュを表示できます。詳しくは[ネットワークアクセス](docs/TECHNOLOGY.md#ローカルデータとネットワークアクセス)と[トラブルシューティング](SUPPORT.md#支援者一覧)を参照してください。公開の報告に決済情報や領収書を含めないでください。
 
 ## プロジェクト概要
 

@@ -205,6 +205,19 @@ Le configurazioni indicate per le versioni future sono proposte per i test. I re
 minimi, gli FPS e le date di uscita restano da confermare. Evita di acquistare hardware
 basandoti solo su queste stime.
 
+Fase 1. Su Linux proveremo la compilazione degli shader, l’audio e i comandi. Confronteremo i
+tempi di rendering dei fotogrammi con quelli di Windows nella stessa missione. Su Android
+inizieremo verificando l’avvio e la stabilità durante sessioni prolungate. I dispositivi
+compatibili sono ancora da definire.
+
+Fase 2. Su macOS confronteremo le prestazioni di Metal con 8 e 16 GB di memoria unificata. Per
+Vita Sync dovremo verificare il trasferimento dei progressi tra dispositivi e la gestione dei
+conflitti tra salvataggi.
+
+Fase 3. Sulla Nintendo Switch originale confronteremo la modalità portatile e la modalità TV.
+Verificheremo l’uso della memoria, la qualità dell’immagine e la risposta dei comandi. Solo in
+seguito decideremo se sviluppare una versione per Wii U.
+
 Vedi anche · Guida all’hardware per Windows / Piano di test per Linux / macOS e Apple Silicon
 / Nintendo Switch di prima generazione
 
@@ -364,8 +377,17 @@ indipendente dai contributi. Il sostegno economico non conferisce diritti sul gi
 assistenza prioritaria e non garantisce l’aggiunta di una funzione.
 
 Il tuo abbonamento sostiene questo progetto e quelli futuri. Inserisco il tuo nickname nel
-livello che hai scelto. I gradi, dal più alto al più basso, sono Maresciallo, Generale,
-Capitano, Sergente e Soldato.
+livello che hai scelto. Tariffe mensili degli abbonamenti al 30 dicembre 2026.
+
+Maresciallo — 5 000 ₽ · 65,00 USD · 61,00 EUR
+
+Generale — 2 500 ₽ · 33,00 USD · 31,00 EUR
+
+Capitano — 1 000 ₽ · 13,00 USD · 12,20 EUR
+
+Sergente — 500 ₽ · 6,50 USD · 6,10 EUR
+
+Soldato — 250 ₽ · 3,30 USD · 3,10 EUR
 
 La bacheca dei sostenitori mostra prima le donazioni singole in rubli, poi i livelli di
 abbonamento in ordine decrescente. Espandi la bacheca per cercare un nome o passare a un
@@ -1913,6 +1935,14 @@ un’autorizzazione specifica dell’autore di Reclassified.
 Tra le idee per le mod ci sono nuove modalità per affrontare la campagna e filmati migliorati.
 La scelta non è ancora definitiva. Prevediamo di sviluppare le mod in parallelo con le
 versioni per Linux e Android.
+
+Campagna. Una possibilità è rigiocare una missione a tempo o con una scelta limitata di armi.
+Prima di scegliere una modalità dovremo verificare gli obiettivi, i checkpoint e il
+salvataggio dei risultati in ciascun profilo.
+
+Filmati. Per migliorare la qualità dei video dovremo mantenere sincronizzati i dialoghi e i
+sottotitoli, consentire di saltare le scene e offrire la possibilità di tornare ai filmati
+originali. Entrambe le proposte sono ancora in discussione.
 
 Vedi anche · Diritti sulle estensioni / Distribuzione
 

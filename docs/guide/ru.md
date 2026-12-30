@@ -1,6 +1,6 @@
 # Reclassified · Информация
 
-<p align="center">🌐&nbsp; <strong><a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a>&nbsp;✓</strong> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<strong><a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✅</a></strong> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../../i18n/ru/README.md">🏠&nbsp;Проект</a> · <a href="#содержание">📑&nbsp;Содержание</a> · <a href="../../i18n/ru/docs/ROADMAP.md#порядок-переноса-на-платформы">🗺️&nbsp;Дорожная карта</a> · <a href="../../i18n/ru/docs/README.md">🧭&nbsp;Все руководства</a></sub></p>
 
@@ -146,6 +146,12 @@
 
 <p>Конфигурации для будущих версий — ориентиры для испытаний. Минимальные требования, частота кадров и даты выпуска пока не подтверждены. Не покупайте оборудование только на основании этих оценок.</p>
 
+<p><strong>Этап 1.</strong> На <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux проверим сборку шейдеров, звук и управление, а время кадра сравним с <picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows в одной и той же миссии. На <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android начнём с проверки запуска и стабильности в длительной игре. Список поддерживаемых устройств пока не определён.</p>
+
+<p><strong>Этап 2.</strong> На <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS сравним работу <picture><img src="../marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Metal на устройствах с 8 и 16 ГБ объединённой памяти. Для <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync предстоит проверить перенос прогресса между устройствами и поведение при конфликте сохранений.</p>
+
+<p><strong>Этап 3.</strong> На первой <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch сравним портативный режим и игру на телевизоре. Проверим расход памяти, качество изображения и отклик управления. Решение о версии для <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U примем после этого этапа.</p>
+
 <sub>См. также · <a href="#windows--какой-компьютер-выбрать">Windows — какой компьютер выбрать</a> · <a href="#linux--план-испытаний">Linux — план испытаний</a> · <a href="#macos-и-apple-silicon">macOS и Apple Silicon</a> · <a href="#nintendo-switch-первого-поколения">Nintendo Switch первого поколения</a></sub>
 
 ### Windows — какой компьютер выбрать
@@ -254,7 +260,17 @@
 
 <p>Равный доступ. Ни сам взнос, ни его размер не влияют на доступ к программе, её функциям и обновлениям. Поддержка не даёт прав на игру, приоритета в обслуживании или гарантии реализации конкретной функции.</p>
 
-<p>Подписка помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки. От старшего к младшему уровни идут в таком порядке: Маршал, Генерал, Капитан, Сержант и Рядовой.</p>
+<p>Подписка помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки. Цены подписки за месяц на 30 декабря 2026 года.</p>
+
+<p><strong>Маршал</strong> — 5 000 ₽ · 65,00 USD · 61,00 EUR</p>
+
+<p><strong>Генерал</strong> — 2 500 ₽ · 33,00 USD · 31,00 EUR</p>
+
+<p><strong>Капитан</strong> — 1 000 ₽ · 13,00 USD · 12,20 EUR</p>
+
+<p><strong>Сержант</strong> — 500 ₽ · 6,50 USD · 6,10 EUR</p>
+
+<p><strong>Рядовой</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
 <p>На доске благодарностей сначала идут разовые донаты с суммами в рублях, затем уровни подписки от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически.</p>
 
@@ -1159,6 +1175,10 @@
 <p>Участие в разработке и тестировании авторских дополнений добровольное. Я не предусматриваю продажу модификаций, платную активацию, подписку или преимущества за пожертвования. Публикация стороннего дополнения от имени проекта требует отдельного согласования с автором <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
 
 <p>Среди идей для модификаций — новые режимы прохождения кампании и улучшенные видеоролики. Окончательный список пока не определён. Разрабатывать модификации планируем параллельно с портами на <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
+
+<p><strong>Кампания.</strong> Один из вариантов — повторное прохождение миссии на время или с ограниченным набором оружия. До выбора режима нужно проверить цели миссий, контрольные точки и сохранение результатов в профиле.</p>
+
+<p><strong>Видеоролики.</strong> Для улучшенных роликов важно сохранить синхронизацию речи и субтитров, возможность пропустить сцену и вернуться к исходному видео. Оба направления пока обсуждаются.</p>
 
 <sub>См. также · <a href="#права-на-дополнения-и-условия-публикации">Права на дополнения</a> · <a href="#публикация-за-пределами-github">Публикация</a></sub>
 

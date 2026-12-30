@@ -1,6 +1,6 @@
 # 開発ロードマップ
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#プロジェクト資料">🧩 プロジェクト資料</a></sub></p>
 
@@ -44,6 +44,20 @@ flowchart TD
 | その後に移植を検討する可能性あり | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | 現時点で作業予定はありません。 |
 
 点線は、[マルチプレイ](#マルチプレイ)の提供を開始する可能性がある 2 つの段階と、検討中の家庭用ゲーム機への移植を示します。リリース日を示すものではありません。
+
+### 各段階で確認すること
+
+<p><strong>第1段階。</strong><picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux ではシェーダーのコンパイル、サウンド、操作を確認し、同じミッションで <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows とのフレーム時間の差を調べます。<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ではまず起動と長時間プレイ時の安定性を確認します。対応機種は未定です。</p>
+
+<p><strong>第2段階。</strong><picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS ではユニファイドメモリが 8 GB と 16 GB の環境で <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal の性能を比較します。<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync では、端末間で進行状況を引き継げるか、セーブデータが競合したときにどう動作するかを検証する予定です。</p>
+
+<p><strong>第3段階。</strong>初代 <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch で携帯モードと TV モードを比較します。メモリ使用量、画質、操作への応答を確認します。<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版に取り組むかどうかは、この段階が終わってから判断します。</p>
+
+### Mod の案
+
+<p><strong>キャンペーン。</strong>制限時間や使用できる武器の種類を設定してミッションに再挑戦する案があります。モードを決める前に、ミッションの目標、チェックポイント、プロフィールごとの結果の保存方法を確認する必要があります。</p>
+
+<p><strong>カットシーン。</strong>映像を高画質化する場合も、台詞と字幕のタイミングを合わせ、シーンのスキップや元の映像への切り替えができるようにする必要があります。どちらの案も検討中です。</p>
 
 <sub>[プラットフォーム別の動作要件](Installation.md#プラットフォーム) · [記録済みの結果](Performance.md) · [既知の制限](Feedback.md#既知の制限と未検証の項目)</sub>
 

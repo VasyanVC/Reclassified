@@ -210,6 +210,19 @@ Les configurations envisagées serviront aux essais. Les exigences minimales, le
 d’images et les dates de sortie restent à confirmer. N’achetez pas de matériel sur la seule
 base de ces estimations.
 
+Phase 1. Sous Linux, nous testerons la compilation des shaders, le son et les commandes. Nous
+comparerons les temps de rendu par image avec ceux relevés sous Windows dans la même mission.
+Sur Android, nous vérifierons d’abord le démarrage et la stabilité sur de longues sessions. La
+liste des appareils compatibles reste à définir.
+
+Phase 2. Sous macOS, nous comparerons les performances de Metal avec 8 et 16 Go de mémoire
+unifiée. Pour Vita Sync, nous devrons tester le transfert de la progression entre appareils et
+la gestion des conflits entre sauvegardes.
+
+Phase 3. Sur la Nintendo Switch d’origine, nous comparerons les modes portable et téléviseur.
+Nous vérifierons la consommation de mémoire, la qualité de l’image et la réactivité des
+commandes. Nous déciderons ensuite s’il y a lieu de porter le jeu sur Wii U.
+
 Voir aussi · Matériel pour Windows / Tests Linux / macOS et Apple Silicon / Nintendo Switch de
 première génération
 
@@ -370,8 +383,17 @@ d’aucune contribution. Un soutien financier ne donne aucun droit sur le jeu et
 assistance prioritaire ni ajout d’une fonctionnalité.
 
 Votre abonnement soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade
-correspondant à votre abonnement. Par ordre décroissant, les grades sont Maréchal, Général,
-Capitaine, Sergent et Soldat.
+correspondant à votre abonnement. Tarifs mensuels des abonnements au 30 décembre 2026.
+
+Maréchal — 5 000 ₽ · 65,00 USD · 61,00 EUR
+
+Général — 2 500 ₽ · 33,00 USD · 31,00 EUR
+
+Capitaine — 1 000 ₽ · 13,00 USD · 12,20 EUR
+
+Sergent — 500 ₽ · 6,50 USD · 6,10 EUR
+
+Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 
 Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux
 d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder
@@ -1961,6 +1983,14 @@ l’accord distinct de l’auteur de Reclassified.
 Parmi les idées de mods figurent de nouveaux modes de jeu pour la campagne et des cinématiques
 améliorées. La liste reste à définir. Nous prévoyons de développer ces mods en parallèle des
 portages sur Linux et Android.
+
+Campagne. Une piste consiste à rejouer une mission contre la montre ou avec un choix d’armes
+limité. Avant de retenir un mode, nous devrons vérifier les objectifs, les points de contrôle
+et l’enregistrement des résultats dans chaque profil.
+
+Cinématiques. Pour améliorer la qualité des vidéos, il faudra préserver la synchronisation des
+dialogues et des sous-titres, permettre de passer les scènes et proposer un retour aux vidéos
+d’origine. Ces deux pistes restent à l’étude.
 
 Voir aussi · Droits sur les extensions / Diffusion
 

@@ -1,6 +1,6 @@
 # プロフィール、セーブデータ、トロフィー
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/Profiles.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Profiles.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Profiles.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Profiles.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Profiles.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Profiles.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Profiles.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="Profiles.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Profiles.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Profiles.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Profiles.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Profiles.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Profiles.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Profiles.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Profiles.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="Profiles.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#プレイヤー設定">🎛️ プレイヤー設定</a></sub></p>
 
@@ -307,6 +307,10 @@
 <p><strong>作者による MOD の提供予定。</strong> 自作の MOD は寄付を条件とせず、無料で提供する予定です。アドオンを別に保存し、利用者の元のファイルを保持したまま起動時に変更を適用する計画です。公開前にパッケージ形式、有効にする手順、対応バージョンを案内します。</p>
 
 <p>MOD の案には、新しいキャンペーンモードやムービーの改善があります。どれを採用するかはまだ決まっていません。<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版への移植と並行して MOD を開発する予定です。<a href="ROADMAP.md#プラットフォーム別の開発順序">開発の各段階</a></p>
+
+<p><strong>キャンペーン。</strong>制限時間や使用できる武器の種類を設定してミッションに再挑戦する案があります。モードを決める前に、ミッションの目標、チェックポイント、プロフィールごとの結果の保存方法を確認する必要があります。</p>
+
+<p><strong>カットシーン。</strong>映像を高画質化する場合も、台詞と字幕のタイミングを合わせ、シーンのスキップや元の映像への切り替えができるようにする必要があります。どちらの案も検討中です。</p>
 
 <p><strong>互換性とゲームの進行状況。</strong> パフォーマンスの改善幅は場面、機器、ドライバーによって異なります。試す前にプロフィールをバックアップしてください。設定をオフにしても、記録済みの成績、セーブデータの変更、獲得したトロフィーは元に戻りません。</p>
 

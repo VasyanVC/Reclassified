@@ -1,6 +1,6 @@
 # Entwicklungsplan
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <strong><a href="ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a>&nbsp;✓</strong> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <strong><a href="ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✅</a></strong> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="README.md#projektreferenz">🧩 Projektreferenz</a></sub></p>
 
@@ -44,6 +44,20 @@ flowchart TD
 | Mögliche spätere Portierung | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Arbeiten daran sind nicht eingeplant. |
 
 Die gestrichelten Linien zeigen zwei mögliche Zeiträume für den Start des [Mehrspielermodus](#mehrspielermodus) und die noch offene Konsolenportierung. Sie geben keine Veröffentlichungstermine an.
+
+### Was wir in jeder Phase testen
+
+<p><strong>Phase 1.</strong> Unter <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux testen wir Shader-Kompilierung, Ton und Eingabe. Wir vergleichen die Framezeiten in derselben Mission mit denen unter <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Unter <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android prüfen wir zuerst den Spielstart und die Stabilität bei längeren Spielsitzungen. Welche Geräte unterstützt werden, steht noch nicht fest.</p>
+
+<p><strong>Phase 2.</strong> Unter <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS vergleichen wir die Leistung von <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal mit 8 und 16 GB gemeinsam genutztem Speicher. Bei <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync müssen wir die Übertragung des Spielfortschritts zwischen Geräten und den Umgang mit widersprüchlichen Spielständen testen.</p>
+
+<p><strong>Phase 3.</strong> Auf der ursprünglichen <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch vergleichen wir den Handheld- und den TV-Modus. Wir prüfen Speicherbedarf, Bildqualität und Eingabeverzögerung. Danach entscheiden wir, ob wir eine <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U-Version in Angriff nehmen.</p>
+
+### Ideen für Mods
+
+<p><strong>Kampagne.</strong> Eine Idee ist, Missionen gegen die Uhr oder mit einer eingeschränkten Waffenauswahl zu wiederholen. Vor der Wahl eines Modus müssen wir Missionsziele, Kontrollpunkte und das Speichern der Ergebnisse im jeweiligen Profil prüfen.</p>
+
+<p><strong>Zwischensequenzen.</strong> Bei Videos in höherer Qualität sollen Sprache und Untertitel synchron bleiben. Spieler sollen Szenen weiterhin überspringen und zu den Originalvideos zurückkehren können. Beide Ideen stehen noch zur Diskussion.</p>
 
 <sub>[Anforderungen je Plattform](Installation.md#plattformen) · [Dokumentierte Ergebnisse](Performance.md) · [Bekannte Einschränkungen](Feedback.md#bekannte-einschränkungen-und-testlücken)</sub>
 

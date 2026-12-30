@@ -1,6 +1,6 @@
 # Przewodnik po projekcie
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a>&nbsp;✓</strong> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski&nbsp;✅</a></strong> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
@@ -207,15 +207,17 @@ Na ekranie głównym widać podgląd. Gdy pojawią się pseudonimy, rozwiń list
 
 Wsparcie jest dobrowolne. Subskrypcje i jednorazowe wpłaty nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.
 
-| 🎖️ Ranga w launcherze | Miesięcznie |
-| --- | ---: |
-| **Marszałek** | 5 000 ₽ |
-| **Generał** | 2 500 ₽ |
-| **Kapitan** | 1 000 ₽ |
-| **Sierżant** | 500 ₽ |
-| **Szeregowy** | 250 ₽ |
+📅 **Miesięczne ceny subskrypcji na 30 grudnia 2026 r.**
 
-<sub>Ceny w rublach na 30 grudnia 2026 r. Przed płatnością sprawdź kwotę i walutę w serwisie <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
+| 🎖️ Ranga w launcherze | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **Marszałek** | 5 000 | 65,00 | 61,00 |
+| **Generał** | 2 500 | 33,00 | 31,00 |
+| **Kapitan** | 1 000 | 13,00 | 12,20 |
+| **Sierżant** | 500 | 6,50 | 6,10 |
+| **Szeregowy** | 250 | 3,30 | 3,10 |
+
+<sub>Przed płatnością sprawdź kwotę i walutę w serwisie <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
 
 Lista jest publiczna. Wybierz pseudonim, który chcesz udostępnić. Nie publikuj potwierdzeń wpłat ani danych płatniczych. Aktualne ceny znajdziesz na <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 

@@ -202,6 +202,19 @@ Die geplanten Konfigurationen sind Testziele. Mindestanforderungen, Bildraten un
 Veröffentlichungstermine stehen noch nicht fest. Kaufe keine Hardware allein aufgrund dieser
 Schätzungen.
 
+Phase 1. Unter Linux testen wir Shader-Kompilierung, Ton und Eingabe. Wir vergleichen die
+Framezeiten in derselben Mission mit denen unter Windows. Unter Android prüfen wir zuerst den
+Spielstart und die Stabilität bei längeren Spielsitzungen. Welche Geräte unterstützt werden,
+steht noch nicht fest.
+
+Phase 2. Unter macOS vergleichen wir die Leistung von Metal mit 8 und 16 GB gemeinsam
+genutztem Speicher. Bei Vita Sync müssen wir die Übertragung des Spielfortschritts zwischen
+Geräten und den Umgang mit widersprüchlichen Spielständen testen.
+
+Phase 3. Auf der ursprünglichen Nintendo Switch vergleichen wir den Handheld- und den
+TV-Modus. Wir prüfen Speicherbedarf, Bildqualität und Eingabeverzögerung. Danach entscheiden
+wir, ob wir eine Wii U-Version in Angriff nehmen.
+
 Siehe auch · Windows-Hardware / Linux-Testplan / macOS und Apple Silicon / Nintendo Switch der
 ersten Generation
 
@@ -361,8 +374,17 @@ finanziellen Unterstützung. Ein Beitrag gewährt weder Rechte am Spiel noch bev
 oder eine Zusage, eine Funktion umzusetzen.
 
 Mit einem Abo unterstützt du dieses und künftige Projekte. Ich trage deinen Spitznamen unter
-deiner Abostufe ein. Die Ränge von oben nach unten sind Marschall, General, Hauptmann,
-Feldwebel und Soldat.
+deiner Abostufe ein. Monatliche Abopreise am 30. Dezember 2026.
+
+Marschall — 5 000 ₽ · 65,00 USD · 61,00 EUR
+
+General — 2 500 ₽ · 33,00 USD · 31,00 EUR
+
+Hauptmann — 1 000 ₽ · 13,00 USD · 12,20 EUR
+
+Feldwebel — 500 ₽ · 6,50 USD · 6,10 EUR
+
+Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 
 Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis
 zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu
@@ -1918,6 +1940,14 @@ gesonderte Zustimmung des Projektautors.
 Zu den Ideen für Mods gehören neue Spielmodi für die Kampagne und verbesserte
 Zwischensequenzen. Die Auswahl steht noch nicht fest. Die Mods sollen parallel zu den
 Portierungen auf Linux und Android entstehen.
+
+Kampagne. Eine Idee ist, Missionen gegen die Uhr oder mit einer eingeschränkten Waffenauswahl
+zu wiederholen. Vor der Wahl eines Modus müssen wir Missionsziele, Kontrollpunkte und das
+Speichern der Ergebnisse im jeweiligen Profil prüfen.
+
+Zwischensequenzen. Bei Videos in höherer Qualität sollen Sprache und Untertitel synchron
+bleiben. Spieler sollen Szenen weiterhin überspringen und zu den Originalvideos zurückkehren
+können. Beide Ideen stehen noch zur Diskussion.
 
 Siehe auch · Rechte an Erweiterungen / Veröffentlichung
 

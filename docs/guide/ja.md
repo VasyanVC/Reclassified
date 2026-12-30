@@ -1,6 +1,6 @@
 # Reclassified · 情報
 
-<p align="center">🌐&nbsp; <a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✅</a></strong></td></tr></table>
 
 <p align="center"><sub><a href="../../i18n/ja/README.md">🏠&nbsp;プロジェクト</a> · <a href="#目次">📑&nbsp;目次</a> · <a href="../../i18n/ja/docs/ROADMAP.md#プラットフォーム別の開発順序">🗺️&nbsp;ロードマップ</a> · <a href="../../i18n/ja/docs/README.md">🧭&nbsp;ガイド一覧</a></sub></p>
 
@@ -146,6 +146,12 @@
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
+<p><strong>第1段階。</strong><picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux ではシェーダーのコンパイル、サウンド、操作を確認し、同じミッションで <picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows とのフレーム時間の差を調べます。<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ではまず起動と長時間プレイ時の安定性を確認します。対応機種は未定です。</p>
+
+<p><strong>第2段階。</strong><picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS ではユニファイドメモリが 8 GB と 16 GB の環境で <picture><img src="../marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Metal の性能を比較します。<picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync では、端末間で進行状況を引き継げるか、セーブデータが競合したときにどう動作するかを検証する予定です。</p>
+
+<p><strong>第3段階。</strong>初代 <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch で携帯モードと TV モードを比較します。メモリ使用量、画質、操作への応答を確認します。<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版に取り組むかどうかは、この段階が終わってから判断します。</p>
+
 <sub>関連項目 · <a href="#windows-のハードウェア">Windows のハードウェア</a> · <a href="#linux-試験計画">Linux 試験計画</a> · <a href="#macos-と-apple-silicon">macOS と Apple Silicon</a> · <a href="#初代-nintendo-switch">初代 Nintendo Switch</a></sub>
 
 ### Windows のハードウェア
@@ -254,7 +260,17 @@
 
 <p>利用条件の公平性。 支援の有無にかかわらず、アプリや各機能、アップデートを利用できます。支援によってゲームの権利や優先サポートが得られるわけではなく、機能の実装も保証されません。</p>
 
-<p>月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。ランクは上位から順に元帥、将軍、大尉、軍曹、二等兵です。</p>
+<p>月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。月額支援の料金（2026年12月30日時点）。</p>
+
+<p><strong>元帥</strong> — 5 000 ₽ · 65.00 USD · 61.00 EUR</p>
+
+<p><strong>将軍</strong> — 2 500 ₽ · 33.00 USD · 31.00 EUR</p>
+
+<p><strong>大尉</strong> — 1 000 ₽ · 13.00 USD · 12.20 EUR</p>
+
+<p><strong>軍曹</strong> — 500 ₽ · 6.50 USD · 6.10 EUR</p>
+
+<p><strong>二等兵</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
 <p>支援者一覧には、単発の寄付と金額（ルーブル）、続いて月額支援の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。</p>
 
@@ -1159,6 +1175,10 @@
 <p>私が作るアドオンの開発やテストへの参加は任意です。MOD の販売、有料での有効化、サブスクリプション、寄付者への特典は予定していません。第三者のアドオンをプロジェクト名義で公開するには、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の作者の承認が別途必要です。</p>
 
 <p>MOD の候補には、キャンペーンの新しいプレイモードや画質を改善したムービーがあります。内容はまだ確定していません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発と並行して制作する予定です。</p>
+
+<p><strong>キャンペーン。</strong>制限時間や使用できる武器の種類を設定してミッションに再挑戦する案があります。モードを決める前に、ミッションの目標、チェックポイント、プロフィールごとの結果の保存方法を確認する必要があります。</p>
+
+<p><strong>カットシーン。</strong>映像を高画質化する場合も、台詞と字幕のタイミングを合わせ、シーンのスキップや元の映像への切り替えができるようにする必要があります。どちらの案も検討中です。</p>
 
 <sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#github-以外での公開">配布</a></sub>
 

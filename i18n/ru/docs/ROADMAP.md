@@ -1,6 +1,6 @@
 # Дорожная карта
 
-<p align="center">🌐&nbsp; <strong><a href="ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a>&nbsp;✓</strong> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<strong><a href="ROADMAP.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✅</a></strong> · <a href="../../../docs/ROADMAP.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/ROADMAP.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/ROADMAP.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/ROADMAP.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/ROADMAP.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/ROADMAP.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/ROADMAP.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
@@ -44,6 +44,20 @@ flowchart TD
 | Возможный следующий порт | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Работы пока не запланированы. |
 
 Пунктиром отмечены два возможных этапа запуска [мультиплеера](#мультиплеер) и предварительные планы по переносу на Wii U. Даты выхода пока не определены.
+
+### Что проверим на каждом этапе
+
+<p><strong>Этап 1.</strong> На <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux проверим сборку шейдеров, звук и управление, а время кадра сравним с <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows в одной и той же миссии. На <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android начнём с проверки запуска и стабильности в длительной игре. Список поддерживаемых устройств пока не определён.</p>
+
+<p><strong>Этап 2.</strong> На <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS сравним работу <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal на устройствах с 8 и 16 ГБ объединённой памяти. Для <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync предстоит проверить перенос прогресса между устройствами и поведение при конфликте сохранений.</p>
+
+<p><strong>Этап 3.</strong> На первой <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch сравним портативный режим и игру на телевизоре. Проверим расход памяти, качество изображения и отклик управления. Решение о версии для <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U примем после этого этапа.</p>
+
+### Идеи для модификаций
+
+<p><strong>Кампания.</strong> Один из вариантов — повторное прохождение миссии на время или с ограниченным набором оружия. До выбора режима нужно проверить цели миссий, контрольные точки и сохранение результатов в профиле.</p>
+
+<p><strong>Видеоролики.</strong> Для улучшенных роликов важно сохранить синхронизацию речи и субтитров, возможность пропустить сцену и вернуться к исходному видео. Оба направления пока обсуждаются.</p>
 
 <sub>[Требования к платформам](Installation.md#платформы) · [Результаты проверок](Performance.md) · [Известные ограничения](Feedback.md#известные-ограничения-и-непроверенные-функции)</sub>
 

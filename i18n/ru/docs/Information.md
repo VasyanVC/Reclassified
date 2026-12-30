@@ -1,6 +1,6 @@
 # Информация в лаунчере
 
-<p align="center">🌐&nbsp; <strong><a href="Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a>&nbsp;✓</strong> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<strong><a href="Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✅</a></strong> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › ℹ️&nbsp;Информация</sub></p>
 
@@ -46,7 +46,7 @@
 
 ## Подготовка и запуск
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L292)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L304)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Настройки игры на ПК
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L636)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L657)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Оверлей и настройки во время игры
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L925)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L946)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Профиль и прогресс
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1036)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1057)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Моя работа над проектом
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1232)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1253)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Технологии и данные
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1323)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1344)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Права и условия
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1606)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L1627)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Тексты лицензий и уведомления
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L2171)</sub>
+<sub>[Открыть текстовую версию раздела](Information.txt#L2199)</sub>
 
 [Просмотрите 25 уведомлений о компонентах](Notices.md) или [откройте оригинальные тексты](../../../docs/NOTICES.txt). В списке учтены сам проект и инструменты сборки. Состав конкретного выпуска может отличаться.
 

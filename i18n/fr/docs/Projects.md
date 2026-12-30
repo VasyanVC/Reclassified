@@ -1,6 +1,6 @@
 # Guide du projet
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a>&nbsp;✓</strong> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✅</a></strong> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#documentation-de-référence">🧩 Documentation de référence</a></sub></p>
 
@@ -207,15 +207,17 @@ L’écran d’accueil affiche un aperçu. Lorsque des noms sont disponibles, d�
 
 Le soutien est facultatif. Les abonnements et les dons ponctuels ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel.
 
-| 🎖️ Grade dans le lanceur | Par mois |
-| --- | ---: |
-| **Maréchal** | 5 000 ₽ |
-| **Général** | 2 500 ₽ |
-| **Capitaine** | 1 000 ₽ |
-| **Sergent** | 500 ₽ |
-| **Soldat** | 250 ₽ |
+📅 **Tarifs mensuels des abonnements au 30 décembre 2026**
 
-<sub>Tarifs en roubles au 30 décembre 2026. Vérifiez le montant et la devise sur <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty avant de payer.</sub>
+| 🎖️ Grade dans le lanceur | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **Maréchal** | 5 000 | 65,00 | 61,00 |
+| **Général** | 2 500 | 33,00 | 31,00 |
+| **Capitaine** | 1 000 | 13,00 | 12,20 |
+| **Sergent** | 500 | 6,50 | 6,10 |
+| **Soldat** | 250 | 3,30 | 3,10 |
+
+<sub>Vérifiez le montant et la devise sur <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty avant de payer.</sub>
 
 La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez ni reçus ni données de paiement. Consultez les tarifs en vigueur sur <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 

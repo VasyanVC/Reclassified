@@ -282,7 +282,7 @@ def language_rows(content):
             if 'width="18" height="12"' in line and 'marks/ru.svg' in line]
 
 def switches(row, code):
-    start, end = '<p align="center">🌐&nbsp; ', '</p>'
+    start, end = '<table align="center"><tr><td align="center">🌐&nbsp;', '</td></tr></table>'
     if not row.startswith(start) or not row.endswith(end):
         return []
     items = row[len(start):-len(end)].split(' · ')
@@ -295,7 +295,7 @@ def switches(row, code):
             ('<strong>' if current else '') +
             r'<a href="([^"]+)"><img src="(?:\.\./|docs/)*marks/' + flag +
             r'\.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;' +
-            name + '</a>' + ('&nbsp;✓</strong>' if current else ''), item)
+            name + ('&nbsp;✅</a></strong>' if current else '</a>'), item)
         if not match:
             return []
         refs.append(match[1])
@@ -304,7 +304,7 @@ def switches(row, code):
 def check_controls(page, content, code):
     rows = language_rows(content)
     if len(rows) != 1 or content.splitlines()[2:3] != rows or not switches(rows[0], code):
-        errors.append((page.name, code, 'expected a single centered language selector after the title'))
+        errors.append((page.name, code, 'expected one framed language selector and green check below the title'))
     return rows
 
 articles = [p.relative_to(root) for p in docs if p.parent in (root, root / 'docs')]
@@ -366,6 +366,20 @@ for code in languages:
             if filename == 'Compatibility.csv' and a[:2] != b[:2]:
                 errors.append((code, filename, n, 'different title or version'))
     txt = localized(code, 'docs/Information.txt').read_text(encoding='utf8')
+    # Keep the homepage price snapshot and the project guide in sync.
+    def tier_rows(article):
+        table = docs[localized(code, article)]
+        return re.findall(r'^\| \*\*(.+?)\*\* \| ([\d  ]+) \| (\d+[.,]\d{2}) \| (\d+[.,]\d{2}) \|$', table, re.M)
+
+    rates = tier_rows('README.md')
+    if len(rates) != 5 or rates != tier_rows('docs/Projects.md'):
+        errors.append((code, 'check all five monthly tiers in RUB, USD and EUR'))
+    else:
+        for tier, rub, usd, eur in rates:
+            row = f'{tier} — {rub} ₽ · {usd} USD · {eur} EUR'
+            if row not in txt:
+                errors.append((code, tier, 'check prices against launcher text'))
+
     if len(re.findall(r'^=== ', txt, re.M)) != 11:
         errors.append((code, 'Information.txt', 'expected ten chapters and a reference index'))
     help_page = guides / (code + '.md')
@@ -410,7 +424,7 @@ for code in languages:
 def guide_profile(text):
     # Compare references and facts by topic, even when the words around them change.
     groups = re.split(r'^### .+$', text, flags=re.M)
-    facts = r'PCS[BGE][0-9]{5}|1\.00|1\.02|3\.74|Vita Sync|Native Sync|Wii U|Android|macOS'
+    facts = r'PCS[BGE][0-9]{5}|(?<![\d.])(?:1\.00|1\.02|3\.74)(?!\d)|Vita Sync|Native Sync|Wii U|Android|macOS'
     return (
         set(re.findall(r'href="(https://[^"]+)"', text)),
         [(block.count('<p>'), block.count('href="#'), sorted(re.findall(facts, block)))

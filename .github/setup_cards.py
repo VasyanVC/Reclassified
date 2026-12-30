@@ -188,8 +188,8 @@ def language_buttons():
                f'align="absmiddle" alt=""/>&nbsp;{name}')
         ref = "Setup.md" if code == "en" else f"../i18n/{code}/docs/Setup.md"
         link = f'<a href="{ref}">{key}</a>'
-        links.append(f'<strong>{link}&nbsp;✓</strong>' if code == "en" else link)
-    return '<p align="center">🌐&nbsp; ' + " · ".join(links) + "</p>"
+        links.append(f'<strong><a href="{ref}">{key}&nbsp;✅</a></strong>' if code == "en" else link)
+    return '<table align="center"><tr><td align="center">🌐&nbsp;' + ' · '.join(links) + '</td></tr></table>'
 
 
 def guide():

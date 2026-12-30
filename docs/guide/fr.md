@@ -1,6 +1,6 @@
 # Reclassified · Informations
 
-<p align="center">🌐&nbsp; <a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a>&nbsp;✓</strong> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✅</a></strong> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../../i18n/fr/README.md">🏠&nbsp;Projet</a> · <a href="#sommaire">📑&nbsp;Sommaire</a> · <a href="../../i18n/fr/docs/ROADMAP.md#ordre-des-portages">🗺️&nbsp;Feuille de route</a> · <a href="../../i18n/fr/docs/README.md">🧭&nbsp;Tous les guides</a></sub></p>
 
@@ -146,6 +146,12 @@
 
 <p>Les configurations envisagées serviront aux essais. Les exigences minimales, les fréquences d’images et les dates de sortie restent à confirmer. N’achetez pas de matériel sur la seule base de ces estimations.</p>
 
+<p><strong>Phase 1.</strong> Sous <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux, nous testerons la compilation des shaders, le son et les commandes. Nous comparerons les temps de rendu par image avec ceux relevés sous <picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows dans la même mission. Sur <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android, nous vérifierons d’abord le démarrage et la stabilité sur de longues sessions. La liste des appareils compatibles reste à définir.</p>
+
+<p><strong>Phase 2.</strong> Sous <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS, nous comparerons les performances de <picture><img src="../marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Metal avec 8 et 16 Go de mémoire unifiée. Pour <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync, nous devrons tester le transfert de la progression entre appareils et la gestion des conflits entre sauvegardes.</p>
+
+<p><strong>Phase 3.</strong> Sur la <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch d’origine, nous comparerons les modes portable et téléviseur. Nous vérifierons la consommation de mémoire, la qualité de l’image et la réactivité des commandes. Nous déciderons ensuite s’il y a lieu de porter le jeu sur <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
+
 <sub>Voir aussi · <a href="#matériel-pour-windows">Matériel pour Windows</a> · <a href="#tests-linux">Tests Linux</a> · <a href="#macos-et-apple-silicon">macOS et Apple Silicon</a> · <a href="#nintendo-switch-de-première-génération">Nintendo Switch de première génération</a></sub>
 
 ### Matériel pour Windows
@@ -254,7 +260,17 @@
 
 <p>Égalité d’accès. L’accès à l’application, aux fonctionnalités et aux mises à jour ne dépend d’aucune contribution. Un soutien financier ne donne aucun droit sur le jeu et ne garantit ni assistance prioritaire ni ajout d’une fonctionnalité.</p>
 
-<p>Votre abonnement soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade correspondant à votre abonnement. Par ordre décroissant, les grades sont Maréchal, Général, Capitaine, Sergent et Soldat.</p>
+<p>Votre abonnement soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade correspondant à votre abonnement. Tarifs mensuels des abonnements au 30 décembre 2026.</p>
+
+<p><strong>Maréchal</strong> — 5 000 ₽ · 65,00 USD · 61,00 EUR</p>
+
+<p><strong>Général</strong> — 2 500 ₽ · 33,00 USD · 31,00 EUR</p>
+
+<p><strong>Capitaine</strong> — 1 000 ₽ · 13,00 USD · 12,20 EUR</p>
+
+<p><strong>Sergent</strong> — 500 ₽ · 6,50 USD · 6,10 EUR</p>
+
+<p><strong>Soldat</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
 <p>Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder à un niveau. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> met la liste à jour manuellement. Un paiement n’ajoute pas automatiquement votre pseudo.</p>
 
@@ -1159,6 +1175,10 @@
 <p>La participation au développement et aux tests de mes extensions est volontaire. Je ne prévois ni de vendre mes mods, ni de faire payer leur activation, ni de proposer un abonnement ou des avantages en échange de dons. La publication d’une extension tierce au nom du projet nécessite l’accord distinct de l’auteur de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
 
 <p>Parmi les idées de mods figurent de nouveaux modes de jeu pour la campagne et des cinématiques améliorées. La liste reste à définir. Nous prévoyons de développer ces mods en parallèle des portages sur <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
+
+<p><strong>Campagne.</strong> Une piste consiste à rejouer une mission contre la montre ou avec un choix d’armes limité. Avant de retenir un mode, nous devrons vérifier les objectifs, les points de contrôle et l’enregistrement des résultats dans chaque profil.</p>
+
+<p><strong>Cinématiques.</strong> Pour améliorer la qualité des vidéos, il faudra préserver la synchronisation des dialogues et des sous-titres, permettre de passer les scènes et proposer un retour aux vidéos d’origine. Ces deux pistes restent à l’étude.</p>
 
 <sub>Voir aussi · <a href="#droits-sur-les-extensions-et-conditions-de-publication">Droits sur les extensions</a> · <a href="#publication-en-dehors-de-github">Diffusion</a></sub>
 

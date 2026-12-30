@@ -198,6 +198,19 @@ Te konfiguracje są przeznaczone do testów. Minimalne wymagania, liczba klatek 
 daty wydania nie są jeszcze potwierdzone. Nie kupuj sprzętu wyłącznie na podstawie tych
 szacunków.
 
+Etap 1. W systemie Linux sprawdzimy kompilację shaderów, dźwięk i sterowanie. Porównamy czasy
+renderowania klatek z wynikami w systemie Windows w tej samej misji. Na platformie Android
+zaczniemy od sprawdzenia uruchamiania gry i stabilności podczas dłuższych sesji. Lista
+obsługiwanych urządzeń jest jeszcze otwarta.
+
+Etap 2. W systemie macOS porównamy wydajność Metal na urządzeniach z 8 i 16 GB pamięci
+zunifikowanej. W przypadku Vita Sync sprawdzimy przenoszenie postępów między urządzeniami oraz
+obsługę konfliktów między zapisami gry.
+
+Etap 3. Na pierwszym modelu Nintendo Switch porównamy tryb przenośny z grą na telewizorze.
+Sprawdzimy zużycie pamięci, jakość obrazu i reakcję na polecenia. Po tym etapie zdecydujemy,
+czy przygotować wersję na Wii U.
+
 Zobacz też · Sprzęt dla Windows / Plan testów na Linuksie / macOS i Apple Silicon / Nintendo
 Switch pierwszej generacji
 
@@ -355,7 +368,17 @@ daje praw do gry ani pierwszeństwa w obsłudze i nie gwarantuje wprowadzenia ko
 funkcji.
 
 Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią
-rangą. Od najwyższej do najniższej są to Marszałek, Generał, Kapitan, Sierżant i Szeregowy.
+rangą. Miesięczne ceny subskrypcji na 30 grudnia 2026 r.
+
+Marszałek — 5 000 ₽ · 65,00 USD · 61,00 EUR
+
+Generał — 2 500 ₽ · 33,00 USD · 31,00 EUR
+
+Kapitan — 1 000 ₽ · 13,00 USD · 12,20 EUR
+
+Sierżant — 500 ₽ · 6,50 USD · 6,10 EUR
+
+Szeregowy — 250 ₽ · 3,30 USD · 3,10 EUR
 
 Na tablicy podziękowań najpierw widać jednorazowe wpłaty w rublach, a następnie poziomy
 subskrypcji od najwyższego do najniższego. Rozwiń tablicę, aby wyszukać pseudonim lub przejść
@@ -1853,6 +1876,14 @@ Opublikowanie dodatku innego twórcy w imieniu projektu wymaga osobnej zgody aut
 Wśród pomysłów na modyfikacje są nowe tryby rozgrywki w kampanii i ulepszone przerywniki
 filmowe. Lista nie jest jeszcze ostateczna. Modyfikacje mają powstawać równolegle z wersjami
 na systemy Linux i Android.
+
+Kampania. Jednym z pomysłów jest powtarzanie misji na czas lub z ograniczonym wyborem broni.
+Przed wyborem trybu musimy sprawdzić cele misji, punkty kontrolne i zapis wyników w każdym
+profilu.
+
+Przerywniki filmowe. Filmy w wyższej jakości powinny zachować synchronizację dialogów i
+napisów. Gracze powinni nadal móc pomijać sceny i wracać do oryginalnych filmów. Oba pomysły
+są jeszcze rozważane.
 
 Zobacz też · Prawa do dodatków / Publikacja
 

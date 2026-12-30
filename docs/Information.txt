@@ -187,6 +187,18 @@ architecture and version on the Reclassified page in GitHub Releases.
 Future configurations are test targets. Minimum specs, frame rates and release dates remain
 unconfirmed. Avoid buying hardware on these estimates alone.
 
+Phase 1. On Linux, we’ll test shader compilation, audio and input, then compare frame times
+with Windows in the same mission. On Android, we’ll start with launch checks and longer play
+sessions. Supported devices are still to be determined.
+
+Phase 2. On macOS, we’ll compare Metal performance with 8 GB and 16 GB of unified memory. For
+Vita Sync, we’ll need to test progress transfers between devices and what happens when two
+saves conflict.
+
+Phase 3. On the original Nintendo Switch, we’ll compare handheld and TV modes. We’ll check
+memory use, image quality and input response. We’ll decide whether to pursue a Wii U port
+after this phase.
+
 See also · Windows hardware guide / Linux test plan / macOS and Apple Silicon / Original
 Nintendo Switch
 
@@ -344,7 +356,17 @@ Contributing does not grant rights to the game, priority support or a guarantee 
 will be added.
 
 Subscriptions help fund this project and future work. I list your nickname under your tier.
-From highest to lowest, the tiers are Marshal, General, Captain, Sergeant and Private.
+Monthly subscription prices as of December 30, 2026.
+
+Marshal — 5 000 ₽ · 65.00 USD · 61.00 EUR
+
+General — 2 500 ₽ · 33.00 USD · 31.00 EUR
+
+Captain — 1 000 ₽ · 13.00 USD · 12.20 EUR
+
+Sergeant — 500 ₽ · 6.50 USD · 6.10 EUR
+
+Private — 250 ₽ · 3.30 USD · 3.10 EUR
 
 The supporter board lists one-time donations in rubles first, followed by subscription tiers
 from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
@@ -1721,6 +1743,14 @@ project’s name requires separate approval from the author.
 
 Ideas for mods include new campaign modes and improved cutscenes. The final selection is still
 open. We plan to develop mods alongside the Linux and Android ports.
+
+Campaign. One idea is to replay a mission against the clock or with a limited selection of
+weapons. Before choosing a mode, we’ll need to check mission objectives, checkpoints and how
+results are saved to each profile.
+
+Cutscenes. For higher-quality videos, we’ll need to keep dialogue and subtitles in sync,
+preserve scene skipping and let players switch back to the original videos. Both ideas are
+still under consideration.
 
 See also · Add-on rights / Distribution
 

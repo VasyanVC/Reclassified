@@ -1,6 +1,6 @@
 # Reclassified · Informacje
 
-<p align="center">🌐&nbsp; <a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <strong><a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a>&nbsp;✓</strong> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <strong><a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski&nbsp;✅</a></strong> · <a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../../i18n/pl/README.md">🏠&nbsp;Projekt</a> · <a href="#spis-treści">📑&nbsp;Spis treści</a> · <a href="../../i18n/pl/docs/ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy">🗺️&nbsp;Plan rozwoju</a> · <a href="../../i18n/pl/docs/README.md">🧭&nbsp;Wszystkie poradniki</a></sub></p>
 
@@ -146,6 +146,12 @@
 
 <p>Te konfiguracje są przeznaczone do testów. Minimalne wymagania, liczba klatek na sekundę i daty wydania nie są jeszcze potwierdzone. Nie kupuj sprzętu wyłącznie na podstawie tych szacunków.</p>
 
+<p><strong>Etap 1.</strong> W systemie <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux sprawdzimy kompilację shaderów, dźwięk i sterowanie. Porównamy czasy renderowania klatek z wynikami w systemie <picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows w tej samej misji. Na platformie <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android zaczniemy od sprawdzenia uruchamiania gry i stabilności podczas dłuższych sesji. Lista obsługiwanych urządzeń jest jeszcze otwarta.</p>
+
+<p><strong>Etap 2.</strong> W systemie <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS porównamy wydajność <picture><img src="../marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Metal na urządzeniach z 8 i 16 GB pamięci zunifikowanej. W przypadku <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync sprawdzimy przenoszenie postępów między urządzeniami oraz obsługę konfliktów między zapisami gry.</p>
+
+<p><strong>Etap 3.</strong> Na pierwszym modelu <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch porównamy tryb przenośny z grą na telewizorze. Sprawdzimy zużycie pamięci, jakość obrazu i reakcję na polecenia. Po tym etapie zdecydujemy, czy przygotować wersję na <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
+
 <sub>Powiązane tematy · <a href="#sprzęt-dla-windows">Sprzęt dla Windows</a> · <a href="#plan-testów-na-linuksie">Plan testów na Linuksie</a> · <a href="#macos-i-apple-silicon">macOS i Apple Silicon</a> · <a href="#nintendo-switch-pierwszej-generacji">Nintendo Switch pierwszej generacji</a></sub>
 
 ### Sprzęt dla Windows
@@ -254,7 +260,17 @@
 
 <p>Równy dostęp. Dostęp do aplikacji, funkcji i aktualizacji nie zależy od wpłat. Wsparcie nie daje praw do gry ani pierwszeństwa w obsłudze i nie gwarantuje wprowadzenia konkretnej funkcji.</p>
 
-<p>Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą. Od najwyższej do najniższej są to Marszałek, Generał, Kapitan, Sierżant i Szeregowy.</p>
+<p>Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą. Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</p>
+
+<p><strong>Marszałek</strong> — 5 000 ₽ · 65,00 USD · 61,00 EUR</p>
+
+<p><strong>Generał</strong> — 2 500 ₽ · 33,00 USD · 31,00 EUR</p>
+
+<p><strong>Kapitan</strong> — 1 000 ₽ · 13,00 USD · 12,20 EUR</p>
+
+<p><strong>Sierżant</strong> — 500 ₽ · 6,50 USD · 6,10 EUR</p>
+
+<p><strong>Szeregowy</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
 <p>Na tablicy podziękowań najpierw widać jednorazowe wpłaty w rublach, a następnie poziomy subskrypcji od najwyższego do najniższego. Rozwiń tablicę, aby wyszukać pseudonim lub przejść do wybranego poziomu. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> aktualizuje listę ręcznie. Wpłata nie dodaje pseudonimu automatycznie.</p>
 
@@ -1159,6 +1175,10 @@
 <p>Udział w tworzeniu i testowaniu moich dodatków jest dobrowolny. W przypadku moich dodatków nie planuję sprzedaży, płatnej aktywacji, abonamentów ani przywilejów dla darczyńców. Opublikowanie dodatku innego twórcy w imieniu projektu wymaga osobnej zgody autora projektu.</p>
 
 <p>Wśród pomysłów na modyfikacje są nowe tryby rozgrywki w kampanii i ulepszone przerywniki filmowe. Lista nie jest jeszcze ostateczna. Modyfikacje mają powstawać równolegle z wersjami na systemy <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
+
+<p><strong>Kampania.</strong> Jednym z pomysłów jest powtarzanie misji na czas lub z ograniczonym wyborem broni. Przed wyborem trybu musimy sprawdzić cele misji, punkty kontrolne i zapis wyników w każdym profilu.</p>
+
+<p><strong>Przerywniki filmowe.</strong> Filmy w wyższej jakości powinny zachować synchronizację dialogów i napisów. Gracze powinni nadal móc pomijać sceny i wracać do oryginalnych filmów. Oba pomysły są jeszcze rozważane.</p>
 
 <sub>Powiązane tematy · <a href="#prawa-do-dodatków-i-warunki-ich-publikacji">Prawa do dodatków</a> · <a href="#publikowanie-poza-serwisem-github">Publikacja</a></sub>
 

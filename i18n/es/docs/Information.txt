@@ -206,6 +206,19 @@ Las configuraciones de las futuras versiones son propuestas para las pruebas. A�
 confirmado los requisitos mínimos, los FPS ni las fechas de lanzamiento. Evita comprar
 hardware basándote solo en estas estimaciones.
 
+Fase 1. En Linux probaremos la compilación de shaders, el sonido y los controles. Compararemos
+el tiempo por fotograma con el de Windows en la misma misión. En Android empezaremos por el
+arranque y la estabilidad en sesiones largas. Aún no se ha definido qué dispositivos serán
+compatibles.
+
+Fase 2. En macOS compararemos el rendimiento de Metal con 8 y 16 GB de memoria unificada. Para
+Vita Sync tendremos que probar la transferencia del progreso entre dispositivos y la gestión
+de conflictos entre partidas guardadas.
+
+Fase 3. En la Nintendo Switch original compararemos los modos portátil y televisor.
+Comprobaremos el uso de memoria, la calidad de imagen y la respuesta de los controles. Después
+decidiremos si seguimos adelante con una versión para Wii U.
+
 Véase también · Guía de hardware para Windows / Plan de pruebas para Linux / macOS y Apple
 Silicon / Nintendo Switch de primera generación
 
@@ -365,8 +378,17 @@ de tus aportaciones. El apoyo económico no otorga derechos sobre el juego ni at
 prioritaria, y tampoco garantiza que se añada una función.
 
 Tu suscripción ayuda a financiar este proyecto y los que vengan después. Añado tu alias al
-nivel que elijas. De mayor a menor, los rangos son Mariscal, General, Capitán, Sargento y
-Soldado.
+nivel que elijas. Precios mensuales de las suscripciones a 30 de diciembre de 2026.
+
+Mariscal — 5 000 ₽ · 65,00 USD · 61,00 EUR
+
+General — 2 500 ₽ · 33,00 USD · 31,00 EUR
+
+Capitán — 1 000 ₽ · 13,00 USD · 12,20 EUR
+
+Sargento — 500 ₽ · 6,50 USD · 6,10 EUR
+
+Soldado — 250 ₽ · 3,30 USD · 3,10 EUR
 
 El muro de agradecimientos muestra primero las donaciones puntuales en rublos y después los
 niveles de suscripción de mayor a menor. Amplía el panel para buscar un apodo o ir a un nivel.
@@ -1924,6 +1946,14 @@ Reclassified.
 Entre las ideas para los mods se incluyen nuevos modos de jugar la campaña y mejoras en las
 secuencias de vídeo. La selección aún no es definitiva. Prevemos desarrollar los mods en
 paralelo con las versiones para Linux y Android.
+
+Campaña. Una idea es repetir una misión contrarreloj o con una selección limitada de armas.
+Antes de elegir un modo tendremos que revisar los objetivos, los puntos de control y cómo se
+guardan los resultados en cada perfil.
+
+Cinemáticas. Al mejorar la calidad del vídeo habrá que mantener sincronizados los diálogos y
+los subtítulos, permitir que se omitan las escenas y ofrecer la opción de volver a los vídeos
+originales. Ambas propuestas siguen en estudio.
 
 Véase también · Derechos sobre los complementos / Distribución
 

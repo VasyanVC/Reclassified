@@ -1,6 +1,6 @@
 # Guida al progetto
 
-<p align="center">🌐&nbsp; <a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a>&nbsp;✓</strong> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano&nbsp;✅</a></strong> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#documentazione-di-riferimento-del-progetto">🧩 Documentazione di riferimento del progetto</a></sub></p>
 
@@ -207,15 +207,17 @@ La schermata iniziale mostra un’anteprima. Quando sono disponibili dei nomi, e
 
 Il sostegno è facoltativo. Gli abbonamenti e le donazioni singole non influiscono sull’accesso a funzionalità, aggiornamenti o build.
 
-| 🎖️ Grado nel launcher | Al mese |
-| --- | ---: |
-| **Maresciallo** | 5 000 ₽ |
-| **Generale** | 2 500 ₽ |
-| **Capitano** | 1 000 ₽ |
-| **Sergente** | 500 ₽ |
-| **Soldato** | 250 ₽ |
+📅 **Tariffe mensili degli abbonamenti al 30 dicembre 2026**
 
-<sub>Prezzi in rubli al 30 dicembre 2026. Prima di pagare, verifica importo e valuta su <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
+| 🎖️ Grado nel launcher | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **Maresciallo** | 5 000 | 65,00 | 61,00 |
+| **Generale** | 2 500 | 33,00 | 31,00 |
+| **Capitano** | 1 000 | 13,00 | 12,20 |
+| **Sergente** | 500 | 6,50 | 6,10 |
+| **Soldato** | 250 | 3,30 | 3,10 |
+
+<sub>Prima di pagare, verifica importo e valuta su <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
 
 L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati di pagamento. Consulta i prezzi aggiornati su <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 

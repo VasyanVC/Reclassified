@@ -1,6 +1,6 @@
 # Development roadmap
 
-<p align="center">🌐&nbsp; <a href="../i18n/ru/docs/ROADMAP.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="ROADMAP.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="../i18n/de/docs/ROADMAP.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/ROADMAP.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/ROADMAP.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/ROADMAP.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/ROADMAP.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/ROADMAP.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../i18n/ru/docs/ROADMAP.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="ROADMAP.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="../i18n/de/docs/ROADMAP.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/ROADMAP.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/ROADMAP.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/ROADMAP.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/ROADMAP.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/ROADMAP.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#project-reference">🧩 Project reference</a></sub></p>
 
@@ -44,6 +44,20 @@ flowchart TD
 | Possible later port | <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No work is scheduled. |
 
 The dashed lines show two possible [multiplayer](#multiplayer) launch windows and the tentative console port. They do not indicate release dates.
+
+### What we’ll test in each phase
+
+<p><strong>Phase 1.</strong> On <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, we’ll test shader compilation, audio and input, then compare frame times with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows in the same mission. On <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android, we’ll start with launch checks and longer play sessions. Supported devices are still to be determined.</p>
+
+<p><strong>Phase 2.</strong> On <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, we’ll compare <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal performance with 8 GB and 16 GB of unified memory. For <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync, we’ll need to test progress transfers between devices and what happens when two saves conflict.</p>
+
+<p><strong>Phase 3.</strong> On the original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, we’ll compare handheld and TV modes. We’ll check memory use, image quality and input response. We’ll decide whether to pursue a <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after this phase.</p>
+
+### Mod ideas
+
+<p><strong>Campaign.</strong> One idea is to replay a mission against the clock or with a limited selection of weapons. Before choosing a mode, we’ll need to check mission objectives, checkpoints and how results are saved to each profile.</p>
+
+<p><strong>Cutscenes.</strong> For higher-quality videos, we’ll need to keep dialogue and subtitles in sync, preserve scene skipping and let players switch back to the original videos. Both ideas are still under consideration.</p>
 
 <sub>[Platform requirements](Installation.md#platforms) · [Recorded results](Performance.md) · [Known limitations](Feedback.md#known-limits-and-test-gaps)</sub>
 

@@ -1,6 +1,6 @@
 # Project guide
 
-<p align="center">🌐&nbsp; <a href="../i18n/ru/docs/Projects.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="Projects.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="../i18n/de/docs/Projects.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/Projects.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/Projects.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/Projects.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/Projects.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/Projects.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="../i18n/ru/docs/Projects.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="Projects.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="../i18n/de/docs/Projects.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/Projects.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/Projects.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/Projects.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/Projects.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/Projects.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#project-reference">🧩 Project reference</a></sub></p>
 
@@ -207,15 +207,17 @@ The home screen shows a preview. When names are available, expand the list to se
 
 Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
 
-| 🎖️ Launcher tier | Per month |
-| --- | ---: |
-| **Marshal** | 5 000 ₽ |
-| **General** | 2 500 ₽ |
-| **Captain** | 1 000 ₽ |
-| **Sergeant** | 500 ₽ |
-| **Private** | 250 ₽ |
+📅 **Monthly subscription prices as of December 30, 2026**
 
-<sub>Prices in rubles as of December 30, 2026. Confirm the amount and currency on <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
+| 🎖️ Launcher tier | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **Marshal** | 5 000 | 65.00 | 61.00 |
+| **General** | 2 500 | 33.00 | 31.00 |
+| **Captain** | 1 000 | 13.00 | 12.20 |
+| **Sergeant** | 500 | 6.50 | 6.10 |
+| **Private** | 250 | 3.30 | 3.10 |
+
+<sub>Confirm the amount and currency on <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
 
 The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty for current prices.
 

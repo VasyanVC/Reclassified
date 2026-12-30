@@ -1,17 +1,46 @@
 <p align="center"><a href="https://github.com/VasyanVC/Reclassified"><img src="docs/cover.svg" width="100%" alt="Reclassified project on GitHub"></a><br><a href="https://github.com/TheLostPantheon/nativ"><picture><source media="(max-width: 700px)" srcset="docs/nativ-small.svg"><img src="docs/nativ.svg" width="31%" alt="Reclassified is built on Project Nativ · TheLostPantheon/nativ"></picture></a><a href="https://github.com/VasyanVC"><picture><source media="(max-width: 700px)" srcset="docs/vasyanvc-small.svg"><img src="docs/vasyanvc.svg" width="36%" alt="VasyanVC · From Russia with Love · github.com/VasyanVC"></picture></a><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/boosty-small.svg"><img src="docs/boosty.svg" width="33%" alt="Support the project on Boosty · boosty.to/vasyanvc"></picture></a></p>
 
-<p align="center">🌐&nbsp; <a href="i18n/ru/README.md"><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="README.md"><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="i18n/de/README.md"><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="i18n/fr/README.md"><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="i18n/es/README.md"><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="i18n/it/README.md"><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="i18n/pl/README.md"><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="i18n/ja/README.md"><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
+<table align="center"><tr><td align="center">🌐&nbsp;<a href="i18n/ru/README.md"><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="README.md"><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✅</a></strong> · <a href="i18n/de/README.md"><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="i18n/fr/README.md"><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="i18n/es/README.md"><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="i18n/it/README.md"><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="i18n/pl/README.md"><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="i18n/ja/README.md"><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></td></tr></table>
 
-<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)&#8239;, and&nbsp;<a href="https://chatgpt.com/"><img src="docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)<br>👤&nbsp;<a href="docs/Projects.md#developer">Meet&nbsp;the&nbsp;developer</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Support&nbsp;on&nbsp;Boosty</a></p>
+<p align="center">By&nbsp;&nbsp;<a href="https://github.com/VasyanVC"><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;VasyanVC</a> &#8201;with&#8201; <a href="https://github.com/TheLostPantheon/nativ"><img src="docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;Project&nbsp;Nativ</a><br>AI&nbsp;assistance:&nbsp;<a href="https://github.com/zai-org"><img src="docs/glm-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;GLM</a>&nbsp;(<a href="https://zcode.z.ai/en"><img src="docs/zcode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ZCode</a>)&#8239;, <a href="https://github.com/deepseek-ai"><img src="docs/deepseek-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;DeepSeek</a>&nbsp;(<a href="https://opencode.ai/docs/"><img src="docs/opencode-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;OpenCode</a>)&#8239;, and&nbsp;<a href="https://chatgpt.com/"><img src="docs/chatgpt-mini.svg" width="20" height="20" align="absmiddle" alt=""/>&nbsp;ChatGPT</a>&nbsp;(<a href="https://github.com/codex"><img src="docs/codex-mini.svg" width="20" height="20" align="absmiddle" alt="Codex agent"/></a>&nbsp;<a href="https://github.com/openai/codex">Codex</a>)</p>
 
 <p align="left">I’m <a href="https://github.com/VasyanVC"><picture><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, a solo developer. I live in the Russian&nbsp;Federation&nbsp;<picture><img src="docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt="Flag of Russia"/></picture> / Republic&nbsp;of&nbsp;Crimea&nbsp;<picture><img src="docs/marks/crimea.svg" width="20" height="23" align="absmiddle" alt="Coat of arms of Crimea"/></picture> / Hero&nbsp;City&nbsp;of&nbsp;Sevastopol&nbsp;<picture><img src="docs/marks/sevastopol.svg" width="19" height="23" align="absmiddle" alt="Coat of arms of Sevastopol"/></picture>. I’m between 20 and 35 years old. I studied economics and finance. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> is my first project.<br><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;<strong>Reclassified</strong></a> is an unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="docs/nativ-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. It uses static recompilation to bring the original <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="docs/marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> version of <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="docs/marks/game.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;<strong>Call of Duty: Black Ops Declassified</strong></a> to multiple platforms.</p>
+
+## Support on Boosty
+
+<p align="center">👤&nbsp;<a href="docs/Projects.md#developer">Meet&nbsp;the&nbsp;developer</a> · <a href="https://boosty.to/vasyanvc"><picture><img src="docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Support&nbsp;on&nbsp;Boosty</a></p>
+
+🎖️ Subscriptions help fund this project and future work. I list your nickname under your tier. Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
+
+📅 **Monthly subscription prices as of December 30, 2026**
+
+| 🎖️ Launcher tier | RUB ₽ | USD $ | EUR € |
+| --- | ---: | ---: | ---: |
+| **Marshal** | 5 000 | 65.00 | 61.00 |
+| **General** | 2 500 | 33.00 | 31.00 |
+| **Captain** | 1 000 | 13.00 | 12.20 |
+| **Sergeant** | 500 | 6.50 | 6.10 |
+| **Private** | 250 | 3.30 | 3.10 |
+
+<sub>Confirm the amount and currency on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
+
+<details>
+<summary>🤝 How the supporter board works</summary>
+
+₽ **One-time donations** · Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount.
+
+I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](docs/TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
+
+🎖️ [Supporter board](docs/Projects.md#supporter-board) · 🔒 [Security policy](SECURITY.md)
+
+</details>
 
 > [!IMPORTANT]
 > **First public release • version 0.0.1 • December 30, 2026 (planned)**<br>The <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
 >
 > **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified <picture><img src="docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
-<p align="center"><sub><a href="#what-changes-on-pc">🛠️&nbsp;What changes on PC</a> · <a href="#what-works-in-offline-play">✅&nbsp;What works in offline play</a> · <a href="#compatibility">🖥️&nbsp;Compatibility</a> · <a href="#development-roadmap">🗺️&nbsp;Development roadmap</a> · <a href="#start-here">🚀&nbsp;Start here</a> · <a href="#support-on-boosty">🤝&nbsp;Support on Boosty</a> · <a href="#about-the-project">ℹ️&nbsp;About the project</a></sub></p>
+<p align="center"><sub><a href="#support-on-boosty">🤝&nbsp;Support on Boosty</a> · <a href="#what-changes-on-pc">🛠️&nbsp;What changes on PC</a> · <a href="#what-works-in-offline-play">✅&nbsp;What works in offline play</a> · <a href="#compatibility">🖥️&nbsp;Compatibility</a> · <a href="#development-roadmap">🗺️&nbsp;Development roadmap</a> · <a href="#start-here">🚀&nbsp;Start here</a> · <a href="#about-the-project">ℹ️&nbsp;About the project</a></sub></p>
 
 ## What changes on PC
 
@@ -81,9 +110,22 @@ The developer reports the following results on the current <picture><img src="do
 | <picture><img src="docs/nintendoswitch-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Nintendo Switch**<br><sub>Phase 3</sub> | Planned | We plan to port the game to the [original console](docs/ROADMAP.md#9-assess-the-original-nintendo-switch) after the <picture><img src="docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port. We’ll test memory use, graphics and controls on the console. |
 | <picture><img src="docs/wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Wii U**<br><sub>Possible later port</sub> | Tentative | We may [explore a port](docs/ROADMAP.md#possible-wii-u-port) after the <picture><img src="docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch phase. |
 
+### Mod ideas
+
 🧩 **[Mods](docs/Profiles.md#modifications-and-optimization)** · Phase 1<br>New campaign modes and improved cutscenes are ideas. The final selection is still open.
 
+- 🎯 <strong>Campaign.</strong> One idea is to replay a mission against the clock or with a limited selection of weapons. Before choosing a mode, we’ll need to check mission objectives, checkpoints and how results are saved to each profile.
+- 🎬 <strong>Cutscenes.</strong> For higher-quality videos, we’ll need to keep dialogue and subtitles in sync, preserve scene skipping and let players switch back to the original videos. Both ideas are still under consideration.
+
+### What we’ll test in each phase
+
+- 🖥️ <strong>Phase 1.</strong> On <picture><img src="docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, we’ll test shader compilation, audio and input, then compare frame times with <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows in the same mission. On <picture><img src="docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android, we’ll start with launch checks and longer play sessions. Supported devices are still to be determined.
+- 💻 <strong>Phase 2.</strong> On <picture><img src="docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, we’ll compare <picture><img src="docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal performance with 8 GB and 16 GB of unified memory. For <picture><img src="docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync, we’ll need to test progress transfers between devices and what happens when two saves conflict.
+- 🎮 <strong>Phase 3.</strong> On the original <picture><img src="docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, we’ll compare handheld and TV modes. We’ll check memory use, image quality and input response. We’ll decide whether to pursue a <picture><img src="docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after this phase.
+
 <sub>Dates for other platforms have not been announced. [Development sequence](docs/ROADMAP.md#platform-sequence) · [Platform details](docs/Installation.md#platforms) · [Test history](CHANGELOG.md#test-results)</sub>
+
+### Results and next checks
 
 ✅ **Verified** · [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](docs/ROADMAP.md#1-verify-the-windows-x64-package) · [Editions](docs/ROADMAP.md#2-check-four-editions-at-two-versions) · [Benchmarks](docs/ROADMAP.md#3-compare-operation-1-benchmarks)<br>
 🔎 **To verify** · [8 GB RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](docs/ROADMAP.md#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](docs/ROADMAP.md#6-complete-playthroughs-by-region) · [Release review](docs/ROADMAP.md#10-review-distribution-rights-and-package-contents)<br>
@@ -125,28 +167,6 @@ Check the game and system software, then prepare shaders. If Play is still unava
 | 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
 
 🐞 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
-
-## Support on Boosty
-
-[<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Supporter board](docs/Projects.md#supporter-board) · [Security policy](SECURITY.md)
-
-Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
-
-| 🎖️ Launcher tier | Per month |
-| --- | ---: |
-| **Marshal** | 5 000 ₽ |
-| **General** | 2 500 ₽ |
-| **Captain** | 1 000 ₽ |
-| **Sergeant** | 500 ₽ |
-| **Private** | 250 ₽ |
-
-<sub>Prices in rubles as of December 30, 2026. Confirm the amount and currency on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty before paying.</sub>
-
-₽ **One-time donations** · Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount.
-
-🎖️ Subscriptions help fund this project and future work. I list your nickname under your tier.
-
-I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](docs/TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
 
 ## About the project
 
