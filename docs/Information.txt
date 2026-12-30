@@ -137,7 +137,7 @@ Monthly subscription  ·  https://boosty.to/vasyanvc
 One-time donation  ·  https://boosty.to/vasyanvc/donate
 
 See also · PC game settings / Opening and resizing the overlay / Profiles / Static
-recompilation step by step
+recompilation step by step / Voluntary support for the author
 
 02  Before your first launch
 
@@ -148,7 +148,7 @@ Check the game files and system software separately. If a check fails, select th
 files on that card and run the check again. Then check whether the shaders are ready.
 
 See also · First launch and personalization / Your game and system software / Game setup /
-Shaders
+Shaders / Troubleshooting and reporting bugs
 
 03  How to test settings while playing
 
@@ -164,7 +164,8 @@ Back in the launcher, open the same profile. If the values differ, check whether
 your changes in the launcher or restored older settings from a backup.
 
 See also · Display, audio and monitoring in game / Audio, samples and synchronization /
-Display, frame rate and field of view / Monitoring and interpreting metrics
+Display, frame rate and field of view / Monitoring and interpreting metrics / Save, cancel and
+reset
 
 04  Troubleshooting and reporting bugs
 
@@ -219,7 +220,7 @@ memory use, image quality and input response. We’ll decide whether to pursue a
 after this phase.
 
 See also · Windows hardware guide / Linux test plan / macOS and Apple Silicon / Original
-Nintendo Switch
+Nintendo Switch / Mods
 
 06  Windows hardware guide
 
@@ -405,7 +406,8 @@ recipient, fees, refund rules and privacy terms of the payment service before tr
 funds. No charitable status or tax benefit is promised. Legal treatment depends on the
 circumstances and applicable law.
 
-See also · Ways to contribute / Launch limits / Internet access, sign-up and subscriptions
+See also · Ways to contribute / Launch limits / Internet access, sign-up and subscriptions /
+Data, privacy and networking / Main menu and launch sequence
 
 14  Windows 11, Windows 10 and PC setup
 
@@ -442,7 +444,8 @@ to Project Nativ are not applied automatically. Before upgrading, check the vers
 profile menu, read the release notes and export your profile. Launcher updates and game
 patches are separate.
 
-See also · Launcher updates / Releases, source code and third-party launchers
+See also · Launcher updates / Releases, source code and third-party launchers / Certificates,
+digital signatures and file verification / Platforms and system requirements
 
 INSTALLATION AND REGION
 
@@ -486,7 +489,7 @@ Reclassified repository and the creator’s Boosty page. The main menu links to 
 Mods and Native Sync are unavailable. Vita Sync integration is planned for the macOS phase.
 
 See also · First launch and personalization / Opening and resizing the overlay / Launcher
-updates
+updates / Voluntary support for the author / Shaders
 
 18  Game setup and version checks
 
@@ -537,7 +540,7 @@ directory. Preserve the folder structure. Select any resulting PKG in the launch
 extracted game choose the folder directly containing sce_sys. Avoid merging directories from
 different editions.
 
-See also · Import limits and temporary files / Game setup
+See also · Import limits and temporary files / Game setup / Database
 
 20  Import limits and temporary files
 
@@ -553,7 +556,7 @@ After extraction. Extraction has a five-minute timeout. The importer then checks
 paths, package types and editions. Normal cleanup removes the temporary staging directory.
 These checks cannot authenticate the materials. Use archives from a trusted source.
 
-See also · Database / Game setup
+See also · Database / Game setup / Importing ZIP, 7z, RAR and PKG
 
 21  Downloading and installing system software
 
@@ -575,7 +578,8 @@ Separate updates. System software and game updates serve different purposes. Ins
 does not update the other. The system download does not retrieve levels, saves or the game
 update.
 
-See also · Game setup / Launcher updates
+See also · Game setup / Launcher updates / Certificates, digital signatures and file
+verification
 
 22  Launcher language, game language and region
 
@@ -591,7 +595,8 @@ Region and transfers. Regions distinguish editions. Keep a backup before moving 
 editions. A shared language does not guarantee that another version accepts your progress or
 update.
 
-See also · Game setup / Profiles
+See also · Game setup / Profiles / First launch and personalization / Main menu and launch
+sequence
 
 DATA AND CACHE
 
@@ -625,7 +630,7 @@ First-run delays. Even after preparation, the driver may need to process some sc
 use, especially after an update or cache reset.
 
 See also · From draw call to frame / How shader compilation works / Graphics, filtering and
-sharpness
+sharpness / Game setup / Troubleshooting and reporting bugs
 
 25  How shader compilation works
 
@@ -766,7 +771,8 @@ Comparison limits. A preview frame helps examine still details. Launch a level t
 movement, latency and intermittent slowdowns. The preview shows sample values. It doesn’t
 measure your PC’s performance.
 
-See also · Graphics, filtering and sharpness / Monitoring and interpreting metrics
+See also · Graphics, filtering and sharpness / Monitoring and interpreting metrics / Display,
+frame rate and field of view / Performance and frame time
 
 30  Monitoring and interpreting metrics
 
@@ -786,7 +792,7 @@ If the counter covers your minimap, open Display in the overlay. Under Monitorin
 horizontal and vertical position or set the size to 75–150%. Select Off to hide it.
 
 See also · Performance and frame time / Display, audio and monitoring in game / Choosing
-picture settings
+picture settings / Troubleshooting and reporting bugs
 
 CONTROLS AND PROMPTS
 
@@ -839,7 +845,8 @@ Names indicate layout families. Axes, buttons and sensors depend on Windows and 
 The Wii U Pro Controller requires a compatible driver or adapter. A single Joy-Con lacks a
 second stick. Use a pair recognized as one pad.
 
-See also · Actions, bindings and icons / Controls / Overlay shortcut and input device
+See also · Actions, bindings and icons / Controls / Overlay shortcut and input device /
+Interface (HUD) / How to test settings while playing
 
 33  HUD editor, favorites and presets
 
@@ -865,7 +872,8 @@ Saving. Save a named preset in your profile for an alternative arrangement. Veri
 selected preset before resetting. The editor controls layout and appearance while game events
 determine when an element appears.
 
-See also · HUD events and skipping videos / Controls / Save, cancel and reset
+See also · HUD events and skipping videos / Controls / Save, cancel and reset / Launcher, HUD
+and button typography
 
 34  HUD events and skipping videos
 
@@ -914,7 +922,8 @@ Launcher music has its own volume control. Click the record to pause or resume p
 speaker mutes the music without pausing it. Drag the slider or scroll over the volume control
 to adjust the level.
 
-See also · Display, audio and monitoring in game / Save, cancel and reset
+See also · Display, audio and monitoring in game / Save, cancel and reset / How to test
+settings while playing / Troubleshooting and reporting bugs
 
 === In-game overlay and settings ===
 
@@ -1053,7 +1062,7 @@ settings from their own menus. Deletion affects the entire selected profile. If 
 one profile, you’ll need to create another before you can delete it.
 
 See also · First launch and personalization / Inside a profile archive / What resetting
-progress does
+progress does / Database
 
 43  Inside a profile archive
 
@@ -1105,7 +1114,7 @@ Limits. Some counters update only when the corresponding event occurs in the gam
 may lack counters needed to reconstruct a complete history. Resets and edited results can
 affect comparisons.
 
-See also · Profiles / Trophy collection and status
+See also · Profiles / Trophy collection and status / Reading trophy dates and play time
 
 46  Trophy collection and status
 
@@ -1123,7 +1132,7 @@ Expand Trophies in your profile and select All trophies under the grades. The or
 the right is the goal. The left number turns orange when you reach it.
 
 See also · Trophy progress and guides / Reading trophy dates and play time / Trophy links and
-third-party guides
+third-party guides / Inside a profile archive
 
 47  Reading trophy dates and play time
 
@@ -1550,7 +1559,8 @@ Check the launcher version in the profile menu. Without an update source, only t
 version appears. The Reclassified link opens the project repository. If it is private, sign in
 with a GitHub account that has access.
 
-See also · Certificates, digital signatures and file verification / Distribution
+See also · Certificates, digital signatures and file verification / Distribution / Voluntary
+support for the author / Project maintenance and updates
 
 === Rights and terms ===
 
@@ -1581,7 +1591,7 @@ You can support the developer on Boosty. Installation, settings and updates requ
 payment. Supporting the project grants no rights to the game or its distribution.
 
 See also · Voluntary support for the author / Data, privacy and networking / Internet access,
-sign-up and subscriptions
+sign-up and subscriptions / Troubleshooting and reporting bugs
 
 68  Personal use and sharing
 
@@ -1637,7 +1647,7 @@ govern the author’s use of development tools. Naming a provider implies no rol
 or endorsing this project.
 
 See also · My work on the project / Code provenance and development tools / Data, privacy and
-networking
+networking / Projects reviewed and how they differ
 
 71  Porting and distribution rights
 
@@ -1773,7 +1783,8 @@ Cutscenes. For higher-quality videos, we’ll need to keep dialogue and subtitle
 preserve scene skipping and let players switch back to the original videos. Both ideas are
 still under consideration.
 
-See also · Add-on rights / Distribution
+See also · Add-on rights / Distribution / Platforms and system requirements / Screenshots,
+logos, sound and HUD materials
 
 77  Add-on rights and publication terms
 
@@ -1856,7 +1867,7 @@ upstream archive missing your changes may be insufficient. Do not label a modifi
 VasyanVC release.
 
 See also · Certificates, digital signatures and file verification / Distribution and
-third-party packages
+third-party packages / Project maintenance and updates
 
 80  Distribution and third-party packages
 
@@ -1872,7 +1883,7 @@ Third-party packages. The author of Reclassified grants no permission to bundle 
 games, system software or saves. The project name or logo does not authenticate a package.
 Each party’s responsibility depends on its actions and applicable law.
 
-See also · Before publishing / Use, warranties and liability
+See also · Before publishing / Use, warranties and liability / Personal use and sharing
 
 81  Use, warranties and liability
 

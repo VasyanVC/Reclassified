@@ -1,6 +1,6 @@
 # Reclassified · Information
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select language · English</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select a language</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../../README.md">🏠&nbsp;Project</a> · <a href="#contents">📑&nbsp;Contents</a> · <a href="../ROADMAP.md#platform-sequence">🗺️&nbsp;Roadmap</a> · <a href="../README.md">🧭&nbsp;All guides</a></sub></p>
 
@@ -62,6 +62,8 @@
 
 ## 01 Overview and first steps
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Installation.md">From your <picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita copy to first launch</a> · <a href="../../SUPPORT.md">Support</a></sub>
+
 ### How the PC version differs from the PS Vita original
 
 <p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
@@ -104,7 +106,7 @@
 
 <p><strong>How to support the project.</strong> Use the link or QR code to open <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>’s <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> page. Choose a <a href="https://boosty.to/vasyanvc">monthly subscription</a> or a <a href="https://boosty.to/vasyanvc/donate">one-time donation</a>. The supporter board lists subscribers by nickname and tier. For <a href="https://boosty.to/vasyanvc/donate">one-time donations</a>, it shows the nickname and amount in rubles.</p>
 
-<sub>Related topics · <a href="#pc-game-settings">PC game settings</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#static-recompilation-step-by-step">Static recompilation step by step</a></sub>
+<sub>Related topics · <a href="#pc-game-settings">PC game settings</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#static-recompilation-step-by-step">Static recompilation step by step</a> · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a></sub>
 
 ### Before your first launch
 
@@ -112,7 +114,7 @@
 
 <p>Check the game files and system software separately. If a check fails, select the correct files on that card and run the check again. Then check whether the shaders are ready.</p>
 
-<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#your-game-and-system-software">Your game and system software</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a></sub>
+<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#your-game-and-system-software">Your game and system software</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a> · <a href="#troubleshooting-and-reporting-bugs">Troubleshooting and reporting bugs</a></sub>
 
 ### How to test settings while playing
 
@@ -122,7 +124,7 @@
 
 <p>Back in the launcher, open the same profile. If the values differ, check whether you saved your changes in the launcher or restored older settings from a backup.</p>
 
-<sub>Related topics · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#audio-samples-and-synchronization">Audio, samples and synchronization</a> · <a href="#display-frame-rate-and-field-of-view">Display, frame rate and field of view</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a></sub>
+<sub>Related topics · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#audio-samples-and-synchronization">Audio, samples and synchronization</a> · <a href="#display-frame-rate-and-field-of-view">Display, frame rate and field of view</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
 
 ### Troubleshooting and reporting bugs
 
@@ -137,6 +139,8 @@
 ↑ [Contents](#contents)
 
 ## 02 Compatibility and performance
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Performance.md">Performance and resource use</a> · <a href="../ROADMAP.md">Development roadmap</a></sub>
 
 <sub><b>System requirements</b></sub>
 
@@ -160,7 +164,7 @@
 
 <p><strong>Phase 3.</strong> On the original <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, we’ll compare handheld and TV modes. We’ll check memory use, image quality and input response. We’ll decide whether to pursue a <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U port after this phase.</p>
 
-<sub>Related topics · <a href="#windows-hardware-guide">Windows hardware guide</a> · <a href="#linux-test-plan">Linux test plan</a> · <a href="#macos-and-apple-silicon">macOS and Apple Silicon</a> · <a href="#original-nintendo-switch">Original Nintendo Switch</a></sub>
+<sub>Related topics · <a href="#windows-hardware-guide">Windows hardware guide</a> · <a href="#linux-test-plan">Linux test plan</a> · <a href="#macos-and-apple-silicon">macOS and Apple Silicon</a> · <a href="#original-nintendo-switch">Original Nintendo Switch</a> · <a href="#modifications-and-optimization">Mods</a></sub>
 
 ### Windows hardware guide
 
@@ -234,6 +238,8 @@
 
 ## 03 Setup and launch
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Editions.md">Edition guide</a> · <a href="../Setup.md">First launch by edition</a></sub>
+
 <sub><b>Getting started</b></sub>
 
 ### First launch and personalization
@@ -288,7 +294,7 @@
 
 <p>Payments. The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p>
 
-<sub>Related topics · <a href="#ways-to-contribute">Ways to contribute</a> · <a href="#project-goals-and-distribution">Launch limits</a> · <a href="#internet-access-sign-up-and-subscriptions">Internet access, sign-up and subscriptions</a></sub>
+<sub>Related topics · <a href="#ways-to-contribute">Ways to contribute</a> · <a href="#project-goals-and-distribution">Launch limits</a> · <a href="#internet-access-sign-up-and-subscriptions">Internet access, sign-up and subscriptions</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a> · <a href="#main-menu-and-launch-sequence">Main menu and launch sequence</a></sub>
 
 ### Windows 11, Windows 10 and PC setup
 
@@ -310,7 +316,7 @@
 
 <p>Release process. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> selects changes for <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and checks compatibility. Updates to <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> are not applied automatically. Before upgrading, check the version in the profile menu, read the release notes and export your profile. Launcher updates and game patches are separate.</p>
 
-<sub>Related topics · <a href="#updates-downloads-and-external-sites">Launcher updates</a> · <a href="#releases-source-code-and-third-party-launchers">Releases, source code and third-party launchers</a></sub>
+<sub>Related topics · <a href="#updates-downloads-and-external-sites">Launcher updates</a> · <a href="#releases-source-code-and-third-party-launchers">Releases, source code and third-party launchers</a> · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#platforms-and-system-requirements">Platforms and system requirements</a></sub>
 
 <sub><b>Installation and region</b></sub>
 
@@ -336,7 +342,7 @@
 
 <p>Links and availability. The three QR codes at the top open <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>’s <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> profile, the <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> repository and the creator’s <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> page. The main menu links to <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Mods and Native Sync are unavailable. <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync integration is planned for the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS phase.</p>
 
-<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#updates-downloads-and-external-sites">Launcher updates</a></sub>
+<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#updates-downloads-and-external-sites">Launcher updates</a> · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a></sub>
 
 ### Game setup and version checks
 
@@ -364,7 +370,7 @@
 
 <p>Manual extraction. Open your own archive in <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
-<sub>Related topics · <a href="#import-limits-and-temporary-files">Import limits and temporary files</a> · <a href="#game-setup-and-version-checks">Game setup</a></sub>
+<sub>Related topics · <a href="#import-limits-and-temporary-files">Import limits and temporary files</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#storage-working-files-and-backups">Database</a></sub>
 
 ### Import limits and temporary files
 
@@ -374,7 +380,7 @@
 
 <p>After extraction. Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 
-<sub>Related topics · <a href="#storage-working-files-and-backups">Database</a> · <a href="#game-setup-and-version-checks">Game setup</a></sub>
+<sub>Related topics · <a href="#storage-working-files-and-backups">Database</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#importing-zip-7z-rar-and-pkg">Importing ZIP, <picture><img src="../marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR and PKG</a></sub>
 
 ### Downloading and installing system software
 
@@ -388,7 +394,7 @@
 
 <p>Separate updates. System software and game updates serve different purposes. Installing one does not update the other. The system download does not retrieve levels, saves or the game update.</p>
 
-<sub>Related topics · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#updates-downloads-and-external-sites">Launcher updates</a></sub>
+<sub>Related topics · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#updates-downloads-and-external-sites">Launcher updates</a> · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a></sub>
 
 ### Launcher language, game language and region
 
@@ -398,7 +404,7 @@
 
 <p>Region and transfers. Regions distinguish editions. Keep a backup before moving saves between editions. A shared language does not guarantee that another version accepts your progress or update.</p>
 
-<sub>Related topics · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#profiles-archives-and-reset">Profiles</a></sub>
+<sub>Related topics · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#main-menu-and-launch-sequence">Main menu and launch sequence</a></sub>
 
 <sub><b>Data and cache</b></sub>
 
@@ -420,7 +426,7 @@
 
 <p>First-run delays. Even after preparation, the driver may need to process some scenes on first use, especially after an update or cache reset.</p>
 
-<sub>Related topics · <a href="#from-draw-call-to-frame">From draw call to frame</a> · <a href="#how-shader-compilation-works">How shader compilation works</a> · <a href="#graphics-filtering-and-sharpness">Graphics, filtering and sharpness</a></sub>
+<sub>Related topics · <a href="#from-draw-call-to-frame">From draw call to frame</a> · <a href="#how-shader-compilation-works">How shader compilation works</a> · <a href="#graphics-filtering-and-sharpness">Graphics, filtering and sharpness</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#troubleshooting-and-reporting-bugs">Troubleshooting and reporting bugs</a></sub>
 
 ### How shader compilation works
 
@@ -439,6 +445,8 @@
 ↑ [Contents](#contents)
 
 ## 04 PC game settings
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../PLAYER.md">Player guide</a> · <a href="../Comparison.md">Performance and regression testing</a></sub>
 
 <sub><b>Picture and performance</b></sub>
 
@@ -506,7 +514,7 @@
 
 <p>Comparison limits. A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview shows sample values. It doesn’t measure your PC’s performance.</p>
 
-<sub>Related topics · <a href="#graphics-filtering-and-sharpness">Graphics, filtering and sharpness</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a></sub>
+<sub>Related topics · <a href="#graphics-filtering-and-sharpness">Graphics, filtering and sharpness</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a> · <a href="#display-frame-rate-and-field-of-view">Display, frame rate and field of view</a> · <a href="#performance-and-frame-time">Performance and frame time</a></sub>
 
 ### Monitoring and interpreting metrics
 
@@ -518,7 +526,7 @@
 
 <p>If the counter covers your minimap, open Display in the overlay. Under Monitoring, adjust the horizontal and vertical position or set the size to 75–150%. Select Off to hide it.</p>
 
-<sub>Related topics · <a href="#performance-and-frame-time">Performance and frame time</a> · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#choosing-picture-settings">Choosing picture settings</a></sub>
+<sub>Related topics · <a href="#performance-and-frame-time">Performance and frame time</a> · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#choosing-picture-settings">Choosing picture settings</a> · <a href="#troubleshooting-and-reporting-bugs">Troubleshooting and reporting bugs</a></sub>
 
 <sub><b>Controls and prompts</b></sub>
 
@@ -550,7 +558,7 @@
 
 <p>Names indicate layout families. Axes, buttons and sensors depend on <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> and <a href="https://github.com/libsdl-org/SDL">SDL</a> detection. The <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
-<sub>Related topics · <a href="#actions-bindings-and-icons">Actions, bindings and icons</a> · <a href="#keyboard-mouse-and-prompts">Controls</a> · <a href="#overlay-shortcut-and-input-device">Overlay shortcut and input device</a></sub>
+<sub>Related topics · <a href="#actions-bindings-and-icons">Actions, bindings and icons</a> · <a href="#keyboard-mouse-and-prompts">Controls</a> · <a href="#overlay-shortcut-and-input-device">Overlay shortcut and input device</a> · <a href="#hud-editor-favorites-and-presets">Interface (HUD)</a> · <a href="#how-to-test-settings-while-playing">How to test settings while playing</a></sub>
 
 ### HUD editor, favorites and presets
 
@@ -566,7 +574,7 @@
 
 <p>Saving. Save a named preset in your profile for an alternative arrangement. Verify the selected preset before resetting. The editor controls layout and appearance while game events determine when an element appears.</p>
 
-<sub>Related topics · <a href="#hud-events-and-skipping-videos">HUD events and skipping videos</a> · <a href="#keyboard-mouse-and-prompts">Controls</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
+<sub>Related topics · <a href="#hud-events-and-skipping-videos">HUD events and skipping videos</a> · <a href="#keyboard-mouse-and-prompts">Controls</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a> · <a href="#launcher-hud-and-button-typography">Launcher, HUD and button typography</a></sub>
 
 ### HUD events and skipping videos
 
@@ -600,11 +608,13 @@
 
 <p>Launcher music has its own volume control. Click the record to pause or resume playback. The speaker mutes the music without pausing it. Drag the slider or scroll over the volume control to adjust the level.</p>
 
-<sub>Related topics · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
+<sub>Related topics · <a href="#display-audio-and-monitoring-in-game">Display, audio and monitoring in game</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a> · <a href="#how-to-test-settings-while-playing">How to test settings while playing</a> · <a href="#troubleshooting-and-reporting-bugs">Troubleshooting and reporting bugs</a></sub>
 
 ↑ [Contents](#contents)
 
 ## 05 In-game overlay and settings
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../PLAYER.md">Player guide</a> · <a href="../../SUPPORT.md">Support</a></sub>
 
 <sub><b>Access and controls</b></sub>
 
@@ -682,6 +692,8 @@
 
 ## 06 Profile and progress
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Profiles.md">Profiles, saves and trophies</a> · <a href="../Reports.md">Report a problem</a></sub>
+
 <sub><b>Saves</b></sub>
 
 ### Profiles, archives and reset
@@ -696,7 +708,7 @@
 
 <p>Reset and deletion. Resetting progress affects game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. If you have only one profile, you’ll need to create another before you can delete it.</p>
 
-<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a> · <a href="#what-resetting-progress-does">What resetting progress does</a></sub>
+<sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a> · <a href="#what-resetting-progress-does">What resetting progress does</a> · <a href="#storage-working-files-and-backups">Database</a></sub>
 
 ### Inside a profile archive
 
@@ -730,7 +742,7 @@
 
 <p>Limits. Some counters update only when the corresponding event occurs in the game. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
 
-<sub>Related topics · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#trophy-collection-and-status">Trophy collection and status</a></sub>
+<sub>Related topics · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#trophy-collection-and-status">Trophy collection and status</a> · <a href="#reading-trophy-dates-and-play-time">Reading trophy dates and play time</a></sub>
 
 ### Trophy collection and status
 
@@ -742,7 +754,7 @@
 
 <p>Expand Trophies in your profile and select All trophies under the grades. The orange number on the right is the goal. The left number turns orange when you reach it.</p>
 
-<sub>Related topics · <a href="#trophy-progress-and-guides">Trophy progress and guides</a> · <a href="#reading-trophy-dates-and-play-time">Reading trophy dates and play time</a> · <a href="#trophy-links-and-third-party-guides">Trophy links and third-party guides</a></sub>
+<sub>Related topics · <a href="#trophy-progress-and-guides">Trophy progress and guides</a> · <a href="#reading-trophy-dates-and-play-time">Reading trophy dates and play time</a> · <a href="#trophy-links-and-third-party-guides">Trophy links and third-party guides</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a></sub>
 
 ### Reading trophy dates and play time
 
@@ -797,6 +809,8 @@
 ↑ [Contents](#contents)
 
 ## 07 My work on the project
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Projects.md">Project guide</a> · <a href="../AI.md">AI disclosure</a></sub>
 
 ### My work on the project
 
@@ -901,6 +915,8 @@
 ↑ [Contents](#contents)
 
 ## 08 Technology and data
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../TECHNOLOGY.md">From <picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita to <picture><img src="../windows-mini.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> · <a href="../../SECURITY.md">Security policy</a></sub>
 
 <sub><b>From code to frame</b></sub>
 
@@ -1054,11 +1070,13 @@
 
 <p>Check the launcher version in the profile menu. Without an update source, only the installed version appears. The <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> link opens the project repository. If it is private, sign in with a <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> account that has access.</p>
 
-<sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#publishing-outside-github">Distribution</a></sub>
+<sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#publishing-outside-github">Distribution</a> · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a> · <a href="#project-maintenance-and-updates">Project maintenance and updates</a></sub>
 
 ↑ [Contents](#contents)
 
 ## 09 Rights and terms
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Rights.md">Rights and distribution</a> · <a href="../../CONTRIBUTING.md">Documentation feedback</a></sub>
 
 <sub><b>Practical questions</b></sub>
 
@@ -1078,7 +1096,7 @@
 
 <p>You can support the developer on <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Installation, settings and updates require no payment. Supporting the project grants no rights to the game or its distribution.</p>
 
-<sub>Related topics · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a> · <a href="#internet-access-sign-up-and-subscriptions">Internet access, sign-up and subscriptions</a></sub>
+<sub>Related topics · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a> · <a href="#internet-access-sign-up-and-subscriptions">Internet access, sign-up and subscriptions</a> · <a href="#troubleshooting-and-reporting-bugs">Troubleshooting and reporting bugs</a></sub>
 
 ### Personal use and sharing
 
@@ -1110,7 +1128,7 @@
 
 <p>Data and access. Playing requires no AI models, API keys or accounts with these services. The launcher does not send them controller input, profiles, saves or statistics. Provider terms govern the author’s use of development tools. Naming a provider implies no role in publishing or endorsing this project.</p>
 
-<sub>Related topics · <a href="#my-work-on-the-project">My work on the project</a> · <a href="#code-provenance-and-development-tools">Code provenance and development tools</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a></sub>
+<sub>Related topics · <a href="#my-work-on-the-project">My work on the project</a> · <a href="#code-provenance-and-development-tools">Code provenance and development tools</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a> · <a href="#projects-reviewed-and-how-they-differ">Projects reviewed and how they differ</a></sub>
 
 ### Porting and distribution rights
 
@@ -1188,7 +1206,7 @@
 
 <p><strong>Cutscenes.</strong> For higher-quality videos, we’ll need to keep dialogue and subtitles in sync, preserve scene skipping and let players switch back to the original videos. Both ideas are still under consideration.</p>
 
-<sub>Related topics · <a href="#add-on-rights-and-publication-terms">Add-on rights</a> · <a href="#publishing-outside-github">Distribution</a></sub>
+<sub>Related topics · <a href="#add-on-rights-and-publication-terms">Add-on rights</a> · <a href="#publishing-outside-github">Distribution</a> · <a href="#platforms-and-system-requirements">Platforms and system requirements</a> · <a href="#screenshots-logos-sound-and-hud-materials">Screenshots, logos, sound and HUD materials</a></sub>
 
 ### Add-on rights and publication terms
 
@@ -1228,7 +1246,7 @@
 
 <p>Modified versions. Review the <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">repository licensing</a> terms and check for additional conditions on individual files before reusing code. Identify changes, dates and authors. For binaries under <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a>, comply with section 3 on providing the corresponding source code. An upstream archive missing your changes may be insufficient. Do not label a modification as a <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> release.</p>
 
-<sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#distribution-and-third-party-packages">Distribution and third-party packages</a></sub>
+<sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#distribution-and-third-party-packages">Distribution and third-party packages</a> · <a href="#project-maintenance-and-updates">Project maintenance and updates</a></sub>
 
 ### Distribution and third-party packages
 
@@ -1238,7 +1256,7 @@
 
 <p>Third-party packages. The author of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> grants no permission to bundle third-party games, system software or saves. The project name or logo does not authenticate a package. Each party’s responsibility depends on its actions and applicable law.</p>
 
-<sub>Related topics · <a href="#before-sharing-files-or-publishing-a-build">Before publishing</a> · <a href="#use-warranties-and-liability">Use, warranties and liability</a></sub>
+<sub>Related topics · <a href="#before-sharing-files-or-publishing-a-build">Before publishing</a> · <a href="#use-warranties-and-liability">Use, warranties and liability</a> · <a href="#personal-use-and-sharing">Personal use and sharing</a></sub>
 
 ### Use, warranties and liability
 
@@ -1353,6 +1371,8 @@
 ↑ [Contents](#contents)
 
 ## 10 License texts and notices
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../Notices.md">Component notices</a> · <a href="../Rights.md">Rights and distribution</a></sub>
 
 <p>These original-language documents cover components used in the project and its build process. Individual releases may differ.</p>
 

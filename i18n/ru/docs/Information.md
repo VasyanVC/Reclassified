@@ -1,6 +1,6 @@
 # Информация в лаунчере
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Выбор языка · Русский</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Выберите язык</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › ℹ️&nbsp;Информация</sub></p>
 
@@ -22,7 +22,7 @@
 
 ## Обзор и первые шаги
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L60)</sub>
+<sub>🚀 <a href="../../../docs/guide/ru.md#01-обзор-и-первые-шаги">01 Обзор и первые шаги</a> · [Открыть текстовую версию раздела](Information.txt#L60)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -33,7 +33,7 @@
 
 ## Совместимость и производительность
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L192)</sub>
+<sub>🖥️ <a href="../../../docs/guide/ru.md#02-совместимость-и-производительность">02 Совместимость и производительность</a> · [Открыть текстовую версию раздела](Information.txt#L192)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Подготовка и запуск
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L323)</sub>
+<sub>📦 <a href="../../../docs/guide/ru.md#03-подготовка-и-запуск">03 Подготовка и запуск</a> · [Открыть текстовую версию раздела](Information.txt#L323)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Настройки игры на ПК
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L678)</sub>
+<sub>🎮 <a href="../../../docs/guide/ru.md#04-настройки-игры-на-пк">04 Настройки игры на ПК</a> · [Открыть текстовую версию раздела](Information.txt#L681)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Оверлей и настройки во время игры
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L967)</sub>
+<sub>🎛️ <a href="../../../docs/guide/ru.md#05-оверлей-и-настройки-во-время-игры">05 Оверлей и настройки во время игры</a> · [Открыть текстовую версию раздела](Information.txt#L974)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Профиль и прогресс
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1078)</sub>
+<sub>👤 <a href="../../../docs/guide/ru.md#06-профиль-и-прогресс">06 Профиль и прогресс</a> · [Открыть текстовую версию раздела](Information.txt#L1085)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Моя работа над проектом
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1274)</sub>
+<sub>🛠️ <a href="../../../docs/guide/ru.md#07-моя-работа-над-проектом">07 Моя работа над проектом</a> · [Открыть текстовую версию раздела](Information.txt#L1281)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Технологии и данные
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1365)</sub>
+<sub>⚙️ <a href="../../../docs/guide/ru.md#08-технологии-и-данные">08 Технологии и данные</a> · [Открыть текстовую версию раздела](Information.txt#L1372)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Права и условия
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L1648)</sub>
+<sub>⚖️ <a href="../../../docs/guide/ru.md#09-права-и-условия">09 Права и условия</a> · [Открыть текстовую версию раздела](Information.txt#L1656)</sub>
 
 | В разделе «Информация» | Возможности |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Тексты лицензий и уведомления
 
-<sub>[Открыть текстовую версию раздела](Information.txt#L2220)</sub>
+<sub>📜 <a href="../../../docs/guide/ru.md#10-тексты-лицензий-и-уведомления">10 Тексты лицензий и уведомления</a> · [Открыть текстовую версию раздела](Information.txt#L2230)</sub>
 
 [Просмотрите 25 уведомлений о компонентах](Notices.md) или [откройте оригинальные тексты](../../../docs/NOTICES.txt). В списке учтены сам проект и инструменты сборки. Состав конкретного выпуска может отличаться.
 

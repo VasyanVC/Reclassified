@@ -161,6 +161,8 @@ def guide_marks(text):
 
     def insert(match):
         label = match[1]
+        if label is None:
+            return match[0]
         if label in regions:
             filename, width, height = "marks/" + regions[label], 21, 14
         elif label == "Reclassified":
@@ -172,7 +174,7 @@ def guide_marks(text):
                 f'align="absmiddle" alt=""/></picture>&nbsp;{match[0]}')
 
     # Keep copyable report examples and commands unchanged.
-    pattern = re.compile(r"(?<![\w/])(?:\*\*)?(" + names + r")(?!\w)")
+    pattern = re.compile(r"<[^>]+>|(?<![\w/])(?:\*\*)?(" + names + r")(?!\w)")
     blocks = text.split("```")
     blocks[::2] = [pattern.sub(insert, part) for part in blocks[::2]]
     return "```".join(blocks)
@@ -192,7 +194,7 @@ def language_buttons():
         link = f'<a href="{ref}">{flag_image}&nbsp;{square}<br>&nbsp;{label}&nbsp;</a>'
         links.append(f'<td align="center" valign="top" width="77">{link}</td>')
     return ('<table align="center"><thead><tr><th colspan="8" align="center">'
-            '🌐 Select language · English</th></tr></thead><tbody><tr>'
+            '🌐 Select a language</th></tr></thead><tbody><tr>'
             + ''.join(links) + '</tr></tbody></table>')
 
 
@@ -201,6 +203,16 @@ def guide():
         "# First launch by edition", "",
         language_buttons(), "",
         '<p align="center"><sub><a href="../README.md#start-here">Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>', "",
+        # Direct links to the same five topics in the launcher's Information panel.
+        '<details>',
+        '<summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>',
+        '',
+        'Open Information in the launcher and choose a section, or follow a link below to read the same topic here.',
+        '',
+        '- 📦 **<a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a>** — <a href="guide/en.md#first-launch-and-personalization">First launch and personalization</a> · <a href="guide/en.md#game-setup-and-version-checks">Game setup and version checks</a> · <a href="guide/en.md#importing-zip-7z-rar-and-pkg">Importing ZIP, 7z, RAR and PKG</a> · <a href="guide/en.md#import-limits-and-temporary-files">Import limits and temporary files</a> · <a href="guide/en.md#launcher-language-game-language-and-region">Launcher language, game language and region</a>',
+        '',
+        '</details>',
+        "",
         "**Internal Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",

@@ -1,6 +1,6 @@
 # Informations du lanceur
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Choisir la langue · Français</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Choisir une langue</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › ℹ️&nbsp;Informations</sub></p>
 
@@ -22,7 +22,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Vue d’ensemble et premiers pas
 
-<sub>[Lire cette section en texte brut](Information.txt#L64)</sub>
+<sub>🚀 <a href="../../../docs/guide/fr.md#01-vue-densemble-et-premiers-pas">01 Vue d’ensemble et premiers pas</a> · [Lire cette section en texte brut](Information.txt#L64)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -33,7 +33,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Compatibilité et performances
 
-<sub>[Lire cette section en texte brut](Information.txt#L206)</sub>
+<sub>🖥️ <a href="../../../docs/guide/fr.md#02-compatibilité-et-performances">02 Compatibilité et performances</a> · [Lire cette section en texte brut](Information.txt#L206)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -46,7 +46,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>[Lire cette section en texte brut](Information.txt#L343)</sub>
+<sub>📦 <a href="../../../docs/guide/fr.md#03-configuration-et-lancement">03 Configuration et lancement</a> · [Lire cette section en texte brut](Information.txt#L343)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L725)</sub>
+<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L729)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L1033)</sub>
+<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1039)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1159)</sub>
+<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1165)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1374)</sub>
+<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1382)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1475)</sub>
+<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1483)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1770)</sub>
+<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1779)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2384)</sub>
+<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2395)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

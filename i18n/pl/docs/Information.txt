@@ -144,7 +144,7 @@ Subskrypcja miesięczna  ·  https://boosty.to/vasyanvc
 Jednorazowa wpłata  ·  https://boosty.to/vasyanvc/donate
 
 Zobacz też · Ustawienia gry na PC / Otwieranie i zmiana rozmiaru nakładki / Profil /
-Rekompilacja statyczna krok po kroku
+Rekompilacja statyczna krok po kroku / Dobrowolne wsparcie autora
 
 02  Przed pierwszym uruchomieniem
 
@@ -156,7 +156,7 @@ wybierz właściwe pliki na odpowiedniej karcie i powtórz sprawdzanie. Następn
 shadery są gotowe.
 
 Zobacz też · Pierwsze uruchomienie i personalizacja / Twoja kopia gry i oprogramowanie
-systemowe / Przygotowanie gry / Shadery
+systemowe / Przygotowanie gry / Shadery / Diagnozowanie i zgłaszanie błędów
 
 03  Sprawdzanie zmian w grze
 
@@ -171,7 +171,8 @@ Po powrocie do launchera otwórz ten sam profil. Jeśli wartości się różnią
 zostały zapisane w menu launchera i czy nie przywrócono wcześniejszych ustawień z archiwum.
 
 Zobacz też · Ekran, dźwięk i monitorowanie w grze / Dźwięk, odsłuch i synchronizacja / Ekran,
-liczba klatek na sekundę i pole widzenia / Monitorowanie i interpretacja wskaźników
+liczba klatek na sekundę i pole widzenia / Monitorowanie i interpretacja wskaźników / Zapis,
+anulowanie i reset
 
 04  Diagnozowanie i zgłaszanie błędów
 
@@ -232,7 +233,7 @@ Sprawdzimy zużycie pamięci, jakość obrazu i reakcję na polecenia. Po tym et
 czy przygotować wersję na Wii U.
 
 Zobacz też · Sprzęt dla Windows / Plan testów na Linuksie / macOS i Apple Silicon / Nintendo
-Switch pierwszej generacji
+Switch pierwszej generacji / Modyfikacje
 
 06  Sprzęt dla Windows Obecna wersja
 
@@ -421,7 +422,8 @@ płatności. Nie ma gwarancji, że wpłata zostanie uznana za darowiznę na cele
 uprawni do ulgi podatkowej. Ocena zależy od okoliczności i obowiązującego prawa.
 
 Zobacz też · Dobrowolne wsparcie / Ograniczenia uruchamiania / Dostęp do Internetu,
-rejestracja i subskrypcje
+rejestracja i subskrypcje / Dane, prywatność i połączenia sieciowe / Menu główne i kolejne
+etapy uruchamiania gry
 
 14  Windows 11, Windows 10 i konfiguracja komputera
 
@@ -460,7 +462,8 @@ zgodność. Aktualizacje Project Nativ nie są instalowane automatycznie. Przed 
 sprawdź numer wersji w menu profilu, przeczytaj informacje o wydaniu i wyeksportuj profil.
 Aktualizacje launchera i poprawki do gry są wydawane osobno.
 
-Zobacz też · Aktualizacje / Wydania, kod źródłowy i launchery innych producentów
+Zobacz też · Aktualizacje / Wydania, kod źródłowy i launchery innych producentów /
+Certyfikaty, podpisy cyfrowe i weryfikacja plików / Platformy i wymagania
 
 INSTALACJA I REGION
 
@@ -511,7 +514,7 @@ Project Nativ. Mody i Native Sync są niedostępne. Integrację z Vita Sync plan
 prac nad wersją na macOS.
 
 Zobacz też · Pierwsze uruchomienie i personalizacja / Otwieranie i zmiana rozmiaru nakładki /
-Aktualizacje
+Aktualizacje / Dobrowolne wsparcie autora / Shadery
 
 18  Przygotowanie gry i sprawdzanie wersji
 
@@ -565,7 +568,7 @@ osobny, pusty folder. Zachowaj strukturę folderów. Jeśli po rozpakowaniu otrz
 wskaż go w launcherze. W przypadku rozpakowanej gry wybierz folder, w którym bezpośrednio
 znajduje się katalog sce_sys. Nie łącz folderów z różnych wydań.
 
-Zobacz też · Ograniczenia importu i pliki tymczasowe / Przygotowanie gry
+Zobacz też · Ograniczenia importu i pliki tymczasowe / Przygotowanie gry / Baza danych
 
 20  Ograniczenia importu i pliki tymczasowe
 
@@ -583,7 +586,7 @@ program sprawdza ścieżki rozpakowanych plików, typy pakietów i wydania gry. 
 zakończeniu operacji usuwa folder tymczasowy. Kontrole te nie potwierdzają autentyczności
 plików. Korzystaj z archiwów z zaufanych źródeł.
 
-Zobacz też · Baza danych / Przygotowanie gry
+Zobacz też · Baza danych / Przygotowanie gry / Import plików ZIP, 7z, RAR i PKG
 
 21  Pobieranie i instalowanie oprogramowania systemowego
 
@@ -607,7 +610,8 @@ Oddzielne aktualizacje. Aktualizacja oprogramowania systemowego i aktualizacja g
 różnym celom. Instalacja jednej nie aktualizuje drugiej. Pobieranie oprogramowania systemowego
 nie obejmuje poziomów, zapisów ani aktualizacji gry.
 
-Zobacz też · Przygotowanie gry / Aktualizacje
+Zobacz też · Przygotowanie gry / Aktualizacje / Certyfikaty, podpisy cyfrowe i weryfikacja
+plików
 
 22  Język launchera, język gry i region
 
@@ -623,7 +627,8 @@ Region i przenoszenie danych. Region pozwala rozróżnić wydania gry. Przed prz
 zapisów między wydaniami wykonaj kopię zapasową. Ten sam język nie gwarantuje zgodności
 zapisów gry ani aktualizacji z innym wydaniem.
 
-Zobacz też · Przygotowanie gry / Profil
+Zobacz też · Przygotowanie gry / Profil / Pierwsze uruchomienie i personalizacja / Menu główne
+i kolejne etapy uruchamiania gry
 
 DANE I PAMIĘĆ PODRĘCZNA
 
@@ -660,7 +665,7 @@ dodatkowego przetwarzania przy pierwszym wyświetleniu niektórych scen, zwłasz
 aktualizacji lub wyczyszczeniu pamięci podręcznej.
 
 Zobacz też · Od polecenia rysowania do klatki / Jak przebiega kompilacja shaderów / Grafika,
-filtrowanie i ostrość
+filtrowanie i ostrość / Przygotowanie gry / Diagnozowanie i zgłaszanie błędów
 
 25  Jak przebiega kompilacja shaderów
 
@@ -814,7 +819,8 @@ Ograniczenia porównania. Na klatce podglądu można ocenić nieruchome szczegó
 płynność ruchu, opóźnienie i sporadyczne spadki wydajności, uruchom poziom. Liczby widoczne na
 podglądzie nie są wynikami pomiarów Twojego komputera.
 
-Zobacz też · Grafika, filtrowanie i ostrość / Monitorowanie i interpretacja wskaźników
+Zobacz też · Grafika, filtrowanie i ostrość / Monitorowanie i interpretacja wskaźników /
+Ekran, liczba klatek na sekundę i pole widzenia / Wydajność i czas klatki
 
 30  Monitorowanie i interpretacja wskaźników
 
@@ -836,7 +842,7 @@ licznik w poziomie lub w pionie albo zmień jego rozmiar (75–150%). Aby ukryć
 „Wył.”.
 
 Zobacz też · Wydajność i czas klatki / Ekran, dźwięk i monitorowanie w grze / Wybór ustawień
-obrazu
+obrazu / Diagnozowanie i zgłaszanie błędów
 
 STEROWANIE I PODPOWIEDZI
 
@@ -894,7 +900,8 @@ Nazwy oznaczają rodziny układów. Dostępność osi, przycisków i czujników 
 urządzeń przez Windows i SDL. Wii U Pro Controller wymaga zgodnego sterownika lub adaptera.
 Pojedynczy Joy-Con ma tylko jeden drążek. Użyj pary wykrywanej jako jeden pad.
 
-Zobacz też · Akcje, przypisania i ikony / Sterowanie / Skrót nakładki i urządzenie wejściowe
+Zobacz też · Akcje, przypisania i ikony / Sterowanie / Skrót nakładki i urządzenie wejściowe /
+Interfejs (HUD) / Sprawdzanie zmian w grze
 
 33  Edytor HUD, ulubione i ustawienia wstępne
 
@@ -922,7 +929,8 @@ Zapisywanie. Zapisz w profilu inny układ jako nazwany zestaw ustawień. Przed r
 sprawdź, który zestaw jest wybrany. Edytor określa położenie i wygląd elementu, a zdarzenia w
 grze decydują o tym, kiedy się pojawi.
 
-Zobacz też · Zdarzenia HUD i pomijanie filmów / Sterowanie / Zapis, anulowanie i reset
+Zobacz też · Zdarzenia HUD i pomijanie filmów / Sterowanie / Zapis, anulowanie i reset / Kroje
+pisma w launcherze, na przyciskach i w interfejsie HUD
 
 34  Zdarzenia HUD i pomijanie filmów
 
@@ -978,7 +986,8 @@ Głośność muzyki w launcherze ustawiasz osobno. Kliknij płytę, aby wstrzyma
 odtwarzanie. Kliknięcie ikony głośnika wycisza muzykę bez zatrzymywania odtwarzania. Aby
 zmienić głośność, przeciągnij suwak lub najedź na regulator i obróć kółko myszy.
 
-Zobacz też · Ekran, dźwięk i monitorowanie w grze / Zapis, anulowanie i reset
+Zobacz też · Ekran, dźwięk i monitorowanie w grze / Zapis, anulowanie i reset / Sprawdzanie
+zmian w grze / Diagnozowanie i zgłaszanie błędów
 
 === Nakładka i ustawienia w grze ===
 
@@ -1124,7 +1133,7 @@ ustawienia przywrócisz w ich menu. Usunięcie profilu obejmuje wszystkie jego d
 usunięciem ostatniego profilu utwórz nowy.
 
 Zobacz też · Pierwsze uruchomienie i personalizacja / Zawartość archiwum profilu / Skutki
-zresetowania postępów
+zresetowania postępów / Baza danych
 
 43  Zawartość archiwum profilu
 
@@ -1181,7 +1190,8 @@ Ograniczenia. Niektóre wartości pojawiają się dopiero po kolejnych zdarzenia
 zapisy mogą nie zawierać liczników potrzebnych do odtworzenia pełnej historii. Resetowanie
 postępów i edycja wyników mogą wpływać na porównania.
 
-Zobacz też · Profil / Kolekcja trofeów i stan ich odblokowania
+Zobacz też · Profil / Kolekcja trofeów i stan ich odblokowania / Jak odczytywać daty zdobycia
+trofeów i czas gry
 
 46  Kolekcja trofeów i stan ich odblokowania
 
@@ -1200,7 +1210,7 @@ liczba po prawej to cel. Gdy go osiągniesz, liczba po lewej również zmieni ko
 pomarańczowy.
 
 Zobacz też · Postępy w zdobywaniu trofeów i poradniki / Jak odczytywać daty zdobycia trofeów i
-czas gry / Odnośniki do trofeów i zewnętrzne poradniki
+czas gry / Odnośniki do trofeów i zewnętrzne poradniki / Zawartość archiwum profilu
 
 47  Jak odczytywać daty zdobycia trofeów i czas gry
 
@@ -1671,7 +1681,8 @@ W menu profilu sprawdzisz wersję launchera. Bez źródła aktualizacji widoczna
 zainstalowana wersja. Odnośnik Reclassified otwiera repozytorium projektu. Jeśli jest
 prywatne, zaloguj się na konto GitHub, które ma do niego dostęp.
 
-Zobacz też · Certyfikaty, podpisy cyfrowe i weryfikacja plików / Publikacja
+Zobacz też · Certyfikaty, podpisy cyfrowe i weryfikacja plików / Publikacja / Dobrowolne
+wsparcie autora / Utrzymanie projektu i jego aktualizacje
 
 === Prawa i warunki ===
 
@@ -1705,7 +1716,7 @@ Możesz wesprzeć autora na Boosty. Instalacja, ustawienia i aktualizacje są be
 nie daje praw do gry ani jej rozpowszechniania.
 
 Zobacz też · Dobrowolne wsparcie autora / Dane, prywatność i połączenia sieciowe / Dostęp do
-Internetu, rejestracja i subskrypcje
+Internetu, rejestracja i subskrypcje / Diagnozowanie i zgłaszanie błędów
 
 68  Użytek własny i udostępnianie
 
@@ -1763,7 +1774,7 @@ korzysta z narzędzi programistycznych na warunkach dostawców. Wymienienie dost
 oznacza, że uczestniczy on w wydawaniu projektu lub go popiera.
 
 Zobacz też · Moja praca nad projektem / Pochodzenie kodu i narzędzia programistyczne / Dane,
-prywatność i połączenia sieciowe
+prywatność i połączenia sieciowe / Porównanie analizowanych projektów
 
 71  Prawa do przenoszenia gry na inne platformy i jej dystrybucji
 
@@ -1907,7 +1918,8 @@ Przerywniki filmowe. Filmy w wyższej jakości powinny zachować synchronizację
 napisów. Gracze powinni nadal móc pomijać sceny i wracać do oryginalnych filmów. Oba pomysły
 są jeszcze rozważane.
 
-Zobacz też · Prawa do dodatków / Publikacja
+Zobacz też · Prawa do dodatków / Publikacja / Platformy i wymagania / Zrzuty ekranu, logo,
+dźwięk i elementy HUD
 
 77  Prawa do dodatków i warunki ich publikacji
 
@@ -1996,7 +2008,7 @@ Archiwum projektu źródłowego bez Twoich zmian może nie wystarczyć. Nie ozna
 jako wydania VasyanVC.
 
 Zobacz też · Certyfikaty, podpisy cyfrowe i weryfikacja plików / Dystrybucja i pakiety stron
-trzecich
+trzecich / Utrzymanie projektu i jego aktualizacje
 
 80  Dystrybucja i pakiety stron trzecich
 
@@ -2014,7 +2026,8 @@ oprogramowania systemowego ani zapisów gry. Nazwa lub logo projektu nie potwier
 autentyczności pakietu. Odpowiedzialność każdej ze stron zależy od jej działań i właściwego
 prawa.
 
-Zobacz też · Przed publikacją / Wykorzystanie, gwarancje i odpowiedzialność
+Zobacz też · Przed publikacją / Wykorzystanie, gwarancje i odpowiedzialność / Użytek własny i
+udostępnianie
 
 81  Wykorzystanie, gwarancje i odpowiedzialność
 

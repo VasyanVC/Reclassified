@@ -1,6 +1,6 @@
 # Reclassified · 情報
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択 · 日本語</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../../i18n/ja/README.md">🏠&nbsp;プロジェクト</a> · <a href="#目次">📑&nbsp;目次</a> · <a href="../../i18n/ja/docs/ROADMAP.md#プラットフォーム別の開発順序">🗺️&nbsp;ロードマップ</a> · <a href="../../i18n/ja/docs/README.md">🧭&nbsp;ガイド一覧</a></sub></p>
 
@@ -62,6 +62,8 @@
 
 ## 01 概要と使い方
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Installation.md">手持ちの <picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 版の準備から初回起動まで</a> · <a href="../../i18n/ja/SUPPORT.md">サポート</a></sub>
+
 ### PC 版とオリジナルの PS Vita 版の違い
 
 <p><strong>オリジナル版。</strong> <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。</p>
@@ -104,7 +106,7 @@
 
 <p><strong>プロジェクトの支援方法。</strong>リンクまたは QR コードから <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> の <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> ページを開きます。<a href="https://boosty.to/vasyanvc">月額支援</a>と <a href="https://boosty.to/vasyanvc/donate">1 回限りの寄付</a>を選べます。支援者一覧には<a href="https://boosty.to/vasyanvc">月額支援</a>者のニックネームがランク別に表示されます。<a href="https://boosty.to/vasyanvc/donate">1 回限りの寄付</a>はニックネームと金額（ルーブル）が表示されます。</p>
 
-<sub>関連項目 · <a href="#pcゲームの設定">PCゲームの設定</a> · <a href="#オーバーレイの開閉とサイズ">オーバーレイの開閉とサイズ</a> · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#静的再コンパイルの手順">静的再コンパイルの手順</a></sub>
+<sub>関連項目 · <a href="#pcゲームの設定">PCゲームの設定</a> · <a href="#オーバーレイの開閉とサイズ">オーバーレイの開閉とサイズ</a> · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#静的再コンパイルの手順">静的再コンパイルの手順</a> · <a href="#作者への任意の支援">作者への任意の支援</a></sub>
 
 ### 起動前の確認
 
@@ -112,7 +114,7 @@
 
 <p>ゲームファイルとシステムソフトウェアを別々に確認します。検証に失敗した場合は、該当するカードで正しいファイルを選び直し、再度検証してください。最後にシェーダーの準備状況を確認します。</p>
 
-<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#お手持ちのゲームとシステムソフトウェア">お手持ちのゲームとシステムソフトウェア</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></sub>
+<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#お手持ちのゲームとシステムソフトウェア">お手持ちのゲームとシステムソフトウェア</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a> · <a href="#不具合の調査と報告">不具合の調査と報告</a></sub>
 
 ### 変更の確認
 
@@ -122,7 +124,7 @@
 
 <p>ランチャーで同じプロフィールを開き、値が違う場合は設定を保存したか、バックアップから以前の設定を復元していないか確認してください。</p>
 
-<sub>関連項目 · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#音声の試聴と同期">音声の試聴と同期</a> · <a href="#画面フレームレート視野角">画面、フレームレート、視野角</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a></sub>
+<sub>関連項目 · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#音声の試聴と同期">音声の試聴と同期</a> · <a href="#画面フレームレート視野角">画面、フレームレート、視野角</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a></sub>
 
 ### 不具合の調査と報告
 
@@ -137,6 +139,8 @@
 ↑ [目次](#目次)
 
 ## 02 互換性とパフォーマンス
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Performance.md">パフォーマンスとリソース使用量</a> · <a href="../../i18n/ja/docs/ROADMAP.md">開発ロードマップ</a></sub>
 
 <sub><b>動作環境</b></sub>
 
@@ -160,7 +164,7 @@
 
 <p><strong>第3段階。</strong>初代 <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch で携帯モードと TV モードを比較します。メモリ使用量、画質、操作への応答を確認します。<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版に取り組むかどうかは、この段階が終わってから判断します。</p>
 
-<sub>関連項目 · <a href="#windows-のハードウェア">Windows のハードウェア</a> · <a href="#linux-試験計画">Linux 試験計画</a> · <a href="#macos-と-apple-silicon">macOS と Apple Silicon</a> · <a href="#初代-nintendo-switch">初代 Nintendo Switch</a></sub>
+<sub>関連項目 · <a href="#windows-のハードウェア">Windows のハードウェア</a> · <a href="#linux-試験計画">Linux 試験計画</a> · <a href="#macos-と-apple-silicon">macOS と Apple Silicon</a> · <a href="#初代-nintendo-switch">初代 Nintendo Switch</a> · <a href="#mod-と最適化">Mod</a></sub>
 
 ### Windows のハードウェア
 
@@ -234,6 +238,8 @@
 
 ## 03 セットアップと起動
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Editions.md">エディションガイド</a> · <a href="../../i18n/ja/docs/Setup.md">エディション別の初回起動</a></sub>
+
 <sub><b>はじめに</b></sub>
 
 ### 初回設定とカスタマイズ
@@ -288,7 +294,7 @@
 
 <p>支払い。 ランチャーは支払いを受け付けず、決済情報の入力も求めません。送金前に受取人、手数料、返金規定、決済サービスのプライバシー条件を確認してください。慈善寄付としての扱いや税制上の優遇は保証されません。法的な扱いは状況と適用法によって異なります。</p>
 
-<sub>関連項目 · <a href="#費用をかけずに協力する方法と金銭的な支援">費用をかけずに協力する方法と金銭的な支援</a> · <a href="#プロジェクトの目的と配布条件">起動制限</a> · <a href="#インターネット接続アカウント登録サブスクリプション">インターネット接続、アカウント登録、サブスクリプション</a></sub>
+<sub>関連項目 · <a href="#費用をかけずに協力する方法と金銭的な支援">費用をかけずに協力する方法と金銭的な支援</a> · <a href="#プロジェクトの目的と配布条件">起動制限</a> · <a href="#インターネット接続アカウント登録サブスクリプション">インターネット接続、アカウント登録、サブスクリプション</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a> · <a href="#メインメニューと起動の流れ">メインメニューと起動の流れ</a></sub>
 
 ### Windows 11、Windows 10、PC の設定
 
@@ -310,7 +316,7 @@
 
 <p>リリースの手順。 <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> に取り込む変更を選び、互換性を確認します。<a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> の更新は自動では適用されません。更新前にプロフィールメニューでバージョンを確認し、リリースノートを読んでからプロフィールをエクスポートしてください。ランチャーの更新とゲームのパッチは別々に配布されます。</p>
 
-<sub>関連項目 · <a href="#更新ダウンロード外部サイト">更新</a> · <a href="#リリースソースコードおよびサードパーティのランチャー">リリース、ソースコードおよびサードパーティのランチャー</a></sub>
+<sub>関連項目 · <a href="#更新ダウンロード外部サイト">更新</a> · <a href="#リリースソースコードおよびサードパーティのランチャー">リリース、ソースコードおよびサードパーティのランチャー</a> · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#対応環境と動作要件">対応環境と動作要件</a></sub>
 
 <sub><b>インストールと地域</b></sub>
 
@@ -336,7 +342,7 @@
 
 <p>リンクと機能の提供状況。 上部の 3 つの QR コードから、<a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> の <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> プロフィール、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のリポジトリ、作者の <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> ページを開けます。メインメニューには <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> へのリンクがあります。MOD と Native Sync は未対応です。<picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync との連携は <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植時に追加する予定です。</p>
 
-<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#オーバーレイの開閉とサイズ">オーバーレイの開閉とサイズ</a> · <a href="#更新ダウンロード外部サイト">更新</a></sub>
+<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#オーバーレイの開閉とサイズ">オーバーレイの開閉とサイズ</a> · <a href="#更新ダウンロード外部サイト">更新</a> · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></sub>
 
 ### ゲームの準備とバージョンの確認
 
@@ -364,7 +370,7 @@
 
 <p>手動での展開。 お手持ちのアーカイブを <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> で開き、「展開」を選んで別の空のフォルダーを指定します。フォルダー構成は維持してください。展開したファイルが PKG の場合はランチャーでそのファイルを選びます。展開済みのゲームの場合は、直下に sce_sys があるフォルダーを選びます。異なるエディションのフォルダーは統合しないでください。</p>
 
-<sub>関連項目 · <a href="#インポートの制限と一時ファイル">インポートの制限と一時ファイル</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a></sub>
+<sub>関連項目 · <a href="#インポートの制限と一時ファイル">インポートの制限と一時ファイル</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#データベース作業ファイルバックアップ">データベース</a></sub>
 
 ### インポートの制限と一時ファイル
 
@@ -374,7 +380,7 @@
 
 <p>展開後の確認。 展開の制限時間は 5 分です。展開後にファイルのパス、パッケージの種類、ゲームのエディションを確認します。通常の終了処理で作業用の一時フォルダーを削除します。これらの確認だけではファイルの出所を保証できません。信頼できる提供元のアーカイブを使用してください。</p>
 
-<sub>関連項目 · <a href="#データベース作業ファイルバックアップ">データベース</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a></sub>
+<sub>関連項目 · <a href="#データベース作業ファイルバックアップ">データベース</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#zip7zrarpkg-のインポート">ZIP、<picture><img src="../marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR、PKG のインポート</a></sub>
 
 ### システムソフトウェアのダウンロードとインストール
 
@@ -388,7 +394,7 @@
 
 <p>個別のアップデート。 システムソフトウェアの更新とゲームの更新は別々です。一方をインストールしても他方は更新されません。システムソフトウェアのダウンロードには、ステージ、セーブデータ、ゲームの更新データは含まれません。</p>
 
-<sub>関連項目 · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#更新ダウンロード外部サイト">更新</a></sub>
+<sub>関連項目 · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#更新ダウンロード外部サイト">更新</a> · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a></sub>
 
 ### ランチャー言語、ゲーム言語、地域
 
@@ -398,7 +404,7 @@
 
 <p>地域とデータの移行。 地域によってエディションが異なります。別のエディションにセーブデータを移す前にバックアップしてください。言語が同じでも、別のエディションで進行状況や更新データが使えるとは限りません。</p>
 
-<sub>関連項目 · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#プロフィールアーカイブリセット">プロフィール</a></sub>
+<sub>関連項目 · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#メインメニューと起動の流れ">メインメニューと起動の流れ</a></sub>
 
 <sub><b>データとキャッシュ</b></sub>
 
@@ -420,7 +426,7 @@
 
 <p>初回起動時の遅延。 事前準備を済ませても、シーンによっては初回表示時にドライバー側で追加の処理が必要になることがあります。特に更新やキャッシュの消去後に起こりやすくなります。</p>
 
-<sub>関連項目 · <a href="#描画命令からフレームの生成まで">描画命令からフレームの生成まで</a> · <a href="#シェーダーコンパイルの仕組み">シェーダーコンパイルの仕組み</a> · <a href="#グラフィックフィルタリングシャープネス">グラフィック、フィルタリング、シャープネス</a></sub>
+<sub>関連項目 · <a href="#描画命令からフレームの生成まで">描画命令からフレームの生成まで</a> · <a href="#シェーダーコンパイルの仕組み">シェーダーコンパイルの仕組み</a> · <a href="#グラフィックフィルタリングシャープネス">グラフィック、フィルタリング、シャープネス</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#不具合の調査と報告">不具合の調査と報告</a></sub>
 
 ### シェーダーコンパイルの仕組み
 
@@ -439,6 +445,8 @@
 ↑ [目次](#目次)
 
 ## 04 PCゲームの設定
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/PLAYER.md">プレイヤーガイド</a> · <a href="../../i18n/ja/docs/Comparison.md">性能テストと回帰テスト</a></sub>
 
 <sub><b>映像と性能</b></sub>
 
@@ -506,7 +514,7 @@
 
 <p>比較する際の注意点。 プレビューでは静止画の細部を確認できます。動き、遅延、一時的な処理落ちは実際にステージをプレイして確認してください。プレビューに表示される数値はお使いの PC の測定結果ではありません。</p>
 
-<sub>関連項目 · <a href="#グラフィックフィルタリングシャープネス">グラフィック、フィルタリング、シャープネス</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a></sub>
+<sub>関連項目 · <a href="#グラフィックフィルタリングシャープネス">グラフィック、フィルタリング、シャープネス</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a> · <a href="#画面フレームレート視野角">画面、フレームレート、視野角</a> · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a></sub>
 
 ### 計測値の確認と読み方
 
@@ -518,7 +526,7 @@
 
 <p>表示がミニマップに重なる場合は、オーバーレイの「画面」から「モニタリング」を開き、水平・垂直方向の位置やサイズ（75～150%）を調整します。非表示にするには「オフ」を選びます。</p>
 
-<sub>関連項目 · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a> · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#画質設定の選び方">画質設定の選び方</a></sub>
+<sub>関連項目 · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a> · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#画質設定の選び方">画質設定の選び方</a> · <a href="#不具合の調査と報告">不具合の調査と報告</a></sub>
 
 <sub><b>操作と操作ガイド</b></sub>
 
@@ -550,7 +558,7 @@
 
 <p>名前はボタン配置の種類を表します。使える軸、ボタン、センサーは <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> と <a href="https://github.com/libsdl-org/SDL">SDL</a> の認識結果によって異なります。<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller には対応ドライバーかアダプターが必要です。<a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> 単体にはスティックが 1 本しかありません。2 本使うには左右の <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> を 1 台のコントローラーとして認識させます。</p>
 
-<sub>関連項目 · <a href="#操作割り当てアイコン">操作、割り当て、アイコン</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#オーバーレイの開閉ボタンと入力機器">オーバーレイの開閉ボタンと入力機器</a></sub>
+<sub>関連項目 · <a href="#操作割り当てアイコン">操作、割り当て、アイコン</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#オーバーレイの開閉ボタンと入力機器">オーバーレイの開閉ボタンと入力機器</a> · <a href="#hudエディタお気に入りプリセット">インターフェース (HUD)</a> · <a href="#変更の確認">変更の確認</a></sub>
 
 ### HUDエディタ、お気に入り、プリセット
 
@@ -566,7 +574,7 @@
 
 <p>保存。 別の配置を使う場合は、プリセットに名前を付けてプロフィールに保存します。リセットする前に選択中のプリセットを確認してください。配置と外観はエディターで設定し、表示のタイミングはゲーム内の出来事によって決まります。</p>
 
-<sub>関連項目 · <a href="#hud-の表示条件と動画のスキップ">HUD の表示条件と動画のスキップ</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a></sub>
+<sub>関連項目 · <a href="#hud-の表示条件と動画のスキップ">HUD の表示条件と動画のスキップ</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a> · <a href="#ランチャーhudボタンの書体">ランチャー、HUD、ボタンの書体</a></sub>
 
 ### HUD の表示条件と動画のスキップ
 
@@ -600,11 +608,13 @@
 
 <p>ランチャーの音楽はゲームとは別に音量を調整できます。レコードをクリックすると一時停止と再生を切り替えます。スピーカーは再生を止めずに消音します。音量はスライダーか、その上でマウスホイールを使って調整します。</p>
 
-<sub>関連項目 · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a></sub>
+<sub>関連項目 · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a> · <a href="#変更の確認">変更の確認</a> · <a href="#不具合の調査と報告">不具合の調査と報告</a></sub>
 
 ↑ [目次](#目次)
 
 ## 05 ゲーム内のオーバーレイと設定
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/PLAYER.md">プレイヤーガイド</a> · <a href="../../i18n/ja/SUPPORT.md">サポート</a></sub>
 
 <sub><b>操作</b></sub>
 
@@ -682,6 +692,8 @@
 
 ## 06 プロフィールと進行状況
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Profiles.md">プロフィール、セーブデータ、トロフィー</a> · <a href="../../i18n/ja/docs/Reports.md">問題を報告する</a></sub>
+
 <sub><b>セーブ</b></sub>
 
 ### プロフィール、アーカイブ、リセット
@@ -696,7 +708,7 @@
 
 <p>リセットと削除。 進行状況をリセットすると、ゲームの成績やトロフィーが初期化されます。個別の設定は各メニューでリセットしてください。プロフィールを削除すると、選択したプロフィールのデータがすべて削除されます。最後のプロフィールを削除する前に、別のプロフィールを作成してください。</p>
 
-<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#プロフィールのアーカイブに含まれるデータ">プロフィールのアーカイブに含まれるデータ</a> · <a href="#進行状況をリセットするとどうなるか">進行状況をリセットするとどうなるか</a></sub>
+<sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#プロフィールのアーカイブに含まれるデータ">プロフィールのアーカイブに含まれるデータ</a> · <a href="#進行状況をリセットするとどうなるか">進行状況をリセットするとどうなるか</a> · <a href="#データベース作業ファイルバックアップ">データベース</a></sub>
 
 ### プロフィールのアーカイブに含まれるデータ
 
@@ -730,7 +742,7 @@
 
 <p>制限事項。 一部の数値はゲーム内で新たな出来事が発生してから記録されます。古いセーブデータには、履歴全体の復元に必要なカウンターがない場合があります。リセットや成績の編集は比較結果に影響することがあります。</p>
 
-<sub>関連項目 · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#トロフィーコレクションとステータス">トロフィーコレクションとステータス</a></sub>
+<sub>関連項目 · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#トロフィーコレクションとステータス">トロフィーコレクションとステータス</a> · <a href="#トロフィーの獲得日時とプレイ時間の見方">トロフィーの獲得日時とプレイ時間の見方</a></sub>
 
 ### トロフィーコレクションとステータス
 
@@ -742,7 +754,7 @@
 
 <p>プロフィールでトロフィーの項目を開き、グレード一覧の下の「すべてのトロフィー」を選びます。右のオレンジ色の数字は目標で、達成すると左の数字もオレンジ色になります。</p>
 
-<sub>関連項目 · <a href="#トロフィーの進行状況と攻略">トロフィーの進行状況と攻略</a> · <a href="#トロフィーの獲得日時とプレイ時間の見方">トロフィーの獲得日時とプレイ時間の見方</a> · <a href="#トロフィーのリンクと外部の攻略ガイド">トロフィーのリンクと外部の攻略ガイド</a></sub>
+<sub>関連項目 · <a href="#トロフィーの進行状況と攻略">トロフィーの進行状況と攻略</a> · <a href="#トロフィーの獲得日時とプレイ時間の見方">トロフィーの獲得日時とプレイ時間の見方</a> · <a href="#トロフィーのリンクと外部の攻略ガイド">トロフィーのリンクと外部の攻略ガイド</a> · <a href="#プロフィールのアーカイブに含まれるデータ">プロフィールのアーカイブに含まれるデータ</a></sub>
 
 ### トロフィーの獲得日時とプレイ時間の見方
 
@@ -797,6 +809,8 @@
 ↑ [目次](#目次)
 
 ## 07 作者の担当作業
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Projects.md">プロジェクトガイド</a> · <a href="../../i18n/ja/docs/AI.md">AI の使用</a></sub>
 
 ### 作者の担当作業
 
@@ -901,6 +915,8 @@
 ↑ [目次](#目次)
 
 ## 08 技術とデータ
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/TECHNOLOGY.md"><picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita から <picture><img src="../windows-mini.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Windows へ</a> · <a href="../../i18n/ja/SECURITY.md">セキュリティポリシー</a></sub>
 
 <sub><b>コードから映像へ</b></sub>
 
@@ -1054,11 +1070,13 @@
 
 <p>プロフィールメニューでランチャーのバージョンを確認できます。更新元が未設定の場合はインストール済みのバージョンのみ表示されます。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のリンクからプロジェクトのリポジトリを開けます。非公開の場合は閲覧権限のある <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> アカウントでログインしてください。</p>
 
-<sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#github-以外での公開">配布</a></sub>
+<sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#github-以外での公開">配布</a> · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#プロジェクトのメンテナンスとアップデート">プロジェクトのメンテナンスとアップデート</a></sub>
 
 ↑ [目次](#目次)
 
 ## 09 権利と条件
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Rights.md">権利と配布</a> · <a href="../../i18n/ja/CONTRIBUTING.md">ドキュメントへの意見</a></sub>
 
 <sub><b>実用上の質問</b></sub>
 
@@ -1078,7 +1096,7 @@
 
 <p><a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> で開発者を任意で支援できます。インストール、設定、更新に料金はかかりません。支援によってゲームやその配布に関する権利が付与されることはありません。</p>
 
-<sub>関連項目 · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a> · <a href="#インターネット接続アカウント登録サブスクリプション">インターネット接続、アカウント登録、サブスクリプション</a></sub>
+<sub>関連項目 · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a> · <a href="#インターネット接続アカウント登録サブスクリプション">インターネット接続、アカウント登録、サブスクリプション</a> · <a href="#不具合の調査と報告">不具合の調査と報告</a></sub>
 
 ### 個人利用と共有
 
@@ -1110,7 +1128,7 @@
 
 <p>データおよびアクセス。 プレイには AI モデル、API キー、これらのサービスのアカウントは不要です。ランチャーはコントローラー入力、プロフィール、セーブデータ、統計を各サービスに送信しません。作者による開発ツールの利用には各提供元の規約が適用されます。提供元の名前を記載していても、その提供元がプロジェクトの公開に関与したり、プロジェクトを推奨したりしているわけではありません。</p>
 
-<sub>関連項目 · <a href="#作者の担当作業">作者の担当作業</a> · <a href="#コードの出所と開発ツール">コードの出所と開発ツール</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a></sub>
+<sub>関連項目 · <a href="#作者の担当作業">作者の担当作業</a> · <a href="#コードの出所と開発ツール">コードの出所と開発ツール</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a> · <a href="#調査したプロジェクトの比較">調査したプロジェクトの比較</a></sub>
 
 ### 移植と配布の権利
 
@@ -1188,7 +1206,7 @@
 
 <p><strong>カットシーン。</strong>映像を高画質化する場合も、台詞と字幕のタイミングを合わせ、シーンのスキップや元の映像への切り替えができるようにする必要があります。どちらの案も検討中です。</p>
 
-<sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#github-以外での公開">配布</a></sub>
+<sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#github-以外での公開">配布</a> · <a href="#対応環境と動作要件">対応環境と動作要件</a> · <a href="#スクリーンショットロゴサウンドhud素材">スクリーンショット、ロゴ、サウンド、HUD素材</a></sub>
 
 ### アドオンの権利と公開条件
 
@@ -1228,7 +1246,7 @@
 
 <p>改変版。 コードを再利用する前に、<a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">リポジトリのライセンス</a>と各ファイルの条件を確認し、変更内容、日付、作者を明記してください。<a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a> の対象となるバイナリについては、対応するソースコードに関する第3条の要件を満たしてください。変更内容を含まない元のプロジェクトのアーカイブだけでは不十分な場合があります。改変版を <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> のリリースとして表示しないでください。</p>
 
-<sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#配布とサードパーティ製パッケージ">配布とサードパーティ製パッケージ</a></sub>
+<sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#配布とサードパーティ製パッケージ">配布とサードパーティ製パッケージ</a> · <a href="#プロジェクトのメンテナンスとアップデート">プロジェクトのメンテナンスとアップデート</a></sub>
 
 ### 配布とサードパーティ製パッケージ
 
@@ -1238,7 +1256,7 @@
 
 <p>サードパーティ製パッケージ。 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の作者は第三者のゲーム、システムソフトウェア、セーブデータの同梱を許可していません。プロジェクト名やロゴだけではパッケージの真正性を確認できません。各当事者の責任はその行為と適用法によって異なります。</p>
 
-<sub>関連項目 · <a href="#ファイルの共有やビルドの公開前に">公開前</a> · <a href="#利用保証および責任">利用、保証および責任</a></sub>
+<sub>関連項目 · <a href="#ファイルの共有やビルドの公開前に">公開前</a> · <a href="#利用保証および責任">利用、保証および責任</a> · <a href="#個人利用と共有">個人利用と共有</a></sub>
 
 ### 利用、保証および責任
 
@@ -1353,6 +1371,8 @@
 ↑ [目次](#目次)
 
 ## 10 ライセンス本文と注意事項
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/ja/docs/Notices.md">各コンポーネントの権利表記</a> · <a href="../../i18n/ja/docs/Rights.md">権利と配布</a></sub>
 
 <p>ここではプロジェクトとビルドに使用するコンポーネントの資料を原文で掲載しています。リリースごとに内容が異なる場合があります。</p>
 

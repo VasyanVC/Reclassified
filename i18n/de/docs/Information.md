@@ -1,6 +1,6 @@
 # Informationen im Launcher
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Sprachauswahl · Deutsch</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Sprache auswählen</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="Information.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › ℹ️&nbsp;Informationen</sub></p>
 
@@ -22,7 +22,7 @@
 
 ## Überblick und Einstieg
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L62)</sub>
+<sub>🚀 <a href="../../../docs/guide/de.md#01-überblick-und-einstieg">01 Überblick und Einstieg</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L62)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -33,7 +33,7 @@
 
 ## Kompatibilität und Leistung
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L197)</sub>
+<sub>🖥️ <a href="../../../docs/guide/de.md#02-kompatibilität-und-leistung">02 Kompatibilität und Leistung</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L198)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L333)</sub>
+<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L334)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L706)</sub>
+<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L711)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1007)</sub>
+<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1014)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1130)</sub>
+<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1137)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1339)</sub>
+<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1347)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1438)</sub>
+<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1446)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1730)</sub>
+<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1739)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2338)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2349)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

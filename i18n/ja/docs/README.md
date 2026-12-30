@@ -1,6 +1,6 @@
 # 🧭 Reclassified ガイド
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択 · 日本語</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/README.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/README.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/README.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/README.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/README.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/README.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/README.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="README.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 言語を選択</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../../ru/docs/README.md"><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../../docs/README.md"><img src="../../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../de/docs/README.md"><img src="../../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../fr/docs/README.md"><img src="../../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../es/docs/README.md"><img src="../../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../it/docs/README.md"><img src="../../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../pl/docs/README.md"><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="README.md"><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;ガイド</sub></p>
 
@@ -14,6 +14,26 @@
 | 🐞 問題が起きた | [症状を探す](../SUPPORT.md#症状別の対処法) · [既存の報告を確認](Reports.md#既存の報告を探す) · [フォームを選択](../SUPPORT.md#報告フォームを選ぶ) |
 
 [📖 ランチャーのヘルプ](Information.md) · [🎮 セットアップ](#初回起動) · [🎛️ プレイ](#プレイヤー設定) · [🛟 ヘルプ](#トラブルシューティング) · [📊 テスト](#テスト) · [🧩 プロジェクト](#プロジェクト資料)
+
+<details>
+<summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
+
+ランチャーの情報画面でセクションを選ぶか、下のリンクから同じ項目をこのページで確認できます。
+
+| ランチャーのセクション | 関連ガイド |
+| --- | --- |
+| 🚀 <a href="../../../docs/guide/ja.md#01-概要と使い方">01 概要と使い方</a> | <a href="Installation.md">手持ちの <picture><img src="../../../docs/marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 版の準備から初回起動まで</a> · <a href="../SUPPORT.md">サポート</a> |
+| 🖥️ <a href="../../../docs/guide/ja.md#02-互換性とパフォーマンス">02 互換性とパフォーマンス</a> | <a href="Performance.md">パフォーマンスとリソース使用量</a> · <a href="ROADMAP.md">開発ロードマップ</a> |
+| 📦 <a href="../../../docs/guide/ja.md#03-セットアップと起動">03 セットアップと起動</a> | <a href="Editions.md">エディションガイド</a> · <a href="Setup.md">エディション別の初回起動</a> |
+| 🎮 <a href="../../../docs/guide/ja.md#04-pcゲームの設定">04 PCゲームの設定</a> | <a href="PLAYER.md">プレイヤーガイド</a> · <a href="Comparison.md">性能テストと回帰テスト</a> |
+| 🎛️ <a href="../../../docs/guide/ja.md#05-ゲーム内のオーバーレイと設定">05 ゲーム内のオーバーレイと設定</a> | <a href="PLAYER.md">プレイヤーガイド</a> · <a href="../SUPPORT.md">サポート</a> |
+| 👤 <a href="../../../docs/guide/ja.md#06-プロフィールと進行状況">06 プロフィールと進行状況</a> | <a href="Profiles.md">プロフィール、セーブデータ、トロフィー</a> · <a href="Reports.md">問題を報告する</a> |
+| 🛠️ <a href="../../../docs/guide/ja.md#07-作者の担当作業">07 作者の担当作業</a> | <a href="Projects.md">プロジェクトガイド</a> · <a href="AI.md">AI の使用</a> |
+| ⚙️ <a href="../../../docs/guide/ja.md#08-技術とデータ">08 技術とデータ</a> | <a href="TECHNOLOGY.md"><picture><img src="../../../docs/marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita から <picture><img src="../../../docs/windows-mini.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Windows へ</a> · <a href="../SECURITY.md">セキュリティポリシー</a> |
+| ⚖️ <a href="../../../docs/guide/ja.md#09-権利と条件">09 権利と条件</a> | <a href="Rights.md">権利と配布</a> · <a href="../CONTRIBUTING.md">ドキュメントへの意見</a> |
+| 📜 <a href="../../../docs/guide/ja.md#10-ライセンス本文と注意事項">10 ライセンス本文と注意事項</a> | <a href="Notices.md">各コンポーネントの権利表記</a> · <a href="Rights.md">権利と配布</a> |
+
+</details>
 
 ## 初回起動
 

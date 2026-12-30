@@ -146,7 +146,7 @@ Monatsabo  ·  https://boosty.to/vasyanvc
 Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
 Siehe auch · Spieleinstellungen auf dem PC / Overlay öffnen und skalieren / Profil / Statische
-Rekompilierung Schritt für Schritt
+Rekompilierung Schritt für Schritt / Freiwillige Unterstützung des Autors
 
 02  Vor dem ersten Start
 
@@ -159,7 +159,7 @@ entsprechenden Karte die richtigen Dateien aus und wiederhole die Prüfung. Prü
 ob die Shader bereit sind.
 
 Siehe auch · Erster Start und Anpassung / Dein Spiel und die Systemsoftware / Spiel einrichten
-/ Shader
+/ Shader / Fehler eingrenzen und melden
 
 03  Änderungen im Spiel prüfen
 
@@ -174,7 +174,8 @@ den Schatten und hellen Bereichen.
 Launcher-Menü gespeichert oder frühere Einstellungen aus einem Archiv wiederhergestellt hast.
 
 Siehe auch · Anzeige, Ton und Leistungsanzeige im Spiel / Audio, Samples und Synchronisation /
-Anzeige, Bildrate und Sichtfeld / Leistungswerte anzeigen und verstehen
+Anzeige, Bildrate und Sichtfeld / Leistungswerte anzeigen und verstehen / Speichern, Abbrechen
+und Zurücksetzen
 
 04  Fehler eingrenzen und melden
 
@@ -236,7 +237,7 @@ TV-Modus. Wir prüfen Speicherbedarf, Bildqualität und Eingabeverzögerung. Dan
 wir, ob wir eine Wii U-Version in Angriff nehmen.
 
 Siehe auch · Windows-Hardware / Linux-Testplan / macOS und Apple Silicon / Nintendo Switch der
-ersten Generation
+ersten Generation / Mods
 
 06  Windows-Hardware Aktuelle Version
 
@@ -427,7 +428,7 @@ Datenschutzbedingungen des Zahlungsdienstes. Weder Gemeinnützigkeit noch Steuer
 zugesichert. Die rechtliche Einordnung hängt von den Umständen und dem geltenden Recht ab.
 
 Siehe auch · Freiwillige Hilfe / Startbeschränkungen / Internetzugang, Registrierung und
-Abonnements
+Abonnements / Daten, Datenschutz und Netzwerk / Hauptmenü und Startablauf
 
 14  Windows 11, Windows 10 und PC-Einrichtung
 
@@ -468,6 +469,7 @@ Update die Version im Profilmenü, lies die Versionshinweise und exportiere dein
 Launcher und Spiel erhalten separate Updates.
 
 Siehe auch · Launcher-Updates / Veröffentlichungen, Quellcode und Launcher von Drittanbietern
+/ Zertifikate, digitale Signaturen und Dateiprüfung / Plattformen und Systemanforderungen
 
 INSTALLATION UND REGION
 
@@ -518,7 +520,8 @@ Reclassified-Repository und zur Boosty-Seite des Entwicklers. Unten im Hauptmen�
 den Link zu Project Nativ. Die Menüpunkte „Modifikationen“ und „Native Sync“ sind noch nicht
 verfügbar. Die Integration von Vita Sync ist für die macOS-Phase geplant.
 
-Siehe auch · Erster Start und Anpassung / Overlay öffnen und skalieren / Launcher-Updates
+Siehe auch · Erster Start und Anpassung / Overlay öffnen und skalieren / Launcher-Updates /
+Freiwillige Unterstützung des Autors / Shader
 
 18  Spieleinrichtung und Versionsprüfung
 
@@ -575,7 +578,7 @@ separaten leeren Ordner an. Behalte die Ordnerstruktur bei. Wähle eine entpackt
 Launcher aus. Bei einem entpackten Spiel wählst du den Ordner, der unmittelbar den Unterordner
 sce_sys enthält. Führe keine Ordner verschiedener Editionen zusammen.
 
-Siehe auch · Importgrenzen und temporäre Dateien / Spiel einrichten
+Siehe auch · Importgrenzen und temporäre Dateien / Spiel einrichten / Datenbank
 
 20  Importgrenzen und temporäre Dateien
 
@@ -593,7 +596,7 @@ entstandenen Pfade, Pakettypen und Editionen. Bei der üblichen Bereinigung wird
 Arbeitsordner entfernt. Die Prüfung belegt nicht die Echtheit der Inhalte. Verwende Archive
 aus einer vertrauenswürdigen Quelle.
 
-Siehe auch · Datenbank / Spiel einrichten
+Siehe auch · Datenbank / Spiel einrichten / ZIP, 7z, RAR und PKG importieren
 
 21  Herunterladen und Installieren von Systemsoftware
 
@@ -617,7 +620,8 @@ Separate Updates. Systemsoftware und Spielupdates erfüllen unterschiedliche Auf
 Update der Systemsoftware aktualisiert das Spiel nicht und umgekehrt. Beim Herunterladen der
 Systemsoftware werden weder Level noch Spielstände noch Spielupdates übertragen.
 
-Siehe auch · Spiel einrichten / Launcher-Updates
+Siehe auch · Spiel einrichten / Launcher-Updates / Zertifikate, digitale Signaturen und
+Dateiprüfung
 
 22  Launcher-Sprache, Spielsprache und Region
 
@@ -635,7 +639,8 @@ Region und Datenübertragung. Die Region kennzeichnet die jeweilige Edition. Sic
 Spielstände, bevor du sie zwischen Editionen verschiebst. Auch bei gleicher Sprache ist nicht
 garantiert, dass eine andere Version deinen Spielfortschritt oder dein Update akzeptiert.
 
-Siehe auch · Spiel einrichten / Profil
+Siehe auch · Spiel einrichten / Profil / Erster Start und Anpassung / Hauptmenü und
+Startablauf
 
 DATEN UND CACHE
 
@@ -674,7 +679,7 @@ Szenen beim ersten Aufruf eventuell noch verarbeiten, besonders nach einem Updat
 Leeren des Caches.
 
 Siehe auch · Vom Zeichenbefehl zum Bild / So funktioniert die Shader-Kompilierung / Grafik,
-Filterung und Schärfe
+Filterung und Schärfe / Spiel einrichten / Fehler eingrenzen und melden
 
 25  So funktioniert die Shader-Kompilierung
 
@@ -832,7 +837,8 @@ Grenzen des Vergleichs. Im Vorschaubild erkennst du feine Details. Starte einen 
 Bewegungen, Eingabeverzögerungen und gelegentliche Ruckler zu beurteilen. Die Werte in der
 Vorschau geben nicht die Leistung deines PCs wieder.
 
-Siehe auch · Grafik, Filterung und Schärfe / Leistungswerte anzeigen und verstehen
+Siehe auch · Grafik, Filterung und Schärfe / Leistungswerte anzeigen und verstehen / Anzeige,
+Bildrate und Sichtfeld / Leistung und Framezeit
 
 30  Leistungswerte anzeigen und verstehen
 
@@ -854,7 +860,7 @@ den Zähler horizontal oder vertikal verschieben und die Größe auf 75–150 % 
 „Aus“, um ihn auszublenden.
 
 Siehe auch · Leistung und Framezeit / Anzeige, Ton und Leistungsanzeige im Spiel /
-Bildeinstellungen wählen
+Bildeinstellungen wählen / Fehler eingrenzen und melden
 
 STEUERUNG UND HINWEISE
 
@@ -915,7 +921,8 @@ von der Erkennung durch Windows und SDL ab. Für den Wii U Pro Controller ist ei
 Treiber oder Adapter nötig. Ein einzelner Joy-Con hat nur einen Stick. Verwende ein Paar, das
 als ein Gamepad erkannt wird.
 
-Siehe auch · Aktionen, Belegung und Symbole / Steuerung / Overlay-Taste und Eingabegerät
+Siehe auch · Aktionen, Belegung und Symbole / Steuerung / Overlay-Taste und Eingabegerät /
+Oberfläche (HUD) / Änderungen im Spiel prüfen
 
 33  HUD-Editor, Favoriten und Voreinstellungen
 
@@ -945,7 +952,7 @@ vor dem Zurücksetzen die aktuelle Auswahl. Im Editor legst du Anordnung und Aus
 Wann ein Element erscheint, hängt vom Spielgeschehen ab.
 
 Siehe auch · HUD-Ereignisse und Überspringen von Videos / Steuerung / Speichern, Abbrechen und
-Zurücksetzen
+Zurücksetzen / Schriften für Launcher, HUD und Tasten
 
 34  HUD-Ereignisse und Überspringen von Videos
 
@@ -1002,7 +1009,7 @@ auf die Schallplatte. Der Lautsprecher schaltet den Ton stumm, ohne die Wiederga
 Ziehe den Lautstärkeregler oder bewege den Mauszeiger darüber und drehe das Mausrad.
 
 Siehe auch · Anzeige, Ton und Leistungsanzeige im Spiel / Speichern, Abbrechen und
-Zurücksetzen
+Zurücksetzen / Änderungen im Spiel prüfen / Fehler eingrenzen und melden
 
 === Overlay und Einstellungen im Spiel ===
 
@@ -1161,7 +1168,7 @@ Trophäen. Einzelne Einstellungen setzt du im jeweiligen Menü zurück. Beim Lö
 gesamte ausgewählte Profil entfernt. Lege vor dem Löschen des letzten Profils ein neues an.
 
 Siehe auch · Erster Start und Anpassung / Inhalt eines Profilarchivs / Was beim Zurücksetzen
-des Spielfortschritts passiert
+des Spielfortschritts passiert / Datenbank
 
 43  Inhalt eines Profilarchivs
 
@@ -1220,7 +1227,8 @@ Grenzen. Einige Werte setzen neue Ereignisse im Spiel voraus. In älteren Spiels
 möglicherweise Zähler für einen vollständigen Verlauf. Zurückgesetzte oder bearbeitete
 Ergebnisse können Vergleiche beeinflussen.
 
-Siehe auch · Profil / Trophäensammlung und Freischaltstatus
+Siehe auch · Profil / Trophäensammlung und Freischaltstatus / Datumsangaben bei Trophäen und
+Spielzeit verstehen
 
 46  Trophäensammlung und Freischaltstatus
 
@@ -1238,7 +1246,7 @@ Klappe im Profil „Trophäen“ auf und wähle unter den Rängen „Alle Troph�
 Zahl rechts zeigt das Ziel. Sobald du es erreichst, wird auch die Zahl links orange.
 
 Siehe auch · Trophäenfortschritt und Leitfäden / Datumsangaben bei Trophäen und Spielzeit
-verstehen / Trophäenlinks und Leitfäden von Drittanbietern
+verstehen / Trophäenlinks und Leitfäden von Drittanbietern / Inhalt eines Profilarchivs
 
 47  Datumsangaben bei Trophäen und Spielzeit verstehen
 
@@ -1725,7 +1733,8 @@ Im Profilmenü siehst du die Launcher-Version. Ohne Updatequelle erscheint nur d
 Version. Der Link „Reclassified“ öffnet das Projekt-Repository. Ist es privat, melde dich mit
 einem GitHub-Konto an, das darauf zugreifen darf.
 
-Siehe auch · Zertifikate, digitale Signaturen und Dateiprüfung / Veröffentlichung
+Siehe auch · Zertifikate, digitale Signaturen und Dateiprüfung / Veröffentlichung /
+Freiwillige Unterstützung des Autors / Projektpflege und Updates
 
 === Rechte und Bedingungen ===
 
@@ -1762,7 +1771,7 @@ Updates sind kostenlos. Die Unterstützung verleiht keine Rechte am Spiel oder a
 Verbreitung.
 
 Siehe auch · Freiwillige Unterstützung des Autors / Daten, Datenschutz und Netzwerk /
-Internetzugang, Registrierung und Abonnements
+Internetzugang, Registrierung und Abonnements / Fehler eingrenzen und melden
 
 68  Eigennutzung und Weitergabe
 
@@ -1822,7 +1831,7 @@ die Bedingungen der Anbieter. Ihre Nennung bedeutet nicht, dass sie das Projekt
 veröffentlichen oder befürworten.
 
 Siehe auch · Meine Arbeit am Projekt / Herkunft des Codes und Entwicklungswerkzeuge / Daten,
-Datenschutz und Netzwerk
+Datenschutz und Netzwerk / Untersuchte Projekte und ihre Unterschiede
 
 71  Rechte zur Portierung und Verbreitung
 
@@ -1971,7 +1980,8 @@ Zwischensequenzen. Bei Videos in höherer Qualität sollen Sprache und Untertite
 bleiben. Spieler sollen Szenen weiterhin überspringen und zu den Originalvideos zurückkehren
 können. Beide Ideen stehen noch zur Diskussion.
 
-Siehe auch · Rechte an Erweiterungen / Veröffentlichung
+Siehe auch · Rechte an Erweiterungen / Veröffentlichung / Plattformen und Systemanforderungen
+/ Screenshots, Logos, Ton und HUD-Elemente
 
 77  Rechte an Erweiterungen und Bedingungen für die Veröffentlichung
 
@@ -2067,7 +2077,7 @@ möglicherweise nicht aus. Gib eine geänderte Version nicht als Veröffentlichu
 aus.
 
 Siehe auch · Zertifikate, digitale Signaturen und Dateiprüfung / Weitergabe und Pakete von
-Drittanbietern
+Drittanbietern / Projektpflege und Updates
 
 80  Weitergabe und Pakete von Drittanbietern
 
@@ -2085,7 +2095,8 @@ Systemsoftware oder Spielstände Dritter mitzuliefern. Name oder Logo des Projek
 nicht die Echtheit eines Pakets. Die Verantwortung jedes Beteiligten richtet sich nach seinem
 Handeln und dem geltenden Recht.
 
-Siehe auch · Vor Veröffentlichung / Verwendung, Gewährleistung und Haftung
+Siehe auch · Vor Veröffentlichung / Verwendung, Gewährleistung und Haftung / Eigennutzung und
+Weitergabe
 
 81  Verwendung, Gewährleistung und Haftung
 

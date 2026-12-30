@@ -146,7 +146,7 @@ Abbonamento mensile  ·  https://boosty.to/vasyanvc
 Donazione una tantum  ·  https://boosty.to/vasyanvc/donate
 
 Vedi anche · Impostazioni di gioco su PC / Aprire e ridimensionare l’overlay / Profili /
-Ricompilazione statica passo per passo
+Ricompilazione statica passo per passo / Sostegno volontario all’autore
 
 02  Prima di avviare il gioco
 
@@ -159,7 +159,7 @@ seleziona i file corretti nella scheda corrispondente e ripeti la verifica. Poi 
 gli shader sono pronti.
 
 Vedi anche · Primo avvio e personalizzazione / La tua copia del gioco e il software di sistema
-/ Configura gioco / Shader
+/ Configura gioco / Shader / Individuare e segnalare errori
 
 03  Verificare le modifiche durante la partita
 
@@ -177,7 +177,7 @@ precedenti.
 
 Vedi anche · Schermo, audio e monitoraggio durante la partita / Audio, campioni e
 sincronizzazione / Schermo, frequenza dei fotogrammi e campo visivo / Monitoraggio e
-interpretazione delle metriche
+interpretazione delle metriche / Salva, annulla e ripristina
 
 04  Individuare e segnalare errori
 
@@ -240,7 +240,7 @@ Verificheremo l’uso della memoria, la qualità dell’immagine e la risposta d
 seguito decideremo se sviluppare una versione per Wii U.
 
 Vedi anche · Guida all’hardware per Windows / Piano di test per Linux / macOS e Apple Silicon
-/ Nintendo Switch di prima generazione
+/ Nintendo Switch di prima generazione / Modifiche
 
 06  Guida all’hardware per Windows Versione attuale
 
@@ -432,7 +432,7 @@ riconosciuto come beneficenza o dia diritto ad agevolazioni fiscali. Il trattame
 dipende dalle circostanze e dalla legge applicabile.
 
 Vedi anche · Come contribuire / Limiti di avvio / Accesso a Internet, registrazione e
-abbonamenti
+abbonamenti / Dati, privacy e connessioni di rete / Menu principale e procedura di avvio
 
 14  Configurazione del PC con Windows 11 o Windows 10
 
@@ -472,7 +472,8 @@ la compatibilità. Gli aggiornamenti di Project Nativ non vengono applicati auto
 Prima di aggiornare, controlla la versione nel menu del profilo, leggi le note di rilascio ed
 esporta il profilo. Il launcher e il gioco si aggiornano separatamente.
 
-Vedi anche · Aggiornamenti / Versioni pubblicate, codice sorgente e launcher di terze parti
+Vedi anche · Aggiornamenti / Versioni pubblicate, codice sorgente e launcher di terze parti /
+Certificati, firme digitali e verifica dei file / Piattaforme e requisiti
 
 INSTALLAZIONE E REGIONE
 
@@ -523,7 +524,7 @@ a Project Nativ. Le opzioni «Modifiche» e «Native Sync» non sono ancora disp
 L’integrazione con Vita Sync è prevista nella fase dedicata a macOS.
 
 Vedi anche · Primo avvio e personalizzazione / Aprire e ridimensionare l’overlay /
-Aggiornamenti
+Aggiornamenti / Sostegno volontario all’autore / Shader
 
 18  Preparazione del gioco e verifica delle versioni
 
@@ -579,7 +580,7 @@ vuota separata. Mantieni la struttura delle cartelle. Se ottieni un file PKG, se
 launcher. Se il gioco è già estratto, scegli la cartella che contiene direttamente sce_sys.
 Evita di unire cartelle di edizioni diverse.
 
-Vedi anche · Limiti di importazione e file temporanei / Configura gioco
+Vedi anche · Limiti di importazione e file temporanei / Configura gioco / Banca dati
 
 20  Limiti di importazione e file temporanei
 
@@ -597,7 +598,7 @@ percorsi dei file estratti, i tipi di pacchetto e le edizioni. La normale proced
 rimuove la cartella temporanea di preparazione. Questi controlli non garantiscono
 l’autenticità dei contenuti. Usa archivi di provenienza affidabile.
 
-Vedi anche · Banca dati / Configura gioco
+Vedi anche · Banca dati / Configura gioco / Importazione di ZIP, 7z, RAR e PKG
 
 21  Download e installazione del software di sistema
 
@@ -621,7 +622,7 @@ Aggiornamenti separati. L’aggiornamento del software di sistema e quello del g
 funzioni diverse. Installando l’uno non si installa l’altro. Il download del software di
 sistema non include livelli, salvataggi o l’aggiornamento del gioco.
 
-Vedi anche · Configura gioco / Aggiornamenti
+Vedi anche · Configura gioco / Aggiornamenti / Certificati, firme digitali e verifica dei file
 
 22  Lingua del launcher, lingua del gioco e regione
 
@@ -637,7 +638,8 @@ Regione e trasferimenti. Le edizioni si distinguono per regione. Fai una copia d
 prima di trasferire i salvataggi da un’edizione all’altra. Se due versioni hanno una lingua in
 comune, non è detto che una accetti i progressi o l’aggiornamento dell’altra.
 
-Vedi anche · Configura gioco / Profili
+Vedi anche · Configura gioco / Profili / Primo avvio e personalizzazione / Menu principale e
+procedura di avvio
 
 DATI E CACHE
 
@@ -677,7 +679,7 @@ dover elaborare alcune scene la prima volta che vengono mostrate, soprattutto do
 aggiornamento o un ripristino della cache.
 
 Vedi anche · Dalla chiamata di disegno al fotogramma / Come funziona la compilazione degli
-shader / Grafica, filtraggio e nitidezza
+shader / Grafica, filtraggio e nitidezza / Configura gioco / Individuare e segnalare errori
 
 25  Come funziona la compilazione degli shader
 
@@ -838,7 +840,8 @@ Limiti di confronto. L’anteprima permette di esaminare i dettagli di un’imma
 un livello per valutare il movimento, la latenza e gli eventuali rallentamenti. I valori
 nell’anteprima sono esempi e non misurano le prestazioni del tuo PC.
 
-Vedi anche · Grafica, filtraggio e nitidezza / Monitoraggio e interpretazione delle metriche
+Vedi anche · Grafica, filtraggio e nitidezza / Monitoraggio e interpretazione delle metriche /
+Schermo, frequenza dei fotogrammi e campo visivo / Prestazioni e tempo per fotogramma
 
 30  Monitoraggio e interpretazione delle metriche
 
@@ -860,7 +863,7 @@ posizione orizzontale e verticale o imposta la dimensione tra il 75% e il 150%. 
 «Disattivato» per nasconderlo.
 
 Vedi anche · Prestazioni e tempo per fotogramma / Schermo, audio e monitoraggio durante la
-partita / Scelta delle impostazioni dell'immagine
+partita / Scelta delle impostazioni dell'immagine / Individuare e segnalare errori
 
 COMANDI E SUGGERIMENTI
 
@@ -922,7 +925,7 @@ serve un driver o un adattatore compatibile. Un solo Joy-Con non ha una seconda 
 una coppia di Joy-Con riconosciuta come un unico controller.
 
 Vedi anche · Azioni, assegnazioni e icone / Comandi / Scorciatoia dell’overlay e dispositivo
-di input
+di input / Interfaccia (HUD) / Verificare le modifiche durante la partita
 
 33  Editor dell’HUD, preferiti e preimpostazioni
 
@@ -953,6 +956,7 @@ selezionata. L’editor regola la disposizione e l’aspetto degli elementi. Gli
 determinano quando compaiono.
 
 Vedi anche · Eventi dell’HUD e come saltare i filmati / Comandi / Salva, annulla e ripristina
+/ Caratteri del launcher, dell’HUD e dei pulsanti
 
 34  Eventi dell’HUD e come saltare i filmati
 
@@ -1010,7 +1014,8 @@ riprendere la riproduzione. L’altoparlante disattiva l’audio senza interromp
 regolare il volume, trascina il cursore oppure posiziona il puntatore sul controllo del volume
 e gira la rotellina del mouse.
 
-Vedi anche · Schermo, audio e monitoraggio durante la partita / Salva, annulla e ripristina
+Vedi anche · Schermo, audio e monitoraggio durante la partita / Salva, annulla e ripristina /
+Verificare le modifiche durante la partita / Individuare e segnalare errori
 
 === Pannello e impostazioni in gioco ===
 
@@ -1167,7 +1172,7 @@ l’intero profilo selezionato. Se hai un solo profilo, non puoi eliminarlo finc
 un altro.
 
 Vedi anche · Primo avvio e personalizzazione / Contenuto di un archivio del profilo / Cosa
-succede quando azzeri i progressi
+succede quando azzeri i progressi / Banca dati
 
 43  Contenuto di un archivio del profilo
 
@@ -1226,7 +1231,8 @@ Limiti. Alcuni valori si aggiornano solo quando si verificano nuovi eventi di gi
 salvataggi più vecchi possono mancare i contatori necessari per ricostruire la cronologia
 completa. Gli azzeramenti e i risultati modificati possono influire sui confronti.
 
-Vedi anche · Profili / Raccolta e stato dei trofei
+Vedi anche · Profili / Raccolta e stato dei trofei / Come leggere le date dei trofei e il
+tempo di gioco
 
 46  Raccolta e stato dei trofei
 
@@ -1244,7 +1250,7 @@ Nel profilo espandi «Trofei» e seleziona «Tutti i trofei» sotto i gradi. Il 
 destra indica l’obiettivo. Quello a sinistra diventa arancione quando lo raggiungi.
 
 Vedi anche · Progressi e guide ai trofei / Come leggere le date dei trofei e il tempo di gioco
-/ Link ai trofei e guide di terze parti
+/ Link ai trofei e guide di terze parti / Contenuto di un archivio del profilo
 
 47  Come leggere le date dei trofei e il tempo di gioco
 
@@ -1723,7 +1729,8 @@ Nel menu del profilo trovi la versione del launcher. Se manca una fonte di aggio
 appare solo la versione installata. Il link Reclassified apre il repository del progetto. Se è
 privato, accedi con un account GitHub autorizzato.
 
-Vedi anche · Certificati, firme digitali e verifica dei file / Distribuzione
+Vedi anche · Certificati, firme digitali e verifica dei file / Distribuzione / Sostegno
+volontario all’autore / Manutenzione e aggiornamenti del progetto
 
 === Diritti e condizioni ===
 
@@ -1758,7 +1765,7 @@ gratuiti. Sostenere il progetto non ti conferisce diritti sul gioco né ti autor
 distribuirne i materiali.
 
 Vedi anche · Sostegno volontario all’autore / Dati, privacy e connessioni di rete / Accesso a
-Internet, registrazione e abbonamenti
+Internet, registrazione e abbonamenti / Individuare e segnalare errori
 
 68  Uso personale e condivisione
 
@@ -1816,7 +1823,7 @@ statistiche. Le condizioni dei fornitori regolano l’uso degli strumenti di svi
 dell’autore. Citare un fornitore non implica che pubblichi o approvi il progetto.
 
 Vedi anche · Il mio lavoro sul progetto / Provenienza del codice e strumenti di sviluppo /
-Dati, privacy e connessioni di rete
+Dati, privacy e connessioni di rete / Progetti esaminati e relative differenze
 
 71  Diritti di porting e distribuzione
 
@@ -1967,7 +1974,8 @@ Filmati. Per migliorare la qualità dei video dovremo mantenere sincronizzati i 
 sottotitoli, consentire di saltare le scene e offrire la possibilità di tornare ai filmati
 originali. Entrambe le proposte sono ancora in discussione.
 
-Vedi anche · Diritti sulle estensioni / Distribuzione
+Vedi anche · Diritti sulle estensioni / Distribuzione / Piattaforme e requisiti / Screenshot,
+loghi, audio e risorse dell’HUD
 
 77  Diritti sui componenti aggiuntivi e condizioni di pubblicazione
 
@@ -2064,7 +2072,7 @@ originale privo delle tue modifiche potrebbe non essere sufficiente. Non present
 modifica come una versione pubblicata da VasyanVC.
 
 Vedi anche · Certificati, firme digitali e verifica dei file / Distribuzione e pacchetti di
-terze parti
+terze parti / Manutenzione e aggiornamenti del progetto
 
 80  Distribuzione e pacchetti di terze parti
 
@@ -2082,7 +2090,8 @@ giochi, software di sistema o salvataggi di terzi. Il nome o il logo del progett
 garantiscono l’autenticità del pacchetto. La responsabilità di ciascuna parte dipende dalle
 sue azioni e dalla legge applicabile.
 
-Vedi anche · Prima di pubblicare / Utilizzo, garanzie e responsabilità
+Vedi anche · Prima di pubblicare / Utilizzo, garanzie e responsabilità / Uso personale e
+condivisione
 
 81  Utilizzo, garanzie e responsabilità
 

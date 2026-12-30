@@ -153,7 +153,7 @@ Abonnement mensuel  ·  https://boosty.to/vasyanvc
 Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
 Voir aussi · Paramètres de jeu sur PC / Ouvrir et redimensionner la superposition / Profils /
-Les étapes de la recompilation statique
+Les étapes de la recompilation statique / Soutien volontaire à l’auteur
 
 02  Avant le premier lancement
 
@@ -166,7 +166,7 @@ les bons fichiers dans la fiche correspondante et relancez la vérification. Vé
 que les shaders sont prêts.
 
 Voir aussi · Premier lancement et personnalisation / Votre jeu et le logiciel système /
-Préparer le jeu / Shaders
+Préparer le jeu / Shaders / Diagnostiquer et signaler un problème
 
 03  Vérifier les réglages en jeu
 
@@ -182,7 +182,7 @@ modifications dans le lanceur ou restauré d’anciens réglages depuis une arch
 
 Voir aussi · Affichage, son et suivi en jeu / Audio, échantillons et synchronisation /
 Affichage, fréquence d’images et champ de vision / Suivre et interpréter les indicateurs de
-performance
+performance / Enregistrer, annuler et réinitialiser
 
 04  Diagnostiquer et signaler un problème
 
@@ -245,7 +245,7 @@ Nous vérifierons la consommation de mémoire, la qualité de l’image et la r�
 commandes. Nous déciderons ensuite s’il y a lieu de porter le jeu sur Wii U.
 
 Voir aussi · Matériel pour Windows / Tests Linux / macOS et Apple Silicon / Nintendo Switch de
-première génération
+première génération / Mods
 
 06  Matériel pour Windows Version actuelle
 
@@ -437,7 +437,8 @@ politique de confidentialité du service de paiement. Aucun statut caritatif ni 
 n’est garanti. Le traitement juridique dépend des circonstances et du droit applicable.
 
 Voir aussi · Contribuer au projet avec ou sans soutien financier / Limites de lancement /
-Accès à Internet, inscription et abonnements
+Accès à Internet, inscription et abonnements / Données, confidentialité et réseau / Menu
+principal et étapes du lancement
 
 14  Windows 11, Windows 10 et configuration du PC
 
@@ -478,7 +479,8 @@ automatiquement. Avant toute mise à jour, vérifiez la version dans le menu du 
 les notes de version et exportez votre profil. Les mises à jour du lanceur et les correctifs
 du jeu sont publiés séparément.
 
-Voir aussi · Mises à jour / Versions publiées, code source et lanceurs tiers
+Voir aussi · Mises à jour / Versions publiées, code source et lanceurs tiers / Certificats,
+signatures numériques et vérification des fichiers / Plateformes et configuration requise
 
 INSTALLATION ET RÉGION
 
@@ -530,7 +532,7 @@ lien renvoie à Project Nativ. Les options « Modifications » et « Native Sync
 encore disponibles. L’intégration de Vita Sync est prévue lors de la phase macOS.
 
 Voir aussi · Premier lancement et personnalisation / Ouvrir et redimensionner la superposition
-/ Mises à jour
+/ Mises à jour / Soutien volontaire à l’auteur / Shaders
 
 18  Configuration du jeu et vérification des versions
 
@@ -588,7 +590,7 @@ un dossier vide distinct. Conservez l’arborescence. Si vous obtenez un fichier
 sélectionnez-le dans le lanceur. Pour un jeu décompressé, choisissez le dossier qui contient
 directement sce_sys. Ne fusionnez pas les dossiers de différentes éditions.
 
-Voir aussi · Limites d’importation et fichiers temporaires / Préparer le jeu
+Voir aussi · Limites d’importation et fichiers temporaires / Préparer le jeu / Base de données
 
 20  Limites d’importation et fichiers temporaires
 
@@ -607,7 +609,7 @@ chemins obtenus, les types de paquets et les éditions. Le nettoyage habituel su
 dossier de travail temporaire. Ces contrôles ne prouvent pas l’authenticité des contenus.
 Utilisez des archives de source fiable.
 
-Voir aussi · Base de données / Préparer le jeu
+Voir aussi · Base de données / Préparer le jeu / Importer des fichiers ZIP, 7z, RAR et PKG
 
 21  Téléchargement et installation du logiciel système
 
@@ -633,7 +635,8 @@ Mises à jour séparées. Le logiciel système et les mises à jour du jeu ont d
 distinctes. Installer l’un ne met pas l’autre à jour. Le téléchargement du logiciel système ne
 fournit ni niveaux, ni sauvegardes, ni mise à jour du jeu.
 
-Voir aussi · Préparer le jeu / Mises à jour
+Voir aussi · Préparer le jeu / Mises à jour / Certificats, signatures numériques et
+vérification des fichiers
 
 22  Langue du lanceur, langue du jeu et région
 
@@ -650,7 +653,8 @@ Région et transferts. Les éditions se distinguent par leur région. Conservez 
 sauvegardes avant de les transférer d’une édition à une autre. Une langue commune ne garantit
 pas la compatibilité de votre progression ou de votre mise à jour avec une autre version.
 
-Voir aussi · Préparer le jeu / Profils
+Voir aussi · Préparer le jeu / Profils / Premier lancement et personnalisation / Menu
+principal et étapes du lancement
 
 DONNÉES ET CACHE
 
@@ -691,7 +695,7 @@ certaines scènes lors de la première utilisation, en particulier après une mi
 réinitialisation du cache.
 
 Voir aussi · De la commande de rendu à l’image / Comment fonctionne la compilation des shaders
-/ Graphismes, filtrage et netteté
+/ Graphismes, filtrage et netteté / Préparer le jeu / Diagnostiquer et signaler un problème
 
 25  Comment fonctionne la compilation des shaders
 
@@ -853,7 +857,8 @@ niveau pour juger les mouvements, la latence et les ralentissements ponctuels. L
 l’aperçu ne mesurent pas les performances de votre PC.
 
 Voir aussi · Graphismes, filtrage et netteté / Suivre et interpréter les indicateurs de
-performance
+performance / Affichage, fréquence d’images et champ de vision / Performances et temps de
+rendu par image
 
 30  Suivre et interpréter les indicateurs de performance
 
@@ -875,7 +880,7 @@ Surveillance », réglez sa position horizontale et verticale ou sa taille (75 �
 Choisissez « Désactivé » pour le masquer.
 
 Voir aussi · Performances et temps de rendu par image / Affichage, son et suivi en jeu / Choix
-des paramètres d’image
+des paramètres d’image / Diagnostiquer et signaler un problème
 
 COMMANDES ET INDICATIONS À L’ÉCRAN
 
@@ -938,7 +943,7 @@ pilote ou un adaptateur compatible. Un Joy-Con ne possède qu’un stick. Pour e
 utilisez une paire de Joy-Con reconnue comme une seule manette.
 
 Voir aussi · Actions, affectations et icônes / Commandes / Raccourci de la superposition et
-périphérique d’entrée
+périphérique d’entrée / Interface (HUD) / Vérifier les réglages en jeu
 
 33  Éditeur du HUD, favoris et préréglages
 
@@ -969,7 +974,7 @@ Vérifiez le préréglage sélectionné avant de le réinitialiser. L’éditeur
 et l’apparence des éléments. Les événements du jeu déterminent quand ils apparaissent.
 
 Voir aussi · Événements du HUD et commande pour passer les vidéos / Commandes / Enregistrer,
-annuler et réinitialiser
+annuler et réinitialiser / Polices du lanceur, du HUD et des boutons
 
 34  Événements du HUD et commande pour passer les vidéos
 
@@ -1028,7 +1033,8 @@ La musique du lanceur a son propre volume. Cliquez sur le disque pour suspendre 
 la lecture. Le haut-parleur coupe le son sans interrompre la lecture. Pour régler le volume,
 faites glisser le curseur ou placez le pointeur sur la commande et tournez la molette.
 
-Voir aussi · Affichage, son et suivi en jeu / Enregistrer, annuler et réinitialiser
+Voir aussi · Affichage, son et suivi en jeu / Enregistrer, annuler et réinitialiser / Vérifier
+les réglages en jeu / Diagnostiquer et signaler un problème
 
 === Superposition et réglages en jeu ===
 
@@ -1192,7 +1198,7 @@ suppression efface tout le profil sélectionné. Créez un autre profil avant de
 dernier.
 
 Voir aussi · Premier lancement et personnalisation / Contenu d’une archive de profil / Effets
-de la réinitialisation de la progression
+de la réinitialisation de la progression / Base de données
 
 43  Contenu d’une archive de profil
 
@@ -1253,7 +1259,8 @@ sauvegardes ne contiennent pas toujours les compteurs nécessaires pour reconsti
 l’historique. La réinitialisation ou la modification des résultats peut fausser les
 comparaisons.
 
-Voir aussi · Profils / Collection et état des trophées
+Voir aussi · Profils / Collection et état des trophées / Comprendre les dates d’obtention des
+trophées et le temps de jeu
 
 46  Collection et état des trophées
 
@@ -1272,7 +1279,8 @@ bilan par grade. Le nombre orange à droite indique l’objectif. Le nombre de g
 orange quand vous l’atteignez.
 
 Voir aussi · Progression et guides des trophées / Comprendre les dates d’obtention des
-trophées et le temps de jeu / Liens vers les trophées et guides externes
+trophées et le temps de jeu / Liens vers les trophées et guides externes / Contenu d’une
+archive de profil
 
 47  Comprendre les dates d’obtention des trophées et le temps de jeu
 
@@ -1765,7 +1773,8 @@ Le menu du profil indique la version du lanceur. Sans source de mise à jour, se
 installée apparaît. Le lien Reclassified ouvre le dépôt du projet. Si celui-ci est privé,
 connectez-vous avec un compte GitHub autorisé.
 
-Voir aussi · Certificats, signatures numériques et vérification des fichiers / Diffusion
+Voir aussi · Certificats, signatures numériques et vérification des fichiers / Diffusion /
+Soutien volontaire à l’auteur / Maintenance et mises à jour du projet
 
 === Droits et conditions ===
 
@@ -1800,7 +1809,7 @@ Vous pouvez soutenir le développeur sur Boosty. L’installation, les réglages
 jour sont gratuits. Ce soutien ne confère aucun droit sur le jeu ni sur sa distribution.
 
 Voir aussi · Soutien volontaire à l’auteur / Données, confidentialité et réseau / Accès à
-Internet, inscription et abonnements
+Internet, inscription et abonnements / Diagnostiquer et signaler un problème
 
 68  Usage privé et partage
 
@@ -1862,7 +1871,7 @@ l’auteur est soumise aux conditions des fournisseurs. Leur mention n’impliqu
 participation à la publication ni aucune approbation du projet.
 
 Voir aussi · Mon travail sur le projet / Origine du code et outils de développement / Données,
-confidentialité et réseau
+confidentialité et réseau / Projets étudiés et différences entre eux
 
 71  Droits de portage et de diffusion
 
@@ -2015,7 +2024,8 @@ Cinématiques. Pour améliorer la qualité des vidéos, il faudra préserver la 
 dialogues et des sous-titres, permettre de passer les scènes et proposer un retour aux vidéos
 d’origine. Ces deux pistes restent à l’étude.
 
-Voir aussi · Droits sur les extensions / Diffusion
+Voir aussi · Droits sur les extensions / Diffusion / Plateformes et configuration requise /
+Captures d’écran, logos, sons et éléments du HUD
 
 77  Droits sur les extensions et conditions de publication
 
@@ -2113,7 +2123,7 @@ correspondant. Une archive du projet d’origine qui ne contient pas vos modific
 insuffisante. Ne présentez pas une version modifiée comme une publication de VasyanVC.
 
 Voir aussi · Certificats, signatures numériques et vérification des fichiers / Distribution et
-paquets tiers
+paquets tiers / Maintenance et mises à jour du projet
 
 80  Distribution et paquets tiers
 
@@ -2130,7 +2140,8 @@ Paquets tiers. L’auteur de Reclassified n’autorise pas l’inclusion de jeux
 système ou de sauvegardes de tiers. Le nom ou le logo du projet ne garantit pas l’authenticité
 d’un paquet. La responsabilité de chaque partie dépend de ses actes et du droit applicable.
 
-Voir aussi · Avant publication / Utilisation, garanties et responsabilité
+Voir aussi · Avant publication / Utilisation, garanties et responsabilité / Usage privé et
+partage
 
 81  Utilisation, garanties et responsabilité
 

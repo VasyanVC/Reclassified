@@ -1,6 +1,6 @@
 # 🧭 <picture><img src="marks/reclassified.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Reclassified guides
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select language · English</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../i18n/ru/docs/README.md"><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="README.md"><img src="marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/de/docs/README.md"><img src="marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/fr/docs/README.md"><img src="marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/es/docs/README.md"><img src="marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/it/docs/README.md"><img src="marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/pl/docs/README.md"><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/ja/docs/README.md"><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Select a language</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../i18n/ru/docs/README.md"><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="README.md"><img src="marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/de/docs/README.md"><img src="marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/fr/docs/README.md"><img src="marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/es/docs/README.md"><img src="marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/it/docs/README.md"><img src="marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/pl/docs/README.md"><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../i18n/ja/docs/README.md"><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../README.md"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Guides</sub></p>
 
@@ -14,6 +14,26 @@
 | 🐞 I ran into a problem | [Find the symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Check existing reports](Reports.md#find-an-existing-report) · [Choose a form](../SUPPORT.md#choose-an-issue-form) |
 
 [📖 Launcher help](Information.md) · [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
+
+<details>
+<summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>
+
+Open Information in the launcher and choose a section, or follow a link below to read the same topic here.
+
+| Launcher section | Practical guides |
+| --- | --- |
+| 🚀 <a href="guide/en.md#01-overview-and-first-steps">01 Overview and first steps</a> | <a href="Installation.md">From your <picture><img src="marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita copy to first launch</a> · <a href="../SUPPORT.md">Support</a> |
+| 🖥️ <a href="guide/en.md#02-compatibility-and-performance">02 Compatibility and performance</a> | <a href="Performance.md">Performance and resource use</a> · <a href="ROADMAP.md">Development roadmap</a> |
+| 📦 <a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a> | <a href="Editions.md">Edition guide</a> · <a href="Setup.md">First launch by edition</a> |
+| 🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> | <a href="PLAYER.md">Player guide</a> · <a href="Comparison.md">Performance and regression testing</a> |
+| 🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> | <a href="PLAYER.md">Player guide</a> · <a href="../SUPPORT.md">Support</a> |
+| 👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> | <a href="Profiles.md">Profiles, saves and trophies</a> · <a href="Reports.md">Report a problem</a> |
+| 🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> | <a href="Projects.md">Project guide</a> · <a href="AI.md">AI disclosure</a> |
+| ⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> | <a href="TECHNOLOGY.md">From <picture><img src="marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita to <picture><img src="windows-mini.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> · <a href="../SECURITY.md">Security policy</a> |
+| ⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> | <a href="Rights.md">Rights and distribution</a> · <a href="../CONTRIBUTING.md">Documentation feedback</a> |
+| 📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> | <a href="Notices.md">Component notices</a> · <a href="Rights.md">Rights and distribution</a> |
+
+</details>
 
 ## First launch
 

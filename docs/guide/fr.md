@@ -1,6 +1,6 @@
 # Reclassified · Informations
 
-<table align="center"><thead><tr><th colspan="8" align="center">🌐 Choisir la langue · Français</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
+<table align="center"><thead><tr><th colspan="8" align="center">🌐 Choisir une langue</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="ru.md"><img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="en.md"><img src="../marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="de.md"><img src="../marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="fr.md"><img src="../marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="es.md"><img src="../marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="it.md"><img src="../marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="pl.md"><img src="../marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="ja.md"><img src="../marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="../../i18n/fr/README.md">🏠&nbsp;Projet</a> · <a href="#sommaire">📑&nbsp;Sommaire</a> · <a href="../../i18n/fr/docs/ROADMAP.md#ordre-des-portages">🗺️&nbsp;Feuille de route</a> · <a href="../../i18n/fr/docs/README.md">🧭&nbsp;Tous les guides</a></sub></p>
 
@@ -62,6 +62,8 @@
 
 ## 01 Vue d’ensemble et premiers pas
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Installation.md">De votre exemplaire du jeu sur <picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita au premier lancement</a> · <a href="../../i18n/fr/SUPPORT.md">Assistance</a></sub>
+
 ### Différences entre la version PC et le jeu original sur PS Vita
 
 <p><strong>Le jeu original.</strong> Sur <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le multijoueur est prévu, mais reste indisponible sur PC.</p>
@@ -104,7 +106,7 @@
 
 <p><strong>Soutenir le projet.</strong> Ouvrez la page <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> via le lien ou le code QR. Vous pouvez souscrire un <a href="https://boosty.to/vasyanvc">abonnement mensuel</a> ou faire un <a href="https://boosty.to/vasyanvc/donate">don ponctuel</a>. Le mur des soutiens affiche les pseudos des abonnés par grade. Pour les <a href="https://boosty.to/vasyanvc/donate">dons ponctuels</a>, il indique le pseudo et le montant en roubles.</p>
 
-<sub>Voir aussi · <a href="#paramètres-de-jeu-sur-pc">Paramètres de jeu sur PC</a> · <a href="#ouvrir-et-redimensionner-la-superposition">Ouvrir et redimensionner la superposition</a> · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#les-étapes-de-la-recompilation-statique">Les étapes de la recompilation statique</a></sub>
+<sub>Voir aussi · <a href="#paramètres-de-jeu-sur-pc">Paramètres de jeu sur PC</a> · <a href="#ouvrir-et-redimensionner-la-superposition">Ouvrir et redimensionner la superposition</a> · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#les-étapes-de-la-recompilation-statique">Les étapes de la recompilation statique</a> · <a href="#soutien-volontaire-à-lauteur">Soutien volontaire à l’auteur</a></sub>
 
 ### Avant le premier lancement
 
@@ -112,7 +114,7 @@
 
 <p>Vérifiez séparément les fichiers du jeu et le logiciel système. En cas d’échec, sélectionnez les bons fichiers dans la fiche correspondante et relancez la vérification. Vérifiez ensuite que les shaders sont prêts.</p>
 
-<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#votre-jeu-et-le-logiciel-système">Votre jeu et le logiciel système</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#shaders-cache-et-préparation-au-lancement">Shaders</a></sub>
+<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#votre-jeu-et-le-logiciel-système">Votre jeu et le logiciel système</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#shaders-cache-et-préparation-au-lancement">Shaders</a> · <a href="#diagnostiquer-et-signaler-un-problème">Diagnostiquer et signaler un problème</a></sub>
 
 ### Vérifier les réglages en jeu
 
@@ -122,7 +124,7 @@
 
 <p>Dans le lanceur, rouvrez le même profil. En cas d’écart, vérifiez si vous avez enregistré les modifications dans le lanceur ou restauré d’anciens réglages depuis une archive.</p>
 
-<sub>Voir aussi · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#audio-échantillons-et-synchronisation">Audio, échantillons et synchronisation</a> · <a href="#affichage-fréquence-dimages-et-champ-de-vision">Affichage, fréquence d’images et champ de vision</a> · <a href="#suivre-et-interpréter-les-indicateurs-de-performance">Suivre et interpréter les indicateurs de performance</a></sub>
+<sub>Voir aussi · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#audio-échantillons-et-synchronisation">Audio, échantillons et synchronisation</a> · <a href="#affichage-fréquence-dimages-et-champ-de-vision">Affichage, fréquence d’images et champ de vision</a> · <a href="#suivre-et-interpréter-les-indicateurs-de-performance">Suivre et interpréter les indicateurs de performance</a> · <a href="#enregistrer-annuler-et-réinitialiser">Enregistrer, annuler et réinitialiser</a></sub>
 
 ### Diagnostiquer et signaler un problème
 
@@ -137,6 +139,8 @@
 ↑ [Sommaire](#sommaire)
 
 ## 02 Compatibilité et performances
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Performance.md">Performances et utilisation des ressources</a> · <a href="../../i18n/fr/docs/ROADMAP.md">Feuille de route du développement</a></sub>
 
 <sub><b>Configuration requise</b></sub>
 
@@ -160,7 +164,7 @@
 
 <p><strong>Phase 3.</strong> Sur la <picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch d’origine, nous comparerons les modes portable et téléviseur. Nous vérifierons la consommation de mémoire, la qualité de l’image et la réactivité des commandes. Nous déciderons ensuite s’il y a lieu de porter le jeu sur <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<sub>Voir aussi · <a href="#matériel-pour-windows">Matériel pour Windows</a> · <a href="#tests-linux">Tests Linux</a> · <a href="#macos-et-apple-silicon">macOS et Apple Silicon</a> · <a href="#nintendo-switch-de-première-génération">Nintendo Switch de première génération</a></sub>
+<sub>Voir aussi · <a href="#matériel-pour-windows">Matériel pour Windows</a> · <a href="#tests-linux">Tests Linux</a> · <a href="#macos-et-apple-silicon">macOS et Apple Silicon</a> · <a href="#nintendo-switch-de-première-génération">Nintendo Switch de première génération</a> · <a href="#modifications-et-optimisation">Mods</a></sub>
 
 ### Matériel pour Windows
 
@@ -234,6 +238,8 @@
 
 ## 03 Configuration et lancement
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Editions.md">Guide des éditions</a> · <a href="../../i18n/fr/docs/Setup.md">Premier lancement par édition</a></sub>
+
 <sub><b>Premiers pas</b></sub>
 
 ### Premier lancement et personnalisation
@@ -288,7 +294,7 @@
 
 <p>Paiements. Le lanceur n’accepte aucun paiement et ne demande aucune donnée de paiement. Avant tout versement, vérifiez le bénéficiaire, les frais, les règles de remboursement et la politique de confidentialité du service de paiement. Aucun statut caritatif ni avantage fiscal n’est garanti. Le traitement juridique dépend des circonstances et du droit applicable.</p>
 
-<sub>Voir aussi · <a href="#contribuer-au-projet-avec-ou-sans-soutien-financier">Contribuer au projet avec ou sans soutien financier</a> · <a href="#objectifs-et-diffusion-du-projet">Limites de lancement</a> · <a href="#accès-à-internet-inscription-et-abonnements">Accès à Internet, inscription et abonnements</a></sub>
+<sub>Voir aussi · <a href="#contribuer-au-projet-avec-ou-sans-soutien-financier">Contribuer au projet avec ou sans soutien financier</a> · <a href="#objectifs-et-diffusion-du-projet">Limites de lancement</a> · <a href="#accès-à-internet-inscription-et-abonnements">Accès à Internet, inscription et abonnements</a> · <a href="#données-confidentialité-et-réseau">Données, confidentialité et réseau</a> · <a href="#menu-principal-et-étapes-du-lancement">Menu principal et étapes du lancement</a></sub>
 
 ### Windows 11, Windows 10 et configuration du PC
 
@@ -310,7 +316,7 @@
 
 <p>Processus de publication. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> sélectionne les modifications à intégrer à <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> et vérifie leur compatibilité. Les mises à jour de <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> ne s’appliquent pas automatiquement. Avant toute mise à jour, vérifiez la version dans le menu du profil, lisez les notes de version et exportez votre profil. Les mises à jour du lanceur et les correctifs du jeu sont publiés séparément.</p>
 
-<sub>Voir aussi · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a> · <a href="#versions-publiées-code-source-et-lanceurs-tiers">Versions publiées, code source et lanceurs tiers</a></sub>
+<sub>Voir aussi · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a> · <a href="#versions-publiées-code-source-et-lanceurs-tiers">Versions publiées, code source et lanceurs tiers</a> · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a> · <a href="#plateformes-et-configuration-requise">Plateformes et configuration requise</a></sub>
 
 <sub><b>Installation et région</b></sub>
 
@@ -336,7 +342,7 @@
 
 <p>Liens et disponibilité. Les trois codes QR en haut de page ouvrent le profil <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, le dépôt <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> et la page <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> de l’auteur. En bas du menu principal, un lien renvoie à <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Les options « Modifications » et « Native Sync » ne sont pas encore disponibles. L’intégration de <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync est prévue lors de la phase <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS.</p>
 
-<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#ouvrir-et-redimensionner-la-superposition">Ouvrir et redimensionner la superposition</a> · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a></sub>
+<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#ouvrir-et-redimensionner-la-superposition">Ouvrir et redimensionner la superposition</a> · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a> · <a href="#soutien-volontaire-à-lauteur">Soutien volontaire à l’auteur</a> · <a href="#shaders-cache-et-préparation-au-lancement">Shaders</a></sub>
 
 ### Configuration du jeu et vérification des versions
 
@@ -364,7 +370,7 @@
 
 <p>Extraction manuelle. Ouvrez votre archive dans <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, choisissez « Extraire » et sélectionnez un dossier vide distinct. Conservez l’arborescence. Si vous obtenez un fichier PKG, sélectionnez-le dans le lanceur. Pour un jeu décompressé, choisissez le dossier qui contient directement sce_sys. Ne fusionnez pas les dossiers de différentes éditions.</p>
 
-<sub>Voir aussi · <a href="#limites-dimportation-et-fichiers-temporaires">Limites d’importation et fichiers temporaires</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a></sub>
+<sub>Voir aussi · <a href="#limites-dimportation-et-fichiers-temporaires">Limites d’importation et fichiers temporaires</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#base-de-données-fichiers-de-travail-et-sauvegardes">Base de données</a></sub>
 
 ### Limites d’importation et fichiers temporaires
 
@@ -374,7 +380,7 @@
 
 <p>Après l’extraction. L’extraction est limitée à cinq minutes. Le lanceur vérifie ensuite les chemins obtenus, les types de paquets et les éditions. Le nettoyage habituel supprime le dossier de travail temporaire. Ces contrôles ne prouvent pas l’authenticité des contenus. Utilisez des archives de source fiable.</p>
 
-<sub>Voir aussi · <a href="#base-de-données-fichiers-de-travail-et-sauvegardes">Base de données</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a></sub>
+<sub>Voir aussi · <a href="#base-de-données-fichiers-de-travail-et-sauvegardes">Base de données</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#importer-des-fichiers-zip-7z-rar-et-pkg">Importer des fichiers ZIP, <picture><img src="../marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR et PKG</a></sub>
 
 ### Téléchargement et installation du logiciel système
 
@@ -388,7 +394,7 @@
 
 <p>Mises à jour séparées. Le logiciel système et les mises à jour du jeu ont des fonctions distinctes. Installer l’un ne met pas l’autre à jour. Le téléchargement du logiciel système ne fournit ni niveaux, ni sauvegardes, ni mise à jour du jeu.</p>
 
-<sub>Voir aussi · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a></sub>
+<sub>Voir aussi · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#mises-à-jour-téléchargements-et-sites-externes">Mises à jour</a> · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a></sub>
 
 ### Langue du lanceur, langue du jeu et région
 
@@ -398,7 +404,7 @@
 
 <p>Région et transferts. Les éditions se distinguent par leur région. Conservez une copie de vos sauvegardes avant de les transférer d’une édition à une autre. Une langue commune ne garantit pas la compatibilité de votre progression ou de votre mise à jour avec une autre version.</p>
 
-<sub>Voir aussi · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#profils-archives-et-réinitialisation">Profils</a></sub>
+<sub>Voir aussi · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#menu-principal-et-étapes-du-lancement">Menu principal et étapes du lancement</a></sub>
 
 <sub><b>Données et cache</b></sub>
 
@@ -420,7 +426,7 @@
 
 <p>Délais au premier lancement. Même après la préparation, le pilote peut avoir besoin de traiter certaines scènes lors de la première utilisation, en particulier après une mise à jour ou une réinitialisation du cache.</p>
 
-<sub>Voir aussi · <a href="#de-la-commande-de-rendu-à-limage">De la commande de rendu à l’image</a> · <a href="#comment-fonctionne-la-compilation-des-shaders">Comment fonctionne la compilation des shaders</a> · <a href="#graphismes-filtrage-et-netteté">Graphismes, filtrage et netteté</a></sub>
+<sub>Voir aussi · <a href="#de-la-commande-de-rendu-à-limage">De la commande de rendu à l’image</a> · <a href="#comment-fonctionne-la-compilation-des-shaders">Comment fonctionne la compilation des shaders</a> · <a href="#graphismes-filtrage-et-netteté">Graphismes, filtrage et netteté</a> · <a href="#configuration-du-jeu-et-vérification-des-versions">Préparer le jeu</a> · <a href="#diagnostiquer-et-signaler-un-problème">Diagnostiquer et signaler un problème</a></sub>
 
 ### Comment fonctionne la compilation des shaders
 
@@ -439,6 +445,8 @@
 ↑ [Sommaire](#sommaire)
 
 ## 04 Paramètres de jeu sur PC
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/PLAYER.md">Guide du joueur</a> · <a href="../../i18n/fr/docs/Comparison.md">Tests de performances et de régression</a></sub>
 
 <sub><b>Image et performances</b></sub>
 
@@ -506,7 +514,7 @@
 
 <p>Limites de la comparaison. L’aperçu permet d’examiner les détails d’une image fixe. Lancez un niveau pour juger les mouvements, la latence et les ralentissements ponctuels. Les valeurs de l’aperçu ne mesurent pas les performances de votre PC.</p>
 
-<sub>Voir aussi · <a href="#graphismes-filtrage-et-netteté">Graphismes, filtrage et netteté</a> · <a href="#suivre-et-interpréter-les-indicateurs-de-performance">Suivre et interpréter les indicateurs de performance</a></sub>
+<sub>Voir aussi · <a href="#graphismes-filtrage-et-netteté">Graphismes, filtrage et netteté</a> · <a href="#suivre-et-interpréter-les-indicateurs-de-performance">Suivre et interpréter les indicateurs de performance</a> · <a href="#affichage-fréquence-dimages-et-champ-de-vision">Affichage, fréquence d’images et champ de vision</a> · <a href="#performances-et-temps-de-rendu-par-image">Performances et temps de rendu par image</a></sub>
 
 ### Suivre et interpréter les indicateurs de performance
 
@@ -518,7 +526,7 @@
 
 <p>Si le compteur masque la mini-carte, ouvrez « Affichage » dans la superposition. Dans « Surveillance », réglez sa position horizontale et verticale ou sa taille (75 à 150 %). Choisissez « Désactivé » pour le masquer.</p>
 
-<sub>Voir aussi · <a href="#performances-et-temps-de-rendu-par-image">Performances et temps de rendu par image</a> · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#choix-des-paramètres-dimage">Choix des paramètres d’image</a></sub>
+<sub>Voir aussi · <a href="#performances-et-temps-de-rendu-par-image">Performances et temps de rendu par image</a> · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#choix-des-paramètres-dimage">Choix des paramètres d’image</a> · <a href="#diagnostiquer-et-signaler-un-problème">Diagnostiquer et signaler un problème</a></sub>
 
 <sub><b>Commandes et indications à l’écran</b></sub>
 
@@ -550,7 +558,7 @@
 
 <p>Chaque nom désigne une famille de dispositions. Les axes, boutons et capteurs disponibles dépendent de la détection par <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> et <a href="https://github.com/libsdl-org/SDL">SDL</a>. Pour la manette <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller, il faut un pilote ou un adaptateur compatible. Un <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> ne possède qu’un stick. Pour en avoir deux, utilisez une paire de <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> reconnue comme une seule manette.</p>
 
-<sub>Voir aussi · <a href="#actions-affectations-et-icônes">Actions, affectations et icônes</a> · <a href="#clavier-souris-et-indications-de-commandes">Commandes</a> · <a href="#raccourci-de-la-superposition-et-périphérique-dentrée">Raccourci de la superposition et périphérique d’entrée</a></sub>
+<sub>Voir aussi · <a href="#actions-affectations-et-icônes">Actions, affectations et icônes</a> · <a href="#clavier-souris-et-indications-de-commandes">Commandes</a> · <a href="#raccourci-de-la-superposition-et-périphérique-dentrée">Raccourci de la superposition et périphérique d’entrée</a> · <a href="#éditeur-du-hud-favoris-et-préréglages">Interface (HUD)</a> · <a href="#vérifier-les-réglages-en-jeu">Vérifier les réglages en jeu</a></sub>
 
 ### Éditeur du HUD, favoris et préréglages
 
@@ -566,7 +574,7 @@
 
 <p>Enregistrement. Enregistrez une autre disposition dans votre profil en lui donnant un nom. Vérifiez le préréglage sélectionné avant de le réinitialiser. L’éditeur règle la disposition et l’apparence des éléments. Les événements du jeu déterminent quand ils apparaissent.</p>
 
-<sub>Voir aussi · <a href="#événements-du-hud-et-commande-pour-passer-les-vidéos">Événements du HUD et commande pour passer les vidéos</a> · <a href="#clavier-souris-et-indications-de-commandes">Commandes</a> · <a href="#enregistrer-annuler-et-réinitialiser">Enregistrer, annuler et réinitialiser</a></sub>
+<sub>Voir aussi · <a href="#événements-du-hud-et-commande-pour-passer-les-vidéos">Événements du HUD et commande pour passer les vidéos</a> · <a href="#clavier-souris-et-indications-de-commandes">Commandes</a> · <a href="#enregistrer-annuler-et-réinitialiser">Enregistrer, annuler et réinitialiser</a> · <a href="#polices-du-lanceur-du-hud-et-des-boutons">Polices du lanceur, du HUD et des boutons</a></sub>
 
 ### Événements du HUD et commande pour passer les vidéos
 
@@ -600,11 +608,13 @@
 
 <p>La musique du lanceur a son propre volume. Cliquez sur le disque pour suspendre ou reprendre la lecture. Le haut-parleur coupe le son sans interrompre la lecture. Pour régler le volume, faites glisser le curseur ou placez le pointeur sur la commande et tournez la molette.</p>
 
-<sub>Voir aussi · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#enregistrer-annuler-et-réinitialiser">Enregistrer, annuler et réinitialiser</a></sub>
+<sub>Voir aussi · <a href="#affichage-son-et-suivi-en-jeu">Affichage, son et suivi en jeu</a> · <a href="#enregistrer-annuler-et-réinitialiser">Enregistrer, annuler et réinitialiser</a> · <a href="#vérifier-les-réglages-en-jeu">Vérifier les réglages en jeu</a> · <a href="#diagnostiquer-et-signaler-un-problème">Diagnostiquer et signaler un problème</a></sub>
 
 ↑ [Sommaire](#sommaire)
 
 ## 05 Superposition et réglages en jeu
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/PLAYER.md">Guide du joueur</a> · <a href="../../i18n/fr/SUPPORT.md">Assistance</a></sub>
 
 <sub><b>Accès et commandes</b></sub>
 
@@ -682,6 +692,8 @@
 
 ## 06 Profil et progression
 
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Profiles.md">Profils, sauvegardes et trophées</a> · <a href="../../i18n/fr/docs/Reports.md">Signaler un problème</a></sub>
+
 <sub><b>Sauvegardes</b></sub>
 
 ### Profils, archives et réinitialisation
@@ -696,7 +708,7 @@
 
 <p>Réinitialiser et supprimer. La réinitialisation de la progression concerne les résultats et les trophées. Réinitialisez les paramètres individuels dans leurs menus respectifs. La suppression efface tout le profil sélectionné. Créez un autre profil avant de supprimer le dernier.</p>
 
-<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#contenu-dune-archive-de-profil">Contenu d’une archive de profil</a> · <a href="#effets-de-la-réinitialisation-de-la-progression">Effets de la réinitialisation de la progression</a></sub>
+<sub>Voir aussi · <a href="#premier-lancement-et-personnalisation">Premier lancement et personnalisation</a> · <a href="#contenu-dune-archive-de-profil">Contenu d’une archive de profil</a> · <a href="#effets-de-la-réinitialisation-de-la-progression">Effets de la réinitialisation de la progression</a> · <a href="#base-de-données-fichiers-de-travail-et-sauvegardes">Base de données</a></sub>
 
 ### Contenu d’une archive de profil
 
@@ -730,7 +742,7 @@
 
 <p>Limites. Certaines valeurs nécessitent de nouveaux événements en jeu. Les anciennes sauvegardes ne contiennent pas toujours les compteurs nécessaires pour reconstituer tout l’historique. La réinitialisation ou la modification des résultats peut fausser les comparaisons.</p>
 
-<sub>Voir aussi · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#collection-et-état-des-trophées">Collection et état des trophées</a></sub>
+<sub>Voir aussi · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#collection-et-état-des-trophées">Collection et état des trophées</a> · <a href="#comprendre-les-dates-dobtention-des-trophées-et-le-temps-de-jeu">Comprendre les dates d’obtention des trophées et le temps de jeu</a></sub>
 
 ### Collection et état des trophées
 
@@ -742,7 +754,7 @@
 
 <p>Dans votre profil, dépliez la fiche « Trophées » et sélectionnez « Tous les trophées » sous le bilan par grade. Le nombre orange à droite indique l’objectif. Le nombre de gauche devient orange quand vous l’atteignez.</p>
 
-<sub>Voir aussi · <a href="#progression-et-guides-des-trophées">Progression et guides des trophées</a> · <a href="#comprendre-les-dates-dobtention-des-trophées-et-le-temps-de-jeu">Comprendre les dates d’obtention des trophées et le temps de jeu</a> · <a href="#liens-vers-les-trophées-et-guides-externes">Liens vers les trophées et guides externes</a></sub>
+<sub>Voir aussi · <a href="#progression-et-guides-des-trophées">Progression et guides des trophées</a> · <a href="#comprendre-les-dates-dobtention-des-trophées-et-le-temps-de-jeu">Comprendre les dates d’obtention des trophées et le temps de jeu</a> · <a href="#liens-vers-les-trophées-et-guides-externes">Liens vers les trophées et guides externes</a> · <a href="#contenu-dune-archive-de-profil">Contenu d’une archive de profil</a></sub>
 
 ### Comprendre les dates d’obtention des trophées et le temps de jeu
 
@@ -797,6 +809,8 @@
 ↑ [Sommaire](#sommaire)
 
 ## 07 Mon travail sur le projet
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Projects.md">Guide du projet</a> · <a href="../../i18n/fr/docs/AI.md">Utilisation de l’IA</a></sub>
 
 ### Mon travail sur le projet
 
@@ -901,6 +915,8 @@
 ↑ [Sommaire](#sommaire)
 
 ## 08 Technologie et données
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/TECHNOLOGY.md">De la <picture><img src="../marks/playstationvita.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;PS Vita à <picture><img src="../windows-mini.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> · <a href="../../i18n/fr/SECURITY.md">Politique de sécurité</a></sub>
 
 <sub><b>Du code à l’image</b></sub>
 
@@ -1054,11 +1070,13 @@
 
 <p>Le menu du profil indique la version du lanceur. Sans source de mise à jour, seule la version installée apparaît. Le lien <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> ouvre le dépôt du projet. Si celui-ci est privé, connectez-vous avec un compte <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> autorisé.</p>
 
-<sub>Voir aussi · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a> · <a href="#publication-en-dehors-de-github">Diffusion</a></sub>
+<sub>Voir aussi · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a> · <a href="#publication-en-dehors-de-github">Diffusion</a> · <a href="#soutien-volontaire-à-lauteur">Soutien volontaire à l’auteur</a> · <a href="#maintenance-et-mises-à-jour-du-projet">Maintenance et mises à jour du projet</a></sub>
 
 ↑ [Sommaire](#sommaire)
 
 ## 09 Droits et conditions
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Rights.md">Droits et distribution</a> · <a href="../../i18n/fr/CONTRIBUTING.md">Commentaires sur la documentation</a></sub>
 
 <sub><b>Questions pratiques</b></sub>
 
@@ -1078,7 +1096,7 @@
 
 <p>Vous pouvez soutenir le développeur sur <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. L’installation, les réglages et les mises à jour sont gratuits. Ce soutien ne confère aucun droit sur le jeu ni sur sa distribution.</p>
 
-<sub>Voir aussi · <a href="#soutien-volontaire-à-lauteur">Soutien volontaire à l’auteur</a> · <a href="#données-confidentialité-et-réseau">Données, confidentialité et réseau</a> · <a href="#accès-à-internet-inscription-et-abonnements">Accès à Internet, inscription et abonnements</a></sub>
+<sub>Voir aussi · <a href="#soutien-volontaire-à-lauteur">Soutien volontaire à l’auteur</a> · <a href="#données-confidentialité-et-réseau">Données, confidentialité et réseau</a> · <a href="#accès-à-internet-inscription-et-abonnements">Accès à Internet, inscription et abonnements</a> · <a href="#diagnostiquer-et-signaler-un-problème">Diagnostiquer et signaler un problème</a></sub>
 
 ### Usage privé et partage
 
@@ -1110,7 +1128,7 @@
 
 <p>Données et accès. Pour jouer, vous n’avez besoin d’aucun modèle d’IA, d’aucune clé API ni d’aucun compte auprès de ces services. Le lanceur ne leur transmet ni commandes de manette, ni profils, ni sauvegardes, ni statistiques. L’utilisation des outils de développement par l’auteur est soumise aux conditions des fournisseurs. Leur mention n’implique aucune participation à la publication ni aucune approbation du projet.</p>
 
-<sub>Voir aussi · <a href="#mon-travail-sur-le-projet">Mon travail sur le projet</a> · <a href="#origine-du-code-et-outils-de-développement">Origine du code et outils de développement</a> · <a href="#données-confidentialité-et-réseau">Données, confidentialité et réseau</a></sub>
+<sub>Voir aussi · <a href="#mon-travail-sur-le-projet">Mon travail sur le projet</a> · <a href="#origine-du-code-et-outils-de-développement">Origine du code et outils de développement</a> · <a href="#données-confidentialité-et-réseau">Données, confidentialité et réseau</a> · <a href="#projets-étudiés-et-différences-entre-eux">Projets étudiés et différences entre eux</a></sub>
 
 ### Droits de portage et de diffusion
 
@@ -1188,7 +1206,7 @@
 
 <p><strong>Cinématiques.</strong> Pour améliorer la qualité des vidéos, il faudra préserver la synchronisation des dialogues et des sous-titres, permettre de passer les scènes et proposer un retour aux vidéos d’origine. Ces deux pistes restent à l’étude.</p>
 
-<sub>Voir aussi · <a href="#droits-sur-les-extensions-et-conditions-de-publication">Droits sur les extensions</a> · <a href="#publication-en-dehors-de-github">Diffusion</a></sub>
+<sub>Voir aussi · <a href="#droits-sur-les-extensions-et-conditions-de-publication">Droits sur les extensions</a> · <a href="#publication-en-dehors-de-github">Diffusion</a> · <a href="#plateformes-et-configuration-requise">Plateformes et configuration requise</a> · <a href="#captures-décran-logos-sons-et-éléments-du-hud">Captures d’écran, logos, sons et éléments du HUD</a></sub>
 
 ### Droits sur les extensions et conditions de publication
 
@@ -1228,7 +1246,7 @@
 
 <p>Versions modifiées. Avant de réutiliser du code, vérifiez la <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">licence du dépôt</a> et les conditions propres à chaque fichier. Indiquez les modifications, leurs dates et leurs auteurs. Pour les binaires sous <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a>, respectez la section 3 relative au code source correspondant. Une archive du projet d’origine qui ne contient pas vos modifications peut être insuffisante. Ne présentez pas une version modifiée comme une publication de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
-<sub>Voir aussi · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a> · <a href="#distribution-et-paquets-tiers">Distribution et paquets tiers</a></sub>
+<sub>Voir aussi · <a href="#certificats-signatures-numériques-et-vérification-des-fichiers">Certificats, signatures numériques et vérification des fichiers</a> · <a href="#distribution-et-paquets-tiers">Distribution et paquets tiers</a> · <a href="#maintenance-et-mises-à-jour-du-projet">Maintenance et mises à jour du projet</a></sub>
 
 ### Distribution et paquets tiers
 
@@ -1238,7 +1256,7 @@
 
 <p>Paquets tiers. L’auteur de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> n’autorise pas l’inclusion de jeux, de logiciels système ou de sauvegardes de tiers. Le nom ou le logo du projet ne garantit pas l’authenticité d’un paquet. La responsabilité de chaque partie dépend de ses actes et du droit applicable.</p>
 
-<sub>Voir aussi · <a href="#avant-de-partager-des-fichiers-ou-de-publier-une-version">Avant publication</a> · <a href="#utilisation-garanties-et-responsabilité">Utilisation, garanties et responsabilité</a></sub>
+<sub>Voir aussi · <a href="#avant-de-partager-des-fichiers-ou-de-publier-une-version">Avant publication</a> · <a href="#utilisation-garanties-et-responsabilité">Utilisation, garanties et responsabilité</a> · <a href="#usage-privé-et-partage">Usage privé et partage</a></sub>
 
 ### Utilisation, garanties et responsabilité
 
@@ -1353,6 +1371,8 @@
 ↑ [Sommaire](#sommaire)
 
 ## 10 Textes de licence et mentions légales
+
+<sub><picture><img src="../marks/github.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;GitHub · <a href="../../i18n/fr/docs/Notices.md">Mentions légales des composants</a> · <a href="../../i18n/fr/docs/Rights.md">Droits et distribution</a></sub>
 
 <p>Ces documents en langue d’origine concernent les composants utilisés dans le projet et lors de sa compilation. Leur présence peut varier d’une version à l’autre.</p>
 

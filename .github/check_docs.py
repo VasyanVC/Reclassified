@@ -282,19 +282,19 @@ def language_rows(content):
             if '🌐' in line and 'width="21" height="14"' in line and 'marks/ru.svg' in line]
 
 captions = {
-    "ru": "Выбор языка",
-    "en": "Select language",
-    "de": "Sprachauswahl",
-    "fr": "Choisir la langue",
-    "es": "Elegir idioma",
-    "it": "Seleziona lingua",
+    "ru": "Выберите язык",
+    "en": "Select a language",
+    "de": "Sprache auswählen",
+    "fr": "Choisir une langue",
+    "es": "Selecciona un idioma",
+    "it": "Seleziona una lingua",
     "pl": "Wybierz język",
     "ja": "言語を選択",
 }
 
 
 def switches(row, code):
-    title = f'🌐 {captions[code]} · {names[languages.index(code)]}'
+    title = f'🌐 {captions[code]}'
     start = '<table align="center"><thead><tr><th colspan="8" align="center">'
     start += title + '</th></tr></thead><tbody><tr>'
     end = '</tr></tbody></table>'
@@ -477,6 +477,12 @@ def guide_profile(text):
 english = guide_profile(docs[guides / 'en.md'])
 for code in languages:
     text = docs.get(guides / (code + '.md'), '')
+    # Every Information topic should be reachable from at least one related topic.
+    topics = {slug(t) for t in re.findall(r'^### (.+)$', text, re.M)}
+    related = [s for s in text.splitlines() if s.startswith('<sub>') and 'href="#' in s]
+    destinations = {target for s in related for target in re.findall(r'href="#([^"]+)"', s)}
+    if destinations != topics or len(related) != len(topics):
+        errors.append((code, 'review Information navigation and unreachable articles'))
     if guide_profile(text) != english:
         errors.append((code, 'compare topic paragraphs, links, builds and platform plans with English'))
 
