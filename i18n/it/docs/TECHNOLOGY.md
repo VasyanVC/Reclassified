@@ -18,11 +18,11 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 <sub>Questa pagina descrive la build per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per i porting futuri consulta il [piano di sviluppo per piattaforma](ROADMAP.md#ordine-di-sviluppo-per-piattaforma).</sub>
 
-La versione di prova contiene già gli eseguibili compilati dal codice del gioco e le anteprime. La configurazione prepara i dati locali dell’edizione selezionata senza compilare gli eseguibili. Per la distribuzione occorre un pacchetto separato.
+Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
 
 ## Schema di avvio
 
-Lo sviluppatore traduce il codice del gioco e compila l’eseguibile per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows prima dell’esecuzione. Il launcher seleziona un runtime adatto all’ID del titolo e alla versione del gioco. L’[obiettivo per il software di sistema](Installation.md#4-configura-il-software-di-sistema) è la versione 3.74 o successive. Ogni versione richiede un file originale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony verificato. Questa build accetta solo il PUP non modificato di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per la versione 3.74. Il launcher prepara le pipeline grafiche sul tuo PC.
+Il launcher determina la build necessaria in base all’ID e alla versione del gioco. L’[obiettivo per il software di sistema](Installation.md#4-configura-il-software-di-sistema) è la versione 3.74 o successive. Ogni versione richiede un file originale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony verificato. Questa build accetta solo il PUP non modificato di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per la versione 3.74. Il launcher prepara le pipeline grafiche sul tuo PC.
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["Configurazione del giocatore"]
         C["Verificare il gioco e la patch"] --> D["Selezionare il runtime corrispondente"]
-        D --> E["Build attuale: verificare il file PUP ufficiale della versione 3.74"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["Preparare le pipeline grafiche"]
         F --> G["Avviare con un profilo locale"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Seguire un avvio passo per passo
 
-**📦 Versione portatile 0.0.1 · Versione di prova**
+**📦 Versione 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 31 dicembre 2026**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ La versione portatile include <a href="https://dotnet.microsoft.com/"><picture><
 
 | Fase | Cosa succede | Cosa controllare |
 | --- | --- | --- |
-| Build dello sviluppatore | Le istruzioni del gioco vengono tradotte prima dell’esecuzione e compilate insieme al runtime. | [Componenti della build](Projects.md#cosa-utilizza-reclassified) |
-| Selezione dell'edizione | Il launcher associa l’ID del titolo e la versione a uno dei sei runtime inclusi nel pacchetto. | [Otto pacchetti verificati](Editions.md) |
+| **Avvio rapido** | Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC. | [Componenti della build](Projects.md#cosa-utilizza-reclassified) |
+| Selezione dell'edizione | Il launcher determina la build necessaria in base all’ID e alla versione del gioco. | [1.00 · 1.02](Editions.md) |
 | Preparazione locale | I file di gioco e il software di sistema sono verificati separatamente. | [Importazione e firmware](Installation.md) |
 | Preparazione grafica | Le impostazioni grafiche selezionate determinano quali pipeline devono essere pronte. | [Cache degli shader](#preparazione-degli-shader) |
 | Gioco | Il runtime gestisce le chiamate del gioco e invia i comandi grafici. | [Tempi per fotogramma e memoria](Performance.md) |
 
 ## Cosa viene compilato sul mio PC?
 
-Il launcher prepara le pipeline grafiche per la tua GPU. Il codice del gioco è già stato compilato. Se la preparazione riparte dopo un aggiornamento del driver, controlla lo [stato degli shader](Installation.md#aggiornamenti) prima di importare di nuovo il gioco.
+Dopo aver cambiato la scheda grafica o aggiornato il driver, verifica che gli shader siano pronti.
 
 | Domanda | Risposta |
 | --- | --- |
 | Cos’è il ricompilatore statico? | Lo [strumento di <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) che traduce in C le istruzioni della CPU di <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita. |
-| Cos'è <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Un porting specifico di un gioco, realizzato tramite ricompilazione statica. Il launcher sceglie un eseguibile già compilato per la tua [edizione e versione](Setup.md#scegli-la-tua-copia). |
+| Cos'è <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC. |
 | Posso compilare il gioco da questo repository? | Il repository contiene solo documentazione e risorse del progetto. Non include né l’eseguibile né un kit di compilazione dai sorgenti. |
 
 <details><summary>🔎 Esempio pratico · Cosa cambia quando installo un aggiornamento del gioco?</summary>
@@ -79,7 +79,7 @@ Consideriamo una copia <picture><img src="../../../docs/marks/us.svg" width="21"
 | Solo gioco base | Il runtime per PCSE00097 versione 1.00 | [Gioco base](Setup.md#pcse00097-100) |
 | Gioco base con il relativo aggiornamento 1.02 | Il runtime <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;statunitense per la versione 1.02 | [Gioco aggiornato](Setup.md#pcse00097-102) |
 
-Lo sviluppatore ha già compilato entrambi i runtime. Se il launcher ti chiede di preparare di nuovo gli shader, il passaggio riguarda la grafica sul tuo PC. Non ricompila l’eseguibile del gioco. [Scopri come le altre edizioni condividono i runtime](Editions.md#come-leggere-la-tabella).
+Attendi la fine dell’importazione. Se richiesto, prepara gli shader per la tua scheda grafica, quindi seleziona «Gioca».
 
 </details>
 
@@ -87,7 +87,7 @@ Lo sviluppatore ha già compilato entrambi i runtime. Se il launcher ti chiede d
 
 1. **Selezione dei dati di partenza.** L’ID del titolo e la versione identificano l’eseguibile del gioco usato per una specifica prova.
 2. **Traduzione statica.** La toolchain traduce il codice <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM e Thumb in C prima dell’esecuzione.
-3. **Compilazione per il sistema ospitante.** Un compilatore produce codice nativo per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Le verifiche del pacchetto confrontano il risultato con l’eseguibile incluso nel pacchetto di test.
+3. **Avvio rapido** · Dopo aver cambiato la scheda grafica o aggiornato il driver, verifica che gli shader siano pronti.
 
 ## Durante il gioco
 
@@ -113,7 +113,7 @@ Una compilazione riuscita mette alla prova la traduzione e la toolchain. La veri
 | Cerca in Informazioni o visualizza il tuo profilo | L'interfaccia <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 legge i contenuti locali. |
 | Gioca offline | Il profilo attivo memorizza sul PC impostazioni, salvataggi e risultati locali. |
 | Aggiorna la [bacheca dei sostenitori](Projects.md#bacheca-dei-sostenitori) | Il launcher legge un file JSON pubblico da <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub senza autenticarsi. Conserva sul PC l’ultimo elenco valido. |
-| Scarica il software di sistema | Se scegli Scarica, il launcher contatta <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony e verifica il file prima di installarlo. Puoi anche fornire il tuo PUP originale. |
+| Scarica il software di sistema | Per scaricare dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> serve una connessione a Internet. Puoi verificare un PUP originale o una cartella 3.74 già preparata anche offline. |
 | Cerca aggiornamenti | Questa build legge in locale la versione installata. Se è configurato un repository per gli aggiornamenti, il launcher può cercare l’ultima versione pubblica su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Il pulsante di download apre nel browser la pagina della versione. |
 | Apri una guida esterna | Il browser di sistema si collega al sito selezionato. |
 | Esporta un profilo | Il launcher scrive uno ZIP non cifrato nella destinazione scelta. |
@@ -184,7 +184,7 @@ Queste guide seguono il ramo principale di <picture><img src="../../../docs/nati
 
 <p><strong>Audio.</strong> Scegli un’uscita cablata o <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth riconosciuta da <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Prova i canali, regola il ritardo audio e imposta separatamente il volume generale e quello degli effetti, delle voci e della musica.</p>
 
-<p><strong>Schermo.</strong> Scegli il monitor, la modalità di visualizzazione, la sincronizzazione verticale (VSync) e il campo visivo. Mantieni l’obiettivo originale di 30 FPS oppure prova 60 FPS. Sono allo studio limiti più alti.</p>
+<p><strong>Schermo.</strong> Scegli il monitor, la modalità della finestra, la sincronizzazione verticale e il campo visivo. Su PC il limite predefinito è di 60 FPS. Puoi tornare ai 30 FPS originali. Stiamo valutando limiti più alti.</p>
 
 <p><strong>Colore.</strong> Confronta lo stesso fotogramma prima e dopo la calibrazione. Regola luminosità, contrasto, gamma, saturazione, temperatura del colore, tinta, ombre e alte luci.</p>
 
@@ -198,7 +198,7 @@ Queste guide seguono il ramo principale di <picture><img src="../../../docs/nati
 
 <p><strong>Controller.</strong> Scegli uno schema per il controller o personalizza le assegnazioni. Attiva il passaggio automatico tra mouse e controller. Prova le levette e regola la zona morta. I controller compatibili supportano la mira con il giroscopio e la vibrazione. La vibrazione ha funzionato sui controller provati dallo sviluppatore.</p>
 
-<p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura compare quando ti alzi, ti accovacci o ti sdrai.</p>
+<p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura mostra se sei in piedi, accovacciato o sdraiato.</p>
 
 <p><strong>Trofei.</strong> Filtra i 34 trofei originali per grado o stato, controlla i progressi quando disponibili e apri una guida. I trofei ottenuti restano nel profilo e non vengono sincronizzati con <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
 

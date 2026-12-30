@@ -24,7 +24,7 @@
 
 <sub>ロシアより愛をこめて · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Boosty でプロジェクトを支援</a> · <a href="https://boosty.to/vasyanvc/donate">₽ 1 回限りの寄付 ↗</a></sub>
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、<a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版『<a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>』をほかのプラットフォームに移植します。現在のビルドは <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64 に対応しています。ランチャーではゲームの準備、プロフィールの作成、グラフィック、サウンド、操作方法、HUD の設定ができます。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、<a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版『<a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>』をほかのプラットフォームに移植します。2026年12月31日に <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64 版のバージョン 0.0.1 をリリースしました。ランチャーではゲームの準備、プロフィールの作成、グラフィック、サウンド、操作方法、HUD の設定ができます。</p>
 
 <p><a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · 居住地 ロシア連邦&nbsp;<img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / クリメア共和国&nbsp;<img src="../marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / 英雄都市セヴァストポリ&nbsp;<img src="../marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/></p>
 
@@ -34,7 +34,7 @@
 
 <p>私は著作権を尊重し、常に守るべきだと考えています。素材を適法に利用し、作者を明記してライセンス条件に従うことを大切にしています。ゲームをより多くの人が遊べるようにするためでも、作者の権利を侵害することは正当化できません。</p>
 
-<p>この非営利プロジェクトを個人で運営しています。ビルドの配布準備が整い次第、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で公開する予定です。<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> での支援は任意です。</p>
+<p>この非営利プロジェクトを一人で運営しています。配布ファイルと更新内容は <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> に掲載しています。<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> での支援は任意です。</p>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の開発には AI を活用しています。作業内容を決め、結果を確認し、どの変更を採用するかは私が判断しています。</p>
 
@@ -52,7 +52,9 @@
 
 [👤&nbsp;プロフィールと進行状況](#06-プロフィールと進行状況) · [🛠️&nbsp;作者の担当作業](#07-作者の担当作業) · [⚙️&nbsp;技術とデータ](#08-技術とデータ) · [⚖️&nbsp;権利と条件](#09-権利と条件) · [📜&nbsp;ライセンス本文と注意事項](#10-ライセンス本文と注意事項)
 
-<p><strong>はじめに</strong> · <a href="#対応環境と動作要件">動作環境</a> · <a href="#初回設定とカスタマイズ">初回設定</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a> · <a href="#データベース作業ファイルバックアップ">データベース</a> · <a href="#ランチャー言語ゲーム言語地域">言語と地域</a></p>
+<p><strong>バージョン 0.0.1</strong> · <a href="#pc-版とオリジナルの-ps-vita-版の違い">PC 版の特徴</a> · <a href="#リリースソースコードおよびサードパーティのランチャー">ZIP の選び方</a> · <a href="#証明書デジタル署名ファイル検証">SHA-256 の確認</a></p>
+
+<p><strong>はじめに</strong> · <a href="#対応環境と動作要件">動作環境</a> · <a href="#windows-のハードウェア">ハードウェア</a> · <a href="#初回設定とカスタマイズ">初回設定</a> · <a href="#システムソフトウェアのダウンロードとインストール">システムソフトウェア</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#zip7zrarpkg-のインポート">アーカイブ</a> · <a href="#ランチャー言語ゲーム言語地域">言語と地域</a> · <a href="#データベース作業ファイルバックアップ">データベース</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></p>
 
 <p><strong>映像・音声・操作</strong> · <a href="#画面フレームレート視野角">画面</a> · <a href="#グラフィックフィルタリングシャープネス">グラフィック</a> · <a href="#計測値の確認と読み方">モニタリング</a> · <a href="#音声の試聴と同期">音声</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#hudエディタお気に入りプリセット">HUDエディタ</a></p>
 
@@ -76,7 +78,7 @@
 
 <p><strong>音声。</strong> <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> が認識した有線または <picture><img src="../marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth の音声出力機器を選べます。チャンネルのテストや音声の遅延調整のほか、全体、効果音、ボイス、音楽の音量を個別に設定できます。</p>
 
-<p><strong>画面。</strong> モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ 30 FPS を目標にするか、60 FPS を試せます。さらに高い上限も検討中です。</p>
+<p><strong>画面。</strong> モニター、ウィンドウモード、垂直同期、視野角を設定できます。PC 版の初期設定は上限 60 FPS です。オリジナル版と同じ 30 FPS にも切り替えられます。さらに高い上限も検討中です。</p>
 
 <p><strong>色調。</strong> 同じフレームで調整前後の映像を比較できます。明るさ、コントラスト、ガンマ、彩度、色温度、色合い、シャドウ、ハイライトを調整できます。</p>
 
@@ -146,7 +148,7 @@
 
 ### 対応環境と動作要件
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 は <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。各段階でパフォーマンスと安定性の向上に取り組み、ランチャーの操作性を改善していきます。</p>
+<p><strong>2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。</strong>このバージョンではオフラインでプレイできます。今後も性能、安定性、ランチャーの使いやすさを改善していきます。</p>
 
 <p>最初の段階では、<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発と並行して MOD を制作する予定です。</p>
 
@@ -154,7 +156,7 @@
 
 <p>マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
 
-<p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の ZIP ファイルが公開されているか確認してください。「Source code」のアーカイブにはリポジトリのファイルだけが含まれます。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。</p>
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
@@ -170,7 +172,7 @@
 
 **現行版**
 
-<p>推奨は <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64、互換性の目標は <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> 22H2 です。<a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> ドライバーと <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a> を確認してください。メニューが開けばランチャーの画面は正常に動作しています。ゲーム自体の描画は別途確認してください。</p>
+<p><a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64 を推奨します。<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 では 22H2 x64 を対象としています。ランチャーを開いただけでは、ゲームが正常に描画されるかどうかは確認できません。 ZIP には <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a>、<a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>、<a href="https://www.python.org/"><picture><img src="../marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a>、<a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が同梱されており、個別のインストールは不要です。<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 と <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応のドライバーが必要です。動作確認は一部の構成で行っています。</p>
 
 <p>開発者は構成の異なる複数の PC でゲームの動作を確認しました。システムメモリが 8 GB の PC ではまだテストしていません。ビデオメモリは別に扱います。</p>
 
@@ -260,7 +262,7 @@
 
 <p><strong>8–9 · チート → 情報</strong> チートの使用は任意です。「情報」画面で「作成」を選ぶと、メインメニューが開きます。</p>
 
-<p>ゲームファイルとシステムソフトウェアを確認し、シェーダーを準備してください。それでも「プレイ」を選べない場合は、ボタンの下に表示される手順に従ってください。</p>
+<p>ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。</p>
 
 <p>最初のプロフィールは必須です。追加のプロフィールの作成を取り消すには、進行状況バーの下の「キャンセル」を選び、2秒後に「中断」を選んでください。その後、どのプロフィールが選択されているか確認してください。</p>
 
@@ -354,7 +356,7 @@
 
 <p>はじめに。 お持ちのゲームのファイルとシステムソフトウェアを指定してください。通常のプレイにはゲーム本編（1.00）で十分です。練習には同じ地域のアップデート 1.02 が必要です。ゲームの言語を選び、「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。</p>
 
-<p>地域別のエディション。 PCSE00097（米国）、PCSB00213（欧州）、PCSB00232（ロシア・ポーランド）、PCSG00135（日本）は個別のフォルダーを使用します。バージョン 1.00 には地域に対応したランタイムが必要です。任意の更新データ 1.02 はゲームと同じ地域のものを使用してください。対応言語はエディションによって異なります。一部の拡張機能やチートは 1.02 向けです。</p>
+<p><strong>地域別のエディション。</strong>  PCSE00097（米国）、PCSB00213（欧州）、PCSB00232（ロシア・ポーランド）、PCSG00135（日本）は個別のフォルダーを使用します。ランチャーはバージョン 1.00 に対応する実行ファイルを自動で選びます。更新データ 1.02 とゲーム本編のタイトル ID が一致している必要があります。対応言語はエディションによって異なります。一部の拡張機能やチートは 1.02 向けです。</p>
 
 <p>ゲームのエディションの切り替え。 「ゲームの準備」でインストール済みのエディションと言語を選びます。エディションを切り替えるときは「確認して適用」を押し、シェーダーの準備ができているか確認してください。ファイルを再度インポートする必要はありません。選択内容は使用中のプロフィールに保存されます。進行状況を分けたい場合は、別々のプロフィールを使ってください。</p>
 
@@ -362,9 +364,9 @@
 
 <p>検証が失敗した場合。 フォルダーにアクセスできるか、ドライブに空きがあるか、パッケージのバージョンが合っているかを確認してください。再インポートの前に進行状況をバックアップしてください。他の人の環境から取得したファイルを混ぜないでください。</p>
 
-<p>PCSE00097 — 英語 PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
+<p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>別のエディションをインポートする場合は、ゲーム本編を選び直し、必要に応じて同じ地域の更新データも選んでください。ファイルを選ぶ順番は自由です。PUP ファイルを選ぶと、ランチャーは先にシステムソフトウェアをインストールします。</p>
+<p>ファイルを選ぶ順序は自由です。PUP を選ぶと、まずシステムソフトウェアがインストールされます。ゲーム本編と更新データをまとめて取り込むには、タイトル ID が一致する app0 と patch0 が入った親フォルダーを選んでください。app0 を再度取り込んでも、同じタイトル ID の更新データ 1.02 は残ります。1.00 を別に起動するには、新しい空のフォルダーに ZIP を展開し、そちらで app0 だけを取り込んでください。</p>
 
 <sub>関連項目 · <a href="#ランチャー言語ゲーム言語地域">ランチャー言語、ゲーム言語、地域</a> · <a href="#zip7zrarpkg-のインポート">ZIP、7z、RAR、PKG のインポート</a> · <a href="#システムソフトウェアのダウンロードとインストール">システムソフトウェアのダウンロードとインストール</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></sub>
 
@@ -382,7 +384,7 @@
 
 <p>展開前の確認。 インポート機能がアーカイブ内の項目を確認します。暗号化された項目、リンク、重複するパス、展開先フォルダーの外を指すパスがある場合はインポートできません。上限は 50,000 項目、展開後の合計サイズは 8 GiB です。これらの制限は、このバージョンでのアーカイブのインポートに適用されます。</p>
 
-<p>ディスクの空き容量。 一時フォルダーのあるドライブには、展開後のデータ容量に加えて 256 MiB 以上の空きが必要です。作業用ライブラリの保存先にも別途空き容量が必要です。ライブラリを別のドライブに保存する場合も、<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の一時フォルダーがあるドライブの空き容量を確認してください。</p>
+<p><strong>ディスクの空き容量。</strong> ランチャーの一時フォルダーがあるドライブには、展開後のゲームファイルの容量に加えて 256 MiB 以上の空きが必要です。ライブラリを同じドライブに保存する場合は、その分の空き容量も確保してください。</p>
 
 <p>展開後の確認。 展開の制限時間は 5 分です。展開後にファイルのパス、パッケージの種類、ゲームのエディションを確認します。通常の終了処理で作業用の一時フォルダーを削除します。これらの確認だけではファイルの出所を保証できません。信頼できる提供元のアーカイブを使用してください。</p>
 
@@ -390,7 +392,7 @@
 
 ### システムソフトウェアのダウンロードとインストール
 
-<p>2 通りのインストール方法。 <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> の公式サイトからシステムソフトウェアをダウンロードするか、未変更の公式 PUP ファイルを選択してください。現在ランチャーが受け付けるのはバージョン 3.74 のみです。新しいバージョンについては検証を終えたものから順次対応する予定です。どちらの方法でも、ファイルサイズと <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> ハッシュを確認します。</p>
+<p><a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。</p>
 
 <p>ダウンロードボタンの動作。 ランチャーはメーカーのページにアクセスし、システムアップデートを探します。提供状況はメーカーによって決まり、アドレス、対象地域、利用条件が変わる場合があります。ダウンロードに失敗した場合は、以前に正規の方法で入手した対応ファイルを選択できます。</p>
 
@@ -442,7 +444,7 @@
 
 <p>「シェーダー準備完了」の意味。 既知のモジュールとコンパイルに成功したものを照合し、選択した倍率で省略したバリエーションは別に扱います。パイプラインの作成状況、エラー、ローカルの warm.txt を確認します。準備完了の表示は確認した設定にのみ適用されます。</p>
 
-<p>シェーダーの再準備が必要な場合。 準備状況の記録には、実行ファイル、シェーダー一覧、描画倍率の情報が含まれます。ファイルのパス、サイズ、更新日時が PC 上に記録される場合もあります。ドライバーがキャッシュの一部を削除することがあります。準備完了の記録をコピーせず、移行先の PC でシェーダーを準備してください。</p>
+<p>シェーダーの再準備が必要な場合。 準備状況の記録には、実行ファイル、シェーダー一覧、描画倍率の情報が含まれます。ファイルのパス、サイズ、更新日時が PC 上に記録される場合もあります。ドライバーがキャッシュの一部を削除することがあります。準備完了の記録をコピーせず、移行先の PC でシェーダーを準備してください。 フォルダーを別の PC に移した場合や、GPU の交換またはドライバーの更新を行った場合は、ランチャーを開き直してください。案内が表示されたらシェーダーを再度準備します。ゲームの再インストールは不要です。</p>
 
 <p>FSR のバージョンに関する警告が表示された場合は、FSR がオフでも「グラフィック」を開き、<a href="https://gpuopen.com/fidelityfx-super-resolution-3/">3.1.6</a> または <a href="https://gpuopen.com/fidelityfx-superresolution-2/">2.3.4</a> を選んでください。変更を保存し、シェーダーの準備ができているか確認してください。</p>
 
@@ -486,7 +488,7 @@
 
 ### グラフィック、フィルタリング、シャープネス
 
-<p>描画デバイスの初期設定は、性能を優先する「自動」です。専用 GPU や内蔵 GPU を手動で選んだり、診断用の CPU 描画（SwiftShader）を使ったりできます。モニターは「画面」で別に指定します。</p>
+<p>初期設定の「自動」では性能の高い GPU が優先されます。内蔵 GPU や専用 GPU を手動で選ぶこともできます。SwiftShader が利用できる場合は、診断用に CPU 描画を試せます。モニターは「画面」で別に選択します。</p>
 
 <p>画質プリセット。 5 種類のプリセットから選択します。枠と見出しで選択中の設定を確認できます。手動で調整する場合は「カスタマイズ」に切り替えられます。起動前に変更を保存してください。</p>
 
@@ -602,7 +604,7 @@
 
 ### 音声の試聴と同期
 
-<p>「自動」ではプレイ中も <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の既定の音声出力先を使います。ヘッドホンの接続時に既定の出力先が変わると、ゲームを再起動しなくても音声の出力先が切り替わります。アイコンは機器の種類を示します。機器名を選ぶと出力先を固定できます。矢印で一覧を更新できます。</p>
+<p>自動設定では <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の既定の音声出力を使用します。特定のヘッドホンやスピーカーを使う場合は、一覧から名前を選びます。機器を取り外して音が出なくなった場合は、自動設定に戻してゲームを再起動してください。</p>
 
 <p>音量設定。 マスター音量は音声全体に適用されます。効果音、ボイス、音楽の音量は個別に調整できます。マスター音量がゼロのときは、個別の音量を上げても音は出ません。</p>
 
@@ -972,7 +974,7 @@
 
 <p>再コンパイル。 ビルド時に再コンパイラが <a href="https://www.arm.com/">ARM</a> 命令を C のソースコードに変換し、コンパイラがそのコードから <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の実行ファイルを生成します。起動のたびに変換し直す必要はありません。</p>
 
-<p>PC 上での準備。 ランチャーは選択したデータを確認して展開し、ライブラリを準備して使用中のプロフィールの設定を適用します。作業ファイル、設定ファイル、キャッシュも作成します。ステージ、テクスチャ、サウンドには引き続きお手持ちのゲームデータが必要です。</p>
+<p>PC 上での準備。 ランチャーは選択したデータを確認して展開し、ライブラリを準備して使用中のプロフィールの設定を適用します。作業ファイル、設定ファイル、キャッシュも作成します。ステージ、テクスチャ、サウンドには引き続きお手持ちのゲームデータが必要です。 GPU の交換やドライバーの更新後は、シェーダーの準備状況を確認してください。</p>
 
 <p>実行時の処理。 ランタイムはシステムコール、入力、音声を処理します。PC 版は <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> とグラフィックス API の <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> を使います。シェーダーを事前に準備すると描画時の負荷が軽くなります。パフォーマンスは GPU、ドライバー、描画解像度によって変わります。</p>
 
@@ -1026,7 +1028,7 @@
 
 ### 証明書、デジタル署名、ファイル検証
 
-<p>発行元の署名。 確認時点では、内部ビルドの Launcher.exe、LauncherShell.exe、game_cascade.exe のいずれにも <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Authenticode</a> 署名がありませんでした。<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> で「不明な発行元」と表示されることがあります。ファイル名、ロゴ、バージョンだけではファイルの出所を確認できません。</p>
+<p><a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> で ZIP のあるフォルダーから <a href="https://learn.microsoft.com/powershell/"><picture><img src="../marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell</a> を開き、次のコマンドを実行します。結果を <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> に記載された同じファイルの SHA-256 と照合してください。一致しない場合はファイルを実行しないでください。 <code>Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'</code></p>
 
 <p>今後のリリース。 今後のリリースに電子署名が付いている場合は、<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> でファイルのプロパティを開き、「デジタル署名」タブで署名者と署名の有効性を確認してください。そのリリースの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> ハッシュ値が公開されている場合は、ダウンロードしたファイルのハッシュ値と照合してください。一致しない場合はインストールを中止してください。</p>
 
@@ -1070,7 +1072,7 @@
 
 <p>新しいバージョンの確認。 パッケージにリリース用リポジトリが指定されている場合は、起動時に <a href="https://docs.github.com/en/rest">api.github.com</a> に最新版を問い合わせることがあります。バージョンの比較は PC 上で行います。リクエストにはプロフィールのファイル、ゲームのアーカイブ、プレイ統計は含まれません。リポジトリが未設定の場合はローカルのリリース情報を使用します。</p>
 
-<p>必要に応じたダウンロード。 「ダウンロード」を選ぶと <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトと更新サーバーに接続します。手元の PUP ファイルはオフラインで検証できます。</p>
+<p><a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。</p>
 
 <p>サードパーティのサービス。 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。</p>
 
@@ -1246,7 +1248,7 @@
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-<p>ファイルの選択。 <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> でリポジトリの所有者、タグ、リリースノート、添付ファイルの説明を確認してください。ソースコードのアーカイブはリポジトリのタグに対応しています。作者が <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 版を提供している場合は別途ダウンロードします。<a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> に掲載されているだけでは、出所や再配布の権限は確認できません。</p>
+<p><strong>ファイルの選択。</strong> <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。<a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> に掲載されているだけでは、出所や再配布の権限は確認できません。</p>
 
 <p>ダウンロードしたファイルの検証。 ダウンロードしたファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。<a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">GitHub の検証機能</a>に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。</p>
 

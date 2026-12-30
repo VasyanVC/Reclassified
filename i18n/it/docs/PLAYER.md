@@ -32,6 +32,8 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 Apri Informazioni nella schermata iniziale. La guida contiene 88 argomenti di assistenza e 25 avvisi sui componenti. [Sfogliali nell’ordine del launcher](Information.md). Puoi cercarli offline. Per aprire il link a un sito web serve una connessione a Internet.
 
+🔎 [Schermo](#schermo-frequenza-dei-fotogrammi-e-campo-visivo) · [Audio](#audio-campioni-e-sincronizzazione) · [Comandi](#comandi) · [Gioca è bloccato?](../SUPPORT.md#perché-il-pulsante-gioca-è-bloccato)
+
 | Per… | Nella casella di ricerca |
 | --- | --- |
 | Cercare un’impostazione | Inserisci alcune parole del titolo o della descrizione. Ogni risultato contiene tutte le parole in qualsiasi ordine. Nell’interfaccia inglese prova `audio delay`. |
@@ -91,7 +93,7 @@ Usa una scena come riferimento. Imposta prima la frequenza dei fotogrammi deside
 
 | Impostazione | Cosa cercare |
 | --- | --- |
-| Dispositivo di rendering | Inizia con Auto. Se necessario, scegli una GPU integrata o dedicata. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader usa la CPU per il rendering a fini diagnostici. Scegli il monitor separatamente in Schermo. |
+| Dispositivo di rendering | La modalità automatica privilegia la GPU più potente. Puoi anche scegliere la GPU integrata o dedicata. Se disponibile, usa <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader per la diagnostica del rendering su CPU. Scegli il monitor separatamente in «Schermo». |
 | Ombre | **Minimo** e Basso usano mappe delle ombre da 1024 × 1024. Basso ammorbidisce i bordi. Medio usa 2048 × 2048 e Massimo 3072 × 3072. |
 | Texture e modelli | La versione 1.02 aggiunge cinque livelli di dettaglio per ciascuna voce. Questi comandi non sono disponibili nella 1.00. |
 | Filtraggio anisotropico | Confronta le superfici del pavimento in lontananza dalla stessa angolazione. Il filtraggio arriva fino a 16× e si può regolare indipendentemente da <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
@@ -173,7 +175,7 @@ Annota il valore originale. Apporta una piccola modifica, seleziona Salva nel la
 
 ## Comandi
 
-[Verifica rilevamento, assegnazioni e indicazioni a schermo](../SUPPORT.md#verifiche-dei-dispositivi-di-input) · [Input doppi o indicazioni a schermo che cambiano](../SUPPORT.md#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Che cosa è stato testato](#comandi-nella-versione-di-prova)
+[Verifica rilevamento, assegnazioni e indicazioni a schermo](../SUPPORT.md#verifiche-dei-dispositivi-di-input) · [Input doppi o indicazioni a schermo che cambiano](../SUPPORT.md#input-doppi-e-indicazioni-a-schermo-che-cambiano) · [Che cosa è stato testato](#comandi-nella-versione-001)
 
 | Input | Comportamento |
 | --- | --- |
@@ -183,7 +185,7 @@ Annota il valore originale. Apporta una piccola modifica, seleziona Salva nel la
 
 I nomi dei layout descrivono le indicazioni a schermo. Non possono aggiungere sensori o vibrazione a un dispositivo. Per saltare un filmato tieni premuto il pulsante indicato finché l’anello si riempie. Se lo rilasci prima, il conto alla rovescia si annulla.
 
-## Comandi nella versione di prova
+## Comandi nella versione 0.0.1
 
 | Input | Comportamento osservato |
 | --- | --- |

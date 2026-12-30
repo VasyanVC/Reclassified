@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#testing">📊 Testing</a></sub></p>
 
+## 2026-12-31
+
 **What’s new · 0.0.1** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
-Create a profile and use the preset display, graphics, sound, controls and HUD settings. Review them one by one or go straight to game setup. Prepare your files and shaders, then play offline. The launcher includes eight languages and keeps your profiles and saves in Data by default.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026. Create a profile and use the preset display, graphics, sound, controls and HUD settings. Review them one by one or go straight to game setup. Prepare your files and shaders, then play offline. The launcher includes eight languages and keeps your profiles and saves in Data by default.
+
+**Version 0.0.1** · [PC features](docs/guide/en.md#how-the-pc-version-differs-from-the-ps-vita-original) · [Which ZIP to get](docs/guide/en.md#releases-source-code-and-third-party-launchers) · [Verify SHA-256](docs/guide/en.md#certificates-digital-signatures-and-file-verification)
+
+🛠️ **Quick start**
+
+- The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
+- For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.
+- To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. For 1.00, <code>app0</code> alone is enough. Practice requires update 1.02.
+- Wait for the import to finish. If prompted, prepare shaders for your GPU, then select Play.
+
+<sub>Results from an earlier build. Launch checks for this build are tracked separately.</sub>
 
 Windows tests covered archive extraction, file integrity, profile creation, both setup paths and offline launch on the test PC. A clean PC with 8 GB of RAM still needs testing.
 
@@ -98,11 +111,11 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - The launcher reflected a change to the overlay binding made in game.
 - Keyboard and controller prompts reflect the saved shortcut. The default master volume is now 100% for new settings. Existing explicit volume choices are preserved.
 - The compact launcher test covered shortcut capture and restore, trophy display and navigation. Software input tests checked 26 controller button slots and triggers. They do not measure physical vibration or motion sensing.
-- All six runtime builds matched their packaged counterparts. These checks do not expand mission coverage to other editions.
+- Results from an earlier build. Launch checks for this build are tracked separately. All six runtime builds matched their packaged counterparts. These checks do not expand mission coverage to other editions.
 
 ## 2026-12-14
 
-- **Package integrity** — six <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executables matched their corresponding build outputs. Four dedicated executables cover 1.00. Two executables cover 1.02 for all four editions, one for the <picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US and one shared by the remaining three.
+- The launcher identifies the build it needs from the title ID and game version.
 - **Operation 1** — tested PCSB00232 1.02 with an isolated profile. Checked keyboard and mouse, the overlay shortcut and display changes.
 - **Profile persistence** — verified field of view, volume and display mode across the launcher and game after a restart.
 - **Sound** — captured <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows audio output while muting dialogue, effects and menu music separately. Subjective listening quality remains unassessed.

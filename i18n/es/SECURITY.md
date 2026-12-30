@@ -14,7 +14,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versiones](https://github.com/VasyanVC/Reclassified/releases)
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · 31 de diciembre de 2026 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versiones](https://github.com/VasyanVC/Reclassified/releases)
 
 El ZIP del repositorio solo contiene guías y archivos de ayuda. Consulta la sección Releases para comprobar si el lanzador portátil está disponible.
 

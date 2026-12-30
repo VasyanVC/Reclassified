@@ -6,6 +6,8 @@
 
 📚 [Full guide](guide/en.md)
 
+**Version 0.0.1** · [PC features](guide/en.md#how-the-pc-version-differs-from-the-ps-vita-original) · [Which ZIP to get](guide/en.md#releases-source-code-and-third-party-launchers) · [Verify SHA-256](guide/en.md#certificates-digital-signatures-and-file-verification)
+
 Open **Information** on the home screen. The ten sections below appear in the same order as in the launcher. Choose a topic to open its guide for the build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
 
 **Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. You’ll need an internet connection to open external links.
@@ -22,7 +24,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Overview and first steps
 
-<sub>🚀 <a href="guide/en.md#01-overview-and-first-steps">01 Overview and first steps</a> · [Read this section in plain text](Information.txt#L59)</sub>
+<sub>🚀 <a href="guide/en.md#01-overview-and-first-steps">01 Overview and first steps</a> · [Read this section in plain text](Information.txt#L62)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -33,7 +35,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Compatibility and performance
 
-<sub>🖥️ <a href="guide/en.md#02-compatibility-and-performance">02 Compatibility and performance</a> · [Read this section in plain text](Information.txt#L190)</sub>
+<sub>🖥️ <a href="guide/en.md#02-compatibility-and-performance">02 Compatibility and performance</a> · [Read this section in plain text](Information.txt#L194)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -46,7 +48,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>📦 <a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a> · [Read this section in plain text](Information.txt#L321)</sub>
+<sub>📦 <a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a> · [Read this section in plain text](Information.txt#L327)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -68,7 +70,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L675)</sub>
+<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L686)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +87,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L945)</sub>
+<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L955)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +100,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1051)</sub>
+<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1061)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +116,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1237)</sub>
+<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1247)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +124,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1321)</sub>
+<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1331)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +145,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1584)</sub>
+<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1596)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +175,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2121)</sub>
+<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2132)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

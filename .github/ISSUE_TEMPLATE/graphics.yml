@@ -57,7 +57,7 @@ body:
   id: system
   attributes:
     label: Build and graphics environment
-    description: Include the build, Windows version, GPU, driver, display mode, and any relevant settings. List output resolution and render scale separately. For FSR, include the version, mode and sharpness if visible.
+    description: Include the build, Windows version, GPU, driver, display mode, and any relevant settings. Indicate whether the monitor and GPU were set to Auto or selected manually. List output resolution and render scale separately. For FSR, include the version, mode and sharpness if visible.
     placeholder: "Example display settings: 1920 × 1080 window, 2× render scale. Use Unknown for values you cannot see."
   validations:
     required: true

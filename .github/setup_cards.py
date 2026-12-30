@@ -11,7 +11,7 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
     rows = list(csv.reader(stream))[1:]
 
 sources = {
-    "Folder": "Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
+    "Folder": "Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID.",
     "PKG": "Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.",
     "Archive": "The portable build includes 7-Zip for ZIP, 7z and RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.",
 }
@@ -61,7 +61,7 @@ def card(row, source=None, space=""):
         f"**Required game files** · {files}", "",
         ("**Offline practice** requires this matching 1.02 update." if updated else
          "**Normal play** works on 1.00. Offline practice requires the matching 1.02 update."), "",
-        f"**Evidence** · {package}. {startup}. " + (
+        f"**Earlier build tests** · {package}. {startup}. " + (
             "The tester reached Operation 1. The test did not cover the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
         ), "",
@@ -71,13 +71,15 @@ def card(row, source=None, space=""):
             "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
             else "Use the US update for this edition."
         ) if updated else "3. To run version 1.00, leave the update unselected.",
-        "4. Use **Download** or select an unmodified official PS Vita PUP from Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.",
-        f"5. Check that the launcher detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.",
+        "4. Use **Download** to install official PS Vita system software from Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.",
+        f"5. Check that the launcher detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.",
+        "6. The launcher automatically selects the prebuilt Windows executable for your title ID and game version. Your game files are still required.",
+        "7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.",
         "",
     ]
     result.extend([report_links(code, version), ""])
     if not source:
-        result.extend([f"[Edition details](Editions.md#{code.lower()}) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)", ""])
+        result.extend([f"[Edition details](Editions.md#{code.lower()}) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)", ""])
         result.extend(["<details><summary>Copy a bug report for this version</summary>", "",
                        "```text", incident(row).rstrip(), "```", "", "</details>", ""])
     return "\n".join(result)
@@ -213,12 +215,12 @@ def guide():
         '',
         '</details>',
         "",
-        "**Windows x64 · 0.0.1** Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
+        "**Windows x64 · 0.0.1 · December 31, 2026** Use your own legally purchased game and unmodified PS Vita system software from Sony. The project targets 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",
         "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Find your title ID and select the link under your game version to open the corresponding checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
         *coverage_table(), "",
-        "🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>",
+        "**Earlier build tests**<br>🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>",
         "🎮 **Mission** · A tester reached gameplay. The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.", "",
         *(["📦 **Package** · Only the package was checked.", ""] if any(row[6] == "No launch record" for row in rows) else []),
         "<sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>",
@@ -267,7 +269,8 @@ def check_offline_guides():
                 raise ValueError("Incorrect offline manifest")
             text = files["Checklist.md"].decode("utf8")
             required = [source, " ".join(row[:2]), row[5], row[6], "legally purchased", "unmodified", "3.74 or later", "3.74 only",
-                        "matching 1.02 update", "installs it first", "**Next**"]
+                        "matching 1.02 update", "installs it first", "**Next**", "prepared 3.74 folder",
+                        "automatically selects the prebuilt Windows executable", "Your game files are still required.", "Prepare shaders separately", "Earlier build tests"]
             if source == "PKG":
                 required.append("in either order")
             if source == "Archive":

@@ -63,7 +63,7 @@ Si un point de contrôle déjà enregistré a disparu, [protégez le profil d’
 
 ## Transférer un profil vers un autre PC
 
-**Version portable 0.0.1** · Par défaut, le dossier <code>Data</code> contient les profils, les sauvegardes, les paramètres, la bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié votre progression au nouvel emplacement.
+**Version portable 0.0.1 · 31 décembre 2026** · Par défaut, le dossier <code>Data</code> contient les profils, les sauvegardes, les paramètres, la bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié votre progression au nouvel emplacement.
 
 📦 [Installation](Installation.md) · 🛟 [Aide au démarrage](../SUPPORT.md)
 

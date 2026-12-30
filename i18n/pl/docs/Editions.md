@@ -15,6 +15,8 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 Znajdź identyfikator gry na karcie z grą lub w metadanych aplikacji. Zacznij od własnej, legalnie kupionej kopii oryginalnej gry w wersji 1.00. Aby grać w wersję 1.02, dodaj aktualizację z tym samym identyfikatorem. Tryb [treningowy offline](Profiles.md#trening-offline-i-lokalne-wyniki) wymaga tej aktualizacji. Obie wersje wymagają [oficjalnego, niezmodyfikowanego oprogramowania systemowego <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Docelowo obsługiwane będą wersje 3.74 i nowsze. Ta kompilacja akceptuje tylko wersję 3.74.
 
+> 💡 **Masz już wersję 1.02?** Ponowny import folderu `app0` zachowuje aktualizację dla danego identyfikatora gry. Aby osobno sprawdzić wersję 1.00, rozpakuj archiwum ZIP do nowego, pustego folderu i zaimportuj tam tylko `app0`. Nie zmieniaj zawartości dotychczasowej biblioteki.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Zacznij od listy kontrolnej dla swojej wersji](Setup.md) · [Dlaczego zmienia się środowisko wykonawcze](TECHNOLOGY.md#schemat-uruchamiania-gry)
@@ -51,7 +53,7 @@ Dobierz aktualizację według identyfikatora swojej kopii gry. Zarówno [PCSE000
 
 ## Przeszukaj wyniki testów
 
-Otwórz [Compatibility.csv](Compatibility.csv). Wyszukaj „angielski”, aby znaleźć oba wydania z językiem angielskim, „1.02”, aby znaleźć wydania po aktualizacji, lub „Operacja 1”, aby znaleźć misję z odnotowanym wynikiem. Grupa środowisk wykonawczych wskazuje plik wykonywalny używany przez pakiet. Wydania oznaczone jako „Wspólna aktualizacja” nadal wymagają aktualizacji dla swojego regionu.
+Otwórz [Compatibility.csv](Compatibility.csv). Wyszukaj „angielski”, aby znaleźć oba wydania z językiem angielskim, „1.02”, aby znaleźć wydania po aktualizacji, lub „Operacja 1”, aby znaleźć misję z odnotowanym wynikiem. Grupa środowisk wykonawczych wskazuje plik wykonywalny używany przez pakiet. Wydania oznaczone jako „Wspólna aktualizacja” nadal wymagają aktualizacji dla swojego regionu. Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry.
 
 Na [liście kontrolnej wydania](Setup.md#wybierz-swoje-wydanie-gry) wybierz wersję, aby uzyskać linki do zgłoszeń dotyczących Twojej kopii gry. Jeśli chcesz wskazać wiersz tabeli, wybierz jego numer w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub i skopiuj adres. Podaj też identyfikator i wersję gry, ponieważ kolejność wierszy może się zmienić.
 
@@ -86,6 +88,8 @@ Wyniki dotyczą kompilacji dla systemu <picture><img src="../../../docs/windows-
 
 <details>
 <summary>🔍 Jak sprawdzaliśmy każde uruchomienie</summary>
+
+<sub>Wyniki wcześniejszej kompilacji. Testy uruchamiania tej wersji są dokumentowane osobno.</sub>
 
 W każdym teście użyliśmy tymczasowego profilu gracza, przygotowanej kopii wybranego wydania i oficjalnego oprogramowania systemowego <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 3.74. Launcher wykrył identyfikator gry, wczytał odpowiedni katalog trofeów, przygotował shadery i załadował się ponownie przed wybraniem opcji „Graj”. Sprawdziliśmy, czy oczekiwane środowisko wykonawcze zamontowało właściwe wydanie, dotarło do klatki 489 i zarejestrowało jedną nową sesję. Launcher powrócił do tego samego profilu bez ponownej prośby o przygotowanie shaderów.
 
@@ -160,9 +164,9 @@ Przed zmianą wydania utwórz kopię zapasową aktywnego profilu. Wybierz nowy i
 
 ## Jak czytać tabelę
 
-Odszukaj wiersz z właściwym identyfikatorem i wersją gry. Aktualizacja może zmienić kod wykonywalny nawet w obrębie tego samego wydania. Podczas weryfikacji pakietu porównujemy zawartość lokalnego pakietu testowego z wynikiem kompilacji. Test misji dodatkowo potwierdza przebieg zaobserwowanej sesji dla tej konkretnej kombinacji. Tabela zgodności zawiera odrębne wyniki weryfikacji pakietu, uruchamiania i rozgrywki. Wybierz najdalszy etap, który możesz potwierdzić dla tej wersji.
+Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze.
 
-**Dlaczego sześć plików wykonywalnych wystarcza do obsługi ośmiu kombinacji?** Każde wydanie w wersji 1.00 ma osobną kompilację. W wersji 1.02 wydanie <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;amerykańskie korzysta z jednego pliku wykonywalnego, a trzy pozostałe ze wspólnego drugiego pliku oraz plików właściwych dla danego regionu. Pakiety obu wersji przeszły weryfikację dla wszystkich czterech identyfikatorów gry. Użyj aktualizacji zgodnej z identyfikatorem swojej gry.
+**Dlaczego sześć plików wykonywalnych wystarcza do obsługi ośmiu kombinacji?** Każde wydanie w wersji 1.00 ma osobną kompilację. W wersji 1.02 wydanie <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;amerykańskie korzysta z jednego pliku wykonywalnego, a trzy pozostałe ze wspólnego drugiego pliku oraz plików właściwych dla danego regionu. Pakiety obu wersji przeszły weryfikację dla wszystkich czterech identyfikatorów gry. Użyj aktualizacji zgodnej z identyfikatorem swojej gry. Po wymianie karty graficznej lub aktualizacji sterownika sprawdź, czy shadery są gotowe.
 
 [Zobacz przykład wyboru środowiska wykonawczego](TECHNOLOGY.md#co-jest-kompilowane-na-moim-komputerze) · [Wróć do informacji o zgodności](../README.md#zgodność)
 

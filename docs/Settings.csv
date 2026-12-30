@@ -59,8 +59,8 @@ Cheats,training invitation repeat,Cheats → Always offer training,Enable the in
 Game setup,system software update game patch,Game setup,Check the game version and the Sony PUP separately. A firmware update cannot replace a game patch.
 Game setup,title ID update patch,Game setup,Match the 1.02 patch to the title ID of the 1.00 base.
 Interface,language menu voice preview trophies skip prompt,Main window,The Russian interface uses a Russian voice sample. All other languages use the English sample.
-Game setup,language dialogue movies English region,Game setup,Match the title ID to your copy and choose an available game language before selecting Check and apply.
-Game setup,firmware 3.74 PUP,Game setup,"Select Download or choose an unmodified PUP from Sony. The project targets 3.74 or later, but this build accepts 3.74 only."
-Game setup,shaders Play unavailable,Game setup,Select Check and apply if you have pending changes or Check to verify the current setup. Finish preparing shaders and review any remaining steps below Play.
+Game setup,language dialogue movies English region app0 patch0,Game setup,Match the title ID to your copy and choose an available game language before selecting Check and apply. Select the game folder containing sce_sys or the parent folder containing app0. Include patch0 only for an update with the same title ID.
+Game setup,firmware 3.74 PUP folder,Game setup,"Use Download to install official PS Vita system software from Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only."
+Game setup,shaders Play unavailable title ID version Windows executable,Game setup,The launcher automatically selects the prebuilt Windows executable for your title ID and game version. Your game files are still required. Prepare shaders separately if prompted. Check for any remaining steps below Play.
 Game setup,switch installed edition language region,Game setup,Choose an installed edition and language. Select Check and apply and check shader readiness. The profile remembers your selection.
 Game setup,PUP import order patch package,Game setup,"Select files in any order. If included, the PUP installs first. The base game installs before the matching update."

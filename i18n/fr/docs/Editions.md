@@ -15,6 +15,8 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 Relevez l’identifiant du titre sur votre carte de jeu ou dans les métadonnées de l’application. Partez de votre propre exemplaire du jeu d’origine en version 1.00, acheté légalement. Pour passer à la version 1.02, ajoutez la mise à jour portant le même identifiant de titre. Elle est indispensable pour l’[entraînement hors ligne](Profiles.md#entraînement-hors-ligne-et-résultats-locaux). Les deux versions nécessitent [le logiciel système officiel et non modifié de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](Installation.md#4-configurer-le-logiciel-système). Le projet vise la version 3.74 ou ultérieure. Cette version du lanceur n’accepte que la 3.74.
 
+> 💡 **La version 1.02 est déjà installée ?** Si vous importez à nouveau `app0`, la mise à jour associée à cet identifiant de titre reste installée. Pour essayer la version 1.00 séparément, décompressez l’archive ZIP dans un nouveau dossier vide et importez-y uniquement `app0`. Conservez votre bibliothèque d’origine intacte.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Commencer par la liste de contrôle de la version exacte](Setup.md) · [Pourquoi l’environnement d’exécution change](TECHNOLOGY.md#schéma-de-lancement)
@@ -51,7 +53,7 @@ Choisissez la mise à jour correspondant à l’identifiant du titre de votre ex
 
 ## Rechercher dans les relevés de tests
 
-Ouvrez [Compatibility.csv](Compatibility.csv). Recherchez « Anglais » pour trouver les deux éditions proposant cette langue, « 1.02 » pour les éditions mises à jour ou « Opération 1 » pour la mission documentée. Le groupe d’environnements d’exécution identifie l’exécutable utilisé par le paquet. Les éditions portant la mention « Mise à jour partagée » nécessitent toujours le correctif propre à leur région.
+Ouvrez [Compatibility.csv](Compatibility.csv). Recherchez « Anglais » pour trouver les deux éditions proposant cette langue, « 1.02 » pour les éditions mises à jour ou « Opération 1 » pour la mission documentée. Le groupe d’environnements d’exécution identifie l’exécutable utilisé par le paquet. Les éditions portant la mention « Mise à jour partagée » nécessitent toujours le correctif propre à leur région. Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu.
 
 Choisissez une version dans la [liste de contrôle de votre édition](Setup.md#choisir-votre-exemplaire-du-jeu) pour obtenir les liens de signalement adaptés. Pour citer une ligne du tableau, sélectionnez son numéro sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub et copiez l’adresse. Indiquez aussi l’identifiant du titre et la version, car l’ordre des lignes peut changer.
 
@@ -86,6 +88,8 @@ Ces vérifications concernent la version pour <picture><img src="../../../docs/w
 
 <details>
 <summary>🔍 Comment nous avons vérifié chaque lancement</summary>
+
+<sub>Résultats d’une version précédente. Les essais de démarrage de cette version sont consignés séparément.</sub>
 
 Chaque essai utilisait un profil temporaire, une copie préparée de l’édition choisie et le logiciel système officiel 3.74 de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Le lanceur a détecté l’identifiant du titre, chargé le catalogue de trophées correspondant et préparé les shaders. Il a été rechargé avant la sélection de « Jouer ». Les contrôles ont confirmé que l’environnement d’exécution prévu avait monté la bonne édition, atteint l’image 489 et enregistré une nouvelle session. Le lanceur est revenu au même profil sans redemander la préparation des shaders.
 
@@ -160,9 +164,9 @@ Sauvegardez le profil actif avant le changement. Sélectionnez le nouvel identif
 
 ## Lire le tableau
 
-Recherchez ensemble l’identifiant du titre et la version du jeu. Une mise à jour peut modifier le code exécutable au sein d’une même édition. La vérification du paquet compare le contenu du paquet de test local au résultat de la compilation. Un test en mission atteste en plus qu’une session a été observée pour cette combinaison précise. Le tableau de compatibilité distingue le contenu du paquet, le démarrage et le jeu en action. Choisissez l’étape la plus avancée que vous pouvez confirmer pour cette version précise.
+Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu.
 
-**Pourquoi six exécutables couvrent huit combinaisons.** En 1.00, chaque édition dispose de son propre exécutable. En 1.02, l’édition <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine utilise un exécutable et les trois autres en partagent un deuxième avec des fichiers propres à chaque région. Les deux versions ont réussi les contrôles des paquets pour les quatre identifiants de titre. Utilisez la mise à jour correspondant exactement au vôtre.
+**Pourquoi six exécutables couvrent huit combinaisons.** En 1.00, chaque édition dispose de son propre exécutable. En 1.02, l’édition <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine utilise un exécutable et les trois autres en partagent un deuxième avec des fichiers propres à chaque région. Les deux versions ont réussi les contrôles des paquets pour les quatre identifiants de titre. Utilisez la mise à jour correspondant exactement au vôtre. Après avoir changé de carte graphique ou mis à jour son pilote, vérifiez que les shaders sont prêts.
 
 [Voir un exemple de sélection de l’environnement d’exécution](TECHNOLOGY.md#quest-ce-qui-est-compilé-sur-mon-pc-) · [Retour à la compatibilité](../README.md#compatibilité)
 

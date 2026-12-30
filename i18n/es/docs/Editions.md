@@ -15,6 +15,8 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 Busca el ID del título en la tarjeta del juego o en los metadatos de la aplicación. Empieza con tu propia copia del juego original 1.00 adquirida legalmente. Para la versión 1.02, añade la actualización con el mismo ID del título. La [práctica sin conexión](Profiles.md#práctica-sin-conexión-y-registros-locales) requiere esa actualización. Ambas versiones necesitan el [software oficial del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar](Installation.md#4-configura-el-software-del-sistema). El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la 3.74.
 
+> 💡 **¿Ya tienes la versión 1.02?** Al volver a importar `app0`, se conserva la actualización de ese ID de título. Para probar la versión 1.00 por separado, extrae el ZIP en una carpeta nueva y vacía e importa allí solo `app0`. No modifiques tu biblioteca original.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Empezar por la lista de comprobación de la versión exacta](Setup.md) · [Por qué cambia el entorno de ejecución](TECHNOLOGY.md#diagrama-de-inicio)
@@ -51,7 +53,7 @@ Usa la actualización que corresponda al ID del título de tu copia. [PCSE00097]
 
 ## Buscar en los registros de pruebas
 
-Abre [Compatibility.csv](Compatibility.csv). Busca Inglés para localizar las dos ediciones que lo incluyen, 1.02 para las ediciones actualizadas u Operación 1 para la misión documentada. El grupo de entorno de ejecución identifica el ejecutable que usa el paquete. Las ediciones marcadas como Actualización compartida siguen necesitando el parche de su propia región.
+Abre [Compatibility.csv](Compatibility.csv). Busca Inglés para localizar las dos ediciones que lo incluyen, 1.02 para las ediciones actualizadas u Operación 1 para la misión documentada. El grupo de entorno de ejecución identifica el ejecutable que usa el paquete. Las ediciones marcadas como Actualización compartida siguen necesitando el parche de su propia región. El lanzador selecciona automáticamente el ejecutable ya compilado que corresponde al ID del título y a la versión del juego.
 
 Selecciona una versión en la [lista de comprobación de la edición](Setup.md#elige-tu-copia) para ver los enlaces a informes específicos de tu copia. Para citar una fila de la tabla, selecciona su número en <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub y copia la dirección. Incluye también el ID del título y la versión, ya que las filas pueden cambiar de posición.
 
@@ -86,6 +88,8 @@ Estas comprobaciones se refieren a la versión para <picture><img src="../../../
 
 <details>
 <summary>🔍 Cómo comprobamos cada inicio</summary>
+
+<sub>Resultados de una compilación anterior. Las pruebas de inicio de esta versión se registran por separado.</sub>
 
 Cada prueba usó un jugador desechable, una copia preparada de la edición elegida y el software oficial del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 3.74. El lanzador detectó el ID del título, cargó su catálogo de trofeos, preparó los shaders y se recargó antes de pulsar Jugar. Se confirmó que el entorno de ejecución previsto montó la edición correcta, llegó al fotograma 489 y registró una nueva sesión. El lanzador volvió al mismo perfil sin pedir que se prepararan de nuevo los shaders.
 
@@ -160,9 +164,9 @@ Haz una copia de seguridad del perfil activo antes de cambiar de edición. Selec
 
 ## Cómo leer la tabla
 
-Busca juntos el ID del título y la versión del juego. Una actualización puede cambiar el código ejecutable incluso dentro de la misma edición. La verificación del paquete compara el contenido del paquete de prueba local con el resultado de la compilación. Una prueba de misión acredita además que se observó una partida en esa combinación exacta. La tabla de compatibilidad registra por separado el paquete, el inicio y las pruebas de juego. Elige la etapa más avanzada que puedas confirmar para esa versión concreta.
+El lanzador detecta la región y la versión de tu copia y selecciona automáticamente el ejecutable de <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondiente, ya compilado. No hace falta compilar el código del juego en tu equipo.
 
-**Por qué seis ejecutables cubren ocho combinaciones.** Cada edición 1.00 tiene su propio ejecutable. En la versión 1.02, la edición <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense usa uno y las otras tres comparten otro con archivos específicos de cada región. Ambas versiones superaron las comprobaciones del paquete para los cuatro ID de título. Usa la actualización que corresponda exactamente a tu ID del título.
+**Por qué seis ejecutables cubren ocho combinaciones.** Cada edición 1.00 tiene su propio ejecutable. En la versión 1.02, la edición <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense usa uno y las otras tres comparten otro con archivos específicos de cada región. Ambas versiones superaron las comprobaciones del paquete para los cuatro ID de título. Usa la actualización que corresponda exactamente a tu ID del título. Después de cambiar de tarjeta gráfica o actualizar el controlador, comprueba si los sombreadores están listos.
 
 [Ver un ejemplo de selección del entorno de ejecución](TECHNOLOGY.md#qué-se-compila-en-mi-pc) · [Volver a la compatibilidad](../README.md#compatibilidad)
 

@@ -32,6 +32,8 @@
 
 Öffne auf dem Startbildschirm „Informationen“. Der Leitfaden enthält 88 Hilfethemen und 25 Komponentenhinweise. [Die Reihenfolge entspricht der im Launcher](Information.md). Du kannst die Inhalte offline durchsuchen. Zum Öffnen externer Links ist eine Internetverbindung erforderlich.
 
+🔎 [Anzeige](#anzeige-bildrate-und-sichtfeld) · [Ton](#audio-samples-und-synchronisation) · [Eingabe](#steuerung) · [Spielen gesperrt?](../SUPPORT.md#warum-ist-die-schaltfläche-spielen-gesperrt)
+
 | Ziel | Im Suchfeld |
 | --- | --- |
 | Einstellung suchen | Gib einige Wörter aus der Überschrift oder Beschreibung ein. Jeder Treffer enthält alle Wörter in beliebiger Reihenfolge. Probiere in der englischen Oberfläche `audio delay` aus. |
@@ -91,7 +93,7 @@ Unter „**Grafik**“ findest du fünf Qualitätsvoreinstellungen und die Optio
 
 | Einstellung | Worauf zu achten ist |
 | --- | --- |
-| Rendergerät | Beginne mit „Auto“. Bei Bedarf kannst du eine integrierte oder dedizierte GPU auswählen. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader berechnet die Bilder zu Diagnosezwecken auf der CPU. Wähle den Bildschirm separat unter „Anzeige“. |
+| Rendergerät | Die Einstellung „Automatisch“ bevorzugt die leistungsstärkere GPU. Du kannst auch die integrierte oder die dedizierte GPU auswählen. Falls <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader verfügbar ist, kannst du damit die CPU-Darstellung zu Diagnosezwecken testen. Den Monitor wählst du unter „Anzeige“ aus. |
 | Schatten | „**Minimum**“ und „Niedrig“ verwenden Schattenkarten mit 1024 × 1024 Pixeln. „Niedrig“ glättet die Ränder. „Mittel“ verwendet 2048 × 2048, „Maximum“ 3072 × 3072 Pixel. |
 | Texturen und Modelle | Version 1.02 bietet für jede dieser Optionen fünf Detailstufen. In Version 1.00 sind diese Einstellungen nicht verfügbar. |
 | Anisotrope Filterung | Vergleiche entfernte Bodenflächen aus demselben Kamerawinkel. Die Filterung reicht bis 16× und lässt sich unabhängig von <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR einstellen. |
@@ -173,7 +175,7 @@ Notiere den ursprünglichen Wert. Ändere ihn geringfügig, wähle im Launcher �
 
 ## Steuerung
 
-[Erkennung, Belegung und Tastenhinweise prüfen](../SUPPORT.md#eingaben-prüfen) · [Doppelte Eingaben oder wechselnde Tastenhinweise](../SUPPORT.md#doppelte-eingaben-und-wechselnde-tastenhinweise) · [Was getestet wurde](#steuerung-in-der-testversion)
+[Erkennung, Belegung und Tastenhinweise prüfen](../SUPPORT.md#eingaben-prüfen) · [Doppelte Eingaben oder wechselnde Tastenhinweise](../SUPPORT.md#doppelte-eingaben-und-wechselnde-tastenhinweise) · [Was getestet wurde](#steuerung-in-version-001)
 
 | Eingabe | Verhalten |
 | --- | --- |
@@ -183,7 +185,7 @@ Notiere den ursprünglichen Wert. Ändere ihn geringfügig, wähle im Launcher �
 
 Die Layoutnamen beziehen sich auf die Tastenhinweise. Sie erweitern das Gerät nicht um Sensoren oder Vibration. Halte beim Hinweis zum Überspringen die Taste gedrückt, bis der Ring gefüllt ist. Lässt du früher los, bricht der Countdown ab.
 
-## Steuerung in der Testversion
+## Steuerung in Version 0.0.1
 
 | Eingabe | Beobachtetes Verhalten |
 | --- | --- |

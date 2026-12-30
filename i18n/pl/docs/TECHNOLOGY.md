@@ -18,11 +18,11 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 <sub>Ta strona opisuje wewnętrzną kompilację dla systemu <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Informacje o kolejnych portach znajdziesz w [planie rozwoju projektu](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy).</sub>
 
-Wersja testowa zawiera już pliki wykonywalne skompilowane z kodu gry oraz materiały podglądowe. Podczas konfiguracji program przygotowuje lokalne dane wybranego wydania, ale nie kompiluje tych plików. Do publikacji potrzebny jest osobny pakiet.
+Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze.
 
 ## Schemat uruchamiania gry
 
-Twórca z wyprzedzeniem przekształca kod gry i kompiluje plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Launcher dobiera środowisko wykonawcze do identyfikatora i wersji gry. Docelowo projekt ma obsługiwać [oprogramowanie systemowe w wersji 3.74 lub nowszej](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Każda wersja wymaga zweryfikowanego, oryginalnego pliku od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Ta kompilacja akceptuje tylko niezmodyfikowany plik PUP w wersji 3.74. Potoki graficzne launcher przygotowuje na twoim komputerze.
+Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry. Docelowo projekt ma obsługiwać [oprogramowanie systemowe w wersji 3.74 lub nowszej](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Każda wersja wymaga zweryfikowanego, oryginalnego pliku od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Ta kompilacja akceptuje tylko niezmodyfikowany plik PUP w wersji 3.74. Potoki graficzne launcher przygotowuje na twoim komputerze.
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["Konfiguracja po stronie gracza"]
         C["Sprawdzenie gry i aktualizacji"] --> D["Wybór odpowiedniego środowiska wykonawczego"]
-        D --> E["Obecna wersja: weryfikacja oficjalnego pliku PUP 3.74"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["Przygotowanie potoków graficznych"]
         F --> G["Uruchomienie gry z lokalnym profilem"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Prześledź uruchamianie gry krok po kroku
 
-**📦 Wersja przenośna 0.0.1 · Wersja testowa**
+**📦 Wersja 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 31 grudnia 2026 r.**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ Wersja przenośna zawiera <a href="https://dotnet.microsoft.com/"><picture><img 
 
 | Etap | Co się dzieje | Co sprawdzić |
 | --- | --- | --- |
-| Kompilacja po stronie twórcy | Przed uruchomieniem gry jej instrukcje są przekształcane w kod źródłowy i kompilowane razem ze środowiskiem wykonawczym. | [Składniki kompilacji](Projects.md#z-czego-korzysta-reclassified) |
-| Wybór wydania | Na podstawie identyfikatora i wersji gry launcher wybiera jedno z sześciu środowisk wykonawczych dołączonych do pakietu. | [Osiem zweryfikowanych pakietów](Editions.md) |
+| **Szybki start** | Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze. | [Składniki kompilacji](Projects.md#z-czego-korzysta-reclassified) |
+| Wybór wydania | Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry. | [1.00 · 1.02](Editions.md) |
 | Przygotowanie na komputerze gracza | Pliki gry i oprogramowanie systemowe są sprawdzane oddzielnie. | [Import i oprogramowanie systemowe](Installation.md) |
 | Przygotowanie grafiki | Od ustawień grafiki zależy, które potoki trzeba przygotować. | [Pamięć podręczna shaderów](#przygotowanie-shaderów) |
 | Rozgrywka | Środowisko wykonawcze obsługuje wywołania gry i przekazuje polecenia renderowania do procesora graficznego. | [Czas renderowania klatek i zużycie pamięci](Performance.md) |
 
 ## Co jest kompilowane na moim komputerze?
 
-Launcher przygotowuje potoki graficzne dla twojej karty graficznej. Kod gry jest już skompilowany. Jeśli po aktualizacji sterownika przygotowanie rozpocznie się ponownie, sprawdź [gotowość shaderów](Installation.md#aktualizacje), zanim jeszcze raz zaimportujesz grę.
+Po wymianie karty graficznej lub aktualizacji sterownika sprawdź, czy shadery są gotowe.
 
 | Pytanie | Odpowiedź |
 | --- | --- |
 | Czym jest rekompilator statyczny? | To [narzędzie <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ), które przekształca instrukcje procesora PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita w kod w języku C. |
-| Czym jest <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | To port jednej gry stworzony za pomocą rekompilacji statycznej. Launcher wybiera gotowy plik wykonywalny dla twojego [wydania i wersji](Setup.md#wybierz-swoje-wydanie-gry) gry. |
+| Czym jest <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze. |
 | Czy mogę skompilować grę z plików w tym repozytorium? | Repozytorium zawiera wyłącznie dokumentację i materiały projektu. Nie ma w nim pliku wykonywalnego ani zestawu plików potrzebnych do samodzielnej kompilacji gry. |
 
 <details><summary>🔎 Przykład · Co się zmienia po zainstalowaniu aktualizacji gry?</summary>
@@ -79,7 +79,7 @@ Weźmy <picture><img src="../../../docs/marks/us.svg" width="21" height="14" ali
 | Tylko gra podstawowa | Środowisko wykonawcze dla PCSE00097 w wersji 1.00 | [Podstawowa wersja gry](Setup.md#pcse00097-100) |
 | Gra podstawowa z odpowiednią aktualizacją 1.02 | Środowisko wykonawcze dla <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;amerykańskiego wydania w wersji 1.02 | [Gra po aktualizacji](Setup.md#pcse00097-102) |
 
-Twórca skompilował już oba środowiska wykonawcze. Jeśli launcher ponownie poprosi o przygotowanie shaderów, ten krok dotyczy grafiki na twoim komputerze. Plik wykonywalny gry nie jest ponownie kompilowany. [Zobacz, które wydania korzystają z tego samego środowiska wykonawczego](Editions.md#jak-czytać-tabelę).
+Poczekaj na zakończenie importu. Jeśli pojawi się taki komunikat, przygotuj shadery dla swojej karty graficznej, a następnie wybierz „Graj”.
 
 </details>
 
@@ -87,7 +87,7 @@ Twórca skompilował już oba środowiska wykonawcze. Jeśli launcher ponownie p
 
 1. **Wybór danych wejściowych.** Identyfikator i wersja gry określają, którego pliku wykonywalnego używa się w danym teście.
 2. **Translacja statyczna.** Narzędzia kompilacji z wyprzedzeniem przekształcają kod <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM i Thumb w kod w języku C.
-3. **Kompilacja dla systemu docelowego.** Kompilator generuje kod maszynowy dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Podczas weryfikacji pakietu wynik porównuje się z plikiem wykonywalnym w pakiecie testowym.
+3. **Szybki start** · Po wymianie karty graficznej lub aktualizacji sterownika sprawdź, czy shadery są gotowe.
 
 ## Podczas gry
 
@@ -113,7 +113,7 @@ Każdy test odpowiada na inne pytanie. Udana kompilacja potwierdza, że narzędz
 | Wyszukiwanie w sekcji „Informacje” lub wyświetlenie profilu | Interfejs <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 odczytuje dane lokalne. |
 | Gra offline | Ustawienia, zapisy gry i statystyki aktywnego profilu są przechowywane na komputerze. |
 | [Odświeżanie tablicy podziękowań](Projects.md#tablica-podziękowań) | Launcher pobiera publiczny plik JSON z <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub bez logowania. Na komputerze zachowuje ostatnią prawidłową listę. |
-| Pobieranie oprogramowania systemowego | Jeśli wybierzesz „Pobierz”, launcher połączy się z serwerem <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony i sprawdzi plik przed instalacją. Możesz też wskazać własny oryginalny plik PUP. |
+| Pobieranie oprogramowania systemowego | Pobranie pliku ze strony <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> wymaga dostępu do internetu. Oryginalny plik PUP lub przygotowany folder 3.74 możesz sprawdzić offline. |
 | Sprawdź aktualizacje | W tej kompilacji launcher odczytuje numer zainstalowanej wersji lokalnie. Jeśli skonfigurowano repozytorium aktualizacji, może sprawdzić najnowsze publiczne wydanie w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Przycisk pobierania otwiera stronę wydania w przeglądarce. |
 | Otwarcie zewnętrznego poradnika | Domyślna przeglądarka systemu łączy się z wybraną witryną. |
 | Eksport profilu | Launcher zapisuje niezaszyfrowane archiwum ZIP we wskazanym miejscu. |
@@ -184,7 +184,7 @@ Te poradniki opisują główną gałąź <picture><img src="../../../docs/nativ-
 
 <p><strong>Dźwięk.</strong> Wybierz przewodowe urządzenie wyjściowe lub urządzenie <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth rozpoznane przez system <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Przetestuj kanały, dostosuj opóźnienie dźwięku i ustaw osobno głośność ogólną, efektów, głosów i muzyki.</p>
 
-<p><strong>Ekran.</strong> Wybierz monitor i tryb okna, ustaw synchronizację pionową (VSync) i pole widzenia. Pozostań przy oryginalnych 30 FPS lub wypróbuj 60 FPS. Wyższe limity są jeszcze rozważane.</p>
+<p><strong>Ekran.</strong> Wybierz monitor, tryb okna, synchronizację pionową i pole widzenia. Na PC domyślny limit wynosi 60 FPS. Możesz wybrać pierwotny limit 30 FPS. Rozważamy też wyższe limity.</p>
 
 <p><strong>Kolory.</strong> Porównaj tę samą klatkę przed kalibracją i po niej. Dostosuj jasność, kontrast, gammę, nasycenie, temperaturę barwową, odcień, cienie i światła.</p>
 

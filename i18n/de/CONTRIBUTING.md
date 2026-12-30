@@ -31,7 +31,7 @@ Verwende in Pull Requests zur Dokumentation relative Links. Stimme die Zusammenf
 
 ## Einen Fehler bestätigen, ohne Code zu schreiben
 
-**Portable Version 0.0.1** · Vergleiche den ersten Start in einem neuen Ordner mit einem zweiten Start mit demselben Profil. Prüfe nach dem Verschieben, ob Sprache, Avatar und Spielstand erhalten geblieben sind.
+**Portable Version 0.0.1 · 31. Dezember 2026** · Vergleiche den ersten Start in einem neuen Ordner mit einem zweiten Start mit demselben Profil. Prüfe nach dem Verschieben, ob Sprache, Avatar und Spielstand erhalten geblieben sind.
 
 📦 [Installation](docs/Installation.md) · 🛟 [Starthilfe](SUPPORT.md)
 

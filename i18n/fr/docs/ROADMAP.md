@@ -14,7 +14,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 fonctionne sous <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. À chaque étape, nous continuerons à améliorer les performances, la stabilité et l’interface du lanceur. D’autres plateformes sont prévues. Aucune date de sortie n’est fixée.
+La première version de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> pour <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, la 0.0.1, est sortie le 31 décembre 2026. Cette version permet de jouer hors ligne. Nous continuons d’améliorer les performances, la stabilité et l’interface du lanceur. Les dates de sortie sur les autres plateformes ne sont pas encore fixées.
 
 [🗺️ Plateformes](#ordre-des-portages) · [🌐 Multijoueur](#multijoueur) · [Historique des tests](../CHANGELOG.md#résultats-des-tests)
 
@@ -119,7 +119,7 @@ Refaire le même parcours une fois le cache de shaders prêt. Mesurer le 99e cen
 
 Les vibrations fonctionnent sur les manettes testées par le développeur. Les vibrations peuvent varier selon le fabricant, le modèle et la version de la manette, le pilote et le mode de connexion.
 
-[Éléments de preuve et contexte](PLAYER.md#commandes-de-la-version-de-test) · [Tâche connexe 1](#1-vérifier-le-paquet-pour-windows-x64)
+[Éléments de preuve et contexte](PLAYER.md#commandes-de-la-version-001) · [Tâche connexe 1](#1-vérifier-le-paquet-pour-windows-x64)
 
 ### 6 Terminer le jeu pour chaque région
 
@@ -181,13 +181,13 @@ Une fois la phase <picture><img src="../../../docs/nintendoswitch-mini.svg" widt
 
 [Tâche précédente 9](#9-évaluer-la-nintendo-switch-dorigine)
 
-## Avant la publication
+## Vérifications avant chaque publication
 
 ### 10 Vérifier les droits de distribution et le contenu du paquet
 
 **À vérifier** · Publication
 
-**Reclassified 0.0.1 · Windows x64** · [Versions](https://github.com/VasyanVC/Reclassified/releases)<br>La version de test contient déjà les exécutables compilés à partir du code du jeu et des aperçus. La configuration prépare les données locales de l’édition choisie sans compiler les exécutables. Un paquet distinct est nécessaire pour la distribution.
+**Reclassified 0.0.1 · Windows x64** · [Versions](https://github.com/VasyanVC/Reclassified/releases)<br>Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu.
 
 Pour chaque fichier, vérifier la provenance, la licence, les obligations relatives au code source et les conséquences pour la vie privée. Sur un PC doté d’une installation vierge de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, utiliser uniquement le paquet proposé, l’exemplaire du jeu et le logiciel système du joueur. Sans accès aux dossiers de développement, vérifier le premier lancement, la création du profil, la préparation, le démarrage du jeu avec « Jouer » et le retour au lanceur.
 

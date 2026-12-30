@@ -18,11 +18,11 @@
 
 <sub>Diese Seite beschreibt die <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. Die [Plattform-Roadmap](ROADMAP.md#reihenfolge-der-plattformen) informiert über geplante Portierungen.</sub>
 
-Die Testversion enthält bereits aus dem Spielcode kompilierte Programme und Vorschauinhalte. Die Spieleinrichtung bereitet lokale Daten für die gewählte Ausgabe vor. Sie erstellt die Programme nicht. Für die Veröffentlichung ist ein separates Paket erforderlich.
+Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren.
 
 ## Ablaufdiagramm zum Spielstart
 
-Der Entwickler übersetzt den Spielcode und erstellt die ausführbare <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Datei im Voraus. Der Launcher wählt eine Laufzeitumgebung passend zu deiner Titel-ID und Spielversion aus. Für die [Systemsoftware](Installation.md#4-systemsoftware-einrichten) wird Version 3.74 oder neuer angestrebt. Jede Version benötigt eine geprüfte Originaldatei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Dieser Build akzeptiert ausschließlich die unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für Version 3.74. Der Launcher bereitet die Grafikpipelines auf deinem PC vor.
+Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build. Für die [Systemsoftware](Installation.md#4-systemsoftware-einrichten) wird Version 3.74 oder neuer angestrebt. Jede Version benötigt eine geprüfte Originaldatei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Dieser Build akzeptiert ausschließlich die unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für Version 3.74. Der Launcher bereitet die Grafikpipelines auf deinem PC vor.
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["Einrichtung beim Spieler"]
         C["Spiel und Patch prüfen"] --> D["Passende Laufzeitumgebung auswählen"]
-        D --> E["Aktuelle Version: offizielle PUP-Datei 3.74 prüfen"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["Grafikpipelines vorbereiten"]
         F --> G["Mit lokalem Profil starten"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Einen Spielstart Schritt für Schritt verfolgen
 
-**📦 Portable Version 0.0.1 · Testversion**
+**📦 Version 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 31. Dezember 2026**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ Die portable Version enthält <a href="https://dotnet.microsoft.com/"><picture><
 
 | Phase | Was passiert | Prüfpunkte |
 | --- | --- | --- |
-| Build beim Entwickler | Die Maschinenbefehle des Spiels werden vorab übersetzt und zusammen mit der Laufzeitumgebung kompiliert. | [Build-Komponenten](Projects.md#was-reclassified-verwendet) |
-| Editionsauswahl | Anhand von Titel-ID und Version wählt der Launcher eine der sechs mitgelieferten Laufzeitumgebungen aus. | [Acht verifizierte Pakete](Editions.md) |
+| **Schnellstart** | Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren. | [Build-Komponenten](Projects.md#was-reclassified-verwendet) |
+| Editionsauswahl | Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build. | [1.00 · 1.02](Editions.md) |
 | Lokale Vorbereitung | Spieldateien und Systemsoftware werden separat verifiziert. | [Import und Firmware](Installation.md) |
 | Grafik vorbereiten | Die ausgewählten Grafikeinstellungen bestimmen, welche Pipelines bereit sein müssen. | [Shader-Cache](#shader-vorbereitung) |
 | Gameplay | Die Laufzeitumgebung verarbeitet Aufrufe des Spiels und übermittelt Grafikbefehle. | [Bildzeiten und Speicherverbrauch](Performance.md) |
 
 ## Was wird auf meinem PC kompiliert?
 
-Der Launcher bereitet Grafikpipelines für deine GPU vor. Der Spielcode ist bereits kompiliert. Läuft die Vorbereitung nach einem Treiberupdate erneut, prüfe zuerst, [ob die Shader bereit sind](Installation.md#aktualisierungen), bevor du das Spiel erneut importierst.
+Prüfe nach einem Wechsel der Grafikkarte oder einem Treiberupdate, ob die Shader bereit sind.
 
 | Frage | Antwort |
 | --- | --- |
 | Was ist der statische Recompiler? | Das [Werkzeug in <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ), das die Maschinenbefehle der <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita-CPU in C übersetzt. |
-| Was ist <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Eine mit statischer Rekompilierung erstellte Portierung für ein bestimmtes Spiel. Der Launcher wählt eine bereits kompilierte ausführbare Datei für deine [Edition und Version](Setup.md#eigene-spielkopie-auswählen) aus. |
+| Was ist <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren. |
 | Kann ich das Spiel aus diesem Repository kompilieren? | Das Repository enthält nur Dokumentation und Projektressourcen. Es enthält weder die ausführbare Datei noch ein Paket zum Erstellen des Spiels aus dem Quellcode. |
 
 <details><summary>🔎 Praktisches Beispiel · Was ändert sich, wenn ich ein Spiel-Update installiere?</summary>
@@ -79,7 +79,7 @@ Nimm als Beispiel eine <picture><img src="../../../docs/marks/us.svg" width="21"
 | Nur Basisspiel | Die Laufzeitumgebung für PCSE00097 in Version 1.00 | [Basisspiel](Setup.md#pcse00097-100) |
 | Basisspiel mit passendem Update auf 1.02 | Die <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Laufzeitumgebung für Version 1.02 | [Aktualisiertes Spiel](Setup.md#pcse00097-102) |
 
-Der Entwickler hat beide Laufzeitumgebungen bereits kompiliert. Fordert dich der Launcher zur erneuten Shader-Vorbereitung auf, betrifft das die Grafik auf deinem PC. Die ausführbare Spieldatei wird dabei nicht neu erstellt. [Sieh dir an, welche anderen Editionen sich eine Laufzeitumgebung teilen](Editions.md#die-tabelle-lesen).
+Warte, bis der Import abgeschlossen ist. Bereite die Shader für deine Grafikkarte vor, wenn du dazu aufgefordert wirst, und wähle dann „Spielen“.
 
 </details>
 
@@ -87,7 +87,7 @@ Der Entwickler hat beide Laufzeitumgebungen bereits kompiliert. Fordert dich der
 
 1. **Auswahl der Eingabedatei.** Titel-ID und Version bestimmen, welche ausführbare Spieldatei für einen Test verwendet wird.
 2. **Statische Übersetzung.** Die Toolchain übersetzt <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM- und Thumb-Code vorab in C.
-3. **Kompilierung für das Zielsystem.** Ein Compiler erzeugt nativen Code für <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Bei der Paketprüfung wird das Ergebnis mit der ausführbaren Datei im Testpaket verglichen.
+3. **Schnellstart** · Prüfe nach einem Wechsel der Grafikkarte oder einem Treiberupdate, ob die Shader bereit sind.
 
 ## Während des Spiels
 
@@ -113,7 +113,7 @@ Eine erfolgreiche Kompilierung prüft die Übersetzung und die Toolchain. Eine P
 | „Informationen“ durchsuchen oder eigenes Profil ansehen | Die <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2-Oberfläche liest lokale Inhalte. |
 | Offline spielen | Das aktive Profil speichert Einstellungen, Spielstände und lokale Ergebnisse auf dem PC. |
 | [Ehrentafel](Projects.md#ehrentafel) aktualisieren | Der Launcher liest ohne Anmeldung eine öffentliche JSON-Datei von <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub und speichert die letzte gültige Liste lokal. |
-| Systemsoftware herunterladen | Wählst du „Herunterladen“, stellt der Launcher eine Verbindung zu <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony her und prüft die Datei vor der Installation. Du kannst auch deine eigene Original-PUP-Datei bereitstellen. |
+| Systemsoftware herunterladen | Der Download von <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> erfordert eine Internetverbindung. Eine Original-PUP-Datei oder einen vorbereiteten Ordner für 3.74 kannst du offline prüfen. |
 | Nach Updates suchen | Dieser Build ermittelt die installierte Version lokal. Ist ein Update-Repository eingerichtet, kann der Launcher auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nach der neuesten öffentlich verfügbaren Version suchen. Die Download-Schaltfläche öffnet die Veröffentlichung im Browser. |
 | Externe Anleitung öffnen | Der Standardbrowser verbindet sich mit der gewählten Website. |
 | Profil exportieren | Der Launcher speichert am gewählten Ziel ein unverschlüsseltes ZIP-Archiv. |
@@ -184,7 +184,7 @@ Diese Anleitungen beziehen sich auf den Hauptbranch von <picture><img src="../..
 
 <p><strong>Audio.</strong> Wähle ein kabelgebundenes oder per <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth verbundenes Ausgabegerät, das <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows erkennt. Teste die Kanäle und passe die Audioverzögerung an. Regle die Gesamtlautstärke sowie die Lautstärke von Effekten, Stimmen und Musik getrennt.</p>
 
-<p><strong>Anzeige.</strong> Wähle Bildschirm, Fenstermodus, VSync und Sichtfeld. Behalte die ursprüngliche Zielbildrate von 30 FPS bei oder probiere 60 FPS aus. Höhere Obergrenzen werden noch geprüft.</p>
+<p><strong>Anzeige.</strong> Wähle Monitor, Fenstermodus, VSync und Sichtfeld. Auf dem PC sind 60 FPS voreingestellt. Du kannst auch die ursprünglichen 30 FPS wählen. Höhere Obergrenzen werden noch geprüft.</p>
 
 <p><strong>Farbe.</strong> Vergleiche dasselbe Bild vor und nach der Kalibrierung. Passe Helligkeit, Kontrast, Gamma, Sättigung, Farbtemperatur, Farbton, Schatten und Lichter an.</p>
 

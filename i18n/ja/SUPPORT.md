@@ -25,7 +25,7 @@
 
 **ポータブル版 0.0.1** · ポータブル版には <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> と <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> が含まれています。画面が真っ白な場合は、<code>App</code> フォルダーがあるか確認し、別のフォルダーにアーカイブを展開し直してください。ゲームには、グラフィックカードまたは PC のメーカーが提供する <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。
 
-📦 [インストール手順](docs/Installation.md) · 👤 [プロフィールの移行](docs/Profiles.md)
+📦 [インストール手順](docs/Installation.md) · 👤 [プロフィールの移行](docs/Profiles.md) · [動作環境](docs/Installation.md#動作環境) · [システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する) · [ランチャー内の検索](docs/PLAYER.md#ランチャーのガイド内を検索する)
 
 | どのような問題ですか？ | はじめに |
 | --- | --- |
@@ -35,6 +35,14 @@
 | ボタンが意図したとおりに動作しない | [入力の二重認識や操作ガイドの切り替わり](#入力の二重認識と操作ガイドの切り替わり) · [コントローラーの検出](#入力の確認) |
 | 音が出ない、または映像とずれる | [セリフ、ムービー、音切れ](#音声とムービー) · [音声遅延の補正](docs/PLAYER.md#音声遅延の補正) |
 | 進行状況が消えたように見える | [再度保存する前にプロフィールを確認](docs/Profiles.md#進行状況が見つからない場合) |
+
+| デバイス設定 | 「自動」の動作 |
+| --- | --- |
+| 🖥️ [画面](docs/PLAYER.md#画面フレームレート視野角) | <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows のメインディスプレイに合わせて表示先が切り替わります。 |
+| 🔊 [音声](docs/PLAYER.md#音声の試聴と同期) | <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows の既定の音声出力先を使用します。 |
+| 🎮 [操作](docs/PLAYER.md#操作) | 操作に応じて、キーボードとマウス、またはゲームパッドに切り替わります。 |
+
+特定のモニターや音声出力先を使い続けるには、一覧から名前を選びます。
 
 ## 回答を見つける
 
@@ -93,7 +101,7 @@
 | --- | --- | --- |
 | ゲームの準備が完了していない | [ゲーム本編と任意のパッチ](docs/Installation.md#3-ゲームをインポートする)、[システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)をそれぞれ確認します。ファイルの追加や言語の選択後は「確認して適用」を選びます。未適用の変更がなければ「確認」を使います。 | どの項目でエラーが出たかを記載してください。インポートの場合は、形式、各タイトル ID、一時ファイル用とライブラリ用の各ドライブの空き容量も記載します。 |
 | ランチャーで結果を確認できない | 状態の表示が更新されるまで待ちます。操作をやり直す前に、[使用中のプロフィールと保存済みの選択内容](docs/Profiles.md#プロフィールの設定を再開する)を確認してください。 | 同じ手順で再び進めなくなった場合は、最後に行った操作と表示されたメッセージを報告してください。 |
-| システムソフトウェアのフォルダーがあるのに PUP の指定を求められる | [<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から再インストールするか、未改変の 3.74 PUP を選びます](docs/Installation.md#4-システムソフトウェアを設定する)。ランチャーはインストール先で必須ファイル 3 点を確認します。 | 既存のフォルダーは残してください。ランチャーのバージョン、使用した方法、画面のメッセージを報告してください。ローカルパスは記載しないでください。 |
+| システムソフトウェアのフォルダーがあるのに PUP の指定を求められる | [<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から再インストールするか、未改変の 3.74 PUP を選びます](docs/Installation.md#4-システムソフトウェアを設定する)。ランチャーはインストール先で必須ファイル 3 点を確認します。 | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。 |
 | セットアップが完了し、シェーダーの準備を開始できる | シェーダーの準備を開始します。[ドライバーまたはエディションの変更](docs/Installation.md#更新)後は、再度準備が必要になる場合があります。 | GPU、ドライバー、最後に表示された進行状況を記録してください。 |
 | シェーダーを準備中でボタンを押せない | 現在の処理が終わるまで待ってください。処理中はボタンを押せません。 | 進行が止まった場合は、表示が変わらなかった時間と、ランチャーが操作に反応したかどうかを記載してください。 |
 | 準備中に <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows エラー 183 が表示される | 最近移動したライブラリや外付けドライブにアクセスできるか確認します。既存のファイルやフォルダーへのリンクは残してください。任意のキャプチャ用フォルダーのリンク先がなくても、「プレイ」は選べるようになったはずです。 | [セットアップの問題を報告する](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)際は「Shader preparation」を選び、エラーコードと最後に成功した手順を記載してください。個人情報を含むパスは伏せてください。 |
@@ -108,7 +116,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 | 確認した症状 | 確認・記載する内容 | 報告先 |
 | --- | --- | --- |
-| 🪟 ランチャーは開くがメニューが表示されない | [<picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 の要件](docs/Installation.md#動作環境)を確認します。ランチャーにボタンなどの操作項目が表示されたかどうかを記載してください。 | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 🪟 ランチャーは開くがメニューが表示されない | ZIP 全体を新しいフォルダーに展開します。App フォルダーと <code>Reclassified.exe</code> が同じ場所にあることを確認してください。[<picture><img src="../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#動作環境) は同梱されています。 | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | 📂 <picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ がファイルの不足を報告する、または移動後にプロフィールを読み込めない | 移動前のファイルがすべてそろった環境から起動してください。プレビュー版のフォルダーだけではプレイヤーを読み込めません。プロフィールとバックアップには手を加えないでください。個人情報を含むパスは伏せ、移動したフォルダーを記載してください。 | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ 「プレイ」を選べたがゲームのウィンドウが開かなかった | 「プレイ」の下に最後に表示されたメッセージと、ランチャーが開いたままだったか、再表示されたかを記録します。 | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 ゲーム画面が黒いままでも音が聞こえる、またはメニューの操作に反応する | 聞こえた音、映像が一度でも表示されたかどうか、使用中の GPU と表示モードを記録します。 | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
@@ -135,7 +143,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 操作は正しいのに記号が違う場合は「Controls and device report」を使います。選択したアイコンは正しくても、一部が切れたり位置がずれたりする場合は「Graphics or HUD defect」を選びます。以前のビルドで正常に動作していた場合は「Regression after an update」として 1 件だけ報告し、入力の詳細を記載してください。
 
-[操作設定](docs/PLAYER.md#操作) · [検証済みの機器](docs/PLAYER.md#テスト版の操作方法) · [設定一覧](docs/Settings.csv)
+[操作設定](docs/PLAYER.md#操作) · [検証済みの機器](docs/PLAYER.md#バージョン-001-の操作方法) · [設定一覧](docs/Settings.csv)
 
 ### 入力の二重認識と操作ガイドの切り替わり
 
@@ -275,19 +283,22 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 [アカウントとプライバシー](#アカウントプライバシーローカルデータ) · [アップデートとファイル検証](#アップデート署名リリースファイル)
 
 **ダウンロードやソースコードからのビルドはできますか？**
-**Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
+**Reclassified 0.0.1 · 2026年12月31日 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
 
-テスト版には、ゲームのコードからコンパイルした実行ファイルとプレビュー用の素材が含まれています。ゲームの準備では、選択したエディションのデータをローカルで処理します。実行ファイルのコンパイルは行いません。公開には別途配布用のパッケージが必要です。
+ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
+
+展開後のゲーム、更新データ、システムソフトウェア、シェーダーキャッシュ、プロフィールを保存するための空き容量を確保してください。インポート中はアーカイブと展開後のファイルが同時に存在することがあるため、展開前に空き容量を確認します。
 
 <details><summary>📦 手元の ZIP ファイルには何が入っていますか？</summary>
 
 | 入手元 | 含まれているもの | 使い方 |
 | --- | --- | --- |
+| <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> → Assets | 📦 **[ポータブル版 0.0.1](docs/Installation.md#初回起動)**<br><code>Reclassified-0.0.1-Windows-x64.zip</code> | 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。 |
 | **Code → Download ZIP** | このリポジトリのスナップショット | [ガイド一覧](docs/README.md)を開いてください。ゲームのインストーラーは含まれません。 |
 | **Actions** の成果物 `Reclassified-setup-…` | オフライン用チェックリスト、設定一覧、報告の下書き、チェックサムの一覧 | 編集前に[チェックリストのファイルを検証](docs/Setup.md#チェックリストを-1-つにまとめる)してください。 |
 | ランチャーからエクスポートしたプロフィール | プレイヤー個人のデータ | 他の人には共有しないでください。[プロフィールの移行方法](docs/Profiles.md#別の-pc-への移行)をご覧ください。 |
 
-これらのアーカイブにはプレイ可能なリリースは含まれていません。内容が確認できない ZIP はゲームやプロフィールとしてインポートしないでください。
+内容が確認できない ZIP はゲームやプロフィールとしてインポートしないでください。
 
 </details>
 
@@ -304,7 +315,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 はい。音声サンプルは、表示言語がロシア語ならロシア語、それ以外の 7 言語なら英語です。プレイ中のセリフはエディションと選択したゲーム言語によって決まります。「ゲームの準備」でゲーム言語を適用すると、ランチャーとオーバーレイの言語も変わります。その後はプロフィールメニューから、ゲーム言語を変えずにランチャーとオーバーレイの共通言語を変更できます。
 
 **8 通りの組み合わせに対してビルドが 6 種類なのはなぜですか？**
-1.00 では 4 エディションがそれぞれ専用の実行ファイルを使います。1.02 では<picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版に専用の実行ファイルがあり、残りの 3 エディションは共通の実行ファイルとそれぞれの地域のデータを使います。
+1.00 では 4 エディションがそれぞれ専用の実行ファイルを使います。1.02 では<picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版に専用の実行ファイルがあり、残りの 3 エディションは共通の実行ファイルとそれぞれの地域のデータを使います。 ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。
 
 **HUD を変更するとセーブデータに影響しますか？**
 プリセットはレイアウトを変更します。エディタで別のシーンを選んでも、ミッションが始まったり、ミッションの解放状況が変わったりすることはありません。
@@ -356,7 +367,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 **新しいバージョンの確認。** パッケージにリリース用リポジトリが指定されている場合は、起動時に [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) に最新版を問い合わせることがあります。バージョンの比較は PC 上で行います。リクエストにはプロフィールのファイル、ゲームのアーカイブ、プレイ統計は含まれません。リポジトリが未設定の場合はローカルのリリース情報を使用します。
 
-**必要に応じたダウンロード。**「ダウンロード」を選ぶと <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のウェブサイトと更新サーバーに接続します。ランチャーはダウンロードしたアップデート 3.74 のファイルサイズと [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) をインストール前に検証し、一致しないファイルを拒否します。手元の対応 PUP ファイルはオフラインで検証できます。
+<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。
 
 **サードパーティのサービス。** 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。
 
@@ -364,7 +375,15 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### 証明書、デジタル署名、ファイル検証
 
-<strong>発行元の署名。</strong>検査したビルドの `Launcher.exe`、`LauncherShell.exe`、`game_cascade.exe` には [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) 署名がありませんでした。<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows で発行元が不明と表示されることがあります。ファイル名、ロゴ、バージョンだけでは出所を確認できません。
+<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> で発行元が不明と表示されることがあります。ファイル名やロゴだけでは出所を確認できません。
+
+<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> で ZIP のあるフォルダーから <picture><img src="../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell を開き、次のコマンドを実行します。結果を <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> に記載された同じファイルの SHA-256 と照合してください。一致しない場合はファイルを実行しないでください。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'
+```
+
+**SHA-256** · `eb103fd4f99133c4b29de535daef209ed24b2bf9360f41d11829624bc3a0685b`
 
 **今後のリリース。** 今後のリリースに電子署名が付いている場合は、<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows でファイルのプロパティを開き、「デジタル署名」タブで署名者と署名の有効性を確認してください。そのリリースの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値が公開されている場合は、ダウンロードしたファイルのハッシュ値と照合してください。一致しない場合はインストールを中止してください。
 
@@ -372,7 +391,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の ZIP ファイルが公開されているか確認してください。「Source code」のアーカイブにはリポジトリのファイルだけが含まれます。 · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。 · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **ダウンロードしたファイルの検証。** ダウンロードしたファイルの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。[<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity) の検証機能に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。
 

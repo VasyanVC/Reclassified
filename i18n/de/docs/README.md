@@ -5,12 +5,12 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Leitfäden</sub></p>
 
 > [!NOTE]
-> Der portable Windows-Launcher wird getestet und steht noch nicht zum Download bereit. Ein Profil kannst du ohne das Spiel einrichten. Spielen ist erst möglich, wenn dein eigenes Spiel, die Systemsoftware und die Shader vorbereitet sind. · [Versionen](https://github.com/VasyanVC/Reclassified/releases) · [Erste Schritte](Installation.md)<br>Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist.
+> **Am 31. Dezember 2026 erschien mit <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 die erste Version für <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64.** Ein Profil kannst du ohne das Spiel einrichten. Spielen ist erst möglich, wenn dein eigenes Spiel, die Systemsoftware und die Shader vorbereitet sind. · [Versionen](https://github.com/VasyanVC/Reclassified/releases) · [Erste Schritte](Installation.md)<br>Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist.
 
 | Wo möchtest du anfangen? | Nächster Schritt |
 | --- | --- |
 | 🗺️ Ich möchte wissen, wann ich spielen kann | [Stand der Plattformen](Installation.md#plattformen) · [Reihenfolge der Portierungen](ROADMAP.md#reihenfolge-der-plattformen) · [Testverlauf](../CHANGELOG.md) |
-| 🎮 Ich habe Zugriff auf die <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version | [Systemanforderungen prüfen](Installation.md#anforderungen) · [Edition bestimmen](Editions.md#eine-spielsprache-finden) · [Eigene Checkliste öffnen](Setup.md#eigene-spielkopie-auswählen) |
+| 🎮 <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 | [Systemanforderungen prüfen](Installation.md#anforderungen) · [Edition bestimmen](Editions.md#eine-spielsprache-finden) · [Eigene Checkliste öffnen](Setup.md#eigene-spielkopie-auswählen) |
 | 🐞 Ich habe ein Problem | [Symptom finden](../SUPPORT.md#fehler-nach-symptom-suchen) · [Vorhandene Meldungen prüfen](Reports.md#eine-vorhandene-meldung-finden) · [Ein Formular auswählen](../SUPPORT.md#meldeformular-auswählen) |
 
 [📖 Launcher-Hilfe](Information.md) · [🎮 Einrichtung](#erster-start) · [🎛️ Spielen](#spielereinstellungen) · [🛟 Hilfe](#fehlerbehebung) · [📊 Tests](#tests) · [🧩 Projekt](#projektreferenz)
@@ -39,13 +39,13 @@
 
 **Portable Version 0.0.1** · Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den Launcher nicht.
 
-📦 [Installation](Installation.md) · 👤 [Profil übertragen](Profiles.md) · 🛟 [Starthilfe](../SUPPORT.md)
+📦 [Installation](Installation.md) · 👤 [Profil übertragen](Profiles.md) · 🛟 [Starthilfe](../SUPPORT.md) · [Anforderungen](Installation.md#anforderungen) · [Spielen gesperrt?](../SUPPORT.md#warum-ist-die-schaltfläche-spielen-gesperrt)
 
 | Ich habe … | Erste Schritte | Nächster Schritt |
 | --- | --- | --- |
 | **Eine Ausgabe für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Anforderungen](Installation.md#anforderungen) · [Titel-ID ermitteln](Installation.md#1-eigene-spielkopie-identifizieren) | [Spielsprachen](Editions.md#eine-spielsprache-finden) |
 | **Einen Ordner, eine PKG-Datei oder ein Archiv** | [Importmethode wählen](Setup.md#importmethoden) | [Checkliste nach Edition und Version](Setup.md#eigene-spielkopie-auswählen) |
-| **Eine Update-Datei** | [Spiel-Patch oder Systemsoftware?](Installation.md#aktualisierungen) | [Offizielle PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) |
+| **Eine Update-Datei** | [Spiel-Patch oder Systemsoftware?](Installation.md#aktualisierungen) | [Systemsoftware](Installation.md#4-systemsoftware-einrichten) |
 | **Ein bestehendes Profil** | [Auf einen anderen PC umziehen](Profiles.md#auf-einen-anderen-pc-umziehen) | [ZIP-Dateien vergleichen](Profiles.md#zip-archiv-vor-dem-import-prüfen) · [Spielfortschritt prüfen](Profiles.md#übertragung-prüfen) |
 
 <sub>Du möchtest offline arbeiten? [Erstelle eine persönliche Checkliste](Setup.md#einzelne-checkliste-erstellen), solange du noch online bist. Der Workflow verwendet deine Auswahl und benötigt keine Spieldateien.</sub>
@@ -53,6 +53,8 @@
 ## Spielereinstellungen
 
 **Eine Steuerungsoption finden** · [Durchsuche das Einstellungsverzeichnis](Settings.csv) oder öffne die [Anleitung für Spieler](PLAYER.md). [Im Launcher kannst du in der gewählten Sprache nach Hilfe suchen](PLAYER.md#im-launcher-leitfaden-suchen).
+
+🔎 [Suche im Launcher](PLAYER.md#im-launcher-leitfaden-suchen) · [Anzeige](PLAYER.md#anzeige-bildrate-und-sichtfeld) · [Ton](PLAYER.md#audio-samples-und-synchronisation) · [Eingabe](PLAYER.md#steuerung)
 
 | Bereich | Anpassen | Wenn etwas nicht stimmt |
 | --- | --- | --- |

@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#primeros-pasos"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Todas las guías</a> › <a href="docs/README.md#pruebas">📊 Pruebas</a></sub></p>
 
+## 2026-12-31
+
 **Novedades · 0.0.1** · [Versiones](https://github.com/VasyanVC/Reclassified/releases)
 
-Crea un perfil con ajustes predeterminados de pantalla, gráficos, sonido, controles e interfaz. Revísalos uno a uno o pasa directamente a la preparación del juego. Prepara los archivos y los sombreadores y juega sin conexión. El lanzador admite ocho idiomas y guarda los perfiles y las partidas en la carpeta Data de forma predeterminada.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, la primera versión para <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, se publicó el 31 de diciembre de 2026. Crea un perfil con ajustes predeterminados de pantalla, gráficos, sonido, controles e interfaz. Revísalos uno a uno o pasa directamente a la preparación del juego. Prepara los archivos y los sombreadores y juega sin conexión. El lanzador admite ocho idiomas y guarda los perfiles y las partidas en la carpeta Data de forma predeterminada.
+
+**Versión 0.0.1** · [Novedades en PC](../../docs/guide/es.md#diferencias-entre-la-versión-para-pc-y-la-original-de-ps-vita) · [Qué ZIP descargar](../../docs/guide/es.md#versiones-publicadas-código-fuente-y-lanzadores-de-terceros) · [Verificar SHA-256](../../docs/guide/es.md#certificados-firmas-digitales-y-verificación-de-archivos)
+
+🛠️ **Inicio rápido**
+
+- El lanzador detecta la región y la versión de tu copia y selecciona automáticamente el ejecutable de <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondiente, ya compilado. No hace falta compilar el código del juego en tu equipo.
+- Para instalar el software de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 automáticamente desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, elige la opción de descarga. También puedes seleccionar un archivo PUP original o una carpeta del sistema 3.74 ya preparada. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o los tres archivos necesarios de la carpeta. Aún no se admiten otras versiones.
+- Para importar el juego y la actualización a la vez, selecciona la carpeta que contiene <code>app0</code> y <code>patch0</code>. Ambos deben tener el mismo ID de título. Para la versión 1.00 basta con <code>app0</code>. El entrenamiento requiere la actualización 1.02.
+- Espera a que termine la importación. Si el lanzador te lo pide, prepara los sombreadores para tu tarjeta gráfica y selecciona «Jugar».
+
+<sub>Resultados de una compilación anterior. Las pruebas de inicio de esta versión se registran por separado.</sub>
 
 En el equipo de prueba con Windows se verificaron la extracción, la integridad de los archivos, la creación de perfiles, las dos rutas de configuración y el inicio sin conexión. Falta probar un equipo con 8 GB de RAM y una instalación limpia.
 
@@ -98,11 +111,11 @@ Las 30 pruebas de inicio usaron archivos locales preparados y perfiles de prueba
 - El lanzador reflejó el cambio del atajo de la superposición realizado durante la partida.
 - Las indicaciones del teclado y el mando reflejan el atajo guardado. El volumen general predeterminado es ahora del 100% en las configuraciones nuevas. Se conservan los valores de volumen elegidos expresamente.
 - La prueba del lanzador en modo compacto cubrió la asignación y restauración del atajo, la visualización de los trofeos y la navegación. Se comprobaron por software 26 posiciones de botones y los gatillos del mando. Estas pruebas no miden la vibración física ni la detección de movimiento.
-- Los seis ejecutables del entorno de ejecución coincidieron con los incluidos en el paquete. Estas comprobaciones no amplían las pruebas de misiones a otras ediciones.
+- Resultados de una compilación anterior. Las pruebas de inicio de esta versión se registran por separado. Los seis ejecutables del entorno de ejecución coincidieron con los incluidos en el paquete. Estas comprobaciones no amplían las pruebas de misiones a otras ediciones.
 
 ## 2026-12-14
 
-- **Integridad del paquete** — los seis ejecutables de <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows coincidieron con los archivos generados al compilar. Hay cuatro ejecutables específicos para la versión 1.00. Para la 1.02 hay dos que cubren las cuatro ediciones, uno para <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Estados Unidos y otro compartido por las tres restantes.
+- El lanzador selecciona automáticamente el ejecutable ya compilado que corresponde al ID del título y a la versión del juego.
 - **Operación 1** — se probó PCSB00232 1.02 con un perfil aislado. Se comprobaron el teclado y el ratón, el atajo de la superposición y los cambios de pantalla.
 - **Persistencia del perfil** — tras reiniciar, se comprobaron el campo de visión, el volumen y el modo de pantalla en el lanzador y en el juego.
 - **Sonido** — se capturó la salida de audio de <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows al silenciar por separado los diálogos, los efectos y la música del menú. Aún no se ha evaluado la calidad percibida al escuchar.

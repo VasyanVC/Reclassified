@@ -32,6 +32,8 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 Na ekranie głównym otwórz „Informacje”. Poradnik zawiera 88 tematów pomocy i 25 informacji licencyjnych o komponentach. [Przeglądaj je w kolejności z launchera](Information.md). Możesz je przeszukiwać offline. Do otwarcia strony internetowej potrzebne jest połączenie z internetem.
 
+🔎 [Ekran](#ekran-liczba-klatek-na-sekundę-i-pole-widzenia) · [Dźwięk](#dźwięk-odsłuch-i-synchronizacja) · [Sterowanie](#sterowanie) · [Opcja „Graj” zablokowana?](../SUPPORT.md#dlaczego-opcja-graj-jest-niedostępna)
+
 | Cel | W polu wyszukiwania |
 | --- | --- |
 | Znajdź ustawienie | Wpisz kilka słów z tytułu lub opisu. Każdy wynik zawiera wszystkie słowa w dowolnej kolejności. W angielskim interfejsie spróbuj wyszukać `audio delay`. |
@@ -91,7 +93,7 @@ W sekcji „**Grafika**” masz do wyboru pięć zestawów jakości i opcję „
 
 | Ustawienie | Czego szukać |
 | --- | --- |
-| Urządzenie renderujące | Zacznij od opcji „Auto”. W razie potrzeby wybierz zintegrowany lub dedykowany GPU. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader umożliwia diagnostyczne renderowanie na CPU. Monitor wybierz osobno w sekcji „Ekran”. |
+| Urządzenie renderujące | Tryb automatyczny preferuje wydajniejszą kartę graficzną. Możesz też wybrać kartę zintegrowaną lub dedykowaną. Jeśli opcja <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader jest dostępna, możesz użyć jej do diagnostyki renderowania na procesorze. Monitor wybierz osobno w sekcji „Ekran”. |
 | Cienie | Poziomy „**Minimalny**” i „Niski” korzystają z map cieni 1024 × 1024. Na poziomie „Niski” krawędzie są łagodniejsze. Poziom „Średni” wykorzystuje mapy 2048 × 2048, a „Maksymalny” mapy 3072 × 3072. |
 | Tekstury i modele | Wersja 1.02 dodaje po pięć poziomów szczegółowości tekstur i modeli. W wersji 1.00 te opcje są niedostępne. |
 | Filtrowanie anizotropowe | Porównaj odległe fragmenty podłoża pod tym samym kątem kamery. Filtrowanie można ustawić do 16× niezależnie od <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
@@ -173,7 +175,7 @@ Zanotuj pierwotną wartość. Wprowadź niewielką zmianę, wybierz „Zapisz”
 
 ## Sterowanie
 
-[Sprawdź wykrywanie urządzeń, przypisania i podpowiedzi](../SUPPORT.md#sprawdzanie-sterowania) · [Podwójne reakcje na polecenia lub zmieniające się podpowiedzi](../SUPPORT.md#podwójne-reakcje-na-polecenia-i-zmieniające-się-podpowiedzi) · [Co przetestowano](#sterowanie-w-wersji-testowej)
+[Sprawdź wykrywanie urządzeń, przypisania i podpowiedzi](../SUPPORT.md#sprawdzanie-sterowania) · [Podwójne reakcje na polecenia lub zmieniające się podpowiedzi](../SUPPORT.md#podwójne-reakcje-na-polecenia-i-zmieniające-się-podpowiedzi) · [Co przetestowano](#sterowanie-w-wersji-001)
 
 | Sterowanie | Zachowanie |
 | --- | --- |
@@ -183,7 +185,7 @@ Zanotuj pierwotną wartość. Wprowadź niewielką zmianę, wybierz „Zapisz”
 
 Nazwy układów określają wygląd podpowiedzi. Nie dodają urządzeniu czujników ani wibracji. Aby pominąć film, przytrzymaj wskazany przycisk do wypełnienia pierścienia. Wcześniejsze zwolnienie przycisku anuluje odliczanie.
 
-## Sterowanie w wersji testowej
+## Sterowanie w wersji 0.0.1
 
 | Sterowanie | Obserwowane zachowanie |
 | --- | --- |

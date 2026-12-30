@@ -31,7 +31,7 @@ Dans une pull request portant sur la documentation, utilisez des liens relatifs,
 
 ## Confirmer un bug sans écrire de code
 
-**Version portable 0.0.1** · Comparez le premier lancement dans un nouveau dossier au lancement suivant avec le même profil. Après le transfert, vérifiez que la langue, l’avatar et la progression ont été conservés.
+**Version portable 0.0.1 · 31 décembre 2026** · Comparez le premier lancement dans un nouveau dossier au lancement suivant avec le même profil. Après le transfert, vérifiez que la langue, l’avatar et la progression ont été conservés.
 
 📦 [Installation](docs/Installation.md) · 🛟 [Aide au démarrage](SUPPORT.md)
 

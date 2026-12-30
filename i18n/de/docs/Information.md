@@ -6,6 +6,8 @@
 
 📚 [Vollständiges Handbuch](../../../docs/guide/de.md)
 
+**Version 0.0.1** · [PC-Funktionen](../../../docs/guide/de.md#so-unterscheidet-sich-die-pc-version-vom-original-für-ps-vita) · [Die richtige ZIP-Datei](../../../docs/guide/de.md#veröffentlichungen-quellcode-und-launcher-von-drittanbietern) · [SHA-256 prüfen](../../../docs/guide/de.md#zertifikate-digitale-signaturen-und-dateiprüfung)
+
 Öffne auf dem Startbildschirm „Informationen“. Die zehn Abschnitte unten stehen in derselben Reihenfolge wie im Launcher. Wähle ein Thema, um die zugehörige Anleitung für die Version zu öffnen. Der Launcher bietet dieselben Themen auf Englisch, Französisch, Deutsch, Italienisch, Japanisch, Polnisch, Russisch und Spanisch an.
 
 **Offline suchen** · Gib einige Wörter in den Launcher ein. Mit <kbd>Enter</kbd> springst du zum nächsten Treffer, mit <kbd>Shift</kbd> + <kbd>Enter</kbd> zum vorherigen. Für externe Seiten brauchst du eine Internetverbindung.
@@ -22,7 +24,7 @@
 
 ## Überblick und Einstieg
 
-<sub>🚀 <a href="../../../docs/guide/de.md#01-überblick-und-einstieg">01 Überblick und Einstieg</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L62)</sub>
+<sub>🚀 <a href="../../../docs/guide/de.md#01-überblick-und-einstieg">01 Überblick und Einstieg</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L64)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -33,7 +35,7 @@
 
 ## Kompatibilität und Leistung
 
-<sub>🖥️ <a href="../../../docs/guide/de.md#02-kompatibilität-und-leistung">02 Kompatibilität und Leistung</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L202)</sub>
+<sub>🖥️ <a href="../../../docs/guide/de.md#02-kompatibilität-und-leistung">02 Kompatibilität und Leistung</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L205)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,7 +48,7 @@
 
 ## Einrichtung und Start
 
-<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L337)</sub>
+<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L342)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +70,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L727)</sub>
+<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L738)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +87,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1031)</sub>
+<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1042)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +100,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1154)</sub>
+<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1165)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +116,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1367)</sub>
+<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1378)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +124,7 @@
 
 ## Technologie und Daten
 
-<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1466)</sub>
+<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1477)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +145,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1760)</sub>
+<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1772)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +175,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2371)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2382)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

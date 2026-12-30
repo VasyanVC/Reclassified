@@ -15,6 +15,8 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 Cerca l’ID del titolo sulla scheda di gioco o nei metadati dell’applicazione. Parti dalla tua copia del gioco originale 1.00 acquistata legalmente. Per la versione 1.02 aggiungi l’aggiornamento con lo stesso ID del titolo. L’[allenamento offline](Profiles.md#esercitazioni-offline-e-registri-locali) richiede questo aggiornamento. In entrambi i casi serve [il software di sistema ufficiale di <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita senza modifiche](Installation.md#4-configura-il-software-di-sistema). L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74.
 
+> 💡 **Hai già installato la versione 1.02?** Se importi di nuovo `app0`, l’aggiornamento per lo stesso ID del titolo rimane installato. Per provare la versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo `app0` in quella cartella. Lascia intatta la libreria originale.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Parti dalla lista di controllo per la tua versione esatta](Setup.md) · [Perché cambia il runtime](TECHNOLOGY.md#schema-di-avvio)
@@ -51,7 +53,7 @@ Usa l’aggiornamento con lo stesso ID del titolo della tua copia. Sia [PCSE0009
 
 ## Cerca nei registri dei test
 
-Apri [Compatibility.csv](Compatibility.csv). Cerca Inglese per trovare entrambe le edizioni che includono l’inglese, 1.02 per le edizioni aggiornate oppure operazione 1 per la missione documentata. Il gruppo di runtime identifica l’eseguibile usato dal pacchetto. Le edizioni indicate come Aggiornamento condiviso richiedono comunque la patch della propria regione.
+Apri [Compatibility.csv](Compatibility.csv). Cerca Inglese per trovare entrambe le edizioni che includono l’inglese, 1.02 per le edizioni aggiornate oppure operazione 1 per la missione documentata. Il gruppo di runtime identifica l’eseguibile usato dal pacchetto. Le edizioni indicate come Aggiornamento condiviso richiedono comunque la patch della propria regione. Il launcher determina la build necessaria in base all’ID e alla versione del gioco.
 
 Seleziona una versione nella [lista di controllo dell’edizione](Setup.md#scegli-la-tua-copia) per accedere ai link delle segnalazioni per la tua copia. Per citare una riga della tabella, seleziona il numero su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub e copia l’indirizzo. Includi anche l’ID del titolo e la versione perché le righe possono spostarsi.
 
@@ -86,6 +88,8 @@ Queste verifiche riguardano la build per <picture><img src="../../../docs/window
 
 <details>
 <summary>🔍 Come abbiamo verificato ogni avvio</summary>
+
+<sub>Risultati di una build precedente. I test di avvio di questa build sono registrati separatamente.</sub>
 
 Ogni test ha usato un giocatore temporaneo, una copia già preparata dell’edizione scelta e il software di sistema ufficiale di <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 3.74. Il launcher ha rilevato l’ID del titolo, caricato il relativo catalogo dei trofei, preparato gli shader e si è ricaricato prima di Gioca. Le verifiche hanno confermato che il runtime previsto ha montato l’edizione corretta, raggiunto il fotogramma 489 e registrato una nuova sessione. Il launcher è tornato allo stesso profilo senza richiedere una nuova preparazione degli shader.
 
@@ -160,9 +164,9 @@ Esegui un backup del profilo attivo prima di cambiare edizione. Seleziona il nuo
 
 ## Come leggere la tabella
 
-Cerca insieme l’ID del titolo e la versione del gioco. Un aggiornamento può cambiare il codice eseguibile anche all’interno della stessa edizione. La verifica del pacchetto confronta il contenuto del pacchetto di test locale con i file prodotti dalla compilazione. Una prova in missione documenta anche una sessione osservata per quella precisa combinazione. La tabella di compatibilità registra separatamente pacchetto, avvio e gioco effettivo. Scegli la fase più avanzata che puoi confermare per quella versione specifica.
+Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
 
-**Perché sei eseguibili coprono otto combinazioni.** Ogni edizione 1.00 ha una build dedicata. Per la 1.02 l’edizione <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;statunitense usa un eseguibile e le altre tre ne condividono un secondo con file specifici per regione. Entrambe le versioni hanno superato le verifiche del pacchetto per tutti e quattro gli ID del titolo. Usa l’aggiornamento corrispondente all’esatto ID del tuo titolo.
+**Perché sei eseguibili coprono otto combinazioni.** Ogni edizione 1.00 ha una build dedicata. Per la 1.02 l’edizione <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;statunitense usa un eseguibile e le altre tre ne condividono un secondo con file specifici per regione. Entrambe le versioni hanno superato le verifiche del pacchetto per tutti e quattro gli ID del titolo. Usa l’aggiornamento corrispondente all’esatto ID del tuo titolo. Dopo aver cambiato la scheda grafica o aggiornato il driver, verifica che gli shader siano pronti.
 
 [Consulta un esempio di selezione del runtime](TECHNOLOGY.md#cosa-viene-compilato-sul-mio-pc) · [Torna alla compatibilità](../README.md#compatibilità)
 

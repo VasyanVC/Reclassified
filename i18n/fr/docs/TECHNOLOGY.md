@@ -18,11 +18,11 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 <sub>Cette page décrit la version pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Pour les futurs portages, consultez la [feuille de route des plateformes](ROADMAP.md#ordre-des-portages).</sub>
 
-La version de test contient déjà les exécutables compilés à partir du code du jeu et des aperçus. La configuration prépare les données locales de l’édition choisie sans compiler les exécutables. Un paquet distinct est nécessaire pour la distribution.
+Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu.
 
 ## Schéma de lancement
 
-Le développeur traduit le code du jeu et compile l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows à l’avance. Le lanceur sélectionne un environnement d’exécution correspondant à l’identifiant du titre et à la version du jeu. Pour le [logiciel système](Installation.md#4-configurer-le-logiciel-système), l’objectif est de prendre en charge la version 3.74 et les suivantes. Chaque version nécessite un fichier d’origine de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony vérifié. Cette version du lanceur n’accepte que le fichier PUP 3.74 non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Le lanceur prépare les pipelines graphiques sur votre PC.
+Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu. Pour le [logiciel système](Installation.md#4-configurer-le-logiciel-système), l’objectif est de prendre en charge la version 3.74 et les suivantes. Chaque version nécessite un fichier d’origine de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony vérifié. Cette version du lanceur n’accepte que le fichier PUP 3.74 non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Le lanceur prépare les pipelines graphiques sur votre PC.
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["Configuration par le joueur"]
         C["Vérifier le jeu et le correctif"] --> D["Sélectionner l’environnement d’exécution correspondant"]
-        D --> E["Version actuelle : vérifier le fichier PUP officiel 3.74"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["Préparer les pipelines graphiques"]
         F --> G["Démarrer avec le profil local"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Suivre les étapes d’un lancement
 
-**📦 Version portable 0.0.1 · Version de test**
+**📦 Version 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 31 décembre 2026**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ La version portable inclut <a href="https://dotnet.microsoft.com/"><picture><img
 
 | Étape | Déroulement | Points à vérifier |
 | --- | --- | --- |
-| Compilation par le développeur | Les instructions du jeu sont traduites à l’avance et compilées avec l’environnement d’exécution. | [Composants de la compilation](Projects.md#ce-quutilise-reclassified) |
-| Sélection de l’édition | Le lanceur associe l’identifiant du titre et la version à l’un des six environnements d’exécution fournis. | [Huit paquets vérifiés](Editions.md) |
+| **Démarrage rapide** | Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu. | [Composants de la compilation](Projects.md#ce-quutilise-reclassified) |
+| Sélection de l’édition | Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu. | [1.00 · 1.02](Editions.md) |
 | Préparation locale | Les fichiers du jeu et le logiciel système sont vérifiés séparément. | [Importation et logiciel système](Installation.md) |
 | Préparation du rendu graphique | Les paramètres graphiques sélectionnés déterminent quels pipelines doivent être prêts. | [Cache de shaders](#préparation-des-shaders) |
 | Jeu | L’environnement d’exécution traite les appels du jeu et soumet les commandes de rendu. | [Temps par image et mémoire](Performance.md) |
 
 ## Qu’est-ce qui est compilé sur mon PC ?
 
-Le lanceur prépare les pipelines graphiques pour votre GPU. Le code du jeu est déjà compilé. Si la préparation se relance après une mise à jour du pilote, vérifiez [si les shaders sont prêts](Installation.md#mises-à-jour) avant de réimporter le jeu.
+Après avoir changé de carte graphique ou mis à jour son pilote, vérifiez que les shaders sont prêts.
 
 | Question | Réponse |
 | --- | --- |
 | Qu’est-ce que le recompilateur statique ? | C’est l’[outil de <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) qui traduit en C les instructions du processeur de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita. |
-| Qu’est-ce que <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ? | Un portage de ce jeu réalisé par recompilation statique. Le lanceur sélectionne un exécutable précompilé pour votre [édition et votre version](Setup.md#choisir-votre-exemplaire-du-jeu). |
+| Qu’est-ce que <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ? | Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu. |
 | Puis-je compiler le jeu à partir de ce dépôt ? | Le dépôt contient uniquement la documentation et les ressources du projet. Il ne comprend ni l’exécutable ni les outils et sources nécessaires pour compiler le jeu. |
 
 <details><summary>🔎 Exemple concret · Que change l’installation d’une mise à jour du jeu ?</summary>
@@ -79,7 +79,7 @@ Prenons une copie <picture><img src="../../../docs/marks/us.svg" width="21" heig
 | Jeu de base seulement | L’environnement d’exécution de PCSE00097 en version 1.00 | [Jeu de base](Setup.md#pcse00097-100) |
 | Jeu de base avec la mise à jour 1.02 correspondante | L’environnement d’exécution <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américain pour la version 1.02 | [Jeu mis à jour](Setup.md#pcse00097-102) |
 
-Le développeur a déjà compilé les deux environnements d’exécution. Si le lanceur vous demande de préparer à nouveau les shaders, cette étape concerne le rendu graphique sur votre PC. Elle ne recompile pas l’exécutable du jeu. [Voir comment les autres éditions partagent les environnements d’exécution](Editions.md#lire-le-tableau).
+Attendez la fin de l’importation. Si le lanceur vous le demande, préparez les shaders pour votre carte graphique, puis sélectionnez « Jouer ».
 
 </details>
 
@@ -87,7 +87,7 @@ Le développeur a déjà compilé les deux environnements d’exécution. Si le 
 
 1. **Sélection des données d’entrée.** L’identifiant du titre et la version permettent d’identifier l’exécutable du jeu utilisé pour un test donné.
 2. **Traduction statique.** Avant l’exécution, la chaîne d’outils traduit en C le code <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM et Thumb.
-3. **Compilation pour le système hôte.** Un compilateur produit du code natif pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Lors de la préparation du paquet, des contrôles comparent le résultat à l’exécutable inclus dans le paquet de test.
+3. **Démarrage rapide** · Après avoir changé de carte graphique ou mis à jour son pilote, vérifiez que les shaders sont prêts.
 
 ## Pendant le jeu
 
@@ -113,7 +113,7 @@ Une compilation réussie met à l’épreuve la traduction et la chaîne d’out
 | Rechercher dans « Informations » ou consulter votre profil | L’interface <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 lit le contenu local. |
 | Jouer hors ligne | Le profil actif conserve les paramètres, les sauvegardes et les résultats locaux sur le PC. |
 | Actualiser le [mur des soutiens](Projects.md#mur-des-soutiens) | Le lanceur lit un fichier JSON public sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub sans s’authentifier. Il conserve localement la dernière liste valide. |
-| Télécharger le logiciel système | Si vous choisissez « Télécharger », le lanceur contacte <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony et vérifie le fichier avant de l’installer. Vous pouvez aussi fournir votre propre fichier PUP d’origine. |
+| Télécharger le logiciel système | Le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> nécessite une connexion Internet. La vérification d’un PUP d’origine ou d’un dossier 3.74 déjà préparé fonctionne hors ligne. |
 | Rechercher des mises à jour | Dans cette version, le lanceur lit localement le numéro de version installé. Si un dépôt de mises à jour est configuré, le lanceur peut rechercher la dernière version publique sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Le bouton de téléchargement ouvre la page de cette version dans votre navigateur. |
 | Ouvrir un guide externe | Le navigateur du système se connecte au site sélectionné. |
 | Exporter un profil | Le lanceur crée une archive ZIP non chiffrée à l’emplacement choisi. |
@@ -184,7 +184,7 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 <p><strong>Audio.</strong> Choisissez une sortie filaire ou <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth reconnue par <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Testez les canaux, ajustez le décalage audio et réglez séparément le volume général et celui des effets, des voix et de la musique.</p>
 
-<p><strong>Affichage.</strong> Choisissez le moniteur, le mode d’affichage, la synchronisation verticale (VSync) et le champ de vision. Conservez la cible d’origine de 30 FPS ou essayez 60 FPS. Des limites plus élevées sont à l’étude.</p>
+<p><strong>Affichage.</strong> Choisissez le moniteur, le mode d’affichage, la synchronisation verticale et le champ de vision. Sur PC, la limite par défaut est de 60 FPS. Vous pouvez revenir à la cible d’origine de 30 FPS. Des limites plus élevées sont à l’étude.</p>
 
 <p><strong>Couleurs.</strong> Comparez la même image avant et après l’étalonnage. Réglez la luminosité, le contraste, le gamma, la saturation, la température de couleur, la teinte, les ombres et les hautes lumières.</p>
 
@@ -198,7 +198,7 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 <p><strong>Manettes.</strong> Choisissez une disposition pour votre manette ou personnalisez les commandes. Activez le passage automatique entre la souris et la manette. Testez les sticks et réglez la zone morte. Les manettes compatibles permettent de viser au gyroscope et prennent en charge les vibrations. Les vibrations fonctionnent sur les manettes testées par le développeur.</p>
 
-<p><strong>HUD et superposition.</strong> Prévisualisez le HUD des différents modes, déplacez, redimensionnez ou masquez ses éléments et enregistrez vos préréglages. Définissez un raccourci pour modifier les réglages sans interrompre la partie. Dans la version 1.02, un bref éclat rouge confirme l’élimination d’un ennemi. L’indicateur de posture s’affiche quand vous vous levez, vous accroupissez ou vous couchez.</p>
+<p><strong>HUD et superposition.</strong> Prévisualisez le HUD des différents modes, déplacez, redimensionnez ou masquez ses éléments et enregistrez vos préréglages. Définissez un raccourci pour modifier les réglages sans interrompre la partie. Dans la version 1.02, un bref éclat rouge confirme l’élimination d’un ennemi. L’indicateur de posture montre si vous êtes debout, accroupi ou allongé.</p>
 
 <p><strong>Trophées.</strong> Filtrez les 34 trophées d’origine par grade ou par état, consultez votre progression lorsqu’elle est disponible et ouvrez un guide. Les trophées obtenus restent dans le profil et ne sont pas synchronisés avec le <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
 

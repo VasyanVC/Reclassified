@@ -25,13 +25,13 @@ Si falta una explicación, hay un error en la tabla de compatibilidad o un enlac
 > [!CAUTION]
 > 🔒 Para informar de una vulnerabilidad, pide primero al desarrollador un canal privado. No publiques detalles confidenciales en incidencias ni debates. [Seguridad de los pagos](SECURITY.md#seguridad-de-los-pagos)
 
-Incluye un enlace a la sección afectada, explica el problema y propone una corrección. Para consultas de compatibilidad, indica solo el ID del título y la versión. No subas archivos del juego, claves, firmware, perfiles, capturas de pantalla con información personal ni registros sin censurar.
+Incluye un enlace a la sección afectada, explica el problema y propón una corrección. Para consultas de compatibilidad, indica solo el ID del título y la versión. No subas archivos del juego, claves, firmware, perfiles, capturas de pantalla con información personal ni registros sin censurar.
 
 Si propones cambios en la documentación mediante una pull request, usa enlaces relativos, mantén sincronizados el resumen y la hoja de ruta y comprueba el README en un teléfono y en un ordenador. Distingue los resultados observados de la compatibilidad prevista.
 
 ## Confirmar un error sin escribir código
 
-**Versión portátil 0.0.1** · Compara el primer inicio en una carpeta nueva con el segundo inicio usando el mismo perfil. Tras el traslado, comprueba que se conserven el idioma, el avatar y el progreso.
+**Versión portátil 0.0.1 · 31 de diciembre de 2026** · Compara el primer inicio en una carpeta nueva con el segundo inicio usando el mismo perfil. Tras el traslado, comprueba que se conserven el idioma, el avatar y el progreso.
 
 📦 [Instalación](docs/Installation.md) · 🛟 [Ayuda con el inicio](SUPPORT.md)
 

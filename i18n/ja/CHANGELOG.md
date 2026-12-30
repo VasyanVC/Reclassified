@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#テスト">📊 テスト</a></sub></p>
 
+## 2026-12-31
+
 **新機能 · 0.0.1** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
 
-最初のプロフィールには画面、グラフィック、サウンド、操作、HUD の初期設定が用意されています。順番に確認することも、すぐにゲームの準備に進むこともできます。ファイルとシェーダーを準備すればオフラインでプレイできます。ランチャーは 8 言語に対応し、初期設定ではプロフィールとセーブデータを Data フォルダーに保存します。
+2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。 最初のプロフィールには画面、グラフィック、サウンド、操作、HUD の初期設定が用意されています。順番に確認することも、すぐにゲームの準備に進むこともできます。ファイルとシェーダーを準備すればオフラインでプレイできます。ランチャーは 8 言語に対応し、初期設定ではプロフィールとセーブデータを Data フォルダーに保存します。
+
+**バージョン 0.0.1** · [PC 版の特徴](../../docs/guide/ja.md#pc-版とオリジナルの-ps-vita-版の違い) · [ZIP の選び方](../../docs/guide/ja.md#リリースソースコードおよびサードパーティのランチャー) · [SHA-256 の確認](../../docs/guide/ja.md#証明書デジタル署名ファイル検証)
+
+🛠️ **クイックスタート**
+
+- ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。
+- <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
+- ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。
+- インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
+
+<sub>以前のビルドでの結果です。今回のビルドの起動テストは別途記録しています。</sub>
 
 Windows のテスト機で、展開、ファイルの整合性、プロフィール作成、2 通りの初期設定、オフライン起動を確認しました。メモリ 8 GB のクリーンな環境での検証は今後行います。
 
@@ -98,11 +111,11 @@ Windows のテスト機で、展開、ファイルの整合性、プロフィー
 - ゲーム内で変更したオーバーレイのボタン割り当てがランチャーにも反映されました。
 - キーボードとコントローラーの操作ガイドに、保存したショートカットが表示されます。新規設定時のマスター音量の既定値は 100% になりました。すでに設定した音量は変わりません。
 - コンパクト表示のランチャーで、ショートカットの登録と復元、トロフィー表示、画面移動を確認しました。ソフトウェアによる入力テストでは、コントローラーのボタン割り当て枠 26 個とトリガーを確認しました。実機の振動やモーションセンサーの動作は測定していません。
-- 6 種類のランタイムのビルド結果は、パッケージ内の対応するファイルとすべて一致しました。今回の確認で他のエディションのミッションが検証済みになったわけではありません。
+- 以前のビルドでの結果です。今回のビルドの起動テストは別途記録しています。 6 種類のランタイムのビルド結果は、パッケージ内の対応するファイルとすべて一致しました。今回の確認で他のエディションのミッションが検証済みになったわけではありません。
 
 ## 2026-12-14
 
-- **パッケージの完全性** — <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイル 6 本が、それぞれのビルド出力と一致しました。1.00 にはエディション別の専用ファイルが 4 本あります。1.02 は 4 エディションに対し、<picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版専用と残り 3 エディション共通の計 2 本です。
+- ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。
 - **作戦 1** — 個別のテスト用プロフィールで PCSB00232 1.02 をテストし、キーボードとマウスの操作、オーバーレイのショートカット、表示設定の変更を確認しました。
 - **プロフィール設定の保持** — 再起動後もランチャーとゲームの両方で視野角、音量、表示モードの設定が保持されることを確認しました。
 - **サウンド** — セリフ、効果音、メニュー音楽を個別にミュートしながら <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の音声出力を記録しました。聴感上の音質はまだ評価していません。

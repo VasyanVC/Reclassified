@@ -13,7 +13,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-**Windows x64 · 0.0.1** Utilisez votre propre exemplaire du jeu acheté légalement et un fichier PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. L’objectif est de prendre en charge la version 3.74 et les suivantes. Cette version du lanceur n’accepte que la 3.74. Conservez tous les fichiers sur votre PC.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1 · 31 décembre 2026** Utilisez votre propre exemplaire du jeu acheté légalement et le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita fourni par <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony, sans modification. La prise en charge de la version 3.74 et des suivantes est prévue. Cette version du lanceur n’accepte que la 3.74.
 
 [📦 Méthodes d’importation](#méthodes-dimportation) · [📋 Liste de contrôle hors ligne](#créer-une-liste-de-contrôle-unique) · [🛟 Aide à la configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
@@ -28,14 +28,14 @@ Le jeu normal fonctionne en version 1.00. L’entraînement hors ligne nécessit
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe | [🚀 Lancement](#pcsb00213-100) | [🚀 Lancement](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | Japon | [🚀 Lancement](#pcsg00135-100) | [🚀 Lancement](#pcsg00135-102) |
 
-🚀 **Lancement** · Le jeu a démarré et le retour au lanceur a fonctionné. On ignore quelles missions ont été testées.<br>
+**Tests des versions précédentes**<br>🚀 **Lancement** · Le jeu a démarré et le retour au lanceur a fonctionné. On ignore quelles missions ont été testées.<br>
 🎮 **Mission** · Un testeur a pu commencer à jouer. Le développeur confirme qu’il est possible de terminer la campagne dans les quatre éditions, en version 1.00 comme en version 1.02.
 
 <sub>[Consulter les relevés de tests](Compatibility.csv) · [Consulter les éléments de preuve](Editions.md#interpréter-les-résultats) · [Partager un résultat](Community.md#partager-un-résultat-de-compatibilité)</sub>
 
 ## Méthodes d’importation
 
-- **Dossier** — choisissez le dossier du jeu qui contient directement `sce_sys`. Conservez sa structure. Placez la mise à jour dans un dossier distinct.
+- **Dossier** — choisissez le dossier du jeu contenant `sce_sys` ou le dossier parent contenant `app0`. N’ajoutez `patch0` que si la mise à jour porte le même identifiant de titre.
 - **PKG** — Sélectionnez « Paquet » pour importer un fichier PKG compatible. Vous pouvez sélectionner le jeu de base et la mise à jour correspondante dans l’ordre de votre choix. Le lanceur installe le jeu de base avant la mise à jour. Il est inutile de placer le fichier PKG dans une archive ZIP.
 - **Archive** — Dans « Préparer le jeu », choisissez l’option d’importation d’un paquet. La version portable inclut <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> pour les archives ZIP, 7z et RAR. Vous pouvez sélectionner directement un fichier PKG. Chaque archive doit contenir une seule édition, au plus 50 000 entrées et au maximum 8 GiB de données après décompression. En plus de l’espace réservé à la bibliothèque, prévoyez sur le disque des fichiers temporaires la taille des données décompressées plus 256 MiB. Extrayez séparément les archives imbriquées avant l’importation. L’extraction est limitée à cinq minutes.
 
@@ -71,17 +71,19 @@ Comparez chaque valeur à celle du fichier de même nom dans le résumé de l’
 
 Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne nécessite la mise à jour 1.02 correspondante.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00232 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSB00232 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSB00232 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsb00232) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsb00232) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -111,17 +113,19 @@ Relisez vos notes avant de les copier dans le formulaire de signalement.
 
 L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant à cette édition.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le test a atteint l’Opération 1 sans couvrir toute la campagne.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le test a atteint l’Opération 1 sans couvrir toute la campagne.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00232 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSB00232 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSB00232 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSB00232 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsb00232) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsb00232) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -151,17 +155,19 @@ Relisez vos notes avant de les copier dans le formulaire de signalement.
 
 Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne nécessite la mise à jour 1.02 correspondante.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSE00097 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSE00097 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSE00097 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcse00097) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcse00097) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -191,17 +197,19 @@ Relisez vos notes avant de les copier dans le formulaire de signalement.
 
 L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant à cette édition.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSE00097 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSE00097 1.02. Pour cette édition, utilisez la mise à jour <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSE00097 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSE00097 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcse00097) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcse00097) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -231,17 +239,19 @@ Relisez vos notes avant de les copier dans le formulaire de signalement.
 
 Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne nécessite la mise à jour 1.02 correspondante.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00213 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSB00213 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSB00213 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsb00213) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsb00213) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -271,17 +281,19 @@ Relisez vos notes avant de les copier dans le formulaire de signalement.
 
 L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant à cette édition.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00213 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSB00213 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSB00213 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSB00213 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsb00213) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsb00213) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -311,17 +323,19 @@ Japon · Japonais
 
 Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne nécessite la mise à jour 1.02 correspondante.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSG00135 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSG00135 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSG00135 1.00. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsg00135) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsg00135) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 
@@ -351,17 +365,19 @@ Japon · Japonais
 
 L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant à cette édition.
 
-**Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
+**Tests des versions précédentes** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
 1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSG00135 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSG00135 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
-4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
-5. Vérifiez que le lanceur a détecté PCSG00135 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ». Préparez les shaders si le lanceur le demande et consultez les étapes indiquées sous « Jouer ».
+4. Choisissez « Télécharger » pour installer automatiquement le logiciel système officiel de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita depuis le site de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Vous pouvez aussi sélectionner un fichier PUP non modifié ou un dossier déjà préparé pour la version 3.74. Si vous choisissez un fichier PUP, le lanceur l’installe en premier. Seule la version 3.74 est acceptée.
+5. Vérifiez que le lanceur a détecté PCSG00135 1.02. Choisissez une langue pour le jeu et sélectionnez « Vérifier et appliquer ». Lors de la configuration initiale, « Suivant » applique aussi les modifications. Si rien n’a changé, sélectionnez « Vérifier ».
+6. Le lanceur sélectionne automatiquement l’exécutable <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows déjà compilé qui correspond à l’identifiant du titre et à la version du jeu. Les fichiers de votre exemplaire du jeu restent indispensables.
+7. Si le lanceur vous le demande, préparez ensuite les shaders. Vérifiez les étapes restantes sous « Jouer ».
 
 Rechercher un signalement · [Cette version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Toutes les versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Signaler un bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Partager un résultat de test](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
-[Détails des éditions](Editions.md#pcsg00135) · [Vérifier le fichier PUP](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
+[Détails des éditions](Editions.md#pcsg00135) · [Configurer le logiciel système](Installation.md#4-configurer-le-logiciel-système) · [Changer de version](#choisir-votre-exemplaire-du-jeu) · [Signaler un problème de configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
 <details><summary>Copier un rapport de bug pour cette version</summary>
 

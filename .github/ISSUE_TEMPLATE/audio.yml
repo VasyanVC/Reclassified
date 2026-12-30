@@ -87,7 +87,7 @@ body:
   id: output_change
   attributes:
     label: Did the playback device change?
-    description: If you switched devices, name both types above. Do not include personal device names.
+    description: If you switched devices, name both types above and say whether the default Windows output changed. Do not include personal device names.
     options:
     - Same output throughout
     - Changed before starting the game

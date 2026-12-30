@@ -32,7 +32,7 @@
 | 項目 | 現在の開発環境 |
 | --- | --- |
 | システム | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64。ランチャーのガイドでは、最新の状態に更新した <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 を推奨しています。 |
-| ランチャー | <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> |
+| ランチャー | **同梱** · <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> · <picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip |
 | グラフィック | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU 経由で <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan を使用します。必要な GPU の最低性能と VRAM 容量は検証中です。 |
 | ゲーム | ご自身で所有する対応版の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 用ゲーム本編（1.00）が必要です。通常のプレイには本編だけで十分です。[オフライン練習](Profiles.md#オフライン練習とローカル記録)には、タイトル ID が本編と一致する公式の更新データ 1.02 が必要です。 |
 | システムソフトウェア | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita の公式システムソフトウェア。3.74 以降への対応を目指していますが、現在のビルドで使えるのは 3.74 のみです。 |
@@ -68,7 +68,7 @@
 
 #### 対応環境と動作要件
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 は <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。各段階でパフォーマンスと安定性の向上に取り組み、ランチャーの操作性を改善していきます。 Windows 11 x64 を推奨します。Windows 10 22H2 への対応を目指しています。Vulkan ドライバーに対応した GPU が必要です。Windows 10 をクリーンインストールした環境とメモリ 8 GB の PC での動作は未確認です。
+2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。 <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64 を推奨します。<a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 22H2 への対応を目指しています。<picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan ドライバーに対応した GPU が必要です。<a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 をクリーンインストールした環境とメモリ 8 GB の PC での動作は未確認です。
 
 <p>最初の段階では、<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 版と <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発に並行して、Mod を制作する予定です。</p>
 
@@ -78,7 +78,7 @@
 
 [開発の各段階](ROADMAP.md#プラットフォーム別の開発順序) · [マルチプレイ](ROADMAP.md#マルチプレイ)
 
-<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の ZIP ファイルが公開されているか確認してください。「Source code」のアーカイブにはリポジトリのファイルだけが含まれます。
+<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
@@ -90,7 +90,9 @@
 
 #### Windows のハードウェア
 
-<p><a href="https://www.microsoft.com/windows/windows-11"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11</a> x64 を推奨します。<a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 x64</a> では 22H2 への対応を目指しています。<a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> ドライバーと <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a> を確認してください。ホーム画面が表示されれば、ランチャーの起動とプロフィールの読み込みを確認できます。ゲームの準備と実際のプレイは別途確認する必要があります。</p>
+<p><a href="https://www.microsoft.com/windows/windows-11"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 x64</a> を推奨します。<a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> では 22H2 x64 を対象としています。ランチャーを開いただけでは、ゲームが正常に描画されるかどうかは確認できません。</p>
+
+ZIP には <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET、<picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2、<picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python、<picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が同梱されており、個別のインストールは不要です。<picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 と <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan 対応のドライバーが必要です。動作確認は一部の構成で行っています。
 
 <p>これまでの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows での計測にはシステムメモリ 16 GB を使用しました。8 GB でのテストはこれからです。ビデオメモリは別です。</p>
 
@@ -154,7 +156,7 @@
 
 既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。
 
-👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md)
+👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md) · [ゲームファイル](#3-ゲームをインポートする) · [システムソフトウェア](#4-システムソフトウェアを設定する) · [シェーダーと起動](#5-ファイルを確認してプレイする)
 
 1. <strong>プロフィールを作成します。</strong>アバターと画面の表示言語を選んでください。ニックネームはスペースを入れずに 10–24 文字で入力します。使えるのは半角の英字（A–Z、a–z）、数字（0–9）、記号（`! ? . _ -`）のみです。英大文字、数字、これらの記号をそれぞれ 1 文字以上含めてください。ウィザードは設定の進み具合を随時保存します。[中断した設定を再開する](Profiles.md#プロフィールの設定を再開する)
 
@@ -169,7 +171,11 @@
 
 <details><summary>フォルダー、PKG、アーカイブのいずれかがある場合</summary>
 
-新しいエディションを追加する場合はゲーム本編と、必要に応じて同じ地域の更新データを選びます。選択順は自由です。PUP を含めた場合、ランチャーはまずシステムソフトウェアをインストールします。本編をインストールしてから、対応する更新データを適用します。練習には同じエディションの 1.02 が必要です。インストール済みのエディションには[再インポートせずに切り替え](#5-ファイルを確認してプレイする)られます。フォルダーの場合は <code>sce_sys</code> を含むフォルダーを選んでください。単体の PKG を ZIP にまとめる必要はありません。アーカイブごとに 1 つのエディションだけを入れてください。本編のみ、対応する更新データのみ、またはその両方をまとめられます。[フォルダー構成と制限を確認](#3-ゲームをインポートする)してください。
+新しいエディションを追加する場合はゲーム本編と、必要に応じて同じ地域の更新データを選びます。選択順は自由です。PUP を含めた場合、ランチャーはまずシステムソフトウェアをインストールします。本編をインストールしてから、対応する更新データを適用します。練習には同じエディションの 1.02 が必要です。
+
+インストール済みのエディションには[再インポートせずに切り替え](#5-ファイルを確認してプレイする)られます。フォルダーの場合は <code>sce_sys</code> を含むフォルダーを選んでください。単体の PKG を ZIP にまとめる必要はありません。アーカイブごとに 1 つのエディションだけを入れてください。本編のみ、対応する更新データのみ、またはその両方をまとめられます。[フォルダー構成と制限を確認](#3-ゲームをインポートする)してください。
+
+ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。<code>app0</code> を再度取り込んでも、同じタイトル ID の更新データ 1.02 は残ります。1.00 を別に起動するには、新しい空のフォルダーに ZIP を展開し、そちらで <code>app0</code> だけを取り込んでください。バージョンを変更する前にゲームを終了し、[<picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) フォルダーをバックアップしてください。
 
 </details>
 
@@ -181,7 +187,7 @@
 
 <details><summary>ゲームはあるが <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のシステムソフトウェアがない場合</summary>
 
-「ゲームの準備」で「ダウンロード」を選ぶか、お手持ちの PUP を指定してください。現在のビルドでは 3.74 の PUP とゲームの更新データを別々に検証します。[ファイルサイズと <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 を確認](#4-システムソフトウェアを設定する)してください。
+<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
 
 </details>
 
@@ -239,14 +245,15 @@ Update/PCSE00097/
 | ファイル | 結果 |
 | --- | --- |
 | <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の 3.74 PUP | ヘッダー、サイズ、<picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 が一致すれば使用できます。ランチャーはインストール前に手元のファイルを再検証します。 |
+| 📂 準備済みの 3.74 のフォルダー | 「ゲームの準備」でフォルダーを指定します。ランチャーがバージョンファイルと必須モジュール 2 個を確認します。 |
 | <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony がその後に公開したバージョン | そのバージョンへの対応が明記されたランチャーの公開をお待ちください。バージョン番号が大きいだけでは互換性を判断できません。 |
 | 古い PUP、改変済みの PUP、不完全な PUP、出所不明の PUP | 使用できません。元のファイルを <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から直接入手してください。ファイル名を変えても中身は変わりません。 |
 
-「ゲームの準備」の「システムソフトウェア」欄を開きます。「ダウンロード」を選んで [<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation サポートページ](https://www.playstation.com/en-us/support/hardware/psvita/system-software/)から更新ファイルを取得するか、手元の PUP を指定してください。手元のファイルはオフラインでも検証できます。ファームウェアをダウンロードしてもゲームの更新データはインストールされません。
+<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。
 
 **システムソフトウェアがまだ見つからないと表示される場合**も、既存のフォルダーは残してください。ランチャーはランタイムと同じファイル一覧に基づき、インストール済みのバージョンの記録と 2 つの必須モジュールを確認します。フォルダー名だけではインストールが完了しているか判断できません。元の PUP をもう一度選ぶか「ダウンロード」を使い、システムソフトウェアの状態表示を確認してください。
 
-公式の 3.74 PUP のサイズは 133,834,240 バイトです。どちらの方法でも <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 を確認します。手元のファイルを <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell で確認する場合は、ファイルがあるフォルダーで、実際のファイル名に置き換えて次のコマンドを実行します。
+公式の 3.74 PUP のサイズは 133,834,240 バイトです。手元のファイルを <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell で確認する場合は、ファイルがあるフォルダーで、実際のファイル名に置き換えて次のコマンドを実行します。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
@@ -259,6 +266,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 [🔒 「プレイ」が選べない](../SUPPORT.md#プレイを選べないのはなぜですか) · [🪟 ウィンドウが空白または画面が真っ黒になる](../SUPPORT.md#起動時の問題と画面の暗転)
 
 1. ゲームの言語を選んでください。未適用の変更を保存するには「確認して適用」、現在の設定を検証するには「確認」を選びます。インストール済みのエディションは、再インポートせずに切り替えられます。
+
+   🛠️ **クイックスタート** · ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
 2. ゲームとシステムソフトウェアの状態表示を確認してください。更新データを選んだ場合は、エディションとバージョンも確認します。
 3. メインメニューに戻ります。「プレイ」の下に「シェーダーのコンパイル」が未完了と表示されたら、選択して完了まで待ちます。エディションの切り替えやグラフィックドライバーの更新後は、シェーダーキャッシュを作り直す必要がある場合があります。
 4. 使用中のプロフィールを確認し、「プレイ」を選びます。ボタンが無効なままなら、すぐ下に表示された未完了の手順を進めてください。
@@ -288,7 +297,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 | <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のビルド | プロフィールメニューでバージョン番号を選ぶと、インストール済みのビルドの変更履歴があれば読めます。このビルドでは「更新を確認」の更新元が設定されていません。ビルドを切り替える前に、[各プレイヤーのプロフィールをエクスポート](Profiles.md#移行元の-pc-での作業)してください。リポジトリの ZIP ではランチャーを更新できません。 |
 | ゲーム本編 · 1.00 | [タイトル ID を確認](Setup.md#手持ちのエディションを選ぶ)してください。更新データしかない場合は、先にゲーム本編をインポートします。1.00 のパッケージは更新データなしでも使えます。[プレイを確認した範囲](Editions.md#結果の読み方)は別に記録しています。 |
 | ゲームの公式更新データ · 1.02 | 本編 1.00 はそのまま残してください。本編と更新データのタイトル ID が一致することを確認し、[更新データをインポート](#3-ゲームをインポートする)します。システムソフトウェアをダウンロードしても、この更新データは入手できません。 |
-| <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita のシステムソフトウェア · このビルドでは 3.74 のみ | [「ゲームの準備」→「システムソフトウェア」](#4-システムソフトウェアを設定する)を開き、「ダウンロード」を選ぶか、[<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation サポート](https://www.playstation.com/en-us/support/hardware/psvita/system-software/)から入手した PUP を使います。ゲームは更新されません。 |
+| <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita のシステムソフトウェア · このビルドでは 3.74 のみ | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。 |
 | グラフィックドライバー | 「プレイ」の下でシェーダーの準備状況を確認します。未完了の場合は、準備が終わってから[パフォーマンスを比較](Comparison.md#2-回のテスト結果を比較する)してください。 |
 
 <details>
@@ -364,9 +373,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### ゲームの準備とバージョンの確認
 
-<p><strong>はじめに。</strong> ゲームのフォルダーまたはパッケージと、システムソフトウェアを指定してください。選ぶ順序は自由です。通常のプレイには本編 1.00 で十分です。練習には対応する更新データ 1.02 が必要です。言語を選び、「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。</p>
+<p><strong>はじめに。</strong> ゲームのフォルダーまたはパッケージと、システムソフトウェアを指定してください。選ぶ順序は自由です。通常のプレイには本編 1.00 で十分です。練習には対応する更新データ 1.02 が必要です。言語を選び、「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。 ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。</p>
 
-<p><strong>地域別のエディション。</strong> PCSE00097（<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国）、PCSB00213（<picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;欧州）、PCSB00232（<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシア・<picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ポーランド）、PCSG00135（<picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;日本）は個別のフォルダーを使用します。バージョン 1.00 には地域に対応したランタイムが必要です。任意の更新データ 1.02 はゲームと同じ地域のものを使用してください。対応言語はエディションによって異なります。一部の拡張機能やチートは 1.02 向けです。</p>
+<p><strong>地域別のエディション。</strong> PCSE00097（<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国）、PCSB00213（<picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;欧州）、PCSB00232（<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシア・<picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ポーランド）、PCSG00135（<picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;日本）は個別のフォルダーを使用します。ランチャーはバージョン 1.00 に対応する実行ファイルを自動で選びます。更新データ 1.02 とゲーム本編のタイトル ID が一致している必要があります。対応言語はエディションによって異なります。一部の拡張機能やチートは 1.02 向けです。</p>
 
 <p><strong>ゲームのエディションの切り替え。</strong> 「ゲームの準備」でインストール済みのエディションと使用できる言語を選びます。同じファイルを再インポートする必要はありません。「確認して適用」を選び、シェーダーの準備状況を確認します。選択内容は使用中のプロフィールに保存されます。進行状況を分けたい場合は、別々のプロフィールを使用してください。</p>
 
@@ -386,7 +395,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p><strong>展開前の確認。</strong>インポート機能はアーカイブの一覧を調べ、暗号化された項目、リンク、重複パス、展開先の外を指すパスを拒否します。上限は 50,000 項目、展開後の合計サイズは 8 GiB です。</p>
 
-<p><strong>ディスクの空き容量。</strong> 一時フォルダーのあるドライブには、展開後のデータ容量に加えて 256 MiB 以上の空きが必要です。作業用ライブラリの保存先にも別途空き容量が必要です。ライブラリを別のドライブに保存する場合も、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の一時フォルダーがあるドライブの空き容量を確認してください。</p>
+<p><strong>ディスクの空き容量。</strong> ランチャーの一時フォルダーがあるドライブには、展開後のゲームファイルの容量に加えて 256 MiB 以上の空きが必要です。ライブラリを同じドライブに保存する場合は、その分の空き容量も確保してください。</p>
 
 <p><strong>展開後の確認。</strong> 展開の制限時間は 5 分です。展開後にファイルのパス、パッケージの種類、ゲームのエディションを確認します。通常の終了処理で作業用の一時フォルダーを削除します。これらの確認だけではファイルの出所を保証できません。信頼できる提供元のアーカイブを使用してください。</p>
 </details>
@@ -395,7 +404,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### システムソフトウェアのダウンロードとインストール
 
-<p><strong>2 通りのインストール方法。</strong> 手元の .pup ファイルを選ぶか、「ダウンロード」を選びます。現在はどちらの方法でも、ファイルサイズと <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> を <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> 3.74 の公式ファイルの既知の値と照合し、一致しないファイルを拒否します。</p>
+<p><a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。</p>
 
 <p><strong>ダウンロードボタンの動作。</strong> ランチャーはメーカーのページにアクセスし、システムアップデートを探します。提供状況はメーカーによって決まり、アドレス、対象地域、利用条件が変わる場合があります。ダウンロードに失敗した場合は、以前に正規の方法で入手した対応ファイルを選択できます。PSVUPDAT.PUP のリンクから <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のシステムソフトウェアの案内ページを開けます。ファイルが見つからないと引き続き表示される場合は、フォルダーを残したまま、「ダウンロード」または元の 3.74 PUP を使って<a href="#4-システムソフトウェアを設定する">システムソフトウェアを再インストール</a>してください。ランチャーはバージョンの記録と 2 つの必須モジュールを確認します。</p>
 

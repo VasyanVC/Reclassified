@@ -5,12 +5,12 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Guides</sub></p>
 
 > [!NOTE]
-> The portable Windows launcher is in testing. No download is available yet. You can set up a profile without the game. Play stays locked until you prepare your own copy, system software and shaders. · [Releases](https://github.com/VasyanVC/Reclassified/releases) · [Getting started](Installation.md)<br>The repository ZIP contains guides and support files only. Check Releases for the portable launcher.
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026.** You can set up a profile without the game. Play stays locked until you prepare your own copy, system software and shaders. · [Releases](https://github.com/VasyanVC/Reclassified/releases) · [Getting started](Installation.md)<br>The repository ZIP contains guides and support files only. Check Releases for the portable launcher.
 
 | Where are you starting? | Next step |
 | --- | --- |
 | 🗺️ I want to know when I can play | [Platform status](Installation.md#platforms) · [Port sequence](ROADMAP.md#platform-sequence) · [Test history](../CHANGELOG.md) |
-| 🎮 I have access to the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
+| 🎮 <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 | [Check the requirements](Installation.md#requirements) · [Identify your edition](Editions.md#find-a-game-language) · [Open your checklist](Setup.md#choose-your-copy) |
 | 🐞 I ran into a problem | [Find the symptom](../SUPPORT.md#troubleshoot-by-symptom) · [Check existing reports](Reports.md#find-an-existing-report) · [Choose a form](../SUPPORT.md#choose-an-issue-form) |
 
 [📖 Launcher help](Information.md) · [🎮 Setup](#first-launch) · [🎛️ Play](#player-settings) · [🛟 Help](#troubleshooting) · [📊 Testing](#testing) · [🧩 Project](#project-reference)
@@ -39,13 +39,13 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 **Portable build 0.0.1** · Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include the launcher.
 
-📦 [Installation steps](Installation.md) · 👤 [Transfer a profile](Profiles.md) · 🛟 [Startup help](../SUPPORT.md)
+📦 [Installation steps](Installation.md) · 👤 [Transfer a profile](Profiles.md) · 🛟 [Startup help](../SUPPORT.md) · [Requirements](Installation.md#requirements) · [Play locked?](../SUPPORT.md#why-is-play-locked)
 
 | I have… | Start here | Then check |
 | --- | --- | --- |
 | **A <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita copy** | [Requirements](Installation.md#requirements) · [Find your title ID](Installation.md#1-identify-your-copy) | [Game languages](Editions.md#find-a-game-language) |
 | **A folder, PKG or archive** | [Choose an import method](Setup.md#import-methods) | [Checklist by edition and version](Setup.md#choose-your-copy) |
-| **An update file** | [Game patch or system software?](Installation.md#updates) | [Verify the official PUP](Installation.md#4-set-up-system-software) |
+| **An update file** | [Game patch or system software?](Installation.md#updates) | [System software](Installation.md#4-set-up-system-software) |
 | **An existing profile** | [Move to another PC](Profiles.md#move-to-another-pc) | [Compare the ZIP files](Profiles.md#check-the-zip-before-import) · [Verify progress](Profiles.md#verify-the-transfer) |
 
 <sub>Need instructions offline? [Prepare a personal checklist](Setup.md#build-a-single-checklist) before you disconnect. The workflow uses your selections and doesn’t need access to your game files.</sub>
@@ -53,6 +53,8 @@ Open Information in the launcher and choose a section, or follow a link below to
 ## Player settings
 
 **Find a control** · [Search the settings index](Settings.csv) or open the [player guide](PLAYER.md). [Search inside the launcher](PLAYER.md#searching-the-launcher-guide) for help in your selected language.
+
+🔎 [Search in the launcher](PLAYER.md#searching-the-launcher-guide) · [Display](PLAYER.md#display-frame-rate-and-field-of-view) · [Audio](PLAYER.md#audio-samples-and-synchronization) · [Input](PLAYER.md#controls)
 
 | Area | Adjust | If something looks wrong |
 | --- | --- | --- |

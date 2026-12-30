@@ -24,7 +24,7 @@
 
 <sub>Из России с любовью · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Поддержать проект на Boosty</a> · <a href="https://boosty.to/vasyanvc/donate">₽ Разовый донат ↗</a></sub>
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> — неофициальный некоммерческий проект на базе <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Его цель — перенести <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> с <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> на другие платформы с помощью статической рекомпиляции. Текущая сборка предназначена для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. В лаунчере можно подготовить игру, создать профили и настроить изображение, звук, управление и HUD.</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> — неофициальный некоммерческий проект на базе <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Его цель — перенести <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> с <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> на другие платформы с помощью статической рекомпиляции. 31 декабря 2026 года вышла версия 0.0.1 для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. В лаунчере можно подготовить игру, создать профили и настроить изображение, звук, управление и HUD.</p>
 
 <p><a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · Я проживаю в Российской Федерации&nbsp;<img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / Республика Крым&nbsp;<img src="../marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / город-герой Севастополь&nbsp;<img src="../marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/></p>
 
@@ -34,7 +34,7 @@
 
 <p>Я уважаю авторские права и считаю, что их нужно соблюдать всегда. Для меня это означает использовать материалы на законных основаниях, указывать авторов и соблюдать условия лицензий. Стремление сделать игры доступнее не оправдывает нарушения прав их создателей.</p>
 
-<p>Я веду этот некоммерческий проект самостоятельно. Когда сборки будут готовы к распространению, планирую публиковать их на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Поддержка на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> добровольна.</p>
+<p>Я веду этот некоммерческий проект самостоятельно. Сборки и описания изменений публикую в <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Поддержка на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> добровольна.</p>
 
 <p>Я разрабатываю <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> с помощью ИИ. Я ставлю задачи, проверяю результат и решаю, какие изменения войдут в проект.</p>
 
@@ -52,7 +52,9 @@
 
 [👤&nbsp;Профиль и прогресс](#06-профиль-и-прогресс) · [🛠️&nbsp;Моя работа над проектом](#07-моя-работа-над-проектом) · [⚙️&nbsp;Технологии и данные](#08-технологии-и-данные) · [⚖️&nbsp;Права и условия](#09-права-и-условия) · [📜&nbsp;Тексты лицензий и уведомления](#10-тексты-лицензий-и-уведомления)
 
-<p><strong>Начало работы</strong> · <a href="#платформы-и-системные-требования">Требования</a> · <a href="#первый-запуск-и-персонализация">Первый запуск</a> · <a href="#подготовка-игры-и-проверка-версии">Подготовка игры</a> · <a href="#шейдеры-кэш-и-готовность-к-запуску">Шейдеры</a> · <a href="#база-данных-рабочие-файлы-и-резервные-копии">База данных</a> · <a href="#язык-лаунчера-язык-игры-и-регион">Язык и регион</a></p>
+<p><strong>Версия 0.0.1</strong> · <a href="#чем-версия-для-пк-отличается-от-оригинала-на-ps-vita">Что нового на ПК</a> · <a href="#выпуски-исходный-код-и-сторонние-лаунчеры">Какой ZIP скачать</a> · <a href="#сертификаты-цифровая-подпись-и-проверка-файлов">Проверка SHA-256</a></p>
+
+<p><strong>Начало работы</strong> · <a href="#платформы-и-системные-требования">Требования</a> · <a href="#windows--какой-компьютер-выбрать">Оборудование</a> · <a href="#первый-запуск-и-персонализация">Первый запуск</a> · <a href="#загрузка-и-установка-системного-по">Системное ПО</a> · <a href="#подготовка-игры-и-проверка-версии">Подготовка игры</a> · <a href="#импорт-zip-7z-rar-и-pkg">Архивы</a> · <a href="#язык-лаунчера-язык-игры-и-регион">Язык и регион</a> · <a href="#база-данных-рабочие-файлы-и-резервные-копии">База данных</a> · <a href="#шейдеры-кэш-и-готовность-к-запуску">Шейдеры</a></p>
 
 <p><strong>Изображение, звук и управление</strong> · <a href="#экран-частота-кадров-и-угол-обзора">Экран</a> · <a href="#графика-фильтрация-и-резкость">Графика</a> · <a href="#мониторинг-и-интерпретация-показателей">Мониторинг</a> · <a href="#звук-образцы-и-синхронизация">Звук</a> · <a href="#клавиатура-мышь-и-подсказки">Управление</a> · <a href="#интерфейс-hud-избранное-и-пресеты">Интерфейс HUD</a></p>
 
@@ -76,7 +78,7 @@
 
 <p><strong>Звук.</strong> Выберите доступное в <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> проводное устройство или <picture><img src="../marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth-гарнитуру. Проверьте каналы, скорректируйте задержку и настройте общую громкость, а также громкость эффектов, голосов и музыки.</p>
 
-<p><strong>Экран.</strong> Выберите монитор и режим окна, настройте вертикальную синхронизацию и угол обзора. Выберите целевую частоту кадров — 30 FPS, как в оригинале, или 60 FPS. Режимы выше 60 FPS пока только рассматриваются.</p>
+<p><strong>Экран.</strong> Выберите монитор, режим окна, вертикальную синхронизацию и угол обзора. По умолчанию на ПК установлен лимит 60 FPS. Можно выбрать и исходные 30 FPS. Более высокие лимиты пока рассматриваются.</p>
 
 <p><strong>Цвет.</strong> Сравните один и тот же кадр до и после калибровки. Настройте яркость, контрастность, гамму, насыщенность, цветовую температуру и оттенок. Отдельно отрегулируйте тени и светлые участки.</p>
 
@@ -146,7 +148,7 @@
 
 ### Платформы и системные требования
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 работает на <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. На каждом этапе мы будем повышать производительность и стабильность, улучшать лаунчер и его интерфейс.</p>
+<p><strong>31 декабря 2026 года вышла первая версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 — 0.0.1.</strong> В этом выпуске доступны одиночные режимы. Продолжаем улучшать производительность, стабильность и интерфейс лаунчера.</p>
 
 <p>На первом этапе мы планируем работать над версиями для <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 и <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android и параллельно разрабатывать модификации.</p>
 
@@ -154,7 +156,7 @@
 
 <p>Мультиплеер пока недоступен. Его запуск возможен во время разработки модификаций и версий для <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android или на этапе переноса на <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена.</p>
 
-<p>Проверьте на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, появился ли ZIP для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 в разделе Assets. В архивах Source code находятся только файлы репозитория.</p>
+<p>В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет.</p>
 
 <p>Конфигурации для будущих версий — ориентиры для испытаний. Минимальные требования, частота кадров и даты выпуска пока не подтверждены. Не покупайте оборудование только на основании этих оценок.</p>
 
@@ -170,7 +172,7 @@
 
 **Текущая сборка**
 
-<p>Для текущей версии выбирайте <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. Для <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> ориентир совместимости — 22H2. Проверьте драйвер <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Если меню открылось, это подтверждает работу оболочки. Отрисовку самой игры нужно проверить отдельно.</p>
+<p>Рекомендуем <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64. Целевая версия <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 — 22H2 x64. Открытие меню ещё не проверяет вывод изображения в игре. В архив включены <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a>, <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>, <a href="https://www.python.org/"><picture><img src="../marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> и <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Отдельно устанавливать их не нужно. Нужны <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 и совместимый драйвер <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Проверены только отдельные конфигурации.</p>
 
 <p>Разработчик проверил игру на нескольких конфигурациях ПК. На всех она работала. Проверка на ПК с 8 ГБ оперативной памяти ещё не проводилась. Объём видеопамяти учитывается отдельно.</p>
 
@@ -260,7 +262,7 @@
 
 <p><strong>8–9 · Читы → Информация</strong> Включать читы необязательно. На экране «Информация» нажмите «Создать профиль», чтобы открыть главное меню.</p>
 
-<p>Проверьте файлы игры и системное ПО, затем подготовьте шейдеры. Если кнопка «Играть» всё ещё недоступна, выполните указанные под ней действия.</p>
+<p>Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно. Дождитесь окончания импорта. Если лаунчер попросит подготовить шейдеры для вашей видеокарты, сделайте это и нажмите «Играть».</p>
 
 <p>Первый профиль обязателен. Чтобы прервать создание дополнительного профиля, нажмите «Отмена» под индикатором прогресса. Через две секунды станет доступна кнопка «Остановить». Она удалит незавершённый профиль. Затем проверьте, какой профиль выбран.</p>
 
@@ -354,7 +356,7 @@
 
 <p>Порядок действий. Укажите файлы своей игры и системное ПО. Для обычной игры достаточно версии 1.00. Для тренировки нужно обновление 1.02 того же региона. Выберите язык игры и нажмите «Проверить и применить». При первом запуске изменения также применяются кнопкой «Далее».</p>
 
-<p>Региональные издания. Для PCSE00097 (США), PCSB00213 (Европа), PCSB00232 (Россия и Польша) и PCSG00135 (Япония) используются отдельные папки. Для запуска 1.00 нужна сборка вашего региона. Если устанавливаете обновление 1.02, его регион должен совпадать с регионом базовой игры. Набор языков зависит от издания. Отдельные улучшения и читы рассчитаны на 1.02.</p>
+<p><strong>Региональные издания.</strong> Для PCSE00097 (США), PCSB00213 (Европа), PCSB00232 (Россия и Польша) и PCSG00135 (Япония) используются отдельные папки. Для версии 1.00 лаунчер сам выбирает нужный исполняемый файл. Обновление 1.02 и игра должны иметь одинаковый код издания (Title ID). Набор языков зависит от издания. Отдельные улучшения и читы рассчитаны на 1.02.</p>
 
 <p>Смена региона. В разделе «Подготовка игры» выберите установленное издание и язык. Если вы меняете издание, нажмите «Проверить и применить» и проверьте готовность шейдеров. Повторный импорт не нужен. Выбор сохраняется в активном профиле. Чтобы разделить прогресс, используйте разные профили.</p>
 
@@ -364,7 +366,7 @@
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Чтобы импортировать новое издание, выберите базовую игру и при необходимости обновление того же региона. Файлы можно указывать в любом порядке. Если выбран файл PUP, лаунчер сначала установит системное ПО.</p>
+<p>Файлы можно выбирать в любом порядке. Если выбран PUP, лаунчер сначала установит системное ПО. Чтобы импортировать игру и обновление вместе, выберите общую папку app0 и patch0. Идентификаторы издания должны совпадать. Если для этого издания уже установлено обновление 1.02, повторный импорт app0 его сохранит. Чтобы отдельно запустить 1.00, распакуйте ZIP в новую пустую папку и импортируйте туда только app0.</p>
 
 <sub>См. также · <a href="#язык-лаунчера-язык-игры-и-регион">Язык лаунчера, язык игры и регион</a> · <a href="#импорт-zip-7z-rar-и-pkg">Импорт ZIP, 7z, RAR и PKG</a> · <a href="#загрузка-и-установка-системного-по">Загрузка и установка системного ПО</a> · <a href="#шейдеры-кэш-и-готовность-к-запуску">Шейдеры</a></sub>
 
@@ -382,7 +384,7 @@
 
 <p>До извлечения. Импортёр проверяет список записей. Архивы с паролем, ссылками, повторяющимися путями или путями, выходящими за пределы папки извлечения, отклоняются. Допускается до 50 000 записей и до 8 ГиБ суммарного распакованного объёма. Эти ограничения относятся к архивному импорту этой версии.</p>
 
-<p>Свободное место. На диске, где находится временная папка, требуется место для распакованного содержимого и запас не менее 256 МиБ. Рабочая библиотека дополнительно занимает место на диске назначения. Даже если библиотека находится на другом диске, проверьте свободное место во временной папке <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>.</p>
+<p><strong>Свободное место.</strong> Для распаковки архива с игрой нужно место на диске с временной папкой лаунчера. Оставьте место для всех распакованных файлов и ещё не менее 256 МиБ. Учтите и размер библиотеки игр, особенно если она на том же диске.</p>
 
 <p>После извлечения. На распаковку отводится до пяти минут. Затем проверяются пути полученных файлов, тип пакета и издание. При штатном завершении работы с выбранным архивом лаунчер очищает временный каталог. Эти проверки не удостоверяют происхождение материалов. Используйте архивы из доверенного источника.</p>
 
@@ -390,7 +392,7 @@
 
 ### Загрузка и установка системного ПО
 
-<p>Два способа установки. Скачайте системное ПО с сайта <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> или выберите оригинальный файл PUP без изменений. Сейчас лаунчер принимает только версию 3.74. Поддержку более новых версий планируем добавлять по мере проверки. В обоих случаях лаунчер проверяет размер файла и контрольную сумму <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a>.</p>
+<p>Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.</p>
 
 <p>Как работает загрузка. Лаунчер запрашивает страницу поставщика и получает адрес системного обновления. Поставщик управляет доступностью файла. Адрес, регион и условия доступа могут измениться. Если загрузить файл не удалось, выберите совместимый файл, который вы ранее получили законным способом.</p>
 
@@ -442,7 +444,7 @@
 
 <p>Что означает «Шейдеры готовы». Проверка сопоставляет число известных модулей с числом успешно обработанных и отдельно учитывает варианты, пропущенные для выбранного масштаба. Проверяются результаты подготовки конвейеров, отсутствие ошибок и наличие локальной записи warm.txt. Отметка подтверждает выполнение этой проверки для конкретной конфигурации.</p>
 
-<p>Когда нужна повторная подготовка. В отметку готовности входят сведения об исполняемых файлах, перечне шейдеров и масштабе рендера. Часть локальных сведений включает путь, размер и время изменения файла. Драйвер может удалить элементы своего кэша. На другом ПК запустите компиляцию шейдеров заново. Копировать отметку готовности не нужно.</p>
+<p>Когда нужна повторная подготовка. В отметку готовности входят сведения об исполняемых файлах, перечне шейдеров и масштабе рендера. Часть локальных сведений включает путь, размер и время изменения файла. Драйвер может удалить элементы своего кэша. На другом ПК запустите компиляцию шейдеров заново. Копировать отметку готовности не нужно. После переноса папки на другой ПК, смены видеокарты или обновления драйвера откройте лаунчер заново. Если появится запрос, подготовьте шейдеры ещё раз. Переустанавливать игру не нужно.</p>
 
 <p>Если лаунчер просит выбрать версию FSR, откройте раздел «Графика» и выберите <a href="https://gpuopen.com/fidelityfx-super-resolution-3/">3.1.6</a> или <a href="https://gpuopen.com/fidelityfx-superresolution-2/">2.3.4</a>, даже если FSR выключен. Сохраните изменения и проверьте готовность шейдеров.</p>
 
@@ -486,7 +488,7 @@
 
 ### Графика, фильтрация и резкость
 
-<p>В поле «Устройство рендеринга» режим «Авто» отдаёт приоритет производительности. Вручную можно выбрать доступную дискретную или встроенную видеокарту. SwiftShader выполняет рендеринг на CPU и подходит для диагностики. Монитор выбирается отдельно в разделе «Экран».</p>
+<p>По умолчанию в режиме «Авто» лаунчер отдаёт предпочтение более производительной видеокарте. Можно выбрать встроенную или дискретную видеокарту вручную. Если доступен SwiftShader, используйте его для диагностики на процессоре. Монитор выбирается отдельно в разделе «Экран».</p>
 
 <p>Наборы качества. Выберите один из пяти пресетов. Активный выделен рамкой и указан в заголовке. При ручной настройке можно перейти к варианту «Свои». Сохраните изменения перед запуском.</p>
 
@@ -602,7 +604,7 @@
 
 ### Звук, образцы и синхронизация
 
-<p>В режиме «Авто» игра использует устройство вывода звука, выбранное в <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> по умолчанию. Если при подключении наушников <a href="https://www.microsoft.com/windows/">Windows</a> меняет выход, звук переключается без перезапуска. Значок показывает тип устройства. Чтобы закрепить выход, выберите его по имени. Обновите список кнопкой со стрелками.</p>
+<p>В режиме «Авто» используется устройство вывода по умолчанию в <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Чтобы звук шёл только в определённые наушники или колонки, выберите их по имени. Если после отключения устройства звук пропал, выберите «Авто» и перезапустите игру.</p>
 
 <p>Уровни громкости. Общий уровень влияет на итоговую громкость. Эффекты, речь и музыка имеют отдельные регуляторы. Если общая громкость равна нулю, звук не появится, даже если прибавить громкость отдельного канала.</p>
 
@@ -972,7 +974,7 @@
 
 <p>Рекомпиляция. На этапе сборки рекомпилятор переводит инструкции <a href="https://www.arm.com/">ARM</a> в исходный код на C. Компилятор создаёт из него исполняемый файл <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. При запуске игры повторный перевод этих инструкций не требуется.</p>
 
-<p>Подготовка на компьютере. Лаунчер проверяет и распаковывает выбранные данные, готовит рабочую библиотеку и применяет настройки активного профиля. При этом создаются рабочие файлы, конфигурация и кэш. Для игры по-прежнему нужны ресурсы вашей копии, включая уровни, текстуры и звук.</p>
+<p>Подготовка на компьютере. Лаунчер проверяет и распаковывает выбранные данные, готовит рабочую библиотеку и применяет настройки активного профиля. При этом создаются рабочие файлы, конфигурация и кэш. Для игры по-прежнему нужны ресурсы вашей копии, включая уровни, текстуры и звук. После смены видеокарты или обновления драйвера проверьте готовность шейдеров.</p>
 
 <p>Во время игры. Среда выполнения обрабатывает обращения игры к системным функциям, ввод и звук. Для работы на ПК используются <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> и графический API <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Подготовка шейдеров уменьшает объём работы при отрисовке. Результат зависит от видеокарты, драйвера и выбранного разрешения.</p>
 
@@ -1026,7 +1028,7 @@
 
 ### Сертификаты, цифровая подпись и проверка файлов
 
-<p>Подпись издателя. На момент проверки файлы Launcher.exe, LauncherShell.exe и game_cascade.exe в рабочей сборке не имели подписи <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Authenticode</a>. <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> может показать сообщение о неизвестном издателе. Название, логотип и номер версии сами по себе не подтверждают происхождение файла.</p>
+<p>В <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> откройте <a href="https://learn.microsoft.com/powershell/"><picture><img src="../marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell</a> в папке с ZIP и выполните команду ниже. Сравните результат со значением SHA-256 именно для этого архива в <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Если они различаются, не запускайте файлы. <code>Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'</code></p>
 
 <p>Проверка будущих выпусков. Если автор подпишет новый выпуск, откройте свойства конкретного файла в <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> и на вкладке цифровых подписей проверьте сведения о подписавшем лице и статус подписи. Если опубликована контрольная сумма <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a>, сравните её с суммой загруженного файла из той же версии. При расхождении остановите установку.</p>
 
@@ -1070,7 +1072,7 @@
 
 <p>Проверка выпусков. Если в описании сборки задан репозиторий выпусков, при загрузке лаунчера возможен запрос к <a href="https://docs.github.com/en/rest">api.github.com</a> за сведениями о последнем выпуске. Версии сравниваются локально. Этот запрос не включает файлы профиля, игровой архив или статистику прохождения. Если репозиторий не задан, используются локальные сведения о выпуске.</p>
 
-<p>Загрузка по запросу. Команда «Скачать» обращается к сайту и серверу <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>. Для проверки локального PUP сеть не нужна.</p>
+<p>Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети.</p>
 
 <p>Сторонние сервисы. По команде пользователя внешние руководства и страницы проектов открываются в браузере. Владелец сайта может получить сетевой адрес и технические заголовки запроса. Для таких обращений действуют правила соответствующего сайта. Эти сведения не являются частью локальной статистики боя.</p>
 
@@ -1246,7 +1248,7 @@
 
 ### Выпуски, исходный код и сторонние лаунчеры
 
-<p>Как выбрать файл. В <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> сверяйте владельца репозитория, тег, описание выпуска и назначение вложений. Архив исходного кода соответствует состоянию репозитория на выбранном теге. Готовая сборка для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> публикуется отдельно, если автор её приложил. Само наличие страницы на <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не подтверждает происхождение программы или право распространять содержимое.</p>
+<p><strong>Как выбрать файл.</strong> В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет. Само наличие страницы на <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не подтверждает происхождение программы или право распространять содержимое.</p>
 
 <p>Проверка загрузки. Сравните <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> скачанного файла со значением из независимого доверенного источника, например авторского описания выпуска. Если для неизменяемого выпуска доступна <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">проверка целостности GitHub</a>, следуйте инструкции по ссылке. Если контрольные суммы совпадают, файлы идентичны. Это само по себе не подтверждает их безопасность или правовой статус.</p>
 

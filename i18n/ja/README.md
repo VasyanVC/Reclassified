@@ -48,7 +48,7 @@
 ---
 
 > [!IMPORTANT]
-> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64**<br>Windows 用ポータブル版ランチャーはテスト中のため、まだダウンロードできません。ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。<br>[リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](docs/Installation.md) · [新機能](CHANGELOG.md)
+> **2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。**<br>ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。<br>**[⬇ ZIP をダウンロード](https://github.com/VasyanVC/Reclassified/releases/download/v0.0.1/Reclassified-0.0.1-Windows-x64.zip)** · [リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](docs/Installation.md) · [新機能](CHANGELOG.md)
 >
 > **ゲームとファームウェアは付属しません。** [ご自身で正規に購入したゲームのコピー](docs/Installation.md#1-手持ちのゲームのエディションを確認する)と[未改変の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)を使用してください。将来は 3.74 以降への対応を目指していますが、現行版で使用できるのは **3.74 のみ**です。
 
@@ -60,14 +60,14 @@
 
 - **[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ランチャー](../../docs/guide/ja.md#メインメニューと起動の流れ)**<br>プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。メニューとゲームの言語は別々に設定できます。メニューの言語を変えても、お持ちのエディションに音声や字幕の言語が追加されることはありません。最初のプロフィールでは、画面、グラフィック、サウンド、操作、HUD があらかじめ設定されています。
 - **[<picture><img src="../../docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;プロフィールと設定の移行](../../docs/guide/ja.md#プロフィールアーカイブリセット)**<br>27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。
-- **[<picture><img src="../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ゲームの準備](../../docs/guide/ja.md#ゲームの準備とバージョンの確認)**<br>お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。フォルダーまたは PKG ファイルを指定してください。ZIP、7z、RAR 形式のアーカイブには <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が必要です。各エディションのゲーム本体と対応する更新データはセットで保管してください。
+- **[<picture><img src="../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ゲームの準備](../../docs/guide/ja.md#ゲームの準備とバージョンの確認)**<br>お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。フォルダーまたは PKG ファイルを指定してください。ZIP、7z、RAR の展開には同梱の <picture><img src="../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip を使用します。各エディションのゲーム本体と対応する更新データはセットで保管してください。
 - **[<picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;シェーダー](../../docs/guide/ja.md#シェーダーキャッシュ起動準備)**<br>起動前に、使用する GPU に合わせて登録済みのシェーダーを準備します。一部のエフェクトは初めて表示するときにドライバー側で追加の処理が必要になる場合があります。GPU や描画解像度を変更したら、シェーダーの準備状況を確認してください。再度準備するのは、ランチャーに案内が表示されたときだけで十分です。
 
 <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**不具合を報告** · [ゲームの準備](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)
 
 ### 映像とパフォーマンス
 
-- **[<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;画面](../../docs/guide/ja.md#画面フレームレート視野角)**<br>モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ **30 FPS** を目標にするか、**60 FPS** を試せます。さらに高い上限も検討中です。
+- **[<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;画面](../../docs/guide/ja.md#画面フレームレート視野角)**<br>モニター、ウィンドウモード、垂直同期、視野角を設定できます。PC 版の初期設定は上限 **60 FPS** です。オリジナル版と同じ **30 FPS** にも切り替えられます。さらに高い上限も検討中です。
 - 🎨 **[色調](../../docs/guide/ja.md#画面フレームレート視野角)**<br>同じフレームで調整前後の映像を比較できます。明るさ、コントラスト、ガンマ、彩度、色温度、色合い、シャドウ、ハイライトを調整できます。暗い部分と明るい部分が両方あるフレームを選んでください。まず明るさとコントラストを調整し、次にホワイトバランスを微調整します。
 - **[<picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)**<br>GPU と描画解像度を選び、影、テクスチャフィルタリング、物体表面の光沢、光の輪、ブルームを調整できます。バージョン **1.02** ではテクスチャとモデルの精細度も変更できます。同じシーンで 2 つのプリセットを比較できます。境界線をドラッグし、画像を拡大して影の輪郭や遠くのテクスチャを確認してください。
 - **[<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;画質](docs/PLAYER.md#amd-fsr)**<br><picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR でフレーム生成を使わずにアンチエイリアスやアップスケーリングを適用できます。FSR をオフにすると、SMAA と CAS のシャープネスを個別に設定できます。
@@ -164,6 +164,8 @@
 | PCSB00213 | <picture><img src="../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;English · <picture><img src="../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Deutsch · <picture><img src="../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Français · <picture><img src="../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Italiano · <picture><img src="../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Español | [1.00](docs/Setup.md#pcsb00213-100) · [1.02](docs/Setup.md#pcsb00213-102) |
 | PCSG00135 | <picture><img src="../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;日本語 | [1.00](docs/Setup.md#pcsg00135-100) · [1.02](docs/Setup.md#pcsg00135-102) |
 
+<sub>以前のビルドでの結果です。今回のビルドの起動テストは別途記録しています。</sub>
+
 ✅ **[エディションとバージョンの全 8 通りの組み合わせで、ゲームの起動とランチャーへの復帰を確認しました](docs/Editions.md#起動テスト)。** 別のテストでは **PCSB00232 1.02** で作戦 1 まで進みました。
 
 <sub>[エディションの詳細](docs/Editions.md) · [互換性一覧](docs/Compatibility.csv) · [性能テスト](docs/Performance.md)</sub>
@@ -171,6 +173,15 @@
 ## はじめに
 
 📦 **[ポータブル版 0.0.1](docs/Installation.md#初回起動)** · 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
+
+🛠️ **クイックスタート** · [動作環境](docs/Installation.md#動作環境) · [ゲームファイル](docs/Installation.md#3-ゲームをインポートする) · [システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する) · [シェーダーと起動](docs/Installation.md#5-ファイルを確認してプレイする) · [「プレイ」を選べない場合](SUPPORT.md#プレイを選べないのはなぜですか)
+
+ZIP には <picture><img src="../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET、<picture><img src="../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2、<picture><img src="../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python、<picture><img src="../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が同梱されており、個別のインストールは不要です。<picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 と <picture><img src="../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan 対応のドライバーが必要です。動作確認は一部の構成で行っています。
+ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
+
+<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
+
+ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。
 
 ### 9 ステップの初期設定
 

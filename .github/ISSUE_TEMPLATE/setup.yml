@@ -9,10 +9,10 @@ body:
   attributes:
     value: Search existing issues first. Write in English. Do not attach private paths, game content, firmware, keys, saves
       or unredacted logs. Use your own legally purchased game and official PS Vita system software.
-      Use an unmodified Sony PUP. Target 3.74 or later. This build accepts 3.74 only.
+      Use Download from Sony, an unmodified local PUP or a prepared folder from that system software. Target 3.74 or later. This build accepts 3.74 only.
       [Check startup symptoms](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#startup-and-black-screens),
       [check the Play lock](https://github.com/VasyanVC/Reclassified/blob/main/SUPPORT.md#why-is-play-locked) or
-      [verify the PUP](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
+      [set up system software](https://github.com/VasyanVC/Reclassified/blob/main/docs/Installation.md#4-set-up-system-software).
 - type: dropdown
   id: area
   attributes:
@@ -25,6 +25,7 @@ body:
     - Patch import
     - System software check
     - Game file verification
+    - Automatic game executable selection
     - Shader preparation
     - Play or first window
     - Return to launcher
@@ -87,19 +88,20 @@ body:
   id: system
   attributes:
     label: Test environment
-    description: Include the launcher build if visible, Windows version, GPU, and driver. For archives, include the 7-Zip version, unpacked size and space available on the temporary and library drives. Omit filenames and paths.
+    description: Include the launcher build if visible, Windows version, GPU, and driver. For archives, mention whether you used the bundled extractor or another tool. Include the unpacked size and available space on the temporary and library drives. For an edition mismatch, include the detected title ID and game version. Omit filenames and paths.
   validations:
     required: true
 - type: dropdown
   id: firmware_check
   attributes:
     label: System software check
-    description: If this step failed, select the source and result. Keep the PUP and its path private.
+    description: If this step failed, select the source and result. Keep firmware files and paths private.
     options:
     - Download from Sony failed
     - Download completed but verification failed
     - Local PUP rejected when selected
     - Local PUP rejected during installation
+    - Prepared 3.74 folder rejected
     - Verification passed
     - Not tested or unknown
   validations:

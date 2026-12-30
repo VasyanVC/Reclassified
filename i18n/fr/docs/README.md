@@ -5,12 +5,12 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Guides</sub></p>
 
 > [!NOTE]
-> Le lanceur portable pour Windows est en cours de test. Il n’est pas encore disponible au téléchargement. Vous pouvez créer un profil sans le jeu. Pour jouer, préparez votre exemplaire du jeu, le logiciel système et les shaders. · [Versions](https://github.com/VasyanVC/Reclassified/releases) · [Premiers pas](Installation.md)<br>Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible.
+> **La première version de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> pour <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, la 0.0.1, est sortie le 31 décembre 2026.** Vous pouvez créer un profil sans le jeu. Pour jouer, préparez votre exemplaire du jeu, le logiciel système et les shaders. · [Versions](https://github.com/VasyanVC/Reclassified/releases) · [Premiers pas](Installation.md)<br>Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible.
 
 | Par où commencer ? | Prochaine étape |
 | --- | --- |
 | 🗺️ Je veux savoir quand je pourrai jouer | [État des plateformes](Installation.md#plateformes) · [Ordre des portages](ROADMAP.md#ordre-des-portages) · [Historique des tests](../CHANGELOG.md) |
-| 🎮 J’ai accès à la version <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows | [Vérifier la configuration requise](Installation.md#configuration) · [Identifier votre édition](Editions.md#trouver-une-langue-de-jeu) · [Ouvrir votre liste de contrôle](Setup.md#choisir-votre-exemplaire-du-jeu) |
+| 🎮 <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 | [Vérifier la configuration requise](Installation.md#configuration) · [Identifier votre édition](Editions.md#trouver-une-langue-de-jeu) · [Ouvrir votre liste de contrôle](Setup.md#choisir-votre-exemplaire-du-jeu) |
 | 🐞 J’ai rencontré un problème | [Trouver le symptôme](../SUPPORT.md#diagnostic-par-symptôme) · [Consultez les signalements existants](Reports.md#trouver-un-signalement-existant) · [Choisir un formulaire](../SUPPORT.md#choisir-un-formulaire-de-signalement) |
 
 [📖 Aide du lanceur](Information.md) · [🎮 Installation](#premier-lancement) · [🎛️ Jouer](#paramètres-du-joueur) · [🛟 Aide](#dépannage) · [📊 Tests](#tests) · [🧩 Projet](#documentation-de-référence)
@@ -39,13 +39,13 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 **Version portable 0.0.1** · Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez <code>Reclassified.exe</code> à côté du dossier <code>App</code>. Le fichier ZIP du code source disponible sur <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> ne contient pas le lanceur.
 
-📦 [Installation](Installation.md) · 👤 [Transférer un profil](Profiles.md) · 🛟 [Aide au démarrage](../SUPPORT.md)
+📦 [Installation](Installation.md) · 👤 [Transférer un profil](Profiles.md) · 🛟 [Aide au démarrage](../SUPPORT.md) · [Configuration requise](Installation.md#configuration) · [Bouton Jouer verrouillé ?](../SUPPORT.md#pourquoi-le-bouton--jouer--est-il-verrouillé-)
 
 | Je dispose de… | Premiers pas | À vérifier ensuite |
 | --- | --- | --- |
 | **Un exemplaire du jeu sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Configuration](Installation.md#configuration) · [Trouver l’identifiant du titre](Installation.md#1-identifier-votre-exemplaire-du-jeu) | [Langues du jeu](Editions.md#trouver-une-langue-de-jeu) |
 | **Un dossier, un fichier PKG ou une archive** | [Choisir une méthode d'importation](Setup.md#méthodes-dimportation) | [Liste de contrôle par édition et version](Setup.md#choisir-votre-exemplaire-du-jeu) |
-| **Un fichier de mise à jour** | [Correctif du jeu ou logiciel système ?](Installation.md#mises-à-jour) | [Vérifier le fichier PUP officiel](Installation.md#4-configurer-le-logiciel-système) |
+| **Un fichier de mise à jour** | [Correctif du jeu ou logiciel système ?](Installation.md#mises-à-jour) | [Logiciel système](Installation.md#4-configurer-le-logiciel-système) |
 | **Un profil existant** | [Transférer un profil vers un autre PC](Profiles.md#transférer-un-profil-vers-un-autre-pc) | [Comparer les fichiers ZIP](Profiles.md#vérifier-larchive-zip-avant-limportation) · [Vérifier la progression](Profiles.md#vérifier-le-transfert) |
 
 <sub>Vous comptez travailler hors ligne ? [Préparez une liste de contrôle personnalisée](Setup.md#créer-une-liste-de-contrôle-unique) tant que vous êtes connecté. Le workflow utilise vos choix et n’a jamais besoin des fichiers du jeu.</sub>
@@ -53,6 +53,8 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 ## Paramètres du joueur
 
 **Trouver une commande** · [Recherchez dans l’index des paramètres](Settings.csv) ou ouvrez le [guide du joueur](PLAYER.md). [Effectuez une recherche dans le lanceur](PLAYER.md#rechercher-dans-le-guide-du-lanceur) pour consulter l’aide dans la langue choisie.
+
+🔎 [Recherche dans le lanceur](PLAYER.md#rechercher-dans-le-guide-du-lanceur) · [Affichage](PLAYER.md#affichage-fréquence-dimages-et-champ-de-vision) · [Son](PLAYER.md#audio-échantillons-et-synchronisation) · [Commandes](PLAYER.md#commandes)
 
 | Domaine | Régler | Si quelque chose ne va pas |
 | --- | --- | --- |

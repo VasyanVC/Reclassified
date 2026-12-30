@@ -14,7 +14,7 @@
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 は <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。各段階でパフォーマンスと安定性の向上に取り組み、ランチャーの操作性を改善していきます。 他のプラットフォームへの移植も計画しています。公開日は未定です。
+2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。このバージョンではオフラインでプレイできます。今後も性能、安定性、ランチャーの使いやすさを改善していきます。他のプラットフォームでのリリース時期は未定です。
 
 [🗺️ プラットフォーム](#プラットフォーム別の開発順序) · [🌐 マルチプレイ](#マルチプレイ) · [テスト履歴](../CHANGELOG.md#テスト結果)
 
@@ -119,7 +119,7 @@ Windows のテスト機で、展開、ファイルの整合性、プロフィー
 
 開発者がテストしたコントローラーでは振動が正常に作動しました。 振動の動作はメーカー、機種、ハードウェアのリビジョン、ドライバー、接続方法によって異なります。
 
-[根拠と背景](PLAYER.md#テスト版の操作方法) · [関連タスク 1](#1-windows-x64-版のパッケージを検証する)
+[根拠と背景](PLAYER.md#バージョン-001-の操作方法) · [関連タスク 1](#1-windows-x64-版のパッケージを検証する)
 
 ### 6 地域版ごとに最後まで通してプレイする
 
@@ -181,13 +181,13 @@ Windows のテスト機で、展開、ファイルの整合性、プロフィー
 
 [前のタスク 9](#9-初代-nintendo-switch-への移植の可能性を評価する)
 
-## リリース前
+## リリースごとの確認事項
 
 ### 10 配布権とパッケージの内容を確認する
 
 **要検証** · リリース
 
-**Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)<br>テスト版には、ゲームのコードからコンパイルした実行ファイルとプレビュー用の素材が含まれています。ゲームの準備では、選択したエディションのデータをローカルで処理します。実行ファイルのコンパイルは行いません。公開には別途配布用のパッケージが必要です。
+**Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)<br>ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。
 
 各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。
 

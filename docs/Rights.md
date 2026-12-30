@@ -32,7 +32,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 | Repository ZIP | Documentation, project branding, notices, templates and documentation checks | Review ownership and terms for each item you plan to reuse. |
 | Original game, updates and <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software | Use your own legally purchased copy and [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only. | Keep these files, keys and personal backups out of public reports and downloads. |
 | Working copies and shader caches | Local preparation and testing | Exclude working directories from contributions. |
-| Windows x64 · 0.0.1 | [Releases](https://github.com/VasyanVC/Reclassified/releases) | The repository ZIP contains guides and support files only. Check Releases for the portable launcher. |
+| Windows x64 · 0.0.1 · December 31, 2026 | [Releases](https://github.com/VasyanVC/Reclassified/releases) | The repository ZIP contains guides and support files only. Check Releases for the portable launcher. |
 | Third-party components | Governed by their own notices | Check the version and license of the component actually used, including modifications. |
 
 ## Code and assets

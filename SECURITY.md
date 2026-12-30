@@ -14,7 +14,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · December 31, 2026 · <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 The repository ZIP contains guides and support files only. Check Releases for the portable launcher.
 

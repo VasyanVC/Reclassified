@@ -13,8 +13,9 @@ One-time donation  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified is an unofficial, non-commercial project built on Project Nativ. It uses static
 recompilation to bring Call of Duty®: Black Ops Declassified from PlayStation® Vita to other
-platforms. The current build runs on Windows® x64. Use the launcher to prepare the game,
-create player profiles and customize graphics, audio, controls and the HUD.
+platforms. The first Windows® x64 release, version 0.0.1, arrived on December 31, 2026. Use
+the launcher to prepare the game, create player profiles and customize graphics, audio,
+controls and the HUD.
 
 VasyanVC · I live in the Russian Federation / Republic of Crimea / Hero City of Sevastopol
 
@@ -28,8 +29,8 @@ I respect copyright and believe it must always be upheld. For me, that means usi
 lawfully, crediting creators and complying with license terms. Making games more accessible
 never justifies infringing their creators’ rights.
 
-I run this non-commercial project independently. I plan to publish builds on GitHub when they
-are ready for distribution. Support on Boosty is optional.
+I run this non-commercial project independently. I publish builds and release notes on GitHub
+Releases. Support on Boosty is optional.
 
 I use AI tools to develop Reclassified. I set the goals, review the results and decide which
 changes to include.
@@ -46,8 +47,10 @@ Original PlayStation® Vita game © 2012 Activision Publishing, Inc.
 Searching in the launcher. Enter one or more words. Press Enter for the next match or Shift +
 Enter for the previous one.
 
-Getting started · Requirements / First run / Game setup / Shaders / Database / Language and
-region
+Version 0.0.1 · PC features / Which ZIP to get / Verify SHA-256
+
+Getting started · Requirements / Hardware / First run / System software / Game setup /
+Archives / Language and region / Database / Shaders
 
 Picture, audio and controls · Display / Graphics / Monitoring / Audio / Controls / HUD editor
 
@@ -80,8 +83,9 @@ Audio. Select a wired or Bluetooth output recognized by Windows. Test the channe
 audio delay and adjust the master volume and the levels for effects, voices and music
 separately.
 
-Display. Choose a monitor, window mode, VSync and field of view. Keep the original 30 FPS
-target or try 60 FPS. Higher limits are under consideration.
+Display. Choose a monitor, window mode, VSync and field of view. The PC preset caps the frame
+rate at 60 FPS. You can switch to the original 30 FPS target. Higher caps are under
+consideration.
 
 Color. Compare the same frame before and after calibration. Adjust brightness, contrast,
 gamma, saturation, temperature, tint, shadows and highlights.
@@ -193,8 +197,9 @@ SYSTEM REQUIREMENTS
 
 05  Platforms and system requirements
 
-Reclassified 0.0.1 runs on Windows x64. We’ll keep improving performance, stability and the
-launcher interface at every stage.
+Reclassified 0.0.1, the first release for Windows x64, came out on December 31, 2026. This
+version supports offline play. We’ll keep improving performance, stability and the launcher
+interface.
 
 We plan to develop mods alongside the Linux x86‑64 and Android ports in the first phase.
 
@@ -204,8 +209,8 @@ to the original Nintendo Switch. A Wii U port is a possibility after that.
 Multiplayer is currently unavailable. It may launch during work on the Linux and Android ports
 and mods, or during the macOS phase. No date has been set.
 
-Use GitHub Releases to check whether a ZIP for Windows x64 is available under Assets. The
-Source code archives contain repository files only.
+In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets. The Source code
+archives do not include the launcher.
 
 Future configurations are test targets. Minimum specs, frame rates and release dates remain
 unconfirmed. Avoid buying hardware on these estimates alone.
@@ -229,9 +234,10 @@ Nintendo Switch / Mods
 
 Current build
 
-Prefer Windows 11 x64. The Windows 10 x64 compatibility target is 22H2. Check the Vulkan
-driver and Microsoft Edge WebView2 Runtime. Opening the menu confirms that the launcher works,
-but it does not test game rendering.
+We recommend Windows 11 x64. The Windows 10 target is 22H2 x64. Opening the launcher alone
+does not test game rendering. The ZIP includes .NET, WebView2, Python and 7-Zip. You don’t
+need to install them separately. You still need Windows x64 and a compatible Vulkan driver.
+Testing covers specific configurations.
 
 The game ran on each of the PC configurations the developer tested. The developer hasn’t
 tested a PC with 8 GB of system RAM yet. Video memory is separate.
@@ -357,8 +363,9 @@ main menu.
 8–9 · Cheats → Information Cheats are optional. On the Information screen, select Create
 profile to open the main menu.
 
-Check the game and system software, then prepare shaders. If Play is still unavailable, follow
-the steps listed below it.
+The launcher checks the region and version of your copy and automatically selects the matching
+prebuilt Windows executable. Your PC does not need to compile the game code. Wait for the
+import to finish. If prompted, prepare shaders for your GPU, then select Play.
 
 The first profile is required. To discard an additional profile during setup, select Cancel
 below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check
@@ -515,9 +522,9 @@ for normal play. Practice requires the matching 1.02 update. Choose the game lan
 select Check and apply. During initial setup, Next also applies your changes.
 
 Regional editions. PCSE00097 (US), PCSB00213 (Europe), PCSB00232 (Russia and Poland) and
-PCSG00135 (Japan) use separate folders. Version 1.00 requires a matching regional runtime.
-Optional update 1.02 must match your game's region. Available languages vary by edition. Some
-enhancements and cheats target 1.02.
+PCSG00135 (Japan) use separate folders. The launcher selects the executable for version 1.00
+automatically. Update 1.02 and the base game must have the same title ID. Available languages
+vary by edition. Some enhancements and cheats target 1.02.
 
 Changing editions. In Game setup, select an installed edition and language. When switching
 editions, select Check and apply, then check shader readiness. You do not need to import the
@@ -535,9 +542,11 @@ files from someone else’s installation.
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-To import a new edition, select the base game and, if you want to use it, the update for the
-same region. You can select files in any order. If you include a PUP file, the launcher
-installs the system software first.
+Select files in any order. If you include a PUP, the launcher installs system software first.
+To import the game and update together, select the folder containing app0 and patch0. Both
+must have the same title ID. Importing app0 again keeps an installed 1.02 update for that
+title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only
+app0 there.
 
 See also · Launcher language, game language and region / Importing ZIP, 7z, RAR and PKG /
 Downloading and installing system software / Shaders
@@ -564,9 +573,9 @@ Before extraction. The importer checks the entry list. It rejects encrypted entr
 duplicate paths and paths escaping the extraction folder. This archive importer accepts at
 most 50,000 entries and 8 GiB of total uncompressed data.
 
-Free space. The drive containing the temporary folder needs room for the uncompressed data
-plus at least 256 MiB. The working library also occupies space at its destination. Check the
-Windows temporary drive even when the library is on another disk.
+Free space. On the drive containing the launcher’s temporary folder, allow enough space for
+the extracted game files plus at least 256 MiB. Allow additional space for the game library,
+especially if it is on the same drive.
 
 After extraction. Extraction has a five-minute timeout. The importer then checks resulting
 paths, package types and editions. Normal cleanup removes the temporary staging directory.
@@ -576,9 +585,10 @@ See also · Database / Game setup / Importing ZIP, 7z, RAR and PKG
 
 21  Downloading and installing system software
 
-Two installation methods. Download the system software from Sony or select an unmodified
-official PUP file. The launcher currently accepts only version 3.74. We plan to add support
-for newer versions as we verify them. Both methods check the file size and SHA-256 hash.
+For PS Vita 3.74, choose Download to install the system software automatically from Sony,
+select an original PUP file or choose an existing 3.74 system folder. The launcher checks the
+PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are
+not yet supported.
 
 What Download does. The launcher requests the vendor page and locates the system update.
 Availability depends on the vendor. Addresses, regional availability and terms may change. If
@@ -665,7 +675,8 @@ and the local warm.txt record. Readiness refers to this check for a particular c
 When to prepare again. Readiness records information about the executables, shader list and
 rendering scale. Some local entries include file paths, sizes and modification times. Drivers
 can evict cached entries. Prepare shaders on the destination PC instead of copying a readiness
-record.
+record. After moving the folder to another PC, changing GPUs or updating a driver, reopen the
+launcher. Prepare shaders again if prompted. You can keep your game installation.
 
 If an FSR version warning appears, open Graphics and select 3.1.6 or 2.3.4, even if FSR is
 off. Save your changes and check shader readiness.
@@ -723,9 +734,9 @@ Monitoring and interpreting metrics
 
 28  Graphics, filtering and sharpness
 
-The rendering device defaults to Auto for performance. Select a discrete or integrated GPU
-manually, or use SwiftShader on the CPU for diagnostics. Choose the monitor separately under
-Display.
+Auto favors the higher-performance GPU. You can also select an integrated or discrete GPU. If
+SwiftShader is available, use it for CPU rendering diagnostics. Choose the monitor separately
+under Display.
 
 Quality presets. Choose one of five presets. The outline and heading identify the active
 preset. Use Custom for manual changes and save before starting.
@@ -919,9 +930,8 @@ AUDIO
 
 35  Audio, samples and synchronization
 
-In Auto mode, the game uses the default audio output in Windows. If connecting headphones
-changes that default, audio switches without restarting. The icon shows the device type.
-Select a name to pin an output. Use the arrows to refresh.
+Auto uses the default audio output in Windows. To use specific headphones or speakers, select
+them by name. If audio stops after you disconnect a device, select Auto and restart the game.
 
 Volume levels. Master volume controls the overall level. Effects, voices and music have
 separate controls. Raising one category cannot restore sound while the master level is zero.
@@ -1398,7 +1408,8 @@ each launch.
 
 Local preparation. The launcher checks and unpacks selected data, prepares the library and
 applies the active profile. It creates working files, configuration and caches. Levels,
-textures and sound still depend on your game data.
+textures and sound still depend on your game data. Check shader readiness after changing your
+GPU or updating its driver.
 
 At runtime. The runtime handles system calls, input and sound. The PC version uses SDL3 and
 the Vulkan graphics API. Preparing shaders reduces work during rendering. Performance varies
@@ -1488,9 +1499,10 @@ SECURITY AND NETWORK
 
 61  Certificates, digital signatures and file verification
 
-Publisher signature. The internal copies of Launcher.exe, LauncherShell.exe and
-game_cascade.exe had no Authenticode signature when checked. Windows may show an unknown
-publisher. A filename, logo or version alone cannot establish provenance.
+In Windows, open PowerShell in the folder containing the ZIP and run the command below.
+Compare the result with the SHA-256 value for that exact file on GitHub Releases. If they
+differ, do not run the files. Get-FileHash -Algorithm SHA256 -LiteralPath
+'./Reclassified-0.0.1-Windows-x64.zip'
 
 Future releases. If a future release is signed, open the file properties in Windows and
 inspect the signer and validity on the Digital Signatures tab. If a SHA-256 digest is
@@ -1568,8 +1580,8 @@ api.github.com for the latest release. Versions are compared locally. This reque
 include profile files, the game archive or gameplay statistics. Without a configured
 repository the launcher uses local release information.
 
-On-demand download. Download contacts Sony’s website and update server. A local PUP can be
-verified offline.
+Downloading from Sony requires internet access. You can verify an original PUP or a prepared
+3.74 folder offline.
 
 Third-party services. External guides and project pages open in the browser at the user’s
 request. The site can receive the network address and technical request headers. Its policies
@@ -1867,10 +1879,9 @@ See also · Add-on rights / Releases, source code and third-party launchers
 
 79  Releases, source code and third-party launchers
 
-Choosing a file. In GitHub Releases, check the repository owner, tag, release notes and asset
-descriptions. Source archives correspond to a repository tag. A Windows build is a separate
-download if the author provided one. A GitHub listing alone does not establish provenance or
-redistribution rights.
+Choosing a file. In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets.
+The Source code archives do not include the launcher. A GitHub listing alone does not
+establish provenance or redistribution rights.
 
 Verifying a download. Compare the downloaded file’s SHA-256 digest with a trusted reference
 independent of the mirror, such as the author’s release notes. For immutable releases that

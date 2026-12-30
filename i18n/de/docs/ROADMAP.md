@@ -14,7 +14,7 @@
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 läuft unter <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. In jeder Phase verbessern wir die Leistung, die Stabilität und die Oberfläche des Launchers. Weitere Plattformen sind geplant. Termine stehen noch nicht fest.
+Am 31. Dezember 2026 erschien mit <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 die erste Version für <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Diese Version unterstützt das Offline-Spiel. Wir arbeiten weiter an Leistung, Stabilität und der Bedienung des Launchers. Für andere Plattformen stehen noch keine Veröffentlichungstermine fest.
 
 [🗺️ Plattformen](#reihenfolge-der-plattformen) · [🌐 Mehrspielermodus](#mehrspielermodus) · [Testverlauf](../CHANGELOG.md#testergebnisse)
 
@@ -119,7 +119,7 @@ Nach der Aufwärmphase der Shader dieselbe Strecke wiederholen. Das 99. Perzenti
 
 Auf den vom Entwickler getesteten Controllern funktionierte die Vibration. Je nach Hersteller, Modell, Hardwareversion, Treiber und Verbindungsart kann die Vibration unterschiedlich ausfallen.
 
-[Nachweise und Kontext](PLAYER.md#steuerung-in-der-testversion) · [Verwandte Aufgabe 1](#1-paket-für-windows-x64-überprüfen)
+[Nachweise und Kontext](PLAYER.md#steuerung-in-version-001) · [Verwandte Aufgabe 1](#1-paket-für-windows-x64-überprüfen)
 
 ### 6 Spiel für jede Region vollständig durchspielen
 
@@ -181,13 +181,13 @@ Nach Abschluss der Phase für <picture><img src="../../../docs/nintendoswitch-mi
 
 [Vorherige Aufgabe 9](#9-die-ursprüngliche-nintendo-switch-prüfen)
 
-## Vor der Veröffentlichung
+## Checkliste für jede Veröffentlichung
 
 ### 10 Vertriebsrechte und Paketinhalt prüfen
 
 **Noch zu prüfen** · Veröffentlichung
 
-**Reclassified 0.0.1 · Windows x64** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)<br>Die Testversion enthält bereits aus dem Spielcode kompilierte Programme und Vorschauinhalte. Die Spieleinrichtung bereitet lokale Daten für die gewählte Ausgabe vor. Sie erstellt die Programme nicht. Für die Veröffentlichung ist ein separates Paket erforderlich.
+**Reclassified 0.0.1 · Windows x64** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)<br>Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren.
 
 Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellcodes und Auswirkungen auf den Datenschutz prüfen. Auf einem frisch eingerichteten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-PC ausschließlich das vorgesehene Paket, die eigene Spielkopie und die eigene Systemsoftware des Spielers verwenden. Ohne Zugriff auf die Entwicklungsordner den ersten Start, die Profilerstellung, die Vorbereitung, den Start über „Spielen“ und die Rückkehr zum Launcher testen.
 

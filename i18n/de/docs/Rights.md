@@ -32,7 +32,7 @@
 | ZIP-Archiv des Repositorys | Dokumentation, Markenauftritt des Projekts, Hinweise, Vorlagen und Prüfungen der Dokumentation | Prüfe für jeden Bestandteil, den du weiterverwenden möchtest, wem die Rechte gehören und welche Bedingungen gelten. |
 | Originalspiel, Updates und <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita-Systemsoftware | Verwende dein eigenes rechtmäßig erworbenes Exemplar und die [unveränderte offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware](Installation.md#4-systemsoftware-einrichten). Angestrebt ist die Unterstützung für 3.74 oder neuer. Dieser Build akzeptiert nur 3.74. | Nimm diese Dateien, Schlüssel und persönlichen Sicherungen weder in öffentliche Meldungen noch in Downloads auf. |
 | Arbeitskopien und Shader-Caches | Lokale Vorbereitung und Prüfung | Lass Arbeitsverzeichnisse aus deinen Beiträgen heraus. |
-| Windows x64 · 0.0.1 | [Versionen](https://github.com/VasyanVC/Reclassified/releases) | Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist. |
+| Windows x64 · 0.0.1 · 31. Dezember 2026 | [Versionen](https://github.com/VasyanVC/Reclassified/releases) | Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist. |
 | Komponenten Dritter | Es gelten die jeweiligen eigenen Hinweise | Prüfe Version und Lizenz der tatsächlich verwendeten Komponente einschließlich etwaiger Änderungen. |
 
 ## Code und Ressourcen

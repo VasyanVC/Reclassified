@@ -25,7 +25,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 **Version portable 0.0.1** · La version portable inclut <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> et <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Si la fenêtre reste vide, vérifiez que le dossier <code>App</code> est présent et extrayez à nouveau l’archive dans un autre dossier. Le jeu nécessite un pilote <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> fourni par le fabricant de votre carte graphique ou de votre PC.
 
-📦 [Installation](docs/Installation.md) · 👤 [Transférer un profil](docs/Profiles.md)
+📦 [Installation](docs/Installation.md) · 👤 [Transférer un profil](docs/Profiles.md) · [Configuration requise](docs/Installation.md#configuration) · [Logiciel système](docs/Installation.md#4-configurer-le-logiciel-système) · [Recherche dans le lanceur](docs/PLAYER.md#rechercher-dans-le-guide-du-lanceur)
 
 | Quel problème avez-vous rencontré ? | Premiers pas |
 | --- | --- |
@@ -35,6 +35,14 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 | Un bouton se comporte de façon inattendue | [Entrées en double ou indications qui changent](#entrées-en-double-et-changements-dindications-de-touches) · [Détection de la manette](#vérifier-les-entrées) |
 | Le son est absent ou décalé | [Dialogues, vidéos et coupures de son](#son-et-vidéos) · [Correction du décalage audio](docs/PLAYER.md#correction-du-décalage-audio) |
 | Une partie de ma progression semble avoir disparu | [Vérifier le profil avant de sauvegarder à nouveau](docs/Profiles.md#progression-manquante) |
+
+| Périphériques | Fonctionnement du mode « Automatique » |
+| --- | --- |
+| 🖥️ [Affichage](docs/PLAYER.md#affichage-fréquence-dimages-et-champ-de-vision) | Le jeu suit l’écran principal de <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🔊 [Son](docs/PLAYER.md#audio-échantillons-et-synchronisation) | Le jeu utilise la sortie audio par défaut de <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🎮 [Commandes](docs/PLAYER.md#commandes) | Le jeu passe du clavier et de la souris à la manette et inversement selon vos actions. |
+
+Pour conserver un écran ou une sortie audio en particulier, sélectionnez son nom.
 
 ## Trouver une réponse
 
@@ -93,7 +101,7 @@ Le bouton se déverrouille quand le lanceur a reconnu le jeu et le logiciel syst
 | --- | --- | --- |
 | La configuration du jeu est incomplète | Vérifiez d’un côté le [jeu de base et son éventuel correctif](docs/Installation.md#3-importer-le-jeu), de l’autre le [logiciel système](docs/Installation.md#4-configurer-le-logiciel-système). Après avoir ajouté des fichiers ou choisi une langue, sélectionnez « Vérifier et appliquer ». Si aucune modification n’est en attente, choisissez « Vérifier ». | Indiquez quel voyant signale un échec. Pour une importation, précisez le format, les identifiants des titres et l’espace libre sur les disques qui hébergent les fichiers temporaires et la bibliothèque. |
 | Le lanceur ne peut pas confirmer le résultat | Attendez l’actualisation de l’état. Vérifiez [le profil actif et la sélection enregistrée](docs/Profiles.md#reprendre-la-configuration-du-profil) avant de répéter l’action. | Si la même étape vous bloque à nouveau, signalez la dernière action et le message que vous avez vu. |
-| Le dossier du logiciel système existe, mais la configuration demande toujours un fichier PUP | [Réinstallez le logiciel depuis <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony ou sélectionnez le fichier PUP 3.74 d’origine](docs/Installation.md#4-configurer-le-logiciel-système). Le lanceur vérifie trois fichiers indispensables dans le dossier d’installation. | Conservez le dossier existant. Indiquez la version du lanceur, la méthode utilisée et le message affiché. N’incluez aucun chemin local. |
+| Le dossier du logiciel système existe, mais la configuration demande toujours un fichier PUP | [Réinstallez le logiciel depuis <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony ou sélectionnez le fichier PUP 3.74 d’origine](docs/Installation.md#4-configurer-le-logiciel-système). Le lanceur vérifie trois fichiers indispensables dans le dossier d’installation. | Pour la <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a>, choisissez le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> pour installer automatiquement la version 3.74, sélectionnez un fichier PUP d’origine ou indiquez un dossier système 3.74 déjà préparé. Le lanceur vérifie la taille et l’empreinte SHA-256 du PUP ou les trois fichiers requis dans le dossier. Les autres versions ne sont pas encore prises en charge. |
 | La configuration est terminée et la préparation des shaders est disponible | Lancez la préparation des shaders. Un [changement de pilote ou d’édition](docs/Installation.md#mises-à-jour) peut nécessiter un nouveau passage. | Notez le GPU, le pilote et le dernier niveau de progression affiché. |
 | La préparation des shaders est en cours et son bouton est désactivé | Attendez la fin de la préparation en cours. Le bouton reste désactivé pendant toute l’opération. | Si la progression s'arrête, indiquez combien de temps l'affichage est resté inchangé et si le lanceur a répondu. |
 | <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows signale l'erreur 183 pendant la préparation | Vérifiez si la bibliothèque récemment déplacée ou le disque externe est accessible. Conservez les fichiers et les liens vers les dossiers existants. Une cible manquante pour un dossier de captures facultatif ne devrait plus bloquer le bouton « Jouer ». | [Signalez le problème de configuration](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) sous « Shader preparation ». Indiquez le code d’erreur et la dernière étape réussie. Masquez les chemins personnels. |
@@ -108,7 +116,7 @@ Si vous avez accès à Issues, ouvrez « Issues → New issue → Game setup and
 
 | Ce que vous avez observé | Points à vérifier ou à signaler | Où signaler le problème |
 | --- | --- | --- |
-| 🪟 Le lanceur s'ouvre mais ses menus n'apparaissent jamais | Vérifiez les [prérequis de <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#configuration). Précisez si des commandes du lanceur sont apparues. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 🪟 Le lanceur s'ouvre mais ses menus n'apparaissent jamais | Extrayez l’intégralité du ZIP dans un nouveau dossier. Vérifiez que le dossier App se trouve à côté de <code>Reclassified.exe</code>. [<picture><img src="../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#configuration) est inclus. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | 📂 <picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ signale des fichiers manquants ou les profils ne se chargent plus après un déplacement | Repartez de l’installation complète d’origine. Le dossier de prévisualisation seul ne suffit pas pour charger un profil de joueur. Conservez vos profils et vos sauvegardes en l’état. Précisez quel dossier vous avez déplacé sans divulguer de chemin personnel. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ Le bouton « Jouer » était disponible, mais aucune fenêtre de jeu n’est apparue | Notez le dernier message sous « Jouer » et précisez si le lanceur est resté ouvert ou s’il est réapparu. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 La fenêtre du jeu reste noire, mais le son continue ou le menu réagit encore aux commandes | Décrivez ce que vous entendiez, précisez si une image est apparue à un moment donné et indiquez le GPU et le mode d’affichage utilisés. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
@@ -135,7 +143,7 @@ Utilisez un profil de test distinct si vous devez modifier une configuration qui
 
 Si l’action fonctionne mais que le symbole est incorrect, choisissez « Controls and device report ». Si la bonne icône est tronquée ou mal placée, choisissez « Graphics or HUD defect ». Si une version antérieure fonctionnait, remplissez un seul formulaire « Regression after an update » et précisez les commandes utilisées.
 
-[Réglages des commandes](docs/PLAYER.md#commandes) · [Périphériques vérifiés](docs/PLAYER.md#commandes-de-la-version-de-test) · [Index des réglages](docs/Settings.csv)
+[Réglages des commandes](docs/PLAYER.md#commandes) · [Périphériques vérifiés](docs/PLAYER.md#commandes-de-la-version-001) · [Index des réglages](docs/Settings.csv)
 
 ### Entrées en double et changements d’indications de touches
 
@@ -275,19 +283,22 @@ Rédigez votre message en anglais. Excluez les informations privées, les fichie
 [Comptes et vie privée](#comptes-vie-privée-et-données-locales) · [Mises à jour et vérification des fichiers](#mises-à-jour-signatures-et-fichiers-des-versions-publiées)
 
 **Puis-je télécharger Reclassified ou le compiler à partir du code source ?**
-**Reclassified 0.0.1 · Windows x64** · [Versions](https://github.com/VasyanVC/Reclassified/releases)
+**Reclassified 0.0.1 · 31 décembre 2026 · Windows x64** · [Versions](https://github.com/VasyanVC/Reclassified/releases)
 
-La version de test contient déjà les exécutables compilés à partir du code du jeu et des aperçus. La configuration prépare les données locales de l’édition choisie sans compiler les exécutables. Un paquet distinct est nécessaire pour la distribution.
+Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu. Attendez la fin de l’importation. Si le lanceur vous le demande, préparez les shaders pour votre carte graphique, puis sélectionnez « Jouer ».
+
+Prévoyez de la place pour le jeu extrait, la mise à jour, le logiciel système, le cache des shaders et les profils. Vérifiez l’espace libre avant l’extraction, car l’archive et les fichiers extraits peuvent coexister pendant l’importation.
 
 <details><summary>📦 J’ai une archive ZIP. Que contient-elle ?</summary>
 
 | Origine de l’archive | Contenu | Utilisation |
 | --- | --- | --- |
+| <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> → Assets | 📦 **[Version portable 0.0.1](docs/Installation.md#premier-lancement)**<br><code>Reclassified-0.0.1-Windows-x64.zip</code> | Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez <code>Reclassified.exe</code> à côté du dossier <code>App</code>. |
 | **Code → Download ZIP** | Un instantané de ce dépôt | Ouvrez l’[index des guides](docs/README.md). L’archive ne contient aucun programme d’installation du jeu. |
 | Artefact **Actions** nommé `Reclassified-setup-…` | Liste de contrôle hors ligne, index des réglages, brouillon de signalement et manifeste des sommes de contrôle | [Vérifiez les fichiers de la liste de contrôle](docs/Setup.md#créer-une-liste-de-contrôle-unique) avant de les modifier. |
 | **Exportation du profil** depuis le lanceur | Données personnelles du joueur | Conservez ces données en lieu privé. Découvrez [comment transférer un profil](docs/Profiles.md#transférer-un-profil-vers-un-autre-pc). |
 
-Aucune de ces archives ne contient de version jouable. Si vous ne pouvez pas identifier une archive ZIP, ne l’importez ni comme jeu ni comme profil.
+Si vous ne pouvez pas identifier une archive ZIP, ne l’importez ni comme jeu ni comme profil.
 
 </details>
 
@@ -304,7 +315,7 @@ Le lanceur utilise des profils locaux. Après la configuration, vous pouvez joue
 Oui. L’extrait vocal est en russe dans l’interface russe et en anglais dans les sept autres langues. Les dialogues entendus en jeu dépendent de l’édition et de la langue choisies pour le jeu. Quand vous appliquez une langue dans « Préparer le jeu », elle s’applique aussi au lanceur et à la superposition. Dans le menu du profil, vous pouvez ensuite changer la langue commune au lanceur et à la superposition sans modifier celle du jeu.
 
 **Pourquoi six exécutables pour huit combinaisons ?**
-En version 1.00, chacune des quatre éditions utilise un exécutable distinct. En 1.02, l’édition <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine possède son propre exécutable. Les trois autres partagent le même exécutable et utilisent chacune leurs données régionales.
+En version 1.00, chacune des quatre éditions utilise un exécutable distinct. En 1.02, l’édition <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine possède son propre exécutable. Les trois autres partagent le même exécutable et utilisent chacune leurs données régionales. Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu.
 
 **La modification du HUD affecte-t-elle mes sauvegardes ?**
 Un préréglage modifie la disposition des éléments. Choisir une autre scène dans l’éditeur ne lance aucune mission et ne change pas les missions débloquées.
@@ -356,7 +367,7 @@ Avant de partager un enregistrement, vérifiez l’en-tête de la superposition 
 
 **Recherche de nouvelles versions.** Si le paquet indique un dépôt de publication, le lanceur peut interroger [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) au démarrage pour connaître la dernière version. La comparaison se fait localement. La requête ne contient ni fichiers de profil, ni archive du jeu, ni statistiques de jeu. Si aucun dépôt n’est configuré, le lanceur utilise les informations de version locales.
 
-**Téléchargement à la demande.** Le bouton « Télécharger » établit une connexion au site web et au serveur de mises à jour de <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Avant d’installer la mise à jour 3.74 téléchargée, le lanceur vérifie sa taille totale et son empreinte [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final). En cas d’écart, il rejette le fichier. Vous pouvez vérifier votre propre fichier PUP compatible hors ligne.
+Le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> nécessite une connexion Internet. La vérification d’un PUP d’origine ou d’un dossier 3.74 déjà préparé fonctionne hors ligne.
 
 **Services tiers.** Les guides externes et les pages des projets s’ouvrent dans le navigateur à votre demande. Le site peut recevoir votre adresse réseau et les en-têtes techniques de la requête. Ses règles s’appliquent à ces échanges. Ces données sont distinctes de vos statistiques de combat locales.
 
@@ -364,7 +375,15 @@ Le menu du profil indique la version installée de <a href="https://github.com/V
 
 ### Certificats, signatures numériques et vérification des fichiers
 
-**Signature de l’éditeur.** Dans la version examinée, les fichiers `Launcher.exe`, `LauncherShell.exe` et `game_cascade.exe` n’avaient pas de signature [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode). <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows peut indiquer que l’éditeur est inconnu. Un nom de fichier, un logo ou un numéro de version ne suffit pas à établir la provenance d’un fichier.
+<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> peut indiquer que l’éditeur est inconnu. Le nom et le logo ne suffisent pas à établir l’origine du fichier.
+
+Dans <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, ouvrez <picture><img src="../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell dans le dossier du ZIP et exécutez la commande ci-dessous. Comparez le résultat à la valeur SHA-256 de ce fichier sur <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. En cas de différence, n’exécutez aucun fichier.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'
+```
+
+**SHA-256** · `eb103fd4f99133c4b29de535daef209ed24b2bf9360f41d11829624bc3a0685b`
 
 **Prochaines versions.** Si une prochaine version est signée, ouvrez les propriétés du fichier dans <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et vérifiez le signataire et la validité de la signature sous « Signatures numériques ». Si une empreinte [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) est publiée, comparez-la à celle du fichier téléchargé pour cette même version. En cas d’écart, interrompez l’installation.
 
@@ -372,7 +391,7 @@ Le menu du profil indique la version installée de <a href="https://github.com/V
 
 ### Versions publiées, code source et lanceurs tiers
 
-Sur <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, vérifiez si un ZIP pour <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 est disponible sous Assets. Les archives Source code contiennent uniquement les fichiers du dépôt. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+Dans <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choisissez <code>Reclassified-0.0.1-Windows-x64.zip</code> sous Assets. Les archives Source code ne contiennent pas le lanceur. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **Vérifier un téléchargement.** Comparez l’empreinte [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) du fichier téléchargé à une référence fiable et indépendante du site miroir, comme les notes de version de l’auteur. Pour les versions immuables compatibles avec la vérification des versions de [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), suivez la procédure indiquée en lien. Des empreintes identiques confirment que les fichiers sont les mêmes, sans garantir leur sécurité ni leur statut juridique.
 

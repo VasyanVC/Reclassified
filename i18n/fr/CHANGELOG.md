@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#premiers-pas"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tous les guides</a> › <a href="docs/README.md#tests">📊 Tests</a></sub></p>
 
+## 2026-12-31
+
 **Nouveautés · 0.0.1** · [Versions](https://github.com/VasyanVC/Reclassified/releases)
 
-Créez un profil avec des préréglages pour l’affichage, les graphismes, le son, les commandes et le HUD. Vérifiez-les un à un ou passez directement à la préparation du jeu. Préparez les fichiers et les shaders, puis jouez hors ligne. Le lanceur propose huit langues et conserve les profils et les sauvegardes dans le dossier Data par défaut.
+La première version de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> pour <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, la 0.0.1, est sortie le 31 décembre 2026. Créez un profil avec des préréglages pour l’affichage, les graphismes, le son, les commandes et le HUD. Vérifiez-les un à un ou passez directement à la préparation du jeu. Préparez les fichiers et les shaders, puis jouez hors ligne. Le lanceur propose huit langues et conserve les profils et les sauvegardes dans le dossier Data par défaut.
+
+**Version 0.0.1** · [Nouveautés sur PC](../../docs/guide/fr.md#différences-entre-la-version-pc-et-le-jeu-original-sur-ps-vita) · [Quel ZIP choisir ?](../../docs/guide/fr.md#versions-publiées-code-source-et-lanceurs-tiers) · [Vérifier le SHA-256](../../docs/guide/fr.md#certificats-signatures-numériques-et-vérification-des-fichiers)
+
+🛠️ **Démarrage rapide**
+
+- Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu.
+- Pour la <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a>, choisissez le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> pour installer automatiquement la version 3.74, sélectionnez un fichier PUP d’origine ou indiquez un dossier système 3.74 déjà préparé. Le lanceur vérifie la taille et l’empreinte SHA-256 du PUP ou les trois fichiers requis dans le dossier. Les autres versions ne sont pas encore prises en charge.
+- Pour importer le jeu et sa mise à jour ensemble, sélectionnez le dossier contenant <code>app0</code> et <code>patch0</code>. Les deux doivent avoir le même identifiant de jeu (Title ID). Pour la version 1.00, <code>app0</code> suffit. L’entraînement nécessite la mise à jour 1.02.
+- Attendez la fin de l’importation. Si le lanceur vous le demande, préparez les shaders pour votre carte graphique, puis sélectionnez « Jouer ».
+
+<sub>Résultats d’une version précédente. Les essais de démarrage de cette version sont consignés séparément.</sub>
 
 Sur le PC de test sous Windows, nous avons vérifié l’extraction, l’intégrité des fichiers, la création du profil, les deux parcours de configuration et le lancement hors ligne. Il reste à tester un PC doté de 8 Go de RAM avec une installation propre.
 
@@ -98,11 +111,11 @@ Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et
 - Le lanceur a bien repris le raccourci de la superposition modifié en jeu.
 - Les indications au clavier et à la manette correspondent au raccourci enregistré. Le volume général est désormais réglé par défaut à 100 % pour les nouvelles configurations. Les valeurs déjà choisies sont conservées.
 - Le test du lanceur en mode compact a porté sur la saisie et la restauration des raccourcis, l’affichage des trophées et la navigation. Les tests logiciels ont vérifié 26 emplacements de boutons de la manette ainsi que les gâchettes. Ils ne mesurent ni les vibrations physiques ni la détection des mouvements.
-- Les six environnements d’exécution compilés correspondaient aux fichiers inclus dans les paquets. Ces contrôles n’étendent pas les tests de missions aux autres éditions.
+- Résultats d’une version précédente. Les essais de démarrage de cette version sont consignés séparément. Les six environnements d’exécution compilés correspondaient aux fichiers inclus dans les paquets. Ces contrôles n’étendent pas les tests de missions aux autres éditions.
 
 ## 2026-12-14
 
-- **Intégrité des paquets** — les six exécutables <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows correspondaient aux fichiers issus de la compilation. Chaque édition dispose de son propre exécutable pour la version 1.00. Deux exécutables couvrent la version 1.02 des quatre éditions, l’un pour les <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;États-Unis et l’autre pour les trois éditions restantes.
+- Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu.
 - **Opération 1** — test de PCSB00232 1.02 avec un profil isolé. Vérification du clavier, de la souris, du raccourci de la superposition et des changements d’affichage.
 - **Conservation des réglages du profil** — vérification du champ de vision, du volume et du mode d’affichage dans le lanceur et dans le jeu après redémarrage.
 - **Son** — enregistrement de la sortie audio de <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows en coupant séparément les dialogues, les effets et la musique du menu. La qualité d’écoute subjective reste à évaluer.

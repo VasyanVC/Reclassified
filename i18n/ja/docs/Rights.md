@@ -32,7 +32,7 @@
 | リポジトリの ZIP | ドキュメント、プロジェクトのブランド素材、権利表記、テンプレート、ドキュメントの検証ツール | 再利用する項目ごとに権利者と利用条件を確認します。 |
 | 原作ゲーム、更新データ、<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のシステムソフトウェア | ご自身で正規に購入したゲームと、[改変されていない <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita の公式システムソフトウェア](Installation.md#4-システムソフトウェアを設定する)を使用してください。3.74 以降への対応を目指していますが、このビルドで使用できるのは 3.74 のみです。 | これらのファイル、キー、個人用バックアップを公開の報告やダウンロード用の配布物に含めないでください。 |
 | 作業コピーとシェーダーキャッシュ | 手元での準備とテスト | 変更を提出するときは作業用フォルダーを含めないでください。 |
-| Windows x64 · 0.0.1 | [リリース](https://github.com/VasyanVC/Reclassified/releases) | リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 |
+| Windows x64 · 0.0.1 · 2026年12月31日 | [リリース](https://github.com/VasyanVC/Reclassified/releases) | リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 |
 | サードパーティのコンポーネント | 各コンポーネントの権利表記に従います | 変更箇所も含め、実際に使用したコンポーネントのバージョンとライセンスを確認してください。 |
 
 ## コードと素材

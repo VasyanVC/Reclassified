@@ -31,7 +31,7 @@ When preparing a documentation pull request, use relative links and keep the sum
 
 ## Confirm a bug without writing code
 
-**Portable build 0.0.1** · Compare a first launch in a new folder with a second launch using the same profile. After moving the folder, check that your language, avatar and game progress are intact.
+**Portable build 0.0.1 · December 31, 2026** · Compare a first launch in a new folder with a second launch using the same profile. After moving the folder, check that your language, avatar and game progress are intact.
 
 📦 [Installation steps](docs/Installation.md) · 🛟 [Startup help](SUPPORT.md)
 

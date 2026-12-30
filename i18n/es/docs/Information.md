@@ -6,6 +6,8 @@
 
 📚 [Guía completa](../../../docs/guide/es.md)
 
+**Versión 0.0.1** · [Novedades en PC](../../../docs/guide/es.md#diferencias-entre-la-versión-para-pc-y-la-original-de-ps-vita) · [Qué ZIP descargar](../../../docs/guide/es.md#versiones-publicadas-código-fuente-y-lanzadores-de-terceros) · [Verificar SHA-256](../../../docs/guide/es.md#certificados-firmas-digitales-y-verificación-de-archivos)
+
 Abre Información en la pantalla de inicio. Las diez secciones siguientes aparecen en el mismo orden que en el lanzador. Elige un tema para abrir la guía correspondiente a la versión. El lanzador ofrece los mismos temas en inglés, francés, alemán, italiano, japonés, polaco, ruso y español.
 
 **Búsqueda sin conexión** · Escribe unas palabras en el lanzador. Pulsa <kbd>Enter</kbd> para ir a la siguiente coincidencia o <kbd>Shift</kbd> + <kbd>Enter</kbd> para volver a la anterior. Para abrir las páginas externas necesitas conexión.
@@ -22,7 +24,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Resumen y primeros pasos
 
-<sub>🚀 <a href="../../../docs/guide/es.md#01-resumen-y-primeros-pasos">01 Resumen y primeros pasos</a> · [Leer esta sección en texto sin formato](Information.txt#L64)</sub>
+<sub>🚀 <a href="../../../docs/guide/es.md#01-resumen-y-primeros-pasos">01 Resumen y primeros pasos</a> · [Leer esta sección en texto sin formato](Information.txt#L66)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -33,7 +35,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>🖥️ <a href="../../../docs/guide/es.md#02-compatibilidad-y-rendimiento">02 Compatibilidad y rendimiento</a> · [Leer esta sección en texto sin formato](Information.txt#L207)</sub>
+<sub>🖥️ <a href="../../../docs/guide/es.md#02-compatibilidad-y-rendimiento">02 Compatibilidad y rendimiento</a> · [Leer esta sección en texto sin formato](Information.txt#L209)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -46,7 +48,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>📦 <a href="../../../docs/guide/es.md#03-configuración-e-inicio">03 Configuración e inicio</a> · [Leer esta sección en texto sin formato](Information.txt#L342)</sub>
+<sub>📦 <a href="../../../docs/guide/es.md#03-configuración-e-inicio">03 Configuración e inicio</a> · [Leer esta sección en texto sin formato](Information.txt#L345)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -68,7 +70,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L731)</sub>
+<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L740)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +87,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1034)</sub>
+<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1042)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +100,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1151)</sub>
+<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1159)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +116,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1364)</sub>
+<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1372)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +124,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1464)</sub>
+<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1472)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +145,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1760)</sub>
+<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1769)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +175,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2378)</sub>
+<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2385)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

@@ -14,7 +14,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 funziona su <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. In ogni fase continueremo a migliorare le prestazioni, la stabilità e l’interfaccia del launcher. Sono previste altre piattaforme. Le date di uscita non sono ancora state fissate.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, la prima versione per <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, è uscita il 31 dicembre 2026. Questa versione permette di giocare offline. Continueremo a migliorare le prestazioni, la stabilità e l’interfaccia del launcher. Le date di uscita sulle altre piattaforme non sono ancora state fissate.
 
 [🗺️ Piattaforme](#ordine-di-sviluppo-per-piattaforma) · [🌐 Multigiocatore](#multigiocatore) · [Cronologia dei test](../CHANGELOG.md#risultati-dei-test)
 
@@ -119,7 +119,7 @@ Ripeti lo stesso percorso dopo il preriscaldamento degli shader. Misura il 99º 
 
 La vibrazione ha funzionato sui controller provati dallo sviluppatore. La risposta può variare in base al produttore, al modello e alla revisione del controller, al driver e al tipo di connessione.
 
-[Riscontri e contesto](PLAYER.md#comandi-nella-versione-di-prova) · [Attività correlata 1](#1-verificare-il-pacchetto-per-windows-x64)
+[Riscontri e contesto](PLAYER.md#comandi-nella-versione-001) · [Attività correlata 1](#1-verificare-il-pacchetto-per-windows-x64)
 
 ### 6 Completare il gioco per ogni regione
 
@@ -181,13 +181,13 @@ Potremmo valutare un porting per <picture><img src="../../../docs/wiiu-mini.svg"
 
 [Attività precedente 9](#9-valutare-la-nintendo-switch-originale)
 
-## Prima della pubblicazione
+## Controlli prima di ogni rilascio
 
 ### 10 Verificare i diritti di distribuzione e il contenuto del pacchetto
 
 **Da verificare** · Pubblicazione
 
-**Reclassified 0.0.1 · Windows x64** · [Versioni](https://github.com/VasyanVC/Reclassified/releases)<br>La versione di prova contiene già gli eseguibili compilati dal codice del gioco e le anteprime. La configurazione prepara i dati locali dell’edizione selezionata senza compilare gli eseguibili. Per la distribuzione occorre un pacchetto separato.
+**Reclassified 0.0.1 · Windows x64** · [Versioni](https://github.com/VasyanVC/Reclassified/releases)<br>Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
 
 Verifica la provenienza di ogni file, la licenza, i requisiti relativi al codice sorgente e le implicazioni per la privacy. Su un PC con un’installazione pulita di <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, usa solo la distribuzione proposta, il gioco e il software di sistema del giocatore. Senza accedere alle cartelle di sviluppo, verifica il primo avvio, la creazione del profilo, la preparazione, il pulsante Gioca e il ritorno al launcher.
 

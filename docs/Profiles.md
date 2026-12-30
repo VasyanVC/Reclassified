@@ -63,7 +63,7 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 
 ## Move to another PC
 
-**Portable build 0.0.1** · By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.
+**Portable build 0.0.1 · December 31, 2026** · By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.
 
 📦 [Installation steps](Installation.md) · 🛟 [Startup help](../SUPPORT.md)
 

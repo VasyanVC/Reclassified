@@ -18,11 +18,11 @@
 
 <sub>このページでは <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows のバージョン 0.0.1について説明します。今後の移植予定は[プラットフォーム別のロードマップ](ROADMAP.md#プラットフォーム別の開発順序)を参照してください。</sub>
 
-テスト版には、ゲームのコードからコンパイルした実行ファイルとプレビュー用の素材が含まれています。ゲームの準備では、選択したエディションのデータをローカルで処理します。実行ファイルのコンパイルは行いません。公開には別途配布用のパッケージが必要です。
+ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。
 
 ## 起動の流れ
 
-開発者はあらかじめゲームコードを変換し、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用の実行ファイルをビルドします。ランチャーはタイトル ID とゲームのバージョンに合ったランタイムを選びます。[システムソフトウェアの対応目標](Installation.md#4-システムソフトウェアを設定する)は 3.74 以降です。バージョンごとに <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の元ファイルを検証する必要があります。このビルドでは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の 3.74 用 PUP のみ使用できます。ランチャーはお使いの PC でグラフィックスパイプラインを準備します。
+ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。 [システムソフトウェアの対応目標](Installation.md#4-システムソフトウェアを設定する)は 3.74 以降です。バージョンごとに <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の元ファイルを検証する必要があります。このビルドでは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の 3.74 用 PUP のみ使用できます。ランチャーはお使いの PC でグラフィックスパイプラインを準備します。
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["プレイヤー側でのセットアップ"]
         C["ゲーム本編とパッチを確認"] --> D["対応するランタイムを選択"]
-        D --> E["現行版：公式の 3.74 PUP ファイルを検証"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["グラフィックスパイプラインを準備"]
         F --> G["ローカルプロフィールで起動"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## 起動の流れを順に追う
 
-**📦 ポータブル版 0.0.1 · テスト版**
+**📦 バージョン 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 2026年12月31日**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ flowchart TD
 
 | 段階 | 処理内容 | 確認項目 |
 | --- | --- | --- |
-| 開発者側でのビルド | ゲームの機械語命令を事前に変換し、ランタイムとともにコンパイルします。 | [ビルドの構成要素](Projects.md#reclassified-が使用する技術) |
-| エディションの選択 | ランチャーはタイトル ID とバージョンに応じて、同梱の 6 つのランタイムから 1 つを選びます。 | [検証済みの 8 つのパッケージ](Editions.md) |
+| **クイックスタート** | ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 | [ビルドの構成要素](Projects.md#reclassified-が使用する技術) |
+| エディションの選択 | ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。 | [1.00 · 1.02](Editions.md) |
 | PC 上での準備 | ゲームファイルとシステムソフトウェアは別々に検証されます。 | [インポートとファームウェア](Installation.md) |
 | グラフィックの準備 | 準備が必要なパイプラインは選択したグラフィック設定によって決まります。 | [シェーダーキャッシュ](#シェーダーの準備) |
 | ゲームプレイ | ランタイムがゲームからの呼び出しを処理し、描画コマンドを送信します。 | [フレーム時間とメモリ](Performance.md) |
 
 ## 自分の PC でコンパイルされるのは何ですか？
 
-ランチャーがお使いの GPU 向けにグラフィックスパイプラインを準備します。ゲームコードはすでにコンパイルされています。ドライバーの更新後に準備が再び始まった場合は、ゲームを再インポートする前に[シェーダーの準備状況](Installation.md#更新)を確認してください。
+GPU の交換やドライバーの更新後は、シェーダーの準備状況を確認してください。
 
 | 質問 | 回答 |
 | --- | --- |
 | 静的再コンパイラとは何ですか？ | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita の CPU 命令を C 言語に変換する [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ のツール](https://github.com/TheLostPantheon/nativ)です。 |
-| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified とは何ですか？ | 静的再コンパイルを使って特定のゲームを移植したものです。ランチャーがお持ちの[エディションとバージョン](Setup.md#手持ちのエディションを選ぶ)に対応するビルド済みの実行ファイルを選びます。 |
+| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified とは何ですか？ | ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 |
 | このリポジトリからゲームをコンパイルできますか？ | このリポジトリにあるのはドキュメントとプロジェクトの資料だけです。実行ファイルも、ソースからのビルドに必要なキットも含まれていません。 |
 
 <details><summary>🔎 具体例 · ゲームの更新データをインストールすると何が変わりますか？</summary>
@@ -79,7 +79,7 @@ flowchart TD
 | ゲーム本編のみ | PCSE00097 のバージョン 1.00 用ランタイム | [ゲーム本編](Setup.md#pcse00097-100) |
 | 本編に対応する更新データ 1.02 を適用済み | <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版のバージョン 1.02 用ランタイム | [更新後のゲーム](Setup.md#pcse00097-102) |
 
-両方のランタイムは開発者がすでにコンパイルしています。ランチャーがシェーダーの再準備を求めた場合、それはお使いの PC での描画に関する処理です。ゲームの実行ファイルをビルドし直すわけではありません。[他のエディション間でのランタイムの共用](Editions.md#表の見方)についてもご覧ください。
+インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
 
 </details>
 
@@ -87,7 +87,7 @@ flowchart TD
 
 1. <strong>変換対象の選択。</strong>タイトル ID とバージョンで、各テストに使用するゲームの実行ファイルを特定します。
 2. <strong>静的変換。</strong>ツールチェーンが <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM と Thumb のコードをあらかじめ C 言語に変換します。
-3. <strong>ホスト向けのコンパイル。</strong>コンパイラが <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 用のネイティブコードを生成します。パッケージの検証では、生成した結果をテスト用パッケージの実行ファイルと比較します。
+3. **クイックスタート** · GPU の交換やドライバーの更新後は、シェーダーの準備状況を確認してください。
 
 ## プレイ中
 
@@ -113,7 +113,7 @@ flowchart TD
 | 「情報」を検索する、またはプロフィールを表示する | <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 の画面は PC 上のコンテンツを読み込みます。 |
 | オフラインでプレイする | 設定、セーブデータ、ローカルの記録は使用中のプロフィールごとに PC に保存されます。 |
 | [支援者一覧](Projects.md#支援者一覧)を更新する | ランチャーはサインインせずに <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub から公開 JSON ファイルを読み込み、最後に正常に取得した一覧を PC に保管します。 |
-| システムソフトウェアをダウンロード | 「ダウンロード」を選ぶとランチャーが <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony に接続し、取得したファイルをインストール前に検証します。お手持ちの未改変の PUP も指定できます。 |
+| システムソフトウェアをダウンロード | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。 |
 | 更新を確認 | このビルドはインストール済みのバージョンを PC 上で読み取ります。更新用リポジトリが設定されている場合は、ランチャーから <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の最新公開リリースを確認できます。ダウンロードボタンでリリースページがブラウザーに開きます。 |
 | 外部ガイドを開く | 既定のブラウザーが選択したサイトに接続します。 |
 | プロフィールをエクスポートする | ランチャーは指定した保存先に暗号化されていない ZIP を作成します。 |
@@ -184,7 +184,7 @@ PC に保存される一覧には、ニックネーム、[定期購読のプラ�
 
 <p><strong>音声。</strong> <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows が認識した有線または <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth の音声出力機器を選べます。チャンネルのテストや音声の遅延調整のほか、全体、効果音、ボイス、音楽の音量を個別に設定できます。</p>
 
-<p><strong>画面。</strong> モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ 30 FPS を目標にするか、60 FPS を試せます。さらに高い上限も検討中です。</p>
+<p><strong>画面。</strong> モニター、ウィンドウモード、垂直同期、視野角を設定できます。PC 版の初期設定は上限 60 FPS です。オリジナル版と同じ 30 FPS にも切り替えられます。さらに高い上限も検討中です。</p>
 
 <p><strong>色調。</strong> 同じフレームで調整前後の映像を比較できます。明るさ、コントラスト、ガンマ、彩度、色温度、色合い、シャドウ、ハイライトを調整できます。</p>
 

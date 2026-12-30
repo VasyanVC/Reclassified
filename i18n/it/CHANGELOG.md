@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#primi-passi"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tutte le guide</a> › <a href="docs/README.md#test">📊 Test</a></sub></p>
 
+## 2026-12-31
+
 **Novità · 0.0.1** · [Versioni](https://github.com/VasyanVC/Reclassified/releases)
 
-Crea un profilo con impostazioni predefinite per schermo, grafica, audio, comandi e HUD. Controllale una alla volta o passa direttamente alla preparazione del gioco. Prepara i file e gli shader e gioca offline. Il launcher è disponibile in otto lingue e per impostazione predefinita conserva i profili e i salvataggi nella cartella Data.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, la prima versione per <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, è uscita il 31 dicembre 2026. Crea un profilo con impostazioni predefinite per schermo, grafica, audio, comandi e HUD. Controllale una alla volta o passa direttamente alla preparazione del gioco. Prepara i file e gli shader e gioca offline. Il launcher è disponibile in otto lingue e per impostazione predefinita conserva i profili e i salvataggi nella cartella Data.
+
+**Versione 0.0.1** · [Novità su PC](../../docs/guide/it.md#differenze-tra-la-versione-per-pc-e-loriginale-per-ps-vita) · [Quale ZIP scaricare](../../docs/guide/it.md#versioni-pubblicate-codice-sorgente-e-launcher-di-terze-parti) · [Verifica SHA-256](../../docs/guide/it.md#certificati-firme-digitali-e-verifica-dei-file)
+
+🛠️ **Avvio rapido**
+
+- Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
+- Per installare automaticamente il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, scegli l’opzione di download. Puoi anche selezionare un file PUP originale o una cartella di sistema 3.74 già preparata. Il launcher verifica le dimensioni e l’hash SHA-256 del PUP oppure i tre file richiesti nella cartella. Le altre versioni non sono ancora supportate.
+- Per importare insieme il gioco e l’aggiornamento, seleziona la cartella che contiene <code>app0</code> e <code>patch0</code>. Entrambi devono avere lo stesso ID del titolo. Per la versione 1.00 basta <code>app0</code>. Per l’allenamento serve l’aggiornamento 1.02.
+- Attendi la fine dell’importazione. Se richiesto, prepara gli shader per la tua scheda grafica, quindi seleziona «Gioca».
+
+<sub>Risultati di una build precedente. I test di avvio di questa build sono registrati separatamente.</sub>
 
 Sul PC di prova con Windows abbiamo verificato l’estrazione, l’integrità dei file, la creazione del profilo, entrambe le procedure di configurazione e l’avvio offline. Resta da provare un PC con 8 GB di RAM e un’installazione pulita.
 
@@ -98,11 +111,11 @@ Le 30 prove di avvio hanno usato file locali già preparati e profili di prova s
 - Il launcher ha recepito la modifica della scorciatoia dell’overlay effettuata durante la partita.
 - Le indicazioni per tastiera e controller mostrano la scorciatoia salvata. Nelle nuove configurazioni il volume generale predefinito è ora al 100%. I livelli già impostati esplicitamente restano invariati.
 - Nel launcher compatto sono stati verificati l’acquisizione e il ripristino della scorciatoia, la visualizzazione dei trofei e la navigazione. Le prove software degli input hanno verificato 26 posizioni per i pulsanti del controller e i grilletti. Non misurano la vibrazione fisica né il rilevamento del movimento.
-- Tutte e sei le build del runtime corrispondevano alle rispettive copie nel pacchetto. Queste verifiche non estendono ad altre edizioni le prove delle missioni.
+- Risultati di una build precedente. I test di avvio di questa build sono registrati separatamente. Tutte e sei le build del runtime corrispondevano alle rispettive copie nel pacchetto. Queste verifiche non estendono ad altre edizioni le prove delle missioni.
 
 ## 2026-12-14
 
-- **Integrità del pacchetto** — i sei eseguibili per <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows corrispondevano ai rispettivi file prodotti dalla compilazione. Quattro eseguibili distinti coprono la versione 1.00. Per la 1.02 bastano due eseguibili per tutte e quattro le edizioni, uno per gli <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Stati Uniti e uno condiviso dalle altre tre.
+- Il launcher determina la build necessaria in base all’ID e alla versione del gioco.
 - **Operazione 1** — prova di PCSB00232 1.02 con un profilo isolato. Sono stati verificati tastiera e mouse, la scorciatoia dell’overlay e le modifiche alle impostazioni dello schermo.
 - **Persistenza del profilo** — dopo il riavvio sono stati verificati il campo visivo, il volume e la modalità dello schermo nel launcher e nel gioco.
 - **Audio** — l’uscita audio di <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows è stata registrata disattivando separatamente i dialoghi, gli effetti e la musica del menu. Manca una valutazione soggettiva della qualità d’ascolto.

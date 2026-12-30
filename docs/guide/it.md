@@ -24,7 +24,7 @@
 
 <sub>Dalla Russia con amore · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Sostieni il progetto su Boosty</a> · <a href="https://boosty.to/vasyanvc/donate">₽ Donazione una tantum ↗</a></sub>
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> è un progetto non ufficiale e non commerciale basato su <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Grazie alla ricompilazione statica, porta <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> da <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> ad altre piattaforme. La versione attuale funziona su <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. Nel launcher puoi preparare il gioco, creare profili e personalizzare grafica, audio, comandi e HUD.</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> è un progetto non ufficiale e non commerciale basato su <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Grazie alla ricompilazione statica, porta <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> da <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> ad altre piattaforme. La prima versione per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64 (0.0.1) è uscita il 31 dicembre 2026. Nel launcher puoi preparare il gioco, creare profili e personalizzare grafica, audio, comandi e HUD.</p>
 
 <p><a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · Vivo nella Federazione russa&nbsp;<img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / Repubblica di Crimea&nbsp;<img src="../marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / Città eroina di Sebastopoli&nbsp;<img src="../marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/></p>
 
@@ -34,7 +34,7 @@
 
 <p>Rispetto il diritto d’autore e credo che vada sempre tutelato. Per me significa usare i materiali in modo lecito, citare gli autori e rispettare le condizioni delle licenze. Rendere i giochi più accessibili non giustifica mai la violazione dei diritti degli autori.</p>
 
-<p>Porto avanti da solo questo progetto non commerciale. Intendo pubblicare le versioni su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> quando saranno pronte per la distribuzione. Il sostegno su <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> è facoltativo.</p>
+<p>Porto avanti da solo questo progetto senza fini di lucro. Pubblico le versioni e le note di rilascio su <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Il sostegno su <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> è facoltativo.</p>
 
 <p>Sviluppo <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> con l’aiuto di strumenti di IA. Definisco i compiti, verifico i risultati e decido quali modifiche includere.</p>
 
@@ -52,7 +52,9 @@
 
 [👤&nbsp;Profilo e progressi](#06-profilo-e-progressi) · [🛠️&nbsp;Il mio lavoro sul progetto](#07-il-mio-lavoro-sul-progetto) · [⚙️&nbsp;Tecnologia e dati](#08-tecnologia-e-dati) · [⚖️&nbsp;Diritti e condizioni](#09-diritti-e-condizioni) · [📜&nbsp;Testi di licenza e avvisi](#10-testi-di-licenza-e-avvisi)
 
-<p><strong>Primi passi</strong> · <a href="#piattaforme-e-requisiti">Requisiti</a> · <a href="#primo-avvio-e-personalizzazione">Primo avvio</a> · <a href="#preparazione-del-gioco-e-verifica-delle-versioni">Preparazione</a> · <a href="#shader-cache-e-preparazione-allavvio">Shader</a> · <a href="#archiviazione-file-di-lavoro-e-backup">Banca dati</a> · <a href="#lingua-del-launcher-lingua-del-gioco-e-regione">Lingua e regione</a></p>
+<p><strong>Versione 0.0.1</strong> · <a href="#differenze-tra-la-versione-per-pc-e-loriginale-per-ps-vita">Novità su PC</a> · <a href="#versioni-pubblicate-codice-sorgente-e-launcher-di-terze-parti">Quale ZIP scaricare</a> · <a href="#certificati-firme-digitali-e-verifica-dei-file">Verifica SHA-256</a></p>
+
+<p><strong>Primi passi</strong> · <a href="#piattaforme-e-requisiti">Requisiti</a> · <a href="#guida-allhardware-per-windows">Hardware</a> · <a href="#primo-avvio-e-personalizzazione">Primo avvio</a> · <a href="#download-e-installazione-del-software-di-sistema">Software di sistema</a> · <a href="#preparazione-del-gioco-e-verifica-delle-versioni">Preparazione</a> · <a href="#importazione-di-zip-7z-rar-e-pkg">Archivi</a> · <a href="#lingua-del-launcher-lingua-del-gioco-e-regione">Lingua e regione</a> · <a href="#archiviazione-file-di-lavoro-e-backup">Banca dati</a> · <a href="#shader-cache-e-preparazione-allavvio">Shader</a></p>
 
 <p><strong>Immagine, audio e comandi</strong> · <a href="#schermo-frequenza-dei-fotogrammi-e-campo-visivo">Schermo</a> · <a href="#grafica-filtraggio-e-nitidezza">Grafica</a> · <a href="#monitoraggio-e-interpretazione-delle-metriche">Monitoraggio</a> · <a href="#audio-campioni-e-sincronizzazione">Audio</a> · <a href="#tastiera-mouse-e-indicazioni-a-schermo">Comandi</a> · <a href="#editor-dellhud-preferiti-e-preimpostazioni">Editor HUD</a></p>
 
@@ -76,7 +78,7 @@
 
 <p><strong>Audio.</strong> Scegli un’uscita cablata o <picture><img src="../marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth riconosciuta da <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Prova i canali, regola il ritardo audio e imposta separatamente il volume generale e quello degli effetti, delle voci e della musica.</p>
 
-<p><strong>Schermo.</strong> Scegli il monitor, la modalità di visualizzazione, la sincronizzazione verticale (VSync) e il campo visivo. Mantieni l’obiettivo originale di 30 FPS oppure prova 60 FPS. Sono allo studio limiti più alti.</p>
+<p><strong>Schermo.</strong> Scegli il monitor, la modalità della finestra, la sincronizzazione verticale e il campo visivo. Su PC il limite predefinito è di 60 FPS. Puoi tornare ai 30 FPS originali. Stiamo valutando limiti più alti.</p>
 
 <p><strong>Colore.</strong> Confronta lo stesso fotogramma prima e dopo la calibrazione. Regola luminosità, contrasto, gamma, saturazione, temperatura del colore, tinta, ombre e alte luci.</p>
 
@@ -90,7 +92,7 @@
 
 <p><strong>Controller.</strong> Scegli uno schema per il controller o personalizza le assegnazioni. Attiva il passaggio automatico tra mouse e controller. Prova le levette e regola la zona morta. I controller compatibili supportano la mira con il giroscopio e la vibrazione.</p>
 
-<p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura compare quando ti alzi, ti accovacci o ti sdrai.</p>
+<p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura mostra se sei in piedi, accovacciato o sdraiato.</p>
 
 <p><strong>Trofei.</strong> Filtra i 34 trofei originali per grado o stato, controlla i progressi quando disponibili e apri una guida. I trofei ottenuti restano nel profilo e non vengono sincronizzati con <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network</a>.</p>
 
@@ -146,7 +148,7 @@
 
 ### Piattaforme e requisiti
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 funziona su <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. In ogni fase continueremo a migliorare le prestazioni, la stabilità e l’interfaccia del launcher.</p>
+<p><strong><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, la prima versione per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, è uscita il 31 dicembre 2026.</strong> Questa versione permette di giocare offline. Continueremo a migliorare le prestazioni, la stabilità e l’interfaccia del launcher.</p>
 
 <p>Nella prima fase prevediamo di sviluppare le mod in parallelo con le versioni per <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 e <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
@@ -154,7 +156,7 @@
 
 <p>Il multigiocatore non è ancora disponibile. Potrebbe arrivare durante lo sviluppo delle mod e delle versioni per <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android oppure nella fase dedicata a <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata una data.</p>
 
-<p>Controlla su <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> se nella sezione Assets è disponibile un file ZIP per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Gli archivi Source code contengono solo i file del repository.</p>
+<p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher.</p>
 
 <p>Le configurazioni indicate per le versioni future sono proposte per i test. I requisiti minimi, gli FPS e le date di uscita restano da confermare. Evita di acquistare hardware basandoti solo su queste stime.</p>
 
@@ -170,7 +172,7 @@
 
 **Versione attuale**
 
-<p>Si consiglia <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. Per <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> l’obiettivo è la compatibilità con la versione 22H2. Verifica che il driver grafico supporti <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> e che <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a> sia installato. L’apertura del menu conferma solo il funzionamento dell’interfaccia del launcher. Verifica separatamente il rendering del gioco.</p>
+<p>Consigliamo <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64. Per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10, la versione di riferimento è la 22H2 x64. Aprire il launcher non basta per verificare il rendering del gioco. Lo ZIP contiene <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a>, <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>, <a href="https://www.python.org/"><picture><img src="../marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> e <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Non serve installarli separatamente. Sono necessari <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 e un driver <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> compatibile. Sono state provate solo alcune configurazioni.</p>
 
 <p>Il gioco ha funzionato su tutte le configurazioni PC provate dallo sviluppatore. Il gioco non è ancora stato provato su un PC con 8 GB di RAM. La memoria video si conteggia a parte.</p>
 
@@ -260,7 +262,7 @@
 
 <p><strong>8–9 · Trucchi → Informazioni</strong> I trucchi sono facoltativi. Nella schermata Informazioni, seleziona Crea profilo per aprire il menu principale.</p>
 
-<p>Verifica i file di gioco e il software di sistema, poi prepara gli shader. Se il pulsante Gioca non è ancora disponibile, segui i passaggi indicati sotto il pulsante.</p>
+<p>Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC. Attendi la fine dell’importazione. Se richiesto, prepara gli shader per la tua scheda grafica, quindi seleziona «Gioca».</p>
 
 <p>Il primo profilo è obbligatorio. Per scartare un profilo aggiuntivo che stai ancora configurando, seleziona «Annulla» sotto la barra di avanzamento. Attendi due secondi e seleziona «Interrompi». Verifica quale profilo è attivo.</p>
 
@@ -354,7 +356,7 @@
 
 <p>Primi passi. Seleziona i file della tua copia del gioco e il software di sistema. Per giocare normalmente basta il gioco base (1.00). Per allenarti serve l’aggiornamento 1.02 della stessa regione. Scegli la lingua del gioco e seleziona «Verifica e applica». Durante la configurazione iniziale anche «Avanti» applica le modifiche.</p>
 
-<p>Edizioni regionali. PCSE00097 (Stati Uniti), PCSB00213 (Europa), PCSB00232 (Russia e Polonia) e PCSG00135 (Giappone) usano cartelle separate. La versione 1.00 richiede il runtime della regione corrispondente. L’aggiornamento facoltativo 1.02 deve corrispondere alla regione del gioco. Le lingue disponibili variano in base all’edizione. Alcune migliorie e alcuni trucchi sono pensati per la versione 1.02.</p>
+<p><strong>Edizioni regionali.</strong> PCSE00097 (Stati Uniti), PCSB00213 (Europa), PCSB00232 (Russia e Polonia) e PCSG00135 (Giappone) usano cartelle separate. Il launcher seleziona automaticamente l’eseguibile della versione 1.00. L’aggiornamento 1.02 e il gioco base devono avere lo stesso ID del titolo. Le lingue disponibili variano in base all’edizione. Alcune migliorie e alcuni trucchi sono pensati per la versione 1.02.</p>
 
 <p>Passaggio a un’altra edizione. In «Configura gioco» scegli un’edizione installata e una lingua. Se cambi edizione, seleziona «Verifica e applica» e controlla che gli shader siano pronti. Non occorre importare di nuovo i file. La scelta viene salvata nel profilo attivo. Usa profili diversi per tenere separati i progressi.</p>
 
@@ -362,9 +364,9 @@
 
 <p>Se la verifica fallisce. Verifica che la cartella sia accessibile, che ci sia spazio libero sull’unità e che la versione del pacchetto sia corretta. Fai una copia di sicurezza dei progressi prima di ripetere l’importazione. Non mescolare i tuoi file con quelli di altre installazioni.</p>
 
-<p>PCSE00097 — Inglese PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
+<p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Quando importi un’altra edizione, seleziona di nuovo il gioco base e, se vuoi, l’aggiornamento della stessa regione. Puoi aggiungere i file in qualsiasi ordine. Se selezioni un file PUP, il launcher installa prima il software di sistema.</p>
+<p>Puoi scegliere i file in qualsiasi ordine. Se selezioni un PUP, il launcher installa prima il software di sistema. Per importare insieme il gioco e l’aggiornamento, seleziona la cartella che contiene app0 e patch0. L’ID del titolo deve coincidere. Se importi di nuovo app0, l’aggiornamento 1.02 già installato per lo stesso ID del titolo rimane attivo. Per avviare la versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo app0 in quella cartella.</p>
 
 <sub>Argomenti correlati · <a href="#lingua-del-launcher-lingua-del-gioco-e-regione">Lingua del launcher, lingua del gioco e regione</a> · <a href="#importazione-di-zip-7z-rar-e-pkg">Importazione di ZIP, 7z, RAR e PKG</a> · <a href="#download-e-installazione-del-software-di-sistema">Download e installazione del software di sistema</a> · <a href="#shader-cache-e-preparazione-allavvio">Shader</a></sub>
 
@@ -382,7 +384,7 @@
 
 <p>Prima dell'estrazione. Il sistema di importazione controlla l’elenco delle voci dell’archivio. Rifiuta le voci cifrate, i collegamenti, i percorsi duplicati e quelli che puntano all’esterno della cartella di estrazione. Accetta al massimo 50.000 voci e un totale di 8 GiB di dati non compressi.</p>
 
-<p>Spazio libero. Sull’unità dei file temporanei serve spazio per i dati decompressi più almeno 256 MiB. Anche la libreria di lavoro occupa spazio nell’unità di destinazione. Controlla l’unità dei file temporanei di <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> anche se la libreria si trova su un altro disco.</p>
+<p><strong>Spazio libero.</strong> Sull’unità che contiene la cartella temporanea del launcher serve spazio per i file di gioco estratti e almeno altri 256 MiB. Prevedi spazio anche per la libreria, soprattutto se si trova sulla stessa unità.</p>
 
 <p>Dopo l'estrazione. L’estrazione ha un limite di cinque minuti. Al termine vengono verificati i percorsi dei file estratti, i tipi di pacchetto e le edizioni. La normale procedura di pulizia rimuove la cartella temporanea di preparazione. Questi controlli non garantiscono l’autenticità dei contenuti. Usa archivi di provenienza affidabile.</p>
 
@@ -390,7 +392,7 @@
 
 ### Download e installazione del software di sistema
 
-<p>Due metodi di installazione. Scarica il software di sistema dal sito di <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o seleziona il file PUP ufficiale non modificato. Per ora il launcher accetta solo la versione 3.74. Prevediamo di aggiungere il supporto per le versioni successive man mano che le verifichiamo. In entrambi i casi il launcher controlla le dimensioni del file e il relativo hash <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a>.</p>
+<p>Per installare automaticamente il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, scegli l’opzione di download. Puoi anche selezionare un file PUP originale o una cartella di sistema 3.74 già preparata. Il launcher verifica le dimensioni e l’hash SHA-256 del PUP oppure i tre file richiesti nella cartella. Le altre versioni non sono ancora supportate.</p>
 
 <p>Come funziona il pulsante «Scarica». Il launcher consulta la pagina del fornitore per individuare l’aggiornamento di sistema. La disponibilità dipende dal fornitore. Gli indirizzi, la disponibilità nelle singole regioni e le condizioni possono cambiare. Se il download non riesce, puoi selezionare un file compatibile che hai già ottenuto legalmente.</p>
 
@@ -442,7 +444,7 @@
 
 <p>Che cosa significa «Shader pronti». La verifica confronta i moduli noti con quelli compilati correttamente e conta a parte le varianti escluse alla scala selezionata. Controlla il completamento delle pipeline grafiche, gli eventuali errori e il registro locale warm.txt. Lo stato di preparazione riflette l’esito di questa verifica per una configurazione specifica.</p>
 
-<p>Quando ripetere la preparazione degli shader. Il registro di preparazione contiene informazioni sugli eseguibili, sull’elenco degli shader e sulla scala di rendering. Alcune voci locali includono percorsi, dimensioni e date di modifica dei file. I driver possono rimuovere elementi dalla cache. Prepara gli shader sul PC di destinazione anziché copiare il registro.</p>
+<p>Quando ripetere la preparazione degli shader. Il registro di preparazione contiene informazioni sugli eseguibili, sull’elenco degli shader e sulla scala di rendering. Alcune voci locali includono percorsi, dimensioni e date di modifica dei file. I driver possono rimuovere elementi dalla cache. Prepara gli shader sul PC di destinazione anziché copiare il registro. Riapri il launcher dopo aver spostato la cartella su un altro PC, cambiato la scheda grafica o aggiornato il driver. Se richiesto, prepara di nuovo gli shader. Non occorre reinstallare il gioco.</p>
 
 <p>Se compare un avviso sulla versione di FSR, apri «Grafica» e scegli <a href="https://gpuopen.com/fidelityfx-super-resolution-3/">3.1.6</a> o <a href="https://gpuopen.com/fidelityfx-superresolution-2/">2.3.4</a>, anche se FSR è disattivato. Salva le modifiche e controlla che gli shader siano pronti.</p>
 
@@ -486,7 +488,7 @@
 
 ### Grafica, filtraggio e nitidezza
 
-<p>L’impostazione predefinita «Auto» sceglie il dispositivo di rendering privilegiando le prestazioni. Puoi selezionare manualmente una GPU dedicata o integrata oppure usare SwiftShader sulla CPU per la diagnostica. Il monitor si sceglie separatamente in «Schermo».</p>
+<p>La modalità automatica privilegia la GPU più potente. Puoi anche scegliere la GPU integrata o dedicata. Se disponibile, usa SwiftShader per la diagnostica del rendering su CPU. Scegli il monitor separatamente in «Schermo».</p>
 
 <p>Preimpostazioni di qualità. Scegli una delle cinque preimpostazioni. Il bordo e il titolo indicano qual è quella attiva. Per modificare i valori manualmente, scegli «Personalizzato» e salva le modifiche prima di avviare il gioco.</p>
 
@@ -602,7 +604,7 @@
 
 ### Audio, campioni e sincronizzazione
 
-<p>«Auto» segue l’uscita predefinita di <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> durante la partita. Se collegando le cuffie cambia l’uscita predefinita, l’audio passa alle cuffie senza riavviare il gioco. L’icona indica il tipo di dispositivo. Seleziona un’uscita per nome per continuare a usarla. Usa le frecce per aggiornare l’elenco.</p>
+<p>La modalità automatica usa l’uscita audio predefinita di <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Per usare cuffie o altoparlanti specifici, selezionali per nome. Se l’audio si interrompe dopo aver scollegato un dispositivo, torna alla modalità automatica e riavvia il gioco.</p>
 
 <p>Livelli di volume. Il volume generale regola tutti i suoni. Effetti, voci e musica hanno controlli indipendenti. Se il volume generale è a zero, non sentirai nulla anche se alzi il volume di una singola categoria.</p>
 
@@ -972,7 +974,7 @@
 
 <p>Ricompilazione. Durante la compilazione dell’applicazione, il ricompilatore traduce le istruzioni <a href="https://www.arm.com/">ARM</a> in codice sorgente C. Un compilatore lo converte in un eseguibile per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. La traduzione non si ripete a ogni avvio.</p>
 
-<p>Preparazione locale. Il launcher verifica ed estrae i dati selezionati, prepara la libreria e applica il profilo attivo. Crea file di lavoro, configurazioni e cache. I livelli, le texture e l’audio dipendono comunque dai dati della tua copia del gioco.</p>
+<p>Preparazione locale. Il launcher verifica ed estrae i dati selezionati, prepara la libreria e applica il profilo attivo. Crea file di lavoro, configurazioni e cache. I livelli, le texture e l’audio dipendono comunque dai dati della tua copia del gioco. Dopo aver cambiato la scheda grafica o aggiornato il driver, verifica che gli shader siano pronti.</p>
 
 <p>Durante l’esecuzione. Il runtime gestisce le chiamate di sistema, gli input e l’audio. La versione per PC utilizza <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> e l’API grafica <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Preparare gli shader riduce il lavoro durante il rendering. Le prestazioni dipendono dalla GPU, dal driver e dalla risoluzione.</p>
 
@@ -1026,7 +1028,7 @@
 
 ### Certificati, firme digitali e verifica dei file
 
-<p>Firma dell'editore. Al momento della verifica, i file Launcher.exe, LauncherShell.exe e game_cascade.exe della build interna erano privi di firma <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode">Authenticode</a>. <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> può indicare che l’autore è sconosciuto. Il nome del file, il logo o la versione da soli non ne certificano la provenienza.</p>
+<p>In <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, apri <a href="https://learn.microsoft.com/powershell/"><picture><img src="../marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell</a> nella cartella dello ZIP ed esegui il comando seguente. Confronta il risultato con il valore SHA-256 di quel file su <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Se non coincidono, non eseguire i file. <code>Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'</code></p>
 
 <p>Versioni future. Se una versione futura è firmata, apri le proprietà del file in <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> e controlla il firmatario e la validità della firma nella scheda Firme digitali. Se viene pubblicato un hash <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a>, confrontalo con quello del file scaricato per quella stessa versione. Se non coincidono, interrompi l’installazione.</p>
 
@@ -1070,7 +1072,7 @@
 
 <p>Verifica della disponibilità di nuove versioni. Se il pacchetto indica un repository per le versioni pubblicate, all’avvio il launcher può consultare <a href="https://docs.github.com/en/rest">api.github.com</a> per verificare l’ultima versione disponibile. Il confronto delle versioni avviene in locale. La richiesta non include file del profilo, l’archivio del gioco o statistiche di gioco. Se non è configurato alcun repository, il launcher usa le informazioni sulla versione disponibili in locale.</p>
 
-<p>Download su richiesta. Quando selezioni «Scarica», il launcher si collega al sito web e al server degli aggiornamenti di <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>. Puoi verificare un file PUP locale anche offline.</p>
+<p>Per scaricare dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> serve una connessione a Internet. Puoi verificare un PUP originale o una cartella 3.74 già preparata anche offline.</p>
 
 <p>Servizi di terze parti. Le guide esterne e le pagine del progetto si aprono nel browser su tua richiesta. Il sito può ricevere il tuo indirizzo di rete e le intestazioni tecniche della richiesta. A questo traffico si applicano le regole del sito. Questi dati sono distinti dalle statistiche di combattimento locali.</p>
 
@@ -1246,7 +1248,7 @@
 
 ### Versioni pubblicate, codice sorgente e launcher di terze parti
 
-<p>Scegliere un file. In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> controlla il proprietario del repository, il tag, le note di rilascio e le descrizioni dei file. Gli archivi dei sorgenti corrispondono a un tag del repository. La build per <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> si scarica separatamente se l’autore la mette a disposizione. La presenza su <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non dimostra di per sé la provenienza né il diritto di ridistribuzione.</p>
+<p><strong>Scegliere un file.</strong> In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher. La presenza su <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non dimostra di per sé la provenienza né il diritto di ridistribuzione.</p>
 
 <p>Verifica di un download. Confronta l’hash <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> del file scaricato con un riferimento attendibile indipendente dal sito mirror, come le note di rilascio dell’autore. Se la versione è immutabile e supporta la <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">verifica dei rilasci di GitHub</a>, segui la procedura indicata nel link. La corrispondenza degli hash conferma l’identità del file, ma non la sua sicurezza o il suo stato giuridico.</p>
 

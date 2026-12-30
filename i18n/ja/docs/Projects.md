@@ -73,7 +73,7 @@
 
 私は[著作権](Rights.md#共有とクレジット表記)を尊重しています。素材を適法に利用し、作者を明記してライセンス条件に従うことを大切にしています。ゲームをより多くの人が遊べるようにするためでも、作者の権利を侵害することは正当化できません。
 
-この非営利プロジェクトを一人で運営しています。[AI ツール](AI.md#開発に使用した-ai-ツール)を使い、目標を定め、結果を確認して、採用する変更を自分で決めています。配布の準備が整い次第、<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub でビルドを公開する予定です。<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty での支援は任意です。
+この非営利プロジェクトを一人で運営しています。[AI ツール](AI.md#開発に使用した-ai-ツール)を使い、目標を定め、結果を確認して、採用する変更を自分で決めています。配布ファイルと更新内容は <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> に掲載しています。<a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> での支援は任意です。
 
 [私の <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ページ](https://boosty.to/vasyanvc) · [支援者一覧](#支援者一覧) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub 上の <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](https://github.com/VasyanVC/Reclassified)
 

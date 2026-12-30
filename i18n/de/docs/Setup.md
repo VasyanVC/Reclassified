@@ -13,7 +13,7 @@
 
 </details>
 
-**Windows x64 · 0.0.1** Verwende dein eigenes rechtmäßig erworbenes Spiel und eine unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Angestrebt ist die Unterstützung für 3.74 oder neuer. Dieser Build akzeptiert nur 3.74. Behalte alle Dateien auf deinem PC.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1 · 31. Dezember 2026** Du benötigst dein eigenes rechtmäßig erworbenes Spiel und die unveränderte <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Geplant ist die Unterstützung ab Version 3.74. Dieser Build akzeptiert nur 3.74.
 
 [📦 Importmethoden](#importmethoden) · [📋 Offline-Checkliste](#einzelne-checkliste-erstellen) · [🛟 Einrichtungshilfe](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
@@ -28,14 +28,14 @@ Zum normalen Spielen reicht Version 1.00. Das Offline-Training erfordert das pas
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europa | [🚀 Start](#pcsb00213-100) | [🚀 Start](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan | [🚀 Start](#pcsg00135-100) | [🚀 Start](#pcsg00135-102) |
 
-🚀 **Start** · Das Spiel startete und kehrte zum Launcher zurück. Welche Missionen getestet wurden, ist unbekannt.<br>
+**Tests früherer Builds**<br>🚀 **Start** · Das Spiel startete und kehrte zum Launcher zurück. Welche Missionen getestet wurden, ist unbekannt.<br>
 🎮 **Mission** · Ein Tester gelangte ins Spielgeschehen. Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist.
 
 <sub>[Testprotokolle ansehen](Compatibility.csv) · [Nachweise lesen](Editions.md#ergebnisse-richtig-einordnen) · [Ergebnis teilen](Community.md#ein-kompatibilitätsergebnis-teilen)</sub>
 
 ## Importmethoden
 
-- **Ordner** — Wähle den Spielordner, der `sce_sys` direkt enthält. Behalte die Ordnerstruktur bei. Bewahre den Patch in einem separaten Ordner auf.
+- **Ordner** — Wähle den Spielordner mit `sce_sys` oder den übergeordneten Ordner mit `app0`. Füge `patch0` nur für ein Update mit derselben Titel-ID hinzu.
 - **PKG** — Wähle „Paket“, um eine unterstützte PKG-Datei zu importieren. Du kannst Basisspiel und passendes Update in beliebiger Reihenfolge auswählen. Der Launcher installiert zuerst das Basisspiel und dann das Update. Du musst die PKG-Datei nicht in ein ZIP-Archiv packen.
 - **Archiv** — Wähle unter „Spiel einrichten“ die Paketoption. Für ZIP-, 7z- und RAR-Archive enthält die portable Version <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Eine PKG-Datei kannst du direkt auswählen. Jedes Archiv darf nur eine Edition mit höchstens 50.000 Einträgen und einer entpackten Gesamtgröße von maximal 8 GiB enthalten. Plane zusätzlich zum Platz für die Bibliothek auf dem Laufwerk für temporäre Dateien die entpackte Größe plus 256 MiB ein. Entpacke verschachtelte Archive vor dem Import separat. Das Zeitlimit für das Entpacken beträgt fünf Minuten.
 
@@ -71,17 +71,19 @@ Vergleiche jeden Wert mit dem Eintrag für denselben Dateinamen in der Zusammenf
 
 Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSB00232 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00232 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
-[Editionen](Editions.md#pcsb00232) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsb00232) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -111,17 +113,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Der Test erreichte Operation 1. Die vollständige Kampagne wurde dabei nicht geprüft.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Der Test erreichte Operation 1. Die vollständige Kampagne wurde dabei nicht geprüft.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSB00232 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSB00232 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00232 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
-[Editionen](Editions.md#pcsb00232) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsb00232) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -151,17 +155,19 @@ Vereinigte Staaten · Englisch
 
 Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSE00097 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSE00097 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
-[Editionen](Editions.md#pcse00097) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcse00097) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -191,17 +197,19 @@ Vereinigte Staaten · Englisch
 
 Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSE00097 1.02 hinzu. Verwende für diese Edition das <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Update.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSE00097 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSE00097 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
-[Editionen](Editions.md#pcse00097) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcse00097) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -231,17 +239,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSB00213 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00213 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
-[Editionen](Editions.md#pcsb00213) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsb00213) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -271,17 +281,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSB00213 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSB00213 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSB00213 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
-[Editionen](Editions.md#pcsb00213) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsb00213) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -311,17 +323,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSG00135 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSG00135 1.00 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
-[Editionen](Editions.md#pcsg00135) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsg00135) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 
@@ -351,17 +365,19 @@ Prüfe deine Notizen, bevor du sie in das Meldeformular kopierst.
 
 Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
-**Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
+**Tests früherer Builds** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
 1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSG00135 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
-4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
-5. Prüfe, ob PCSG00135 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“. Bereite die Shader auf Aufforderung vor und prüfe die Schritte unter „Spielen“.
+4. Wähle „Herunterladen“, um die offizielle <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita-Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatisch zu installieren. Alternativ kannst du eine unveränderte PUP-Datei oder einen vorbereiteten Ordner für 3.74 auswählen. Eine ausgewählte PUP-Datei installiert der Launcher zuerst. Dieser Build akzeptiert nur 3.74.
+5. Prüfe, ob PCSG00135 1.02 erkannt wurde. Wähle eine Spielsprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Änderungen. Hat sich nichts geändert, wähle „Prüfen“.
+6. Der Launcher wählt anhand der Titel-ID und Spielversion automatisch die passende vorkompilierte <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Programmdatei aus. Du benötigst weiterhin die Dateien deiner eigenen Spielkopie.
+7. Bereite die Shader auf Aufforderung separat vor. Sieh unter „Spielen“ nach, ob noch Schritte ausstehen.
 
 Meldungen suchen · [Diese Version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Alle Versionen](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Ein Testergebnis teilen](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
-[Editionen](Editions.md#pcsg00135) · [PUP-Datei prüfen](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
+[Editionen](Editions.md#pcsg00135) · [Systemsoftware einrichten](Installation.md#4-systemsoftware-einrichten) · [Version wechseln](#eigene-spielkopie-auswählen) · [Problem bei der Einrichtung melden](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
 <details><summary>Fehlermeldung für diese Version kopieren</summary>
 

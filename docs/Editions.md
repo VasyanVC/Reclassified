@@ -15,6 +15,8 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 Find the title ID on your game card or in the application metadata. Start with your own legally purchased copy of the original 1.00 game. For version **1.02**, add the update with the same title ID. [Offline practice](Profiles.md#offline-practice-and-local-records) requires that update. Both paths require [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only.
 
+> 💡 **Already using 1.02?** Importing `app0` again keeps the update for that title ID. To try 1.00 separately, extract the ZIP into a new, empty folder and import only `app0` there. Keep your original library intact.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Start with the exact version checklist](Setup.md) · [Why the runtime changes](TECHNOLOGY.md#launch-diagram)
@@ -51,7 +53,7 @@ Match the update to the title ID on your copy. Both [PCSE00097](#pcse00097) and 
 
 ## Search the test records
 
-Open [Compatibility.csv](Compatibility.csv). Search for **English** to find both editions that include English, **1.02** for updated editions or **Operation 1** for the recorded mission. The runtime group identifies the executable used by the package. Editions marked **Shared update** still require their own region's patch.
+Open [Compatibility.csv](Compatibility.csv). Search for **English** to find both editions that include English, **1.02** for updated editions or **Operation 1** for the recorded mission. The runtime group identifies the executable used by the package. Editions marked **Shared update** still require their own region's patch. The launcher identifies the build it needs from the title ID and game version.
 
 Select a version in the [edition checklist](Setup.md#choose-your-copy) for report links specific to your copy. To reference a table row, select its number on <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub and copy the address. Include the title ID and version too, since rows can move.
 
@@ -86,6 +88,8 @@ These checks apply to the <picture><img src="windows-mini.svg" width="18" height
 
 <details>
 <summary>🔍 How we checked each launch</summary>
+
+<sub>Results from an earlier build. Launch checks for this build are tracked separately.</sub>
 
 Each test used a disposable player, a prepared copy of the selected edition and official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software 3.74. The launcher detected the title ID, loaded its trophy catalog, prepared shaders and reloaded before **Play**. The checks confirmed that the expected runtime mounted the right edition, reached frame 489 and recorded one new session. The launcher returned to the same profile without asking to prepare shaders again.
 
@@ -160,9 +164,9 @@ Back up the active profile before switching. Select the new title ID, verify the
 
 ## Reading the table
 
-Look for your title ID and game version together. An update can change executable code even within the same edition. A package match checks the contents of the local test package against the build output. A mission test additionally demonstrates an observed session for that exact combination. The compatibility table records packaging, startup and gameplay separately. Choose the most advanced stage you can confirm for that specific version.
+The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
 
-**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID.
+**Why six executables cover eight combinations.** Each 1.00 edition has a dedicated build. On 1.02 the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition uses one executable and the other three share a second executable with region-specific files. Both versions passed package checks for all four title IDs. Use the update for your exact title ID. Check shader readiness after changing your GPU or updating its driver.
 
 [See a runtime selection example](TECHNOLOGY.md#what-gets-compiled-on-my-pc) · [Return to compatibility](../README.md#compatibility)
 

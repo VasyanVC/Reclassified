@@ -13,7 +13,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1** Use your own legally purchased game and an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1 · December 31, 2026** Use your own legally purchased game and unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. The project targets 3.74 or later. This build accepts 3.74 only. Keep all files on your PC.
 
 [📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)
 
@@ -28,14 +28,14 @@ Normal play works on 1.00. Offline practice requires the matching 1.02 update. F
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe | [🚀 Launch](#pcsb00213-100) | [🚀 Launch](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | <picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan | [🚀 Launch](#pcsg00135-100) | [🚀 Launch](#pcsg00135-102) |
 
-🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>
+**Earlier build tests**<br>🚀 **Launch** · The game started and the player returned to the launcher. No mission results were recorded.<br>
 🎮 **Mission** · A tester reached gameplay. The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.
 
 <sub>[View test records](Compatibility.csv) · [Read the evidence](Editions.md#how-to-read-the-results) · [Share a result](Community.md#share-a-compatibility-result)</sub>
 
 ## Import methods
 
-- **Folder** — Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.
+- **Folder** — Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID.
 - **PKG** — Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.
 - **Archive** — The portable build includes <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip for ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z and <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.
 
@@ -71,17 +71,19 @@ Compare each checksum with the value listed for the same file in the run summary
 
 **Normal play** works on 1.00. Offline practice requires the matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSB00232 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSB00232 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
-[Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsb00232) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -111,17 +113,19 @@ Review your notes before copying them into the issue form.
 
 **Offline practice** requires this matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. The tester reached Operation 1. The test did not cover the full campaign.
+**Earlier build tests** · Package verified. Launch and return verified. The tester reached Operation 1. The test did not cover the full campaign.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00232 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSB00232 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSB00232 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
-[Edition details](Editions.md#pcsb00232) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsb00232) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -151,17 +155,19 @@ Review your notes before copying them into the issue form.
 
 **Normal play** works on 1.00. Offline practice requires the matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSE00097 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSE00097 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
-[Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcse00097) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -191,17 +197,19 @@ Review your notes before copying them into the issue form.
 
 **Offline practice** requires this matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSE00097 1.02** update. Use the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US update for this edition.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSE00097 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSE00097 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
-[Edition details](Editions.md#pcse00097) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcse00097) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -231,17 +239,19 @@ Review your notes before copying them into the issue form.
 
 **Normal play** works on 1.00. Offline practice requires the matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSB00213 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSB00213 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
-[Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsb00213) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -271,17 +281,19 @@ Review your notes before copying them into the issue form.
 
 **Offline practice** requires this matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00213 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSB00213 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSB00213 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
-[Edition details](Editions.md#pcsb00213) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsb00213) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -311,17 +323,19 @@ Review your notes before copying them into the issue form.
 
 **Normal play** works on 1.00. Offline practice requires the matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSG00135 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSG00135 1.00**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
-[Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsg00135) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 
@@ -351,17 +365,19 @@ Review your notes before copying them into the issue form.
 
 **Offline practice** requires this matching 1.02 update.
 
-**Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
+**Earlier build tests** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
 1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSG00135 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
-4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
-5. Check that the launcher detected **PCSG00135 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**. If prompted, prepare the shaders. Check for any remaining steps below **Play**.
+4. Use **Download** to install official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.
+5. Check that the launcher detected **PCSG00135 1.02**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.
+6. The launcher automatically selects the prebuilt <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable for your title ID and game version. Your game files are still required.
+7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.
 
 Find reports · [This version](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [All versions](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Share a test result](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
-[Edition details](Editions.md#pcsg00135) · [Verify the PUP](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
+[Edition details](Editions.md#pcsg00135) · [Set up system software](Installation.md#4-set-up-system-software) · [Change version](#choose-your-copy) · [Report a setup issue](../SUPPORT.md#setup-reports)
 
 <details><summary>Copy a bug report for this version</summary>
 

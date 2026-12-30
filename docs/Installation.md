@@ -32,7 +32,7 @@ The game ran on each of the PC configurations the developer tested. The <picture
 | Item | Current development setup |
 | --- | --- |
 | System | <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. The launcher guide recommends an up-to-date <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 installation. |
-| Launcher | <a href="https://dotnet.microsoft.com/"><picture><img src="marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> |
+| Launcher | **Included** · <a href="https://dotnet.microsoft.com/"><picture><img src="marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> · <picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip |
 | Graphics | <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan through <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU. Minimum GPU and video memory requirements are still under review. |
 | Game | Your own copy of the corresponding <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita edition at 1.00. Normal play works with the base game. [Offline practice](Profiles.md#offline-practice-and-local-records) requires the official 1.02 update for the same title ID. |
 | System software | Official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software. The project targets **3.74 or later**, but this build accepts **3.74 only**. |
@@ -68,7 +68,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 #### Platforms and system requirements
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 runs on <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. We’ll keep improving performance, stability and the launcher interface at every stage. Windows 11 x64 is recommended. Windows 10 22H2 is a compatibility target. Use a GPU with a Vulkan driver. Testing on a clean Windows 10 PC and on a system with 8 GB of RAM is still pending.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026. <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64 is recommended. <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 22H2 is a compatibility target. Use a GPU with a <picture><img src="marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan driver. Testing on a clean <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 PC and on a system with 8 GB of RAM is still pending.
 
 <p>We plan to develop mods alongside the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports in the first phase.</p>
 
@@ -78,7 +78,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 [Development phases](ROADMAP.md#platform-sequence) · [Multiplayer](ROADMAP.md#multiplayer)
 
-Use <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> to check whether a ZIP for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 is available under Assets. The Source code archives contain repository files only.
+In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher.
 
 <p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p>
 
@@ -90,7 +90,9 @@ Use <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img sr
 
 #### <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows hardware guide
 
-<p>Prefer <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. Reaching the home screen confirms that the launcher started and loaded a profile. Game setup and gameplay require separate checks.</p>
+<p>We recommend <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 x64</a>. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> target is 22H2 x64. Opening the launcher alone does not test game rendering.</p>
+
+The ZIP includes <picture><img src="marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET, <picture><img src="marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2, <picture><img src="marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python and <picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. You don’t need to install them separately. You still need <picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 and a compatible <picture><img src="marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan driver. Testing covers specific configurations.
 
 <p>The current <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows measurements use 16 GB of system RAM. Testing at 8 GB is still pending. Video memory is separate.</p>
 
@@ -154,7 +156,7 @@ Extract the entire archive to a writable folder. Open <code>Reclassified.exe</co
 
 By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.
 
-👤 [Transfer a profile](Profiles.md) · 🛟 [Startup help](../SUPPORT.md)
+👤 [Transfer a profile](Profiles.md) · 🛟 [Startup help](../SUPPORT.md) · [Game files](#3-import-the-game) · [System software](#4-set-up-system-software) · [Shaders and Play](#5-verify-and-play)
 
 1. **Create a profile.** Choose an avatar and an interface language. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and the symbols `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
 
@@ -169,7 +171,11 @@ By default, <code>Data</code> holds your profiles, saves, settings, game library
 
 <details><summary>I have a folder, a PKG or an archive</summary>
 
-For a new edition, select the base game and, optionally, the matching regional update. You can select files in any order. If you include a PUP, the launcher installs the system software first. It installs the base game before the matching update. **Practice requires 1.02** for that edition. If the edition is already installed, [switch without importing it again](#5-verify-and-play). For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
+For a new edition, select the base game and, optionally, the matching regional update. You can select files in any order. If you include a PUP, the launcher installs the system software first. It installs the base game before the matching update. **Practice requires 1.02** for that edition.
+
+If the edition is already installed, [switch without importing it again](#5-verify-and-play). For a folder, choose the directory containing <code>sce_sys</code>. A single PKG needs no ZIP wrapper. Use one edition per archive. You can package the base game, its matching update or both. [Check the layout and limits](#3-import-the-game).
+
+To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. Importing <code>app0</code> again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only <code>app0</code> there. Before changing versions, close the game and back up your working [<picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) folder.
 
 </details>
 
@@ -181,7 +187,7 @@ Keep a Content Manager backup for recovery. The launcher cannot import it direct
 
 <details><summary>I have the game but still need <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software</summary>
 
-In Game setup, use **Download** or select your own PUP. The current build checks the 3.74 PUP separately from the game update. [Check file size and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](#4-set-up-system-software).
+For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.
 
 </details>
 
@@ -239,14 +245,15 @@ Use an **unmodified official PUP from <picture><img src="marks/sony.svg" width="
 | File | Result |
 | --- | --- |
 | Original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 3.74 PUP | Accepted when the header, size and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 match. The launcher checks the local file again before installation. |
+| 📂 Prepared 3.74 folder | Select the folder in Game setup. The launcher checks the version file and two required modules. |
 | A later <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony release | Wait for a launcher build that explicitly supports it. A higher version number alone cannot confirm compatibility. |
 | Older, modified, incomplete or unknown PUP | Rejected. Obtain the original file directly from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Renaming a file cannot change its contents. |
 
-Open the system software row in Game setup. Choose **Download** to request the update from the [<picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation support page](https://www.playstation.com/en-us/support/hardware/psvita/system-software/) or select a local PUP. You can verify a local file offline. A firmware download does not install a game patch.
+Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline.
 
 **If the system software still appears to be missing**, leave the existing folder in place. The launcher checks the installed version record and two required modules against the same file list the runtime uses. A folder name alone cannot establish that the installation is complete. Select the original PUP again or use **Download**, then check the system software indicator.
 
-The expected size of the official 3.74 PUP is **133,834,240 bytes**. Both installation methods verify the <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 checksum. To inspect your own file in <picture><img src="marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell, run the following from the directory containing it and substitute its actual name.
+The expected size of the official 3.74 PUP is **133,834,240 bytes**. To inspect your own file in <picture><img src="marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell, run the following from the directory containing it and substitute its actual name.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
@@ -259,6 +266,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 [🔒 Play is locked](../SUPPORT.md#why-is-play-locked) · [🪟 Blank window or black screen](../SUPPORT.md#startup-and-black-screens)
 
 1. Select the game language. Use **Check and apply** to save pending changes or **Check** to verify the current setup. You can switch between installed editions without importing them again.
+
+   🛠️ **Quick start** · The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code. Wait for the import to finish. If prompted, prepare shaders for your GPU, then select Play.
 2. Review the game and system software indicators. If you selected an update, confirm the edition and version.
 3. Return to the main menu. If **Shader Compilation** is pending under **Play**, select it and wait for it to finish. Changing editions or updating your graphics driver can require a new shader cache.
 4. Check the active profile, then select **Play**. If the button stays locked, follow the pending step directly below it.
@@ -288,7 +297,7 @@ Select the profile by name and avatar. Check the edition under Game setup and us
 | <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified build | In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
 | Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. The 1.00 package does not require a patch. [Gameplay coverage](Editions.md#how-to-read-the-results) is tracked separately. |
 | Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
-| <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software · 3.74 only in this build | Use [Game setup → System software](#4-set-up-system-software). Choose **Download** or use a PUP from [<picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Support](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). This does not update the game. |
+| <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software · 3.74 only in this build | Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline. |
 | Graphics driver | Check shader readiness below **Play**. If preparation is pending, let it finish before [comparing performance](Comparison.md#compare-two-runs). |
 
 <details>
@@ -364,9 +373,9 @@ First difference noticed
 
 #### Game setup and version checks
 
-<p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>. During initial setup, <strong>Next</strong> also applies these changes.</p>
+<p><strong>Getting started.</strong> Choose your game folder or package and system software in either order. Version 1.00 is enough for normal play. Practice requires the matching 1.02 update. Select a language and choose <strong>Check and apply</strong>. During initial setup, <strong>Next</strong> also applies these changes. To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID.</p>
 
-<p><strong>Regional editions.</strong> PCSE00097 (<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US), PCSB00213 (<picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe), PCSB00232 (<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia and <picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Poland) and PCSG00135 (<picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan) use separate folders. Version 1.00 requires a matching regional runtime. Optional update 1.02 must match your game&#x27;s region. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
+<p><strong>Regional editions.</strong> PCSE00097 (<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US), PCSB00213 (<picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europe), PCSB00232 (<picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia and <picture><img src="marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Poland) and PCSG00135 (<picture><img src="marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Japan) use separate folders. The launcher selects the executable for version 1.00 automatically. Update 1.02 and the base game must have the same title ID. Available languages vary by edition. Some enhancements and cheats target 1.02.</p>
 
 <p><strong>Changing editions.</strong> In Game setup, select an installed edition and an available language. You can switch without importing the same files again. Choose <strong>Check and apply</strong>, then check shader readiness. Your active profile remembers the choice. Use separate profiles to keep progress apart.</p>
 
@@ -386,7 +395,7 @@ First difference noticed
 
 <p><strong>Before extraction.</strong> The importer checks the entry list. It rejects encrypted entries, links, duplicate paths and paths escaping the extraction folder. This archive importer accepts at most 50,000 entries and 8 GiB of total uncompressed data.</p>
 
-<p><strong>Free space.</strong> The drive containing the temporary folder needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows temporary drive even when the library is on another disk.</p>
+<p><strong>Free space.</strong> On the drive containing the launcher’s temporary folder, allow enough space for the extracted game files plus at least 256 MiB. Allow additional space for the game library, especially if it is on the same drive.</p>
 
 <p><strong>After extraction.</strong> Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 </details>
@@ -395,7 +404,7 @@ First difference noticed
 
 #### Downloading and installing system software
 
-<p><strong>Two installation methods.</strong> Select a local .pup or choose Download. Both paths currently verify the official <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> 3.74 file size and <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> against known values. Mismatches are rejected.</p>
+<p>For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.</p>
 
 <p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier. The <strong>PSVUPDAT.PUP</strong> link opens <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s system software page. If the launcher still reports missing files, leave the folder in place. <a href="#4-set-up-system-software">Reinstall the system software</a> using <strong>Download</strong> or the original 3.74 PUP. The launcher checks the version record and two required modules.</p>
 

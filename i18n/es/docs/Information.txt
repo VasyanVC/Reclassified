@@ -13,9 +13,9 @@ Donación puntual  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified es un proyecto no oficial y sin fines comerciales basado en Project Nativ.
 Utiliza la recompilación estática para llevar Call of Duty®: Black Ops Declassified de
-PlayStation® Vita a otras plataformas. La versión actual funciona en Windows® x64. En el
-lanzador puedes preparar el juego, crear perfiles y configurar los gráficos, el sonido, los
-controles y el HUD.
+PlayStation® Vita a otras plataformas. La primera versión para Windows® x64 (0.0.1) se publicó
+el 31 de diciembre de 2026. En el lanzador puedes preparar el juego, crear perfiles y
+configurar los gráficos, el sonido, los controles y el HUD.
 
 VasyanVC · Vivo en la Federación de Rusia / República de Crimea / Ciudad Heroica de Sebastopol
 
@@ -31,8 +31,8 @@ los materiales legalmente, dar crédito a sus autores y cumplir las condiciones 
 licencias. Facilitar el acceso a los juegos nunca justifica vulnerar los derechos de sus
 creadores.
 
-Desarrollo este proyecto no comercial por mi cuenta. Tengo previsto publicar las versiones en
-GitHub cuando estén listas para su distribución. El apoyo en Boosty es voluntario.
+Desarrollo este proyecto no comercial por mi cuenta. Publico las versiones y sus notas en
+GitHub Releases. El apoyo en Boosty es voluntario.
 
 Desarrollo Reclassified con ayuda de herramientas de IA. Defino las tareas, reviso los
 resultados y decido qué cambios incorporar.
@@ -50,8 +50,10 @@ Juego original para PlayStation® Vita © 2012 Activision Publishing, Inc.
 Buscar · Busca varias palabras a la vez. Pulsa Intro para ir al siguiente resultado o Mayús +
 Intro para volver al anterior.
 
-Primeros pasos · Requisitos / Primer inicio / Preparación / Shaders / Base de datos / Idioma y
-región
+Versión 0.0.1 · Novedades en PC / Qué ZIP descargar / Verificar SHA-256
+
+Primeros pasos · Requisitos / Hardware / Primer inicio / Software del sistema / Preparación /
+Archivos comprimidos / Idioma y región / Base de datos / Shaders
 
 Imagen, sonido y controles · Pantalla / Gráficos / Supervisión / Audio / Controles / Editor
 HUD
@@ -86,9 +88,9 @@ Audio. Elige una salida de audio por cable o Bluetooth que Windows reconozca. Pr
 canales y ajusta el retardo del audio. Regula por separado el volumen general y el de los
 efectos, las voces y la música.
 
-Pantalla. Elige el monitor, el modo de ventana, la configuración de VSync y el campo de
-visión. Mantén el objetivo original de 30 FPS o prueba a jugar a 60 FPS. Se estudia la
-posibilidad de elevar el límite.
+Pantalla. Elige el monitor, el modo de ventana, la sincronización vertical y el campo de
+visión. El límite predeterminado en PC es de 60 FPS. Puedes volver al objetivo original de 30
+FPS. Se están estudiando límites superiores.
 
 Color. Compara el mismo fotograma antes y después de la calibración. Ajusta el brillo, el
 contraste, la gamma, la saturación, la temperatura de color, el matiz, las sombras y las altas
@@ -210,8 +212,9 @@ REQUISITOS
 
 05  Plataformas y requisitos
 
-Reclassified 0.0.1 funciona en Windows x64. En cada etapa seguiremos mejorando el rendimiento,
-la estabilidad y la interfaz del lanzador.
+Reclassified 0.0.1, la primera versión para Windows x64, se publicó el 31 de diciembre de
+2026. Esta versión permite jugar sin conexión. Seguiremos mejorando el rendimiento, la
+estabilidad y la interfaz del lanzador.
 
 En la primera fase prevemos desarrollar mods en paralelo con las versiones para Linux x86‑64 y
 Android.
@@ -223,8 +226,8 @@ considerar una versión para Wii U.
 El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los
 mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay fecha.
 
-Comprueba en GitHub Releases si hay un ZIP para Windows x64 en la sección Assets. Los archivos
-Source code solo contienen los archivos del repositorio.
+En GitHub Releases, elige Reclassified-0.0.1-Windows-x64.zip en la sección Assets. Los
+archivos de Source code no incluyen el lanzador.
 
 Las configuraciones de las futuras versiones son propuestas para las pruebas. Aún no se han
 confirmado los requisitos mínimos, los FPS ni las fechas de lanzamiento. Evita comprar
@@ -248,10 +251,10 @@ Silicon / Nintendo Switch de primera generación / Mods
 
 06  Guía de hardware para Windows Versión actual
 
-Se recomienda Windows 11 x64. Para Windows 10 x64, el objetivo de compatibilidad es la versión
-22H2. Comprueba que el controlador gráfico sea compatible con Vulkan y que tengas instalado
-Microsoft Edge WebView2 Runtime. Abrir el menú solo confirma que funciona la interfaz del
-lanzador. Comprueba por separado cómo se renderiza el juego.
+Recomendamos Windows 11 x64. Para Windows 10, el objetivo es la versión 22H2 x64. Abrir el
+lanzador no basta para comprobar cómo se renderiza el juego. El ZIP incluye .NET, WebView2,
+Python y 7-Zip. No tienes que instalarlos por separado. Necesitas Windows x64 y un controlador
+Vulkan compatible. Solo se han probado algunas configuraciones.
 
 El juego funcionó en todas las configuraciones de PC que probó el desarrollador. Aún no se ha
 probado el juego en un PC con 8 GB de RAM. La memoria de vídeo se cuenta aparte.
@@ -381,8 +384,10 @@ menú principal puedes volver a abrir Preparar juego, debajo de Jugar.
 8–9 · Trucos → Información Los trucos son opcionales. En la pantalla Información, pulsa Crear
 perfil para abrir el menú principal.
 
-Verifica el juego y el software del sistema y luego prepara los shaders. Si Jugar sigue sin
-estar disponible, consulta las instrucciones que aparecen debajo del botón.
+El lanzador detecta la región y la versión de tu copia y selecciona automáticamente el
+ejecutable de Windows correspondiente, ya compilado. No hace falta compilar el código del
+juego en tu equipo. Espera a que termine la importación. Si el lanzador te lo pide, prepara
+los sombreadores para tu tarjeta gráfica y selecciona «Jugar».
 
 El primer perfil es obligatorio. Para descartar un perfil adicional que aún estás
 configurando, selecciona «Cancelar» debajo de la barra de progreso. Espera dos segundos y
@@ -552,9 +557,9 @@ la misma región. Elige el idioma del juego y pulsa «Comprobar y aplicar». Dur
 configuración inicial, «Siguiente» también aplica los cambios.
 
 Ediciones regionales. PCSE00097 (EE. UU.), PCSB00213 (Europa), PCSB00232 (Rusia y Polonia) y
-PCSG00135 (Japón) usan carpetas distintas. La versión 1.00 requiere el entorno de ejecución de
-la región correspondiente. La actualización opcional 1.02 debe coincidir con la región de tu
-juego. Los idiomas disponibles varían según la edición. Algunas mejoras y trucos están
+PCSG00135 (Japón) usan carpetas distintas. El lanzador selecciona automáticamente el
+ejecutable de la versión 1.00. La actualización 1.02 y el juego base deben tener el mismo ID
+de título. Los idiomas disponibles varían según la edición. Algunas mejoras y trucos están
 diseñados para la versión 1.02.
 
 Cambio de edición. En «Preparar juego», elige una edición instalada y un idioma. Si cambias de
@@ -571,12 +576,15 @@ Si la verificación falla. Comprueba que puedas acceder a la carpeta, que haya e
 la unidad y que la versión del paquete sea la correcta. Haz una copia de seguridad de tu
 progreso antes de volver a importar. No mezcles archivos de distintas instalaciones.
 
-PCSE00097 — Inglés PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
+PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Al importar otra edición, vuelve a elegir el juego base y, si lo deseas, la actualización de
-la misma región. Puedes añadir los archivos en cualquier orden. Si eliges un archivo PUP, el
-lanzador instala primero el software del sistema.
+Puedes elegir los archivos en cualquier orden. Si incluyes un PUP, el lanzador instala primero
+el software del sistema. Para importar el juego y la actualización a la vez, selecciona la
+carpeta que contiene app0 y patch0. Ambos deben tener el mismo ID de título. Al volver a
+importar app0 se conserva la actualización 1.02 ya instalada para ese ID de título. Para
+ejecutar la versión 1.00 por separado, extrae el ZIP en una carpeta nueva y vacía e importa
+allí solo app0.
 
 Véase también · Idioma del lanzador, idioma del juego y región / Importar archivos ZIP, 7z,
 RAR y PKG / Descarga e instalación del software del sistema / Shaders
@@ -604,10 +612,9 @@ Antes de la extracción. El importador examina la lista de entradas del archivo 
 entradas cifradas, los enlaces, las rutas duplicadas y las que apuntan fuera de la carpeta de
 extracción. Admite un máximo de 50 000 entradas y un total de 8 GiB de datos descomprimidos.
 
-Espacio libre. En la unidad de archivos temporales debe caber el contenido descomprimido y
-quedar al menos 256 MiB libres. La biblioteca de trabajo también ocupa espacio en la unidad de
-destino. Comprueba el espacio de la unidad de archivos temporales de Windows aunque la
-biblioteca esté en otro disco.
+Espacio libre. En la unidad que contiene la carpeta temporal del lanzador, reserva espacio
+para los archivos del juego descomprimidos y al menos 256 MiB adicionales. Ten en cuenta
+también el espacio que ocupa la biblioteca, sobre todo si está en la misma unidad.
 
 Después de la extracción. La extracción tiene un límite de cinco minutos. Después se
 comprueban las rutas resultantes, los tipos de paquete y las ediciones. Al finalizar
@@ -618,10 +625,10 @@ Véase también · Base de datos / Preparar juego / Importar archivos ZIP, 7z, R
 
 21  Descarga e instalación del software del sistema
 
-Dos métodos de instalación. Descarga el software del sistema desde el sitio de Sony o elige el
-archivo PUP oficial sin modificar. Por ahora, el lanzador solo acepta la versión 3.74. Tenemos
-previsto añadir compatibilidad con versiones posteriores a medida que las verifiquemos. En
-ambos casos, el lanzador comprueba el tamaño del archivo y su suma de verificación SHA-256.
+Para instalar el software de PS Vita 3.74 automáticamente desde Sony, elige la opción de
+descarga. También puedes seleccionar un archivo PUP original o una carpeta del sistema 3.74 ya
+preparada. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o los tres archivos
+necesarios de la carpeta. Aún no se admiten otras versiones.
 
 Qué hace el botón «Descargar». El lanzador consulta la página del proveedor para localizar la
 actualización del sistema. La disponibilidad depende del proveedor. Las direcciones, la
@@ -721,7 +728,9 @@ Cuándo volver a preparar los shaders. El registro de preparación contiene info
 los ejecutables, la lista de shaders y la escala de renderizado. Algunas entradas locales
 incluyen rutas, tamaños y fechas de modificación de archivos. Los controladores pueden
 eliminar entradas de la caché. Prepara los shaders en el PC de destino en lugar de copiar el
-registro.
+registro. Vuelve a abrir el lanzador después de mover la carpeta a otro equipo, cambiar la
+tarjeta gráfica o actualizar el controlador. Si se te solicita, vuelve a preparar los
+sombreadores. No hace falta reinstalar el juego.
 
 Si aparece un aviso sobre la versión de FSR, abre «Gráficos» y elige 3.1.6 o 2.3.4, aunque FSR
 esté desactivado. Guarda los cambios y comprueba si los shaders están listos.
@@ -787,9 +796,9 @@ nitidez / Supervisión e interpretación de métricas
 
 28  Gráficos, filtrado y nitidez
 
-El dispositivo de renderizado se configura de forma predeterminada en «Auto» para priorizar el
-rendimiento. Puedes elegir manualmente una GPU dedicada o integrada, o usar SwiftShader en la
-CPU para el diagnóstico. El monitor se elige por separado en «Pantalla».
+El modo automático da prioridad a la GPU de mayor rendimiento. También puedes elegir la GPU
+integrada o dedicada. Si SwiftShader está disponible, úsalo para diagnosticar el renderizado
+por CPU. El monitor se elige por separado en «Pantalla».
 
 Preajustes de calidad. Elige uno de los cinco preajustes. El borde y el título indican cuál
 está activo. Para cambiar los valores manualmente, elige «Personalizado» y guarda los cambios
@@ -1003,10 +1012,9 @@ AUDIO
 
 35  Audio, muestras y sincronización
 
-«Auto» usa la salida predeterminada de Windows durante la partida. Si al conectar unos
-auriculares cambia la salida predeterminada, el audio pasa a los auriculares sin reiniciar el
-juego. El icono indica el tipo de dispositivo. Elige una salida por su nombre para seguir
-usándola. Pulsa las flechas para actualizar la lista.
+El modo automático usa la salida de audio predeterminada de Windows. Para usar unos
+auriculares o altavoces concretos, selecciónalos por su nombre. Si pierdes el sonido al
+desconectar un dispositivo, vuelve al modo automático y reinicia el juego.
 
 Niveles de volumen. El volumen general afecta a todo el sonido. Los efectos, las voces y la
 música tienen controles independientes. Si el volumen general está a cero, subir el de una
@@ -1551,7 +1559,8 @@ traducción no se repite en cada inicio.
 Preparación local. El lanzador comprueba y extrae los datos seleccionados, prepara la
 biblioteca y aplica el perfil activo. Crea archivos de trabajo, ajustes de configuración y
 cachés. Los niveles, las texturas y el sonido siguen dependiendo de los datos de tu copia del
-juego.
+juego. Después de cambiar de tarjeta gráfica o actualizar el controlador, comprueba si los
+sombreadores están listos.
 
 Durante la ejecución. El entorno de ejecución gestiona las llamadas al sistema, la entrada y
 el sonido. La versión para PC utiliza SDL3 y la API gráfica Vulkan. Preparar los shaders
@@ -1654,10 +1663,10 @@ SEGURIDAD Y RED
 
 61  Certificados, firmas digitales y verificación de archivos
 
-Firma del editor. En el momento de la comprobación, los archivos Launcher.exe,
-LauncherShell.exe y game_cascade.exe de la compilación interna no tenían firma Authenticode.
-Windows puede indicar que el editor es desconocido. El nombre del archivo, el logotipo o la
-versión por sí solos no acreditan su procedencia.
+En Windows, abre PowerShell en la carpeta del ZIP y ejecuta el siguiente comando. Compara el
+resultado con el valor SHA-256 de ese archivo en GitHub Releases. Si no coinciden, no ejecutes
+los archivos. Get-FileHash -Algorithm SHA256 -LiteralPath
+'./Reclassified-0.0.1-Windows-x64.zip'
 
 Próximas versiones. Si una versión futura lleva firma digital, abre las propiedades del
 archivo en Windows y comprueba el firmante y la validez de la firma en la pestaña Firmas
@@ -1743,8 +1752,8 @@ comparación de versiones se realiza en local. La solicitud no incluye archivos 
 archivo del juego ni estadísticas de juego. Si no hay un repositorio configurado, el lanzador
 usa la información de versión local.
 
-Descarga bajo demanda. Al seleccionar «Descargar», el lanzador se conecta al sitio web y al
-servidor de actualizaciones de Sony. Puedes verificar un archivo PUP local sin conexión.
+La descarga desde Sony requiere conexión a Internet. Puedes comprobar un PUP original o una
+carpeta 3.74 ya preparada sin conexión.
 
 Servicios de terceros. Las guías externas y las páginas del proyecto se abren en el navegador
 cuando lo solicitas. El sitio puede recibir tu dirección de red y las cabeceras técnicas de la
@@ -2077,11 +2086,9 @@ lanzadores de terceros
 
 79  Versiones publicadas, código fuente y lanzadores de terceros
 
-Elegir un archivo. En GitHub Releases, revisa el propietario del repositorio, la etiqueta, las
-notas de la versión y las descripciones de los archivos. Los archivos de código fuente
-corresponden a una etiqueta del repositorio. La compilación para Windows se descarga por
-separado si el autor la ofrece. La presencia en GitHub no acredita por sí sola el origen ni el
-derecho de redistribución.
+Elegir un archivo. En GitHub Releases, elige Reclassified-0.0.1-Windows-x64.zip en la sección
+Assets. Los archivos de Source code no incluyen el lanzador. La presencia en GitHub no
+acredita por sí sola el origen ni el derecho de redistribución.
 
 Cómo verificar una descarga. Compara el hash SHA-256 del archivo descargado con una referencia
 fiable ajena al sitio de réplica, como las notas de publicación del autor. Si la versión es

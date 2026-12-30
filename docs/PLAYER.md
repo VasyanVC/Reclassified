@@ -32,6 +32,8 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 Open **Information** on the home screen. The guide contains **88 help topics** and **25 component notices**. [Browse them in launcher order](Information.md). You can search them offline. Following a link to a website requires an internet connection.
 
+🔎 [Display](#display-frame-rate-and-field-of-view) · [Audio](#audio-samples-and-synchronization) · [Input](#controls) · [Play locked?](../SUPPORT.md#why-is-play-locked)
+
 | To… | In the search box |
 | --- | --- |
 | Find a setting | Enter a few words from the heading or description. Each result contains all your search terms, in any order. Try `audio delay` in English. |
@@ -91,7 +93,7 @@ Use one scene as a reference. Set the frame target and window mode first. Change
 
 | Setting | What to look for |
 | --- | --- |
-| Rendering device | Start with **Auto**. If needed, choose an integrated or discrete GPU. <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader renders on the CPU for diagnostics. Choose the monitor separately under **Display**. |
+| Rendering device | Auto favors the higher-performance GPU. You can also select an integrated or discrete GPU. If <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader is available, use it for CPU rendering diagnostics. Choose the monitor separately under Display. |
 | Shadows | **Minimum** and **Low** use 1024 × 1024 shadow maps. Low softens the edges. **Medium** uses 2048 × 2048 and **Maximum** uses 3072 × 3072. |
 | Textures and models | Version **1.02** adds five detail levels for each. These controls are unavailable in 1.00. |
 | Anisotropic filtering | Compare distant floors at the same camera angle. Filtering goes up to 16× and can be adjusted independently of <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
@@ -173,7 +175,7 @@ Note the original value. Try a small change, select **Save** in the launcher and
 
 ## Controls
 
-[Check detection, bindings and prompts](../SUPPORT.md#input-checks) · [Double inputs or changing prompts](../SUPPORT.md#double-inputs-and-changing-prompts) · [What was tested](#controls-in-the-test-build)
+[Check detection, bindings and prompts](../SUPPORT.md#input-checks) · [Double inputs or changing prompts](../SUPPORT.md#double-inputs-and-changing-prompts) · [What was tested](#controls-in-version-001)
 
 | Input | Behavior |
 | --- | --- |
@@ -183,7 +185,7 @@ Note the original value. Try a small change, select **Save** in the launcher and
 
 Layout names describe the prompts. They cannot add sensors or vibration to a device. For the skip prompt, hold the button until the ring fills. Releasing it early cancels the countdown.
 
-## Controls in the test build
+## Controls in version 0.0.1
 
 | Input | Observed behavior |
 | --- | --- |

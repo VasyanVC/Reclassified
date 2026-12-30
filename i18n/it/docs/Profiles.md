@@ -63,7 +63,7 @@ Se manca un checkpoint salvato in precedenza, [proteggi il profilo originale](#p
 
 ## Trasferire il profilo su un altro PC
 
-**Versione portatile 0.0.1** · Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione.
+**Versione portatile 0.0.1 · 31 dicembre 2026** · Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione.
 
 📦 [Installazione](Installation.md) · 🛟 [Aiuto per l’avvio](../SUPPORT.md)
 

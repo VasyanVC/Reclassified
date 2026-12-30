@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#pierwsze-kroki"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="docs/README.md#testy">📊 Testy</a></sub></p>
 
+## 2026-12-31
+
 **Co nowego · 0.0.1** · [Wydania](https://github.com/VasyanVC/Reclassified/releases)
 
-Utwórz profil z gotowymi ustawieniami ekranu, grafiki, dźwięku, sterowania i interfejsu HUD. Przejrzyj je po kolei lub przejdź od razu do przygotowania gry. Przygotuj pliki i shadery, a następnie graj offline. Launcher obsługuje osiem języków i domyślnie przechowuje profile oraz zapisy gry w folderze Data.
+31 grudnia 2026 r. ukazała się pierwsza wersja <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 (0.0.1). Utwórz profil z gotowymi ustawieniami ekranu, grafiki, dźwięku, sterowania i interfejsu HUD. Przejrzyj je po kolei lub przejdź od razu do przygotowania gry. Przygotuj pliki i shadery, a następnie graj offline. Launcher obsługuje osiem języków i domyślnie przechowuje profile oraz zapisy gry w folderze Data.
+
+**Wersja 0.0.1** · [Nowości na PC](../../docs/guide/pl.md#czym-wersja-na-pc-różni-się-od-oryginału-na-ps-vita) · [Który ZIP pobrać](../../docs/guide/pl.md#wydania-kod-źródłowy-i-launchery-innych-producentów) · [Sprawdź SHA-256](../../docs/guide/pl.md#certyfikaty-podpisy-cyfrowe-i-weryfikacja-plików)
+
+🛠️ **Szybki start**
+
+- Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze.
+- Aby automatycznie zainstalować oprogramowanie <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 ze strony <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, wybierz opcję pobierania. Możesz też wskazać oryginalny plik PUP lub przygotowany folder systemowy 3.74. Program sprawdza rozmiar i sumę SHA-256 pliku PUP albo trzy wymagane pliki w folderze. Inne wersje nie są jeszcze obsługiwane.
+- Aby zaimportować grę i aktualizację razem, wybierz folder zawierający <code>app0</code> i <code>patch0</code>. Oba muszą mieć ten sam identyfikator gry (Title ID). Do wersji 1.00 wystarczy <code>app0</code>. Trening wymaga aktualizacji 1.02.
+- Poczekaj na zakończenie importu. Jeśli pojawi się taki komunikat, przygotuj shadery dla swojej karty graficznej, a następnie wybierz „Graj”.
+
+<sub>Wyniki wcześniejszej kompilacji. Testy uruchamiania tej wersji są dokumentowane osobno.</sub>
 
 Na komputerze testowym z systemem Windows sprawdziliśmy rozpakowanie, integralność plików, tworzenie profilu, oba warianty konfiguracji i uruchamianie gry offline. Pozostaje test na komputerze z 8 GB pamięci RAM i świeżą instalacją systemu.
 
@@ -98,11 +111,11 @@ W 30 próbach uruchomienia użyto przygotowanych plików lokalnych i osobnych pr
 - Zmiana przypisania skrótu nakładki w grze była widoczna w launcherze.
 - Podpowiedzi dla klawiatury i kontrolera odpowiadają zapisanemu skrótowi. W nowych ustawieniach domyślna głośność główna wynosi teraz 100%. Wcześniej wybrane wartości pozostają bez zmian.
 - W kompaktowym oknie launchera sprawdzono przypisywanie i przywracanie skrótu, wyświetlanie trofeów oraz nawigację. Testy programowe objęły 26 pozycji przycisków kontrolera oraz spusty. Nie mierzono rzeczywistych wibracji ani wykrywania ruchu.
-- Wszystkie sześć kompilacji środowiska wykonawczego odpowiadało plikom w pakiecie. Testy te nie potwierdzają działania misji w kolejnych wydaniach.
+- Wyniki wcześniejszej kompilacji. Testy uruchamiania tej wersji są dokumentowane osobno. Wszystkie sześć kompilacji środowiska wykonawczego odpowiadało plikom w pakiecie. Testy te nie potwierdzają działania misji w kolejnych wydaniach.
 
 ## 2026-12-14
 
-- **Integralność pakietu** — sześć plików wykonywalnych dla systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows odpowiadało wynikom kompilacji. Dla wersji 1.00 każde z czterech wydań ma osobny plik. Wersję 1.02 obsługują dwa pliki, jeden dla wydania z <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USA i jeden wspólny dla trzech pozostałych wydań.
+- Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry.
 - **Operacja 1** — przetestowano PCSB00232 1.02 na oddzielnym profilu. Sprawdzono klawiaturę i mysz, skrót nakładki i zmiany ustawień ekranu.
 - **Trwałość ustawień profilu** — po ponownym uruchomieniu sprawdzono pole widzenia, głośność i tryb wyświetlania w grze i launcherze.
 - **Dźwięk** — nagrano sygnał audio z systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, wyciszając osobno dialogi, efekty i muzykę w menu. Nie oceniano subiektywnej jakości odsłuchu.

@@ -32,7 +32,7 @@
 | Пункт | Условия для текущей сборки |
 | --- | --- |
 | Система | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. В справке лаунчера рекомендуется <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 с последними обновлениями. |
-| Лаунчер | <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> |
+| Лаунчер | **В комплекте** · <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> · <picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip |
 | Графика | <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan через <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU. Минимальные требования к видеокарте и объёму видеопамяти ещё уточняются. |
 | Игра | Ваша копия поддерживаемого издания для <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita версии 1.00. Для обычной игры достаточно базовой версии. Для [тренировки без сети](Profiles.md#тренировка-без-сети-и-локальные-рекорды) нужно официальное обновление 1.02 с тем же кодом игры. |
 | Системное ПО | Официальное системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Планируется поддержка версии 3.74 и новее. Текущая сборка принимает только 3.74. |
@@ -68,7 +68,7 @@
 
 #### Платформы и системные требования
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 работает на <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. На каждом этапе мы будем повышать производительность и стабильность, улучшать лаунчер и его интерфейс. Рекомендуется Windows 11 x64. Совместимость с Windows 10 22H2 пока не подтверждена. Нужна видеокарта с драйвером Vulkan. Проверки на чистой Windows 10 и на ПК с 8 ГБ ОЗУ ещё предстоят.
+31 декабря 2026 года вышла первая версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 — 0.0.1. Рекомендуется <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 11 x64. Совместимость с <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 22H2 пока не подтверждена. Нужна видеокарта с драйвером <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. Проверки на чистой <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 10 и на ПК с 8 ГБ ОЗУ ещё предстоят.
 
 <p>На первом этапе мы планируем работать над версиями для <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 и <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android и параллельно разрабатывать модификации.</p>
 
@@ -78,7 +78,7 @@
 
 [Этапы разработки](ROADMAP.md#порядок-переноса-на-платформы) · [Мультиплеер](ROADMAP.md#мультиплеер)
 
-Проверьте на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, появился ли ZIP для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 в разделе Assets. В архивах Source code находятся только файлы репозитория.
+В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет.
 
 <p>Конфигурации для будущих версий — ориентиры для испытаний. Минимальные требования, частота кадров и даты выпуска пока не подтверждены. Не покупайте оборудование только на основании этих оценок.</p>
 
@@ -90,7 +90,9 @@
 
 #### Windows — какой компьютер выбрать
 
-<p>Рекомендуется <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11</a> x64. Для <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 x64</a> планируется совместимость с 22H2. Проверьте драйвер <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a>. Если появился главный экран, лаунчер запустился и загрузил профиль. Подготовку и работу самой игры проверяйте отдельно.</p>
+<p>Рекомендуем <a href="https://www.microsoft.com/windows/windows-11"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 x64</a>. Целевая версия <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> — 22H2 x64. Открытие меню ещё не проверяет вывод изображения в игре.</p>
+
+В архив включены <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET, <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2, <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python и <picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip. Отдельно устанавливать их не нужно. Нужны <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 и совместимый драйвер <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. Проверены только отдельные конфигурации.
 
 <p>Текущие замеры в <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows выполнены на ПК с 16 ГБ ОЗУ. Проверка с 8 ГБ ещё впереди. Видеопамять учитывается отдельно.</p>
 
@@ -154,7 +156,7 @@
 
 Профили, сохранения, настройки, библиотека и кэш шейдеров по умолчанию находятся в папке <code>Data</code>. Перед переносом закройте игру и лаунчер. Скопируйте всю папку Reclassified и сохраните исходную копию, пока не проверите прогресс на новом месте.
 
-👤 [Перенос профиля](Profiles.md) · 🛟 [Помощь при запуске](../SUPPORT.md)
+👤 [Перенос профиля](Profiles.md) · 🛟 [Помощь при запуске](../SUPPORT.md) · [Файлы игры](#3-импортируйте-игру) · [Системное ПО](#4-подготовьте-системное-по) · [Шейдеры и запуск](#5-проверьте-файлы-и-запустите-игру)
 
 1. **Создайте профиль.** Выберите аватар и язык интерфейса. Ник должен содержать 10–24 символа без пробелов. Допустимы только латинские буквы (A–Z, a–z), цифры (0–9) и знаки `! ? . _ -`. Нужны хотя бы одна заглавная буква, одна цифра и один из этих знаков. Мастер сохраняет пройденные этапы, поэтому [прерванную настройку можно продолжить](Profiles.md#продолжить-настройку-профиля).
 
@@ -169,7 +171,11 @@
 
 <details><summary>У меня есть папка, PKG или архив</summary>
 
-Для нового издания выберите базовую игру и при желании соответствующее региональное обновление. Файлы можно выбирать в любом порядке. Если выбран PUP, лаунчер сначала установит системное ПО. Базовая игра устанавливается до обновления. Для тренировки нужна версия 1.02 того же издания. Если оно уже установлено, [переключитесь на него без повторного импорта](#5-проверьте-файлы-и-запустите-игру). Для папки выберите каталог, в котором находится <code>sce_sys</code>. Отдельный PKG не нужно упаковывать в ZIP. В одном архиве допустимо только одно издание — базовая игра, её обновление или оба компонента. [Проверьте структуру и ограничения](#3-импортируйте-игру).
+Для нового издания выберите базовую игру и при желании соответствующее региональное обновление. Файлы можно выбирать в любом порядке. Если выбран PUP, лаунчер сначала установит системное ПО. Базовая игра устанавливается до обновления. Для тренировки нужна версия 1.02 того же издания.
+
+Если оно уже установлено, [переключитесь на него без повторного импорта](#5-проверьте-файлы-и-запустите-игру). Для папки выберите каталог, в котором находится <code>sce_sys</code>. Отдельный PKG не нужно упаковывать в ZIP. В одном архиве допустимо только одно издание — базовая игра, её обновление или оба компонента. [Проверьте структуру и ограничения](#3-импортируйте-игру).
+
+Чтобы импортировать игру и обновление вместе, выберите папку с <code>app0</code> и <code>patch0</code>. Идентификаторы игры (Title ID) должны совпадать. Если для этого издания уже установлено обновление 1.02, повторный импорт <code>app0</code> его сохранит. Чтобы отдельно запустить 1.00, распакуйте ZIP в новую пустую папку и импортируйте туда только <code>app0</code>. Он должен совпадать. Перед сменой версии закройте игру и сохраните резервную копию рабочей папки [<picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md).
 
 </details>
 
@@ -181,7 +187,7 @@
 
 <details><summary>Игра у меня есть, но нужно системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita</summary>
 
-В разделе «Подготовка игры» нажмите «Скачать» или выберите свой PUP. Текущая сборка проверяет PUP версии 3.74 отдельно от обновления игры. [Проверьте размер файла и <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](#4-подготовьте-системное-по).
+Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.
 
 </details>
 
@@ -239,14 +245,15 @@ Update/PCSE00097/
 | Файл | Результат |
 | --- | --- |
 | Оригинальный файл PUP версии 3.74 от <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony | Принимается при совпадении заголовка, размера и контрольной суммы <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Перед установкой лаунчер ещё раз проверяет локальный файл. |
+| 📂 Подготовленная папка 3.74 | Укажите папку в разделе «Подготовка игры». Лаунчер проверит файл версии и два обязательных модуля. |
 | Более поздний выпуск <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony | Дождитесь сборки лаунчера с явно указанной поддержкой этой версии. Более высокий номер сам по себе не подтверждает совместимость. |
 | Старый, модифицированный, неполный или неизвестный PUP | Файл отклоняется. Загрузите оригинал непосредственно с сайта <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Переименование не изменит содержимое файла. |
 
-В разделе «Подготовка игры» откройте строку системного ПО. Нажмите «Скачать», чтобы запросить обновление на [странице поддержки <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation](https://www.playstation.com/en-us/support/hardware/psvita/system-software/), или выберите локальный PUP. Локальная проверка работает без сети. При загрузке системного ПО обновление игры не устанавливается.
+Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети.
 
 **Если лаунчер по-прежнему не находит системное ПО**, не трогайте существующую папку. Лаунчер сверяет запись об установленной версии и два обязательных модуля с тем же списком файлов, который использует среда выполнения. Одного имени папки недостаточно для подтверждения установки. Снова выберите оригинальный PUP или нажмите «Скачать», затем проверьте индикатор системного ПО.
 
-Размер оригинального PUP версии 3.74 — 133 834 240 байт. При обоих способах установки проверяется <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Для самостоятельной проверки откройте <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell в папке с файлом и выполните следующие команды, подставив фактическое имя файла.
+Размер оригинального PUP версии 3.74 — 133 834 240 байт. Для самостоятельной проверки откройте <picture><img src="../../../docs/marks/powershell.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PowerShell в папке с файлом и выполните следующие команды, подставив фактическое имя файла.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
@@ -259,6 +266,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 [🔒 Кнопка «Играть» заблокирована](../SUPPORT.md#почему-кнопка-играть-недоступна) · [🪟 Пустое окно или чёрный экран](../SUPPORT.md#проблемы-при-запуске-и-чёрный-экран)
 
 1. Выберите язык игры. Нажмите «Проверить и применить», чтобы сохранить изменения, или «Проверить», чтобы проверить текущую установку. Переключаться между установленными изданиями можно без повторного импорта.
+
+   🛠️ **Быстрый запуск** · Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно. Дождитесь окончания импорта. Если лаунчер попросит подготовить шейдеры для вашей видеокарты, сделайте это и нажмите «Играть».
 2. Проверьте индикаторы игры и системного ПО. Если выбрали обновление, сверьте издание и версию.
 3. Вернитесь в главное меню. Если под кнопкой «Играть» ожидает выполнения «Компиляция шейдеров», запустите её и дождитесь завершения. При смене издания или обновлении видеодрайвера может потребоваться новый кэш шейдеров.
 4. Проверьте активный профиль и нажмите «Играть». Если кнопка заблокирована, выполните незавершённый шаг под ней.
@@ -288,7 +297,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 | Сборка <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified | Нажмите номер версии в меню профиля, чтобы прочитать примечания к установленной сборке, если они есть. В этой сборке источник для функции «Проверить обновления» не настроен. Перед сменой сборки [экспортируйте каждый профиль игрока](Profiles.md#на-исходном-пк). Через ZIP-архив репозитория обновить лаунчер нельзя. |
 | Базовая игра · 1.00 | [Проверьте код игры](Setup.md#выберите-издание). Если у вас только обновление, сначала импортируйте оригинальную игру. Версия 1.00 не требует обновления. [Проверки игрового процесса](Editions.md#как-читать-результаты) учитываются отдельно. |
 | Официальный игровой патч · 1.02 | Сохраните базовую версию 1.00. Сверьте коды игры у обоих пакетов и [импортируйте обновление](#3-импортируйте-игру). Загрузка системного ПО не заменяет обновление игры. |
-| Системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita · В этой сборке только 3.74 | Откройте «[Подготовка игры → Системное ПО](#4-подготовьте-системное-по)». Нажмите «Скачать» или выберите PUP со страницы [поддержки <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation](https://www.playstation.com/en-us/support/hardware/psvita/system-software/). Сама игра при этом не обновится. |
+| Системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita · В этой сборке только 3.74 | Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети. |
 | Графический драйвер | Проверьте готовность шейдеров под кнопкой «Играть». Если требуется подготовка, дождитесь её завершения перед [сравнением производительности](Comparison.md#сравнить-два-запуска). |
 
 <details>
@@ -364,9 +373,9 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### Подготовка игры и проверка версии
 
-<p>Первые шаги. Выберите папку или пакет игры и системное ПО в любом порядке. Для обычной игры достаточно версии 1.00. Для тренировки нужно соответствующее обновление 1.02. Выберите язык и нажмите «Проверить и применить». При начальной настройке кнопка «Далее» тоже применяет изменения.</p>
+<p>Первые шаги. Выберите папку или пакет игры и системное ПО в любом порядке. Для обычной игры достаточно версии 1.00. Для тренировки нужно соответствующее обновление 1.02. Выберите язык и нажмите «Проверить и применить». При начальной настройке кнопка «Далее» тоже применяет изменения. Чтобы импортировать игру и обновление вместе, выберите папку с <code>app0</code> и <code>patch0</code>. Идентификаторы игры (Title ID) должны совпадать.</p>
 
-<p><strong>Региональные издания.</strong> Для PCSE00097 (<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;США), PCSB00213 (<picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Европа), PCSB00232 (<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Россия и <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Польша) и PCSG00135 (<picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Япония) используются отдельные папки. Для запуска 1.00 нужна сборка вашего региона. Если устанавливаете обновление 1.02, его регион должен совпадать с базовой игрой. Набор языков зависит от издания. Отдельные улучшения и читы рассчитаны на 1.02.</p>
+<p><strong>Региональные издания.</strong> Для PCSE00097 (<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;США), PCSB00213 (<picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Европа), PCSB00232 (<picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Россия и <picture><img src="../../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Польша) и PCSG00135 (<picture><img src="../../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Япония) используются отдельные папки. Для версии 1.00 лаунчер сам выбирает нужный исполняемый файл. Обновление 1.02 и игра должны иметь одинаковый код издания (Title ID). Набор языков зависит от издания. Отдельные улучшения и читы рассчитаны на 1.02.</p>
 
 <p>Смена издания. В разделе «Подготовка игры» выберите установленное издание и доступный язык. Повторно импортировать те же файлы не нужно. Нажмите «Проверить и применить» и проверьте готовность шейдеров. Выбор запоминается в активном профиле. Для раздельного прогресса используйте разные профили.</p>
 
@@ -386,7 +395,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p><strong>До извлечения.</strong> Импортёр проверяет список записей. Архивы с паролем, ссылками, повторяющимися путями или путями, выходящими за пределы папки извлечения, отклоняются. Допускается до 50 000 записей и до 8 ГиБ суммарного распакованного объёма. Эти ограничения относятся к архивному импорту этой версии.</p>
 
-<p><strong>Свободное место.</strong> На диске, где находится временная папка, требуется место для распакованного содержимого и запас не менее 256 МиБ. Рабочая библиотека дополнительно занимает место на диске назначения. Даже если библиотека находится на другом диске, проверьте свободное место во временной папке <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.</p>
+<p><strong>Свободное место.</strong> Для распаковки архива с игрой нужно место на диске с временной папкой лаунчера. Оставьте место для всех распакованных файлов и ещё не менее 256 МиБ. Учтите и размер библиотеки игр, особенно если она на том же диске.</p>
 
 <p><strong>После извлечения.</strong> На распаковку отводится до пяти минут. Затем проверяются пути полученных файлов, тип пакета и издание. При штатном завершении работы с выбранным архивом лаунчер очищает временный каталог. Эти проверки не удостоверяют происхождение материалов. Используйте архивы из доверенного источника.</p>
 </details>
@@ -395,7 +404,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### Загрузка и установка системного ПО
 
-<p><strong>Два способа установки.</strong> Выберите локальный файл .pup или нажмите «Скачать». В обоих случаях размер и контрольная сумма <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> сверяются с эталонными значениями для официального файла <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> версии 3.74. При несовпадении файл отклоняется.</p>
+<p>Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.</p>
 
 <p><strong>Как работает загрузка.</strong> Лаунчер обращается к странице производителя и находит обновление системы. Доступность зависит от производителя. Адреса, региональные ограничения и условия могут меняться. Если загрузить файл не удалось, выберите совместимый файл, ранее полученный законным способом. Ссылка PSVUPDAT.PUP открывает страницу системного ПО <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если лаунчер по-прежнему сообщает о нехватке файлов, не трогайте папку. <a href="#4-подготовьте-системное-по">Переустановите системное ПО</a> через «Скачать» или из оригинального PUP версии 3.74. Лаунчер проверит запись о версии и два обязательных модуля.</p>
 

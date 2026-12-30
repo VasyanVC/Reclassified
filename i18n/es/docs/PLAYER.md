@@ -32,6 +32,8 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 Abre Información en la pantalla de inicio. La guía contiene 88 temas de ayuda y 25 avisos sobre componentes. [Consúltalos en el orden del lanzador](Information.md). Puedes buscar en ellos sin conexión. Para abrir un enlace a un sitio web necesitas internet.
 
+🔎 [Pantalla](#pantalla-frecuencia-de-fotogramas-y-campo-de-visión) · [Sonido](#audio-muestras-y-sincronización) · [Controles](#controles) · [¿No puedes jugar?](../SUPPORT.md#por-qué-está-bloqueado-el-botón-jugar)
+
 | Para… | En el cuadro de búsqueda |
 | --- | --- |
 | Buscar un ajuste | Escribe unas palabras del título o la descripción. Los resultados incluyen todas las palabras en cualquier orden. En la interfaz en inglés, prueba con `audio delay`. |
@@ -91,7 +93,7 @@ Toma una escena como referencia. Fija primero la frecuencia de fotogramas objeti
 
 | Ajuste | Qué buscar |
 | --- | --- |
-| Dispositivo de renderizado | Empieza con Auto. Si es necesario, elige una GPU integrada o dedicada. <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader usa la CPU para renderizar con fines de diagnóstico. Elige el monitor por separado en Pantalla. |
+| Dispositivo de renderizado | El modo automático da prioridad a la GPU de mayor rendimiento. También puedes elegir la GPU integrada o dedicada. Si <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader está disponible, úsalo para diagnosticar el renderizado por CPU. El monitor se elige por separado en «Pantalla». |
 | Sombras | **Mínimo** y Bajo usan mapas de sombras de 1024 × 1024. Bajo suaviza los bordes. Medio usa 2048 × 2048 y Máximo, 3072 × 3072. |
 | Texturas y modelos | La versión 1.02 añade cinco niveles de detalle para cada uno. Estos ajustes no están disponibles en la versión 1.00. |
 | Filtrado anisotrópico | Compara zonas lejanas del suelo con el mismo ángulo de cámara. El filtrado llega hasta 16× y se puede ajustar independientemente de <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
@@ -173,7 +175,7 @@ Anota el valor original. Haz un pequeño cambio, pulsa Guardar en el lanzador y 
 
 ## Controles
 
-[Comprobar la detección, las asignaciones y las indicaciones](../SUPPORT.md#comprobaciones-de-los-dispositivos-de-entrada) · [Entradas duplicadas o cambios en las indicaciones](../SUPPORT.md#entradas-duplicadas-y-cambios-en-las-indicaciones-en-pantalla) · [Qué se probó](#controles-en-la-versión-de-prueba)
+[Comprobar la detección, las asignaciones y las indicaciones](../SUPPORT.md#comprobaciones-de-los-dispositivos-de-entrada) · [Entradas duplicadas o cambios en las indicaciones](../SUPPORT.md#entradas-duplicadas-y-cambios-en-las-indicaciones-en-pantalla) · [Qué se probó](#controles-en-la-versión-001)
 
 | Entrada | Comportamiento |
 | --- | --- |
@@ -183,7 +185,7 @@ Anota el valor original. Haz un pequeño cambio, pulsa Guardar en el lanzador y 
 
 Los nombres de las distribuciones describen las indicaciones en pantalla. No añaden sensores ni vibración a un dispositivo. Para omitir una secuencia, mantén pulsado el botón indicado hasta que se llene el anillo. Si lo sueltas antes, se cancela la cuenta atrás.
 
-## Controles en la versión de prueba
+## Controles en la versión 0.0.1
 
 | Entrada | Comportamiento observado |
 | --- | --- |

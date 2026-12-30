@@ -14,7 +14,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 działa w systemie <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Na każdym etapie będziemy poprawiać wydajność, stabilność i interfejs programu. W planach są inne platformy. Nie ustalono jeszcze dat wydania.
+31 grudnia 2026 r. ukazała się pierwsza wersja <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 (0.0.1). Ta wersja pozwala grać offline. Nadal pracujemy nad wydajnością, stabilnością i interfejsem launchera. Terminy premier na innych platformach nie są jeszcze znane.
 
 [🗺️ Platformy](#kolejność-prac-nad-wersjami-na-poszczególne-platformy) · [🌐 Tryb wieloosobowy](#tryb-wieloosobowy) · [Historia testów](../CHANGELOG.md#wyniki-testów)
 
@@ -119,7 +119,7 @@ Po rozgrzaniu pamięci podręcznej shaderów powtórz tę samą trasę. Zmierz 9
 
 Wibracje działały na kontrolerach przetestowanych przez twórcę. Działanie wibracji może się różnić w zależności od producenta, modelu i wersji kontrolera, sterownika oraz sposobu połączenia.
 
-[Materiały potwierdzające i kontekst](PLAYER.md#sterowanie-w-wersji-testowej) · [Powiązane zadanie 1](#1-sprawdź-pakiet-dla-systemu-windows-x64)
+[Materiały potwierdzające i kontekst](PLAYER.md#sterowanie-w-wersji-001) · [Powiązane zadanie 1](#1-sprawdź-pakiet-dla-systemu-windows-x64)
 
 ### 6 Przejdź grę od początku do końca w każdej wersji regionalnej
 
@@ -181,13 +181,13 @@ Po zakończeniu prac nad wersją na <picture><img src="../../../docs/nintendoswi
 
 [Poprzednie zadanie 9](#9-oceń-możliwości-konsoli-nintendo-switch-pierwszej-generacji)
 
-## Przed premierą
+## Kontrola przed każdym wydaniem
 
 ### 10 Sprawdź prawa do dystrybucji i zawartość pakietu
 
 **Do weryfikacji** · Wydanie
 
-**Reclassified 0.0.1 · Windows x64** · [Wydania](https://github.com/VasyanVC/Reclassified/releases)<br>Wersja testowa zawiera już pliki wykonywalne skompilowane z kodu gry oraz materiały podglądowe. Podczas konfiguracji program przygotowuje lokalne dane wybranego wydania, ale nie kompiluje tych plików. Do publikacji potrzebny jest osobny pakiet.
+**Reclassified 0.0.1 · Windows x64** · [Wydania](https://github.com/VasyanVC/Reclassified/releases)<br>Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze.
 
 Sprawdź pochodzenie i licencję każdego pliku, wymagania dotyczące udostępnienia kodu źródłowego oraz wpływ na prywatność. Na komputerze z czystą instalacją systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows użyj wyłącznie pakietu proponowanego do dystrybucji oraz własnej kopii gry i oprogramowania systemowego gracza. Bez dostępu do folderów programistycznych sprawdź pierwsze uruchomienie, utworzenie profilu, przygotowanie gry, działanie przycisku „Graj” i powrót do launchera.
 

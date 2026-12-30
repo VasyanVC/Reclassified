@@ -31,7 +31,7 @@ W pull requeście dotyczącym dokumentacji używaj linków względnych, zadbaj o
 
 ## Jak potwierdzić błąd bez pisania kodu
 
-**Wersja przenośna 0.0.1** · Porównaj pierwsze uruchomienie w nowym folderze z kolejnym uruchomieniem na tym samym profilu. Po przeniesieniu folderu sprawdź, czy zachowały się język, awatar i postępy w grze.
+**Wersja przenośna 0.0.1 · 31 grudnia 2026 r.** · Porównaj pierwsze uruchomienie w nowym folderze z kolejnym uruchomieniem na tym samym profilu. Po przeniesieniu folderu sprawdź, czy zachowały się język, awatar i postępy w grze.
 
 📦 [Instalacja](docs/Installation.md) · 🛟 [Pomoc przy uruchamianiu](SUPPORT.md)
 

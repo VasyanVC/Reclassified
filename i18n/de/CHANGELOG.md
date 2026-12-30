@@ -4,9 +4,22 @@
 
 <p align="center"><sub><a href="README.md#erste-schritte"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="docs/README.md#tests">📊 Tests</a></sub></p>
 
+## 2026-12-31
+
 **Neuerungen · 0.0.1** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)
 
-Erstelle ein Profil mit Voreinstellungen für Anzeige, Grafik, Ton, Steuerung und HUD. Prüfe sie einzeln oder gehe direkt zur Spieleinrichtung. Bereite die Dateien und Shader vor und spiele offline. Der Launcher unterstützt acht Sprachen und speichert Profile und Spielstände standardmäßig im Ordner Data.
+Am 31. Dezember 2026 erschien mit <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 die erste Version für <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Erstelle ein Profil mit Voreinstellungen für Anzeige, Grafik, Ton, Steuerung und HUD. Prüfe sie einzeln oder gehe direkt zur Spieleinrichtung. Bereite die Dateien und Shader vor und spiele offline. Der Launcher unterstützt acht Sprachen und speichert Profile und Spielstände standardmäßig im Ordner Data.
+
+**Version 0.0.1** · [PC-Funktionen](../../docs/guide/de.md#so-unterscheidet-sich-die-pc-version-vom-original-für-ps-vita) · [Die richtige ZIP-Datei](../../docs/guide/de.md#veröffentlichungen-quellcode-und-launcher-von-drittanbietern) · [SHA-256 prüfen](../../docs/guide/de.md#zertifikate-digitale-signaturen-und-dateiprüfung)
+
+🛠️ **Schnellstart**
+
+- Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren.
+- Wähle für <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 den Download zur automatischen Installation von <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, eine unveränderte PUP-Datei oder einen vorbereiteten Systemordner für 3.74. Der Launcher prüft Größe und SHA-256-Prüfsumme der PUP-Datei oder drei erforderliche Dateien im Ordner. Andere Versionen werden noch nicht unterstützt.
+- Wähle für den gemeinsamen Import von Spiel und Update den Ordner mit <code>app0</code> und <code>patch0</code>. Beide müssen dieselbe Titel-ID haben. Für Version 1.00 genügt <code>app0</code>. Für das Training brauchst du Update 1.02.
+- Warte, bis der Import abgeschlossen ist. Bereite die Shader für deine Grafikkarte vor, wenn du dazu aufgefordert wirst, und wähle dann „Spielen“.
+
+<sub>Ergebnisse eines früheren Builds. Starttests für diesen Build werden separat erfasst.</sub>
 
 Auf dem Windows-Test-PC wurden Entpacken, Dateiintegrität, Profilerstellung, beide Einrichtungswege und der Offline-Start geprüft. Der Test auf einem frisch eingerichteten PC mit 8 GB RAM steht noch aus.
 
@@ -98,11 +111,11 @@ Für die 30 Startprüfungen wurden vorbereitete lokale Dateien und separate Test
 - Die im Spiel geänderte Overlay-Taste wurde im Launcher korrekt angezeigt.
 - Die Tastenhinweise für Tastatur und Controller entsprechen der gespeicherten Belegung. Bei neuen Einstellungen beträgt die Gesamtlautstärke standardmäßig 100%. Bereits gewählte Lautstärkewerte bleiben erhalten.
 - Der Test der Kompaktansicht des Launchers umfasste das Erfassen und Wiederherstellen von Tastenkürzeln, die Trophäenanzeige und die Navigation. Softwaretests prüften 26 Belegungsplätze für Controller-Tasten sowie die Trigger. Sie messen weder die tatsächliche Vibration noch die Bewegungserkennung.
-- Alle sechs erstellten Laufzeitversionen stimmten mit den entsprechenden Dateien im Paket überein. Damit sind keine Missionstests für weitere Editionen belegt.
+- Ergebnisse eines früheren Builds. Starttests für diesen Build werden separat erfasst. Alle sechs erstellten Laufzeitversionen stimmten mit den entsprechenden Dateien im Paket überein. Damit sind keine Missionstests für weitere Editionen belegt.
 
 ## 2026-12-14
 
-- **Paketintegrität** — sechs ausführbare <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Dateien stimmten mit den jeweiligen Build-Ergebnissen überein. Für 1.00 gibt es vier eigene ausführbare Dateien. Bei 1.02 decken zwei Dateien alle vier Editionen ab, eine für die <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USA und eine gemeinsame für die übrigen drei.
+- Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build.
 - **Operation 1** — PCSB00232 1.02 wurde mit einem isolierten Profil getestet. Geprüft wurden Tastatur, Maus, die Overlay-Taste und Änderungen an den Anzeigeeinstellungen.
 - **Gespeicherte Profileinstellungen** — nach dem Neustart wurden Sichtfeld, Lautstärke und Anzeigemodus im Launcher und im Spiel geprüft.
 - **Ton** — die <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Audioausgabe wurde aufgezeichnet, während Dialoge, Effekte und Menümusik einzeln stummgeschaltet wurden. Die subjektive Hörqualität wurde nicht beurteilt.

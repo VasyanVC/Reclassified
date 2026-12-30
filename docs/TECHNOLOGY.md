@@ -18,11 +18,11 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 <sub>This guide covers the <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
 
-The test build already contains native executables compiled from game code and media previews. Game setup prepares local data for the selected edition. It does not build these executables. A separate distribution package is required before publication.
+The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
 
 ## Launch diagram
 
-The developer translates the game code and builds the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows executable ahead of time. The launcher selects a runtime that matches your title ID and game version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony file. This build accepts <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s unmodified PUP for version 3.74 only. The launcher prepares the graphics pipelines on your PC.
+The launcher identifies the build it needs from the title ID and game version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony file. This build accepts <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s unmodified PUP for version 3.74 only. The launcher prepares the graphics pipelines on your PC.
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
     end
     subgraph PC["Player setup"]
         C["Check game and patch"] --> D["Select matching runtime"]
-        D --> E["Current build: verify the official 3.74 PUP"]
+        D --> E["PS Vita 3.74 · Sony / PUP / 📂"]
         E --> F["Prepare graphics pipelines"]
         F --> G["Start with local profile"]
     end
@@ -42,7 +42,7 @@ flowchart TD
 
 ## Follow one launch
 
-**📦 Portable build 0.0.1 · Test build**
+**📦 Version 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · December 31, 2026**
 
 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
 
@@ -54,20 +54,20 @@ The portable build includes <a href="https://dotnet.microsoft.com/"><picture><im
 
 | Stage | What happens | What to check |
 | --- | --- | --- |
-| Developer build | Game instructions are translated ahead of time and compiled with the runtime. | [Build components](Projects.md#what-reclassified-uses) |
-| Edition selection | The launcher pairs the title ID and version with one of six packaged runtimes. | [Eight verified packages](Editions.md) |
+| **Quick start** | The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code. | [Build components](Projects.md#what-reclassified-uses) |
+| Edition selection | The launcher identifies the build it needs from the title ID and game version. | [1.00 · 1.02](Editions.md) |
 | Local preparation | Game files and system software are verified separately. | [Import and firmware](Installation.md) |
 | Graphics preparation | The selected graphics settings determine which pipelines need to be ready. | [Shader cache](#shader-preparation) |
 | Gameplay | The runtime handles requests from the game and sends rendering commands to the GPU. | [Frame times and memory](Performance.md) |
 
 ## What gets compiled on my PC?
 
-The launcher prepares graphics pipelines for your GPU. The game code has already been compiled. If preparation runs again after a driver update, check [shader readiness](Installation.md#updates) before importing the game again.
+Check shader readiness after changing your GPU or updating its driver.
 
 | Question | Answer |
 | --- | --- |
 | What is the static recompiler? | The [tool in <picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) that translates <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita CPU instructions into C. |
-| What is <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | A port of one game, built using static recompilation. The launcher selects a prebuilt executable for your [edition and version](Setup.md#choose-your-copy). |
+| What is <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code. |
 | Can I compile the game from this repository? | The repository contains documentation and project resources only. It includes neither the game executable nor the tools and source files needed to build it. |
 
 <details><summary>🔎 Worked example · What changes when I install a game update?</summary>
@@ -79,7 +79,7 @@ Consider a <picture><img src="marks/us.svg" width="21" height="14" align="absmid
 | Base game only | The runtime for PCSE00097 version 1.00 | [Base game](Setup.md#pcse00097-100) |
 | Base game with the matching 1.02 update | The <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US runtime for version 1.02 | [Updated game](Setup.md#pcse00097-102) |
 
-The developer has already compiled both runtimes. If the launcher asks you to prepare shaders again, that step concerns graphics on your PC. It does not rebuild the game executable. [See how the other editions share runtimes](Editions.md#reading-the-table).
+Wait for the import to finish. If prompted, prepare shaders for your GPU, then select Play.
 
 </details>
 
@@ -87,7 +87,7 @@ The developer has already compiled both runtimes. If the launcher asks you to pr
 
 1. **Input selection.** The title ID and game version determine which executable a test uses.
 2. **Static translation.** The toolchain translates <picture><img src="marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM and Thumb code into C ahead of time.
-3. **Host compilation.** A compiler produces native <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 code. Packaging checks compare the result with the executable in the test package.
+3. **Quick start** · Check shader readiness after changing your GPU or updating its driver.
 
 ## During play
 
@@ -113,7 +113,7 @@ A successful build shows that the toolchain can translate and compile the code. 
 | Search Information or view your profile | The <picture><img src="marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 interface reads local content. |
 | Play offline | The active profile stores settings, saves and local records on the PC. |
 | Refresh the [supporter board](Projects.md#supporter-board) | The launcher reads a public JSON file from <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub without signing in. It keeps the last valid list locally. |
-| Download system software | If you choose **Download**, the launcher contacts <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony and verifies the file before installing it. You can also supply your own original PUP. |
+| Download system software | Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline. |
 | Check for updates | This build reads the installed version locally. With an update repository configured, the launcher can check <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub for the latest public release. The download button opens the release in your browser. |
 | Open an external guide | The system browser connects to the selected site. |
 | Export a profile | The launcher writes an unencrypted ZIP to the chosen destination. |
@@ -184,7 +184,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 <p><strong>Audio.</strong> Select a wired or <picture><img src="marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth output recognized by <picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Test the channels, adjust audio delay and adjust the master volume and the levels for effects, voices and music separately.</p>
 
-<p><strong>Display.</strong> Choose a monitor, window mode, VSync and field of view. Keep the original 30 FPS target or try 60 FPS. Higher limits are under consideration.</p>
+<p><strong>Display.</strong> Choose a monitor, window mode, VSync and field of view. The PC preset caps the frame rate at 60 FPS. You can switch to the original 30 FPS target. Higher caps are under consideration.</p>
 
 <p><strong>Color.</strong> Compare the same frame before and after calibration. Adjust brightness, contrast, gamma, saturation, temperature, tint, shadows and highlights.</p>
 

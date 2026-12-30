@@ -32,6 +32,8 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 Ouvrez « Informations » sur l’écran d’accueil. Le guide contient 88 rubriques d’aide et 25 notices de composants. [Parcourez-les dans l’ordre du lanceur](Information.md). Vous pouvez effectuer des recherches hors ligne. Une connexion Internet est nécessaire pour suivre un lien vers un site web.
 
+🔎 [Affichage](#affichage-fréquence-dimages-et-champ-de-vision) · [Son](#audio-échantillons-et-synchronisation) · [Commandes](#commandes) · [Bouton Jouer verrouillé ?](../SUPPORT.md#pourquoi-le-bouton--jouer--est-il-verrouillé-)
+
 | Pour… | Dans le champ de recherche |
 | --- | --- |
 | Trouver un réglage | Saisissez quelques mots du titre ou de la description. Chaque résultat contient tous les mots, quel que soit leur ordre. Dans l’interface anglaise, essayez `audio delay`. |
@@ -91,7 +93,7 @@ La rubrique « **Graphismes** » propose cinq préréglages de qualité et un mo
 
 | Réglage | Points à vérifier |
 | --- | --- |
-| Périphérique de rendu | Commencez par « Automatique ». Au besoin, choisissez un GPU intégré ou dédié. Pour les diagnostics, <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader effectue le rendu sur le CPU. Sélectionnez séparément l’écran dans « Affichage ». |
+| Périphérique de rendu | En mode automatique, le lanceur privilégie le GPU le plus performant. Vous pouvez aussi choisir le GPU intégré ou dédié. Si <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SwiftShader est disponible, utilisez-le pour tester le rendu sur le processeur à des fins de diagnostic. Choisissez le moniteur dans « Affichage ». |
 | Ombres | Les niveaux « **Minimum** » et « Faible » utilisent des cartes d’ombres de 1024 × 1024. « Faible » adoucit les contours. « Moyen » utilise des cartes de 2048 × 2048 et « Maximum » des cartes de 3072 × 3072. |
 | Textures et modèles | La version 1.02 ajoute cinq niveaux de détail pour chacun de ces deux réglages. Ces options sont indisponibles en version 1.00. |
 | Filtrage anisotrope | Comparez les motifs du sol au loin sous le même angle de vue. Le filtrage va jusqu’à 16× et se règle indépendamment de <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR. |
@@ -173,7 +175,7 @@ Notez la valeur d’origine. Modifiez-la légèrement, choisissez « Enregistrer
 
 ## Commandes
 
-[Vérifier la détection, les affectations et les indications de touches](../SUPPORT.md#vérifier-les-entrées) · [Entrées en double ou indications qui changent](../SUPPORT.md#entrées-en-double-et-changements-dindications-de-touches) · [Ce qui a été testé](#commandes-de-la-version-de-test)
+[Vérifier la détection, les affectations et les indications de touches](../SUPPORT.md#vérifier-les-entrées) · [Entrées en double ou indications qui changent](../SUPPORT.md#entrées-en-double-et-changements-dindications-de-touches) · [Ce qui a été testé](#commandes-de-la-version-001)
 
 | Périphériques d’entrée | Comportement |
 | --- | --- |
@@ -183,7 +185,7 @@ Notez la valeur d’origine. Modifiez-la légèrement, choisissez « Enregistrer
 
 Les noms des dispositions décrivent les indications à l’écran. Ils ne peuvent ajouter ni capteurs ni vibrations à un périphérique. Lorsque l’invite pour passer une séquence apparaît, maintenez le bouton enfoncé jusqu’à ce que l’anneau soit plein. Si vous le relâchez trop tôt, le compte à rebours s’annule.
 
-## Commandes de la version de test
+## Commandes de la version 0.0.1
 
 | Périphériques d’entrée | Comportement observé |
 | --- | --- |

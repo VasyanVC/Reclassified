@@ -31,7 +31,7 @@ Nelle pull request relative alla documentazione usa link relativi, mantieni aggi
 
 ## Confermare un bug senza scrivere codice
 
-**Versione portatile 0.0.1** · Confronta il primo avvio in una nuova cartella con il secondo avvio con lo stesso profilo. Dopo il trasferimento verifica che la lingua, l’avatar e i progressi siano rimasti invariati.
+**Versione portatile 0.0.1 · 31 dicembre 2026** · Confronta il primo avvio in una nuova cartella con il secondo avvio con lo stesso profilo. Dopo il trasferimento verifica che la lingua, l’avatar e i progressi siano rimasti invariati.
 
 📦 [Installazione](docs/Installation.md) · 🛟 [Aiuto per l’avvio](SUPPORT.md)
 

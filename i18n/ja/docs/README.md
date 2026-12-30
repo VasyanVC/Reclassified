@@ -5,12 +5,12 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;ガイド</sub></p>
 
 > [!NOTE]
-> Windows 用ポータブル版ランチャーはテスト中のため、まだダウンロードできません。ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。 · [リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](Installation.md)<br>リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。
+> **2026年12月31日、<a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 向けの初版となる <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 をリリースしました。** ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。 · [リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](Installation.md)<br>リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。
 
 | どこから始めますか？ | 次の手順 |
 | --- | --- |
 | 🗺️ いつプレイできるか知りたい | [各プラットフォームの対応状況](Installation.md#プラットフォーム) · [移植の順序](ROADMAP.md#プラットフォーム別の開発順序) · [テスト履歴](../CHANGELOG.md) |
-| 🎮 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版を利用できる | [動作要件を確認する](Installation.md#動作環境) · [お持ちのエディションを確認する](Editions.md#ゲームの対応言語を調べる) · [チェックリストを開く](Setup.md#手持ちのエディションを選ぶ) |
+| 🎮 <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 | [動作要件を確認する](Installation.md#動作環境) · [お持ちのエディションを確認する](Editions.md#ゲームの対応言語を調べる) · [チェックリストを開く](Setup.md#手持ちのエディションを選ぶ) |
 | 🐞 問題が起きた | [症状を探す](../SUPPORT.md#症状別の対処法) · [既存の報告を確認](Reports.md#既存の報告を探す) · [フォームを選択](../SUPPORT.md#報告フォームを選ぶ) |
 
 [📖 ランチャーのヘルプ](Information.md) · [🎮 セットアップ](#初回起動) · [🎛️ プレイ](#プレイヤー設定) · [🛟 ヘルプ](#トラブルシューティング) · [📊 テスト](#テスト) · [🧩 プロジェクト](#プロジェクト資料)
@@ -39,13 +39,13 @@
 
 **ポータブル版 0.0.1** · 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
 
-📦 [インストール手順](Installation.md) · 👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md)
+📦 [インストール手順](Installation.md) · 👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md) · [動作環境](Installation.md#動作環境) · [「プレイ」を選べない場合](../SUPPORT.md#プレイを選べないのはなぜですか)
 
 | 手元にあるもの | はじめに | 次に確認すること |
 | --- | --- | --- |
 | **<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 版のゲーム** | [動作環境](Installation.md#動作環境) · [タイトル ID を確認する](Installation.md#1-手持ちのゲームのエディションを確認する) | [ゲームの言語](Editions.md#ゲームの対応言語を調べる) |
 | **フォルダー、PKG、アーカイブ** | [インポート方法を選択](Setup.md#インポート方法) | [エディション・バージョン別のチェックリスト](Setup.md#手持ちのエディションを選ぶ) |
-| **更新ファイル** | [ゲームの更新データとシステムソフトウェアのどちらですか？](Installation.md#更新) | [公式 PUP を検証する](Installation.md#4-システムソフトウェアを設定する) |
+| **更新ファイル** | [ゲームの更新データとシステムソフトウェアのどちらですか？](Installation.md#更新) | [システムソフトウェア](Installation.md#4-システムソフトウェアを設定する) |
 | **既存のプロフィール** | [別の PC への移行](Profiles.md#別の-pc-への移行) | [ZIP ファイルを比較する](Profiles.md#インポート前に-zip-を確認する) · [進行状況を確認](Profiles.md#移行結果を確認する) |
 
 <sub>オフラインで作業する場合は、接続中に[自分用のチェックリストを用意](Setup.md#チェックリストを-1-つにまとめる)してください。ワークフローでは選択内容だけを使い、ゲームファイルは必要ありません。</sub>
@@ -53,6 +53,8 @@
 ## プレイヤー設定
 
 **設定項目を探す** · [設定一覧を検索](Settings.csv)するか、[プレイヤーガイド](PLAYER.md)を開きます。選択した言語でヘルプを読むには[ランチャー内を検索](PLAYER.md#ランチャーのガイド内を検索する)してください。
+
+🔎 [ランチャー内の検索](PLAYER.md#ランチャーのガイド内を検索する) · [画面](PLAYER.md#画面フレームレート視野角) · [音声](PLAYER.md#音声の試聴と同期) · [操作](PLAYER.md#操作)
 
 | 項目 | 調整する項目 | 問題がある場合 |
 | --- | --- | --- |
@@ -67,7 +69,7 @@
 > **セーブデータが見つかりませんか？** 最後に正常に使えたバックアップはそのまま残してください。インポートやリセット、新しいゲームの開始前に、[プレイヤーとエディションを確認](Profiles.md#進行状況が見つからない場合)してください。
 
 - **「プレイ」が選べない** → [2 つの準備項目を確認](../SUPPORT.md#プレイを選べないのはなぜですか)してください。
-- [ランチャーが空白、または画面が真っ黒ですか？ → 最後に表示されたウィンドウを選んでください](../SUPPORT.md#起動時の問題と画面の暗転)。
+- **ランチャーが空白、または画面が真っ黒ですか？** → [最後に表示されたウィンドウを選んでください](../SUPPORT.md#起動時の問題と画面の暗転)。
 - **問題が起きた** → [症状を選ぶ](../SUPPORT.md#症状別の対処法) · [既知の制限](Feedback.md#既知の制限と未検証の項目) · [既存の報告を探す](Reports.md#既存の報告を探す)。
 - **報告の準備ができましたか？** → [報告フォームを選ぶ](../SUPPORT.md#報告フォームを選ぶ) · [修正結果を確認する](Reports.md#報告された修正を検証する)。
 - **質問や提案がありますか？** → [ディスカッションを選ぶ](Community.md#投稿先を選ぶ) · [変更を提案します](Feedback.md#改善を提案)。

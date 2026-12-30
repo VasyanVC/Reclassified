@@ -25,7 +25,7 @@
 
 **Переносимая сборка 0.0.1** · В переносимую сборку входят <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Если окно пустое, проверьте, что папка <code>App</code> на месте, и повторно распакуйте архив в новую папку. Для игры нужен драйвер с поддержкой <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> от производителя видеокарты или компьютера.
 
-📦 [Порядок установки](docs/Installation.md) · 👤 [Перенос профиля](docs/Profiles.md)
+📦 [Порядок установки](docs/Installation.md) · 👤 [Перенос профиля](docs/Profiles.md) · [Требования](docs/Installation.md#требования) · [Системное ПО](docs/Installation.md#4-подготовьте-системное-по) · [Поиск в лаунчере](docs/PLAYER.md#поиск-по-справке-лаунчера)
 
 | Что случилось? | С чего начать |
 | --- | --- |
@@ -35,6 +35,14 @@
 | Кнопка срабатывает неправильно | [Двойные срабатывания или смена подсказок](#двойные-нажатия-и-смена-подсказок) · [Обнаружение геймпада](#проверка-управления) |
 | Нет звука или он не совпадает с изображением | [Диалоги, ролики и пропадание звука](#звук-и-видеоролики) · [Коррекция задержки звука](docs/PLAYER.md#коррекция-задержки-звука) |
 | Похоже, пропал прогресс | [Перед повторным сохранением проверьте профиль](docs/Profiles.md#пропал-прогресс) |
+
+| Устройства | Как работает режим «Авто» |
+| --- | --- |
+| 🖥️ [Экран](docs/PLAYER.md#экран-частота-кадров-и-угол-обзора) | Игра следует за основным монитором <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🔊 [Звук](docs/PLAYER.md#звук-образцы-и-синхронизация) | Игра использует устройство вывода по умолчанию в <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🎮 [Управление](docs/PLAYER.md#управление) | Управление переключается между клавиатурой с мышью и геймпадом в зависимости от того, чем вы пользуетесь. |
+
+Чтобы закрепить монитор или устройство вывода звука, выберите его по названию.
 
 ## Найти ответ
 
@@ -93,7 +101,7 @@
 | --- | --- | --- |
 | Подготовка игры не завершена | Проверьте [базовую игру и необязательное обновление](docs/Installation.md#3-импортируйте-игру), затем отдельно проверьте [системное ПО](docs/Installation.md#4-подготовьте-системное-по). После добавления файлов или выбора языка нажмите «Проверить и применить». Если изменений нет, нажмите «Проверить». | Укажите индикатор, который сигнализирует о сбое. Для импорта укажите формат, коды игр и свободное место на дисках с временными файлами и библиотекой. |
 | Лаунчер не может подтвердить результат | Дождитесь обновления статуса. Прежде чем повторить действие, проверьте [активный профиль и сохранённый выбор](docs/Profiles.md#продолжить-настройку-профиля). | Если снова не удаётся пройти тот же шаг, укажите последнее действие и сообщение на экране. |
-| Папка системного ПО существует, но лаунчер всё равно запрашивает PUP | [Повторите установку с сайта <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony или выберите оригинальный файл PUP версии 3.74](docs/Installation.md#4-подготовьте-системное-по). В папке установки лаунчер проверяет три обязательных файла. | Сохраните существующую папку. Укажите версию лаунчера, способ установки и сообщение на экране. Не включайте локальные пути. |
+| Папка системного ПО существует, но лаунчер всё равно запрашивает PUP | [Повторите установку с сайта <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony или выберите оригинальный файл PUP версии 3.74](docs/Installation.md#4-подготовьте-системное-по). В папке установки лаунчер проверяет три обязательных файла. | Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются. |
 | Подготовка игры завершена, можно подготовить шейдеры | Запустите подготовку шейдеров. После [смены драйвера или издания](docs/Installation.md#обновления) её может потребоваться повторить. | Укажите видеокарту, версию драйвера и последнее показание индикатора. |
 | Идёт подготовка шейдеров, кнопка недоступна | Дождитесь завершения текущего прохода. Во время работы кнопка недоступна. | Если индикатор остановился, укажите, как долго он оставался без изменений и реагировал ли лаунчер на ваши действия. |
 | <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows сообщает об ошибке 183 при подготовке | Проверьте доступность недавно перенесённой библиотеки или внешнего диска. Сохраните файлы и ссылки на папки. Отсутствие папки, на которую указывает ссылка для записи диагностических кадров, больше не должно блокировать кнопку «Играть». | [Сообщите о проблеме с установкой](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) в категории «Shader preparation» («Подготовка шейдеров»). Укажите код ошибки и последний успешно выполненный шаг. Скройте личные данные в путях к файлам. |
@@ -108,7 +116,7 @@
 
 | Что вы наблюдали | Что проверить или указать | Куда сообщить |
 | --- | --- | --- |
-| 🪟 Окно лаунчера открывается, но меню не появляется | Проверьте [требования к <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#требования). Укажите, появились ли какие-либо элементы управления лаунчера. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 🪟 Окно лаунчера открывается, но меню не появляется | Распакуйте ZIP целиком в новую папку. Проверьте, что App и <code>Reclassified.exe</code> находятся рядом. [<picture><img src="../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#требования) уже входит в комплект. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | 📂 <picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ сообщает о нехватке файлов или после переноса перестали загружаться профили | Запустите исходную полную установку. Одной папки предварительного просмотра недостаточно для загрузки профиля. Оставьте профили и резервные копии без изменений. Укажите, какую папку перенесли, без полного пути к ней. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ Кнопка «Играть» была доступна, но окно игры не появилось | Запишите последнее сообщение под кнопкой «Играть». Укажите, оставался ли лаунчер открытым или появился снова. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 Экран остаётся чёрным, но слышен звук или меню реагирует на ввод | Опишите, что было слышно и появлялось ли изображение. Укажите видеокарту и режим экрана. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
@@ -135,7 +143,7 @@
 
 Если действие выполняется, а значок неверный, выберите форму Controls and device report. Если значок правильный, но обрезан или смещён, выберите Graphics or HUD defect. Если раньше всё работало, отправьте один отчёт Regression after an update и опишите в нём работу устройств ввода.
 
-[Настройки управления](docs/PLAYER.md#управление) · [Проверенные устройства](docs/PLAYER.md#управление-в-тестовой-сборке) · [Список настроек](docs/Settings.csv)
+[Настройки управления](docs/PLAYER.md#управление) · [Проверенные устройства](docs/PLAYER.md#управление-в-версии-001) · [Список настроек](docs/Settings.csv)
 
 ### Двойные нажатия и смена подсказок
 
@@ -275,19 +283,22 @@
 [Учётные записи и конфиденциальность](#учётные-записи-конфиденциальность-и-локальные-данные) · [Обновления и проверка файлов](#обновления-подписи-и-файлы-выпусков)
 
 **Можно ли скачать сборку или собрать проект из исходного кода?**
-**Reclassified 0.0.1 · Windows x64** · [Выпуски](https://github.com/VasyanVC/Reclassified/releases)
+**Reclassified 0.0.1 · 31 декабря 2026 года · Windows x64** · [Выпуски](https://github.com/VasyanVC/Reclassified/releases)
 
-В тестовую сборку уже входят исполняемые файлы, собранные из кода игры, и материалы для предпросмотра. При подготовке игры лаунчер создаёт локальные данные выбранного издания. Сами исполняемые файлы на этом этапе не собираются. Для публикации нужен отдельный пакет.
+Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно. Дождитесь окончания импорта. Если лаунчер попросит подготовить шейдеры для вашей видеокарты, сделайте это и нажмите «Играть».
+
+На диске учитывайте распакованную игру, обновление, системное ПО, кэш шейдеров и профили. При импорте архив и извлечённые файлы могут одновременно занимать место. Проверьте свободное место до распаковки.
 
 <details><summary>📦 Что находится в моём ZIP-архиве?</summary>
 
 | Источник архива | Содержимое | Что с ним делать |
 | --- | --- | --- |
+| <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> → Assets | 📦 **[Переносимая сборка 0.0.1](docs/Installation.md#первый-запуск)**<br><code>Reclassified-0.0.1-Windows-x64.zip</code> | Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. |
 | **Code → Download ZIP** | Снимок этого репозитория | Откройте [список руководств](docs/README.md). Установщика игры в архиве нет. |
 | Артефакт **Actions** с именем `Reclassified-setup-…` | Автономный контрольный список, указатель настроек, черновик отчёта и манифест контрольных сумм | [Проверьте файлы контрольного списка](docs/Setup.md#составьте-инструкцию-для-своего-издания) перед их редактированием. |
 | **Экспорт профиля** в лаунчере | Персональные данные игрока | [Не передавайте архив другим людям. См. инструкцию по переносу профиля](docs/Profiles.md#перенос-на-другой-пк). |
 
-Ни в одном из этих архивов нет готовой сборки игры. Если вы не знаете, что внутри ZIP, не импортируйте его ни как игру, ни как профиль.
+Если вы не знаете, что внутри ZIP, не импортируйте его ни как игру, ни как профиль.
 
 </details>
 
@@ -304,7 +315,7 @@
 Да. В русском интерфейсе образец голоса звучит по-русски, на остальных семи языках — по-английски. Озвучка в игре зависит от издания и выбранного языка игры. При применении языка в разделе «Подготовка игры» тот же язык устанавливается для лаунчера и оверлея. Затем в меню профиля можно сменить их общий язык, не меняя язык игры.
 
 **Почему для восьми сочетаний издания и версии всего шесть сборок?**
-В версии 1.00 у каждого из четырёх изданий свой исполняемый файл. В версии 1.02 отдельный файл есть у издания для <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;США. Остальные три издания используют общий файл, каждое со своими региональными данными.
+В версии 1.00 у каждого из четырёх изданий свой исполняемый файл. В версии 1.02 отдельный файл есть у издания для <picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;США. Остальные три издания используют общий файл, каждое со своими региональными данными. Лаунчер определяет нужную сборку по идентификатору и версии игры.
 
 **Влияет ли изменение HUD на мои сохранения?**
 Набор настроек меняет расположение элементов HUD. Выбор другой сцены в редакторе не запускает миссию и не влияет на список доступных миссий.
@@ -356,7 +367,7 @@
 
 **Проверка выпусков.** Если в описании сборки задан репозиторий выпусков, при загрузке лаунчера возможен запрос к [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) за сведениями о последнем выпуске. Версии сравниваются локально. Этот запрос не включает файлы профиля, игровой архив или статистику прохождения. Если репозиторий не задан, используются локальные сведения о выпуске.
 
-**Загрузка по запросу.** По кнопке «Скачать» лаунчер обращается к сайту и серверу обновлений <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Перед установкой он сверяет размер и контрольную сумму [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) загруженного обновления 3.74. При несовпадении файл отклоняется. Собственный совместимый файл PUP можно проверить без подключения к сети.
+Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети.
 
 **Сторонние сервисы.** По команде пользователя внешние руководства и страницы проектов открываются в браузере. Владелец сайта может получить сетевой адрес и технические заголовки запроса. Для таких обращений действуют правила соответствующего сайта. Эти сведения не являются частью локальной статистики боя.
 
@@ -364,7 +375,15 @@
 
 ### Сертификаты, цифровая подпись и проверка файлов
 
-**Подпись издателя.** В проверенной сборке файлы `Launcher.exe`, `LauncherShell.exe` и `game_cascade.exe` не имели подписи [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode). <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows может указать, что издатель неизвестен. Одного имени файла, логотипа или номера версии недостаточно, чтобы определить происхождение файла.
+<a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> может показать неизвестного издателя. Имя файла и логотип сами по себе не подтверждают его происхождение.
+
+В <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> откройте <picture><img src="../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell в папке с ZIP и выполните команду ниже. Сравните результат со значением SHA-256 именно для этого архива в <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Если они различаются, не запускайте файлы.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'
+```
+
+**SHA-256** · `eb103fd4f99133c4b29de535daef209ed24b2bf9360f41d11829624bc3a0685b`
 
 **Проверка будущих выпусков.** Если автор подпишет новый выпуск, откройте свойства конкретного файла в <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows и на вкладке цифровых подписей проверьте сведения о подписавшем лице и статус подписи. Если опубликована контрольная сумма [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final), сравните её с суммой загруженного файла из той же версии. При расхождении остановите установку.
 
@@ -372,7 +391,7 @@
 
 ### Выпуски, исходный код и сторонние лаунчеры
 
-Проверьте на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, появился ли ZIP для <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 в разделе Assets. В архивах Source code находятся только файлы репозитория. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **Проверка загрузки.** Сравните [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) скачанного файла со значением из независимого доверенного источника, например авторского описания выпуска. Если для неизменяемого выпуска доступна проверка целостности [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), следуйте её инструкции. Если контрольные суммы совпадают, файлы идентичны. Это само по себе не подтверждает их безопасность или правовой статус.
 

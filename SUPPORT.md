@@ -25,7 +25,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 **Portable build 0.0.1** · The portable build includes <a href="https://dotnet.microsoft.com/"><picture><img src="docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. If the window is blank, check that the <code>App</code> folder is present and extract the archive again to a new folder. The game requires a <a href="https://www.vulkan.org/"><picture><img src="docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver from your GPU or PC manufacturer.
 
-📦 [Installation steps](docs/Installation.md) · 👤 [Transfer a profile](docs/Profiles.md)
+📦 [Installation steps](docs/Installation.md) · 👤 [Transfer a profile](docs/Profiles.md) · [Requirements](docs/Installation.md#requirements) · [System software](docs/Installation.md#4-set-up-system-software) · [Search in the launcher](docs/PLAYER.md#searching-the-launcher-guide)
 
 | What went wrong? | Start here |
 | --- | --- |
@@ -35,6 +35,14 @@ Open Information in the launcher and choose a section, or follow a link below to
 | A button behaves unexpectedly | [Double inputs or changing prompts](#double-inputs-and-changing-prompts) · [Controller detection](#input-checks) |
 | Sound is missing or out of sync | [Dialogue, movies and dropouts](#sound-and-movies) · [Audio delay correction](docs/PLAYER.md#audio-delay-correction) |
 | Progress seems to be missing | [Check your profile before saving again](docs/Profiles.md#missing-progress) |
+
+| Device settings | What Auto does |
+| --- | --- |
+| 🖥️ [Display](docs/PLAYER.md#display-frame-rate-and-field-of-view) | Follows the primary display in <picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🔊 [Audio](docs/PLAYER.md#audio-samples-and-synchronization) | Uses the default audio output in <picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. |
+| 🎮 [Input](docs/PLAYER.md#controls) | Switches between keyboard and mouse controls and the gamepad as you use them. |
+
+To keep using a particular display or audio output, select it by name.
 
 ## Find an answer
 
@@ -93,7 +101,7 @@ The lock clears when the launcher recognizes both the game and system software a
 | --- | --- | --- |
 | Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. After adding files or choosing a language, select **Check and apply**. If you haven’t changed anything, use **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
 | The launcher cannot confirm the result | Wait for the status to refresh. Check the [active profile and saved selection](docs/Profiles.md#resume-profile-setup) before repeating the action. | If the same step blocks you again, report the last action and the message you saw. |
-| The system software folder exists but setup still asks for a PUP | [Reinstall from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | Keep the existing folder. Report the launcher version, which method you used and the on-screen message. Omit local paths. |
+| The system software folder exists but setup still asks for a PUP | [Reinstall from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported. |
 | Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
 | Shader preparation is running and its button is disabled | Let the current pass finish. The button stays disabled while work is in progress. | If progress stops, include how long the display stayed unchanged and whether the launcher responded. |
 | <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows reports error 183 during preparation | Check whether a recently moved library or an external drive is available. Preserve existing files and folder links. A missing target for an optional capture folder should no longer block **Play**. | [Report the setup problem](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) under **Shader preparation**. Include the error code and the last step that worked. Redact personal paths. |
@@ -108,7 +116,7 @@ Use **Issues → New issue → Game setup and first launch** if Issues is availa
 
 | What you observed | What to check or include | Where to report it |
 | --- | --- | --- |
-| 🪟 The launcher opens but its menus never appear | Check the [<picture><img src="docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2 requirement](docs/Installation.md#requirements). Mention whether any launcher controls appeared. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
+| 🪟 The launcher opens but its menus never appear | Extract the entire ZIP into a new folder. Check that App is next to <code>Reclassified.exe</code>. [<picture><img src="docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2](docs/Installation.md#requirements) is included. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | 📂 <picture><img src="docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ reports missing files, or profiles stop loading after a move | Start from the original, complete installation. The preview folder alone cannot load a player. Keep your profiles and backups intact. Mention which folder you moved, without sharing a personal path. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Launcher window or menus** |
 | ▶️ Play was available, but no game window appeared | Note the last message under **Play** and whether the launcher stayed open or returned. | [Setup](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) → **Play or first window** |
 | 🔊 The game window stays black, but sound or menu feedback continues | Note what you could hear, whether you ever saw a picture, and the GPU and display mode in use. | [Graphics](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) → **Black screen with sound or input feedback** |
@@ -135,7 +143,7 @@ Use a separate test profile if you need to change a working setup. Record the bu
 
 For a wrong symbol with a working action, use **Controls and device report**. For a correctly selected icon that is clipped or drawn in the wrong place, use **Graphics or HUD defect**. If an earlier build worked, use one **Regression after an update** report and include the input details.
 
-[Control settings](docs/PLAYER.md#controls) · [Verified devices](docs/PLAYER.md#controls-in-the-test-build) · [Settings index](docs/Settings.csv)
+[Control settings](docs/PLAYER.md#controls) · [Verified devices](docs/PLAYER.md#controls-in-version-001) · [Settings index](docs/Settings.csv)
 
 ### Double inputs and changing prompts
 
@@ -275,19 +283,22 @@ Write in English. Exclude private information, game files, keys and firmware. Fo
 [Accounts and privacy](#accounts-privacy-and-local-data) · [Updates and file verification](#updates-signatures-and-release-files)
 
 **Can I download it or build from source?**  
-**Reclassified 0.0.1 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+**Reclassified 0.0.1 · December 31, 2026 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
-The test build already contains native executables compiled from game code and media previews. Game setup prepares local data for the selected edition. It does not build these executables. A separate distribution package is required before publication.
+The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code. Wait for the import to finish. If prompted, prepare shaders for your GPU, then select Play.
+
+Allow space for the extracted game, update, system software, shader cache and profiles. Check available space before extraction because the archive and extracted files can coexist during import.
 
 <details><summary>📦 I have a ZIP file. What does it contain?</summary>
 
 | Where it came from | What it contains | What to do with it |
 | --- | --- | --- |
+| <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> → Assets | 📦 **[Portable build 0.0.1](docs/Installation.md#first-launch)**<br><code>Reclassified-0.0.1-Windows-x64.zip</code> | Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. |
 | **Code → Download ZIP** | A snapshot of this repository | Open the [guide index](docs/README.md). There is no game installer. |
 | **Actions** artifact named `Reclassified-setup-…` | An offline checklist, settings index, report draft, and checksum manifest | [Verify the checklist files](docs/Setup.md#build-a-single-checklist) before editing them. |
 | **Profile export** in the launcher | Personal player data | Keep it private. See [how to transfer a profile](docs/Profiles.md#move-to-another-pc). |
 
-None of these archives is a playable release. If you cannot identify a ZIP, do not import it as a game or a profile.
+If you cannot identify a ZIP, do not import it as a game or a profile.
 
 </details>
 
@@ -304,7 +315,7 @@ The launcher uses local profiles. Once setup is complete, you can play offline w
 Yes. The voice preview uses Russian for the Russian interface and English for the other seven languages. The selected game edition and game language determine the dialogue you hear in play. Applying a game language in **Game setup** also sets the launcher and overlay languages. You can then change the shared launcher and overlay language in the profile menu without changing the game language.
 
 **Why are there six builds for eight combinations?**  
-The four 1.00 editions each use a separate executable. At 1.02 the <picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition has its own executable. The other three use a shared executable with their respective regional data.
+The four 1.00 editions each use a separate executable. At 1.02 the <picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US edition has its own executable. The other three use a shared executable with their respective regional data. The launcher identifies the build it needs from the title ID and game version.
 
 **Does changing the HUD affect my saves?**  
 A preset changes the layout. Choosing another scene in the editor does not start a mission or change which missions are unlocked.
@@ -356,7 +367,7 @@ Check the overlay header and notifications before sharing a recording. Your nick
 
 **Release checks.** When the package specifies a release repository, startup can query [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.
 
-**On-demand download.** Selecting **Download** sends a request to <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s website and update server. The launcher checks the file size and [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) checksum of the downloaded 3.74 update before installation. It rejects the file if either value differs. You can verify your own compatible PUP offline.
+Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline.
 
 **Third-party services.** External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.
 
@@ -364,7 +375,15 @@ The profile menu shows your installed version of <a href="https://github.com/Vas
 
 ### Certificates, digital signatures and file verification
 
-**Publisher signature.** `Launcher.exe`, `LauncherShell.exe` and `game_cascade.exe` in the inspected build had no [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) signature. <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows may display an unknown publisher. A filename, logo or version alone cannot establish provenance.
+<a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> may show an unknown publisher. The filename and logo alone cannot establish the file’s origin.
+
+In <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, open <picture><img src="docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell in the folder containing the ZIP and run the command below. Compare the result with the SHA-256 value for that exact file on <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. If they differ, do not run the files.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zip'
+```
+
+**SHA-256** · `eb103fd4f99133c4b29de535daef209ed24b2bf9360f41d11829624bc3a0685b`
 
 **Future releases.** If a future release is signed, open the file properties in <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and inspect the signer and validity on the Digital Signatures tab. If a [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) digest is published, compare it with the downloaded file for that exact release. Stop installation if they differ.
 
@@ -372,7 +391,7 @@ The profile menu shows your installed version of <a href="https://github.com/Vas
 
 ### Releases, source code and third-party launchers
 
-Use <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> to check whether a ZIP for <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 is available under Assets. The Source code archives contain repository files only. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **Verifying a download.** Compare the downloaded file’s [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) digest with a trusted reference independent of the mirror, such as the author’s release notes. For immutable releases that support [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub release verification](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), follow the linked procedure. Matching digests establish file identity, not safety or legal status.
 

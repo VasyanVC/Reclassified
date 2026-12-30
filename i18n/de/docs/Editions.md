@@ -15,6 +15,8 @@
 
 Die Titel-ID findest du auf der Spielkarte oder in den Metadaten der Anwendung. Verwende deine eigene, legal erworbene Kopie des ursprünglichen Spiels in Version 1.00. Für Version 1.02 brauchst du das Update mit derselben Titel-ID. Dieses Update ist für das [Offline-Training](Profiles.md#offline-training-und-lokale-ergebnisse) erforderlich. Beide Versionen setzen [die offizielle, unveränderte Systemsoftware für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](Installation.md#4-systemsoftware-einrichten) voraus. Geplant ist die Unterstützung ab 3.74. Diese Version von Reclassified akzeptiert nur 3.74.
 
+> 💡 **Version 1.02 ist schon installiert?** Beim erneuten Import von `app0` bleibt das Update für diese Titel-ID erhalten. Um 1.00 separat zu testen, entpacke die ZIP-Datei in einen neuen, leeren Ordner und importiere dort nur `app0`. Lass deine bisherige Bibliothek unverändert.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Mit der Checkliste für die genaue Version beginnen](Setup.md) · [Warum die Laufzeitumgebung wechselt](TECHNOLOGY.md#ablaufdiagramm-zum-spielstart)
@@ -51,7 +53,7 @@ Das Update muss zur Titel-ID deiner Spielkopie passen. [PCSE00097](#pcse00097) u
 
 ## Testprotokolle durchsuchen
 
-Öffne [Compatibility.csv](Compatibility.csv). Suche nach „Englisch“, um beide Editionen mit englischer Sprache zu finden, nach „1.02“ für die aktualisierten Editionen oder nach „Operation 1“ für die dokumentierte Mission. Die Gruppe der Laufzeitumgebung kennzeichnet die vom Paket verwendete ausführbare Datei. Auch Editionen mit der Kennzeichnung „Gemeinsames Update“ benötigen einen Patch für ihre eigene Region.
+Öffne [Compatibility.csv](Compatibility.csv). Suche nach „Englisch“, um beide Editionen mit englischer Sprache zu finden, nach „1.02“ für die aktualisierten Editionen oder nach „Operation 1“ für die dokumentierte Mission. Die Gruppe der Laufzeitumgebung kennzeichnet die vom Paket verwendete ausführbare Datei. Auch Editionen mit der Kennzeichnung „Gemeinsames Update“ benötigen einen Patch für ihre eigene Region. Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build.
 
 Wähle in der [Checkliste für deine Edition](Setup.md#eigene-spielkopie-auswählen) eine Version, um die passenden Meldelinks zu sehen. Wenn du auf eine Tabellenzeile verweisen möchtest, wähle auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub die Zeilennummer aus und kopiere die Adresse. Nenne zusätzlich die Titel-ID und die Version, weil sich Zeilen verschieben können.
 
@@ -86,6 +88,8 @@ Diese Prüfungen beziehen sich auf die <picture><img src="../../../docs/windows-
 
 <details>
 <summary>🔍 Wie wir jeden Start überprüft haben</summary>
+
+<sub>Ergebnisse eines früheren Builds. Starttests für diesen Build werden separat erfasst.</sub>
 
 Für jeden Test kamen ein temporäres Spielerprofil, eine vorbereitete Kopie der ausgewählten Edition und die offizielle Systemsoftware 3.74 für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita zum Einsatz. Der Launcher erkannte die Titel-ID, lud den zugehörigen Trophäenkatalog, bereitete die Shader vor und wurde vor der Auswahl von „Spielen“ neu geladen. Die Tests bestätigten, dass die vorgesehene Laufzeitumgebung die richtige Edition einband, Frame 489 erreichte und eine neue Sitzung erfasste. Der Launcher kehrte zum selben Profil zurück, ohne erneut zur Shader-Vorbereitung aufzufordern.
 
@@ -160,9 +164,9 @@ Sichere vor dem Wechsel das aktive Profil. Wähle die neue Titel-ID aus, prüfe 
 
 ## Die Tabelle lesen
 
-Suche nach Titel-ID und Spielversion zusammen. Ein Update kann auch innerhalb einer Edition den ausführbaren Code ändern. Bei der Paketprüfung wird der Inhalt des lokalen Testpakets mit dem Build-Ergebnis abgeglichen. Ein Missionstest belegt zusätzlich eine beobachtete Spielsitzung für genau diese Kombination. Die Kompatibilitätstabelle erfasst Paketprüfung, Start und Spielgeschehen getrennt. Wähle die höchste Teststufe, die du für diese Version bestätigen kannst.
+Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren.
 
-**Warum sechs ausführbare Dateien acht Kombinationen abdecken.** Jede Edition hat für 1.00 einen eigenen Build. Bei 1.02 verwendet die <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Edition eine eigene ausführbare Datei. Die übrigen drei teilen sich eine zweite und verwenden jeweils ihre regionalen Daten. Beide Versionen bestanden die Paketprüfungen für alle vier Titel-IDs. Verwende nur das Update für deine genaue Titel-ID.
+**Warum sechs ausführbare Dateien acht Kombinationen abdecken.** Jede Edition hat für 1.00 einen eigenen Build. Bei 1.02 verwendet die <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Edition eine eigene ausführbare Datei. Die übrigen drei teilen sich eine zweite und verwenden jeweils ihre regionalen Daten. Beide Versionen bestanden die Paketprüfungen für alle vier Titel-IDs. Verwende nur das Update für deine genaue Titel-ID. Prüfe nach einem Wechsel der Grafikkarte oder einem Treiberupdate, ob die Shader bereit sind.
 
 [Beispiel für die Auswahl der Laufzeitumgebung ansehen](TECHNOLOGY.md#was-wird-auf-meinem-pc-kompiliert) · [Zurück zur Kompatibilität](../README.md#kompatibilität)
 

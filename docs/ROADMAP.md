@@ -14,7 +14,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 runs on <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. We’ll keep improving performance, stability and the launcher interface at every stage. Other platforms are planned. No release dates have been set.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026. This version supports offline play. We’ll keep improving performance, stability and the launcher interface. There are no release dates yet for other platforms.
 
 [🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
 
@@ -119,7 +119,7 @@ Repeat the same route after shader warm-up. Measure the 99th percentile frame ti
 
 Vibration worked on the controllers the developer tested. Vibration can vary by manufacturer, controller model and revision, driver, and connection type.
 
-[Evidence and context](PLAYER.md#controls-in-the-test-build) · [Related task 1](#1-verify-the-windows-x64-package)
+[Evidence and context](PLAYER.md#controls-in-version-001) · [Related task 1](#1-verify-the-windows-x64-package)
 
 ### 6 Complete playthroughs by region
 
@@ -181,13 +181,13 @@ We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align
 
 [Previous task 9](#9-assess-the-original-nintendo-switch)
 
-## Before release
+## Release checklist
 
 ### 10 Review distribution rights and package contents
 
 **To verify** · Release
 
-**Reclassified 0.0.1 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)<br>The test build already contains native executables compiled from game code and media previews. Game setup prepares local data for the selected edition. It does not build these executables. A separate distribution package is required before publication.
+**Reclassified 0.0.1 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)<br>The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
 
 Check each file’s origin, license, source requirements and privacy implications. On a clean <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders.
 

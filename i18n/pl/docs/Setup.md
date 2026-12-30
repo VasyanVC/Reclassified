@@ -13,7 +13,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-**Windows x64 · 0.0.1** Potrzebujesz własnej, legalnie kupionej kopii gry i oryginalnego, niezmodyfikowanego pliku PUP od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą. Ta kompilacja akceptuje tylko wersję 3.74. Zachowaj wszystkie pliki na swoim komputerze.
+<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1 · 31 grudnia 2026 r.** Potrzebujesz własnej, legalnie kupionej kopii gry i niezmodyfikowanego oprogramowania systemowego <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Planujemy obsługę wersji 3.74 i nowszych. Ta kompilacja akceptuje tylko wersję 3.74.
 
 [📦 Metody importu](#metody-importu) · [📋 Lista kontrolna do użytku offline](#utwórz-listę-kontrolną-dla-swojego-wydania) · [🛟 Pomoc w konfiguracji](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
@@ -28,14 +28,14 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 | [PCSB00213](Editions.md#pcsb00213) | <picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Europa | [🚀 Uruchomienie](#pcsb00213-100) | [🚀 Uruchomienie](#pcsb00213-102) |
 | [PCSG00135](Editions.md#pcsg00135) | Japonia | [🚀 Uruchomienie](#pcsg00135-100) | [🚀 Uruchomienie](#pcsg00135-102) |
 
-🚀 **Uruchomienie** · Gra uruchomiła się i udało się wrócić do launchera. Brakuje danych o przebiegu misji.<br>
+**Testy wcześniejszych wersji**<br>🚀 **Uruchomienie** · Gra uruchomiła się i udało się wrócić do launchera. Brakuje danych o przebiegu misji.<br>
 🎮 **Misja** · Tester rozpoczął rozgrywkę. Twórca potwierdza, że we wszystkich czterech wydaniach można przejść kampanię zarówno w wersji 1.00, jak i 1.02.
 
 <sub>[Zobacz wyniki testów](Compatibility.csv) · [Jak interpretować wyniki](Editions.md#jak-interpretować-wyniki) · [Udostępnij wynik](Community.md#podziel-się-wynikiem-testu-zgodności)</sub>
 
 ## Metody importu
 
-- **Folder** — wybierz folder gry, w którym bezpośrednio znajduje się katalog `sce_sys`. Zachowaj układ plików. Aktualizację przechowuj w osobnym folderze.
+- **Folder** — wybierz folder gry z katalogiem `sce_sys` lub folder nadrzędny zawierający `app0`. Dodaj `patch0` tylko wtedy, gdy aktualizacja ma ten sam identyfikator tytułu.
 - **PKG** — wybierz „Pakiet”, aby zaimportować obsługiwany plik PKG. Grę podstawową i pasującą do niej aktualizację możesz wskazać w dowolnej kolejności. Launcher najpierw zainstaluje grę, a potem aktualizację. Pliku PKG nie trzeba pakować do archiwum ZIP.
 - **Archiwum** — W sekcji „Przygotowanie gry” wybierz „Pakiet”. Wersja przenośna zawiera program <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> do obsługi archiwów ZIP, 7z i RAR. Plik PKG możesz wybrać bezpośrednio. Każde archiwum może zawierać tylko jedno wydanie, maksymalnie 50 000 wpisów i łącznie do 8 GiB danych po rozpakowaniu. Oprócz miejsca na bibliotekę zarezerwuj na dysku z plikami tymczasowymi miejsce na rozpakowane dane i dodatkowe 256 MiB. Przed importem rozpakuj osobno archiwa zagnieżdżone. Limit czasu rozpakowywania wynosi pięć minut.
 
@@ -71,17 +71,19 @@ Porównaj każdą sumę kontrolną z wartością podaną dla tego samego pliku w
 
 Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 dla tego samego wydania.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00232 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSB00232 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSB00232 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.00%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.00+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.00+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsb00232) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsb00232) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -111,17 +113,19 @@ Sprawdź notatki przed skopiowaniem ich do formularza zgłoszenia.
 
 Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
-**Materiały potwierdzające** · Zweryfikowano pakiet, uruchomienie gry i powrót do launchera. Podczas testu dotarto do Operacji 1. Nie sprawdzono całej kampanii.
+**Testy wcześniejszych wersji** · Zweryfikowano pakiet, uruchomienie gry i powrót do launchera. Podczas testu dotarto do Operacji 1. Nie sprawdzono całej kampanii.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00232 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSB00232. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSB00232 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSB00232 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+%221.02%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00232%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00232+1.02+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00232+1.02+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsb00232) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsb00232) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -151,17 +155,19 @@ Stany Zjednoczone · Angielski
 
 Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 dla tego samego wydania.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSE00097 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSE00097 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSE00097 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.00%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.00+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.00+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcse00097) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcse00097) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -191,17 +197,19 @@ Stany Zjednoczone · Angielski
 
 Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSE00097 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSE00097. Do tego wydania użyj aktualizacji dla <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USA.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSE00097 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSE00097 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+%221.02%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSE00097%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSE00097+1.02+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSE00097+1.02+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcse00097) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcse00097) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -231,17 +239,19 @@ Sprawdź notatki przed skopiowaniem ich do formularza zgłoszenia.
 
 Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 dla tego samego wydania.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00213 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSB00213 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSB00213 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.00%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.00+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.00+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsb00213) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsb00213) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -271,17 +281,19 @@ Sprawdź notatki przed skopiowaniem ich do formularza zgłoszenia.
 
 Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00213 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSB00213. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSB00213 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSB00213 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+%221.02%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSB00213%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSB00213+1.02+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSB00213+1.02+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsb00213) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsb00213) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -311,17 +323,19 @@ Japonia · Japoński
 
 Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 dla tego samego wydania.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSG00135 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSG00135 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSG00135 i wersję 1.00. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.00%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.00+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.00+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsg00135) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsg00135) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 
@@ -351,17 +365,19 @@ Japonia · Japoński
 
 Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
-**Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
+**Testy wcześniejszych wersji** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
 1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSG00135 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSG00135. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
-4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
-5. Upewnij się, że launcher rozpoznał identyfikator PCSG00135 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”. Gdy pojawi się taki komunikat, przygotuj shadery. Sprawdź, jakie czynności pozostały pod przyciskiem „Graj”.
+4. Wybierz „Pobierz”, aby automatycznie zainstalować oficjalne oprogramowanie systemowe <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Możesz też wskazać niezmodyfikowany plik PUP lub przygotowany folder z wersją 3.74. Jeśli wybierzesz plik PUP, launcher zainstaluje go najpierw. Ta kompilacja obsługuje tylko wersję 3.74.
+5. Upewnij się, że launcher rozpoznał identyfikator PCSG00135 i wersję 1.02. Wybierz język gry i kliknij „Sprawdź i zastosuj”. Przy pierwszej konfiguracji przycisk „Dalej” również zatwierdza zmiany. Jeśli nic się nie zmieniło, wybierz „Sprawdź”.
+6. Launcher automatycznie wybiera gotowy plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows na podstawie identyfikatora tytułu i wersji gry. Nadal potrzebujesz plików z własnej kopii gry.
+7. Jeśli pojawi się taki komunikat, przygotuj osobno shadery. Sprawdź pozostałe kroki pod przyciskiem „Graj”.
 
 Znajdź zgłoszenia · [Ta wersja](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+%221.02%22) · [Wszystkie wersje](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+%22PCSG00135%22+sort%3Aupdated-desc) · [Zgłoś błąd](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml&title=%5BBug%5D+PCSG00135+1.02+%E2%80%94+) · [Udostępnij wynik testu](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml&title=%5BTest%5D+PCSG00135+1.02+%E2%80%94+)
 
-[Szczegóły wydań](Editions.md#pcsg00135) · [Sprawdź plik PUP](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
+[Szczegóły wydań](Editions.md#pcsg00135) · [Konfiguracja oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · [Zmień wersję](#wybierz-swoje-wydanie-gry) · [Zgłoś problem z konfiguracją](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
 <details><summary>Skopiuj zgłoszenie błędu dla tej wersji</summary>
 

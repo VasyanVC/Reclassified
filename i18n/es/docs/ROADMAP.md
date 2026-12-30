@@ -14,7 +14,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 funciona en <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. En cada etapa seguiremos mejorando el rendimiento, la estabilidad y la interfaz del lanzador. Está previsto llegar a otras plataformas. Aún no hay fechas de lanzamiento.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, la primera versión para <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, se publicó el 31 de diciembre de 2026. Esta versión permite jugar sin conexión. Seguiremos mejorando el rendimiento, la estabilidad y la interfaz del lanzador. Aún no hay fechas de lanzamiento para otras plataformas.
 
 [🗺️ Plataformas](#orden-de-desarrollo-por-plataforma) · [🌐 Multijugador](#multijugador) · [Historial de pruebas](../CHANGELOG.md#resultados-de-las-pruebas)
 
@@ -119,7 +119,7 @@ Repite el mismo recorrido después de precalentar los shaders. Mide el percentil
 
 La vibración funcionó en los mandos que probó el desarrollador. La vibración puede variar según el fabricante, el modelo y la revisión del mando, el controlador y el tipo de conexión.
 
-[Pruebas y contexto](PLAYER.md#controles-en-la-versión-de-prueba) · [Tarea relacionada 1](#1-verificar-el-paquete-para-windows-x64)
+[Pruebas y contexto](PLAYER.md#controles-en-la-versión-001) · [Tarea relacionada 1](#1-verificar-el-paquete-para-windows-x64)
 
 ### 6 Completar el juego en cada región
 
@@ -181,13 +181,13 @@ Podríamos estudiar una adaptación a <picture><img src="../../../docs/wiiu-mini
 
 [Tarea anterior 9](#9-evaluar-la-nintendo-switch-original)
 
-## Antes de la publicación
+## Comprobaciones antes de cada lanzamiento
 
 ### 10 Revisar los derechos de distribución y el contenido del paquete
 
 **Por verificar** · Publicación
 
-**Reclassified 0.0.1 · Windows x64** · [Versiones](https://github.com/VasyanVC/Reclassified/releases)<br>La versión de prueba ya incluye ejecutables compilados a partir del código del juego y vistas previas. La configuración prepara los datos locales de la edición elegida sin compilar los ejecutables. Para la publicación hace falta un paquete independiente.
+**Reclassified 0.0.1 · Windows x64** · [Versiones](https://github.com/VasyanVC/Reclassified/releases)<br>El lanzador detecta la región y la versión de tu copia y selecciona automáticamente el ejecutable de <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondiente, ya compilado. No hace falta compilar el código del juego en tu equipo.
 
 Comprueba la procedencia de cada archivo, su licencia, los requisitos relativos al código fuente y las implicaciones para la privacidad. En un PC con una instalación limpia de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, usa solo la distribución propuesta, el juego del propio jugador y su software del sistema. Sin acceso a las carpetas de desarrollo, comprueba el primer inicio, la creación del perfil, la preparación, el botón Jugar y el regreso al lanzador.
 

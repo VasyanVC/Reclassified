@@ -63,7 +63,7 @@ Jeśli brakuje zapisanego wcześniej punktu kontrolnego, [zabezpiecz oryginalny 
 
 ## Przenoszenie profilu na inny komputer
 
-**Wersja przenośna 0.0.1** · Domyślnie folder <code>Data</code> zawiera profile, zapisy gry, ustawienia, bibliotekę i pamięć podręczną shaderów. Przed przeniesieniem danych zamknij grę i launcher. Skopiuj cały folder Reclassified i zachowaj oryginał, dopóki nie sprawdzisz postępów w nowej lokalizacji.
+**Wersja przenośna 0.0.1 · 31 grudnia 2026 r.** · Domyślnie folder <code>Data</code> zawiera profile, zapisy gry, ustawienia, bibliotekę i pamięć podręczną shaderów. Przed przeniesieniem danych zamknij grę i launcher. Skopiuj cały folder Reclassified i zachowaj oryginał, dopóki nie sprawdzisz postępów w nowej lokalizacji.
 
 📦 [Instalacja](Installation.md) · 🛟 [Pomoc przy uruchamianiu](../SUPPORT.md)
 

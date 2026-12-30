@@ -63,7 +63,7 @@ Si falta un punto de control que habías guardado, [protege el perfil original](
 
 ## Transferir el perfil a otro PC
 
-**Versión portátil 0.0.1** · De forma predeterminada, los perfiles, las partidas guardadas, los ajustes, la biblioteca y la caché de sombreadores se guardan en la carpeta <code>Data</code>. Cierra el juego y el lanzador antes del traslado. Copia la carpeta Reclassified completa y conserva la original hasta comprobar tu progreso en la nueva ubicación.
+**Versión portátil 0.0.1 · 31 de diciembre de 2026** · De forma predeterminada, los perfiles, las partidas guardadas, los ajustes, la biblioteca y la caché de sombreadores se guardan en la carpeta <code>Data</code>. Cierra el juego y el lanzador antes del traslado. Copia la carpeta Reclassified completa y conserva la original hasta comprobar tu progreso en la nueva ubicación.
 
 📦 [Instalación](Installation.md) · 🛟 [Ayuda con el inicio](../SUPPORT.md)
 
