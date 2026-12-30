@@ -226,12 +226,12 @@
 
 <p align="center"><strong>Цены подписки за месяц на 30 декабря 2026 года</strong></p>
 
-<table align="center"><thead><tr><th align="left" width="248">Уровень в лаунчере</th><th align="right" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
-<tr><td><strong>Маршал</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
-<tr><td><strong>Генерал</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
-<tr><td><strong>Капитан</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
-<tr><td><strong>Сержант</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
-<tr><td><strong>Рядовой</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+<table align="center"><thead><tr><th align="center" width="248">Уровень в лаунчере</th><th align="center" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="center" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="center" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td align="center"><strong>Маршал</strong></td><td align="center">5 000</td><td align="center">65,00</td><td align="center">61,00</td></tr>
+<tr><td align="center"><strong>Генерал</strong></td><td align="center">2 500</td><td align="center">33,00</td><td align="center">31,00</td></tr>
+<tr><td align="center"><strong>Капитан</strong></td><td align="center">1 000</td><td align="center">13,00</td><td align="center">12,20</td></tr>
+<tr><td align="center"><strong>Сержант</strong></td><td align="center">500</td><td align="center">6,50</td><td align="center">6,10</td></tr>
+<tr><td align="center"><strong>Рядовой</strong></td><td align="center">250</td><td align="center">3,30</td><td align="center">3,10</td></tr>
 </tbody></table>
 
 <p align="center">Проверьте сумму и валюту на <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty перед оплатой.</p>

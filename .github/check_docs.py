@@ -383,10 +383,14 @@ for code in languages:
     # Keep the homepage price snapshot and the project guide in sync.
     def tier_rows(article):
         table = docs[localized(code, article)]
+        grids = [t for t in re.findall(r'<table[^>]*>.*?</table>', table, re.S) if 'RUB</th>' in t]
+        if len(grids) != 1 or grids[0].count('<th align="center"') != 4:
+            errors.append((code, article, 'center all four subscription headers'))
+            return []
         return re.findall(
-            r'<tr><td><strong>([^<]+)</strong></td><td align="right">([\d  ]+)</td>'
-            r'<td align="right">(\d+[.,]\d{2})</td><td align="right">(\d+[.,]\d{2})</td></tr>',
-            table,
+            r'<tr><td align="center"><strong>([^<]+)</strong></td><td align="center">([\d  ]+)</td>'
+            r'<td align="center">(\d+[.,]\d{2})</td><td align="center">(\d+[.,]\d{2})</td></tr>',
+            grids[0],
         )
 
     for article in ('README.md', 'docs/Projects.md'):

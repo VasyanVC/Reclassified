@@ -226,12 +226,12 @@ Wsparcie jest dobrowolne. [Subskrypcje](https://boosty.to/vasyanvc) i [jednorazo
 
 <p align="center"><strong>Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</strong></p>
 
-<table align="center"><thead><tr><th align="left" width="248">Ranga w launcherze</th><th align="right" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
-<tr><td><strong>Marszałek</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
-<tr><td><strong>Generał</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
-<tr><td><strong>Kapitan</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
-<tr><td><strong>Sierżant</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
-<tr><td><strong>Szeregowy</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+<table align="center"><thead><tr><th align="center" width="248">Ranga w launcherze</th><th align="center" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="center" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="center" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td align="center"><strong>Marszałek</strong></td><td align="center">5 000</td><td align="center">65,00</td><td align="center">61,00</td></tr>
+<tr><td align="center"><strong>Generał</strong></td><td align="center">2 500</td><td align="center">33,00</td><td align="center">31,00</td></tr>
+<tr><td align="center"><strong>Kapitan</strong></td><td align="center">1 000</td><td align="center">13,00</td><td align="center">12,20</td></tr>
+<tr><td align="center"><strong>Sierżant</strong></td><td align="center">500</td><td align="center">6,50</td><td align="center">6,10</td></tr>
+<tr><td align="center"><strong>Szeregowy</strong></td><td align="center">250</td><td align="center">3,30</td><td align="center">3,10</td></tr>
 </tbody></table>
 
 <p align="center">Przed płatnością sprawdź kwotę i walutę w serwisie <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</p>

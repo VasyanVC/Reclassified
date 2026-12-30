@@ -226,12 +226,12 @@ Die Unterstützung ist freiwillig. [Abos](https://boosty.to/vasyanvc) und [einma
 
 <p align="center"><strong>Monatliche Abopreise am 30. Dezember 2026</strong></p>
 
-<table align="center"><thead><tr><th align="left" width="248">Rang im Launcher</th><th align="right" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
-<tr><td><strong>Marschall</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
-<tr><td><strong>General</strong></td><td align="right">2 500</td><td align="right">33,00</td><td align="right">31,00</td></tr>
-<tr><td><strong>Hauptmann</strong></td><td align="right">1 000</td><td align="right">13,00</td><td align="right">12,20</td></tr>
-<tr><td><strong>Feldwebel</strong></td><td align="right">500</td><td align="right">6,50</td><td align="right">6,10</td></tr>
-<tr><td><strong>Soldat</strong></td><td align="right">250</td><td align="right">3,30</td><td align="right">3,10</td></tr>
+<table align="center"><thead><tr><th align="center" width="248">Rang im Launcher</th><th align="center" width="124"><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="center" width="124"><picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="center" width="124"><picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
+<tr><td align="center"><strong>Marschall</strong></td><td align="center">5 000</td><td align="center">65,00</td><td align="center">61,00</td></tr>
+<tr><td align="center"><strong>General</strong></td><td align="center">2 500</td><td align="center">33,00</td><td align="center">31,00</td></tr>
+<tr><td align="center"><strong>Hauptmann</strong></td><td align="center">1 000</td><td align="center">13,00</td><td align="center">12,20</td></tr>
+<tr><td align="center"><strong>Feldwebel</strong></td><td align="center">500</td><td align="center">6,50</td><td align="center">6,10</td></tr>
+<tr><td align="center"><strong>Soldat</strong></td><td align="center">250</td><td align="center">3,30</td><td align="center">3,10</td></tr>
 </tbody></table>
 
 <p align="center">Prüfe vor der Zahlung Betrag und Währung auf <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</p>
