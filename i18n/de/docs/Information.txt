@@ -62,12 +62,65 @@ Fehlerbehebung · „Spielen“ ist deaktiviert / Import fehlgeschlagen / Sprach
 
 01  So unterscheidet sich die PC-Version vom Original für PS Vita
 
-Auf der PS Vita nutzt das Spiel Bildschirm, Tasten und Touchflächen. Am PC richten sich die
-Eingabehinweise nach dem aktiven Gerät und deiner Belegung.
+Das Original. Auf der PlayStation Vita spielst du mit zwei Sticks, dem Touchscreen und dem
+rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele
+bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.
 
-Profile speichern deine Einstellungen. Im Overlay kannst du einige davon während des Spiels
-ändern. HUD-Größe, Sichtfeld und Farbkorrektur beeinflussen die Darstellung. Welche Missionen
-verfügbar sind, hängt von der Spielversion ab.
+Launcher. Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe,
+steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar,
+wenn eine Quelle eingerichtet ist.
+
+Spieleinrichtung. Importiere deine eigenen Dateien und wähle das passende Update für deine
+Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du
+Spieldateien, Spielstände und Protokolle.
+
+Shader. Bereite bekannte Shader vor dem Spielstart für deine GPU vor. Einige Effekte muss der
+Treiber eventuell noch verarbeiten, wenn du sie zum ersten Mal siehst.
+
+Audio. Wähle ein kabelgebundenes oder per Bluetooth verbundenes Ausgabegerät, das Windows
+erkennt. Teste die Kanäle und passe die Audioverzögerung an. Regle die Gesamtlautstärke sowie
+die Lautstärke von Effekten, Stimmen und Musik getrennt.
+
+Anzeige. Wähle Bildschirm, Fenstermodus, VSync und Sichtfeld. Behalte die ursprüngliche
+Zielbildrate von 30 FPS bei oder probiere 60 FPS aus. Höhere Obergrenzen werden noch geprüft.
+
+Farbe. Vergleiche dasselbe Bild vor und nach der Kalibrierung. Passe Helligkeit, Kontrast,
+Gamma, Sättigung, Farbtemperatur, Farbton, Schatten und Lichter an.
+
+Grafik. Wähle GPU und Renderauflösung. Passe Schatten, Texturfilterung, Glanzlichter,
+Lichthöfe und Bloom an. In Version 1.02 kannst du auch die Detailstufen für Texturen und
+Modelle einstellen.
+
+Bildqualität. Nutze AMD FSR zur Kantenglättung oder zum Hochskalieren ohne
+Zwischenbildberechnung. Schalte die Funktion aus, um SMAA und die CAS-Schärfe getrennt
+einzustellen.
+
+Überwachung. Behalte im Spiel FPS, Framezeit, CPU-Auslastung und Audiowiedergabe im Blick. Die
+Vorschau im Launcher zeigt Beispielwerte.
+
+Steuerung. Passe Tastatur, Maus und Controller an. Statt per Touch kannst du per Tastendruck
+Granaten werfen oder die Luft anhalten. Die Hinweise im Spiel folgen deinem Layout und deiner
+Belegung.
+
+Controller. Wähle ein Controllerlayout oder lege eine eigene Belegung fest. Lass das Spiel
+automatisch zwischen Maus und Controller wechseln. Teste die Sticks und passe die Totzone an.
+Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration.
+
+HUD und Overlay. Sieh dir die HUD-Layouts verschiedener Spielmodi an. Verschiebe Elemente,
+ändere ihre Größe oder blende sie aus und speichere deine Voreinstellungen. Lege eine Taste
+fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern.
+
+Trophäen. Filtere die 34 ursprünglichen Trophäen nach Rang oder Status, prüfe den Fortschritt,
+sofern er angezeigt wird, und öffne einen Leitfaden. Freigeschaltete Trophäen bleiben im
+Profil und werden nicht mit dem PlayStation Network synchronisiert.
+
+Training und Cheats. Überspringe Missionsvideos oder probiere in Version 1.02 einen der acht
+Kampfmodifikatoren aus, etwa unbegrenzte Munition. Das Überspringen allein startet kein
+Training. Fortschritt und Trophäen aus dem Training werden nicht ins Hauptprofil übernommen.
+
+Was gespeichert wird. Wenn du das Training regulär beendest, bleiben die Einstellungen für
+automatisches Sprinten und Untertitel erhalten. Änderst du über Cheats Punktestände oder
+schaltest du Trophäen frei, wird das im gewählten Profil gespeichert.
 
 Siehe auch · Spieleinstellungen auf dem PC / Overlay öffnen und skalieren / Profil / Statische
 Rekompilierung Schritt für Schritt

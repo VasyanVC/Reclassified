@@ -48,9 +48,37 @@
 
 ### How the PC version differs from the PS Vita original
 
-<p>The original game uses the <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> display, buttons and touch surfaces. On PC, prompts reflect your active device and the controls you’ve assigned.</p>
+<p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
 
-<p>Your profile stores your settings. You can adjust some of them in the in-game overlay. HUD scale, field of view and color grading affect how the game looks. The missions available depend on your game version.</p>
+<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source.</p>
+
+<p><strong>Game setup.</strong> Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs.</p>
+
+<p><strong>Shaders.</strong> Prepare known shaders for your GPU before launching. The driver may still need to process some effects the first time you see them.</p>
+
+<p><strong>Audio.</strong> Select a wired or <picture><img src="../marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth output recognized by <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Test the channels, adjust audio delay and adjust the master volume and the levels for effects, voices and music separately.</p>
+
+<p><strong>Display.</strong> Choose a monitor, window mode, VSync and field of view. Keep the original 30 FPS target or try 60 FPS. Higher limits are under consideration.</p>
+
+<p><strong>Color.</strong> Compare the same frame before and after calibration. Adjust brightness, contrast, gamma, saturation, temperature, tint, shadows and highlights.</p>
+
+<p><strong>Graphics.</strong> Choose the GPU and render resolution. Tune shadows, texture filtering, specular highlights, halos and bloom. Version 1.02 also lets you adjust texture and model detail.</p>
+
+<p><strong>Image quality.</strong> Use <a href="https://gpuopen.com/fidelityfx-super-resolution-3/"><picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a> for anti-aliasing or upscaling without frame generation. Turn it off to adjust <a href="https://github.com/iryoku/smaa">SMAA</a> and <a href="https://gpuopen.com/fidelityfx-cas/">CAS</a> sharpening separately.</p>
+
+<p><strong>Monitoring.</strong> Track FPS, frame time, CPU workload and audio playback in the game. The launcher preview uses sample data.</p>
+
+<p><strong>Controls.</strong> Remap keyboard, mouse and controller inputs. Assign a key or button to throw grenades or hold your breath in place of touch controls. Prompts follow your layout and bindings.</p>
+
+<p><strong>Controllers.</strong> Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration.</p>
+
+<p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running.</p>
+
+<p><strong>Trophies.</strong> Filter the 34 original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network</a>.</p>
+
+<p><strong>Practice and cheats.</strong> Skip operation videos or try one of eight combat modifiers in 1.02, such as unlimited ammo. Skipping videos alone does not start practice. Practice progress and trophies do not carry over to your main save.</p>
+
+<p><strong>What carries over.</strong> When you exit practice normally, the game remembers your auto-sprint and subtitle settings. Editing scores or unlocking trophies directly through cheats changes the selected profile.</p>
 
 <sub>Related topics · <a href="#pc-game-settings">PC game settings</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#static-recompilation-step-by-step">Static recompilation step by step</a></sub>
 

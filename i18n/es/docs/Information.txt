@@ -64,12 +64,67 @@ se abre la superposición / Tirones / Informar de un error
 
 01  Diferencias entre la versión para PC y la original de PS Vita
 
-En PS Vita se usan la pantalla, los botones y las superficies táctiles de la consola. En PC,
-las indicaciones se adaptan al dispositivo de entrada y a los controles que hayas asignado.
+El juego original. En PlayStation Vita juegas con dos palancas, la pantalla táctil y el panel
+táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos
+originales. El modo multijugador está previsto, pero aún no está disponible.
 
-Los perfiles guardan tus preferencias. El panel superpuesto permite cambiar ajustes durante la
-partida. La escala del HUD, el campo de visión y la gradación de color afectan a la imagen.
-Las misiones disponibles dependen de la versión del juego.
+Lanzador. Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía,
+controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar
+actualizaciones si hay una fuente configurada.
+
+Configuración del juego. Importa tus propios archivos, elige la actualización que corresponda
+a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para
+localizar los archivos del juego, las partidas guardadas y los registros.
+
+Shaders. Prepara los shaders conocidos para tu GPU antes de iniciar el juego. Es posible que
+el controlador aún tenga que procesar algunos efectos la primera vez que aparezcan.
+
+Audio. Elige una salida de audio por cable o Bluetooth que Windows reconozca. Prueba los
+canales y ajusta el retardo del audio. Regula por separado el volumen general y el de los
+efectos, las voces y la música.
+
+Pantalla. Elige el monitor, el modo de ventana, la configuración de VSync y el campo de
+visión. Mantén el objetivo original de 30 FPS o prueba a jugar a 60 FPS. Se estudia la
+posibilidad de elevar el límite.
+
+Color. Compara el mismo fotograma antes y después de la calibración. Ajusta el brillo, el
+contraste, la gamma, la saturación, la temperatura de color, el matiz, las sombras y las altas
+luces.
+
+Gráficos. Elige la GPU y la resolución de renderizado. Ajusta las sombras, el filtrado de
+texturas, los reflejos especulares, los halos y el efecto bloom. En la versión 1.02 también
+puedes ajustar el nivel de detalle de las texturas y los modelos.
+
+Calidad de imagen. Usa AMD FSR para suavizar los bordes o reescalar la imagen sin generar
+fotogramas intermedios. Desactívalo para ajustar por separado el SMAA y la nitidez CAS.
+
+Supervisión. Consulta los FPS, el tiempo por fotograma, la carga de la CPU y la reproducción
+de audio durante la partida. La vista previa del lanzador usa datos de ejemplo.
+
+Controles. Personaliza el teclado, el ratón y el mando. Sustituye los gestos táctiles por
+teclas o botones para lanzar granadas o contener la respiración. Las indicaciones se adaptan a
+tu configuración.
+
+Mandos. Elige una distribución para el mando o asigna los botones a tu gusto. Activa el cambio
+automático entre el ratón y el mando. Prueba las palancas y ajusta la zona muerta. Los mandos
+compatibles permiten apuntar con el giroscopio y ofrecen vibración.
+
+HUD y superposición. Previsualiza la distribución del HUD en cada modo de juego. Mueve los
+elementos, cambia su tamaño u ocúltalos y guarda tus preajustes. Asigna un atajo para cambiar
+los ajustes sin pausar la partida.
+
+Trofeos. Filtra los 34 trofeos originales por grado o estado, consulta el progreso cuando esté
+disponible y abre una guía. Los trofeos obtenidos se guardan en el perfil y no se sincronizan
+con PlayStation Network.
+
+Entrenamiento y trucos. Omite los vídeos de las operaciones o prueba uno de los ocho
+modificadores de combate disponibles en la versión 1.02, como la munición infinita. Omitir los
+vídeos no inicia el entrenamiento. El progreso y los trofeos del entrenamiento no se
+transfieren al perfil principal.
+
+Qué se guarda. Al salir normalmente del entrenamiento se conservan los ajustes de carrera
+automática y subtítulos. Las puntuaciones que modifiques y los trofeos que desbloquees
+directamente con trucos se guardan en el perfil seleccionado.
 
 Véase también · Ajustes del juego en PC / Abrir la superposición y cambiar su tamaño /
 Perfiles / Recompilación estática paso a paso

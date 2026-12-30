@@ -150,9 +150,37 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 #### Ce qui a changé depuis la version PlayStation Vita
 
-<p>Sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita, le jeu utilise l’écran, les touches et les surfaces tactiles de la console. Sur PC, les indications s’adaptent au périphérique utilisé et à vos affectations.</p>
+<p><strong>Le jeu original.</strong> Sur <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita, vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le multijoueur est prévu, mais reste indisponible sur PC.</p>
 
-<p>Les profils conservent vos préférences. La superposition permet d’en modifier certaines en cours de partie. L’échelle du HUD, le champ de vision et la correction des couleurs modifient l’affichage. Les missions disponibles dépendent de la version du jeu.</p>
+<p><strong>Lanceur.</strong> Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour vérifier les mises à jour, une source doit être configurée.</p>
+
+<p><strong>Préparation du jeu.</strong> Importez les fichiers de votre exemplaire du jeu, choisissez la mise à jour qui correspond à votre édition et sélectionnez une langue disponible pour cette région. Ouvrez la base de données pour retrouver les fichiers du jeu, les sauvegardes et les journaux.</p>
+
+<p><strong>Shaders.</strong> Avant de lancer le jeu, préparez les shaders connus pour votre GPU. Le pilote peut encore avoir à traiter certains effets lors de leur première apparition.</p>
+
+<p><strong>Audio.</strong> Choisissez une sortie filaire ou <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth reconnue par <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Testez les canaux, ajustez le décalage audio et réglez séparément le volume général et celui des effets, des voix et de la musique.</p>
+
+<p><strong>Affichage.</strong> Choisissez le moniteur, le mode d’affichage, la synchronisation verticale (VSync) et le champ de vision. Conservez la cible d’origine de 30 FPS ou essayez 60 FPS. Des limites plus élevées sont à l’étude.</p>
+
+<p><strong>Couleurs.</strong> Comparez la même image avant et après l’étalonnage. Réglez la luminosité, le contraste, le gamma, la saturation, la température de couleur, la teinte, les ombres et les hautes lumières.</p>
+
+<p><strong>Graphismes.</strong> Choisissez le GPU et la résolution de rendu. Réglez les ombres, le filtrage des textures, les reflets spéculaires, les halos et l’effet de diffusion lumineuse (bloom). La version 1.02 permet aussi de régler le niveau de détail des textures et des modèles.</p>
+
+<p><strong>Qualité d’image.</strong> Utilisez <picture><img src="../../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR pour l’anticrénelage ou la mise à l’échelle sans génération d’images. Désactivez FSR pour régler séparément l’anticrénelage SMAA et la netteté CAS.</p>
+
+<p><strong>Suivi des performances.</strong> Suivez les FPS, le temps de rendu par image, la charge du processeur et la lecture audio en jeu. L’aperçu du lanceur utilise des données d’exemple.</p>
+
+<p><strong>Commandes.</strong> Reconfigurez le clavier, la souris et la manette. Remplacez les gestes tactiles par des touches ou des boutons pour lancer une grenade ou retenir votre souffle. Les indications suivent la configuration choisie.</p>
+
+<p><strong>Manettes.</strong> Choisissez une disposition pour votre manette ou personnalisez les commandes. Activez le passage automatique entre la souris et la manette. Testez les sticks et réglez la zone morte. Les manettes compatibles permettent de viser au gyroscope et prennent en charge les vibrations.</p>
+
+<p><strong>HUD et superposition.</strong> Prévisualisez le HUD des différents modes, déplacez, redimensionnez ou masquez ses éléments et enregistrez vos préréglages. Définissez un raccourci pour modifier les réglages sans interrompre la partie.</p>
+
+<p><strong>Trophées.</strong> Filtrez les 34 trophées d’origine par grade ou par état, consultez votre progression lorsqu’elle est disponible et ouvrez un guide. Les trophées obtenus restent dans le profil et ne sont pas synchronisés avec le <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
+
+<p><strong>Entraînement et codes de triche.</strong> Passez les vidéos des opérations ou essayez l’un des huit modificateurs de combat disponibles en version 1.02, comme les munitions illimitées. Passer les vidéos ne lance pas l’entraînement. La progression et les trophées de l’entraînement ne sont pas transférés au profil principal.</p>
+
+<p><strong>Données conservées.</strong> Si vous quittez l’entraînement normalement, vos réglages de course automatique et de sous-titres sont conservés. Les scores modifiés et les trophées débloqués directement par des codes de triche sont enregistrés dans le profil sélectionné.</p>
 
 #### Avant le premier lancement
 

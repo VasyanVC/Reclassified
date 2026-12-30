@@ -26,14 +26,14 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
-| [Differenze tra la versione per PC e l’originale per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#cosa-è-cambiato-rispetto-alla-versione-per-playstation-vita) | Confronta i comandi, i profili e le impostazioni dell’immagine della versione per PC. |
+| [Differenze tra la versione per PC e l’originale per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#cosa-è-cambiato-rispetto-alla-versione-per-playstation-vita) | Scopri le novità della versione per PC e quali modifiche restano nel tuo profilo. |
 | [Prima di avviare il gioco](TECHNOLOGY.md#prima-di-avviare-il-gioco) | Verifica che l’ID del titolo corrisponda alla tua copia e controlla separatamente il gioco e il software di sistema. |
 | [Verificare le modifiche durante la partita](PLAYER.md#verificare-le-modifiche-durante-la-partita) | Se necessario, metti prima in pausa il gioco. Confronta l’effetto di una sola modifica nella stessa scena e verifica il profilo attivo. |
 | [Individuare e segnalare errori](Profiles.md#quando-i-risultati-differiscono) | Controlla se lo scatto si ripete e annota cosa è successo. |
 
 ## Compatibilità e prestazioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L123)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L177)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -46,7 +46,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Configurazione e avvio
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L247)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L301)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -68,7 +68,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Impostazioni di gioco su PC
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L592)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L646)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -85,7 +85,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Pannello e impostazioni in gioco
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L883)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L937)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -98,7 +98,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Profilo e progressi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1002)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1056)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -114,7 +114,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Il mio lavoro sul progetto
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1199)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1253)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -122,7 +122,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Tecnologia e dati
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1298)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1352)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -143,7 +143,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Diritti e condizioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1586)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1640)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -173,7 +173,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Testi di licenza e avvisi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L2182)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L2236)</sub>
 
 [Consulta i 25 avvisi sui componenti](Notices.md) oppure [apri i testi originali](../../../docs/NOTICES.txt). Questo inventario comprende il progetto e i suoi strumenti di compilazione. I componenti inclusi possono variare da una versione all’altra.
 

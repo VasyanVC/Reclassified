@@ -24,6 +24,30 @@
 
 🐞 **[Informar de un error](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Proponer una mejora](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Buscar informes](docs/Reports.md#buscar-un-informe-existente) · [Limitaciones conocidas](docs/Feedback.md#límites-conocidos-y-pruebas-pendientes)
 
+## Novedades en PC
+
+En [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) juegas con dos palancas, la pantalla táctil y el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos originales. El modo multijugador está previsto, pero aún no está disponible.
+
+| Función | Qué puedes hacer |
+| --- | --- |
+| 👤 **[Lanzador](../../docs/guide/es.md#menú-principal-y-pasos-para-iniciar-el-juego)** | Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía, controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar actualizaciones si hay una fuente configurada. |
+| 📁 **[Configuración del juego](../../docs/guide/es.md#preparación-del-juego-y-verificación-de-versiones)** | Importa tus propios archivos, elige la actualización que corresponda a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para localizar los archivos del juego, las partidas guardadas y los registros. |
+| ⚙️ **[Shaders](../../docs/guide/es.md#shaders-caché-y-preparación-para-el-inicio)** | Prepara los shaders conocidos para tu GPU antes de iniciar el juego. Es posible que el controlador aún tenga que procesar algunos efectos la primera vez que aparezcan. |
+| 🔊 **[Audio](../../docs/guide/es.md#audio-muestras-y-sincronización)** | Elige una salida de audio por cable o <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth que <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows reconozca. Prueba los canales y ajusta el retardo del audio. Regula por separado el volumen general y el de los efectos, las voces y la música. |
+| 🖥️ **[Pantalla](../../docs/guide/es.md#pantalla-frecuencia-de-fotogramas-y-campo-de-visión)** | Elige el monitor, el modo de ventana, la configuración de VSync y el campo de visión. Mantén el objetivo original de **30 FPS** o prueba a jugar a **60 FPS**. Se estudia la posibilidad de elevar el límite. |
+| 🎨 **[Color](../../docs/guide/es.md#pantalla-frecuencia-de-fotogramas-y-campo-de-visión)** | Compara el mismo fotograma antes y después de la calibración. Ajusta el brillo, el contraste, la gamma, la saturación, la temperatura de color, el matiz, las sombras y las altas luces. |
+| 🎞️ **[Gráficos](docs/PLAYER.md#gráficos-y-rendimiento)** | Elige la GPU y la resolución de renderizado. Ajusta las sombras, el filtrado de texturas, los reflejos especulares, los halos y el efecto bloom. En la versión **1.02** también puedes ajustar el nivel de detalle de las texturas y los modelos. |
+| 🔍 **[Calidad de imagen](docs/PLAYER.md#amd-fsr)** | Usa <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR para suavizar los bordes o reescalar la imagen sin generar fotogramas intermedios. Desactívalo para ajustar por separado el SMAA y la nitidez CAS. |
+| 📊 **[Supervisión](../../docs/guide/es.md#supervisión-e-interpretación-de-métricas)** | Consulta los FPS, el tiempo por fotograma, la carga de la CPU y la reproducción de audio durante la partida. La vista previa del lanzador usa datos de ejemplo. |
+| 🎮 **[Controles](docs/PLAYER.md#controles)** | Personaliza el teclado, el ratón y el mando. Sustituye los gestos táctiles por teclas o botones para lanzar granadas o contener la respiración. Las indicaciones se adaptan a tu configuración. |
+| 🕹️ **[Mandos](../../docs/guide/es.md#mando-palancas-movimiento-y-vibración)** | Elige una distribución para el mando o asigna los botones a tu gusto. Activa el cambio automático entre el ratón y el mando. Prueba las palancas y ajusta la zona muerta. Los mandos compatibles permiten apuntar con el giroscopio y ofrecen vibración. |
+| 🎛️ **[HUD](docs/PLAYER.md#editor-del-hud) y [superposición](docs/PLAYER.md#superposición-durante-la-partida)** | Previsualiza la distribución del HUD en cada modo de juego. Mueve los elementos, cambia su tamaño u ocúltalos y guarda tus preajustes. Asigna un atajo para cambiar los ajustes sin pausar la partida. |
+| 🏆 **[Trofeos](docs/Profiles.md#trofeos-locales)** | Filtra los **34** trofeos originales por grado o estado, consulta el progreso cuando esté disponible y abre una guía. Los trofeos obtenidos se guardan en el perfil y no se sincronizan con <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network. |
+| 🎯 **[Entrenamiento y trucos](../../docs/guide/es.md#trucos-entrenamiento-y-cambios-en-el-progreso)** | Omite los vídeos de las operaciones o prueba uno de los ocho modificadores de combate disponibles en la versión **1.02**, como la munición infinita. Omitir los vídeos no inicia el entrenamiento. El progreso y los trofeos del entrenamiento no se transfieren al perfil principal. |
+| 💾 **[Qué se guarda](docs/Profiles.md)** | Al salir normalmente del entrenamiento se conservan los ajustes de carrera automática y subtítulos. Las puntuaciones que modifiques y los trofeos que desbloquees directamente con trucos se guardan en el perfil seleccionado. |
+
+<sub>🌐 El [modo multijugador](docs/ROADMAP.md#multijugador) podría llegar durante la fase de <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android o la de <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. La sincronización de trofeos de <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation y los servicios oficiales en línea no están disponibles.</sub>
+
 ## Compatibilidad
 
 <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **[Requisitos para Windows](docs/Installation.md#requisitos)** · Prueba pendiente con 8 GB de RAM · <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2
@@ -51,16 +75,6 @@
 ✅ **[Las 8 combinaciones de edición y versión superaron las pruebas de inicio del juego y regreso al lanzador](docs/Editions.md#comprobaciones-de-inicio).** En otra prueba se llegó a la Operación 1 con **PCSB00232 1.02**. Aún no se ha comprobado si se puede completar el juego de principio a fin.
 
 <sub>[Detalles de las ediciones](docs/Editions.md) · [Tabla de compatibilidad](docs/Compatibility.csv) · [Pruebas de rendimiento](docs/Performance.md)</sub>
-
-## Novedades en PC
-
-| Función | Qué puedes hacer |
-| --- | --- |
-| 🎮 **[Controles](docs/PLAYER.md#controles)** | Reasigna las acciones del teclado, el ratón y el mando. Elige tu propio [atajo para abrir el panel superpuesto](docs/PLAYER.md#superposición-durante-la-partida) y ajusta la configuración durante una misión. |
-| 🖥️ **[Gráficos](docs/PLAYER.md#gráficos-y-rendimiento)** | Compara el escalado de resolución con [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr), consulta los tiempos por fotograma y guarda [diseños personalizados del HUD](docs/PLAYER.md#editor-del-hud). |
-| 🏆 **[Perfiles](docs/Profiles.md)** | Comparte una misma instalación y mantén por separado las partidas guardadas, las preferencias y el progreso de cada jugador hacia los [34 trofeos locales](docs/Profiles.md#trofeos-locales). |
-
-<sub>🌐 El [modo multijugador](docs/ROADMAP.md#multijugador) podría llegar durante la fase de <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android o la de <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. La sincronización de trofeos de <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation y los servicios oficiales en línea no están disponibles.</sub>
 
 ## Sobre el proyecto
 

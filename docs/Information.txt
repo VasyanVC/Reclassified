@@ -59,12 +59,60 @@ Stuttering / Reporting a bug
 
 01  How the PC version differs from the PS Vita original
 
-The original game uses the PlayStation Vita display, buttons and touch surfaces. On PC,
-prompts reflect your active device and the controls you’ve assigned.
+The original. On PlayStation Vita, you use two sticks, the touchscreen and the rear touch pad.
+The PC port keeps the original missions and trophy goals. Multiplayer is planned but
+unavailable.
 
-Your profile stores your settings. You can adjust some of them in the in-game overlay. HUD
-scale, field of view and color grading affect how the game looks. The missions available
-depend on your game version.
+Launcher. Create profiles with separate saves and settings. Search the guide, control
+background music and view the supporter board. Update checks require a configured source.
+
+Game setup. Import your own files, match the update to the edition and choose a language
+available in that region. Open the database to find game files, saves and logs.
+
+Shaders. Prepare known shaders for your GPU before launching. The driver may still need to
+process some effects the first time you see them.
+
+Audio. Select a wired or Bluetooth output recognized by Windows. Test the channels, adjust
+audio delay and adjust the master volume and the levels for effects, voices and music
+separately.
+
+Display. Choose a monitor, window mode, VSync and field of view. Keep the original 30 FPS
+target or try 60 FPS. Higher limits are under consideration.
+
+Color. Compare the same frame before and after calibration. Adjust brightness, contrast,
+gamma, saturation, temperature, tint, shadows and highlights.
+
+Graphics. Choose the GPU and render resolution. Tune shadows, texture filtering, specular
+highlights, halos and bloom. Version 1.02 also lets you adjust texture and model detail.
+
+Image quality. Use AMD FSR for anti-aliasing or upscaling without frame generation. Turn it
+off to adjust SMAA and CAS sharpening separately.
+
+Monitoring. Track FPS, frame time, CPU workload and audio playback in the game. The launcher
+preview uses sample data.
+
+Controls. Remap keyboard, mouse and controller inputs. Assign a key or button to throw
+grenades or hold your breath in place of touch controls. Prompts follow your layout and
+bindings.
+
+Controllers. Choose a controller layout or create a custom mapping. Switch automatically
+between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers
+support gyro aiming and vibration.
+
+HUD and overlay. Preview the HUD in different modes. Move, resize or hide elements and save
+your layouts. Assign a shortcut to open the overlay and change settings while the game keeps
+running.
+
+Trophies. Filter the 34 original trophies by grade or status, check progress where available
+and open a guide. Unlocks stay in the profile and do not sync with PlayStation Network.
+
+Practice and cheats. Skip operation videos or try one of eight combat modifiers in 1.02, such
+as unlimited ammo. Skipping videos alone does not start practice. Practice progress and
+trophies do not carry over to your main save.
+
+What carries over. When you exit practice normally, the game remembers your auto-sprint and
+subtitle settings. Editing scores or unlocking trophies directly through cheats changes the
+selected profile.
 
 See also · PC game settings / Opening and resizing the overlay / Profiles / Static
 recompilation step by step

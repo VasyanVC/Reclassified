@@ -24,6 +24,30 @@
 
 🐞 **[Report a bug](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Suggest an improvement](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Find reports](docs/Reports.md#find-an-existing-report) · [Known limits](docs/Feedback.md#known-limits-and-test-gaps)
 
+## What changes on PC
+
+On [<picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified), you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.
+
+| Feature | What you can do |
+| --- | --- |
+| 👤 **[Launcher](docs/guide/en.md#main-menu-and-launch-sequence)** | Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. |
+| 📁 **[Game setup](docs/guide/en.md#game-setup-and-version-checks)** | Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs. |
+| ⚙️ **[Shaders](docs/guide/en.md#shaders-cache-and-launch-readiness)** | Prepare known shaders for your GPU before launching. The driver may still need to process some effects the first time you see them. |
+| 🔊 **[Audio](docs/guide/en.md#audio-samples-and-synchronization)** | Select a wired or <picture><img src="docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth output recognized by <picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Test the channels, adjust audio delay and adjust the master volume and the levels for effects, voices and music separately. |
+| 🖥️ **[Display](docs/guide/en.md#display-frame-rate-and-field-of-view)** | Choose a monitor, window mode, VSync and field of view. Keep the original **30 FPS** target or try **60 FPS**. Higher limits are under consideration. |
+| 🎨 **[Color](docs/guide/en.md#display-frame-rate-and-field-of-view)** | Compare the same frame before and after calibration. Adjust brightness, contrast, gamma, saturation, temperature, tint, shadows and highlights. |
+| 🎞️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Choose the GPU and render resolution. Tune shadows, texture filtering, specular highlights, halos and bloom. Version **1.02** also lets you adjust texture and model detail. |
+| 🔍 **[Image quality](docs/PLAYER.md#amd-fsr)** | Use <picture><img src="docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR for anti-aliasing or upscaling without frame generation. Turn it off to adjust SMAA and CAS sharpening separately. |
+| 📊 **[Monitoring](docs/guide/en.md#monitoring-and-interpreting-metrics)** | Track FPS, frame time, CPU workload and audio playback in the game. The launcher preview uses sample data. |
+| 🎮 **[Controls](docs/PLAYER.md#controls)** | Remap keyboard, mouse and controller inputs. Assign a key or button to throw grenades or hold your breath in place of touch controls. Prompts follow your layout and bindings. |
+| 🕹️ **[Controllers](docs/guide/en.md#controller-sticks-motion-and-vibration)** | Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration. |
+| 🎛️ **[HUD](docs/PLAYER.md#hud-editor) and [overlay](docs/PLAYER.md#in-game-overlay)** | Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running. |
+| 🏆 **[Trophies](docs/Profiles.md#local-trophies)** | Filter the **34** original trophies by grade or status, check progress where available and open a guide. Unlocks stay in the profile and do not sync with <picture><img src="docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network. |
+| 🎯 **[Practice and cheats](docs/guide/en.md#cheats-training-and-progress-changes)** | Skip operation videos or try one of eight combat modifiers in **1.02**, such as unlimited ammo. Skipping videos alone does not start practice. Practice progress and trophies do not carry over to your main save. |
+| 💾 **[What carries over](docs/Profiles.md)** | When you exit practice normally, the game remembers your auto-sprint and subtitle settings. Editing scores or unlocking trophies directly through cheats changes the selected profile. |
+
+<sub>🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) may launch during the <picture><img src="docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android phase or the <picture><img src="docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date is set. <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.</sub>
+
 ## Compatibility
 
 <picture><img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **[Windows requirements](docs/Installation.md#requirements)** · Testing with 8 GB of RAM is pending · <picture><img src="docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · <picture><img src="docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2
@@ -51,16 +75,6 @@
 ✅ **[All 8 edition and version combinations passed launch and return checks](docs/Editions.md#launch-checks).** A separate test reached Operation 1 on **PCSB00232 1.02**. *Full playthroughs have yet to be verified.*
 
 <sub>[Edition details](docs/Editions.md) · [Compatibility table](docs/Compatibility.csv) · [Benchmarks](docs/Performance.md)</sub>
-
-## What changes on PC
-
-| Feature | What you can do |
-| --- | --- |
-| 🎮 **[Controls](docs/PLAYER.md#controls)** | Remap keyboard, mouse and controller actions. Choose your own [overlay shortcut](docs/PLAYER.md#in-game-overlay) to adjust settings during a mission. |
-| 🖥️ **[Graphics](docs/PLAYER.md#graphics-and-performance)** | Compare resolution scaling and [<picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr), check frame times and save [custom HUD layouts](docs/PLAYER.md#hud-editor). |
-| 🏆 **[Profiles](docs/Profiles.md)** | Share one installation while keeping saves, preferences and progress toward [34 local trophies](docs/Profiles.md#local-trophies) separate. |
-
-<sub>🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) may launch during the <picture><img src="docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android phase or the <picture><img src="docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date is set. <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.</sub>
 
 ## About the project
 

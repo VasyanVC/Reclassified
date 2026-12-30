@@ -26,14 +26,14 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
-| [Czym wersja na PC różni się od oryginału na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#co-zmieniło-się-względem-wersji-na-playstation-vita) | Porównaj sterowanie, profile i ustawienia obrazu w wersji na PC. |
+| [Czym wersja na PC różni się od oryginału na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#co-zmieniło-się-względem-wersji-na-playstation-vita) | Poznaj nowe funkcje wersji na PC i sprawdź, które zmiany są zapisywane w profilu. |
 | [Przed pierwszym uruchomieniem](TECHNOLOGY.md#przed-pierwszym-uruchomieniem) | Porównaj identyfikator gry z identyfikatorem swojej kopii. Sprawdź osobno grę i oprogramowanie systemowe. |
 | [Sprawdzanie zmian w grze](PLAYER.md#sprawdzanie-zmian-w-grze) | W razie potrzeby najpierw wstrzymaj grę. Porównaj tę samą scenę przed zmianą jednego ustawienia i po niej. Sprawdź aktywny profil. |
 | [Diagnozowanie i zgłaszanie błędów](Profiles.md#gdy-wyniki-się-różnią) | Sprawdź, czy gra znów się przycina, i zanotuj, co się stało. |
 
 ## Zgodność i wydajność
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L117)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L171)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -46,7 +46,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Konfiguracja i uruchomienie
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L240)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L294)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L575)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L629)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L854)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L908)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L966)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1020)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1157)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1211)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1253)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1307)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1539)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1593)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2106)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2160)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

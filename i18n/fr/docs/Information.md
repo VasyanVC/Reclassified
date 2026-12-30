@@ -26,14 +26,14 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
-| [Différences entre la version PC et le jeu original sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#ce-qui-a-changé-depuis-la-version-playstation-vita) | Comparer les commandes, les profils et les réglages d’image sur PC. |
+| [Différences entre la version PC et le jeu original sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#ce-qui-a-changé-depuis-la-version-playstation-vita) | Découvrez les ajouts de la version PC et les changements enregistrés dans votre profil. |
 | [Avant le premier lancement](TECHNOLOGY.md#avant-le-premier-lancement) | Vérifier que l’identifiant du titre correspond à votre exemplaire, puis contrôler séparément le jeu et le logiciel système. |
 | [Vérifier les réglages en jeu](PLAYER.md#vérifier-les-réglages-en-jeu) | Mettre d’abord le jeu en pause si nécessaire. Comparer l’effet d’une seule modification dans la même scène et vérifier le profil actif. |
 | [Diagnostiquer et signaler un problème](Profiles.md#en-cas-de-résultats-différents) | Vérifier si une saccade se reproduit et noter ce qui s’est passé. |
 
 ## Compatibilité et performances
 
-<sub>[Lire cette section en texte brut](Information.txt#L125)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L181)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -46,7 +46,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>[Lire cette section en texte brut](Information.txt#L249)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L305)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L605)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L661)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L898)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L954)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1024)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1080)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1229)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1285)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1330)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1386)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1625)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1681)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2231)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L2287)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

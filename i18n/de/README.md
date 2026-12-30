@@ -24,6 +24,30 @@
 
 🐞 **[Fehler melden](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[Verbesserung vorschlagen](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [Meldungen suchen](docs/Reports.md#eine-vorhandene-meldung-finden) · [Bekannte Einschränkungen](docs/Feedback.md#bekannte-einschränkungen-und-testlücken)
 
+## Neuerungen auf dem PC
+
+Auf der [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.
+
+| Funktion | Möglichkeiten |
+| --- | --- |
+| 👤 **[Launcher](../../docs/guide/de.md#hauptmenü-und-startablauf)** | Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist. |
+| 📁 **[Spieleinrichtung](../../docs/guide/de.md#spieleinrichtung-und-versionsprüfung)** | Importiere deine eigenen Dateien und wähle das passende Update für deine Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du Spieldateien, Spielstände und Protokolle. |
+| ⚙️ **[Shader](../../docs/guide/de.md#shader-cache-und-startbereitschaft)** | Bereite bekannte Shader vor dem Spielstart für deine GPU vor. Einige Effekte muss der Treiber eventuell noch verarbeiten, wenn du sie zum ersten Mal siehst. |
+| 🔊 **[Audio](../../docs/guide/de.md#audio-samples-und-synchronisation)** | Wähle ein kabelgebundenes oder per <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth verbundenes Ausgabegerät, das <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows erkennt. Teste die Kanäle und passe die Audioverzögerung an. Regle die Gesamtlautstärke sowie die Lautstärke von Effekten, Stimmen und Musik getrennt. |
+| 🖥️ **[Anzeige](../../docs/guide/de.md#anzeige-bildrate-und-sichtfeld)** | Wähle Bildschirm, Fenstermodus, VSync und Sichtfeld. Behalte die ursprüngliche Zielbildrate von **30 FPS** bei oder probiere **60 FPS** aus. Höhere Obergrenzen werden noch geprüft. |
+| 🎨 **[Farbe](../../docs/guide/de.md#anzeige-bildrate-und-sichtfeld)** | Vergleiche dasselbe Bild vor und nach der Kalibrierung. Passe Helligkeit, Kontrast, Gamma, Sättigung, Farbtemperatur, Farbton, Schatten und Lichter an. |
+| 🎞️ **[Grafik](docs/PLAYER.md#grafik-und-leistung)** | Wähle GPU und Renderauflösung. Passe Schatten, Texturfilterung, Glanzlichter, Lichthöfe und Bloom an. In Version **1.02** kannst du auch die Detailstufen für Texturen und Modelle einstellen. |
+| 🔍 **[Bildqualität](docs/PLAYER.md#amd-fsr)** | Nutze <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR zur Kantenglättung oder zum Hochskalieren ohne Zwischenbildberechnung. Schalte die Funktion aus, um SMAA und die CAS-Schärfe getrennt einzustellen. |
+| 📊 **[Überwachung](../../docs/guide/de.md#leistungswerte-anzeigen-und-verstehen)** | Behalte im Spiel FPS, Framezeit, CPU-Auslastung und Audiowiedergabe im Blick. Die Vorschau im Launcher zeigt Beispielwerte. |
+| 🎮 **[Steuerung](docs/PLAYER.md#steuerung)** | Passe Tastatur, Maus und Controller an. Statt per Touch kannst du per Tastendruck Granaten werfen oder die Luft anhalten. Die Hinweise im Spiel folgen deinem Layout und deiner Belegung. |
+| 🕹️ **[Controller](../../docs/guide/de.md#controller-sticks-bewegungssensoren-und-vibration)** | Wähle ein Controllerlayout oder lege eine eigene Belegung fest. Lass das Spiel automatisch zwischen Maus und Controller wechseln. Teste die Sticks und passe die Totzone an. Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration. |
+| 🎛️ **[HUD](docs/PLAYER.md#hud-editor) und [Overlay](docs/PLAYER.md#overlay-im-spiel)** | Sieh dir die HUD-Layouts verschiedener Spielmodi an. Verschiebe Elemente, ändere ihre Größe oder blende sie aus und speichere deine Voreinstellungen. Lege eine Taste fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern. |
+| 🏆 **[Trophäen](docs/Profiles.md#lokale-trophäen)** | Filtere die **34** ursprünglichen Trophäen nach Rang oder Status, prüfe den Fortschritt, sofern er angezeigt wird, und öffne einen Leitfaden. Freigeschaltete Trophäen bleiben im Profil und werden nicht mit dem <picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network synchronisiert. |
+| 🎯 **[Training und Cheats](../../docs/guide/de.md#cheats-training-und-änderungen-am-spielfortschritt)** | Überspringe Missionsvideos oder probiere in Version **1.02** einen der acht Kampfmodifikatoren aus, etwa unbegrenzte Munition. Das Überspringen allein startet kein Training. Fortschritt und Trophäen aus dem Training werden nicht ins Hauptprofil übernommen. |
+| 💾 **[Was gespeichert wird](docs/Profiles.md)** | Wenn du das Training regulär beendest, bleiben die Einstellungen für automatisches Sprinten und Untertitel erhalten. Änderst du über Cheats Punktestände oder schaltest du Trophäen frei, wird das im gewählten Profil gespeichert. |
+
+<sub>🌐 Der [Mehrspielermodus](docs/ROADMAP.md#mehrspielermodus) könnte während der gemeinsamen Phase für <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux und <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android oder während der Phase für <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. Die Synchronisierung von <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Trophäen und die offiziellen Online-Dienste sind nicht verfügbar.</sub>
+
 ## Kompatibilität
 
 <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **[Windows-Anforderungen](docs/Installation.md#anforderungen)** · Test mit 8 GB RAM geplant · <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2
@@ -51,16 +75,6 @@
 ✅ **[Bei allen 8 Kombinationen aus Edition und Version funktionierten der Spielstart und die Rückkehr zum Launcher](docs/Editions.md#startprüfungen).** In einem separaten Test mit **PCSB00232 1.02** wurde Operation 1 erreicht. Ob sich das Spiel vollständig durchspielen lässt, ist noch ungeprüft.
 
 <sub>[Editionen](docs/Editions.md) · [Kompatibilitätstabelle](docs/Compatibility.csv) · [Leistungstests](docs/Performance.md)</sub>
-
-## Neuerungen auf dem PC
-
-| Funktion | Möglichkeiten |
-| --- | --- |
-| 🎮 **[Steuerung](docs/PLAYER.md#steuerung)** | Belege Tastatur, Maus und Controller neu. Wähle ein eigenes [Kürzel für das Overlay](docs/PLAYER.md#overlay-im-spiel), um während einer Mission Einstellungen zu ändern. |
-| 🖥️ **[Grafik](docs/PLAYER.md#grafik-und-leistung)** | Vergleiche die Auflösungsskalierung mit [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr), prüfe die Bildzeiten und speichere [eigene HUD-Layouts](docs/PLAYER.md#hud-editor). |
-| 🏆 **[Profile](docs/Profiles.md)** | Mehrere Spieler können dieselbe Installation nutzen. Spielstände, Einstellungen und Fortschritte bei den [34 lokalen Trophäen](docs/Profiles.md#lokale-trophäen) bleiben für jedes Profil getrennt. |
-
-<sub>🌐 Der [Mehrspielermodus](docs/ROADMAP.md#mehrspielermodus) könnte während der gemeinsamen Phase für <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux und <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android oder während der Phase für <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. Die Synchronisierung von <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Trophäen und die offiziellen Online-Dienste sind nicht verfügbar.</sub>
 
 ## Über das Projekt
 

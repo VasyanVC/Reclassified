@@ -48,9 +48,37 @@
 
 ### Differenze tra la versione per PC e l’originale per PS Vita
 
-<p>Su <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> si usano lo schermo, i tasti e le superfici tattili della console. Su PC le indicazioni si adattano al dispositivo di input e ai comandi assegnati.</p>
+<p><strong>Il gioco originale.</strong> Su <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> usi le due levette, lo schermo tattile e il touch pad posteriore. La versione per PC mantiene le missioni e i requisiti per ottenere i trofei del gioco originale. Il multigiocatore è in programma, ma non è ancora disponibile su PC.</p>
 
-<p>I profili salvano le tue preferenze. Il pannello in sovrimpressione permette di modificare le impostazioni durante la partita. La scala dell’HUD, il campo visivo e la correzione del colore influiscono sull’immagine. Le missioni disponibili dipendono dalla versione del gioco.</p>
+<p><strong>Launcher.</strong> Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di aggiornamenti occorre configurare una fonte.</p>
+
+<p><strong>Preparazione del gioco.</strong> Importa i file della tua copia del gioco, scegli l’aggiornamento adatto alla tua edizione e seleziona una lingua disponibile per quella regione. Apri la banca dati per trovare i file del gioco, i salvataggi e i registri.</p>
+
+<p><strong>Shader.</strong> Prima di avviare il gioco, prepara gli shader noti per la tua GPU. Il driver potrebbe comunque dover elaborare alcuni effetti la prima volta che compaiono.</p>
+
+<p><strong>Audio.</strong> Scegli un’uscita cablata o <picture><img src="../marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth riconosciuta da <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Prova i canali, regola il ritardo audio e imposta separatamente il volume generale e quello degli effetti, delle voci e della musica.</p>
+
+<p><strong>Schermo.</strong> Scegli il monitor, la modalità di visualizzazione, la sincronizzazione verticale (VSync) e il campo visivo. Mantieni l’obiettivo originale di 30 FPS oppure prova 60 FPS. Sono allo studio limiti più alti.</p>
+
+<p><strong>Colore.</strong> Confronta lo stesso fotogramma prima e dopo la calibrazione. Regola luminosità, contrasto, gamma, saturazione, temperatura del colore, tinta, ombre e alte luci.</p>
+
+<p><strong>Grafica.</strong> Scegli la GPU e la risoluzione di rendering. Regola le ombre, il filtraggio delle texture, i riflessi speculari, gli aloni e il bloom. La versione 1.02 ti permette anche di regolare il livello di dettaglio delle texture e dei modelli.</p>
+
+<p><strong>Qualità dell’immagine.</strong> Usa <a href="https://gpuopen.com/fidelityfx-super-resolution-3/"><picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR</a> per l’anti-aliasing o l’upscaling senza generazione di fotogrammi. Disattiva FSR per regolare separatamente l’anti-aliasing <a href="https://github.com/iryoku/smaa">SMAA</a> e la nitidezza <a href="https://gpuopen.com/fidelityfx-cas/">CAS</a>.</p>
+
+<p><strong>Monitoraggio.</strong> Durante la partita controlla gli FPS, il tempo per fotogramma, il carico della CPU e la riproduzione audio. L’anteprima del launcher usa dati di esempio.</p>
+
+<p><strong>Comandi.</strong> Personalizza tastiera, mouse e controller. Al posto dei comandi touch puoi usare tasti o pulsanti per lanciare granate o trattenere il respiro. Le indicazioni seguono lo schema e le assegnazioni scelti.</p>
+
+<p><strong>Controller.</strong> Scegli uno schema per il controller o personalizza le assegnazioni. Attiva il passaggio automatico tra mouse e controller. Prova le levette e regola la zona morta. I controller compatibili supportano la mira con il giroscopio e la vibrazione.</p>
+
+<p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita.</p>
+
+<p><strong>Trofei.</strong> Filtra i 34 trofei originali per grado o stato, controlla i progressi quando disponibili e apri una guida. I trofei ottenuti restano nel profilo e non vengono sincronizzati con <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network</a>.</p>
+
+<p><strong>Allenamento e trucchi.</strong> Salta i filmati delle operazioni o prova uno degli otto modificatori di combattimento disponibili nella versione 1.02, come le munizioni infinite. Saltare i filmati non avvia l’allenamento. I progressi e i trofei dell’allenamento non vengono trasferiti al profilo principale.</p>
+
+<p><strong>Cosa viene salvato.</strong> Se esci normalmente dall’allenamento, le impostazioni della corsa automatica e dei sottotitoli vengono conservate. I punteggi modificati e i trofei sbloccati direttamente con i trucchi vengono salvati nel profilo selezionato.</p>
 
 <sub>Argomenti correlati · <a href="#impostazioni-di-gioco-su-pc">Impostazioni di gioco su PC</a> · <a href="#aprire-e-ridimensionare-loverlay">Aprire e ridimensionare l’overlay</a> · <a href="#profili-archivi-e-ripristino">Profili</a> · <a href="#ricompilazione-statica-passo-per-passo">Ricompilazione statica passo per passo</a></sub>
 

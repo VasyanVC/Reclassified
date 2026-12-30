@@ -26,14 +26,14 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 | In Information | What you can do |
 | --- | --- |
-| [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | Compare PC controls, profiles and picture settings. |
+| [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | See what the PC port adds and which changes stay in your profile. |
 | [Before your first launch](TECHNOLOGY.md#before-your-first-launch) | Match your title ID and check the game and system software separately. |
 | [How to test settings while playing](PLAYER.md#how-to-test-settings-while-playing) | Pause first if needed. Compare one change in the same scene and check the active profile. |
 | [Troubleshooting and reporting bugs](Profiles.md#when-results-differ) | Check whether a stutter repeats and record what happened. |
 
 ## Compatibility and performance
 
-<sub>[Read this section in plain text](Information.txt#L116)</sub>
+<sub>[Read this section in plain text](Information.txt#L164)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -46,7 +46,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>[Read this section in plain text](Information.txt#L235)</sub>
+<sub>[Read this section in plain text](Information.txt#L283)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L544)</sub>
+<sub>[Read this section in plain text](Information.txt#L592)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L797)</sub>
+<sub>[Read this section in plain text](Information.txt#L845)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L903)</sub>
+<sub>[Read this section in plain text](Information.txt#L951)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1079)</sub>
+<sub>[Read this section in plain text](Information.txt#L1127)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1163)</sub>
+<sub>[Read this section in plain text](Information.txt#L1211)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1425)</sub>
+<sub>[Read this section in plain text](Information.txt#L1473)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L1950)</sub>
+<sub>[Read this section in plain text](Information.txt#L1998)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

@@ -150,9 +150,37 @@ Diese Anleitungen beziehen sich auf den Hauptbranch von <picture><img src="../..
 
 #### Was sich seit der Version für PlayStation Vita geändert hat
 
-<p>Auf der <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita nutzt das Spiel Bildschirm, Tasten und Touchflächen. Am PC richten sich die Eingabehinweise nach dem aktiven Gerät und deiner Belegung.</p>
+<p><strong>Das Original.</strong> Auf der <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.</p>
 
-<p>Profile speichern deine Einstellungen. Im Overlay kannst du einige davon während des Spiels ändern. HUD-Größe, Sichtfeld und Farbkorrektur beeinflussen die Darstellung. Welche Missionen verfügbar sind, hängt von der Spielversion ab.</p>
+<p><strong>Launcher.</strong> Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist.</p>
+
+<p><strong>Spieleinrichtung.</strong> Importiere deine eigenen Dateien und wähle das passende Update für deine Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du Spieldateien, Spielstände und Protokolle.</p>
+
+<p><strong>Shader.</strong> Bereite bekannte Shader vor dem Spielstart für deine GPU vor. Einige Effekte muss der Treiber eventuell noch verarbeiten, wenn du sie zum ersten Mal siehst.</p>
+
+<p><strong>Audio.</strong> Wähle ein kabelgebundenes oder per <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth verbundenes Ausgabegerät, das <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows erkennt. Teste die Kanäle und passe die Audioverzögerung an. Regle die Gesamtlautstärke sowie die Lautstärke von Effekten, Stimmen und Musik getrennt.</p>
+
+<p><strong>Anzeige.</strong> Wähle Bildschirm, Fenstermodus, VSync und Sichtfeld. Behalte die ursprüngliche Zielbildrate von 30 FPS bei oder probiere 60 FPS aus. Höhere Obergrenzen werden noch geprüft.</p>
+
+<p><strong>Farbe.</strong> Vergleiche dasselbe Bild vor und nach der Kalibrierung. Passe Helligkeit, Kontrast, Gamma, Sättigung, Farbtemperatur, Farbton, Schatten und Lichter an.</p>
+
+<p><strong>Grafik.</strong> Wähle GPU und Renderauflösung. Passe Schatten, Texturfilterung, Glanzlichter, Lichthöfe und Bloom an. In Version 1.02 kannst du auch die Detailstufen für Texturen und Modelle einstellen.</p>
+
+<p><strong>Bildqualität.</strong> Nutze <picture><img src="../../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR zur Kantenglättung oder zum Hochskalieren ohne Zwischenbildberechnung. Schalte die Funktion aus, um SMAA und die CAS-Schärfe getrennt einzustellen.</p>
+
+<p><strong>Überwachung.</strong> Behalte im Spiel FPS, Framezeit, CPU-Auslastung und Audiowiedergabe im Blick. Die Vorschau im Launcher zeigt Beispielwerte.</p>
+
+<p><strong>Steuerung.</strong> Passe Tastatur, Maus und Controller an. Statt per Touch kannst du per Tastendruck Granaten werfen oder die Luft anhalten. Die Hinweise im Spiel folgen deinem Layout und deiner Belegung.</p>
+
+<p><strong>Controller.</strong> Wähle ein Controllerlayout oder lege eine eigene Belegung fest. Lass das Spiel automatisch zwischen Maus und Controller wechseln. Teste die Sticks und passe die Totzone an. Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration.</p>
+
+<p><strong>HUD und Overlay.</strong> Sieh dir die HUD-Layouts verschiedener Spielmodi an. Verschiebe Elemente, ändere ihre Größe oder blende sie aus und speichere deine Voreinstellungen. Lege eine Taste fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern.</p>
+
+<p><strong>Trophäen.</strong> Filtere die 34 ursprünglichen Trophäen nach Rang oder Status, prüfe den Fortschritt, sofern er angezeigt wird, und öffne einen Leitfaden. Freigeschaltete Trophäen bleiben im Profil und werden nicht mit dem <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network synchronisiert.</p>
+
+<p><strong>Training und Cheats.</strong> Überspringe Missionsvideos oder probiere in Version 1.02 einen der acht Kampfmodifikatoren aus, etwa unbegrenzte Munition. Das Überspringen allein startet kein Training. Fortschritt und Trophäen aus dem Training werden nicht ins Hauptprofil übernommen.</p>
+
+<p><strong>Was gespeichert wird.</strong> Wenn du das Training regulär beendest, bleiben die Einstellungen für automatisches Sprinten und Untertitel erhalten. Änderst du über Cheats Punktestände oder schaltest du Trophäen frei, wird das im gewählten Profil gespeichert.</p>
 
 #### Vor dem ersten Start
 

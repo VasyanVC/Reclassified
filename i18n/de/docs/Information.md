@@ -26,14 +26,14 @@
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
-| [So unterscheidet sich die PC-Version vom Original für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#was-sich-seit-der-version-für-playstation-vita-geändert-hat) | PC-Steuerung, Profile und Bildeinstellungen vergleichen. |
+| [So unterscheidet sich die PC-Version vom Original für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#was-sich-seit-der-version-für-playstation-vita-geändert-hat) | Erfahre, was die PC-Version ergänzt und welche Änderungen dein Profil speichert. |
 | [Vor dem ersten Start](TECHNOLOGY.md#vor-dem-ersten-start) | Titel-ID mit der eigenen Spielkopie abgleichen. Spiel und Systemsoftware getrennt prüfen. |
 | [Änderungen im Spiel prüfen](PLAYER.md#änderungen-im-spiel-prüfen) | Bei Bedarf zuerst das Spiel pausieren. Die Wirkung einer einzelnen Änderung in derselben Szene vergleichen und das aktive Profil prüfen. |
 | [Fehler eingrenzen und melden](Profiles.md#wenn-ergebnisse-voneinander-abweichen) | Prüfen, ob ein Ruckler erneut auftritt, und den Ablauf festhalten. |
 
 ## Kompatibilität und Leistung
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L121)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L174)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L244)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L297)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L590)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L643)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L877)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L930)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1000)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1053)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1200)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1253)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1299)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1352)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1591)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1644)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2191)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2244)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

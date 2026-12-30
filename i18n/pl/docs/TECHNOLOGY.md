@@ -150,9 +150,37 @@ Te poradniki opisują główną gałąź <picture><img src="../../../docs/nativ-
 
 #### Co zmieniło się względem wersji na PlayStation Vita
 
-<p>Gra na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych konsoli. Na PC podpowiedzi zależą od aktywnego urządzenia oraz przypisanych klawiszy i przycisków.</p>
+<p><strong>Oryginał.</strong> Na <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy jest w planach i na razie nie jest dostępny.</p>
 
-<p>Profile przechowują ustawienia. Część z nich możesz zmieniać w nakładce podczas gry. Skala HUD, pole widzenia i korekcja kolorów wpływają na obraz. Dostępne misje zależą od wersji gry.</p>
+<p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła.</p>
+
+<p><strong>Przygotowanie gry.</strong> Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i dzienników.</p>
+
+<p><strong>Shadery.</strong> Przed uruchomieniem gry przygotuj znane shadery dla swojej karty graficznej. Niektóre efekty sterownik może nadal przetwarzać przy pierwszym wyświetleniu.</p>
+
+<p><strong>Dźwięk.</strong> Wybierz przewodowe urządzenie wyjściowe lub urządzenie <picture><img src="../../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth rozpoznane przez system <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows. Przetestuj kanały, dostosuj opóźnienie dźwięku i ustaw osobno głośność ogólną, efektów, głosów i muzyki.</p>
+
+<p><strong>Ekran.</strong> Wybierz monitor i tryb okna, ustaw synchronizację pionową (VSync) i pole widzenia. Pozostań przy oryginalnych 30 FPS lub wypróbuj 60 FPS. Wyższe limity są jeszcze rozważane.</p>
+
+<p><strong>Kolory.</strong> Porównaj tę samą klatkę przed kalibracją i po niej. Dostosuj jasność, kontrast, gammę, nasycenie, temperaturę barwową, odcień, cienie i światła.</p>
+
+<p><strong>Grafika.</strong> Wybierz kartę graficzną i rozdzielczość renderowania. Dostosuj cienie, filtrowanie tekstur, odblaski na powierzchniach, obwódki świetlne i poświatę. W wersji 1.02 możesz też zmienić szczegółowość tekstur i modeli.</p>
+
+<p><strong>Jakość obrazu.</strong> Użyj <picture><img src="../../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR do wygładzania krawędzi lub skalowania obrazu do wyższej rozdzielczości bez generowania klatek. Wyłącz FSR, aby osobno dostosować wygładzanie SMAA i wyostrzanie CAS.</p>
+
+<p><strong>Monitorowanie.</strong> Podczas gry śledź FPS, czas renderowania klatki, obciążenie CPU i odtwarzanie dźwięku. Podgląd w launcherze korzysta z przykładowych danych.</p>
+
+<p><strong>Sterowanie.</strong> Dostosuj klawiaturę, mysz i kontroler. Zamiast gestów dotykowych używaj klawiszy lub przycisków do rzucania granatów i wstrzymywania oddechu. Podpowiedzi uwzględniają wybrany układ i przypisania.</p>
+
+<p><strong>Kontrolery.</strong> Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych kontrolerach możesz korzystać z celowania żyroskopem i wibracji.</p>
+
+<p><strong>HUD i nakładka.</strong> Sprawdź układ HUD w różnych trybach gry. Przesuwaj, skaluj lub ukrywaj elementy i zapisuj zestawy ustawień. Przypisz skrót do nakładki, by zmieniać ustawienia bez wstrzymywania gry.</p>
+
+<p><strong>Trofea.</strong> Filtruj 34 trofea z oryginalnej gry według rangi lub stanu. Sprawdzaj postępy tam, gdzie jest dostępny licznik, i korzystaj z poradników. Zdobyte trofea pozostają w profilu i nie są synchronizowane z <picture><img src="../../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network.</p>
+
+<p><strong>Trening i kody.</strong> Pomiń filmy z operacji lub wypróbuj jeden z ośmiu modyfikatorów walki dostępnych w wersji 1.02, na przykład nieskończoną amunicję. Samo pomijanie filmów nie uruchamia treningu. Postępy i trofea z treningu nie trafiają do głównego profilu.</p>
+
+<p><strong>Co się zapisuje.</strong> Po prawidłowym zakończeniu treningu zachowasz ustawienia automatycznego biegu i napisów. Wyniki zmienione i trofea odblokowane bezpośrednio za pomocą kodów są zapisywane w wybranym profilu.</p>
 
 #### Przed pierwszym uruchomieniem
 

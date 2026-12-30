@@ -61,11 +61,65 @@ się nie otwiera / Gra się zacina / Zgłaszanie błędu
 
 01  Czym wersja na PC różni się od oryginału na PS Vita
 
-Gra na PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych konsoli. Na PC
-podpowiedzi zależą od aktywnego urządzenia oraz przypisanych klawiszy i przycisków.
+Oryginał. Na PlayStation Vita sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego
+panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb
+wieloosobowy jest w planach i na razie nie jest dostępny.
 
-Profile przechowują ustawienia. Część z nich możesz zmieniać w nakładce podczas gry. Skala
-HUD, pole widzenia i korekcja kolorów wpływają na obraz. Dostępne misje zależą od wersji gry.
+Launcher. Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj
+muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga
+skonfigurowania ich źródła.
+
+Przygotowanie gry. Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język
+dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i
+dzienników.
+
+Shadery. Przed uruchomieniem gry przygotuj znane shadery dla swojej karty graficznej. Niektóre
+efekty sterownik może nadal przetwarzać przy pierwszym wyświetleniu.
+
+Dźwięk. Wybierz przewodowe urządzenie wyjściowe lub urządzenie Bluetooth rozpoznane przez
+system Windows. Przetestuj kanały, dostosuj opóźnienie dźwięku i ustaw osobno głośność ogólną,
+efektów, głosów i muzyki.
+
+Ekran. Wybierz monitor i tryb okna, ustaw synchronizację pionową (VSync) i pole widzenia.
+Pozostań przy oryginalnych 30 FPS lub wypróbuj 60 FPS. Wyższe limity są jeszcze rozważane.
+
+Kolory. Porównaj tę samą klatkę przed kalibracją i po niej. Dostosuj jasność, kontrast, gammę,
+nasycenie, temperaturę barwową, odcień, cienie i światła.
+
+Grafika. Wybierz kartę graficzną i rozdzielczość renderowania. Dostosuj cienie, filtrowanie
+tekstur, odblaski na powierzchniach, obwódki świetlne i poświatę. W wersji 1.02 możesz też
+zmienić szczegółowość tekstur i modeli.
+
+Jakość obrazu. Użyj AMD FSR do wygładzania krawędzi lub skalowania obrazu do wyższej
+rozdzielczości bez generowania klatek. Wyłącz FSR, aby osobno dostosować wygładzanie SMAA i
+wyostrzanie CAS.
+
+Monitorowanie. Podczas gry śledź FPS, czas renderowania klatki, obciążenie CPU i odtwarzanie
+dźwięku. Podgląd w launcherze korzysta z przykładowych danych.
+
+Sterowanie. Dostosuj klawiaturę, mysz i kontroler. Zamiast gestów dotykowych używaj klawiszy
+lub przycisków do rzucania granatów i wstrzymywania oddechu. Podpowiedzi uwzględniają wybrany
+układ i przypisania.
+
+Kontrolery. Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne
+przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych
+kontrolerach możesz korzystać z celowania żyroskopem i wibracji.
+
+HUD i nakładka. Sprawdź układ HUD w różnych trybach gry. Przesuwaj, skaluj lub ukrywaj
+elementy i zapisuj zestawy ustawień. Przypisz skrót do nakładki, by zmieniać ustawienia bez
+wstrzymywania gry.
+
+Trofea. Filtruj 34 trofea z oryginalnej gry według rangi lub stanu. Sprawdzaj postępy tam,
+gdzie jest dostępny licznik, i korzystaj z poradników. Zdobyte trofea pozostają w profilu i
+nie są synchronizowane z PlayStation Network.
+
+Trening i kody. Pomiń filmy z operacji lub wypróbuj jeden z ośmiu modyfikatorów walki
+dostępnych w wersji 1.02, na przykład nieskończoną amunicję. Samo pomijanie filmów nie
+uruchamia treningu. Postępy i trofea z treningu nie trafiają do głównego profilu.
+
+Co się zapisuje. Po prawidłowym zakończeniu treningu zachowasz ustawienia automatycznego biegu
+i napisów. Wyniki zmienione i trofea odblokowane bezpośrednio za pomocą kodów są zapisywane w
+wybranym profilu.
 
 Zobacz też · Ustawienia gry na PC / Otwieranie i zmiana rozmiaru nakładki / Profil /
 Rekompilacja statyczna krok po kroku

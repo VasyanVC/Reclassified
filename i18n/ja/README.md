@@ -24,6 +24,30 @@
 
 🐞 **[不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml)** · 💡 **[改善を提案](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)** · [報告を検索](docs/Reports.md#既存の報告を探す) · [既知の制限](docs/Feedback.md#既知の制限と未検証の項目)
 
+## PC 版の変更点
+
+[<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。
+
+| 機能 | できること |
+| --- | --- |
+| 👤 **[ランチャー](../../docs/guide/ja.md#メインメニューと起動の流れ)** | プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。 |
+| 📁 **[ゲームの準備](../../docs/guide/ja.md#ゲームの準備とバージョンの確認)** | お持ちのゲームファイルを取り込み、エディションに合った更新データと、その地域で使える言語を選びます。「データベース」でゲームファイル、セーブデータ、ログの保存場所を確認できます。 |
+| ⚙️ **[シェーダー](../../docs/guide/ja.md#シェーダーキャッシュ起動準備)** | 起動前に、使用する GPU に合わせて登録済みのシェーダーを準備します。一部のエフェクトは初めて表示するときにドライバー側で追加の処理が必要になる場合があります。 |
+| 🔊 **[音声](../../docs/guide/ja.md#音声の試聴と同期)** | <picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows が認識した有線または <picture><img src="../../docs/marks/bluetooth.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth の音声出力機器を選べます。チャンネルのテストや音声の遅延調整のほか、全体、効果音、ボイス、音楽の音量を個別に設定できます。 |
+| 🖥️ **[画面](../../docs/guide/ja.md#画面フレームレート視野角)** | モニター、ウィンドウモード、垂直同期（VSync）、視野角を設定できます。オリジナル版と同じ **30 FPS** を目標にするか、**60 FPS** を試せます。さらに高い上限も検討中です。 |
+| 🎨 **[色調](../../docs/guide/ja.md#画面フレームレート視野角)** | 同じフレームで調整前後の映像を比較できます。明るさ、コントラスト、ガンマ、彩度、色温度、色合い、シャドウ、ハイライトを調整できます。 |
+| 🎞️ **[グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)** | GPU と描画解像度を選び、影、テクスチャフィルタリング、物体表面の光沢、光の輪、ブルームを調整できます。バージョン **1.02** ではテクスチャとモデルの精細度も変更できます。 |
+| 🔍 **[画質](docs/PLAYER.md#amd-fsr)** | <picture><img src="../../docs/marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR でフレーム生成を使わずにアンチエイリアスやアップスケーリングを適用できます。FSR をオフにすると、SMAA と CAS のシャープネスを個別に設定できます。 |
+| 📊 **[モニタリング](../../docs/guide/ja.md#計測値の確認と読み方)** | ゲーム中に FPS、フレーム時間、CPU 負荷、音声の再生状況を確認できます。ランチャーのプレビューにはサンプルデータを使用しています。 |
+| 🎮 **[操作](docs/PLAYER.md#操作)** | キーボード、マウス、コントローラーの割り当てを変更できます。タッチ操作の代わりに、キーやボタンで手榴弾を投げたり息を止めたりできます。操作ガイドには選んだレイアウトと割り当てが反映されます。 |
+| 🕹️ **[コントローラー](../../docs/guide/ja.md#コントローラースティックモーション振動)** | コントローラーのレイアウトを選ぶか、ボタンを自由に割り当てられます。マウスとコントローラーを自動で切り替えられます。スティックの動作をテストし、デッドゾーンを調整できます。対応機種ではジャイロ照準や振動も使えます。 |
+| 🎛️ **[HUD](docs/PLAYER.md#hudエディタ) と[オーバーレイ](docs/PLAYER.md#ゲーム内オーバーレイ)** | 各モードでの配置をプレビューし、各要素の位置、サイズ、表示の有無を変更してプリセットに保存できます。オーバーレイにショートカットを割り当てると、ゲームを一時停止せずに設定を変更できます。 |
+| 🏆 **[トロフィー](docs/Profiles.md#ローカルトロフィー)** | オリジナル版の **34** 個のトロフィーをグレードや獲得状態で絞り込めます。対応するトロフィーでは進捗を確認でき、攻略ガイドも開けます。獲得記録はプロフィールに保存され、<picture><img src="../../docs/marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Network とは同期されません。 |
+| 🎯 **[練習とチート](../../docs/guide/ja.md#チートトレーニング進行状況の変化)** | 作戦のムービーをスキップできます。バージョン **1.02** では弾薬無限など 8 種類の戦闘用チートも試せます。ムービーをスキップするだけでは練習になりません。練習中の進行状況やトロフィーは通常プレイには引き継がれません。 |
+| 💾 **[保存される内容](docs/Profiles.md)** | 練習を正常に終了すると、自動ダッシュと字幕の設定が保存されます。チートで直接変更したスコアや解除したトロフィーは、選択中のプロフィールに保存されます。 |
+
+<sub>🌐 [マルチプレイ](docs/ROADMAP.md#マルチプレイ)は <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発中か、<picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発中に提供を開始する可能性があります。開始日は未定です。<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。</sub>
+
 ## 互換性
 
 <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **[Windows の要件](docs/Installation.md#動作環境)** · メモリ 8 GB での検証を予定 · <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan · <picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2
@@ -51,16 +75,6 @@
 ✅ **[エディションとバージョンの全 8 通りの組み合わせで、ゲームの起動とランチャーへの復帰を確認しました](docs/Editions.md#起動テスト)。** 別のテストでは **PCSB00232 1.02** で作戦 1 まで進みました。最後まで通してプレイできるかは未確認です。
 
 <sub>[エディションの詳細](docs/Editions.md) · [互換性一覧](docs/Compatibility.csv) · [性能テスト](docs/Performance.md)</sub>
-
-## PC 版の変更点
-
-| 機能 | できること |
-| --- | --- |
-| 🎮 **[操作](docs/PLAYER.md#操作)** | キー、マウスボタン、コントローラーの各ボタンに割り当てる操作を変更できます。[オーバーレイを開くショートカット](docs/PLAYER.md#ゲーム内オーバーレイ)を自分で決めて、ミッション中に設定を調整できます。 |
-| 🖥️ **[グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)** | 解像度スケーリングと [<picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](docs/PLAYER.md#amd-fsr) を比較し、各フレームの描画時間を確認できます。[自分で調整した HUD レイアウト](docs/PLAYER.md#hudエディタ)も保存できます。 |
-| 🏆 **[プロフィール](docs/Profiles.md)** | 一度インストールしたゲームを複数人で共有しても、セーブデータ、設定、[34 個のローカルトロフィー](docs/Profiles.md#ローカルトロフィー)の獲得状況はプロフィールごとに保存されます。 |
-
-<sub>🌐 [マルチプレイ](docs/ROADMAP.md#マルチプレイ)は <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発中か、<picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発中に提供を開始する可能性があります。開始日は未定です。<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。</sub>
 
 ## プロジェクト概要
 
