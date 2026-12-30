@@ -20,6 +20,7 @@
 
 | Ziel | Anlaufstelle |
 | --- | --- |
+| 🎛️ Starteinstellungen | Das Spiel startet im Vollbildmodus mit VSync, einem Limit von 60 FPS, einem Sichtfeld von 90° und zweifacher Renderauflösung. Alle vier Lautstärkeregler stehen auf 100 %. Das Eingabegerät wird automatisch ausgewählt. Die Untertitel im HUD sind auf 65 % skaliert.<br>[Erster Start und Anpassung](Installation.md#erster-start-und-anpassung) |
 | 🎛️ Overlay-Taste ändern | **Steuerung → Overlay-Taste → Öffnen / schließen** · [Tastenbelegung prüfen](#wenn-das-tastenkürzel-nicht-mehr-funktioniert) |
 | 📈 Bildzeiten anzeigen | **Grafik → Leistungsanzeige** im Launcher oder Anzeige → Überwachung im Overlay · Wähle „Bildabstände“. |
 | 🖥️ Zwei Bildvoreinstellungen vergleichen | **Grafik** · Wähle eine Szene und verschiebe die Trennlinie. Vergrößere das Bild, um auf beiden Seiten dasselbe Detail zu prüfen. |

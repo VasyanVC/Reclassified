@@ -68,7 +68,7 @@
 
 <p><strong>Das Original.</strong> Auf der <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.</p>
 
-<p><strong>Launcher.</strong> Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist. Wähle aus 27 Avataren und behalte deine Spielzeit im Blick. Du kannst dein Profil samt Einstellungen und Spielfortschritt als ZIP-Datei übertragen.</p>
+<p><strong>Launcher.</strong> Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist. Wähle aus 27 Avataren und behalte deine Spielzeit im Blick. Du kannst dein Profil samt Einstellungen und Spielfortschritt als ZIP-Datei übertragen. Beim ersten Profil sind Bildschirm, Grafik, Ton, Steuerung und HUD bereits eingerichtet.</p>
 
 <p><strong>Spieleinrichtung.</strong> Importiere deine eigenen Dateien und wähle das passende Update für deine Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du Spieldateien, Spielstände und Protokolle.</p>
 
@@ -248,7 +248,11 @@
 
 <p>Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen standardmäßig im Ordner <code>Data</code>. Schließe vor dem Umzug das Spiel und den Launcher. Kopiere den gesamten Ordner Reclassified und behalte das Original, bis du deinen Spielstand am neuen Ort überprüft hast.</p>
 
-<p><strong>1 · Profil erstellen</strong> Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z, a–z, 0–9 und die Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen. Wähle einen noch freien Spitznamen. Bei der Prüfung wird nicht zwischen Groß- und Kleinschreibung unterschieden. Wähle Weiter, um dein Profil zu speichern und fortzufahren.</p>
+<p><strong>1 · Profil erstellen</strong> Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z, a–z, 0–9 und die Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen. Wähle einen noch freien Spitznamen. Bei der Prüfung wird nicht zwischen Groß- und Kleinschreibung unterschieden.</p>
+
+<p>Nur beim ersten Profil gibt es das Kästchen „<strong>Direkt zur Spieleinrichtung</strong>“. Es ist zunächst nicht angekreuzt. Wähle „Weiter“, um die Einstellungen in den Schritten 2–6 zu prüfen oder anzupassen. Setze vorher das Häkchen, um mit denselben Einstellungen zu Schritt 7 zu springen.</p>
+
+<p><strong>Starteinstellungen</strong> · Das Spiel startet im Vollbildmodus mit VSync, einem Limit von 60 FPS, einem Sichtfeld von 90° und zweifacher Renderauflösung. Alle vier Lautstärkeregler stehen auf 100 %. Das Eingabegerät wird automatisch ausgewählt. Die Untertitel im HUD sind auf 65 % skaliert.</p>
 
 <p><strong>2–6 · Bildschirm → Grafik → Ton → Steuerung → Oberfläche (HUD)</strong> Mit Zurück und Weiter wechselst du zwischen den Schritten. Speichere bei Rückfragen die Änderungen, die du behalten möchtest. Sobald dein Spitzname gespeichert ist, kannst du den Launcher schließen und später beim zuletzt gespeicherten Schritt fortfahren.</p>
 
@@ -700,7 +704,7 @@
 
 ### Profile, Archive und Zurücksetzen
 
-<p>Wähle einen von 27 Avataren. Launcher und Overlay zeigen Namen und Bild des aktiven Spielers an. Beende das Spiel, bevor du das Profil wechselst. Öffne über das Zahnradsymbol die Profileinstellungen. Wähle „Bearbeiten“, ändere deinen Spitznamen oder Avatar und klicke auf „Speichern“. Hier kannst du auch deine Spielzeit und Spielstatistiken einsehen.</p>
+<p>Wähle einen von 27 Avataren. Launcher und Overlay zeigen Namen und Bild des aktiven Spielers an. Beende das Spiel, bevor du das Profil wechselst. Öffne über das Zahnradsymbol die Profileinstellungen. Wähle „Bearbeiten“, ändere deinen Spitznamen oder Avatar und klicke auf „Speichern“. Hier kannst du auch deine Spielzeit und Spielstatistiken einsehen. Die Voreinstellungen gelten nur beim Anlegen des ersten Profils. Gespeicherte Änderungen bleiben nach einem Neustart erhalten. Weitere und importierte Profile behalten ihre eigenen Einstellungen.</p>
 
 <p>Wenn du ein weiteres Profil anlegst, wähle „Weiter“, um den Namen zu speichern. Nach einer Unterbrechung setzt der Launcher die Einrichtung dann beim letzten gespeicherten Schritt fort. Wähle „Abbrechen“ und dann „Fortfahren“, um die Einrichtung fortzusetzen, oder „Beenden“, um das unfertige Profil zu verwerfen. Prüfe nach dem Import die Spielerliste, bevor du dasselbe Archiv erneut öffnest.</p>
 

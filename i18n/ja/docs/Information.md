@@ -33,7 +33,7 @@
 
 ## 互換性とパフォーマンス
 
-<sub>🖥️ <a href="../../../docs/guide/ja.md#02-互換性とパフォーマンス">02 互換性とパフォーマンス</a> · [このセクションをプレーンテキストで読む](Information.txt#L145)</sub>
+<sub>🖥️ <a href="../../../docs/guide/ja.md#02-互換性とパフォーマンス">02 互換性とパフォーマンス</a> · [このセクションをプレーンテキストで読む](Information.txt#L146)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -46,11 +46,11 @@
 
 ## セットアップと起動
 
-<sub>📦 <a href="../../../docs/guide/ja.md#03-セットアップと起動">03 セットアップと起動</a> · [このセクションをプレーンテキストで読む](Information.txt#L243)</sub>
+<sub>📦 <a href="../../../docs/guide/ja.md#03-セットアップと起動">03 セットアップと起動</a> · [このセクションをプレーンテキストで読む](Information.txt#L244)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
-| [初回設定とカスタマイズ](Installation.md#初回設定とカスタマイズ) | プロフィールを作成し、中断したセットアップを再開します。 |
+| [初回設定とカスタマイズ](Installation.md#初回設定とカスタマイズ) | 最初のプロフィールの設定を確認するか、ゲームの準備に直接進みます。プロフィールを作成し、中断したセットアップを再開します。 |
 | [プロジェクトの目的と配布条件](Projects.md#プロジェクトの目的と配布条件) | 他のゲームでこのランタイムを使えない理由を確認します。 |
 | [作者への任意の支援](Projects.md#作者への任意の支援) | 作者本人であることを確認し、支援者一覧で自分の名前を探します。<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10、PC の設定](Installation.md#windows-11windows-10pc-の設定) | パッケージに含まれるものと、別途用意するものを確認します。 |
@@ -68,7 +68,7 @@
 
 ## PCゲームの設定
 
-<sub>🎮 <a href="../../../docs/guide/ja.md#04-pcゲームの設定">04 PCゲームの設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L515)</sub>
+<sub>🎮 <a href="../../../docs/guide/ja.md#04-pcゲームの設定">04 PCゲームの設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L522)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## ゲーム内のオーバーレイと設定
 
-<sub>🎛️ <a href="../../../docs/guide/ja.md#05-ゲーム内のオーバーレイと設定">05 ゲーム内のオーバーレイと設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L717)</sub>
+<sub>🎛️ <a href="../../../docs/guide/ja.md#05-ゲーム内のオーバーレイと設定">05 ゲーム内のオーバーレイと設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L724)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## プロフィールと進行状況
 
-<sub>👤 <a href="../../../docs/guide/ja.md#06-プロフィールと進行状況">06 プロフィールと進行状況</a> · [このセクションをプレーンテキストで読む](Information.txt#L795)</sub>
+<sub>👤 <a href="../../../docs/guide/ja.md#06-プロフィールと進行状況">06 プロフィールと進行状況</a> · [このセクションをプレーンテキストで読む](Information.txt#L802)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## 作者の担当作業
 
-<sub>🛠️ <a href="../../../docs/guide/ja.md#07-作者の担当作業">07 作者の担当作業</a> · [このセクションをプレーンテキストで読む](Information.txt#L941)</sub>
+<sub>🛠️ <a href="../../../docs/guide/ja.md#07-作者の担当作業">07 作者の担当作業</a> · [このセクションをプレーンテキストで読む](Information.txt#L948)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## 技術とデータ
 
-<sub>⚙️ <a href="../../../docs/guide/ja.md#08-技術とデータ">08 技術とデータ</a> · [このセクションをプレーンテキストで読む](Information.txt#L1018)</sub>
+<sub>⚙️ <a href="../../../docs/guide/ja.md#08-技術とデータ">08 技術とデータ</a> · [このセクションをプレーンテキストで読む](Information.txt#L1025)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## 権利と条件
 
-<sub>⚖️ <a href="../../../docs/guide/ja.md#09-権利と条件">09 権利と条件</a> · [このセクションをプレーンテキストで読む](Information.txt#L1225)</sub>
+<sub>⚖️ <a href="../../../docs/guide/ja.md#09-権利と条件">09 権利と条件</a> · [このセクションをプレーンテキストで読む](Information.txt#L1232)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## ライセンス本文と注意事項
 
-<sub>📜 <a href="../../../docs/guide/ja.md#10-ライセンス本文と注意事項">10 ライセンス本文と注意事項</a> · [このセクションをプレーンテキストで読む](Information.txt#L1612)</sub>
+<sub>📜 <a href="../../../docs/guide/ja.md#10-ライセンス本文と注意事項">10 ライセンス本文と注意事項</a> · [このセクションをプレーンテキストで読む](Information.txt#L1619)</sub>
 
 [25 件のコンポーネント別ライセンス表記を確認](Notices.md)するか、[原文を開く](../../../docs/NOTICES.txt)ことができます。この一覧にはプロジェクト本体とビルドツールが含まれます。実際に含まれるコンポーネントはリリースごとに異なる場合があります。
 

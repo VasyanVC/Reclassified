@@ -30,7 +30,7 @@ During [first launch](Installation.md#first-launch), enter a nickname and select
 
 | Situation | What to do |
 | --- | --- |
-| Creating your first player | Complete the steps for this profile. There is no previous player to return to. |
+| Creating your first player | Complete the steps for this profile. There is no previous player to return to. The first profile comes with display, graphics, sound, controls and HUD settings already in place. Only the first profile has a "<strong>Go straight to game setup</strong>" checkbox. It starts unchecked. Select Next to review or change the settings on steps 2–6. To jump to step 7 with the same settings, check the box first. |
 | Creating another player | Typing a name alone does not create a profile. Select **Next** to save it. To leave setup, choose **Cancel**. **Continue** takes you back to setup. After two seconds, **Stop** becomes available. It discards the unfinished profile. Check which player is active when you return. |
 | Returning to the HUD from Game setup | Close the language list or Database first. Once the step is ready, select **Back** to return to the HUD. If a change is still being saved, wait for the result before going back. |
 | Unsure whether an import finished | Check the selected player and the list of profiles before importing again. Importing the same ZIP twice can create a second copy. |
@@ -217,7 +217,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Profiles, archives and reset
 
-<p><strong>Active profile.</strong> Choose from 27 avatars. Check the player name and portrait in the launcher and overlay. Exit the game before switching profiles. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files.</p>
+<p><strong>Active profile.</strong> Choose from 27 avatars. Check the player name and portrait in the launcher and overlay. Exit the game before switching profiles. Controls, picture, audio, HUD layouts, results and saves belong to the selected profile. Profiles on the same PC can use shared prepared game files. The starter settings apply only when the first profile is created. The launcher keeps your changes when you restart it. Additional and imported profiles keep their own settings.</p>
 
 <p>Open the profile settings with the gear icon. Select Edit to change your nickname or portrait, then save. You can also check play time and statistics here.</p>
 

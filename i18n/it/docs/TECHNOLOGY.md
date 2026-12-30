@@ -174,7 +174,7 @@ Queste guide seguono il ramo principale di <picture><img src="../../../docs/nati
 
 <p><strong>Il gioco originale.</strong> Su <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita usi le due levette, lo schermo tattile e il touch pad posteriore. La versione per PC mantiene le missioni e i requisiti per ottenere i trofei del gioco originale. Il multigiocatore è in programma, ma non è ancora disponibile su PC.</p>
 
-<p><strong>Launcher.</strong> Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di aggiornamenti occorre configurare una fonte. Scegli fra 27 avatar e tieni traccia del tempo di gioco. Puoi trasferire il profilo con le impostazioni e i progressi in un file ZIP.</p>
+<p><strong>Launcher.</strong> Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di aggiornamenti occorre configurare una fonte. Scegli fra 27 avatar e tieni traccia del tempo di gioco. Puoi trasferire il profilo con le impostazioni e i progressi in un file ZIP. Per il primo profilo, schermo, grafica, audio, comandi e HUD sono già configurati.</p>
 
 <p><strong>Preparazione del gioco.</strong> Importa i file della tua copia del gioco, scegli l’aggiornamento adatto alla tua edizione e seleziona una lingua disponibile per quella regione. Apri la banca dati per trovare i file del gioco, i salvataggi e i registri.</p>
 

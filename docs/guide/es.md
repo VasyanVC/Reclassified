@@ -68,7 +68,7 @@
 
 <p><strong>El juego original.</strong> En <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> juegas con dos palancas, la pantalla táctil y el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos originales. El modo multijugador está previsto, pero aún no está disponible.</p>
 
-<p><strong>Lanzador.</strong> Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía, controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP.</p>
+<p><strong>Lanzador.</strong> Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía, controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP. El primer perfil ya incluye ajustes de pantalla, gráficos, sonido, controles y HUD.</p>
 
 <p><strong>Configuración del juego.</strong> Importa tus propios archivos, elige la actualización que corresponda a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para localizar los archivos del juego, las partidas guardadas y los registros.</p>
 
@@ -248,7 +248,11 @@
 
 <p>De forma predeterminada, los perfiles, las partidas guardadas, los ajustes, la biblioteca y la caché de sombreadores se guardan en la carpeta <code>Data</code>. Cierra el juego y el lanzador antes del traslado. Copia la carpeta Reclassified completa y conserva la original hasta comprobar tu progreso en la nueva ubicación.</p>
 
-<p><strong>1 · Crear perfil</strong> Al abrir el lanzador por primera vez o crear un perfil, elige un avatar y el idioma del menú. Pulsa el icono del lápiz para cambiar el avatar. Tu apodo debe tener entre 10 y 24 caracteres sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se admiten letras (A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -). Elige un apodo que esté libre. Al comprobar si ya está en uso, el lanzador no distingue entre mayúsculas y minúsculas. Pulsa Siguiente para guardar tu perfil y continuar.</p>
+<p><strong>1 · Crear perfil</strong> Al abrir el lanzador por primera vez o crear un perfil, elige un avatar y el idioma del menú. Pulsa el icono del lápiz para cambiar el avatar. Tu apodo debe tener entre 10 y 24 caracteres sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se admiten letras (A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -). Elige un apodo que esté libre. Al comprobar si ya está en uso, el lanzador no distingue entre mayúsculas y minúsculas.</p>
+
+<p>La casilla «<strong>Ir a la preparación del juego</strong>» solo aparece en el primer perfil y está desmarcada de forma predeterminada. Pulsa «Siguiente» para revisar o cambiar los ajustes de los pasos 2 a 6. Si prefieres ir directamente al paso 7 con esos mismos ajustes, marca primero la casilla.</p>
+
+<p><strong>Ajustes iniciales</strong> · El juego se inicia a pantalla completa con sincronización vertical, un límite de 60 FPS, un campo de visión de 90° y una escala de renderizado de 2×. Los cuatro niveles de volumen están al 100 %. El dispositivo de entrada se selecciona automáticamente. La escala de los subtítulos del HUD es del 65 %.</p>
 
 <p><strong>2–6 · Pantalla → Gráficos → Sonido → Controles → Interfaz (HUD)</strong> Usa Atrás y Siguiente para pasar de un paso a otro. Si se te solicita, guarda los cambios que quieras conservar. Una vez guardado tu apodo, puedes cerrar el lanzador y reanudar la configuración en el último paso guardado.</p>
 
@@ -700,7 +704,7 @@
 
 ### Perfiles, archivos y restablecimiento
 
-<p>Elige entre 27 avatares. El lanzador y la superposición muestran el nombre y el retrato del jugador activo. Sal del juego antes de cambiar de perfil. Pulsa el icono del engranaje para abrir «Ajustes del perfil». Selecciona «Editar», cambia tu apodo o avatar y pulsa «Guardar». Aquí también puedes consultar tu tiempo de juego y las estadísticas del juego.</p>
+<p>Elige entre 27 avatares. El lanzador y la superposición muestran el nombre y el retrato del jugador activo. Sal del juego antes de cambiar de perfil. Pulsa el icono del engranaje para abrir «Ajustes del perfil». Selecciona «Editar», cambia tu apodo o avatar y pulsa «Guardar». Aquí también puedes consultar tu tiempo de juego y las estadísticas del juego. Los ajustes iniciales solo se aplican al crear el primer perfil. Los cambios guardados se conservan al reiniciar. Los perfiles adicionales y los importados mantienen sus propios ajustes.</p>
 
 <p>Al añadir un perfil, selecciona «Siguiente» para guardar el nombre. Si después se interrumpe la configuración, el lanzador volverá al último paso guardado. Selecciona «Cancelar» y luego «Continuar» para seguir con la configuración o «Detener» para descartar el perfil sin terminar. Tras importar un perfil, revisa la lista de jugadores antes de volver a abrir el mismo archivo.</p>
 

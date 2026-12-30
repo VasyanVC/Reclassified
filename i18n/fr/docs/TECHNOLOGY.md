@@ -174,7 +174,7 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 <p><strong>Le jeu original.</strong> Sur <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita, vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le multijoueur est prévu, mais reste indisponible sur PC.</p>
 
-<p><strong>Lanceur.</strong> Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour vérifier les mises à jour, une source doit être configurée. Choisissez parmi 27 avatars et suivez votre temps de jeu. Vous pouvez transférer votre profil avec vos réglages et votre progression dans un fichier ZIP.</p>
+<p><strong>Lanceur.</strong> Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour vérifier les mises à jour, une source doit être configurée. Choisissez parmi 27 avatars et suivez votre temps de jeu. Vous pouvez transférer votre profil avec vos réglages et votre progression dans un fichier ZIP. L’affichage, les graphismes, le son, les commandes et le HUD sont préconfigurés pour le premier profil.</p>
 
 <p><strong>Préparation du jeu.</strong> Importez les fichiers de votre exemplaire du jeu, choisissez la mise à jour qui correspond à votre édition et sélectionnez une langue disponible pour cette région. Ouvrez la base de données pour retrouver les fichiers du jeu, les sauvegardes et les journaux.</p>
 

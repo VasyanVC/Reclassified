@@ -159,7 +159,7 @@ Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen st
 1. **Erstelle ein Profil.** Wähle einen Avatar und eine Sprache für die Benutzeroberfläche. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind nur Buchstaben (A–Z, a–z), Ziffern (0–9) und die Sonderzeichen (`! ? . _ -`). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen. Der Assistent speichert deinen Fortschritt während der Einrichtung. [Unterbrochene Einrichtung fortsetzen](Profiles.md#profileinrichtung-fortsetzen).
 
    Die Titel der Dialoge zur Datei- und Ordnerauswahl folgen der Sprache des Launchers. Die Standardschaltflächen wie „Öffnen“ und „Abbrechen“ stammen von <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows und können in einer anderen Sprache erscheinen.
-2. **Lege die Einstellungen für Anzeige, Grafik, Ton, Steuerung und HUD fest.** Wenn du später die Leistung vergleichen möchtest, beginne mit den Standardwerten.
+2. Beim ersten Profil sind Bildschirm, Grafik, Ton, Steuerung und HUD bereits eingerichtet. Nur beim ersten Profil gibt es das Kästchen „<strong>Direkt zur Spieleinrichtung</strong>“. Es ist zunächst nicht angekreuzt. Wähle „Weiter“, um die Einstellungen in den Schritten 2–6 zu prüfen oder anzupassen. Setze vorher das Häkchen, um mit denselben Einstellungen zu Schritt 7 zu springen.
 3. **Öffne „Spiel einrichten“.** Wähle Spiel und Systemsoftware in beliebiger Reihenfolge aus. Bestätige die erkannte Titel-ID, wähle eine verfügbare Sprache und dann „Prüfen und anwenden“. Bei der Ersteinrichtung übernimmt auch „Weiter“ deine Auswahl.
 4. **Schließe die Profilerstellung ab.** Wähle „Weiter“, sieh dir „Cheats“ und „Informationen“ an und wähle dann „Profil erstellen“.
 5. **Shader vorbereiten.** Wähle auf dem Startbildschirm unter „Spielen“ bei entsprechender Aufforderung „Shader kompilieren“. Nach einem Treiberupdate oder dem Zurücksetzen des Caches kann eine erneute Kompilierung erforderlich sein.
@@ -329,7 +329,9 @@ Erster festgestellter Unterschied
 
 <p>Wähle beim ersten Start oder beim Hinzufügen eines Profils über das Stiftsymbol einen von 27 Avataren aus. Wähle eine Menüsprache. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind nur Buchstaben des englischen Alphabets, Ziffern und die Sonderzeichen (<code>! ? . _ -</code>). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen.</p>
 
-<p>Neun Segmente am unteren Rand zeigen den aktuellen Schritt an. Nach der Namenswahl folgen „Anzeige“, „Grafik“, „Ton“, „Steuerung“, „Interface (HUD)“, „Spiel einrichten“, „Cheats“ und „Informationen“. Du musst keine Cheats aktivieren.</p>
+<p>Neun Segmente am unteren Rand zeigen den aktuellen Schritt an. Beim ersten Profil sind Bildschirm, Grafik, Ton, Steuerung und HUD bereits eingerichtet. Nur beim ersten Profil gibt es das Kästchen „<strong>Direkt zur Spieleinrichtung</strong>“. Es ist zunächst nicht angekreuzt. Wähle „Weiter“, um die Einstellungen in den Schritten 2–6 zu prüfen oder anzupassen. Setze vorher das Häkchen, um mit denselben Einstellungen zu Schritt 7 zu springen.</p>
+
+<p><strong>Starteinstellungen</strong> · Das Spiel startet im Vollbildmodus mit VSync, einem Limit von 60 FPS, einem Sichtfeld von 90° und zweifacher Renderauflösung. Alle vier Lautstärkeregler stehen auf 100 %. Das Eingabegerät wird automatisch ausgewählt. Die Untertitel im HUD sind auf 65 % skaliert.</p>
 
 <p>Änderungen werden automatisch gespeichert. Mit „Zurück“ und „Weiter“ wechselst du zwischen den Schritten. Nach dem Speichern des Namens setzt der Launcher die Einrichtung beim nächsten Öffnen fort. „Profil erstellen“ öffnet das Hauptmenü.</p>
 

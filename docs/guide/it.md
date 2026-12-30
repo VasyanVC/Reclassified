@@ -68,7 +68,7 @@
 
 <p><strong>Il gioco originale.</strong> Su <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> usi le due levette, lo schermo tattile e il touch pad posteriore. La versione per PC mantiene le missioni e i requisiti per ottenere i trofei del gioco originale. Il multigiocatore è in programma, ma non è ancora disponibile su PC.</p>
 
-<p><strong>Launcher.</strong> Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di aggiornamenti occorre configurare una fonte. Scegli fra 27 avatar e tieni traccia del tempo di gioco. Puoi trasferire il profilo con le impostazioni e i progressi in un file ZIP.</p>
+<p><strong>Launcher.</strong> Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di aggiornamenti occorre configurare una fonte. Scegli fra 27 avatar e tieni traccia del tempo di gioco. Puoi trasferire il profilo con le impostazioni e i progressi in un file ZIP. Per il primo profilo, schermo, grafica, audio, comandi e HUD sono già configurati.</p>
 
 <p><strong>Preparazione del gioco.</strong> Importa i file della tua copia del gioco, scegli l’aggiornamento adatto alla tua edizione e seleziona una lingua disponibile per quella regione. Apri la banca dati per trovare i file del gioco, i salvataggi e i registri.</p>
 
@@ -248,7 +248,11 @@
 
 <p>Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione.</p>
 
-<p><strong>1 · Crea profilo</strong> Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e un simbolo. Sono ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -). Scegli un nome giocatore disponibile. Quando verifica la disponibilità del nome, il launcher non distingue tra maiuscole e minuscole. Seleziona Avanti per salvare il profilo e continuare.</p>
+<p><strong>1 · Crea profilo</strong> Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e un simbolo. Sono ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -). Scegli un nome giocatore disponibile. Quando verifica la disponibilità del nome, il launcher non distingue tra maiuscole e minuscole.</p>
+
+<p>La casella «<strong>Vai alla preparazione del gioco</strong>» compare solo per il primo profilo e inizialmente è deselezionata. Scegli «Avanti» per controllare o modificare le impostazioni nei passaggi da 2 a 6. Per passare direttamente al punto 7 con le stesse impostazioni, seleziona prima la casella.</p>
+
+<p><strong>Impostazioni iniziali</strong> · Il gioco si avvia a schermo intero con sincronizzazione verticale attiva, un limite di 60 FPS, un campo visivo di 90° e una scala di rendering di 2×. I quattro livelli del volume sono al 100%. Il dispositivo di input viene selezionato automaticamente. La scala dei sottotitoli dell’HUD è impostata al 65%.</p>
 
 <p><strong>2–6 · Schermo → Grafica → Audio → Comandi → Interfaccia (HUD)</strong> Usa Indietro e Avanti per passare da una schermata all’altra. Se il launcher te lo chiede, salva le modifiche che vuoi mantenere. Dopo aver salvato il nome giocatore, puoi chiudere il launcher e riprendere dall’ultimo passaggio salvato.</p>
 
@@ -700,7 +704,7 @@
 
 ### Profili, archivi e ripristino
 
-<p>Scegli fra 27 avatar. Il launcher e l’overlay mostrano il nome e il ritratto del giocatore attivo. Esci dal gioco prima di cambiare profilo. Fai clic sull’icona dell’ingranaggio per aprire le impostazioni del profilo. Seleziona Modifica per cambiare il nome giocatore o il ritratto, poi salva le modifiche. Qui puoi anche consultare il tempo di gioco e le statistiche.</p>
+<p>Scegli fra 27 avatar. Il launcher e l’overlay mostrano il nome e il ritratto del giocatore attivo. Esci dal gioco prima di cambiare profilo. Fai clic sull’icona dell’ingranaggio per aprire le impostazioni del profilo. Seleziona Modifica per cambiare il nome giocatore o il ritratto, poi salva le modifiche. Qui puoi anche consultare il tempo di gioco e le statistiche. Le impostazioni iniziali vengono applicate solo alla creazione del primo profilo. Le modifiche salvate restano attive dopo il riavvio. I profili aggiuntivi e quelli importati mantengono le proprie impostazioni.</p>
 
 <p>Quando aggiungi un profilo, seleziona «Avanti» per salvare il nome. Se la configurazione si interrompe dopo il salvataggio, il launcher riprende dall’ultimo passaggio salvato. Seleziona «Annulla», poi «Continua» per riprendere la configurazione o «Interrompi» per eliminare il profilo incompleto. Dopo l’importazione, controlla l’elenco dei giocatori prima di riaprire lo stesso archivio.</p>
 

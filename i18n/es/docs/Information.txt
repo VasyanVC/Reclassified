@@ -72,7 +72,8 @@ originales. El modo multijugador está previsto, pero aún no está disponible.
 Lanzador. Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía,
 controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar
 actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de
-juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP.
+juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP. El primer
+perfil ya incluye ajustes de pantalla, gráficos, sonido, controles y HUD.
 
 Configuración del juego. Importa tus propios archivos, elige la actualización que corresponda
 a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para
@@ -358,7 +359,15 @@ idioma del menú. Pulsa el icono del lápiz para cambiar el avatar. Tu apodo deb
 y 24 caracteres sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se
 admiten letras (A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -). Elige un apodo que esté
 libre. Al comprobar si ya está en uso, el lanzador no distingue entre mayúsculas y minúsculas.
-Pulsa Siguiente para guardar tu perfil y continuar.
+
+La casilla «Ir a la preparación del juego» solo aparece en el primer perfil y está desmarcada
+de forma predeterminada. Pulsa «Siguiente» para revisar o cambiar los ajustes de los pasos 2 a
+6. Si prefieres ir directamente al paso 7 con esos mismos ajustes, marca primero la casilla.
+
+Ajustes iniciales · El juego se inicia a pantalla completa con sincronización vertical, un
+límite de 60 FPS, un campo de visión de 90° y una escala de renderizado de 2×. Los cuatro
+niveles de volumen están al 100 %. El dispositivo de entrada se selecciona automáticamente. La
+escala de los subtítulos del HUD es del 65 %.
 
 2–6 · Pantalla → Gráficos → Sonido → Controles → Interfaz (HUD) Usa Atrás y Siguiente para
 pasar de un paso a otro. Si se te solicita, guarda los cambios que quieras conservar. Una vez
@@ -1148,7 +1157,9 @@ PARTIDAS
 Elige entre 27 avatares. El lanzador y la superposición muestran el nombre y el retrato del
 jugador activo. Sal del juego antes de cambiar de perfil. Pulsa el icono del engranaje para
 abrir «Ajustes del perfil». Selecciona «Editar», cambia tu apodo o avatar y pulsa «Guardar».
-Aquí también puedes consultar tu tiempo de juego y las estadísticas del juego.
+Aquí también puedes consultar tu tiempo de juego y las estadísticas del juego. Los ajustes
+iniciales solo se aplican al crear el primer perfil. Los cambios guardados se conservan al
+reiniciar. Los perfiles adicionales y los importados mantienen sus propios ajustes.
 
 Al añadir un perfil, selecciona «Siguiente» para guardar el nombre. Si después se interrumpe
 la configuración, el lanzador volverá al último paso guardado. Selecciona «Cancelar» y luego

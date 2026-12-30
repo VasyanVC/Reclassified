@@ -68,7 +68,7 @@
 
 <p><strong>Oryginał.</strong> Na <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy jest w planach i na razie nie jest dostępny.</p>
 
-<p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP.</p>
+<p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu.</p>
 
 <p><strong>Przygotowanie gry.</strong> Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i dzienników.</p>
 
@@ -248,7 +248,11 @@
 
 <p>Domyślnie folder <code>Data</code> zawiera profile, zapisy gry, ustawienia, bibliotekę i pamięć podręczną shaderów. Przed przeniesieniem danych zamknij grę i launcher. Skopiuj cały folder Reclassified i zachowaj oryginał, dopóki nie sprawdzisz postępów w nowej lokalizacji.</p>
 
-<p><strong>1 · Utwórz profil</strong> Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język menu. Aby zmienić awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez spacji. Dozwolone są wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli. Wybierz wolny pseudonim. Przy sprawdzaniu dostępności pseudonimu wielkość liter nie ma znaczenia. Wybierz „Dalej”, aby zapisać profil i kontynuować.</p>
+<p><strong>1 · Utwórz profil</strong> Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język menu. Aby zmienić awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez spacji. Dozwolone są wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli. Wybierz wolny pseudonim. Przy sprawdzaniu dostępności pseudonimu wielkość liter nie ma znaczenia.</p>
+
+<p>Pole „<strong>Przejdź do przygotowania gry</strong>” pojawia się tylko przy tworzeniu pierwszego profilu. Domyślnie jest niezaznaczone. Wybierz „Dalej”, aby sprawdzić lub zmienić ustawienia w krokach 2–6. Aby przejść od razu do kroku 7 z tymi samymi ustawieniami, najpierw zaznacz to pole.</p>
+
+<p><strong>Ustawienia początkowe</strong> · Gra uruchamia się w trybie pełnoekranowym z synchronizacją pionową, limitem 60 kl./s, polem widzenia 90° i skalą renderowania 2×. Wszystkie cztery poziomy głośności są ustawione na 100%. Urządzenie wejściowe jest wybierane automatycznie. Skala napisów w HUD wynosi 65%.</p>
 
 <p><strong>2–6 · Ekran → Grafika → Dźwięk → Sterowanie → Interfejs (HUD)</strong> Przechodź między krokami za pomocą przycisków „Wstecz” i „Dalej”. Gdy pojawi się pytanie o zapis, zapisz zmiany, które chcesz zachować. Po zapisaniu pseudonimu możesz zamknąć launcher i wznowić konfigurację od ostatniego zapisanego kroku.</p>
 
@@ -700,7 +704,7 @@
 
 ### Profile, archiwa i resetowanie postępów
 
-<p>Wybierz jeden z 27 awatarów. Launcher i nakładka wyświetlają nazwę i portret aktywnego gracza. Przed zmianą profilu zamknij grę. Kliknij ikonę koła zębatego obok profilu, aby otworzyć jego ustawienia. Wybierz „Edytuj”, zmień pseudonim lub awatar i zapisz zmiany. Tutaj możesz też sprawdzić czas gry i statystyki.</p>
+<p>Wybierz jeden z 27 awatarów. Launcher i nakładka wyświetlają nazwę i portret aktywnego gracza. Przed zmianą profilu zamknij grę. Kliknij ikonę koła zębatego obok profilu, aby otworzyć jego ustawienia. Wybierz „Edytuj”, zmień pseudonim lub awatar i zapisz zmiany. Tutaj możesz też sprawdzić czas gry i statystyki. Ustawienia początkowe są stosowane tylko przy tworzeniu pierwszego profilu. Zapisane zmiany pozostają po ponownym uruchomieniu. Dodatkowe i zaimportowane profile zachowują własne ustawienia.</p>
 
 <p>Podczas dodawania profilu wybierz „Dalej”, aby zapisać nazwę. Jeśli konfiguracja zostanie później przerwana, program wróci do ostatniego zapisanego kroku. Wybierz „Anuluj”, a następnie „Kontynuuj”, aby wrócić do konfiguracji, lub „Przerwij”, aby usunąć niedokończony profil. Po imporcie sprawdź listę graczy, zanim ponownie otworzysz to samo archiwum.</p>
 

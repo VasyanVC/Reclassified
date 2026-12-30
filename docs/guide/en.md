@@ -68,7 +68,7 @@
 
 <p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
 
-<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file.</p>
+<p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file. The first profile comes with display, graphics, sound, controls and HUD settings already in place.</p>
 
 <p><strong>Game setup.</strong> Import your own files, match the update to the edition and choose a language available in that region. Open the database to find game files, saves and logs.</p>
 
@@ -248,7 +248,11 @@
 
 <p>By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.</p>
 
-<p><strong>1 · Create profile</strong> When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. The launcher ignores capitalization when checking whether a nickname is available. Select Next to save your profile and continue.</p>
+<p><strong>1 · Create profile</strong> When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. The launcher ignores capitalization when checking whether a nickname is available.</p>
+
+<p>Only the first profile has a "<strong>Go straight to game setup</strong>" checkbox. It starts unchecked. Select Next to review or change the settings on steps 2–6. To jump to step 7 with the same settings, check the box first.</p>
+
+<p><strong>Initial settings</strong> · The game starts in full screen with VSync on, a 60 FPS cap, a 90° field of view and 2× render scale. All four volume levels start at 100%. Input selection is automatic. Subtitle size in the HUD is set to 65%.</p>
 
 <p><strong>2–6 · Display → Graphics → Sound → Controls → Interface (HUD)</strong> Use Back and Next to move between steps. If prompted, save the changes you want to keep. After saving your nickname, you can close the launcher and resume at the last saved step.</p>
 
@@ -700,7 +704,7 @@
 
 ### Profiles, archives and reset
 
-<p>Choose from 27 avatars. The launcher and overlay show the active player’s name and portrait. Exit the game before switching profiles. Open the profile settings with the gear icon. Select Edit to change your nickname or portrait, then save. You can also check play time and statistics here.</p>
+<p>Choose from 27 avatars. The launcher and overlay show the active player’s name and portrait. Exit the game before switching profiles. Open the profile settings with the gear icon. Select Edit to change your nickname or portrait, then save. You can also check play time and statistics here. The starter settings apply only when the first profile is created. The launcher keeps your changes when you restart it. Additional and imported profiles keep their own settings.</p>
 
 <p>When adding another profile, select Next to save the name. If setup is interrupted after that, the launcher resumes at the last saved step. Select Cancel, then choose Continue to resume setup or Stop to discard the unfinished profile. After importing a profile, check the player list before opening the same archive again.</p>
 

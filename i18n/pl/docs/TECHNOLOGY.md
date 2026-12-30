@@ -174,7 +174,7 @@ Te poradniki opisują główną gałąź <picture><img src="../../../docs/nativ-
 
 <p><strong>Oryginał.</strong> Na <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy jest w planach i na razie nie jest dostępny.</p>
 
-<p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP.</p>
+<p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu.</p>
 
 <p><strong>Przygotowanie gry.</strong> Zaimportuj własne pliki, dobierz aktualizację do wydania i wybierz język dostępny w danym regionie. W sekcji „Baza danych” znajdziesz lokalizacje plików gry, zapisów i dzienników.</p>
 

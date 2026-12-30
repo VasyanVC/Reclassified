@@ -159,7 +159,7 @@ Domyślnie folder <code>Data</code> zawiera profile, zapisy gry, ustawienia, bib
 1. **Utwórz profil.** Wybierz awatar i język interfejsu. Pseudonim musi mieć 10–24 znaki bez spacji. Dozwolone są wyłącznie litery (A–Z, a–z), cyfry (0–9) i symbole (`! ? . _ -`). Użyj co najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli. Kreator na bieżąco zapisuje postępy. [Wznów przerwaną konfigurację](Profiles.md#wznów-konfigurację-profilu).
 
    Launcher wyświetla tytuły okien wyboru plików i folderów w języku interfejsu. Standardowe przyciski, takie jak „Otwórz” i „Anuluj”, pochodzą z systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, więc ich język może być inny.
-2. **Wybierz ustawienia ekranu, grafiki, dźwięku, sterowania i HUD.** Jeśli zamierzasz później porównać wydajność, zacznij od ustawień domyślnych.
+2. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu. Pole „<strong>Przejdź do przygotowania gry</strong>” pojawia się tylko przy tworzeniu pierwszego profilu. Domyślnie jest niezaznaczone. Wybierz „Dalej”, aby sprawdzić lub zmienić ustawienia w krokach 2–6. Aby przejść od razu do kroku 7 z tymi samymi ustawieniami, najpierw zaznacz to pole.
 3. **Otwórz sekcję „Przygotowanie gry”.** Wybierz grę i oprogramowanie systemowe w dowolnej kolejności. Potwierdź wykryty identyfikator gry, wskaż jeden z dostępnych języków i kliknij „Sprawdź i zastosuj”. Podczas pierwszej konfiguracji przycisk „Dalej” również zatwierdza wybór.
 4. **Dokończ tworzenie profilu.** Wybierz „Dalej”, zapoznaj się z sekcjami „Kody” i „Informacje”, a następnie wybierz „Utwórz profil”.
 5. **Przygotuj shadery.** Jeśli pojawi się taka prośba, na ekranie głównym wybierz opcję „Kompilacja shaderów” pod przyciskiem „Graj”. Aktualizacja sterownika lub wyczyszczenie pamięci podręcznej może wymagać ponownej kompilacji.
@@ -329,7 +329,9 @@ Pierwsza zauważona różnica
 
 <p>Przy pierwszym uruchomieniu lub dodawaniu profilu kliknij ikonę ołówka i wybierz jeden z 27 awatarów. Wybierz język menu. Pseudonim musi mieć 10–24 znaki bez spacji. Dozwolone są wyłącznie litery alfabetu angielskiego, cyfry i symbole (<code>! ? . _ -</code>). Użyj co najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli.</p>
 
-<p>Dziewięć segmentów u dołu ekranu pokazuje bieżący etap konfiguracji. Po wpisaniu pseudonimu otworzą się kolejno sekcje „Ekran”, „Grafika”, „Dźwięk”, „Sterowanie”, „Interfejs (HUD)”, „Przygotowanie gry”, „Kody” i „Informacje”. Nie musisz włączać kodów.</p>
+<p>Dziewięć segmentów u dołu ekranu pokazuje bieżący etap konfiguracji. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu. Pole „<strong>Przejdź do przygotowania gry</strong>” pojawia się tylko przy tworzeniu pierwszego profilu. Domyślnie jest niezaznaczone. Wybierz „Dalej”, aby sprawdzić lub zmienić ustawienia w krokach 2–6. Aby przejść od razu do kroku 7 z tymi samymi ustawieniami, najpierw zaznacz to pole.</p>
+
+<p><strong>Ustawienia początkowe</strong> · Gra uruchamia się w trybie pełnoekranowym z synchronizacją pionową, limitem 60 kl./s, polem widzenia 90° i skalą renderowania 2×. Wszystkie cztery poziomy głośności są ustawione na 100%. Urządzenie wejściowe jest wybierane automatycznie. Skala napisów w HUD wynosi 65%.</p>
 
 <p>Zmiany zapisują się automatycznie. Przyciski „Wstecz” i „Dalej” służą do przechodzenia między krokami. Po zapisaniu pseudonimu launcher wznowi konfigurację przy kolejnym uruchomieniu. Przycisk „Utwórz profil” otwiera menu główne.</p>
 

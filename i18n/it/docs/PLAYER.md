@@ -20,6 +20,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 | Obiettivo | Dove andare |
 | --- | --- |
+| 🎛️ Impostazioni iniziali | Il gioco si avvia a schermo intero con sincronizzazione verticale attiva, un limite di 60 FPS, un campo visivo di 90° e una scala di rendering di 2×. I quattro livelli del volume sono al 100%. Il dispositivo di input viene selezionato automaticamente. La scala dei sottotitoli dell’HUD è impostata al 65%.<br>[Primo avvio e personalizzazione](Installation.md#primo-avvio-e-personalizzazione) |
 | 🎛️ Cambiare la scorciatoia dell’overlay | **Comandi → Pulsante per mostrare o nascondere l’overlay → Apri / chiudi** · [Verifica l’assegnazione](#se-la-scorciatoia-smette-di-funzionare) |
 | 📈 Mostrare i tempi per fotogramma | **Grafica → Monitoraggio** nel launcher o Schermo → Monitoraggio nell’overlay · Seleziona Cadenza dei fotogrammi. |
 | 🖥️ Confrontare due preimpostazioni dell’immagine | **Grafica** · Scegli una scena e trascina il divisore. Aumenta lo zoom per esaminare lo stesso dettaglio da entrambi i lati. |

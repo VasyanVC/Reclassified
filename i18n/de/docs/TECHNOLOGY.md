@@ -174,7 +174,7 @@ Diese Anleitungen beziehen sich auf den Hauptbranch von <picture><img src="../..
 
 <p><strong>Das Original.</strong> Auf der <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.</p>
 
-<p><strong>Launcher.</strong> Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist. Wähle aus 27 Avataren und behalte deine Spielzeit im Blick. Du kannst dein Profil samt Einstellungen und Spielfortschritt als ZIP-Datei übertragen.</p>
+<p><strong>Launcher.</strong> Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe, steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar, wenn eine Quelle eingerichtet ist. Wähle aus 27 Avataren und behalte deine Spielzeit im Blick. Du kannst dein Profil samt Einstellungen und Spielfortschritt als ZIP-Datei übertragen. Beim ersten Profil sind Bildschirm, Grafik, Ton, Steuerung und HUD bereits eingerichtet.</p>
 
 <p><strong>Spieleinrichtung.</strong> Importiere deine eigenen Dateien und wähle das passende Update für deine Edition sowie eine für diese Region verfügbare Spielsprache. In der Datenbank findest du Spieldateien, Spielstände und Protokolle.</p>
 

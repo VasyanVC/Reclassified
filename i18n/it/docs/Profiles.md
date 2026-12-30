@@ -30,7 +30,7 @@ Al [primo avvio](Installation.md#primo-avvio) inserisci un soprannome e selezion
 
 | Situazione | Cosa fare |
 | --- | --- |
-| Creazione del primo giocatore | Completa i passaggi per questo profilo. Non c’è un giocatore precedente a cui tornare. |
+| Creazione del primo giocatore | Completa i passaggi per questo profilo. Non c’è un giocatore precedente a cui tornare. Per il primo profilo, schermo, grafica, audio, comandi e HUD sono già configurati. La casella «<strong>Vai alla preparazione del gioco</strong>» compare solo per il primo profilo e inizialmente è deselezionata. Scegli «Avanti» per controllare o modificare le impostazioni nei passaggi da 2 a 6. Per passare direttamente al punto 7 con le stesse impostazioni, seleziona prima la casella. |
 | Creazione di un altro giocatore | Digitare un nome non basta per creare un profilo. Seleziona Avanti per salvarlo. Per uscire dalla configurazione scegli Annulla. Continua ti riporta alla configurazione. Dopo due secondi diventa disponibile Interrompi, che elimina il profilo incompleto. Al ritorno controlla quale giocatore è attivo. |
 | Ritorno all’HUD da Configura gioco | Chiudi prima l’elenco delle lingue o la Banca dati. Quando il passaggio è pronto, seleziona Indietro per tornare all’HUD. Se è in corso il salvataggio di una modifica, attendi l’esito prima di tornare indietro. |
 | Non sai se l’importazione è terminata | Controlla il giocatore selezionato e l’elenco dei profili prima di ripetere l’importazione. Importare due volte lo stesso ZIP può creare una seconda copia. |
@@ -217,7 +217,7 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 #### Profili, archivi e ripristino
 
-<p><strong>Profilo attivo.</strong> Scegli tra 27 avatar. Controlla il nome e l’avatar del giocatore nel launcher e nell’overlay. Esci dal gioco prima di cambiare profilo. Comandi, immagine, audio, layout dell’HUD, risultati e salvataggi appartengono al profilo selezionato. I profili sullo stesso PC possono condividere i file di gioco già preparati.</p>
+<p><strong>Profilo attivo.</strong> Scegli tra 27 avatar. Controlla il nome e l’avatar del giocatore nel launcher e nell’overlay. Esci dal gioco prima di cambiare profilo. Comandi, immagine, audio, layout dell’HUD, risultati e salvataggi appartengono al profilo selezionato. I profili sullo stesso PC possono condividere i file di gioco già preparati. Le impostazioni iniziali vengono applicate solo alla creazione del primo profilo. Le modifiche salvate restano attive dopo il riavvio. I profili aggiuntivi e quelli importati mantengono le proprie impostazioni.</p>
 
 <p>Fai clic sull’icona dell’ingranaggio per aprire le impostazioni del profilo. Seleziona Modifica per cambiare il nome giocatore o il ritratto, poi salva le modifiche. Qui puoi anche consultare il tempo di gioco e le statistiche.</p>
 

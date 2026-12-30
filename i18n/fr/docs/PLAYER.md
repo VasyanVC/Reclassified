@@ -20,6 +20,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 | Objectif | Où aller |
 | --- | --- |
+| 🎛️ Réglages initiaux | Le jeu démarre en plein écran avec la synchronisation verticale activée, une limite de 60 images/s, un champ de vision de 90° et une échelle de rendu de 2×. Les quatre volumes sont à 100 %. Le périphérique de commande est sélectionné automatiquement. L’échelle des sous-titres du HUD est de 65 %.<br>[Premier lancement et personnalisation](Installation.md#premier-lancement-et-personnalisation) |
 | 🎛️ Changer le raccourci de la superposition | **Commandes → Touche de l’interface en jeu → Ouvrir / fermer** · [Vérifier l’affectation des touches](#si-le-raccourci-cesse-de-fonctionner) |
 | 📈 Afficher les temps par image | **Graphismes → Suivi des performances** dans le lanceur ou Affichage → Surveillance dans la superposition · Sélectionnez « Cadence des images ». |
 | 🖥️ Comparer deux préréglages d’image | **Graphismes** · Choisissez une scène et faites glisser la ligne de séparation. Zoomez pour examiner le même détail des deux côtés. |

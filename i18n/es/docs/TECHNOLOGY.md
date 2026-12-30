@@ -174,7 +174,7 @@ Estas guías siguen la rama principal de <picture><img src="../../../docs/nativ-
 
 <p><strong>El juego original.</strong> En <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita juegas con dos palancas, la pantalla táctil y el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos originales. El modo multijugador está previsto, pero aún no está disponible.</p>
 
-<p><strong>Lanzador.</strong> Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía, controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP.</p>
+<p><strong>Lanzador.</strong> Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía, controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar actualizaciones si hay una fuente configurada. Elige entre 27 avatares y consulta tu tiempo de juego. Puedes transferir tu perfil con sus ajustes y tu progreso en un archivo ZIP. El primer perfil ya incluye ajustes de pantalla, gráficos, sonido, controles y HUD.</p>
 
 <p><strong>Configuración del juego.</strong> Importa tus propios archivos, elige la actualización que corresponda a tu edición y selecciona un idioma disponible en esa región. Abre la base de datos para localizar los archivos del juego, las partidas guardadas y los registros.</p>
 

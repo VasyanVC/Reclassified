@@ -159,7 +159,7 @@ Par défaut, le dossier <code>Data</code> contient les profils, les sauvegardes,
 1. **Créez un profil.** Choisissez un avatar et la langue de l’interface. Votre pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9 et les signes suivants (`! ? . _ -`) sont autorisés. Utilisez au moins une majuscule, un chiffre et l’un de ces signes. L’assistant enregistre votre progression au fur et à mesure. [Reprendre une configuration interrompue](Profiles.md#reprendre-la-configuration-du-profil).
 
    Le lanceur affiche les titres des fenêtres de sélection de fichiers et de dossiers dans la langue de l’interface. Les boutons standard comme « Ouvrir » et « Annuler » sont fournis par <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et peuvent donc s’afficher dans une autre langue.
-2. **Réglez l’affichage, les graphismes, le son, les commandes et le HUD.** Si vous souhaitez comparer les performances plus tard, commencez par les valeurs par défaut.
+2. L’affichage, les graphismes, le son, les commandes et le HUD sont préconfigurés pour le premier profil. La case « <strong>Passer à la préparation du jeu</strong> » apparaît uniquement pour le premier profil. Elle est décochée par défaut. Sélectionnez « Suivant » pour vérifier ou modifier les réglages des étapes 2 à 6. Pour passer directement à l’étape 7 avec les mêmes réglages, cochez d’abord la case.
 3. **Ouvrez « Préparer le jeu ».** Sélectionnez le jeu et le logiciel système dans l’ordre de votre choix. Vérifiez l’identifiant du titre détecté, choisissez une langue disponible, puis sélectionnez « Vérifier et appliquer ». Pendant la configuration initiale, « Suivant » applique aussi vos choix.
 4. **Terminez la création du profil.** Sélectionnez « Suivant », consultez « Codes de triche » et « Informations », puis sélectionnez « Créer un profil ».
 5. **Préparez les shaders.** Si nécessaire, choisissez « Compiler les shaders » sous « Jouer » sur l’écran d’accueil. Une mise à jour du pilote ou une réinitialisation du cache peut imposer une nouvelle compilation.
@@ -329,7 +329,9 @@ Première différence constatée
 
 <p>À la première utilisation ou lors de l’ajout d’un profil, sélectionnez l’icône en forme de crayon pour choisir l’un des 27 avatars. Choisissez la langue des menus. Votre pseudo doit comporter 10 à 24 caractères sans espaces. Utilisez uniquement des lettres de l’alphabet anglais, des chiffres et les symboles <code>! ? . _ -</code> avec au moins une majuscule, un chiffre et l’un de ces symboles.</p>
 
-<p>Neuf segments indiquent la progression. Après avoir choisi votre pseudo, réglez l’affichage, les graphismes, le son, les commandes et le HUD. Passez ensuite aux rubriques « Préparer le jeu », « Codes de triche » et « Informations ». L’activation des codes de triche est facultative.</p>
+<p>Neuf segments indiquent la progression. L’affichage, les graphismes, le son, les commandes et le HUD sont préconfigurés pour le premier profil. La case « <strong>Passer à la préparation du jeu</strong> » apparaît uniquement pour le premier profil. Elle est décochée par défaut. Sélectionnez « Suivant » pour vérifier ou modifier les réglages des étapes 2 à 6. Pour passer directement à l’étape 7 avec les mêmes réglages, cochez d’abord la case.</p>
+
+<p><strong>Réglages initiaux</strong> · Le jeu démarre en plein écran avec la synchronisation verticale activée, une limite de 60 images/s, un champ de vision de 90° et une échelle de rendu de 2×. Les quatre volumes sont à 100 %. Le périphérique de commande est sélectionné automatiquement. L’échelle des sous-titres du HUD est de 65 %.</p>
 
 <p>Les réglages sont enregistrés au fur et à mesure. Utilisez « Retour » et « Suivant » pour changer d’étape. Une fois le pseudo enregistré, la configuration reprend à la prochaine ouverture du lanceur. « Créer le profil » ouvre le menu principal.</p>
 

@@ -159,7 +159,7 @@ By default, <code>Data</code> holds your profiles, saves, settings, game library
 1. **Create a profile.** Choose an avatar and an interface language. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and the symbols `! ? . _ -`. Include at least one uppercase letter, one digit and one of those symbols. The wizard saves your progress as you go. [Resume an interrupted setup](Profiles.md#resume-profile-setup).
 
    The launcher uses your interface language for file and folder picker titles. <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows supplies standard buttons such as *Open* and *Cancel*, so their language may differ.
-2. **Choose display, graphics, sound, controls and HUD settings.** Start with defaults if you want to compare performance later.
+2. The first profile comes with display, graphics, sound, controls and HUD settings already in place. Only the first profile has a "<strong>Go straight to game setup</strong>" checkbox. It starts unchecked. Select Next to review or change the settings on steps 2–6. To jump to step 7 with the same settings, check the box first.
 3. **Open Game setup.** Select your game and system software in either order. Confirm the detected title ID, select an available language and choose **Check and apply**. During initial setup, **Next** also applies your choices.
 4. **Finish creating the profile.** Select **Next**, review **Cheats** and **Information**, then select **Create profile**.
 5. **Prepare shaders.** On the home screen, choose **Shader Compilation** under **Play** if prompted. A driver update or cache reset may require another compilation.
@@ -329,7 +329,9 @@ First difference noticed
 
 <p>On first use or when adding a profile, use the pencil icon to choose from 27 avatars. Choose a menu language. Use 10–24 characters with no spaces. Only English letters, digits and <code>! ? . _ -</code> are accepted. Include at least one uppercase letter, one digit and one of those symbols.</p>
 
-<p>The nine segments at the bottom show your progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
+<p>The nine segments at the bottom show your progress. The first profile comes with display, graphics, sound, controls and HUD settings already in place. Only the first profile has a "<strong>Go straight to game setup</strong>" checkbox. It starts unchecked. Select Next to review or change the settings on steps 2–6. To jump to step 7 with the same settings, check the box first.</p>
+
+<p><strong>Initial settings</strong> · The game starts in full screen with VSync on, a 60 FPS cap, a 90° field of view and 2× render scale. All four volume levels start at 100%. Input selection is automatic. Subtitle size in the HUD is set to 65%.</p>
 
 <p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Select Create profile to open the main menu.</p>
 

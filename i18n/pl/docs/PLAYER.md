@@ -20,6 +20,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 | Cel | Gdzie się zgłosić |
 | --- | --- |
+| 🎛️ Ustawienia początkowe | Gra uruchamia się w trybie pełnoekranowym z synchronizacją pionową, limitem 60 kl./s, polem widzenia 90° i skalą renderowania 2×. Wszystkie cztery poziomy głośności są ustawione na 100%. Urządzenie wejściowe jest wybierane automatycznie. Skala napisów w HUD wynosi 65%.<br>[Pierwsze uruchomienie i personalizacja](Installation.md#pierwsze-uruchomienie-i-personalizacja) |
 | 🎛️ Zmień skrót nakładki | **Sterowanie → Przycisk otwierania i zamykania nakładki → Otwórz / zamknij** · [Sprawdź przypisanie](#jeśli-skrót-przestanie-działać) |
 | 📈 Pokaż czasy klatek | **Grafika → Monitorowanie** w launcherze lub Ekran → Monitorowanie w nakładce · Wybierz „Odstępy między klatkami”. |
 | 🖥️ Porównaj dwa zestawy ustawień obrazu | **Grafika** · Wybierz scenę i przeciągnij linię podziału. Powiększ obraz, aby porównać ten sam szczegół po obu stronach. |

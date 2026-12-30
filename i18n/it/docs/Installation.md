@@ -159,7 +159,7 @@ Per impostazione predefinita, la cartella <code>Data</code> contiene profili, sa
 1. **Crea un profilo.** Scegli un avatar e la lingua dell’interfaccia. Il soprannome deve contenere 10–24 caratteri senza spazi. Usa solo lettere (A–Z, a–z), cifre (0–9) e i simboli `! ? . _ -`. Includi almeno una maiuscola, una cifra e uno di questi simboli. La procedura guidata salva i progressi man mano che avanzi. [Riprendi la configurazione se si interrompe](Profiles.md#riprendi-la-configurazione-del-profilo).
 
    Il launcher usa la lingua dell’interfaccia per i titoli delle finestre di selezione di file e cartelle. I pulsanti standard come Apri e Annulla sono forniti da <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows e potrebbero essere in una lingua diversa.
-2. **Configura schermo, grafica, audio, comandi e HUD.** Parti dai valori predefiniti se intendi confrontare le prestazioni in seguito.
+2. Per il primo profilo, schermo, grafica, audio, comandi e HUD sono già configurati. La casella «<strong>Vai alla preparazione del gioco</strong>» compare solo per il primo profilo e inizialmente è deselezionata. Scegli «Avanti» per controllare o modificare le impostazioni nei passaggi da 2 a 6. Per passare direttamente al punto 7 con le stesse impostazioni, seleziona prima la casella.
 3. **Apri Configura gioco.** Seleziona il gioco e il software di sistema nell’ordine che preferisci. Conferma l’ID del titolo rilevato, seleziona una delle lingue disponibili e scegli Verifica e applica. Durante la configurazione iniziale anche Avanti applica le scelte.
 4. **Completa la creazione del profilo.** Seleziona Avanti, consulta Trucchi e Informazioni, poi seleziona Crea profilo.
 5. **Prepara gli shader.** Nella schermata iniziale scegli Compila shader sotto Gioca se richiesto. Un aggiornamento del driver o l’azzeramento della cache può richiedere una nuova compilazione.
@@ -329,7 +329,9 @@ Prima differenza rilevata
 
 <p>Al primo utilizzo o quando aggiungi un profilo, usa l’icona della matita per scegliere tra 27 avatar. Scegli la lingua del menu. Usa 10–24 caratteri senza spazi. Sono ammessi solo lettere dell’alfabeto inglese, cifre e i simboli <code>! ? . _ -</code>. Includi almeno una maiuscola, una cifra e uno di questi simboli.</p>
 
-<p>Nove segmenti indicano l’avanzamento. Dopo aver scelto il nome, configura lo schermo, la grafica, l’audio, i comandi e l’HUD. Poi controlla i file di gioco, i trucchi facoltativi e le informazioni.</p>
+<p>Nove segmenti indicano l’avanzamento. Per il primo profilo, schermo, grafica, audio, comandi e HUD sono già configurati. La casella «<strong>Vai alla preparazione del gioco</strong>» compare solo per il primo profilo e inizialmente è deselezionata. Scegli «Avanti» per controllare o modificare le impostazioni nei passaggi da 2 a 6. Per passare direttamente al punto 7 con le stesse impostazioni, seleziona prima la casella.</p>
+
+<p><strong>Impostazioni iniziali</strong> · Il gioco si avvia a schermo intero con sincronizzazione verticale attiva, un limite di 60 FPS, un campo visivo di 90° e una scala di rendering di 2×. I quattro livelli del volume sono al 100%. Il dispositivo di input viene selezionato automaticamente. La scala dei sottotitoli dell’HUD è impostata al 65%.</p>
 
 <p>Le modifiche si salvano automaticamente. Usa «Indietro» e «Avanti» per passare da una fase all’altra. Una volta salvato il nome, la configurazione riprende alla riapertura del launcher. «Crea profilo» apre il menu principale.</p>
 

@@ -33,7 +33,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Compatibilité et performances
 
-<sub>🖥️ <a href="../../../docs/guide/fr.md#02-compatibilité-et-performances">02 Compatibilité et performances</a> · [Lire cette section en texte brut](Information.txt#L208)</sub>
+<sub>🖥️ <a href="../../../docs/guide/fr.md#02-compatibilité-et-performances">02 Compatibilité et performances</a> · [Lire cette section en texte brut](Information.txt#L209)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -46,11 +46,11 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>📦 <a href="../../../docs/guide/fr.md#03-configuration-et-lancement">03 Configuration et lancement</a> · [Lire cette section en texte brut](Information.txt#L346)</sub>
+<sub>📦 <a href="../../../docs/guide/fr.md#03-configuration-et-lancement">03 Configuration et lancement</a> · [Lire cette section en texte brut](Information.txt#L347)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
-| [Premier lancement et personnalisation](Installation.md#premier-lancement-et-personnalisation) | Créer un profil et reprendre une configuration interrompue. |
+| [Premier lancement et personnalisation](Installation.md#premier-lancement-et-personnalisation) | Vérifier les réglages du premier profil ou passer à la préparation du jeu. Créer un profil et reprendre une configuration interrompue. |
 | [Objectifs et diffusion du projet](Projects.md#objectifs-et-diffusion-du-projet) | Comprendre pourquoi un autre jeu ne peut pas utiliser cet environnement d’exécution. |
 | [Soutien volontaire à l’auteur](Projects.md#soutien-volontaire-à-lauteur) | Vérifier l’identité du créateur et retrouver votre nom sur le mur des soutiens.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 et configuration du PC](Installation.md#windows-11-windows-10-et-configuration-du-pc) | Vérifier ce que contient le paquet et ce qu’il faut obtenir séparément. |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L738)</sub>
+<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L748)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1050)</sub>
+<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1060)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1176)</sub>
+<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1186)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1393)</sub>
+<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1405)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1494)</sub>
+<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1506)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1791)</sub>
+<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1803)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2411)</sub>
+<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2423)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

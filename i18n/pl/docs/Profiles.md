@@ -30,7 +30,7 @@ Przy [pierwszym uruchomieniu](Installation.md#pierwsze-uruchomienie) wpisz pseud
 
 | Sytuacja | Co zrobić |
 | --- | --- |
-| Tworzenie pierwszego profilu gracza | Dokończ konfigurację tego profilu. Nie ma jeszcze poprzedniego profilu, do którego można wrócić. |
+| Tworzenie pierwszego profilu gracza | Dokończ konfigurację tego profilu. Nie ma jeszcze poprzedniego profilu, do którego można wrócić. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu. Pole „<strong>Przejdź do przygotowania gry</strong>” pojawia się tylko przy tworzeniu pierwszego profilu. Domyślnie jest niezaznaczone. Wybierz „Dalej”, aby sprawdzić lub zmienić ustawienia w krokach 2–6. Aby przejść od razu do kroku 7 z tymi samymi ustawieniami, najpierw zaznacz to pole. |
 | Tworzenie kolejnego profilu gracza | Samo wpisanie nazwy nie tworzy profilu. Wybierz „Dalej”, aby ją zapisać. Aby opuścić konfigurację, wybierz „Anuluj”. Opcja „Kontynuuj” przywraca konfigurację. Po dwóch sekundach dostępny staje się przycisk „Przerwij”, który usuwa niedokończony profil. Po powrocie sprawdź, który gracz jest aktywny. |
 | Powrót do HUD z sekcji „Przygotowanie gry” | Najpierw zamknij listę języków lub sekcję „Baza danych”. Gdy krok będzie gotowy, wybierz „Wstecz”, aby wrócić do ustawień HUD. Jeśli trwa zapisywanie zmiany, przed powrotem poczekaj na wynik. |
 | Nie wiadomo, czy import się zakończył | Przed ponownym importem sprawdź wybranego gracza i listę profili. Dwukrotny import tego samego archiwum ZIP może utworzyć drugą kopię. |
@@ -217,7 +217,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 #### Profile, archiwa i resetowanie postępów
 
-<p><strong>Aktywny profil.</strong> Wybierz jeden z 27 awatarów. Sprawdź nazwę i awatar gracza w launcherze i nakładce. Przed zmianą profilu wyjdź z gry. Ustawienia sterowania, obrazu i dźwięku, układy HUD, wyniki i zapisy gry należą do wybranego profilu. Profile na tym samym komputerze PC mogą korzystać ze wspólnych, wcześniej przygotowanych plików gry.</p>
+<p><strong>Aktywny profil.</strong> Wybierz jeden z 27 awatarów. Sprawdź nazwę i awatar gracza w launcherze i nakładce. Przed zmianą profilu wyjdź z gry. Ustawienia sterowania, obrazu i dźwięku, układy HUD, wyniki i zapisy gry należą do wybranego profilu. Profile na tym samym komputerze PC mogą korzystać ze wspólnych, wcześniej przygotowanych plików gry. Ustawienia początkowe są stosowane tylko przy tworzeniu pierwszego profilu. Zapisane zmiany pozostają po ponownym uruchomieniu. Dodatkowe i zaimportowane profile zachowują własne ustawienia.</p>
 
 <p>Kliknij ikonę koła zębatego obok profilu, aby otworzyć jego ustawienia. Wybierz „Edytuj”, zmień pseudonim lub awatar i zapisz zmiany. Tutaj możesz też sprawdzić czas gry i statystyki.</p>
 

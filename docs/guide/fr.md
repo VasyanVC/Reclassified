@@ -68,7 +68,7 @@
 
 <p><strong>Le jeu original.</strong> Sur <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le multijoueur est prévu, mais reste indisponible sur PC.</p>
 
-<p><strong>Lanceur.</strong> Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour vérifier les mises à jour, une source doit être configurée. Choisissez parmi 27 avatars et suivez votre temps de jeu. Vous pouvez transférer votre profil avec vos réglages et votre progression dans un fichier ZIP.</p>
+<p><strong>Lanceur.</strong> Créez des profils avec leurs propres sauvegardes et réglages. Faites une recherche dans le guide, gérez la musique de fond et consultez la liste des soutiens du projet. Pour vérifier les mises à jour, une source doit être configurée. Choisissez parmi 27 avatars et suivez votre temps de jeu. Vous pouvez transférer votre profil avec vos réglages et votre progression dans un fichier ZIP. L’affichage, les graphismes, le son, les commandes et le HUD sont préconfigurés pour le premier profil.</p>
 
 <p><strong>Préparation du jeu.</strong> Importez les fichiers de votre exemplaire du jeu, choisissez la mise à jour qui correspond à votre édition et sélectionnez une langue disponible pour cette région. Ouvrez la base de données pour retrouver les fichiers du jeu, les sauvegardes et les journaux.</p>
 
@@ -248,7 +248,11 @@
 
 <p>Par défaut, le dossier <code>Data</code> contient les profils, les sauvegardes, les paramètres, la bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié votre progression au nouvel emplacement.</p>
 
-<p><strong>1 · Créer un profil</strong> Au premier démarrage du lanceur ou à la création d’un profil, choisissez un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9 et les signes suivants (! ? . _ -) sont autorisés. Utilisez au moins une majuscule, un chiffre et l’un de ces signes. Choisissez un pseudo disponible. Le lanceur ne distingue pas les majuscules des minuscules lorsqu’il vérifie la disponibilité du pseudo. Sélectionnez Suivant pour enregistrer votre profil et continuer.</p>
+<p><strong>1 · Créer un profil</strong> Au premier démarrage du lanceur ou à la création d’un profil, choisissez un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9 et les signes suivants (! ? . _ -) sont autorisés. Utilisez au moins une majuscule, un chiffre et l’un de ces signes. Choisissez un pseudo disponible. Le lanceur ne distingue pas les majuscules des minuscules lorsqu’il vérifie la disponibilité du pseudo.</p>
+
+<p>La case « <strong>Passer à la préparation du jeu</strong> » apparaît uniquement pour le premier profil. Elle est décochée par défaut. Sélectionnez « Suivant » pour vérifier ou modifier les réglages des étapes 2 à 6. Pour passer directement à l’étape 7 avec les mêmes réglages, cochez d’abord la case.</p>
+
+<p><strong>Réglages initiaux</strong> · Le jeu démarre en plein écran avec la synchronisation verticale activée, une limite de 60 images/s, un champ de vision de 90° et une échelle de rendu de 2×. Les quatre volumes sont à 100 %. Le périphérique de commande est sélectionné automatiquement. L’échelle des sous-titres du HUD est de 65 %.</p>
 
 <p><strong>2–6 · Écran → Graphismes → Son → Commandes → Interface (HUD)</strong> Utilisez Retour et Suivant pour passer d’une étape à l’autre. Si le lanceur vous le demande, enregistrez les modifications que vous souhaitez conserver. Une fois votre pseudo enregistré, vous pouvez fermer le lanceur et reprendre à la dernière étape enregistrée.</p>
 
@@ -700,7 +704,7 @@
 
 ### Profils, archives et réinitialisation
 
-<p>Choisissez parmi 27 avatars. Le lanceur et la superposition affichent le nom et le portrait du joueur actif. Quittez le jeu avant de changer de profil. Cliquez sur la roue dentée pour ouvrir les paramètres du profil. Sélectionnez Modifier pour changer votre pseudo ou votre portrait, puis enregistrez les modifications. Vous pouvez aussi y consulter votre temps de jeu et vos statistiques.</p>
+<p>Choisissez parmi 27 avatars. Le lanceur et la superposition affichent le nom et le portrait du joueur actif. Quittez le jeu avant de changer de profil. Cliquez sur la roue dentée pour ouvrir les paramètres du profil. Sélectionnez Modifier pour changer votre pseudo ou votre portrait, puis enregistrez les modifications. Vous pouvez aussi y consulter votre temps de jeu et vos statistiques. Seul le premier profil reçoit ces réglages à sa création. Vos modifications enregistrées sont conservées au redémarrage. Les autres profils et les profils importés gardent leurs propres réglages.</p>
 
 <p>Lorsque vous ajoutez un profil, sélectionnez « Suivant » pour enregistrer son nom. En cas d’interruption après cette étape, le lanceur reprend la configuration à la dernière étape enregistrée. Sélectionnez « Annuler », puis « Continuer » pour reprendre la configuration ou « Interrompre » pour supprimer le profil inachevé. Après une importation, vérifiez la liste des joueurs avant de rouvrir la même archive.</p>
 

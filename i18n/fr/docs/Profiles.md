@@ -30,7 +30,7 @@ Au [premier lancement](Installation.md#premier-lancement), saisissez un pseudo e
 
 | Situation | Marche à suivre |
 | --- | --- |
-| Création du premier profil de joueur | Terminez les étapes de configuration de ce profil. Il n’existe aucun profil précédent auquel revenir. |
+| Création du premier profil de joueur | Terminez les étapes de configuration de ce profil. Il n’existe aucun profil précédent auquel revenir. L’affichage, les graphismes, le son, les commandes et le HUD sont préconfigurés pour le premier profil. La case « <strong>Passer à la préparation du jeu</strong> » apparaît uniquement pour le premier profil. Elle est décochée par défaut. Sélectionnez « Suivant » pour vérifier ou modifier les réglages des étapes 2 à 6. Pour passer directement à l’étape 7 avec les mêmes réglages, cochez d’abord la case. |
 | Création d’un autre profil de joueur | La saisie du nom ne suffit pas à créer un profil. Sélectionnez « Suivant » pour l’enregistrer. Pour quitter la configuration, choisissez « Annuler ». « Continuer » vous ramène à la configuration. Au bout de deux secondes, « Interrompre » devient disponible et permet de supprimer le profil inachevé. À votre retour, vérifiez quel joueur est actif. |
 | Retour au HUD depuis « Préparer le jeu » | Fermez d’abord la liste des langues ou la base de données. Une fois l’étape prête, sélectionnez « Retour » pour revenir au HUD. Si une modification est en cours d’enregistrement, attendez le résultat avant de revenir en arrière. |
 | Vous ignorez si l’importation est terminée | Vérifiez le joueur sélectionné et la liste des profils avant de relancer l’importation. Importer deux fois la même archive ZIP peut créer un doublon. |
@@ -217,7 +217,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Profils, archives et réinitialisation
 
-<p><strong>Profil actif.</strong> Choisissez parmi 27 avatars. Vérifiez le nom et le portrait du joueur dans le lanceur et dans la superposition. Quittez le jeu avant de changer de profil. Les commandes, l’image, le son, les dispositions du HUD, les résultats et les sauvegardes sont propres au profil sélectionné. Les profils d’un même PC peuvent partager les fichiers du jeu déjà préparés.</p>
+<p><strong>Profil actif.</strong> Choisissez parmi 27 avatars. Vérifiez le nom et le portrait du joueur dans le lanceur et dans la superposition. Quittez le jeu avant de changer de profil. Les commandes, l’image, le son, les dispositions du HUD, les résultats et les sauvegardes sont propres au profil sélectionné. Les profils d’un même PC peuvent partager les fichiers du jeu déjà préparés. Seul le premier profil reçoit ces réglages à sa création. Vos modifications enregistrées sont conservées au redémarrage. Les autres profils et les profils importés gardent leurs propres réglages.</p>
 
 <p>Cliquez sur la roue dentée pour ouvrir les paramètres du profil. Sélectionnez Modifier pour changer votre pseudo ou votre portrait, puis enregistrez les modifications. Vous pouvez aussi y consulter votre temps de jeu et vos statistiques.</p>
 

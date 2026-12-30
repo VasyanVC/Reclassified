@@ -20,6 +20,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 | I want to… | Where to go |
 | --- | --- |
+| 🎛️ Initial settings | The game starts in full screen with VSync on, a 60 FPS cap, a 90° field of view and 2× render scale. All four volume levels start at 100%. Input selection is automatic. Subtitle size in the HUD is set to 65%.<br>[First launch and personalization](Installation.md#first-launch-and-personalization) |
 | 🎛️ Change the overlay shortcut | **Controls → Overlay toggle button → Open / close** · [Check the binding](#if-the-shortcut-stops-working) |
 | 📈 Show frame times | **Graphics → Monitoring** in the launcher or **Display → Monitoring** in the overlay · Select *Frame pacing*. |
 | 🖥️ Compare two image presets | **Graphics** · Pick a scene and drag the divider. Zoom in to inspect the same detail on both sides. |

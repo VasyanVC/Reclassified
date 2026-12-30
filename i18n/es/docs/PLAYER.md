@@ -20,6 +20,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 | Objetivo | ¿Dónde ir? |
 | --- | --- |
+| 🎛️ Ajustes iniciales | El juego se inicia a pantalla completa con sincronización vertical, un límite de 60 FPS, un campo de visión de 90° y una escala de renderizado de 2×. Los cuatro niveles de volumen están al 100 %. El dispositivo de entrada se selecciona automáticamente. La escala de los subtítulos del HUD es del 65 %.<br>[Inicio y personalización](Installation.md#inicio-y-personalización) |
 | 🎛️ Cambiar el atajo de la superposición | **Controles → Botón para mostrar u ocultar la superposición → Abrir / cerrar** · [Comprobar la asignación](#si-el-atajo-deja-de-funcionar) |
 | 📈 Mostrar los tiempos por fotograma | **Gráficos → Supervisión** en el lanzador o Pantalla → Supervisión en la superposición · Selecciona Ritmo de fotogramas. |
 | 🖥️ Comparar dos preajustes de imagen | **Gráficos** · Elige una escena y arrastra el separador. Amplía la imagen para comparar el mismo detalle a ambos lados. |

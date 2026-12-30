@@ -30,7 +30,7 @@ Gib beim [ersten Start](Installation.md#erster-start) einen Spitznamen ein und w
 
 | Situation | Vorgehen |
 | --- | --- |
-| Ersten Spieler anlegen | Schließe alle Schritte für dieses Profil ab. Es gibt noch keinen anderen Spieler, zu dem du zurückkehren kannst. |
+| Ersten Spieler anlegen | Schließe alle Schritte für dieses Profil ab. Es gibt noch keinen anderen Spieler, zu dem du zurückkehren kannst. Beim ersten Profil sind Bildschirm, Grafik, Ton, Steuerung und HUD bereits eingerichtet. Nur beim ersten Profil gibt es das Kästchen „<strong>Direkt zur Spieleinrichtung</strong>“. Es ist zunächst nicht angekreuzt. Wähle „Weiter“, um die Einstellungen in den Schritten 2–6 zu prüfen oder anzupassen. Setze vorher das Häkchen, um mit denselben Einstellungen zu Schritt 7 zu springen. |
 | Weiteren Spieler anlegen | Die Eingabe eines Namens allein legt noch kein Profil an. Wähle zum Speichern „Weiter“. Um die Einrichtung zu verlassen, wähle „Abbrechen“. Mit „Fortfahren“ kehrst du zur Einrichtung zurück. Nach zwei Sekunden wird „Beenden“ verfügbar. Damit verwirfst du das unfertige Profil. Prüfe nach der Rückkehr, welcher Spieler aktiv ist. |
 | Von „Spiel einrichten“ zum HUD zurückkehren | Schließe zuerst die Sprachliste oder die Datenbank. Sobald der Schritt bereit ist, wähle „Zurück“, um zum HUD zurückzukehren. Wird eine Änderung noch gespeichert, warte vor der Rückkehr das Ergebnis ab. |
 | Unklar, ob der Import abgeschlossen ist | Prüfe vor einem erneuten Import den ausgewählten Spieler und die Profilliste. Importierst du dasselbe ZIP-Archiv zweimal, kann eine zweite Kopie entstehen. |
@@ -217,7 +217,7 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 
 #### Profile, Archive und Zurücksetzen
 
-<p><strong>Aktives Profil.</strong> Wähle aus 27 Avataren. Prüfe den Spielernamen und das Porträt im Launcher und im Overlay. Beende das Spiel, bevor du das Profil wechselst. Steuerung, Bild, Ton, HUD-Layouts, Ergebnisse und Spielstände gehören zum ausgewählten Profil. Profile auf demselben PC können die vorbereiteten Spieldateien gemeinsam nutzen.</p>
+<p><strong>Aktives Profil.</strong> Wähle aus 27 Avataren. Prüfe den Spielernamen und das Porträt im Launcher und im Overlay. Beende das Spiel, bevor du das Profil wechselst. Steuerung, Bild, Ton, HUD-Layouts, Ergebnisse und Spielstände gehören zum ausgewählten Profil. Profile auf demselben PC können die vorbereiteten Spieldateien gemeinsam nutzen. Die Voreinstellungen gelten nur beim Anlegen des ersten Profils. Gespeicherte Änderungen bleiben nach einem Neustart erhalten. Weitere und importierte Profile behalten ihre eigenen Einstellungen.</p>
 
 <p>Öffne über das Zahnradsymbol die Profileinstellungen. Wähle „Bearbeiten“, ändere deinen Spitznamen oder Avatar und klicke auf „Speichern“. Hier kannst du auch deine Spielzeit und Spielstatistiken einsehen.</p>
 

@@ -33,7 +33,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Zgodność i wydajność
 
-<sub>🖥️ <a href="../../../docs/guide/pl.md#02-zgodność-i-wydajność">02 Zgodność i wydajność</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L196)</sub>
+<sub>🖥️ <a href="../../../docs/guide/pl.md#02-zgodność-i-wydajność">02 Zgodność i wydajność</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L197)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -46,11 +46,11 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Konfiguracja i uruchomienie
 
-<sub>📦 <a href="../../../docs/guide/pl.md#03-konfiguracja-i-uruchomienie">03 Konfiguracja i uruchomienie</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L334)</sub>
+<sub>📦 <a href="../../../docs/guide/pl.md#03-konfiguracja-i-uruchomienie">03 Konfiguracja i uruchomienie</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L335)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
-| [Pierwsze uruchomienie i personalizacja](Installation.md#pierwsze-uruchomienie-i-personalizacja) | Utwórz profil i wznów przerwaną konfigurację. |
+| [Pierwsze uruchomienie i personalizacja](Installation.md#pierwsze-uruchomienie-i-personalizacja) | Sprawdź ustawienia pierwszego profilu lub przejdź od razu do przygotowania gry. Utwórz profil i wznów przerwaną konfigurację. |
 | [Cele i dystrybucja projektu](Projects.md#cele-i-dystrybucja-projektu) | Dowiedz się, dlaczego to środowisko wykonawcze nie obsługuje innych gier. |
 | [Dobrowolne wsparcie autora](Projects.md#dobrowolne-wsparcie-autora) | Sprawdź tożsamość twórcy i znajdź swój wpis na tablicy podziękowań.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 i konfiguracja komputera](Installation.md#windows-11-windows-10-i-konfiguracja-komputera) | Sprawdź, co zawiera pakiet i co trzeba przygotować osobno. |
@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L704)</sub>
+<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L713)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1001)</sub>
+<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1010)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1113)</sub>
+<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1122)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1313)</sub>
+<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1324)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1409)</sub>
+<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1420)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1698)</sub>
+<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1709)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2279)</sub>
+<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2290)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 
