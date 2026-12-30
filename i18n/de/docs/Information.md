@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2360)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2364)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

@@ -1902,6 +1902,10 @@ Vedi anche · Crediti, diritti e licenze / Screenshot, loghi, audio e risorse de
 
 74  Versioni e condizioni d’uso dei componenti
 
+La versione portatile 0.0.1 usa WebView2 159.0.4402.78 nella cartella App/WebView2. Gli
+aggiornamenti del runtime di sistema non modificano questa copia. La licenza della versione
+inclusa di 7-Zip 26.06 si trova in App/Nativ/7zip/License.txt.
+
 Strumenti di compilazione. La toolchain llvm-mingw comprende LLVM/Clang, Python 3.14 e libffi.
 Qui sono riportati gli avvisi dei relativi pacchetti di sviluppo, inclusa la licenza Apache
 2.0 con le eccezioni di LLVM. Per eseguire l’applicazione compilata non occorre installare

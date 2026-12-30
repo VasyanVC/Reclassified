@@ -1952,6 +1952,10 @@ Voir aussi · Crédits, droits et licences / Captures d’écran, logos, sons et
 
 74  Versions et conditions de licence des composants
 
+La version portable 0.0.1 utilise WebView2 159.0.4402.78 dans le dossier App/WebView2. La mise
+à jour du runtime du système ne modifie pas cette copie. La licence de la version 26.06 de
+7-Zip incluse dans l’archive figure dans App/Nativ/7zip/License.txt.
+
 Outils de compilation. La chaîne d’outils llvm-mingw contient LLVM/Clang, Python 3.14 et
 libffi. Les mentions relatives à ces paquets de développement figurent ici, notamment la
 licence Apache 2.0 avec les exceptions LLVM. L’application compilée fonctionne sans

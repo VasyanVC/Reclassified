@@ -1909,6 +1909,10 @@ recursos del HUD
 
 74  Versiones y condiciones de uso de los componentes
 
+La versión portátil 0.0.1 usa WebView2 159.0.4402.78 de la carpeta App/WebView2. Las
+actualizaciones del entorno de ejecución del sistema no afectan a esta copia. Consulta la
+licencia de la versión incluida de 7-Zip 26.06 en App/Nativ/7zip/License.txt.
+
 Herramientas de compilación. El conjunto de herramientas llvm-mingw incluye LLVM/Clang, Python
 3.14 y libffi. Aquí figuran los avisos de sus paquetes de desarrollo, incluida la licencia
 Apache 2.0 con las excepciones de LLVM. Para ejecutar la aplicación compilada no hace falta

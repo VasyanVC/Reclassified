@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2275)</sub>
+<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2279)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2407)</sub>
+<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2411)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

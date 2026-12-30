@@ -1332,6 +1332,10 @@ Nintendo。 Nintendo、Nintendo Switch、Joy-Con は任天堂の商標です。P
 
 74  コンポーネントのバージョンと利用条件
 
+ポータブル版 0.0.1 は App/WebView2 フォルダー内の WebView2 159.0.4402.78
+を使用します。システムのランタイムを更新しても、このコピーは更新されません。同梱の 7-Zip 26.06 のライセンスは App/Nativ/7zip/License.txt
+にあります。
+
 ビルドツール。 llvm-mingw ツールチェーンには LLVM/Clang、Python 3.14、libffi が含まれます。ここには LLVM 例外条項付き Apache 2.0
 を含む開発パッケージのライセンス表記を掲載しています。ビルド済みアプリの実行にこれらの開発ツールを別途インストールする必要はありません。
 

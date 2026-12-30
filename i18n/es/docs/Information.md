@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2367)</sub>
+<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2371)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

@@ -1852,6 +1852,10 @@ Zobacz też · Twórcy, prawa i licencje / Zrzuty ekranu, logo, dźwięk i eleme
 
 74  Wersje komponentów i warunki ich użycia
 
+Wersja przenośna 0.0.1 korzysta z WebView2 159.0.4402.78 w folderze App/WebView2. Aktualizacja
+systemowego środowiska uruchomieniowego nie zmienia tej kopii. Licencję dołączonego programu
+7-Zip 26.06 znajdziesz w pliku App/Nativ/7zip/License.txt.
+
 Narzędzia do kompilacji. Zestaw narzędzi llvm-mingw zawiera LLVM/Clang, Python 3.14 i libffi.
 W tym miejscu podano informacje licencyjne dotyczące pakietów programistycznych, w tym
 licencji Apache 2.0 z wyjątkami LLVM. Uruchomienie skompilowanej aplikacji nie wymaga osobnego

@@ -1909,6 +1909,10 @@ Siehe auch · Credits, Rechte und Lizenzen / Screenshots, Logos, Ton und HUD-Ele
 
 74  Versionen und Lizenzbedingungen der Komponenten
 
+Die portable Version 0.0.1 verwendet WebView2 159.0.4402.78 aus dem Ordner App/WebView2. Ein
+Update der systemweiten Laufzeitumgebung ändert diese Kopie nicht. Die Lizenz für das
+mitgelieferte 7-Zip 26.06 findest du in App/Nativ/7zip/License.txt.
+
 Build-Werkzeuge. Die llvm-mingw-Toolchain enthält LLVM/Clang, Python 3.14 und libffi. Die
 Hinweise zu diesen Entwicklungspaketen sind hier aufgeführt, darunter Apache 2.0 mit den
 LLVM-Ausnahmen. Zum Ausführen der fertigen Anwendung musst du diese Entwicklungswerkzeuge

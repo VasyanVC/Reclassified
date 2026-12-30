@@ -1719,6 +1719,10 @@ See also · Credits, rights and licenses / Screenshots, logos, sound and HUD mat
 
 74  Component versions and terms
 
+Portable build 0.0.1 uses WebView2 159.0.4402.78 from App/WebView2. Updating the system
+runtime leaves this copy unchanged. See App/Nativ/7zip/License.txt for the license of the
+bundled 7-Zip 26.06.
+
 Build tools. The llvm-mingw toolchain contains LLVM/Clang, Python 3.14 and libffi. This guide
 includes the notices from their development packages, among them Apache 2.0 with LLVM
 exceptions. Running the built application requires no separate installation of these
