@@ -8,7 +8,7 @@
 
 ## Wsparcie w serwisie Boosty
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="docs/support-card.svg" width="330" alt="Wesprzyj projekt na Boosty · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/support-card-mobile.svg"><img src="docs/support-card.svg" width="100%" alt="Wesprzyj Reclassified · Miesięczna subskrypcja lub jednorazowa wpłata · Twój pseudonim na tablicy podziękowań w launcherze · boosty.to/vasyanvc"></picture></a></p>
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#twórca"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;O autorze</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 

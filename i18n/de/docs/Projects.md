@@ -202,7 +202,7 @@ Der Startbildschirm zeigt eine Vorschau. Sind Namen verfügbar, klappe die Liste
 
 ### Unterstützung auf Boosty
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="support-card.svg" width="330" alt="Projekt auf Boosty unterstützen · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Reclassified unterstützen · Monatsabo oder einmalige Spende · Dein Spitzname auf der Ehrentafel im Launcher · boosty.to/vasyanvc"></picture></a></p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sicher bezahlen](../SECURITY.md#sicher-bezahlen) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 

@@ -202,7 +202,7 @@ The home screen shows a preview. When names are available, expand the list to se
 
 ### Support on Boosty
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="support-card.svg" width="330" alt="Support the project on Boosty · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Support Reclassified · Subscribe monthly or make a one-time donation · Your nickname on the launcher’s supporter board · boosty.to/vasyanvc"></picture></a></p>
 
 [<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Payment safety](../SECURITY.md#payment-safety) · [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 

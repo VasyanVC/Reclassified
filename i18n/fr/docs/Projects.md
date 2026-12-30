@@ -202,7 +202,7 @@ L’écran d’accueil affiche un aperçu. Lorsque des noms sont disponibles, d�
 
 ### Soutenir le projet sur Boosty
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="support-card.svg" width="330" alt="Soutenir le projet sur Boosty · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Soutenir Reclassified · Abonnement mensuel ou don ponctuel · Votre pseudo sur le mur des soutiens du lanceur · boosty.to/vasyanvc"></picture></a></p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sécurité des paiements](../SECURITY.md#sécurité-des-paiements) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 

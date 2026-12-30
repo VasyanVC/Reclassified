@@ -202,7 +202,7 @@ Na ekranie głównym widać podgląd. Gdy pojawią się pseudonimy, rozwiń list
 
 ### Wsparcie w serwisie Boosty
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="support-card.svg" width="330" alt="Wesprzyj projekt na Boosty · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Wesprzyj Reclassified · Miesięczna subskrypcja lub jednorazowa wpłata · Twój pseudonim na tablicy podziękowań w launcherze · boosty.to/vasyanvc"></picture></a></p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Bezpieczeństwo płatności](../SECURITY.md#bezpieczeństwo-płatności) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 

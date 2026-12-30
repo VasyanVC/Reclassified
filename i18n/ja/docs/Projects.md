@@ -202,7 +202,7 @@
 
 ### Boostyでの支援
 
-<p align="center"><a href="https://boosty.to/vasyanvc"><img src="support-card.svg" width="330" alt="Boosty でプロジェクトを支援 · boosty.to/vasyanvc"></a></p>
+<p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Reclassified を支援する · 月額支援または 1 回限りの寄付 · ランチャーの支援者一覧にニックネームを掲載 · boosty.to/vasyanvc"></picture></a></p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [支払い時の注意](../SECURITY.md#支払い時の注意) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
 

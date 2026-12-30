@@ -391,7 +391,13 @@ for code in languages:
 
     for article in ('README.md', 'docs/Projects.md'):
         section = docs[localized(code, article)]
-        if not re.search(r'<a href="https://boosty\.to/vasyanvc"><img src="(?:docs/)?support-card\.svg" width="330"', section):
+        prefix = 'docs/' if article == 'README.md' else ''
+        card = (
+            '<a href="https://boosty.to/vasyanvc"><picture>'
+            f'<source media="(max-width: 700px)" srcset="{prefix}support-card-mobile.svg">'
+            f'<img src="{prefix}support-card.svg" width="100%"'
+        )
+        if section.count(card) != 1:
             errors.append((code, article, 'check linked Boosty QR banner'))
     rates = tier_rows('README.md')
     if len(rates) != 5 or rates != tier_rows('docs/Projects.md'):
