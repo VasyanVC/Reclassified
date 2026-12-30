@@ -75,6 +75,10 @@ Les pointillés indiquent deux périodes possibles pour le lancement du [mode mu
 
 ## Version actuelle
 
+**Version portable 0.0.1** · Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez <code>Reclassified.exe</code> à côté du dossier <code>App</code>. Le fichier ZIP du code source disponible sur <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> ne contient pas le lanceur.
+
+📦 [Installation](Installation.md) · 👤 [Transférer un profil](Profiles.md) · 🛟 [Aide au démarrage](../SUPPORT.md)
+
 ### 1 Vérifier le paquet pour Windows x64
 
 **Vérifié** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows

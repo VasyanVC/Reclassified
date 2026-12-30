@@ -63,6 +63,10 @@ If a previously saved checkpoint is missing, [protect the original profile](#mis
 
 ## Move to another PC
 
+**Portable build 0.0.1** · By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.
+
+📦 [Installation steps](Installation.md) · 🛟 [Startup help](../SUPPORT.md)
+
 **What we tested.** On one PC, the launcher exported a test profile, refused to overwrite the ZIP, imported it as a separate player and kept that player selected after a restart. When moving to a different PC, [compare your saves and trophies](#verify-the-transfer) before removing the original profile.
 
 ### On the original PC

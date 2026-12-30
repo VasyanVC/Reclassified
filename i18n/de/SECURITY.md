@@ -18,6 +18,10 @@ Für <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18
 
 ## Angaben zum Problem
 
+**Portable Version 0.0.1** · Gib die Buildnummer, die <a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Version, die Spielversion und den letzten erfolgreichen Schritt an. Lade den Ordner <code>Data</code> nicht hoch. Er kann persönliche Profile, Spielstände und Spieldateien enthalten.
+
+📦 [Installation](docs/Installation.md) · 🛟 [Starthilfe](SUPPORT.md)
+
 🔒 Solange dieses Repository privat ist, steht das Formular für vertrauliche Schwachstellenmeldungen auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nicht zur Verfügung. Du kannst um einen privaten Kontaktweg bitten, ohne Details zu nennen.
 
 > Veröffentliche in Issues oder Discussions keine Einzelheiten zur Ausnutzung von Schwachstellen, Schlüssel, personenbezogenen Daten, Speicherabbilder, Spieldateien, Firmware oder vollständigen Protokolle.

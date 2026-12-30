@@ -68,7 +68,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Impostazioni di gioco su PC
 
-<sub>🎮 <a href="../../../docs/guide/it.md#04-impostazioni-di-gioco-su-pc">04 Impostazioni di gioco su PC</a> · [Leggi questa sezione in formato testo](Information.txt#L715)</sub>
+<sub>🎮 <a href="../../../docs/guide/it.md#04-impostazioni-di-gioco-su-pc">04 Impostazioni di gioco su PC</a> · [Leggi questa sezione in formato testo](Information.txt#L720)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -85,7 +85,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Pannello e impostazioni in gioco
 
-<sub>🎛️ <a href="../../../docs/guide/it.md#05-pannello-e-impostazioni-in-gioco">05 Pannello e impostazioni in gioco</a> · [Leggi questa sezione in formato testo](Information.txt#L1025)</sub>
+<sub>🎛️ <a href="../../../docs/guide/it.md#05-pannello-e-impostazioni-in-gioco">05 Pannello e impostazioni in gioco</a> · [Leggi questa sezione in formato testo](Information.txt#L1030)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -98,7 +98,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Profilo e progressi
 
-<sub>👤 <a href="../../../docs/guide/it.md#06-profilo-e-progressi">06 Profilo e progressi</a> · [Leggi questa sezione in formato testo](Information.txt#L1144)</sub>
+<sub>👤 <a href="../../../docs/guide/it.md#06-profilo-e-progressi">06 Profilo e progressi</a> · [Leggi questa sezione in formato testo](Information.txt#L1149)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -114,7 +114,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Il mio lavoro sul progetto
 
-<sub>🛠️ <a href="../../../docs/guide/it.md#07-il-mio-lavoro-sul-progetto">07 Il mio lavoro sul progetto</a> · [Leggi questa sezione in formato testo](Information.txt#L1352)</sub>
+<sub>🛠️ <a href="../../../docs/guide/it.md#07-il-mio-lavoro-sul-progetto">07 Il mio lavoro sul progetto</a> · [Leggi questa sezione in formato testo](Information.txt#L1357)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -122,7 +122,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Tecnologia e dati
 
-<sub>⚙️ <a href="../../../docs/guide/it.md#08-tecnologia-e-dati">08 Tecnologia e dati</a> · [Leggi questa sezione in formato testo](Information.txt#L1451)</sub>
+<sub>⚙️ <a href="../../../docs/guide/it.md#08-tecnologia-e-dati">08 Tecnologia e dati</a> · [Leggi questa sezione in formato testo](Information.txt#L1456)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -143,7 +143,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Diritti e condizioni
 
-<sub>⚖️ <a href="../../../docs/guide/it.md#09-diritti-e-condizioni">09 Diritti e condizioni</a> · [Leggi questa sezione in formato testo](Information.txt#L1742)</sub>
+<sub>⚖️ <a href="../../../docs/guide/it.md#09-diritti-e-condizioni">09 Diritti e condizioni</a> · [Leggi questa sezione in formato testo](Information.txt#L1747)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -173,7 +173,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Testi di licenza e avvisi
 
-<sub>📜 <a href="../../../docs/guide/it.md#10-testi-di-licenza-e-avvisi">10 Testi di licenza e avvisi</a> · [Leggi questa sezione in formato testo](Information.txt#L2348)</sub>
+<sub>📜 <a href="../../../docs/guide/it.md#10-testi-di-licenza-e-avvisi">10 Testi di licenza e avvisi</a> · [Leggi questa sezione in formato testo](Information.txt#L2353)</sub>
 
 [Consulta i 25 avvisi sui componenti](Notices.md) oppure [apri i testi originali](../../../docs/NOTICES.txt). Questo inventario comprende il progetto e i suoi strumenti di compilazione. I componenti inclusi possono variare da una versione all’altra.
 

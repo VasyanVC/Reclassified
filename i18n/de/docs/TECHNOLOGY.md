@@ -40,6 +40,14 @@ flowchart TD
 
 ## Einen Spielstart Schritt für Schritt verfolgen
 
+**📦 Portable Version 0.0.1 · Testversion**
+
+<a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
+
+Die portable Version enthält <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> und <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Bleibt das Fenster leer, prüfe, ob der Ordner <code>App</code> vorhanden ist, und entpacke das Archiv erneut in einen neuen Ordner. Das Spiel benötigt einen <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>-Treiber vom Hersteller deiner Grafikkarte oder deines PCs.
+
+📦 [Installation](Installation.md) · 👤 [Profil übertragen](Profiles.md) · 🛟 [Starthilfe](../SUPPORT.md)
+
 | Phase | Was passiert | Prüfpunkte |
 | --- | --- | --- |
 | Build beim Entwickler | Die Maschinenbefehle des Spiels werden vorab übersetzt und zusammen mit der Laufzeitumgebung kompiliert. | [Build-Komponenten](Projects.md#was-reclassified-verwendet) |

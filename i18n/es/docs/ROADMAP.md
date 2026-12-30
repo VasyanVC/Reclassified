@@ -75,6 +75,10 @@ Las líneas de puntos indican las dos fases en las que podría llegar el [modo m
 
 ## Versión actual
 
+**Versión portátil 0.0.1** · Extrae todo el archivo en una carpeta con permisos de escritura. Abre <code>Reclassified.exe</code> junto a la carpeta <code>App</code>. El ZIP del código fuente de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> no incluye el lanzador.
+
+📦 [Instalación](Installation.md) · 👤 [Transferir un perfil](Profiles.md) · 🛟 [Ayuda con el inicio](../SUPPORT.md)
+
 ### 1 Verificar el paquete para Windows x64
 
 **Verificado** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows

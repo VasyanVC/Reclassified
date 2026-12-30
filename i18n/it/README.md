@@ -170,6 +170,8 @@ Verifica che l’ID del titolo corrisponda o [cerca la tua lingua](docs/Editions
 
 ## Primi passi
 
+📦 **[Versione portatile 0.0.1](docs/Installation.md#primo-avvio)** · Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher.
+
 ### Configurazione iniziale in nove passaggi
 
 - **[1 · Crea profilo](../../docs/guide/it.md#primo-avvio-e-personalizzazione)**<br>Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e un simbolo. Sono ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -). Scegli un nome giocatore disponibile. Quando verifica la disponibilità del nome, il launcher non distingue tra maiuscole e minuscole. Seleziona Avanti per salvare il profilo e continuare.

@@ -18,6 +18,10 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## What to include
 
+**Portable build 0.0.1** · Include the build number, <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> version, game edition and last successful step. Keep the <code>Data</code> folder out of reports. It can contain personal profiles, saves and game files.
+
+📦 [Installation steps](docs/Installation.md) · 🛟 [Startup help](SUPPORT.md)
+
 🔒 <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub’s private vulnerability reporting form is unavailable while this repository is private. You can ask for a private contact channel without disclosing the issue.
 
 > Do not post exploit details, keys, personal information, dumps, game files, firmware or complete logs in Issues or Discussions.

@@ -18,6 +18,10 @@ Aucune version publique de <picture><img src="../../docs/marks/reclassified.svg"
 
 ## Informations à fournir
 
+**Version portable 0.0.1** · Indiquez le numéro de build, la version de <a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, l’édition du jeu et la dernière étape réussie. Ne joignez pas le dossier <code>Data</code>. Il peut contenir des profils personnels, des sauvegardes et des fichiers du jeu.
+
+📦 [Installation](docs/Installation.md) · 🛟 [Aide au démarrage](SUPPORT.md)
+
 🔒 Le formulaire de signalement confidentiel des vulnérabilités de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub est indisponible tant que ce dépôt reste privé. Vous pouvez demander un moyen de contact privé sans dévoiler la faille.
 
 > Ne publiez dans Issues ou Discussions ni détails sur l’exploitation d’une vulnérabilité, ni clés, ni données personnelles, ni fichiers d’image mémoire, ni fichiers du jeu, ni micrologiciel, ni journaux complets.

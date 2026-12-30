@@ -40,6 +40,14 @@ flowchart TD
 
 ## Seguir un inicio paso a paso
 
+**📦 Versión portátil 0.0.1 · Versión de prueba**
+
+<a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
+
+La versión portátil incluye <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> y <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Si la ventana queda en blanco, comprueba que la carpeta <code>App</code> esté presente y vuelve a extraer el archivo en otra carpeta. El juego necesita un controlador compatible con <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> del fabricante de la tarjeta gráfica o del equipo.
+
+📦 [Instalación](Installation.md) · 👤 [Transferir un perfil](Profiles.md) · 🛟 [Ayuda con el inicio](../SUPPORT.md)
+
 | Etapa | Qué ocurre | Qué comprobar |
 | --- | --- | --- |
 | Compilación del desarrollador | Las instrucciones del juego se traducen antes de la ejecución y se compilan junto con el entorno de ejecución. | [Componentes de la compilación](Projects.md#qué-utiliza-reclassified) |

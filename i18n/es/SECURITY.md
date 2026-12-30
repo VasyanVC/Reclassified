@@ -18,6 +18,10 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Datos que debes incluir
 
+**Versión portátil 0.0.1** · Indica el número de compilación, la versión de <a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, la edición del juego y el último paso completado. No adjuntes la carpeta <code>Data</code>. Puede contener perfiles personales, partidas guardadas y archivos del juego.
+
+📦 [Instalación](docs/Installation.md) · 🛟 [Ayuda con el inicio](SUPPORT.md)
+
 🔒 El formulario de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub para comunicar vulnerabilidades de forma confidencial no está disponible mientras este repositorio sea privado. Puedes pedir un canal privado sin revelar el problema.
 
 > No publiques en Issues ni en Discussions detalles sobre cómo aprovechar una vulnerabilidad, claves, datos personales, volcados de memoria, archivos del juego, firmware ni registros completos.

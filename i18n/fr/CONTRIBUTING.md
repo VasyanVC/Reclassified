@@ -31,6 +31,10 @@ Dans une pull request portant sur la documentation, utilisez des liens relatifs,
 
 ## Confirmer un bug sans écrire de code
 
+**Version portable 0.0.1** · Comparez le premier lancement dans un nouveau dossier au lancement suivant avec le même profil. Après le transfert, vérifiez que la langue, l’avatar et la progression ont été conservés.
+
+📦 [Installation](docs/Installation.md) · 🛟 [Aide au démarrage](SUPPORT.md)
+
 Commencez par les [bugs ouverts](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Si vous êtes autorisé à accéder à une version, consultez le signalement initial pour retrouver l’édition, la version et la scène exactes. Ignorez toute étape qui risquerait de faire perdre des données. Répondez dans le fil initial en indiquant l’un des résultats suivants.
 
 | Résultat | Détails à ajouter |

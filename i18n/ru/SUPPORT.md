@@ -23,6 +23,10 @@
 
 ## Найти решение по симптому
 
+**Переносимая сборка 0.0.1** · В переносимую сборку входят <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Если окно пустое, проверьте, что папка <code>App</code> на месте, и повторно распакуйте архив в новую папку. Для игры нужен драйвер с поддержкой <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> от производителя видеокарты или компьютера.
+
+📦 [Порядок установки](docs/Installation.md) · 👤 [Перенос профиля](docs/Profiles.md)
+
 | Что случилось? | С чего начать |
 | --- | --- |
 | Не удаётся нажать «Играть» | [Проверить блокировку](#почему-кнопка-играть-недоступна) · [Ошибка импорта или установки системного ПО](#ошибки-при-настройке) |

@@ -174,7 +174,7 @@
 
 <p>Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Ein PC mit 8 GB Arbeitsspeicher wurde noch nicht getestet. Der Grafikspeicher zählt separat.</p>
 
-<p>Testlaptop mit <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro, <picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM und <picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU mit 8 GB VRAM.</p>
+<p>Wir haben das Projekt auf einem Laptop mit <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro, <picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM und <picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU mit 8 GB VRAM getestet.</p>
 
 <p>Als schwächere Testkonfiguration sind 4 Kerne, 8 Threads, 8 GB RAM und 4 GB VRAM vorgesehen. Ob diese Hardware stabile 30 oder 60 FPS erreicht, ist noch ungeklärt.</p>
 
@@ -244,6 +244,10 @@
 
 ### Erster Start und Anpassung
 
+<p><strong>Portable Version 0.0.1</strong> Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den Launcher nicht.</p>
+
+<p>Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen standardmäßig im Ordner <code>Data</code>. Schließe vor dem Umzug das Spiel und den Launcher. Kopiere den gesamten Ordner Reclassified und behalte das Original, bis du deinen Spielstand am neuen Ort überprüft hast.</p>
+
 <p><strong>1 · Profil erstellen</strong> Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z, a–z, 0–9 und die Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen. Wähle einen noch freien Spitznamen. Bei der Prüfung wird nicht zwischen Groß- und Kleinschreibung unterschieden. Wähle Weiter, um dein Profil zu speichern und fortzufahren.</p>
 
 <p><strong>2–6 · Bildschirm → Grafik → Ton → Steuerung → Oberfläche (HUD)</strong> Mit Zurück und Weiter wechselst du zwischen den Schritten. Speichere bei Rückfragen die Änderungen, die du behalten möchtest. Sobald dein Spitzname gespeichert ist, kannst du den Launcher schließen und später beim zuletzt gespeicherten Schritt fortfahren.</p>
@@ -302,9 +306,7 @@
 
 <p>Kompatibilität mit <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a>. Der reguläre Support für <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> Home und Pro endete am 14. Oktober 2025. Für LTSC-Versionen und erweiterte Sicherheitsupdates gelten eigene Fristen. Die Kompatibilität hängt vom Build des Betriebssystems, den Treibern und den Systemkomponenten ab. Es wurden nicht alle Versionen von <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> getestet.</p>
 
-<p>Das <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-x64-Paket enthält <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET</a>. Die Oberfläche benötigt zusätzlich <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a>.</p>
-
-<p>Benutzeroberfläche und Spiel. Die Menüs benötigen <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Bleibt das Fenster leer, prüfe die Laufzeitumgebung und repariere sie bei Bedarf mit dem Installationsprogramm von <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>. Für die Spielgrafik ist ein <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>-Treiber erforderlich. Treiberupdates erhältst du beim Hersteller deiner Grafikkarte oder deines PCs.</p>
+<p>Die portable Version enthält <a href="https://dotnet.microsoft.com/"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> und <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Bleibt das Fenster leer, prüfe, ob der Ordner <code>App</code> vorhanden ist, und entpacke das Archiv erneut in einen neuen Ordner. Das Spiel benötigt einen <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>-Treiber vom Hersteller deiner Grafikkarte oder deines PCs.</p>
 
 <sub>Verwandte Themen · <a href="#windows-hardware">Windows-Hardware</a> · <a href="#spieleinrichtung-und-versionsprüfung">Spiel einrichten</a> · <a href="#zertifikate-digitale-signaturen-und-dateiprüfung">Zertifikate, digitale Signaturen und Dateiprüfung</a></sub>
 
@@ -364,7 +366,7 @@
 
 ### ZIP, 7z, RAR und PKG importieren
 
-<p>Launcher verwenden. Wähle unter „Spiel einrichten“ die Paketoption. Für <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> und <a href="https://www.rarlab.com/">RAR</a> ruft diese Version die <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Installation von <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> unter C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a> auf. Eine einzelne PKG-Datei kannst du direkt auswählen, ohne sie vorher als <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>-Datei zu verpacken.</p>
+<p>Wähle unter „Spiel einrichten“ die Paketoption. Für ZIP-, 7z- und RAR-Archive enthält die portable Version <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Eine PKG-Datei kannst du direkt auswählen.</p>
 
 <p>Mögliche Kombinationen. Verwende pro Archiv nur eine Edition. Das Archiv darf ein Basisspiel und ein Update oder nur eines von beiden enthalten. Der Launcher sucht nach PKG-Dateien und nach Ordnern mit sce_sys/param.sfo. Ist das Spiel in einer weiteren <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>-Datei verpackt, entpacke diese zuerst separat.</p>
 

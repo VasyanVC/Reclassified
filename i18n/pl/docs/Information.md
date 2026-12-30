@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L701)</sub>
+<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L704)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L998)</sub>
+<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1001)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1110)</sub>
+<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1113)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1310)</sub>
+<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1313)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1406)</sub>
+<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1409)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1695)</sub>
+<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1698)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2272)</sub>
+<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2275)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

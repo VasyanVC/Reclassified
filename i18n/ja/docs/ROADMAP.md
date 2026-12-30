@@ -75,6 +75,10 @@ flowchart TD
 
 ## 現行版
 
+**ポータブル版 0.0.1** · 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
+
+📦 [インストール手順](Installation.md) · 👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md)
+
 ### 1 Windows x64 版のパッケージを検証する
 
 **検証済み** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows

@@ -31,6 +31,10 @@ Verwende in Pull Requests zur Dokumentation relative Links. Stimme die Zusammenf
 
 ## Einen Fehler bestätigen, ohne Code zu schreiben
 
+**Portable Version 0.0.1** · Vergleiche den ersten Start in einem neuen Ordner mit einem zweiten Start mit demselben Profil. Prüfe nach dem Verschieben, ob Sprache, Avatar und Spielstand erhalten geblieben sind.
+
+📦 [Installation](docs/Installation.md) · 🛟 [Starthilfe](SUPPORT.md)
+
 Sieh dir zuerst die [offenen Fehler](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug) an. Wenn du zur Nutzung eines Builds berechtigt bist, entnimm der ursprünglichen Meldung die genaue Edition, Version und Szene. Überspringe jeden Schritt, bei dem Daten verloren gehen könnten. Antworte im ursprünglichen Thread mit einem der folgenden Ergebnisse.
 
 | Ergebnis | Benötigte Angaben |

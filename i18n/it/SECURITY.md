@@ -18,6 +18,10 @@ Non sono ancora disponibili versioni pubbliche di <picture><img src="../../docs/
 
 ## Informazioni da fornire
 
+**Versione portatile 0.0.1** · Indica il numero della build, la versione di <a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, l’edizione del gioco e l’ultimo passaggio riuscito. Non allegare la cartella <code>Data</code>. Può contenere profili personali, salvataggi e file di gioco.
+
+📦 [Installazione](docs/Installation.md) · 🛟 [Aiuto per l’avvio](SUPPORT.md)
+
 🔒 Il modulo di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub per segnalare vulnerabilità in modo riservato non è disponibile finché questo repository rimane privato. Puoi chiedere un contatto privato senza rivelare i dettagli del problema.
 
 > Non pubblicare in Issues o Discussions dettagli su come sfruttare una vulnerabilità, chiavi, dati personali, dump di memoria, file di gioco, firmware o registri completi.

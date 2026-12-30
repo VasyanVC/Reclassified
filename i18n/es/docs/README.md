@@ -37,6 +37,10 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Primer inicio
 
+**Versión portátil 0.0.1** · Extrae todo el archivo en una carpeta con permisos de escritura. Abre <code>Reclassified.exe</code> junto a la carpeta <code>App</code>. El ZIP del código fuente de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> no incluye el lanzador.
+
+📦 [Instalación](Installation.md) · 👤 [Transferir un perfil](Profiles.md) · 🛟 [Ayuda con el inicio](../SUPPORT.md)
+
 | Tengo… | Primeros pasos | Qué consultar después |
 | --- | --- | --- |
 | **Una copia de <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Requisitos](Installation.md#requisitos) · [Buscar el ID del título](Installation.md#1-identifica-tu-copia) | [Idiomas del juego](Editions.md#buscar-un-idioma-del-juego) |

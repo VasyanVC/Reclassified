@@ -37,6 +37,10 @@
 
 ## Erster Start
 
+**Portable Version 0.0.1** · Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den Launcher nicht.
+
+📦 [Installation](Installation.md) · 👤 [Profil übertragen](Profiles.md) · 🛟 [Starthilfe](../SUPPORT.md)
+
 | Ich habe … | Erste Schritte | Nächster Schritt |
 | --- | --- | --- |
 | **Eine Ausgabe für <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Anforderungen](Installation.md#anforderungen) · [Titel-ID ermitteln](Installation.md#1-eigene-spielkopie-identifizieren) | [Spielsprachen](Editions.md#eine-spielsprache-finden) |

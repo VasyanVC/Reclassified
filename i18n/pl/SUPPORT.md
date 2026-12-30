@@ -23,6 +23,10 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Rozwiązania według objawów
 
+**Wersja przenośna 0.0.1** · Wersja przenośna zawiera <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> i <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Jeśli okno jest puste, sprawdź, czy folder <code>App</code> jest na swoim miejscu, i ponownie rozpakuj archiwum do innego folderu. Gra wymaga sterownika <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> od producenta karty graficznej lub komputera.
+
+📦 [Instalacja](docs/Installation.md) · 👤 [Przenoszenie profilu](docs/Profiles.md)
+
 | Co poszło nie tak? | Pierwsze kroki |
 | --- | --- |
 | Nie mogę wybrać „Graj” | [Sprawdź przyczynę blokady](#dlaczego-opcja-graj-jest-niedostępna) · [Nie udało się zaimportować gry lub zainstalować oprogramowania systemowego](#zgłoszenia-dotyczące-konfiguracji) |

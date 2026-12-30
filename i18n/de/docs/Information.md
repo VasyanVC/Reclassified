@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L715)</sub>
+<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L719)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1019)</sub>
+<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1023)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1142)</sub>
+<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1146)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1352)</sub>
+<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1356)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1451)</sub>
+<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1455)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1746)</sub>
+<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1750)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2356)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2360)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

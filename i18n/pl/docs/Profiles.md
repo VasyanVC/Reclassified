@@ -63,6 +63,10 @@ Jeśli brakuje zapisanego wcześniej punktu kontrolnego, [zabezpiecz oryginalny 
 
 ## Przenoszenie profilu na inny komputer
 
+**Wersja przenośna 0.0.1** · Domyślnie folder <code>Data</code> zawiera profile, zapisy gry, ustawienia, bibliotekę i pamięć podręczną shaderów. Przed przeniesieniem danych zamknij grę i launcher. Skopiuj cały folder Reclassified i zachowaj oryginał, dopóki nie sprawdzisz postępów w nowej lokalizacji.
+
+📦 [Instalacja](Installation.md) · 🛟 [Pomoc przy uruchamianiu](../SUPPORT.md)
+
 **Co sprawdziliśmy.** Na jednym komputerze PC launcher wyeksportował profil testowy, odmówił nadpisania archiwum ZIP, zaimportował je jako osobnego gracza i zachował wybór tego gracza po ponownym uruchomieniu. Przy przenoszeniu na inny komputer PC [porównaj zapisy gry i trofea](#sprawdź-czy-przeniesienie-profilu-się-powiodło) przed usunięciem oryginalnego profilu.
 
 ### Na komputerze źródłowym

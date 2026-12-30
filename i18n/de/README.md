@@ -170,6 +170,8 @@ Vergleiche die Titel-ID oder [suche nach deiner Sprache](docs/Editions.md#eine-s
 
 ## Erste Schritte
 
+📦 **[Portable Version 0.0.1](docs/Installation.md#erster-start)** · Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den Launcher nicht.
+
 ### Ersteinrichtung in neun Schritten
 
 - **[1 · Profil erstellen](../../docs/guide/de.md#erster-start-und-anpassung)**<br>Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein Spitzname muss 10–24 Zeichen lang sein und darf keine Leerzeichen enthalten. Erlaubt sind A–Z, a–z, 0–9 und die Sonderzeichen (! ? . _ -). Verwende mindestens einen Großbuchstaben, eine Ziffer und eines dieser Sonderzeichen. Wähle einen noch freien Spitznamen. Bei der Prüfung wird nicht zwischen Groß- und Kleinschreibung unterschieden. Wähle Weiter, um dein Profil zu speichern und fortzufahren.

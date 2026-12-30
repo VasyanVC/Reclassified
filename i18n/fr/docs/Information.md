@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L733)</sub>
+<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L738)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1045)</sub>
+<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1050)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1171)</sub>
+<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1176)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1388)</sub>
+<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1393)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1489)</sub>
+<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1494)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1786)</sub>
+<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1791)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2402)</sub>
+<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2407)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

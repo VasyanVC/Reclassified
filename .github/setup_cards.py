@@ -13,7 +13,7 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
 sources = {
     "Folder": "Choose the game folder that directly contains `sce_sys`. Preserve its structure. Keep the patch in a separate directory.",
     "PKG": "Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.",
-    "Archive": "For ZIP, 7z or RAR, this build uses 7-Zip at `C:/Program Files/7-Zip/7z.exe`. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.",
+    "Archive": "The portable build includes 7-Zip for ZIP, 7z and RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.",
 }
 
 
@@ -271,7 +271,7 @@ def check_offline_guides():
             if source == "PKG":
                 required.append("in either order")
             if source == "Archive":
-                required.extend(["C:/Program Files/7-Zip/7z.exe", "five minutes"])
+                required.extend(["portable build includes 7-Zip", "five minutes"])
             if not all(token in text for token in required):
                 raise ValueError(f"Check setup requirements for {row[:2]} {source}")
             count += 1

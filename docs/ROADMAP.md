@@ -75,6 +75,10 @@ The dashed lines show two possible [multiplayer](#multiplayer) launch windows an
 
 ## Current build
 
+**Portable build 0.0.1** · Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include the launcher.
+
+📦 [Installation steps](Installation.md) · 👤 [Transfer a profile](Profiles.md) · 🛟 [Startup help](../SUPPORT.md)
+
 ### 1 Verify the <picture><img src="windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Windows x64 package
 
 **Verified** · <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows

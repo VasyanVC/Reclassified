@@ -31,6 +31,10 @@ When preparing a documentation pull request, use relative links and keep the sum
 
 ## Confirm a bug without writing code
 
+**Portable build 0.0.1** · Compare a first launch in a new folder with a second launch using the same profile. After moving the folder, check that your language, avatar and game progress are intact.
+
+📦 [Installation steps](docs/Installation.md) · 🛟 [Startup help](SUPPORT.md)
+
 Start with [open bugs](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). If you have authorized access to a build, check the original report for the exact edition, version and scene. Skip any step that risks data loss. Post your result in the original thread using one of the options below.
 
 | Outcome | What to add |

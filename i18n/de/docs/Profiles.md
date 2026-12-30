@@ -63,6 +63,10 @@ Fehlt ein zuvor gespeicherter Kontrollpunkt, [sichere das ursprüngliche Profil]
 
 ## Auf einen anderen PC umziehen
 
+**Portable Version 0.0.1** · Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen standardmäßig im Ordner <code>Data</code>. Schließe vor dem Umzug das Spiel und den Launcher. Kopiere den gesamten Ordner Reclassified und behalte das Original, bis du deinen Spielstand am neuen Ort überprüft hast.
+
+📦 [Installation](Installation.md) · 🛟 [Starthilfe](../SUPPORT.md)
+
 **Was wir getestet haben.** Auf einem PC exportierte der Launcher ein Testprofil, verhinderte das Überschreiben des ZIP-Archivs und importierte es als separaten Spieler. Dieser Spieler blieb nach einem Neustart ausgewählt. Wenn du auf einen anderen PC umziehst, [vergleiche deine Spielstände und Trophäen](#übertragung-prüfen), bevor du das ursprüngliche Profil entfernst.
 
 ### Auf dem ursprünglichen PC

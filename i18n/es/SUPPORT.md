@@ -23,6 +23,10 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Soluciones por síntoma
 
+**Versión portátil 0.0.1** · La versión portátil incluye <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> y <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Si la ventana queda en blanco, comprueba que la carpeta <code>App</code> esté presente y vuelve a extraer el archivo en otra carpeta. El juego necesita un controlador compatible con <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> del fabricante de la tarjeta gráfica o del equipo.
+
+📦 [Instalación](docs/Installation.md) · 👤 [Transferir un perfil](docs/Profiles.md)
+
 | ¿Qué salió mal? | Primeros pasos |
 | --- | --- |
 | No puedo seleccionar Jugar | [Comprobar el motivo del bloqueo](#por-qué-está-bloqueado-el-botón-jugar) · [Error de importación o de firmware](#informes-sobre-la-configuración) |

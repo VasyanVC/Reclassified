@@ -337,6 +337,14 @@ POCZĄTEK
 
 11  Pierwsze uruchomienie i personalizacja
 
+Wersja przenośna 0.0.1 Rozpakuj całe archiwum do folderu, w którym możesz zapisywać pliki.
+Uruchom plik Reclassified.exe znajdujący się obok folderu App. Archiwum ZIP z kodem źródłowym
+na GitHubie nie zawiera launchera.
+
+Domyślnie folder Data zawiera profile, zapisy gry, ustawienia, bibliotekę i pamięć podręczną
+shaderów. Przed przeniesieniem danych zamknij grę i launcher. Skopiuj cały folder Reclassified
+i zachowaj oryginał, dopóki nie sprawdzisz postępów w nowej lokalizacji.
+
 1 · Utwórz profil Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język
 menu. Aby zmienić awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez
 spacji. Dozwolone są wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co
@@ -442,12 +450,9 @@ Pro zakończyło się 14 października 2025 r. Wydania LTSC i rozszerzone aktual
 zabezpieczeń mają osobne harmonogramy. Zgodność zależy od kompilacji systemu, sterowników i
 składników systemowych. Nie wszystkie wydania Windows 10 zostały przetestowane.
 
-Wersja Windows x64 zawiera .NET. Interfejs wymaga też WebView2 Runtime.
-
-Interfejs i gra. Menu wymaga środowiska Microsoft Edge WebView2 Runtime. Jeśli okno jest
-puste, sprawdź instalację tego środowiska i w razie potrzeby napraw ją instalatorem firmy
-Microsoft. Gra wymaga sterownika obsługującego Vulkan. Aktualizacje pobieraj od producenta
-karty graficznej lub komputera.
+Wersja przenośna zawiera .NET i WebView2. Jeśli okno jest puste, sprawdź, czy folder App jest
+na swoim miejscu, i ponownie rozpakuj archiwum do innego folderu. Gra wymaga sterownika Vulkan
+od producenta karty graficznej lub komputera.
 
 Zobacz też · Sprzęt dla Windows / Przygotowanie gry / Certyfikaty, podpisy cyfrowe i
 weryfikacja plików
@@ -455,8 +460,8 @@ weryfikacja plików
 15  Utrzymanie projektu i jego aktualizacje
 
 Rola autora. VasyanVC odpowiada za dostosowanie projektu do gry, interfejs launchera i
-integrację ustawień systemu Windows. Reclassified bazuje na Project Nativ. Każdy zespół
-niezależnie decyduje o publikacji swoich wydań.
+integrację ustawień systemu Windows. Reclassified bazuje na Project Nativ. Decyzje o wydaniu
+nowych wersji obu projektów zapadają niezależnie.
 
 Różnice między wersjami. Sterowanie, układ HUD, opcje grafiki i sposób przygotowania danych
 mogą się różnić od oryginalnej gry i innych wersji opartych na Project Nativ. Instrukcje
@@ -558,10 +563,8 @@ Pobieranie i instalowanie oprogramowania systemowego / Shadery
 
 19  Import plików ZIP, 7z, RAR i PKG
 
-Korzystanie z launchera. W sekcji „Przygotowanie gry” wybierz „Pakiet”. Do obsługi plików ZIP,
-7z i RAR ta wersja korzysta z programu 7-Zip zainstalowanego w systemie Windows pod adresem
-C:/Program Files/7-Zip/7z.exe. Plik PKG możesz wybrać bezpośrednio, bez pakowania go do
-archiwum ZIP.
+W sekcji „Przygotowanie gry” wybierz „Pakiet”. Wersja przenośna zawiera program 7-Zip do
+obsługi archiwów ZIP, 7z i RAR. Plik PKG możesz wybrać bezpośrednio.
 
 Co można umieścić w jednym archiwum. W jednym archiwum umieść pliki tylko jednego wydania.
 Może ono zawierać grę podstawową i jedną aktualizację albo tylko jeden z tych elementów.

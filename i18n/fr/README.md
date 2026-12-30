@@ -170,6 +170,8 @@ Vérifiez l’identifiant du titre ou [recherchez votre langue](docs/Editions.md
 
 ## Premiers pas
 
+📦 **[Version portable 0.0.1](docs/Installation.md#premier-lancement)** · Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez <code>Reclassified.exe</code> à côté du dossier <code>App</code>. Le fichier ZIP du code source disponible sur <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> ne contient pas le lanceur.
+
 ### Configuration initiale en neuf étapes
 
 - **[1 · Créer un profil](../../docs/guide/fr.md#premier-lancement-et-personnalisation)**<br>Au premier démarrage du lanceur ou à la création d’un profil, choisissez un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9 et les signes suivants (! ? . _ -) sont autorisés. Utilisez au moins une majuscule, un chiffre et l’un de ces signes. Choisissez un pseudo disponible. Le lanceur ne distingue pas les majuscules des minuscules lorsqu’il vérifie la disponibilité du pseudo. Sélectionnez Suivant pour enregistrer votre profil et continuer.

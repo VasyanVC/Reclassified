@@ -63,6 +63,10 @@ Si un point de contrôle déjà enregistré a disparu, [protégez le profil d’
 
 ## Transférer un profil vers un autre PC
 
+**Version portable 0.0.1** · Par défaut, le dossier <code>Data</code> contient les profils, les sauvegardes, les paramètres, la bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié votre progression au nouvel emplacement.
+
+📦 [Installation](Installation.md) · 🛟 [Aide au démarrage](../SUPPORT.md)
+
 **Ce que nous avons testé.** Sur un même PC, le lanceur a exporté un profil de test, refusé d’écraser l’archive ZIP, importé le profil comme joueur distinct et conservé la sélection de ce joueur après redémarrage. Si vous changez de PC, [comparez vos sauvegardes et vos trophées](#vérifier-le-transfert) avant de supprimer le profil d’origine.
 
 ### Sur le PC d’origine

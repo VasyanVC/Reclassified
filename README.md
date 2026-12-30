@@ -170,9 +170,11 @@ Match the title ID or [look up your language](docs/Editions.md#find-a-game-langu
 
 ## Start here
 
+📦 **[Portable build 0.0.1](docs/Installation.md#first-launch)** · Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include the launcher.
+
 ### Initial setup in nine steps
 
-- **[1 · Create profile](docs/guide/en.md#first-launch-and-personalization)**<br>When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. Uppercase and lowercase letters count as the same name. Select Next to save your profile and continue.
+- **[1 · Create profile](docs/guide/en.md#first-launch-and-personalization)**<br>When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. The launcher ignores capitalization when checking whether a nickname is available. Select Next to save your profile and continue.
 - **2–6 · Display → Graphics → Sound → Controls → Interface (HUD)**<br>Use Back and Next to move between steps. If prompted, save the changes you want to keep. After saving your nickname, you can close the launcher and resume at the last saved step.
 - **7 · Game setup**<br>If you don’t have your files yet, leave the fields unchanged and select Next. If you selected files, Next applies your choices. You can reopen Game setup below Play in the main menu.
 - **8–9 · Cheats → Information**<br>Cheats are optional. On the Information screen, select Create profile to open the main menu.

@@ -23,6 +23,10 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 ## Soluzioni per sintomo
 
+**Versione portatile 0.0.1** · La versione portatile include <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> e <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Se la finestra rimane vuota, verifica che sia presente la cartella <code>App</code> ed estrai di nuovo l’archivio in un’altra cartella. Per il gioco serve un driver <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> fornito dal produttore della scheda video o del PC.
+
+📦 [Installazione](docs/Installation.md) · 👤 [Trasferire un profilo](docs/Profiles.md)
+
 | Cos’è successo? | Primi passi |
 | --- | --- |
 | Non riesco a selezionare Gioca | [Verifica il motivo del blocco](#perché-il-pulsante-gioca-è-bloccato) · [Errore di importazione o del firmware](#segnalazioni-sulla-configurazione) |

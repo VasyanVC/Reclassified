@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L718)</sub>
+<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L722)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1021)</sub>
+<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1025)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1138)</sub>
+<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1142)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1349)</sub>
+<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1353)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1449)</sub>
+<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1453)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1746)</sub>
+<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1750)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2363)</sub>
+<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2367)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

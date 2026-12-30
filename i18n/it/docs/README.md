@@ -37,6 +37,10 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 ## Primo avvio
 
+**Versione portatile 0.0.1** · Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher.
+
+📦 [Installazione](Installation.md) · 👤 [Trasferire un profilo](Profiles.md) · 🛟 [Aiuto per l’avvio](../SUPPORT.md)
+
 | Ho… | Primi passi | Poi controlla |
 | --- | --- | --- |
 | **Una copia per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Requisiti](Installation.md#requisiti) · [Trova l’ID del titolo](Installation.md#1-identifica-la-tua-copia) | [Lingue del gioco](Editions.md#cerca-una-lingua-del-gioco) |

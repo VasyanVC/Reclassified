@@ -23,6 +23,10 @@
 
 ## 症状別の対処法
 
+**ポータブル版 0.0.1** · ポータブル版には <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> と <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> が含まれています。画面が真っ白な場合は、<code>App</code> フォルダーがあるか確認し、別のフォルダーにアーカイブを展開し直してください。ゲームには、グラフィックカードまたは PC のメーカーが提供する <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。
+
+📦 [インストール手順](docs/Installation.md) · 👤 [プロフィールの移行](docs/Profiles.md)
+
 | どのような問題ですか？ | はじめに |
 | --- | --- |
 | 「プレイ」を選べない | [選べない理由を確認](#プレイを選べないのはなぜですか) · [インポートまたはファームウェアの導入に失敗した](#セットアップに関する報告) |

@@ -31,6 +31,10 @@ W pull requeście dotyczącym dokumentacji używaj linków względnych, zadbaj o
 
 ## Jak potwierdzić błąd bez pisania kodu
 
+**Wersja przenośna 0.0.1** · Porównaj pierwsze uruchomienie w nowym folderze z kolejnym uruchomieniem na tym samym profilu. Po przeniesieniu folderu sprawdź, czy zachowały się język, awatar i postępy w grze.
+
+📦 [Instalacja](docs/Installation.md) · 🛟 [Pomoc przy uruchamianiu](SUPPORT.md)
+
 Zacznij od [nierozwiązanych błędów](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Jeśli masz uprawnienia do korzystania z danej wersji, sprawdź w pierwotnym zgłoszeniu dokładne wydanie, wersję i scenę. Pomiń każdy krok, który grozi utratą danych. W tym samym wątku podaj jeden z poniższych wyników.
 
 | Wynik | Co dodać |

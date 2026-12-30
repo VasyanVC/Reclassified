@@ -40,6 +40,14 @@ flowchart TD
 
 ## Seguire un avvio passo per passo
 
+**📦 Versione portatile 0.0.1 · Versione di prova**
+
+<a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
+
+La versione portatile include <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> e <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Se la finestra rimane vuota, verifica che sia presente la cartella <code>App</code> ed estrai di nuovo l’archivio in un’altra cartella. Per il gioco serve un driver <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> fornito dal produttore della scheda video o del PC.
+
+📦 [Installazione](Installation.md) · 👤 [Trasferire un profilo](Profiles.md) · 🛟 [Aiuto per l’avvio](../SUPPORT.md)
+
 | Fase | Cosa succede | Cosa controllare |
 | --- | --- | --- |
 | Build dello sviluppatore | Le istruzioni del gioco vengono tradotte prima dell’esecuzione e compilate insieme al runtime. | [Componenti della build](Projects.md#cosa-utilizza-reclassified) |

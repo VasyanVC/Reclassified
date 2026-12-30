@@ -32,11 +32,11 @@
 | 項目 | 現在の開発環境 |
 | --- | --- |
 | システム | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64。ランチャーのガイドでは、最新の状態に更新した <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 を推奨しています。 |
-| ランチャー | <picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime が別途必要です。内部テスト用パッケージには <picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET、<picture><img src="../../../docs/marks/python.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Python インタープリター、補助スクリプトが含まれています。 |
+| ランチャー | <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> · <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> |
 | グラフィック | <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3 GPU 経由で <picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan を使用します。必要な GPU の最低性能と VRAM 容量は検証中です。 |
 | ゲーム | ご自身で所有する対応版の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 用ゲーム本編（1.00）が必要です。通常のプレイには本編だけで十分です。[オフライン練習](Profiles.md#オフライン練習とローカル記録)には、タイトル ID が本編と一致する公式の更新データ 1.02 が必要です。 |
 | システムソフトウェア | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita の公式システムソフトウェア。3.74 以降への対応を目指していますが、現在のビルドで使えるのは 3.74 のみです。 |
-| インポート | ゲームフォルダーまたは単体の PKG ファイル。[<picture><img src="../../../docs/marks/archive.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ZIP](https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5)、[<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z](https://www.7-zip.org/7z.html)、[<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR](https://www.rarlab.com/) の処理には PC にインストールした <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip を使います。 |
+| インポート | ゲームフォルダーまたは単体の PKG ファイル。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。 |
 
 ### お使いの PC とテスト環境を比較する
 
@@ -148,7 +148,13 @@
 
 ## 初回起動
 
-<strong>内部テスト版はインストール時のフォルダー構成を保ってください。</strong>ランチャーのショートカットから <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified を起動します。プレビュー用フォルダーだけでは、プロフィールの読み込みやゲームの準備に必要な他のファイルを参照できません。そのフォルダーだけを移動した場合は、プレイヤーデータを変更する前に[インストール状態を確認](../SUPPORT.md#起動時の問題と画面の暗転)してください。
+### 📦 ポータブル版 0.0.1
+
+書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
+
+既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。
+
+👤 [プロフィールの移行](Profiles.md) · 🛟 [起動時のトラブル対処](../SUPPORT.md)
 
 1. <strong>プロフィールを作成します。</strong>アバターと画面の表示言語を選んでください。ニックネームはスペースを入れずに 10–24 文字で入力します。使えるのは半角の英字（A–Z、a–z）、数字（0–9）、記号（`! ? . _ -`）のみです。英大文字、数字、これらの記号をそれぞれ 1 文字以上含めてください。ウィザードは設定の進み具合を随時保存します。[中断した設定を再開する](Profiles.md#プロフィールの設定を再開する)
 
@@ -210,7 +216,7 @@ Update/PCSE00097/
 
 ローカルプロフィールを作成し、「ゲームの準備」で「フォルダー」または「パッケージ」を選びます。本編と更新データが別々の場合は、どちらを先に選んでも構いません。1 つのアーカイブにまとめる場合も、フォルダーは分けてください。タイトル ID を変更すると、それまでの読み込み元の選択は解除されます。ランチャーは手元のファイルのメタデータを読み取り、タイトル ID とバージョンを確認してから選択を受け付けます。本編は 1.00、任意の更新データは 1.02 を使用してください。この検証に合格しても、実行ファイルやすべてのリソースが一致する保証はありません。
 
-ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR を使うには、<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の標準の場所に [<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip](https://www.7-zip.org/) をインストールしてください。1 つのアーカイブに入れられるのは、本編とそれに対応する更新データがそれぞれ 1 つまでです。未対応バージョンや別のゲームが含まれていると、ランチャーは選択全体を拒否します。パスの重複や暗号化された項目もインポートできません。アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。
+ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。 1 つのアーカイブに入れられるのは、本編とそれに対応する更新データがそれぞれ 1 つまでです。未対応バージョンや別のゲームが含まれていると、ランチャーは選択全体を拒否します。パスの重複や暗号化された項目もインポートできません。アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。
 
 **<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR アーカイブを開けない場合**は、手元のファイルを <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip でテストし、各項目のタイトル ID とバージョンを確認します。現在のランチャーはリンク欄が空の通常の <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 項目にも対応しています。テストに合格してもランチャーが受け付けない場合は、[セットアップの問題を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)してください。<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip のバージョンと展開後のサイズを記載し、ファイル名、パス、ゲームデータは公開しないでください。
 
@@ -317,7 +323,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10</a> との互換性。 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 Home と Pro の標準サポートは 2025 年 10 月 14 日に終了しました。LTSC 版と拡張セキュリティ更新プログラムには別の日程が適用されます。互換性は OS のビルド、ドライバー、システムコンポーネントによって異なります。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 のすべてのバージョンを検証したわけではありません。</p>
 
-<p><strong>インターフェイスとゲーム。</strong> <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版には <picture><img src="../../../docs/marks/dotnet.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;.NET が含まれています。メニューの表示には <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2 Runtime</a> が必要です。ウィンドウが空白の場合はランタイムのインストール状態を確認し、必要に応じて <picture><img src="../../../docs/marks/microsoft.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Microsoft のインストーラーで修復してください。ゲームの描画には <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。更新版は GPU または PC のメーカーから入手してください。</p>
+<p>ポータブル版には <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> と <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> が含まれています。画面が真っ白な場合は、<code>App</code> フォルダーがあるか確認し、別のフォルダーにアーカイブを展開し直してください。ゲームには、グラフィックカードまたは PC のメーカーが提供する <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。</p>
 
 #### 初回設定とカスタマイズ
 
@@ -368,7 +374,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### ZIP、7z、RAR、PKG のインポート
 
-<p><strong>ランチャーの使い方。</strong> 「ゲームの準備」で「パッケージ」を選択します。このバージョンでは、ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR を展開する際に <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows にインストールされた <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>（<code>C:\Program Files\7-Zip\7z.exe</code>）を呼び出します。単体の PKG は ZIP にまとめず直接選べます。</p>
+<p>「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。</p>
 
 <p><strong>同じアーカイブにまとめられるもの。</strong> 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。ゲームがアーカイブ内の ZIP に入っている場合は、先にその ZIP を別途展開してください。</p>
 

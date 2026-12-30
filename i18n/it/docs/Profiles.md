@@ -63,6 +63,10 @@ Se manca un checkpoint salvato in precedenza, [proteggi il profilo originale](#p
 
 ## Trasferire il profilo su un altro PC
 
+**Versione portatile 0.0.1** · Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione.
+
+📦 [Installazione](Installation.md) · 🛟 [Aiuto per l’avvio](../SUPPORT.md)
+
 **Cosa abbiamo verificato.** Su un solo PC il launcher ha esportato un profilo di prova, rifiutato di sovrascrivere lo ZIP, importato il profilo come giocatore separato e mantenuto quel giocatore selezionato dopo il riavvio. Quando passi a un altro PC, [confronta salvataggi e trofei](#verificare-il-trasferimento) prima di eliminare il profilo originale.
 
 ### Sul PC di origine

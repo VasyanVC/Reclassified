@@ -170,6 +170,8 @@ Comprueba que coincida el ID del título o [busca tu idioma](docs/Editions.md#bu
 
 ## Primeros pasos
 
+📦 **[Versión portátil 0.0.1](docs/Installation.md#primer-inicio)** · Extrae todo el archivo en una carpeta con permisos de escritura. Abre <code>Reclassified.exe</code> junto a la carpeta <code>App</code>. El ZIP del código fuente de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> no incluye el lanzador.
+
 ### Configuración inicial en nueve pasos
 
 - **[1 · Crear perfil](../../docs/guide/es.md#inicio-y-personalización)**<br>Al abrir el lanzador por primera vez o crear un perfil, elige un avatar y el idioma del menú. Pulsa el icono del lápiz para cambiar el avatar. Tu apodo debe tener entre 10 y 24 caracteres sin espacios. Incluye al menos una mayúscula, un dígito y un signo. Solo se admiten letras (A–Z, a–z), dígitos (0–9) y estos signos (! ? . _ -). Elige un apodo que esté libre. Al comprobar si ya está en uso, el lanzador no distingue entre mayúsculas y minúsculas. Pulsa Siguiente para guardar tu perfil y continuar.

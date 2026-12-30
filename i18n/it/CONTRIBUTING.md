@@ -31,6 +31,10 @@ Nelle pull request relative alla documentazione usa link relativi, mantieni aggi
 
 ## Confermare un bug senza scrivere codice
 
+**Versione portatile 0.0.1** · Confronta il primo avvio in una nuova cartella con il secondo avvio con lo stesso profilo. Dopo il trasferimento verifica che la lingua, l’avatar e i progressi siano rimasti invariati.
+
+📦 [Installazione](docs/Installation.md) · 🛟 [Aiuto per l’avvio](SUPPORT.md)
+
 Parti dai [bug aperti](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Se hai accesso autorizzato a una build, verifica nella segnalazione originale quali edizione, versione e scena usare. Salta i passaggi che rischiano di causare la perdita di dati. Rispondi nella discussione originale indicando uno dei seguenti esiti.
 
 | Risultato | Cosa aggiungere |

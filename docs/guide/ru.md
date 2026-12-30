@@ -244,6 +244,10 @@
 
 ### Первый запуск и персонализация
 
+<p><strong>Переносимая сборка 0.0.1</strong> Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит лаунчер.</p>
+
+<p>Профили, сохранения, настройки, библиотека и кэш шейдеров по умолчанию находятся в папке <code>Data</code>. Перед переносом закройте игру и лаунчер. Скопируйте всю папку Reclassified и сохраните исходную копию, пока не проверите прогресс на новом месте.</p>
+
 <p><strong>1 · Создание профиля</strong> При первом запуске или создании профиля выберите аватар и язык меню. Нажмите на карандаш, чтобы сменить аватар. Для ника используйте от 10 до 24 символов без пробелов. Допустимы латинские буквы (A–Z, a–z), цифры (0–9) и знаки (! ? . _ -). Нужны хотя бы одна заглавная буква, одна цифра и один из этих знаков. Выберите свободный ник. При проверке занятости ника регистр букв не учитывается. Нажмите «Далее», чтобы сохранить профиль и продолжить.</p>
 
 <p><strong>2–6 · Экран → Графика → Звук → Управление → Интерфейс (HUD)</strong> Перемещайтесь между шагами кнопками «Назад» и «Далее». Если появится запрос, подтвердите сохранение нужных изменений. После сохранения ника можно закрыть лаунчер и продолжить с последнего сохранённого шага.</p>
@@ -302,9 +306,7 @@
 
 <p>Совместимость с <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a>. Стандартная поддержка <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> Home и Pro завершилась 14 октября 2025 года. У выпусков LTSC и программ расширенных обновлений свои сроки. Возможность запуска зависит от сборки ОС, драйверов и системных компонентов. Проверка всех выпусков <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> не проводилась.</p>
 
-<p>В сборку <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 включена среда <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET</a>. Для интерфейса отдельно требуется <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a>.</p>
-
-<p>Интерфейс и игра. Для отображения меню нужна среда <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Если окно пустое, проверьте её наличие и при необходимости восстановите через официальный установщик <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>. Для отрисовки игры нужен драйвер с поддержкой <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Скачивайте обновления с сайта производителя видеокарты или компьютера.</p>
+<p>В переносимую сборку входят <a href="https://dotnet.microsoft.com/"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Если окно пустое, проверьте, что папка <code>App</code> на месте, и повторно распакуйте архив в новую папку. Для игры нужен драйвер с поддержкой <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> от производителя видеокарты или компьютера.</p>
 
 <sub>См. также · <a href="#windows--какой-компьютер-выбрать">Windows — какой компьютер выбрать</a> · <a href="#подготовка-игры-и-проверка-версии">Подготовка игры</a> · <a href="#сертификаты-цифровая-подпись-и-проверка-файлов">Сертификаты, цифровая подпись и проверка файлов</a></sub>
 
@@ -364,7 +366,7 @@
 
 ### Импорт ZIP, 7z, RAR и PKG
 
-<p>Через лаунчер. В разделе «Подготовка игры» нажмите «Пакет». Для <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> и <a href="https://www.rarlab.com/">RAR</a> эта версия вызывает установленную в <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> программу <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> по пути C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a>. Файл PKG можно выбрать сразу, без упаковки в <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>.</p>
+<p>В разделе «Подготовка игры» нажмите «Пакет». Для архивов ZIP, 7z и RAR в переносимую сборку включён <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Файл PKG можно выбрать напрямую.</p>
 
 <p>Что можно объединять. Подготовьте архив одного издания. Внутри допускается одна основная игра и одно обновление либо один из этих компонентов. Лаунчер ищет пакеты PKG и каталоги со служебным файлом sce_sys/param.sfo. Если игра находится во вложенном <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>-архиве, сначала распакуйте его отдельно.</p>
 

@@ -23,6 +23,10 @@
 
 ## Fehler nach Symptom suchen
 
+**Portable Version 0.0.1** · Die portable Version enthält <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> und <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Bleibt das Fenster leer, prüfe, ob der Ordner <code>App</code> vorhanden ist, und entpacke das Archiv erneut in einen neuen Ordner. Das Spiel benötigt einen <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>-Treiber vom Hersteller deiner Grafikkarte oder deines PCs.
+
+📦 [Installation](docs/Installation.md) · 👤 [Profil übertragen](docs/Profiles.md)
+
 | Was ist schiefgegangen? | Erste Schritte |
 | --- | --- |
 | Ich kann „Spielen“ nicht auswählen | [Sperre prüfen](#warum-ist-die-schaltfläche-spielen-gesperrt) · [Import oder Firmware-Installation fehlgeschlagen](#probleme-bei-der-einrichtung-melden) |

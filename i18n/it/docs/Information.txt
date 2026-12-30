@@ -343,6 +343,15 @@ INIZIO
 
 11  Primo avvio e personalizzazione
 
+Versione portatile 0.0.1 Estrai l’intero archivio in una cartella con permessi di scrittura.
+Avvia Reclassified.exe accanto alla cartella App. Il file ZIP del codice sorgente su GitHub
+non contiene il launcher.
+
+Per impostazione predefinita, la cartella Data contiene profili, salvataggi, impostazioni,
+libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia
+l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi
+nella nuova posizione.
+
 1 · Crea profilo Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la
 lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve
 contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e
@@ -449,12 +458,9 @@ ottobre 2025. Le versioni LTSC e gli aggiornamenti di sicurezza estesi seguono c
 distinti. La compatibilità dipende dalla build del sistema operativo, dai driver e dai
 componenti di sistema. Non tutte le versioni di Windows 10 sono state provate.
 
-Il pacchetto per Windows x64 include .NET. L’interfaccia richiede WebView2 Runtime.
-
-Interfaccia e gioco. I menu richiedono Microsoft Edge WebView2 Runtime. Se la finestra rimane
-vuota, controlla l’installazione del runtime e, se necessario, riparala con il programma di
-installazione di Microsoft. Il motore grafico del gioco richiede un driver compatibile con
-Vulkan. Scarica gli aggiornamenti dal produttore della scheda video o del PC.
+La versione portatile include .NET e WebView2. Se la finestra rimane vuota, verifica che sia
+presente la cartella App ed estrai di nuovo l’archivio in un’altra cartella. Per il gioco
+serve un driver Vulkan fornito dal produttore della scheda video o del PC.
 
 Vedi anche · Guida all’hardware per Windows / Configura gioco / Certificati, firme digitali e
 verifica dei file
@@ -569,9 +575,8 @@ PKG / Download e installazione del software di sistema / Shader
 
 19  Importazione di ZIP, 7z, RAR e PKG
 
-Dal launcher. In «Configura gioco» scegli l’opzione per i pacchetti. Per ZIP, 7z e RAR questa
-versione usa 7-Zip installato in Windows nel percorso C:/Program Files/7-Zip/7z.exe. Puoi
-selezionare un PKG direttamente, senza inserirlo prima in uno ZIP.
+In «Configura gioco» scegli l’opzione per i pacchetti. La versione portatile include 7-Zip per
+gli archivi ZIP, 7z e RAR. Puoi selezionare direttamente un file PKG.
 
 Cosa puoi importare insieme. Usa una sola edizione per archivio. Puoi includere il gioco base
 con un aggiornamento, solo il gioco base o solo l’aggiornamento. Il sistema di importazione

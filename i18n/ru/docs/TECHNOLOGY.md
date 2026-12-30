@@ -40,6 +40,14 @@ flowchart TD
 
 ## Этапы запуска
 
+**📦 Переносимая сборка 0.0.1 · Версия для проверки**
+
+<a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> 159.0.4402.78 · <a href="https://www.python.org/"><picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> 3.15.2 · <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> 26.06
+
+В переносимую сборку входят <a href="https://dotnet.microsoft.com/"><picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> и <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Если окно пустое, проверьте, что папка <code>App</code> на месте, и повторно распакуйте архив в новую папку. Для игры нужен драйвер с поддержкой <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> от производителя видеокарты или компьютера.
+
+📦 [Порядок установки](Installation.md) · 👤 [Перенос профиля](Profiles.md) · 🛟 [Помощь при запуске](../SUPPORT.md)
+
 | Этап | Что происходит | Что проверить |
 | --- | --- | --- |
 | Сборка разработчика | Инструкции игры заранее преобразуют в код на C и компилируют вместе со средой выполнения. | [Компоненты сборки](Projects.md#что-использует-reclassified) |

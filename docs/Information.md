@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L662)</sub>
+<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L666)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L932)</sub>
+<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L936)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1038)</sub>
+<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1042)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1222)</sub>
+<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1226)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1306)</sub>
+<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1310)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1570)</sub>
+<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1574)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2104)</sub>
+<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2108)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

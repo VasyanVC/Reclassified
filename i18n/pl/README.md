@@ -170,6 +170,8 @@ Sprawdź identyfikator gry lub [wyszukaj swój język](docs/Editions.md#znajdź-
 
 ## Pierwsze kroki
 
+📦 **[Wersja przenośna 0.0.1](docs/Installation.md#pierwsze-uruchomienie)** · Rozpakuj całe archiwum do folderu, w którym możesz zapisywać pliki. Uruchom plik <code>Reclassified.exe</code> znajdujący się obok folderu <code>App</code>. Archiwum ZIP z kodem źródłowym na <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>ie nie zawiera launchera.
+
 ### Pierwsza konfiguracja w dziewięciu krokach
 
 - **[1 · Utwórz profil](../../docs/guide/pl.md#pierwsze-uruchomienie-i-personalizacja)**<br>Przy pierwszym uruchomieniu lub tworzeniu profilu wybierz awatar i język menu. Aby zmienić awatar, kliknij ikonę ołówka. Pseudonim musi mieć od 10 do 24 znaków bez spacji. Dozwolone są wyłącznie litery A–Z i a–z, cyfry 0–9 oraz symbole (! ? . _ -). Użyj co najmniej jednej wielkiej litery, jednej cyfry i jednego z tych symboli. Wybierz wolny pseudonim. Przy sprawdzaniu dostępności pseudonimu wielkość liter nie ma znaczenia. Wybierz „Dalej”, aby zapisać profil i kontynuować.

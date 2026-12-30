@@ -23,6 +23,10 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 ## Diagnostic par symptôme
 
+**Version portable 0.0.1** · La version portable inclut <a href="https://dotnet.microsoft.com/"><picture><img src="docs/../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> et <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. Si la fenêtre reste vide, vérifiez que le dossier <code>App</code> est présent et extrayez à nouveau l’archive dans un autre dossier. Le jeu nécessite un pilote <a href="https://www.vulkan.org/"><picture><img src="docs/../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> fourni par le fabricant de votre carte graphique ou de votre PC.
+
+📦 [Installation](docs/Installation.md) · 👤 [Transférer un profil](docs/Profiles.md)
+
 | Quel problème avez-vous rencontré ? | Premiers pas |
 | --- | --- |
 | Je ne peux pas sélectionner « Jouer » | [Comprendre le verrouillage](#pourquoi-le-bouton--jouer--est-il-verrouillé-) · [L’importation ou l’installation du micrologiciel a échoué](#signaler-un-problème-de-configuration) |

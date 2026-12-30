@@ -37,6 +37,10 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Pierwsze uruchomienie
 
+**Wersja przenośna 0.0.1** · Rozpakuj całe archiwum do folderu, w którym możesz zapisywać pliki. Uruchom plik <code>Reclassified.exe</code> znajdujący się obok folderu <code>App</code>. Archiwum ZIP z kodem źródłowym na <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>ie nie zawiera launchera.
+
+📦 [Instalacja](Installation.md) · 👤 [Przenoszenie profilu](Profiles.md) · 🛟 [Pomoc przy uruchamianiu](../SUPPORT.md)
+
 | Mam... | Pierwsze kroki | Następnie sprawdź |
 | --- | --- | --- |
 | **Kopia gry na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Wymagania](Installation.md#wymagania) · [Znajdź identyfikator gry](Installation.md#1-ustal-które-wydanie-gry-posiadasz) | [Języki gry](Editions.md#znajdź-język-gry) |

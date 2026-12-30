@@ -18,6 +18,10 @@
 
 ## 報告に含める情報
 
+**ポータブル版 0.0.1** · ビルド番号、<a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> のバージョン、ゲームのエディション、最後に成功した手順を記載してください。<code>Data</code> フォルダーには個人のプロフィール、セーブデータ、ゲームファイルが含まれる場合があるため、添付しないでください。
+
+📦 [インストール手順](docs/Installation.md) · 🛟 [起動時のトラブル対処](SUPPORT.md)
+
 🔒 リポジトリが非公開の間は、<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubの脆弱性の非公開報告フォームは利用できません。問題の詳細を明かさずに、非公開の連絡先を問い合わせることができます。
 
 > 脆弱性の悪用手順、キー、個人情報、ダンプ、ゲームファイル、ファームウェア、ログ全文は Issues や Discussions に投稿しないでください。

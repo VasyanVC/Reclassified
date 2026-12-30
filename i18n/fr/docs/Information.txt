@@ -349,6 +349,15 @@ PREMIERS PAS
 
 11  Premier lancement et personnalisation
 
+Version portable 0.0.1 Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez
+Reclassified.exe à côté du dossier App. Le fichier ZIP du code source disponible sur GitHub ne
+contient pas le lanceur.
+
+Par défaut, le dossier Data contient les profils, les sauvegardes, les paramètres, la
+bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez
+le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié
+votre progression au nouvel emplacement.
+
 1 · Créer un profil Au premier démarrage du lanceur ou à la création d’un profil, choisissez
 un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre
 pseudo doit comporter de 10 à 24 caractères sans espaces. Seuls les caractères A–Z, a–z, 0–9
@@ -456,12 +465,9 @@ fin le 14 octobre 2025. Les versions LTSC et les mises à jour de sécurité ét
 calendriers distincts. La compatibilité dépend du numéro de build de Windows, des pilotes et
 des composants système. Les tests ne couvrent pas toutes les versions de Windows 10.
 
-La version Windows x64 inclut .NET. L’interface nécessite aussi WebView2 Runtime.
-
-Interface et jeu. Les menus nécessitent Microsoft Edge WebView2 Runtime. Si la fenêtre reste
-vide, vérifiez ce composant et réparez-le si nécessaire avec le programme d’installation de
-Microsoft. Le rendu du jeu nécessite un pilote Vulkan. Téléchargez les mises à jour auprès du
-fabricant de la carte graphique ou du PC.
+La version portable inclut .NET et WebView2. Si la fenêtre reste vide, vérifiez que le dossier
+App est présent et extrayez à nouveau l’archive dans un autre dossier. Le jeu nécessite un
+pilote Vulkan fourni par le fabricant de votre carte graphique ou de votre PC.
 
 Voir aussi · Matériel pour Windows / Préparer le jeu / Certificats, signatures numériques et
 vérification des fichiers
@@ -470,7 +476,7 @@ vérification des fichiers
 
 Rôle de l’auteur. VasyanVC assure la maintenance de l’adaptation au jeu, de l’interface du
 lanceur et de l’intégration des paramètres Windows. Reclassified s’appuie sur Project Nativ.
-Chaque équipe décide quand publier ses versions.
+Les deux projets suivent des calendriers de publication indépendants.
 
 Différences de version. Les commandes, la disposition du HUD, les options graphiques et la
 préparation des données peuvent différer du jeu d’origine et des autres versions fondées sur
@@ -579,10 +585,9 @@ et PKG / Téléchargement et installation du logiciel système / Shaders
 
 19  Importer des fichiers ZIP, 7z, RAR et PKG
 
-Utilisation du lanceur. Dans « Préparer le jeu », choisissez l’option d’importation d’un
-paquet. Pour les formats ZIP, 7z et RAR, cette version utilise 7-Zip installé sous Windows à
-l’emplacement C:/Program Files/7-Zip/7z.exe. Vous pouvez sélectionner directement un fichier
-PKG sans le placer dans une archive ZIP.
+Dans « Préparer le jeu », choisissez l’option d’importation d’un paquet. La version portable
+inclut 7-Zip pour les archives ZIP, 7z et RAR. Vous pouvez sélectionner directement un fichier
+PKG.
 
 Combinaisons possibles. Utilisez une seule édition par archive. Incluez un jeu de base et une
 mise à jour ou un seul des deux. Le lanceur recherche les fichiers PKG et les dossiers

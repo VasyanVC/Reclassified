@@ -31,6 +31,10 @@ Si propones cambios en la documentación mediante una pull request, usa enlaces 
 
 ## Confirmar un error sin escribir código
 
+**Versión portátil 0.0.1** · Compara el primer inicio en una carpeta nueva con el segundo inicio usando el mismo perfil. Tras el traslado, comprueba que se conserven el idioma, el avatar y el progreso.
+
+📦 [Instalación](docs/Installation.md) · 🛟 [Ayuda con el inicio](SUPPORT.md)
+
 Empieza por los [errores abiertos](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+label%3Abug). Si tienes acceso autorizado a una versión, consulta el informe original para identificar la edición, la versión y la escena exactas. Omite cualquier paso que pueda provocar una pérdida de datos. Responde en el hilo original con uno de estos resultados.
 
 | Resultado | Qué añadir |

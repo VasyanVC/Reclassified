@@ -37,6 +37,10 @@
 
 ## Первый запуск
 
+**Переносимая сборка 0.0.1** · Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит лаунчер.
+
+📦 [Порядок установки](Installation.md) · 👤 [Перенос профиля](Profiles.md) · 🛟 [Помощь при запуске](../SUPPORT.md)
+
 | У меня есть… | С чего начать | Что проверить |
 | --- | --- | --- |
 | **Копия для <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita** | [Требования](Installation.md#требования) · [Найти код игры](Installation.md#1-определите-своё-издание) | [Языки игры](Editions.md#найти-издание-по-языку-игры) |

@@ -23,6 +23,10 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## Troubleshoot by symptom
 
+**Portable build 0.0.1** · The portable build includes <a href="https://dotnet.microsoft.com/"><picture><img src="docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a>. If the window is blank, check that the <code>App</code> folder is present and extract the archive again to a new folder. The game requires a <a href="https://www.vulkan.org/"><picture><img src="docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver from your GPU or PC manufacturer.
+
+📦 [Installation steps](docs/Installation.md) · 👤 [Transfer a profile](docs/Profiles.md)
+
 | What went wrong? | Start here |
 | --- | --- |
 | I can’t select Play | [Check the lock](#why-is-play-locked) · [Import or firmware failed](#setup-reports) |

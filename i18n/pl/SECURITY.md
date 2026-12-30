@@ -18,6 +18,10 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Co uwzględnić
 
+**Wersja przenośna 0.0.1** · Podaj numer kompilacji, wersję systemu <a href="https://www.microsoft.com/windows/"><picture><img src="docs/../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>, wydanie gry i ostatni krok zakończony powodzeniem. Nie dołączaj folderu <code>Data</code>. Może zawierać prywatne profile, zapisy i pliki gry.
+
+📦 [Instalacja](docs/Installation.md) · 🛟 [Pomoc przy uruchamianiu](SUPPORT.md)
+
 🔒 Formularz poufnego zgłaszania luk w serwisie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub jest niedostępny, dopóki repozytorium pozostaje prywatne. Możesz poprosić o prywatny kanał kontaktu bez ujawniania szczegółów.
 
 > W sekcjach Issues i Discussions nie publikuj szczegółów wykorzystania podatności, kluczy, danych osobowych, zrzutów pamięci, plików gry, oprogramowania układowego ani pełnych dzienników.

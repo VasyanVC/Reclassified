@@ -37,7 +37,7 @@
 
 - **フォルダー** — `sce_sys` が直下にあるゲームフォルダーを選びます。フォルダー構成は変えず、更新データは別のフォルダーに保存してください。
 - **PKG** — 「パッケージ」を選ぶと、対応する PKG ファイルをインポートできます。本編と対応する更新データは、どちらを先に選んでも構いません。ランチャーは本編をインストールしてから更新データを適用します。PKG を ZIP にまとめる必要はありません。
-- **アーカイブ** — このビルドでは ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR の展開に <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip（`C:/Program Files/7-Zip/7z.exe`）を使用します。アーカイブはエディションごとに分けてください。上限は 1 アーカイブあたり 50,000 項目、展開後の合計サイズは 8 GiB です。ライブラリ用の空き容量とは別に、一時ドライブに展開後のサイズと追加の 256 MiB を確保してください。入れ子のアーカイブはインポート前に個別に展開します。展開処理の制限時間は 5 分です。
+- **アーカイブ** — 「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。 アーカイブはエディションごとに分けてください。上限は 1 アーカイブあたり 50,000 項目、展開後の合計サイズは 8 GiB です。ライブラリ用の空き容量とは別に、一時ドライブに展開後のサイズと追加の 256 MiB を確保してください。入れ子のアーカイブはインポート前に個別に展開します。展開処理の制限時間は 5 分です。
 
 コンテンツ管理のバックアップは復元用です。更新データだけでは本編の代わりになりません。[対応するフォルダー構成を確認](Installation.md#2-個人用のコピーを作成する)してください。
 

@@ -244,6 +244,10 @@
 
 ### 初回設定とカスタマイズ
 
+<p><strong>ポータブル版 0.0.1</strong> 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。</p>
+
+<p>既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。</p>
+
 <p><strong>1 · プロフィール作成</strong> 初回起動時やプロフィールの作成時に、アバターとメニューの言語を選んでください。鉛筆のアイコンからアバターを変更できます。ニックネームはスペースを入れずに 10～24 文字で入力します。使えるのは半角の英字（A–Z、a–z）、数字（0–9）、記号（! ? . _ -）のみです。英大文字、数字、記号をそれぞれ 1 文字以上含めてください。まだ使われていないニックネームを選んでください。重複の確認では英字の大文字と小文字を区別しません。「次へ」を選ぶとプロフィールが保存され、次のステップに進みます。</p>
 
 <p><strong>2–6 · 画面 → グラフィック → サウンド → 操作 → インターフェース (HUD)</strong> 「戻る」と「次へ」でステップを移動できます。保存の確認が表示されたら、残したい変更を保存してください。ニックネームの保存後はランチャーを閉じても、最後に保存したステップから再開できます。</p>
@@ -302,9 +306,7 @@
 
 <p><a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> との互換性。 <a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> Home と Pro の標準サポートは 2025 年 10 月 14 日に終了しました。LTSC 版と拡張セキュリティ更新プログラムには別の日程が適用されます。互換性は OS のビルド、ドライバー、システムコンポーネントによって異なります。<a href="https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025">Windows 10</a> のすべてのバージョンを検証したわけではありません。</p>
 
-<p><a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 版には <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET</a> が含まれます。画面表示には別途 <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> が必要です。</p>
-
-<p>インターフェイスとゲーム。 メニューの表示には <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a> が必要です。ウィンドウが空白の場合はインストール状態を確認し、必要に応じて <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a> のインストーラーで修復してください。ゲームの描画には <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。更新版は GPU または PC のメーカーから入手してください。</p>
+<p>ポータブル版には <a href="https://dotnet.microsoft.com/"><picture><img src="../marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET</a> と <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> が含まれています。画面が真っ白な場合は、<code>App</code> フォルダーがあるか確認し、別のフォルダーにアーカイブを展開し直してください。ゲームには、グラフィックカードまたは PC のメーカーが提供する <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> 対応ドライバーが必要です。</p>
 
 <sub>関連項目 · <a href="#windows-のハードウェア">Windows のハードウェア</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a></sub>
 
@@ -364,7 +366,7 @@
 
 ### ZIP、7z、RAR、PKG のインポート
 
-<p>ランチャーの使い方。 「ゲームの準備」で「パッケージ」を選択します。このバージョンでは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>、<a href="https://www.7-zip.org/7z.html">7z</a>、<a href="https://www.rarlab.com/">RAR</a> の展開に <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> にインストールされた <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>（C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a>） を使用します。PKG ファイルは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に圧縮せず、そのまま選択できます。</p>
+<p>「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。</p>
 
 <p>同じアーカイブにまとめられるもの。 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。ゲームがアーカイブ内の <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に入っている場合は、先にその <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> を別途展開してください。</p>
 
