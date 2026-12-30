@@ -110,7 +110,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 <p><strong>Project Creator</strong> — I define the project vision and decide which original features to preserve on PC.</p>
 
-<p><strong>Game Producer</strong> — I plan milestones, prioritize player feedback and decide which changes go into each update.</p>
+<p><strong>Game Producer</strong> — I plan milestones, set priorities based on player feedback and decide which changes go into each update.</p>
 
 <p><strong>Visual Designer</strong> — I design the visual identity, logos, typography and window animations.</p>
 
@@ -177,7 +177,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 <p><strong>Distribution terms.</strong> Each component’s license governs its use, modification and distribution. The decision to distribute <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified at no charge places no additional restrictions on rights granted under those licenses.</p>
 
-<p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> hashes. Renaming another title cannot change those hashes. Mismatches block launch.</p>
+<p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> hashes. Renaming another game’s folder won’t change those hashes. Mismatches block launch.</p>
 
 #### Project maintenance and updates
 
@@ -191,7 +191,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 <p>Support is optional. Visit <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> in your browser to subscribe or make a one-time contribution. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>. Before contributing, check that the creator is <a href="https://boosty.to/vasyanvc"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
-<p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p>
+<p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Contributing does not grant rights to the game, priority support or a guarantee that a feature will be added.</p>
 
 <p><strong>Payments.</strong> The launcher does not accept payments or request payment details. Check the recipient, fees, refund rules and privacy terms of the payment service before transferring funds. No charitable status or tax benefit is promised. Legal treatment depends on the circumstances and applicable law.</p>
 </details>

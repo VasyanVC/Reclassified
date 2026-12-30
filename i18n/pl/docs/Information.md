@@ -33,7 +33,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Zgodność i wydajność
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L116)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L117)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -46,7 +46,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Konfiguracja i uruchomienie
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L238)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L240)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L573)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L575)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L848)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L854)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L960)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L966)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1150)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1157)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1246)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1253)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1531)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1539)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2096)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2106)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

@@ -152,11 +152,11 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 <p>Sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita, le jeu utilise l’écran, les touches et les surfaces tactiles de la console. Sur PC, les indications s’adaptent au périphérique utilisé et à vos affectations.</p>
 
-<p>Les profils conservent vos préférences. La superposition donne accès aux réglages en jeu. L’échelle du HUD, le champ de vision et la correction des couleurs modifient l’affichage. Les missions disponibles dépendent de la version du jeu.</p>
+<p>Les profils conservent vos préférences. La superposition permet d’en modifier certaines en cours de partie. L’échelle du HUD, le champ de vision et la correction des couleurs modifient l’affichage. Les missions disponibles dépendent de la version du jeu.</p>
 
 #### Avant le premier lancement
 
-<p>Créez un profil, vérifiez la langue du menu et ouvrez « Préparer le jeu ». Comparez le code régional à celui de votre exemplaire avant de choisir la langue du jeu.</p>
+<p>Créez un profil, vérifiez la langue du menu et ouvrez « Préparer le jeu ». Si plusieurs éditions sont disponibles, comparez le code régional à celui de votre exemplaire avant de choisir la langue du jeu.</p>
 
 <p>Vérifiez séparément les fichiers du jeu et le logiciel système. En cas d’échec, sélectionnez les bons fichiers dans la fiche correspondante et relancez la vérification. Vérifiez ensuite que les shaders sont prêts.</p>
 </details>
@@ -173,11 +173,11 @@ La version actuelle permet de jouer en local. Le [multijoueur](ROADMAP.md#multij
 
 #### Les étapes de la recompilation statique
 
-<p>L’analyseur repère les limites des fonctions et les branchements entre elles. Le processeur de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita prend en charge deux jeux d’instructions, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> et Thumb. Pour décoder une instruction, il faut connaître son adresse et le mode d’exécution.</p>
+<p>L’analyseur repère les limites des fonctions et les branchements entre elles. Le processeur de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita prend en charge deux modes d’encodage des instructions, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> et Thumb. Pour décoder une instruction, il faut connaître son adresse et le mode d’exécution.</p>
 
 <p>Le recompilateur décrit en C l’effet des instructions sur les registres, les indicateurs et les branchements. Par exemple, il conserve le lien entre un branchement conditionnel et les indicateurs définis par l’opération précédente. Cette traduction du code machine ne restitue ni les noms de variables ni les commentaires des auteurs.</p>
 
-<p>Le compilateur du PC compile à l’avance ce code C et l’environnement d’exécution pour produire un programme x64. C’est pourquoi on parle de recompilation « statique ». Le jeu n’a plus à retraduire toutes les fonctions à chaque lancement. La préparation des shaders du GPU est une étape distincte.</p>
+<p>Le compilateur du PC produit à l’avance un programme x64 à partir de ce code C et de l’environnement d’exécution. C’est pourquoi on parle de recompilation « statique ». Le jeu n’a plus à retraduire toutes les fonctions à chaque lancement. La préparation des shaders du GPU est une étape distincte.</p>
 
 #### Mémoire, appels système et compatibilité
 
@@ -191,7 +191,7 @@ La version actuelle permet de jouer en local. Le [multijoueur](ROADMAP.md#multij
 
 <p>La logique du jeu détermine ce qu’il faut afficher. Le système de rendu traite les commandes <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM et prépare les ressources du GPU. Les shaders effectuent certains calculs, comme la transformation des sommets et la détermination de la couleur des pixels.</p>
 
-<p>Le cache permet de réutiliser les résultats déjà préparés. Si vous changez de carte graphique ou de pilote, vérifiez l’état du cache dans le lanceur. Devoir préparer à nouveau les shaders ne signifie pas que vos sauvegardes sont perdues.</p>
+<p>Le cache permet au jeu de réutiliser les données déjà préparées. Si vous changez de carte graphique ou de pilote, vérifiez dans le lanceur si les shaders sont prêts. Leur préparation ne supprime pas vos sauvegardes.</p>
 </details>
 
 <details open><summary><strong>🎨 Traduction du code <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM, préparation des shaders et cache</strong></summary>
@@ -200,7 +200,7 @@ La version actuelle permet de jouer en local. Le [multijoueur](ROADMAP.md#multij
 
 <p>La rétro-ingénierie étudie les échanges entre un programme et son environnement d’exécution. Pour prendre en charge une manette, il faut par exemple savoir quand le jeu lit les entrées, dans quel ordre il reçoit l’état des boutons et comment il interprète la plage de valeurs de chaque axe.</p>
 
-<p>La décompilation traduit les instructions machine en langage de haut niveau. Les noms de variables, les commentaires et la structure du projet d’origine peuvent se perdre. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ne demande pas les fichiers sources du studio, ne les modifie pas et ne les distribue pas.</p>
+<p>La décompilation traduit les instructions machine en langage de haut niveau. Les noms de variables, les commentaires et la structure du projet d’origine peuvent se perdre. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified n’a pas besoin des fichiers sources du studio, ne les modifie pas et ne les distribue pas.</p>
 
 <p>La version actuelle de <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified pour Windows traduit à l’avance les instructions <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> en C et compile le résultat pour x64. Le code obtenu reproduit la logique du jeu. Même si le paquet ne contient pas le projet source du studio, les droits de reproduction, d’adaptation et de distribution de ce code doivent être examinés séparément.</p>
 

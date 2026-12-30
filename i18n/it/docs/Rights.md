@@ -172,7 +172,7 @@ Queste note descrivono la build interna e i piani per le versioni future. I rife
 
 <p><strong>Prima di avviare il gioco.</strong> Usa i materiali solo nei modi consentiti dai tuoi diritti. Le condizioni possono variare in base al territorio, all’edizione e all’aggiornamento. Questa applicazione non ti autorizza ad aggirare i controlli di accesso, ottenere dati di altri utenti o condividere file protetti.</p>
 
-<p><strong>Compatibilità.</strong> Nei limiti consentiti dalla legge, il software viene fornito così com’è. Non si garantiscono il funzionamento senza errori, la compatibilità con ogni versione del gioco, driver o dispositivo né la conservazione dei progressi tra una versione e l’altra.</p>
+<p><strong>Compatibilità.</strong> Nei limiti consentiti dalla legge, il software viene fornito così com’è. Non si garantiscono il funzionamento senza errori, la compatibilità con tutte le versioni del gioco, con tutti i driver e con tutti i dispositivi né la conservazione dei progressi tra una versione e l’altra.</p>
 
 <p><strong>Responsabilità.</strong> Nei limiti consentiti dalla legge applicabile, l’autore declina ogni responsabilità per la perdita di dati e gli altri danni derivanti dall’uso del programma. Restano in vigore tutti i diritti e le garanzie a cui non si può rinunciare per accordo tra le parti.</p>
 
@@ -191,7 +191,7 @@ Queste note descrivono la build interna e i piani per le versioni future. I rife
 
 #### Interoperabilità e limiti di utilizzo del codice
 
-<p>Il progetto è portato avanti su base volontaria e senza scopo di lucro. L’autore offre gratuitamente il launcher, gli aggiornamenti e le mod che crea. Le donazioni non danno accesso esclusivo. Ogni utente deve procurarsi separatamente e in modo lecito il gioco, le patch e il software di sistema della console.</p>
+<p>Il progetto è portato avanti su base volontaria e senza scopo di lucro. L’autore non richiede alcun pagamento per il launcher, gli aggiornamenti o le mod di sua creazione. Le donazioni non danno accesso esclusivo. Ogni utente deve procurarsi separatamente e in modo lecito il gioco, le patch e il software di sistema della console.</p>
 
 <p><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia. L’<picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;art. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/">1280</a> del Codice civile russo distingue lo studio del funzionamento di un programma durante l’uso consentito dalla decompilazione. Per quest’ultima, il paragrafo 3 richiede il legittimo possesso di una copia e la necessità della decompilazione per l’interoperabilità di un programma sviluppato in modo indipendente. Le informazioni necessarie non devono essere state disponibili da altre fonti. L’analisi è limitata alle parti di codice necessarie.</p>
 
@@ -211,7 +211,7 @@ Queste note descrivono la build interna e i piani per le versioni future. I rife
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lexmark International v. Static Control Components</a>, 387 F.3d 522 (<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US, 2004). La Corte d’appello del Sesto Circuito ha annullato un provvedimento cautelare e rinviato la causa al giudice di merito. Nel valutare un programma per cartucce di toner ha esaminato i vincoli tecnici che limitavano le scelte di implementazione. Il caso mostra l’utilità di documentare separatamente i requisiti di compatibilità e le ragioni delle singole scelte di programmazione.</p>
 
-<p><strong>Valutazione di una build specifica.</strong> Distingui il codice del runtime scritto in modo indipendente, le istruzioni tradotte e le risorse del gioco. Richiedere una copia di proprietà dell’utente non risolve la questione dei diritti sui file già inclusi nel pacchetto. Documenta contenuto, provenienza e titolo per la distribuzione di ogni versione. L’accesso gratuito e l’attribuzione non sostituiscono le autorizzazioni necessarie.</p>
+<p><strong>Valutazione di una build specifica.</strong> Distingui il codice del runtime scritto in modo indipendente, le istruzioni tradotte e le risorse del gioco. Richiedere all’utente una copia del gioco di sua proprietà non risolve la questione dei diritti sui file già inclusi nel pacchetto. Documenta contenuto, provenienza e titolo per la distribuzione di ogni versione. L’accesso gratuito e l’attribuzione non sostituiscono le autorizzazioni necessarie.</p>
 </details>
 
 <details open><summary><strong>📚 Norme e decisioni giudiziarie citate nel launcher</strong></summary>

@@ -25,8 +25,8 @@ Me formé en economía y finanzas. Quiero que todos puedan jugar a sus juegos fa
 cual sea la plataforma original. Por eso apoyo el desarrollo abierto que ayuda a mantenerlos
 accesibles.
 
-Respeto los derechos de autor y creo que siempre deben respetarse. Para mí, eso significa
-utilizar los materiales legalmente, dar crédito a sus autores y cumplir las condiciones de las
+Defiendo el respeto a los derechos de autor en todo momento. Para mí, eso significa utilizar
+los materiales legalmente, dar crédito a sus autores y cumplir las condiciones de las
 licencias. Facilitar el acceso a los juegos nunca justifica vulnerar los derechos de sus
 creadores.
 
@@ -38,10 +38,11 @@ resultados y decido qué cambios incorporar.
 
 Herramientas de IA GLM (ZCode) · DeepSeek (OpenCode) · ChatGPT (Codex)
 
-El juego no está incluido. Necesitas los archivos de tu copia adquirida legalmente y el
-software oficial del sistema PS Vita de Sony sin modificar. El lanzador solo admite la versión
-3.74 por ahora. Para jugar basta con la versión 1.00 del juego. Para entrenar necesitas la
-actualización 1.02 de la misma región. No se admiten otros juegos.
+El juego no está incluido. Necesitas los archivos de una copia del juego que hayas comprado
+legalmente y el software oficial del sistema PS Vita distribuido por Sony, sin modificar. Por
+ahora, el lanzador solo admite la versión 3.74. Para jugar sin usar el modo de entrenamiento
+basta con la versión 1.00 del juego. Para entrenar necesitas la actualización 1.02 de la misma
+región. No se admiten otros juegos.
 
 Juego original para PlayStation® Vita © 2012 Activision Publishing, Inc.
 
@@ -56,8 +57,8 @@ HUD
 
 Juego y proyecto · Superposición / Perfiles / Trofeos / Trucos / Actualizaciones / Autor
 
-Solución de problemas · Jugar no está disponible / Error al importar / Falta un idioma / No se
-abre la superposición / Tirones / Informar de un error
+Solución de problemas · «Jugar» no está disponible / Error al importar / Falta un idioma / No
+se abre la superposición / Tirones / Informar de un error
 
 === Resumen y primeros pasos ===
 
@@ -114,8 +115,9 @@ el límite de FPS y el momento en que se produce el tirón. Comprueba si ocurre 
 vez o en cada repetición.
 
 Al informar de un error, indica la versión del lanzador, el ID del título y la versión del
-juego. Describe los pasos, el resultado esperado y lo que ocurrió. Comprueba si se repite al
-reiniciar. No adjuntes partidas, archivos de perfil ni archivos del juego.
+juego. Describe los pasos, el resultado esperado y lo que ocurrió. Si puedes hacerlo sin
+riesgo de perder datos, comprueba si el problema se repite después de reiniciar. No adjuntes
+partidas guardadas, archivos de perfil ni archivos del juego.
 
 Véase también · Rendimiento y tiempo por fotograma / Supervisión e interpretación de métricas
 / Contenido de un archivo de perfil / Informes, vídeos y complementos / Datos, privacidad y
@@ -133,12 +135,12 @@ rendimiento, la estabilidad, el lanzador y su interfaz.
 En la primera fase prevemos desarrollar mods en paralelo con las versiones para Linux x86‑64 y
 Android.
 
-La siguiente fase combinará la versión para macOS con la integración de Vita Sync. Después
-prevemos adaptar el juego a la Nintendo Switch original. Más adelante podríamos considerar una
-versión para Wii U.
+En la siguiente fase tenemos previsto desarrollar la versión para macOS e integrar Vita Sync.
+Después prevemos adaptar el juego a la Nintendo Switch original. Más adelante podríamos
+considerar una versión para Wii U.
 
-El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de las
-versiones para Linux y Android y de los mods, o durante la fase de macOS. Aún no hay fecha.
+El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los
+mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay fecha.
 
 Cada plataforma necesita su propia compilación. Cuando esté disponible, comprueba el sistema
 operativo, la arquitectura y la versión en GitHub Releases del repositorio de Reclassified.
@@ -153,9 +155,9 @@ Silicon / Nintendo Switch de primera generación
 06  Guía de hardware para Windows Versión actual
 
 Se recomienda Windows 11 x64. Para Windows 10 x64, el objetivo de compatibilidad es la versión
-22H2. Comprueba el controlador compatible con Vulkan y Microsoft Edge WebView2 Runtime. Abrir
-el menú solo confirma que funciona la interfaz del lanzador. Comprueba por separado cómo se
-renderiza el juego.
+22H2. Comprueba que el controlador gráfico sea compatible con Vulkan y que tengas instalado
+Microsoft Edge WebView2 Runtime. Abrir el menú solo confirma que funciona la interfaz del
+lanzador. Comprueba por separado cómo se renderiza el juego.
 
 Está previsto probar el juego con 8 GB de RAM. Aún no se ha confirmado que el rendimiento sea
 estable con esa capacidad. La memoria de vídeo se cuenta aparte.
@@ -231,8 +233,8 @@ estática / Derechos de adaptación y distribución
 10  Nintendo Switch de primera generación Previsto
 
 Después de la fase de macOS, prevemos adaptar el juego a la Nintendo Switch original. Aún no
-hay una versión disponible para la consola. Tras las pruebas se definirán los objetivos de
-software del sistema, almacenamiento y FPS.
+hay una versión disponible para la consola. Después de las pruebas se definirán los requisitos
+de software del sistema y de almacenamiento, así como el objetivo de FPS.
 
 Primero hay que evaluar los límites de memoria, los gráficos y los controles. Después se
 probarán los modos portátil y TV. Se desconoce si el juego será compatible.
@@ -330,8 +332,8 @@ El paquete para Windows x64 incluye .NET. La interfaz requiere WebView2 Runtime.
 Interfaz y juego. Los menús requieren Microsoft Edge WebView2 Runtime. Si la ventana aparece
 en blanco, comprueba la instalación de este componente y, si es necesario, repárala con el
 instalador de Microsoft. El motor gráfico del juego necesita un controlador compatible con
-Vulkan. Obtén las actualizaciones del controlador del fabricante de la tarjeta gráfica o del
-PC.
+Vulkan. Descarga las actualizaciones del controlador desde el sitio del fabricante de la
+tarjeta gráfica o del PC.
 
 Véase también · Guía de hardware para Windows / Preparar juego / Certificados, firmas
 digitales y verificación de archivos
@@ -373,8 +375,8 @@ de la copia ni otorga derechos de uso. Abre «Base de datos» para localizar los
 origen y los preparados.
 
 Partidas guardadas. Crea un perfil o importa tu propio archivo de perfil. Haz una copia de
-seguridad de tu progreso antes de importar datos o restablecerlo. Guarda el juego original,
-las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.
+seguridad de tu progreso antes de importar datos o restablecer el progreso. Guarda el juego
+original, las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.
 
 Véase también · Preparar juego / Descarga e instalación del software del sistema / Importar
 archivos ZIP, 7z, RAR y PKG
@@ -392,15 +394,15 @@ con nombre se crean por separado.
 
 En la pantalla de inicio, selecciona el disco para pausar o reanudar la música. Si la pista no
 se carga, vuelve a seleccionar el disco. Arrastra el puntero o el dedo sobre la onda de audio
-para cambiar de posición. Selecciona la barra de reproducción y usa las flechas izquierda y
-derecha para retroceder o avanzar un segundo por pulsación. Con el mando, selecciona la barra,
-confirma y pulsa izquierda o derecha en la cruceta. Para salir de este modo, vuelve a
-confirmar o pulsa el botón de volver.
+para cambiar de posición. Con el botón del disco seleccionado, pulsa Tab para pasar a la barra
+de reproducción. Usa las flechas izquierda y derecha para retroceder o avanzar un segundo por
+pulsación. Con el mando, selecciona la barra, confirma y pulsa izquierda o derecha en la
+cruceta. Para salir de este modo, vuelve a confirmar o pulsa el botón de volver.
 
 Enlaces y disponibilidad. Los tres códigos QR de la parte superior abren el perfil de VasyanVC
 en GitHub, el repositorio de Reclassified y la página del autor en Boosty. El menú principal
-incluye un enlace a Project Nativ. Mods y Native Sync aún no están disponibles. La integración
-con Vita Sync está prevista para la fase de macOS.
+incluye un enlace a Project Nativ. Las opciones «Modificaciones» y «Native Sync» aún no están
+disponibles. La integración con Vita Sync está prevista para la fase de macOS.
 
 Véase también · Inicio y personalización / Abrir la superposición y cambiar su tamaño /
 Actualizaciones
@@ -430,7 +432,7 @@ al juego base.
 
 Si la verificación falla. Comprueba que puedas acceder a la carpeta, que haya espacio libre en
 la unidad y que la versión del paquete sea la correcta. Haz una copia de seguridad de tu
-progreso antes de volver a importar. No mezcles archivos de instalaciones ajenas.
+progreso antes de volver a importar. No mezcles archivos de distintas instalaciones.
 
 PCSE00097 — Inglés PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
@@ -496,9 +498,9 @@ Tras la instalación, el lanzador comprueba tres archivos de sistema necesarios.
 existe pero el software sigue apareciendo como no instalado, vuelve a descargar la
 actualización desde el sitio de Sony o elige el archivo PUP original. No borres la carpeta.
 
-Actualizaciones separadas. El software del sistema y las actualizaciones del juego tienen
-funciones distintas. Instalar uno no actualiza el otro. La descarga del software del sistema
-no incluye niveles, partidas guardadas ni la actualización del juego.
+Actualizaciones separadas. La actualización del software del sistema y la del juego cumplen
+funciones distintas. Instalar una no instala la otra. La descarga del software del sistema no
+incluye niveles, partidas guardadas ni la actualización del juego.
 
 Véase también · Preparar juego / Actualizaciones
 
@@ -530,8 +532,8 @@ carpeta.
 
 Escritura en disco. La importación, la extracción, la preparación, los cambios de ajustes y
 las partidas crean o actualizan archivos locales. Guarda copias independientes de la imagen
-original y de la actualización del sistema. No consideres la biblioteca de trabajo un archivo
-que se conserva sin cambios.
+original y de la actualización del sistema. El contenido de la biblioteca de trabajo puede
+cambiar.
 
 Antes de mover archivos. Cierra el juego y espera a que terminen las operaciones con archivos.
 Exporta por separado los perfiles que necesites. Tras el traslado, comprueba que se detecte la
@@ -773,8 +775,9 @@ entrada / Mandos / Interfaz (HUD)
 32  Mando, palancas, movimiento y vibración
 
 Distribución. Gaming Station, Play Box y Portable Console cambian los símbolos de los botones.
-El color seleccionado indica la conexión y las funciones disponibles. Al pulsar un botón se
-resaltan las acciones asignadas. El diagrama muestra el movimiento de las palancas.
+Los indicadores de conexión y de funciones disponibles usan el color de la distribución
+elegida. Al pulsar un botón se resaltan las acciones asignadas. El diagrama muestra el
+movimiento de las palancas.
 
 Información del dispositivo. Para seleccionar el mando activo, el lanzador usa SDL para leer
 su ID, familia y tipo de conexión y comprobar si admite vibración y giroscopio. Los
@@ -794,9 +797,9 @@ Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Cont
 Controller.
 
 Los nombres identifican familias de distribuciones de botones. Los ejes, los botones y los
-sensores disponibles dependen de lo que detecten Windows y SDL. Wii U requiere un controlador
-o adaptador compatible. Un solo Joy-Con carece de una segunda palanca. Usa un par que el
-sistema reconozca como un único mando.
+sensores disponibles dependen de lo que detecten Windows y SDL. Para usar el Wii U Pro
+Controller necesitas un controlador o un adaptador compatible. Un solo Joy-Con carece de una
+segunda palanca. Usa un par que el sistema reconozca como un único mando.
 
 Véase también · Acciones, asignaciones e iconos / Controles / Atajo de la superposición y
 dispositivo de entrada
@@ -834,9 +837,9 @@ Indicaciones. El icono de cada acción refleja la asignación actual. Para coloc
 el grupo correspondiente del HUD. Al cambiar la escala, deja espacio para nombres largos,
 números y símbolos de teclas. Prueba la distribución en distintos modos de juego.
 
-Elementos transitorios. Los cambios de equipo, los avisos y las interacciones dependen de lo
-que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca el
-evento correspondiente. El editor puede mantener una muestra visible para que la coloques.
+Elementos transitorios. Los cambios de equipamiento, los avisos y las interacciones dependen
+de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca
+el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.
 
 Vídeos. Mantén pulsado el botón indicado hasta que se complete el contorno. Si lo sueltas
 antes, se cancela la acción.
@@ -869,8 +872,8 @@ pequeños ajustes y compara el mismo evento. Vuelve a comprobar la sincronizaci�
 dispositivo de salida.
 
 La música del lanzador tiene su propio volumen. Pulsa el disco para pausar o reanudar la
-reproducción. El altavoz silencia la música sin pausarla. Ajusta el volumen con el deslizador
-o la rueda sobre el control.
+reproducción. El altavoz silencia la música sin pausarla. Para ajustar el volumen, arrastra el
+deslizador o sitúa el puntero sobre el control y gira la rueda del ratón.
 
 Véase también · Pantalla, audio y supervisión durante la partida / Guardar, cancelar y
 restablecer
@@ -1019,7 +1022,8 @@ importarla, comprueba tus partidas guardadas y preajustes.
 
 Restablecimiento y eliminación. Al restablecer el progreso se borran los resultados del juego
 y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil
-seleccionado, se borrará todo su contenido. Crea otro perfil antes de eliminar el último.
+seleccionado, se borrará todo su contenido. Si solo tienes un perfil, no podrás eliminarlo
+hasta que crees otro.
 
 Véase también · Inicio y personalización / Contenido de un archivo de perfil / Qué ocurre al
 restablecer el progreso
@@ -1183,7 +1187,7 @@ perfil. Al iniciar el juego, el entorno de ejecución aplica esos ajustes para c
 comportamiento. El efecto puede variar según el modo y según si la escena usa la mecánica
 correspondiente.
 
-Práctica y partida normal. Para entrenar en la versión 1.02, activa los modificadores de
+Práctica y partida normal. Para entrenar en la versión 1.02, activa al menos un modificador de
 combate en Trucos y pulsa Jugar en el menú principal. Las partidas y los trofeos de
 entrenamiento se guardan por separado. Para volver al juego normal, sal de la sesión,
 desactiva todos los modificadores de combate, incluida la invulnerabilidad de los aliados, y
@@ -1200,8 +1204,8 @@ Project Creator · VasyanVC
 Defino la visión del proyecto y decido qué funciones originales conservar en PC.
 
 Game Producer · VasyanVC
-Planifico las etapas del proyecto, priorizo las sugerencias de los jugadores y decido qué
-cambios incluir en cada actualización.
+Planifico las etapas del proyecto, establezco prioridades a partir de los comentarios de los
+jugadores y decido qué cambios incluir en cada actualización.
 
 Visual Designer · VasyanVC
 Diseño la identidad visual, los logotipos, la tipografía y las animaciones de las ventanas.
@@ -1303,14 +1307,14 @@ PS Vita admite dos codificaciones de instrucciones, ARM y Thumb. Para interpreta
 instrucción hay que conocer su dirección y el modo de ejecución.
 
 El código C generado reproduce el funcionamiento de los registros, los indicadores y los
-saltos. Por ejemplo, un salto condicional puede depender de los indicadores que haya activado
-la operación anterior. La traducción conserva esa relación. No recupera los comentarios ni los
-nombres originales de las variables.
+saltos. Por ejemplo, un salto condicional puede depender de los valores que la operación
+anterior haya asignado a los indicadores de estado. La traducción conserva esa relación. No
+recupera los comentarios ni los nombres originales de las variables.
 
-Un compilador para PC compila de antemano el código C y el entorno de ejecución en un programa
-para x64. Por eso se habla de recompilación estática. No es necesario traducir de nuevo todas
-las funciones cada vez que se inicia el juego. La preparación de shaders de la GPU es un
-proceso independiente.
+Antes de ejecutar el juego, un compilador para PC convierte el código C y el entorno de
+ejecución en un programa para x64. Por eso se habla de recompilación estática. No es necesario
+traducir de nuevo todas las funciones cada vez que se inicia el juego. La preparación de
+shaders de la GPU es un proceso independiente.
 
 Véase también · Ingeniería inversa y recompilación estática / Memoria, llamadas al sistema y
 compatibilidad / Cómo se compilan los shaders / Derechos de adaptación y distribución
@@ -1354,8 +1358,8 @@ de los estados de los botones y del intervalo de valores de los ejes.
 
 La descompilación expresa las instrucciones de máquina en un lenguaje de nivel superior.
 Pueden perderse los nombres, los comentarios y la estructura original del proyecto.
-Reclassified no necesita, modifica ni distribuye los archivos de código fuente originales del
-desarrollador.
+Reclassified no requiere los archivos originales del código fuente del desarrollador, ni los
+modifica ni los distribuye.
 
 Reclassified traduce las instrucciones ARM a C y las compila para x64 antes de la ejecución.
 El código resultante implementa la lógica del juego. Los derechos de reproducción, adaptación
@@ -1402,9 +1406,9 @@ compilación. LLVM y Clang de llvm-mingw compilan el código nativo. La aplicaci
 .NET 8 y Windows Forms. WebView2 muestra la interfaz local creada con HTML, CSS y JavaScript.
 
 Gráficos y medios. El proyecto utiliza SDL3 y Vulkan. SMAA se basa en código de shaders y
-tablas de consulta publicados. El inventario de Project Nativ también menciona la
-decodificación multimedia con FFmpeg, LibAtrac9 y los coeficientes HE‑VAG de vgmstream. El
-contenido del paquete depende de la plataforma y de la compilación.
+tablas de consulta publicados. El inventario de Project Nativ también menciona FFmpeg para la
+decodificación multimedia, LibAtrac9 y los coeficientes HE‑VAG de vgmstream. El contenido del
+paquete depende de la plataforma y de la compilación.
 
 Fuentes y avisos. El archivo THIRD_PARTY.md del proyecto de origen recoge las contribuciones
 derivadas de Vita3K, la base de datos de identificadores de VitaSDK y las bibliotecas
@@ -1528,9 +1532,9 @@ guardadas ni archivos de perfil. Para jugar en local no necesitas subir el juego
 del proyecto. La sección de red enumera las solicitudes externas.
 
 Servicios del juego. El modo multijugador aún no está disponible. Podría estrenarse durante el
-desarrollo de las versiones para Linux y Android y de los mods, o durante la fase de macOS.
-Aún no hay fecha. La versión actual no se conecta a los servidores oficiales del juego, no
-inicia sesión en ninguna cuenta en línea ni sincroniza trofeos con PlayStation.
+desarrollo de los mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay
+fecha. La versión actual no se conecta a los servidores oficiales del juego, no inicia sesión
+en ninguna cuenta en línea ni sincroniza trofeos con PlayStation.
 
 Antes de compartir una grabación, revisa la cabecera de la superposición y las notificaciones.
 Podrían verse tu apodo, tu avatar y tus trofeos. Si vas a informar de un error, recorta la
@@ -1559,12 +1563,12 @@ reclassified.local. La ayuda y la búsqueda funcionan sin conexión. Los enlaces
 arriba llevan a GitHub y Boosty. La pantalla de inicio también incluye un enlace a Project
 Nativ.
 
-Al abrir la pantalla de inicio, el lanzador solicita la lista pública de personas que apoyan
-el proyecto a GitHub Gist. Mientras la pantalla esté visible, la comprueba aproximadamente
-cada hora y al recuperar la conexión. La última copia válida se conserva en este equipo. La
-solicitud no incluye datos del perfil. Puedes jugar sin la lista. Si la comprobación falla, el
-lanzador vuelve a intentarlo al cabo de un minuto. Si el problema persiste, el intervalo
-aumenta de forma gradual hasta un máximo de 15 minutos.
+Al abrir la pantalla de inicio, el lanzador solicita a GitHub Gist la lista pública de
+personas que apoyan el proyecto. Mientras la pantalla esté visible, la comprueba
+aproximadamente cada hora y al recuperar la conexión. La última copia válida se conserva en
+este equipo. La solicitud no incluye datos del perfil. Puedes jugar sin la lista. Si la
+comprobación falla, el lanzador vuelve a intentarlo al cabo de un minuto. Si el problema
+persiste, el intervalo aumenta de forma gradual hasta un máximo de 15 minutos.
 
 Búsqueda de nuevas versiones. Si el paquete indica un repositorio de versiones, el lanzador
 puede consultar api.github.com al iniciarse para buscar la última versión publicada. La
@@ -1599,7 +1603,7 @@ software del sistema ni las claves de acceso.
 Trabajar con instrucciones de máquina no equivale a acceder al proyecto original del estudio.
 No distribuimos el código fuente de los desarrolladores del juego. El código traducido, las
 imágenes, los sonidos y las bibliotecas de terceros pueden tener distintos titulares. Hay que
-comprobar por separado qué permite usar cada material.
+comprobar por separado qué fundamento jurídico permite utilizar cada material.
 
 Véase también · Tu copia del juego y el software del sistema / Créditos, derechos y licencias
 / Capturas de pantalla, logotipos, sonido y recursos del HUD / Recompilación estática paso a
@@ -1616,7 +1620,8 @@ el resultado esperado y el resultado real. No incluyas partidas guardadas, datos
 claves ni archivos del juego.
 
 Puedes apoyar al desarrollador en Boosty. La instalación, los ajustes y las actualizaciones
-son gratuitos. El apoyo no concede derechos sobre el juego ni su distribución.
+son gratuitos. Apoyar el proyecto no te otorga derechos sobre el juego ni te autoriza a
+distribuir sus materiales.
 
 Véase también · Apoyo voluntario al autor / Datos, privacidad y redes / Acceso a Internet,
 registro y suscripciones
@@ -1796,9 +1801,9 @@ COMPLEMENTOS Y PUBLICACIÓN
 76  Modificaciones y optimización
 
 Funciones disponibles actualmente. Los ajustes gráficos, el editor del HUD y los modificadores
-de juego integrados funcionan independientemente del futuro menú de modificaciones. Elige un
-perfil y abre el panel correspondiente. Este menú todavía no permite instalar complementos de
-terceros.
+de juego integrados funcionan independientemente del futuro menú «Modificaciones». Elige un
+perfil y abre el panel correspondiente para cambiar los ajustes. Aún no puedes instalar
+complementos de terceros desde «Modificaciones».
 
 Qué modifican los ajustes. Los ajustes del perfil determinan cómo procesa los fotogramas el
 entorno de ejecución y dónde coloca el HUD. La preparación de shaders crea una caché local.
@@ -1816,10 +1821,11 @@ controlador. Haz una copia de seguridad de tu perfil antes de hacer pruebas. Des
 ajuste no revierte los resultados registrados, los cambios en las partidas guardadas ni los
 trofeos obtenidos.
 
-La participación en el desarrollo y las pruebas es voluntaria. No tengo previsto vender mis
-complementos, cobrar por activarlos, ofrecer suscripciones ni conceder privilegios a quienes
-hagan donaciones. Para publicar un complemento de terceros en nombre del proyecto se necesita
-una autorización específica del autor de Reclassified.
+La participación en el desarrollo y las pruebas de mis complementos es voluntaria. En el caso
+de estos complementos, no tengo previsto venderlos, cobrar por activarlos, ofrecer
+suscripciones ni conceder privilegios a quienes hagan donaciones. Para publicar un complemento
+de terceros en nombre del proyecto se necesita una autorización específica del autor de
+Reclassified.
 
 Entre las ideas para los mods se incluyen nuevos modos de jugar la campaña y mejoras en las
 secuencias de vídeo. La selección aún no es definitiva. Prevemos desarrollar los mods en
@@ -1842,8 +1848,7 @@ los textos de las licencias cuando así lo exijan sus condiciones.
 Evaluación jurídica. Distribuir un mod gratis y conservar los archivos originales no basta
 para determinar si compartirlo es legal. En la Unión Europea, los artículos 4 a 6 de la
 Directiva 2009/24/CE distinguen los derechos exclusivos sobre el software de las excepciones.
-Las condiciones aplicables dependen del acto concreto, su finalidad y la legislación
-aplicable.
+Las condiciones dependen del acto concreto, de su finalidad y de la legislación aplicable.
 
 Cambios en la memoria. En el asunto C‑159/23, el Tribunal de Justicia de la Unión Europea
 examinó los valores de las variables almacenadas en la memoria RAM que no permitían reproducir
@@ -2023,10 +2028,10 @@ que limitaban las opciones de implementación. El caso ilustra la utilidad de do
 separado los requisitos de compatibilidad y las razones de cada decisión de programación.
 
 Evaluación de una compilación concreta. Distingue el código del entorno de ejecución escrito
-de forma independiente, las instrucciones traducidas y los recursos del juego. Exigir una
-copia propia no resuelve los derechos sobre los archivos ya incluidos en el paquete. Documenta
-el contenido, la procedencia y la base para distribuir cada versión. El acceso gratuito y la
-atribución no sustituyen los permisos necesarios.
+de forma independiente, las instrucciones traducidas y los recursos del juego. Exigir al
+usuario su propia copia del juego no resuelve la cuestión de los derechos sobre los archivos
+ya incluidos en el paquete. Documenta el contenido, la procedencia y la base para distribuir
+cada versión. El acceso gratuito y la atribución no sustituyen los permisos necesarios.
 
 Véase también · Ingeniería inversa y recompilación estática / Casos sobre programas
 informáticos y licencias
@@ -2043,7 +2048,7 @@ Unión Europea. Los artículos 4 a 6 de la Directiva 2009/24/CE distinguen los d
 exclusivos, la observación de un programa y la descompilación. Para descompilar con el fin de
 lograr la interoperabilidad de un programa creado de forma independiente deben cumplirse
 condiciones específicas. En particular, la información no debe estar fácilmente disponible y
-los actos deben limitarse a las partes necesarias. También se restringe el uso y la
+los actos deben limitarse a las partes necesarias. También se restringen el uso y la
 divulgación de esa información.
 
 SAS Institute v. World Programming, C‑406/10 (2012). El Tribunal de Justicia de la UE

@@ -138,7 +138,7 @@ La pantalla de inicio tiene un reproductor independiente para Black Standard, de
 
 | Control | Acción |
 | --- | --- |
-| Qué registrar | Pausa o reanuda la reproducción. Si falla la carga, vuelve a pulsar el disco para reintentar desde la última posición. |
+| Disco | Pausa o reanuda la reproducción. Si falla la carga, vuelve a pulsar el disco para reintentar desde la última posición. |
 | Forma de onda | Haz clic o arrastra para desplazarte por la pista. En una pantalla táctil, arrastra con un dedo y levántalo para terminar. Un segundo toque no debería mover la vista previa. |
 | Teclado o mando | Desde el botón del disco, pulsa <kbd>Tab</kbd> para enfocar la forma de onda. Usa ← o → para retroceder o avanzar un segundo por pulsación. Con un mando, enfoca la forma de onda y pulsa Confirmar. Usa la izquierda o la derecha de la cruceta para desplazarte y pulsa Confirmar o Atrás para terminar. |
 | Altavoz | Silencia o reactiva el sonido. La pista sigue avanzando aunque el sonido esté desactivado. |
@@ -242,7 +242,7 @@ Se usó un perfil local independiente. Se modificaron el campo de visión, el vo
 
 <p>En la barra de herramientas del lanzador, «Deshacer» revierte el último cambio y «Restablecer» recupera los valores predeterminados de la sección. Para restablecer un solo valor, usa el icono que aparece a su lado, si lo hay.</p>
 
-<p>El cuadro Guardar cambios no tiene límite de tiempo. Elige Guardar para conservar los cambios o Cancelar para recuperar los ajustes anteriores y salir de la página. Pulsa <kbd>Esc</kbd> o usa Atrás en el mando para quedarte en la página. Si estabas escribiendo en un campo numérico, el foco vuelve a ese campo para que puedas seguir editándolo.</p>
+<p>El cuadro «¿Guardar cambios?» no tiene límite de tiempo. Elige Guardar para conservar los cambios o Cancelar para recuperar los ajustes anteriores y salir de la página. Pulsa <kbd>Esc</kbd> o usa Atrás en el mando para quedarte en la página. Si estabas escribiendo en un campo numérico, el foco vuelve a ese campo para que puedas seguir editándolo.</p>
 
 <p>En Trucos, distingue entre activar efectos y modificar el progreso. Antes de cambiar un registro, comprueba el perfil activo y espera a que se habilite el botón de confirmación. Exporta el perfil antes de experimentar.</p>
 </details>
@@ -352,7 +352,7 @@ Se usó un perfil local independiente. Se modificaron el campo de visión, el vo
 
 #### Mando, palancas, movimiento y vibración
 
-<p><strong>Distribución.</strong> <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box y <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console cambian los símbolos de los botones. El color seleccionado indica la conexión y las funciones disponibles. Al pulsar un botón se resaltan las acciones asignadas. El diagrama muestra el movimiento de las palancas.</p>
+<p><strong>Distribución.</strong> <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box y <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console cambian los símbolos de los botones. Los indicadores de conexión y de funciones disponibles usan el color de la distribución elegida. Al pulsar un botón se resaltan las acciones asignadas. El diagrama muestra el movimiento de las palancas.</p>
 
 | Conjunto de símbolos | Ejemplos |
 | --- | --- |
@@ -366,7 +366,7 @@ Se usó un perfil local independiente. Se modificaron el campo de visión, el vo
 
 <p><strong>Vibración.</strong> Mantén activa la ventana del lanzador. Activa la vibración, elige una intensidad baja pero superior a cero y pulsa Probar vibración una vez. Espera a que se habilite de nuevo el botón. Si desaparece al cambiar de conexión, comprueba si la nueva conexión indica que admite vibración. Compara la prueba con un evento concreto del juego e <a href="../SUPPORT.md#comprobaciones-del-mando">informa de los dos resultados por separado</a>. La intensidad se aplica a los eventos locales del juego. Los motores y efectos disponibles dependen del mando y de la conexión.</p>
 
-<p>Los nombres identifican familias de distribuciones de botones. Los ejes, los botones y los sensores disponibles dependen de lo que detecten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows y <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U requiere un controlador o adaptador compatible. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> carece de una segunda palanca. Usa un par que el sistema reconozca como un único mando.</p>
+<p>Los nombres identifican familias de distribuciones de botones. Los ejes, los botones y los sensores disponibles dependen de lo que detecten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows y <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. Para usar el <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller necesitas un controlador o un adaptador compatible. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> carece de una segunda palanca. Usa un par que el sistema reconozca como un único mando.</p>
 
 #### Editor del HUD, favoritos y preajustes
 
@@ -384,7 +384,7 @@ Se usó un perfil local independiente. Se modificaron el campo de visión, el vo
 
 <p><strong>Indicaciones.</strong> El icono de cada acción refleja la asignación actual. Para colocarlo, selecciona el grupo correspondiente del HUD. Al cambiar la escala, deja espacio para nombres largos, números y símbolos de teclas. Prueba la distribución en distintos modos de juego.</p>
 
-<p><strong>Elementos transitorios.</strong> Los cambios de equipo, los avisos y las interacciones dependen de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.</p>
+<p><strong>Elementos transitorios.</strong> Los cambios de equipamiento, los avisos y las interacciones dependen de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.</p>
 
 <p><strong>Vídeos.</strong> Para omitir la secuencia actual, mantén pulsado el botón indicado hasta que se llene el anillo. Si lo sueltas antes, se cancela la cuenta atrás. Si la indicación se ha ocultado, vuelve a mantenerlo pulsado para verla.</p>
 </details>

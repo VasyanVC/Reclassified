@@ -10,9 +10,9 @@
 
 <p><a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · I live in the Russian Federation&nbsp;<img src="../marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/> / Republic of Crimea&nbsp;<img src="../marks/crimea.svg" width="19" height="21" align="absmiddle" alt=""/> / Hero City of Sevastopol&nbsp;<img src="../marks/sevastopol.svg" width="18" height="21" align="absmiddle" alt=""/></p>
 
-<p>I’m an independent developer aged 20 to 35. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> is my first project.</p>
+<p>I’m an independent developer. I’m between 20 and 35 years old. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> is my first project.</p>
 
-<p>I trained as an economist and finance specialist. I want people to be able to play the games they love regardless of the original platform. That is why I support open development that helps keep games accessible.</p>
+<p>I studied economics and finance. I want people to be able to play the games they love regardless of the original platform. That is why I support open development that helps keep games accessible.</p>
 
 <p>I respect copyright and believe it must always be upheld. For me, that means using material lawfully, crediting creators and complying with license terms. Making games more accessible never justifies infringing their creators’ rights.</p>
 
@@ -22,13 +22,13 @@
 
 <p>AI tools <a href="https://docs.z.ai/guides/overview/overview"><picture><img src="../glm-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLM</a> (<a href="https://zcode.z.ai/en"><picture><img src="../zcode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ZCode</a>) · <a href="https://www.deepseek.com/"><picture><img src="../deepseek-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><picture><img src="../opencode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;OpenCode</a>) · <a href="https://chatgpt.com/"><picture><img src="../chatgpt-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ChatGPT</a> (<a href="https://openai.com/codex/"><picture><img src="../codex-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Codex</a>)</p>
 
-<p>The game is not included. Supply files from your legally purchased copy and unmodified official <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software from <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>. The launcher currently accepts only version 3.74. The base game (1.00) is enough for normal play. Practice requires the matching regional 1.02 update. Other games are unsupported.</p>
+<p>The game is not included. You’ll need the files from your own legally purchased copy of the game and the official, unmodified <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software from <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>. The launcher currently accepts only version 3.74. The base game (1.00) is enough for normal play. Practice requires the matching regional 1.02 update. Other games are unsupported.</p>
 
 <p>Original <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> game © 2012 <a href="https://www.activision.com/"><picture><img src="../marks/activision.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc.</a></p>
 
 ## Contents
 
-<p><strong>Search in the launcher</strong> · Search for several words together. Press Enter for the next match or Shift + Enter for the previous one.</p>
+<p><strong>Search in the launcher</strong> · Enter one or more words. Press Enter for the next match or Shift + Enter for the previous one.</p>
 
 [Overview and first steps](#01-overview-and-first-steps) · [Compatibility and performance](#02-compatibility-and-performance) · [Setup and launch](#03-setup-and-launch) · [PC game settings](#04-pc-game-settings) · [In-game overlay and settings](#05-in-game-overlay-and-settings)
 
@@ -62,7 +62,7 @@
 
 <sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#your-game-and-system-software">Your game and system software</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a></sub>
 
-### Checking changes in game
+### How to test settings while playing
 
 <p>Choose a quiet moment in the game. Opening the overlay does not pause the game. Change one setting, close the overlay with its assigned key or button and compare the results in the same scene.</p>
 
@@ -78,7 +78,7 @@
 
 <p>If the game stutters, replay the same scene after preparing shaders. Note the resolution, FPS cap and when the stutter occurs. Check whether it happens only the first time or on every pass.</p>
 
-<p>When reporting a bug, include the launcher version, title ID and game version. Describe your steps, the expected result and what happened. Check whether it happens again after restarting. Omit saves, profile archives and game files.</p>
+<p>When reporting a bug, include the launcher version, title ID and game version. Describe your steps, the expected result and what happened. If you can do so without risking data loss, check whether the issue recurs after a restart. Omit saves, profile archives and game files.</p>
 
 <sub>Related topics · <a href="#performance-and-frame-time">Performance and frame time</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a> · <a href="#reports-videos-and-add-ons">Reports, videos and add-ons</a> · <a href="#data-privacy-and-networking">Data, privacy and networking</a></sub>
 
@@ -96,7 +96,7 @@
 
 <p>We plan to develop mods alongside the <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 and <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ports in the first phase.</p>
 
-<p>The next phase pairs the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS port with <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync integration. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
+<p>We plan to integrate <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync while developing the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS port. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
 
 <p>Multiplayer is currently unavailable. It may launch during work on the <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set.</p>
 
@@ -112,11 +112,11 @@
 
 <p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Opening the menu confirms that the launcher works, but it does not test game rendering.</p>
 
-<p>8 GB of RAM is a test target. Stable performance at this capacity is unconfirmed. Video memory is separate.</p>
+<p>We plan to test systems with 8 GB of RAM. We haven’t confirmed whether the game runs reliably with that much memory. Video memory is separate.</p>
 
 <p>We tested the project on a laptop with <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro, <picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
-<p>A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
+<p>We also plan to test a less powerful PC with 4 cores, 8 threads, 8 GB of RAM and 4 GB of VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
 
 <p>Allow space for the extracted game, update, system software, shader cache and profiles. Check available space before extraction because the archive and extracted files can coexist during import.</p>
 
@@ -140,7 +140,7 @@
 
 **Planned**
 
-<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle">Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. We’ll compare this configuration with <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> and test other distributions separately.</p>
+<p>We plan to start with <a href="https://ubuntu.com/about/release-cycle">Ubuntu 24.04 LTS</a> x86‑64, 16 GB of RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. We’ll compare this configuration with <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> and test other distributions separately.</p>
 
 <p>We plan to keep <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. We’ll test <a href="https://docs.mesa3d.org/">Mesa</a> and vendor drivers separately and check shader compilation, audio, input and frame pacing.</p>
 
@@ -170,7 +170,7 @@
 
 <p>First we’ll evaluate memory limits, graphics and input, then compare handheld and TV modes. Compatibility is still unconfirmed.</p>
 
-<p>Portable Console selects PC button prompts. With <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> or a Pro Controller attached to a PC, use the PC build.</p>
+<p>The Portable Console layout changes the button prompts you see on PC. With <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> or a Pro Controller attached to a PC, use the PC build.</p>
 
 <sub>Related topics · <a href="#controller-sticks-motion-and-vibration">Controllers</a> · <a href="#actions-bindings-and-icons">Actions, bindings and icons</a> · <a href="#porting-and-distribution-rights">Porting and distribution rights</a></sub>
 
@@ -186,11 +186,11 @@
 
 <p>When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols.</p>
 
-<p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
+<p>The nine segments at the bottom show your progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
 
-<p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Create profile opens the main menu.</p>
+<p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Select Create profile to open the main menu.</p>
 
-<p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop. Check which profile is active afterward.</p>
+<p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check which profile is active afterward.</p>
 
 <sub>Related topics · <a href="#before-your-first-launch">Before your first launch</a> · <a href="#platforms-and-system-requirements">Platforms and system requirements</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a> · <a href="#profiles-archives-and-reset">Profiles</a></sub>
 
@@ -200,7 +200,7 @@
 
 <p>Distribution terms. Each component’s license governs its use, modification and distribution. The decision to distribute <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> at no charge places no additional restrictions on rights granted under those licenses.</p>
 
-<p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Renaming another title cannot change those hashes. Mismatches block launch.</p>
+<p>This build runs only <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>. The launcher selects a runtime by edition and version. The runtime checks required components against known <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> hashes. Renaming another game’s folder won’t change those hashes. Mismatches block launch.</p>
 
 <sub>Related topics · <a href="#your-game-and-system-software">Your game and system software</a> · <a href="#reverse-engineering-and-static-recompilation">Reverse engineering and static recompilation</a> · <a href="#interoperability-and-limits-on-code-use">Interoperability and limits on code use</a></sub>
 
@@ -208,7 +208,7 @@
 
 <p>You can support the development and testing of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> on <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Check that the creator is <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>. Contributions are optional.</p>
 
-<p>Equal access. Access to the application, features and updates is independent of contributions. Support conveys no game rights, priority service or promise to implement a feature.</p>
+<p>Equal access. Access to the application, features and updates is independent of contributions. Contributing does not grant rights to the game, priority support or a guarantee that a feature will be added.</p>
 
 <p>The supporter board lists one-time donations in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically.</p>
 
@@ -226,7 +226,7 @@
 
 <p>The <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 package includes <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET</a>. The interface also requires <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a>.</p>
 
-<p>Interface and game. Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Obtain driver updates from the graphics or PC manufacturer.</p>
+<p>Interface and game. Menus require <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. If the window is blank, check the runtime and repair it using <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>’s installer if needed. The game renderer needs a <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. Download driver updates from the manufacturer of your graphics card or PC.</p>
 
 <sub>Related topics · <a href="#windows-hardware-guide">Windows hardware guide</a> · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a></sub>
 
@@ -250,7 +250,7 @@
 
 <p>Verification. Select Check to refresh the status of installed files. A ready status confirms that technical checks passed. It cannot establish the origin of a copy or grant rights to use it. Open Database to locate the source and prepared files.</p>
 
-<p>Saves. Start with a new profile or import your own archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p>
+<p>Saves. Start with a new profile or import your own profile archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p>
 
 <sub>Related topics · <a href="#game-setup-and-version-checks">Game setup</a> · <a href="#downloading-and-installing-system-software">Downloading and installing system software</a> · <a href="#importing-zip-7z-rar-and-pkg">Importing ZIP, 7z, RAR and PKG</a></sub>
 
@@ -258,9 +258,9 @@
 
 <p>Getting started. Select a profile in the main menu. If Play is unavailable, check the entries beneath it. Verify the game and system software first, then prepare shaders. Display, graphics, controls, HUD and sound can be configured before starting a mission.</p>
 
-<p>Saving changes. Standard settings apply as you edit. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p>
+<p>Saving changes. Most settings take effect as you change them. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p>
 
-<p>On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. Focus the timeline and press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
+<p>On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. With the record button focused, press Tab to reach the timeline. Press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
 
 <p>Links and availability. The three QR codes at the top open <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>’s <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> profile, the <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> repository and the creator’s <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> page. The main menu links to <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Mods and Native Sync are unavailable. <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync integration is planned for the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS phase.</p>
 
@@ -274,7 +274,7 @@
 
 <p>Changing editions. In Game setup, select an installed edition and language. When switching editions, select Check and apply, then check shader readiness. You do not need to import the files again. The active profile remembers your selection. Use separate profiles to keep progress apart.</p>
 
-<p>Folders and packages. Select the game directory for extracted data. The package picker lists PKG, <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> and <a href="https://www.rarlab.com/">RAR</a>. An extension lets you select a file, but the contents still need the expected layout. An update cannot substitute for the base game.</p>
+<p>Folders and packages. Select the game directory for extracted data. The package picker lists PKG, <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> and <a href="https://www.rarlab.com/">RAR</a>. The file extension determines which files appear in the picker. The contents must also follow the expected layout. An update cannot substitute for the base game.</p>
 
 <p>If verification fails. Check that the folder is accessible, that the drive has free space and that the package version matches. Back up progress before importing again. Avoid mixing in files from someone else’s installation.</p>
 
@@ -286,7 +286,7 @@
 
 ### Importing ZIP, 7z, RAR and PKG
 
-<p>Using the launcher. In Game setup, choose the package option. For <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> and <a href="https://www.rarlab.com/">RAR</a> this version calls the <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> installation of <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> at C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a>. A standalone PKG can be selected directly without first putting it into a <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>.</p>
+<p>Using the launcher. In Game setup, choose the package option. For <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> and <a href="https://www.rarlab.com/">RAR</a> this version calls the <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> installation of <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> at C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a>. You can select a PKG file directly without putting it in a <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> archive.</p>
 
 <p>What can go together. Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. If the game is in a nested <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> file, extract that <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> separately first.</p>
 
@@ -298,7 +298,7 @@
 
 <p>Before extraction. The importer checks the entry list. It rejects encrypted entries, links, duplicate paths and paths escaping the extraction folder. This archive importer accepts at most 50,000 entries and 8 GiB of total uncompressed data.</p>
 
-<p>Free space. The temporary drive needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> temporary drive even when the library is on another disk.</p>
+<p>Free space. The drive containing the temporary folder needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> temporary drive even when the library is on another disk.</p>
 
 <p>After extraction. Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 
@@ -354,7 +354,7 @@
 
 <p>GPU programs. For supported GXP programs, <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> translates graphics instructions to <a href="https://www.khronos.org/spirv/">SPIR-V</a>. On <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> the <a href="https://www.vulkan.org/">Vulkan®</a> backend accepts this intermediate representation. Built-in image processing programs and shaders derived from game resources have different origins.</p>
 
-<p>Preparing pipelines. Drawing an object takes shaders and compatible render state. These form a graphics pipeline. The launcher prebuilds known combinations. The driver can reuse earlier compilation work on later runs.</p>
+<p>Preparing pipelines. To draw an object, the GPU needs shaders and compatible rendering settings. These form a graphics pipeline. The launcher prebuilds known combinations. The driver can reuse earlier compilation work on later runs.</p>
 
 <p>What Shaders ready means. The check compares known modules with successful builds, accounting separately for variants skipped at the selected scale. It checks pipeline completion, errors and the local warm.txt record. Readiness refers to this check for a particular configuration.</p>
 
@@ -390,7 +390,7 @@
 
 ### Display, frame rate and field of view
 
-<p>Game window. Auto follows the primary <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> display during play. Select a display by name to keep using it. The list shows aspect ratio, resolution and refresh rate. Hz and the FPS cap are separate.</p>
+<p>Game window. Auto follows the primary <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> display during play. Select a display by name to keep using it. The list shows aspect ratio, resolution and refresh rate. The refresh rate in Hz is independent of the FPS cap.</p>
 
 <p>Frame rate and sync. 30 fps matches the original target. At 60 fps the system must prepare frames more frequently. Vertical sync coordinates presentation with display refresh and can affect input latency.</p>
 
@@ -414,7 +414,7 @@
 
 <p><a href="https://gpuopen.com/fidelityfx-super-resolution-3/">AMD FSR</a>. <a href="https://gpuopen.com/fidelityfx-super-resolution-3/">AMD FSR</a> is off by default. Turning it on selects Native AA. Choose version <a href="https://gpuopen.com/fidelityfx-super-resolution-3/">3.1.6</a> or <a href="https://gpuopen.com/fidelityfx-superresolution-2/">2.3.4</a>. FSR uses information from previous frames without generating intermediate frames. Switching graphics presets preserves your FSR settings.</p>
 
-<p>Choosing a mode. Native AA processes the full scene. Quality renders about 44% of its pixels, Balanced about 35% and Performance 25%. They all reconstruct to the same size. These percentages describe the input image. FPS depends on CPU and GPU load. If moving objects leave trails, try Quality, Native AA or turn FSR off.</p>
+<p>Choosing a mode. Native AA processes the full scene. Quality renders about 44% of its pixels, Balanced about 35% and Performance 25%. All three modes reconstruct the image at the same output resolution. These percentages describe the input image. FPS depends on CPU and GPU load. If moving objects leave trails, try Quality, Native AA or turn FSR off.</p>
 
 <p>Internal resolution. The game renders the scene at the selected resolution and presents it in the window. Increasing it can improve fine detail and increase GPU work. A scale change can require shader preparation again.</p>
 
@@ -434,7 +434,7 @@
 
 <p>How <a href="https://github.com/iryoku/smaa">SMAA</a> works. The algorithm detects edges from luminance differences, then uses nearby edges and lookup tables to compute blending weights. The final pass blends neighboring pixels with those weights. Strong sharpening afterwards can emphasize edges again.</p>
 
-<p>Comparison limits. A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview monitor numbers do not measure your PC.</p>
+<p>Comparison limits. A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview shows sample values. It doesn’t measure your PC’s performance.</p>
 
 <sub>Related topics · <a href="#graphics-filtering-and-sharpness">Graphics, filtering and sharpness</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a></sub>
 
@@ -460,7 +460,7 @@
 
 <p>Labels. Prompts use the active layout. If a symbol looks unexpected, check the profile, input device and saved changes. HUD icon sizing is separate from binding an action.</p>
 
-<p>Auto switches to the active input. Try a key or mouse movement, then a pad button or stick. Watch the prompts change. Movement is not added across devices. For a nonstandard device choose Custom device and map buttons and both directions of each axis.</p>
+<p>Auto switches to the active input. Press a key or move the mouse, then press a controller button or move a stick. Watch the prompts change. Movement is not added across devices. For a nonstandard device choose Custom device and map buttons and both directions of each axis.</p>
 
 <p>In the overlay, expand the front or rear view of the console. Click a highlighted area to jump to its action group. To restore a single modified binding, right-click its row and select Reset binding.</p>
 
@@ -468,17 +468,17 @@
 
 ### Controller, sticks, motion and vibration
 
-<p>Layout. Gaming Station, Play Box and Portable Console change button symbols. The selected color identifies connectivity and available features. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
+<p>Layout. Gaming Station, Play Box and Portable Console change button symbols. The connection and feature indicators use the color of the selected layout. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
 
 <p>Device information. To select the active controller, the launcher uses <a href="https://github.com/libsdl-org/SDL">SDL</a> to read its ID, family, connection type, rumble and gyro capabilities. Diagnostics use axis values and button states. Gyro testing reads angular velocity on three axes. These readings are processed on the player’s PC.</p>
 
 <p>Input tests. Use stick and gyro tests before changing sensitivity. Observe the resting state and then move the device. Changing the icon layout cannot supply missing sensor input.</p>
 
-<p>Feedback. Vibration enablement and strength apply to local gameplay events. Motors and effect support vary. If there is no response, check the selected controller and vibration setting.</p>
+<p>Feedback. The vibration toggle and strength setting control feedback during local play. Supported effects depend on the controller’s motors. If there is no response, check the selected controller and vibration setting.</p>
 
 <p><a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Gaming Station Controller</a> — DualShock 3, DualShock 4, <a href="https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/">DualSense</a>. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Play Box Controller</a> — <a href="https://www.xbox.com/">Xbox 360</a>, <a href="https://www.xbox.com/"><picture><img src="../marks/xbox.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Xbox</a> One, <a href="https://www.xbox.com/">Xbox</a> Series. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Portable Console Controller</a> — Switch Pro, <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> (L/R), <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller.</p>
 
-<p>Names indicate layout families. Axes, buttons and sensors depend on <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> and <a href="https://github.com/libsdl-org/SDL">SDL</a> detection. <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
+<p>Names indicate layout families. Axes, buttons and sensors depend on <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> and <a href="https://github.com/libsdl-org/SDL">SDL</a> detection. The <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
 <sub>Related topics · <a href="#actions-bindings-and-icons">Actions, bindings and icons</a> · <a href="#keyboard-mouse-and-prompts">Controls</a> · <a href="#overlay-shortcut-and-input-device">Overlay shortcut and input device</a></sub>
 
@@ -510,7 +510,7 @@
 
 ### Audio, samples and synchronization
 
-<p>Auto follows the default <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> output during play. If connecting headphones changes that default, audio switches without restarting. The icon shows the device type. Select a name to pin an output. Use the arrows to refresh.</p>
+<p>In Auto mode, the game uses the default audio output in <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. If connecting headphones changes that default, audio switches without restarting. The icon shows the device type. Select a name to pin an output. Use the arrows to refresh.</p>
 
 <p>Volume levels. Master volume controls the overall level. Effects, voices and music have separate controls. Raising one category cannot restore sound while the master level is zero.</p>
 
@@ -534,7 +534,7 @@
 
 ### Opening and resizing the overlay
 
-<p>The Overlay hint shows the current shortcut. Press it to open or close the panel. Its five tabs are Trophies, Display, Audio, Controls and Cheats.</p>
+<p>The Overlay hint shows the current shortcut. Press the indicated key or button to open or close the panel. Its five tabs are Trophies, Display, Audio, Controls and Cheats.</p>
 
 <p>Gameplay continues while the panel is open. Pause the game first if needed. The header shows your avatar, nickname, language and active input device.</p>
 
@@ -550,7 +550,7 @@
 
 <p>In Controls, select the device, expand Overlay toggle button and select Open / close. Press the new key or controller button.</p>
 
-<p>Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused button to avoid opening it during play.</p>
+<p>Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused key or button so you don’t open the overlay by accident.</p>
 
 <p>If the shortcut fails, check the input source. Keyboard, gamepad and custom device have separate bindings. The adjacent reset icon restores the default.</p>
 
@@ -558,7 +558,7 @@
 
 ### Actions, bindings and icons
 
-<p>Find the action by name in Controls. Keyboard and mouse, gamepad and custom device can each use a different binding. Match guide instructions by action.</p>
+<p>Find the action by name in Controls. Keyboard and mouse, gamepad and custom device can each use a different binding. If a guide uses a different layout, follow the action name.</p>
 
 <p>For Pause, read the icon beside the action for the selected source. Changing icon families changes prompts. Select the action to rebind it.</p>
 
@@ -578,15 +578,15 @@
 
 <p>If you connect a monitor or headphones during play, open Display or Audio in the overlay. Select the circular arrows beside the device list, then choose the device. Hover over a row to see its full name.</p>
 
-<sub>Related topics · <a href="#checking-changes-in-game">Checking changes in game</a> · <a href="#display-frame-rate-and-field-of-view">Display, frame rate and field of view</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a> · <a href="#audio-samples-and-synchronization">Audio, samples and synchronization</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
+<sub>Related topics · <a href="#how-to-test-settings-while-playing">How to test settings while playing</a> · <a href="#display-frame-rate-and-field-of-view">Display, frame rate and field of view</a> · <a href="#monitoring-and-interpreting-metrics">Monitoring and interpreting metrics</a> · <a href="#audio-samples-and-synchronization">Audio, samples and synchronization</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
 
 ### Trophy progress and guides
 
-<p>Trophies lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the list without deleting records.</p>
+<p>The Trophies tab lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the list without deleting records.</p>
 
 <p>The card tracks the objective. For example, 3 / 5 means two steps remain. Check the lock for award status. Platinum counts the other 33 trophies.</p>
 
-<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../marks/stratege.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
+<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Select Guides to open the full list on <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../marks/stratege.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
 <p>Scroll over the trophy cards. If a trophy is missing, hover over the counter and choose the first row to show all grades. Click the active status filter again to clear it. Changing a filter returns the list to the top.</p>
 
@@ -596,7 +596,7 @@
 
 <p>In the launcher toolbar, Undo reverses the last edit. Reset restores section defaults. Use the adjacent reset icon where available for a single value.</p>
 
-<p>The Save changes dialog has no timer. Save keeps edits. Cancel restores the previous settings and leaves your profile intact.</p>
+<p>The Save changes dialog has no timer. Save keeps edits. In this dialog, Cancel discards all pending changes and restores the previous settings without resetting your profile.</p>
 
 <p>In Cheats, temporary effects and changes to your records work differently. Export a backup first. Before changing a record, check the active profile and wait for the confirmation button to become available.</p>
 
@@ -620,7 +620,7 @@
 
 <p>Export and import. Export creates a <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> file with your profile name, settings and progress. Choose a new filename. The launcher leaves existing archives untouched. Keep the backup private. After importing it, check your saves and presets.</p>
 
-<p>Reset and deletion. Progress reset concerns game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. Create another profile before deleting your last one.</p>
+<p>Reset and deletion. Resetting progress affects game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. If you have only one profile, you’ll need to create another before you can delete it.</p>
 
 <sub>Related topics · <a href="#first-launch-and-personalization">First launch and personalization</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a> · <a href="#what-resetting-progress-does">What resetting progress does</a></sub>
 
@@ -638,7 +638,7 @@
 
 <p>Affected data. Reset covers saves, trophy records, local cheat snapshots, play time and combat counters for the active profile. Confirm the selected player first.</p>
 
-<p>Retained data. Launcher configuration and HUD layout files are outside the progress reset list. Use the individual settings panels to restore graphics, sound or controls.</p>
+<p>Retained data. Resetting progress leaves your launcher settings and HUD layouts intact. Use the individual settings panels to restore graphics, sound or controls.</p>
 
 <p>Remaining data. Reset can move previous records into an internal profile backup directory. It is not a secure disk erasure function. Separately exported archives also remain at their chosen destinations.</p>
 
@@ -652,7 +652,7 @@
 
 <p>Combined totals. Combat statistics combine recorded events across modes, including eliminations, headshots, equipment events and movement. A breakdown and a total can refer to the same events. Do not add them together.</p>
 
-<p>Limits. Some values require new gameplay events. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
+<p>Limits. Some counters update only when the corresponding event occurs in the game. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
 
 <sub>Related topics · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#trophy-collection-and-status">Trophy collection and status</a></sub>
 
@@ -674,7 +674,7 @@
 
 <p>Missing dates. An invalid or missing timestamp leaves the date blank. The launcher does not substitute today’s date, the profile import date or a guide’s publication date. A trophy can have an earned status without an exact date.</p>
 
-<p>Duration. The counter shows seconds below one minute, then minutes and seconds. From one hour it shows hours and whole minutes. A dash means no valid value is available. The interval between first and last launch includes breaks and does not measure playing time.</p>
+<p>Duration. The counter shows seconds below one minute, then minutes and seconds. Once you reach an hour, it shows hours and whole minutes. A dash means no valid value is available. The interval between first and last launch includes breaks and does not measure playing time.</p>
 
 <p>Using a guide. Match the trophy name and requirement to the launcher entry. For a console guide, identify the action and look up its current binding in Controls. A broken link does not change the local trophy status.</p>
 
@@ -686,7 +686,7 @@
 
 <p>Placement terms. These links are provided for reference. The <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> author has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p>
 
-<p>What the link includes. The launcher opens the address in the system browser only on your action. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p>
+<p>What the link includes. The launcher opens the address in the system browser only when you select the link. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p>
 
 <p>External site policies. After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> does not control publications, advertising, availability or the accuracy of advice.</p>
 
@@ -702,19 +702,19 @@
 
 <p>Resetting a result. When previous values were saved before activation, reset uses those values. Without a snapshot, the selected result may return to its default. Restoring a snapshot may replace a more recent result. Export a backup first.</p>
 
-<p>Training. Always offer training restores the invitation each time you enter the relevant menu. Turning it off restores normal behavior. Repeating training does not require wiping your profile.</p>
+<p>Training. With Always offer training enabled, you’ll see the invitation each time you open the relevant menu. Turning it off restores normal behavior. Repeating training does not require wiping your profile.</p>
 
 <sub>Related topics · <a href="#how-local-modifiers-are-applied">How local modifiers are applied</a> · <a href="#inside-a-profile-archive">Inside a profile archive</a> · <a href="#save-cancel-and-reset">Save, cancel and reset</a></sub>
 
 ### How local modifiers are applied
 
-<p>No recoil or spread. In practice, toggle recoil and spread in the overlay for hip fire and aiming down sights.</p>
+<p>No recoil or spread. During a practice session, use the overlay to toggle recoil and spread both when firing from the hip and when aiming down sights.</p>
 
 <p>Operations. The Invulnerable allies option is intended to protect allies from ordinary damage. Its effect in combat still needs verification. Scripted events can remove characters. Skip videos lets you skip all ten Operations videos. In-game sequences and results remain visible.</p>
 
 <p>Toggles. The launcher records gameplay modifier values in profile settings. At launch the runtime uses those settings to change game behavior. The effect can depend on the mode and whether the scene uses the relevant mechanic.</p>
 
-<p>Practice and normal play. To start practice in version 1.02, enable combat modifiers in Cheats and select Play on the home screen. Practice saves and trophies are separate. To resume normal play, exit the session, turn off all combat modifiers, including ally invincibility, and select Play again. Direct changes to profile progress persist.</p>
+<p>Practice and normal play. To start practice in version 1.02, enable at least one combat modifier in Cheats and select Play on the home screen. Practice saves and trophies are separate. To resume normal play, exit the session, turn off all combat modifiers, including ally invincibility, and select Play again. Direct changes to profile progress persist.</p>
 
 <sub>Related topics · <a href="#cheats-training-and-progress-changes">Cheats</a> · <a href="#trophy-collection-and-status">Trophy collection and status</a> · <a href="#what-resetting-progress-does">What resetting progress does</a></sub>
 
@@ -732,7 +732,7 @@
 
 <b>Game Producer</b> · <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>
 
-<p>I plan milestones, prioritize player feedback and decide which changes go into each update.</p>
+<p>I plan milestones, set priorities based on player feedback and decide which changes go into each update.</p>
 
 <b>Visual Designer</b> · <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>
 
@@ -890,7 +890,7 @@
 
 <p><a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> build. <a href="https://www.python.org/"><picture><img src="../marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> and <a href="https://learn.microsoft.com/powershell/">PowerShell</a> scripts coordinate preparation and builds. <a href="https://llvm.org/"><picture><img src="../marks/llvm.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a> and <a href="https://clang.llvm.org/">Clang</a> from <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> compile native code. The <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> shell uses <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET 8</a> and <a href="https://learn.microsoft.com/dotnet/desktop/winforms/">Windows Forms</a>. <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> renders the local <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a> and <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> interface.</p>
 
-<p>Graphics and media. The project uses <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> draws on published shader code and lookup tables. <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../marks/ffmpeg.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a> media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> coefficients from <a href="https://github.com/vgmstream/vgmstream">vgmstream</a>. Actual package contents depend on platform and build.</p>
+<p>Graphics and media. The project uses <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> draws on published shader code and lookup tables. <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>’s inventory also lists <a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../marks/ffmpeg.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a> for media decoding, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> and <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> coefficients from <a href="https://github.com/vgmstream/vgmstream">vgmstream</a>. Actual package contents depend on platform and build.</p>
 
 <p>Sources and notices. Upstream <a href="https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md">THIRD_PARTY.md</a> records contributions derived from <a href="https://github.com/Vita3K/Vita3K"><picture><img src="../marks/vita3k.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>, the <a href="https://vitasdk.org/"><picture><img src="../marks/vitasdk.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> identifier database and supporting libraries. <a href="https://github.com/libsdl-org/SDL">SDL</a> uses the <a href="https://www.zlib.net/">zlib</a> license and <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> uses <a href="https://opensource.org/license/mit">MIT</a>. Consult each component for the applicable version, conditions and notice text.</p>
 
@@ -1136,7 +1136,7 @@
 
 <p>Free access. Make the listing and download free of charge. Under this permission, access to the file must not require payment, a premium subscription, a mandatory donation, a separate purchase or installation of a paid downloader. Support for the author remains voluntary.</p>
 
-<p>Attribution. Identify <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>, its author <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, the version and the original release link on the download page. Until there is a public release, you may link to the author’s profile. Identify independent mirrors as such and retain copyright and license notices. Hosting does not imply endorsement.</p>
+<p>Attribution. On the download page, name <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and its author, <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, specify the version and link to the original release. Until there is a public release, you may link to the author’s profile. Identify independent mirrors as such and retain copyright and license notices. Hosting does not imply endorsement.</p>
 
 <p>No bundled game. This permission does not cover the game, its patches, firmware, keys, extracted assets or other players’ saves. Do not bundle them in an archive, installer or companion download. Users supply their own lawfully obtained files. If uncertain about package contents, link to the author’s publication only.</p>
 
@@ -1152,7 +1152,7 @@
 
 <p>Directories and launchers. A third-party launcher may open the author’s release page. Redistributing files is subject to their respective licenses. Identify the update and support provider. Disclose additional components, network requests and data practices separately. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>’s privacy disclosures cover the application itself.</p>
 
-<p>Modified versions. Review <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">repository licensing</a> and individual file terms before reusing code. Identify changes, dates and authors. For binaries under <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a>, comply with section 3 on corresponding source. An upstream archive missing your changes may be insufficient. Do not label a modification as a <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> release.</p>
+<p>Modified versions. Review the <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">repository licensing</a> terms and check for additional conditions on individual files before reusing code. Identify changes, dates and authors. For binaries under <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a>, comply with section 3 on providing the corresponding source code. An upstream archive missing your changes may be insufficient. Do not label a modification as a <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> release.</p>
 
 <sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#distribution-and-third-party-packages">Distribution and third-party packages</a></sub>
 
@@ -1168,7 +1168,7 @@
 
 ### Use, warranties and liability
 
-<p>Before launch. Use materials only in ways you are entitled to use them. Terms can vary by territory, edition and update. This application grants no permission to bypass access controls, obtain other users’ data or share protected files.</p>
+<p>Before launch. Make sure you have the right to use the materials as intended. Terms can vary by territory, edition and update. This application grants no permission to bypass access controls, obtain other users’ data or share protected files.</p>
 
 <p>Compatibility. To the extent permitted by law, the software is supplied as is. Error-free operation, compatibility with every game version, driver or device and preservation of progress across versions are not guaranteed.</p>
 
@@ -1182,13 +1182,13 @@
 
 <p>This voluntary project has no profit motive. The author charges nothing for the launcher, updates or original mods. Donations grant no exclusive access. Users must obtain the game, patches and system software separately and lawfully.</p>
 
-<p>Russia. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/">Article 1280</a> distinguishes observation during permitted use from decompilation. Paragraph 3 requires lawful possession and necessity for interoperability of an independently developed program. The information must have been unavailable elsewhere and analysis is limited to necessary parts.</p>
+<p>Russia. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/">Article 1280</a> distinguishes observation during permitted use from decompilation. Under paragraph 3, you must lawfully possess a copy, and decompilation must be necessary for an independently developed program to interoperate with other programs. The information must have been unavailable elsewhere and analysis is limited to necessary parts.</p>
 
 <p>Use and disclosure are restricted to what interoperability requires. The information may not be used to develop a substantially similar program or otherwise infringe exclusive rights. This gives no blanket authorization to port an entire game. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/">Article 1299</a> separately addresses technological protection measures.</p>
 
 <p>EU and US. Article 6 of <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directive 2009/24/EC</a> and <a href="https://www.law.cornell.edu/uscode/text/17/1201">17 USC § 1201</a>(f) set different requirements for interoperability. <a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/">Sony v. Connectix</a> concerned intermediate BIOS copies in emulator development. Its holding does not automatically cover distribution of translated game logic.</p>
 
-<p>Bug reports should include edition ID, game and launcher versions, steps, expected and actual results. Remove personal data from logs. Omit game images, memory dumps, firmware and decompiled code.</p>
+<p>When reporting a bug, include the edition ID, game and launcher versions, steps to reproduce the issue, what you expected and what actually happened. Remove personal data from logs. Omit game images, memory dumps, firmware and decompiled code.</p>
 
 <sub>Related topics · <a href="#personal-use-and-sharing">Personal use and sharing</a> · <a href="#reverse-engineering-and-static-recompilation">Reverse engineering and static recompilation</a> · <a href="#international-rules-and-court-decisions">Case law</a> · <a href="#before-sharing-files-or-publishing-a-build">Before publishing</a> · <a href="#add-on-rights-and-publication-terms">Add-on rights</a></sub>
 
@@ -1196,7 +1196,7 @@
 
 <p>Purpose. Static recompilation translates instructions for a different architecture before execution. It can keep software usable on newer hardware and enable different controls and display options. Legal assessment depends on development inputs, what the output reproduces and what reaches users.</p>
 
-<p>US interoperability. In <a href="https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/">Sega v. Accolade</a> and <a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/">Sony v. Connectix</a>, the court found intermediate copying to study functional compatibility requirements fair use on those facts. The need for analysis and the nature of the resulting product mattered. Those holdings do not generally authorize distributing translated game code.</p>
+<p>US interoperability. In <a href="https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/">Sega v. Accolade</a> and <a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/">Sony v. Connectix</a>, the court found that, in the circumstances of each case, making intermediate copies to study compatibility requirements was fair use. The need for analysis and the nature of the resulting product mattered. Those holdings do not generally authorize distributing translated game code.</p>
 
 <p>Function and expression in the EU. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406">SAS Institute v. World Programming</a> distinguishes program functionality from protected expression. Article 5(3) of <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directive 2009/24/EC</a> concerns observation during permitted operations. Article 6 provides a narrow exception for obtaining necessary interoperability information not previously readily available for an independently created program. Both the scope of analysis and subsequent uses are limited.</p>
 
@@ -1222,7 +1222,7 @@
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/">Sony v. Connectix</a>, 203 F.3d 596 (US, 2000). The Ninth Circuit found intermediate copying during emulator development to be fair use. The finished emulator contained no copyrighted <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> material. Distribution of translated game code requires separate review. US access controls are also subject to <a href="https://www.law.cornell.edu/uscode/text/17/1201">17 USC § 1201</a>.</p>
 
-<p>Scope. These decisions concern specific disputes. None adjudicates <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Assessment of a particular build depends on its contents, distribution method and applicable law.</p>
+<p>Scope. These decisions concern specific disputes. None of the cases involved <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Assessment of a particular build depends on its contents, distribution method and applicable law.</p>
 
 <sub>Related topics · <a href="#interoperability-and-limits-on-code-use">Interoperability and limits on code use</a> · <a href="#compatibility-modifications-and-licensing">Compatibility, modifications and licensing</a> · <a href="#cases-on-software-and-licensing">Cases on software and licensing</a> · <a href="#cases-on-interfaces-presentation-and-purpose">Cases on interfaces, presentation and purpose</a></sub>
 
@@ -1230,7 +1230,7 @@
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Lewis Galoob Toys v. Nintendo</a>, 964 F.2d 965 (US, 1992). The Ninth Circuit upheld the ruling for the <a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Game Genie</a> maker. The display changes depended on the original game and did not produce an independent fixed version. The holding does not automatically extend to an archive of a modified game.</p>
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/">Micro Star v. FormGen</a>, 154 F.3d 1107 (US, 1998). In a dispute about a commercial level collection, the Ninth Circuit found likely success for the rightsholder and directed a preliminary injunction. Map files described new episodes using existing game art. Omitting the textures from the package did not settle the issue.</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/">Micro Star v. FormGen</a>, 154 F.3d 1107 (US, 1998). In a dispute about a commercial level collection, the Ninth Circuit found that the rights holder was likely to prevail and ordered a preliminary injunction. Map files described new episodes using existing game art. Omitting the textures from the package did not settle the issue.</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/975/832/163650/">Atari Games v. Nintendo</a>, 975 F.2d 832 (US, 1992). The Federal Circuit upheld a preliminary injunction. The circumstances of obtaining source code and copying protected expression mattered to the analysis. An interoperability goal does not justify using any source.</p>
 
@@ -1246,7 +1246,7 @@
 
 <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62020CJ0013#page=13">Top System v. Belgian State</a>, C‑13/20 (EU, 2021). The Court examined decompilation necessary for a lawful purchaser to correct errors affecting operation. Necessity, scope and applicable contractual terms matter. The ruling does not authorize unrestricted publication of resulting code.</p>
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html">Jacobsen v. Katzer</a>, 535 F.3d 1373 (US, 2008). The Federal Circuit treated the relevant Artistic License provisions as copyright license conditions and remanded for further proceedings. Zero price does not displace attribution and licensing duties. The <a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> must be assessed under its own terms.</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html">Jacobsen v. Katzer</a>, 535 F.3d 1373 (US, 2008). The Federal Circuit treated the relevant Artistic License provisions as copyright license conditions and remanded for further proceedings. Even when software is available at no charge, attribution and licensing requirements still apply. The <a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> must be assessed under its own terms.</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/ca9/09-15932/09-15932-2011-02-25.html">MDY Industries v. Blizzard Entertainment</a>, 629 F.3d 928 (US, 2010). The Ninth Circuit distinguished contractual promises from conditions limiting a copyright license. Technological measures were analyzed separately. A dispute over automation in an online game establishes no blanket rule for local modifiers.</p>
 
@@ -1258,7 +1258,7 @@
 
 <p><a href="https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2009cv06115/235418/61/">Tetris Holding v. Xio Interactive</a>, 863 F. Supp. 2d 394 (US, 2012). The District of New Jersey examined the game’s visual expression and distinctive presentation. It granted summary judgment for the plaintiffs. Distinguishing rules from their expression matters when evaluating visual copying.</p>
 
-<p><a href="https://supreme.justia.com/cases/federal/us/510/569/case.pdf#page=1">Campbell v. Acuff-Rose Music</a>, 510 U.S. 569 (US, 1994). In a music parody dispute, the Supreme Court rejected treating commercial character as dispositive. Fair use factors are weighed together. The decision does not imply that every free application qualifies.</p>
+<p><a href="https://supreme.justia.com/cases/federal/us/510/569/case.pdf#page=1">Campbell v. Acuff-Rose Music</a>, 510 U.S. 569 (US, 1994). In a music parody dispute, the Supreme Court rejected the idea that commercial use alone decides the issue. Fair use factors are weighed together. The decision does not imply that every free application qualifies.</p>
 
 <p><a href="https://www.supremecourt.gov/opinions/22pdf/21-869_87ad.pdf?os=vb_#page=7">Andy Warhol Foundation v. Goldsmith</a>, 598 U.S. 508 (US, 2023). The Supreme Court considered the first fair use factor for a specific magazine image license. The purpose and context of the challenged use mattered. A change of visual style alone does not settle publication rights.</p>
 

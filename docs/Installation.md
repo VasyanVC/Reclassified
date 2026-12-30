@@ -60,7 +60,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <p>We plan to develop mods alongside the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports in the first phase.</p>
 
-<p>The next phase pairs the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port with Vita Sync integration. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
+<p>We plan to integrate Vita Sync while developing the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
 
 <p>Multiplayer is currently unavailable. It may launch during work on the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set.</p>
 
@@ -78,7 +78,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <p>We tested the project on a laptop with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro, <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
-<p>A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
+<p>We also plan to test a less powerful PC with 4 cores, 8 threads, 8 GB of RAM and 4 GB of VRAM. Stable 30 or 60 FPS on that hardware has yet to be verified.</p>
 
 <p>Allow space for the extracted game, update, system software, shader cache and profiles. Check available space before extraction because the archive and extracted files can coexist during import.</p>
 
@@ -95,7 +95,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 #### <picture><img src="linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Linux test plan
 
-<p>Proposed first target: <a href="https://ubuntu.com/about/release-cycle"><picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS</a> x86‑64, 16 GB RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. We’ll compare this configuration with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and test other distributions separately.</p>
+<p>We plan to start with <a href="https://ubuntu.com/about/release-cycle"><picture><img src="marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS</a> x86‑64, 16 GB of RAM and a GPU with a <a href="https://www.vulkan.org/"><picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver. We’ll compare this configuration with <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and test other distributions separately.</p>
 
 <p>We plan to keep <a href="https://github.com/libsdl-org/SDL"><picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> and <picture><img src="marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. We’ll test <a href="https://docs.mesa3d.org/"><picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Mesa</a> and vendor drivers separately and check shader compilation, audio, input and frame pacing.</p>
 
@@ -121,7 +121,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <p>First we’ll evaluate memory limits, graphics and input, then compare handheld and TV modes. Compatibility is still unconfirmed.</p>
 
-<p><picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console selects PC button prompts. With <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con or a <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller attached to a PC, use the PC build.</p>
+<p>The <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console layout changes the button prompts you see on PC. With <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con or a <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller attached to a PC, use the PC build.</p>
 
 #### <picture><img src="wiiu-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>Wii U
 
@@ -305,17 +305,17 @@ First difference noticed
 
 <p>On first use or when adding a profile, use the pencil icon to choose from 27 avatars. Choose a menu language. Use 10–24 characters with no spaces. Only English letters, digits and <code>! ? . _ -</code> are accepted. Include at least one uppercase letter, one digit and one of those symbols.</p>
 
-<p>Nine segments show progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
+<p>The nine segments at the bottom show your progress. After naming your profile, set up display, graphics, sound, controls and HUD, then review game files, optional cheats and information.</p>
 
-<p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Create profile opens the main menu.</p>
+<p>Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the launcher resumes setup. Select Create profile to open the main menu.</p>
 
-<p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop. Check which profile is active afterward.</p>
+<p>The first profile is required. To discard an additional profile during setup, select Cancel below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check which profile is active afterward.</p>
 
 #### Main menu and launch sequence
 
 <p><strong>Getting started.</strong> Select a profile in the main menu. If Play is unavailable, check the entries beneath it. Verify the game and system software first, then prepare shaders. Display, graphics, controls, HUD and sound can be configured before starting a mission.</p>
 
-<p><strong>Saving changes.</strong> Standard settings apply as you edit. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p>
+<p><strong>Saving changes.</strong> Most settings take effect as you change them. Select Save to keep them. If prompted when leaving, choose Save or Cancel. Named presets are created separately.</p>
 
 <p><strong><a href="PLAYER.md#menu-music">Menu music.</a></strong> On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. With the record button focused, press <kbd>Tab</kbd> to reach the timeline. Press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
 
@@ -332,7 +332,7 @@ First difference noticed
 
 <p><strong>Verification.</strong> Select <strong>Check</strong> to refresh the status of installed files. Ready indicates technical compatibility checks, which cannot establish provenance or grant rights. The database shows where the source and prepared data reside.</p>
 
-<p><strong>Saves.</strong> Start with a new profile or import your own archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p>
+<p><strong>Saves.</strong> Start with a new profile or import your own profile archive. Back up your progress before importing or resetting it. Keep your original game, updates and personal files separate from the working library.</p>
 
 #### Game setup and version checks
 
@@ -358,7 +358,7 @@ First difference noticed
 
 <p><strong>Before extraction.</strong> The importer checks the entry list. It rejects encrypted entries, links, duplicate paths and paths escaping the extraction folder. This archive importer accepts at most 50,000 entries and 8 GiB of total uncompressed data.</p>
 
-<p><strong>Free space.</strong> The temporary drive needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows temporary drive even when the library is on another disk.</p>
+<p><strong>Free space.</strong> The drive containing the temporary folder needs room for the uncompressed data plus at least 256 MiB. The working library also occupies space at its destination. Check the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows temporary drive even when the library is on another disk.</p>
 
 <p><strong>After extraction.</strong> Extraction has a five-minute timeout. The importer then checks resulting paths, package types and editions. Normal cleanup removes the temporary staging directory. These checks cannot authenticate the materials. Use archives from a trusted source.</p>
 </details>

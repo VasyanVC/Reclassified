@@ -251,7 +251,7 @@ headings = re.findall(r'^\d{2}  (.+)$', reader.partition('=== License texts and 
 if [' '.join(t.split()) for t in topics] != headings:
     errors.append(('Information.txt', 'check the topic order against Information.md'))
 plain_reader = ' '.join(reader.split())
-for phrase in ['Linux x86‑64 and Android ports', 'macOS port with Vita Sync integration',
+for phrase in ['Linux x86‑64 and Android ports', 'We plan to integrate Vita Sync while developing the macOS port.',
                'new campaign modes and improved cutscenes', 'or during the macOS phase',
                'Multiplayer is currently unavailable', 'A Wii U port is a possibility']:
     if phrase not in plain_reader:

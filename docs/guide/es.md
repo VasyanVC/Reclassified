@@ -14,7 +14,7 @@
 
 <p>Me formé en economía y finanzas. Quiero que todos puedan jugar a sus juegos favoritos, sea cual sea la plataforma original. Por eso apoyo el desarrollo abierto que ayuda a mantenerlos accesibles.</p>
 
-<p>Respeto los derechos de autor y creo que siempre deben respetarse. Para mí, eso significa utilizar los materiales legalmente, dar crédito a sus autores y cumplir las condiciones de las licencias. Facilitar el acceso a los juegos nunca justifica vulnerar los derechos de sus creadores.</p>
+<p>Defiendo el respeto a los derechos de autor en todo momento. Para mí, eso significa utilizar los materiales legalmente, dar crédito a sus autores y cumplir las condiciones de las licencias. Facilitar el acceso a los juegos nunca justifica vulnerar los derechos de sus creadores.</p>
 
 <p>Desarrollo este proyecto no comercial por mi cuenta. Tengo previsto publicar las versiones en <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> cuando estén listas para su distribución. El apoyo en <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> es voluntario.</p>
 
@@ -22,7 +22,7 @@
 
 <p>Herramientas de IA <a href="https://docs.z.ai/guides/overview/overview"><picture><img src="../glm-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLM</a> (<a href="https://zcode.z.ai/en"><picture><img src="../zcode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ZCode</a>) · <a href="https://www.deepseek.com/"><picture><img src="../deepseek-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><picture><img src="../opencode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;OpenCode</a>) · <a href="https://chatgpt.com/"><picture><img src="../chatgpt-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ChatGPT</a> (<a href="https://openai.com/codex/"><picture><img src="../codex-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Codex</a>)</p>
 
-<p>El juego no está incluido. Necesitas los archivos de tu copia adquirida legalmente y el software oficial del sistema <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> de <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> sin modificar. El lanzador solo admite la versión 3.74 por ahora. Para jugar basta con la versión 1.00 del juego. Para entrenar necesitas la actualización 1.02 de la misma región. No se admiten otros juegos.</p>
+<p>El juego no está incluido. Necesitas los archivos de una copia del juego que hayas comprado legalmente y el software oficial del sistema <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> distribuido por <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, sin modificar. Por ahora, el lanzador solo admite la versión 3.74. Para jugar sin usar el modo de entrenamiento basta con la versión 1.00 del juego. Para entrenar necesitas la actualización 1.02 de la misma región. No se admiten otros juegos.</p>
 
 <p>Juego original para <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> © 2012 <a href="https://www.activision.com/"><picture><img src="../marks/activision.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc.</a></p>
 
@@ -40,7 +40,7 @@
 
 <p><strong>Juego y proyecto</strong> · <a href="#abrir-la-superposición-y-cambiar-su-tamaño">Superposición</a> · <a href="#perfiles-archivos-y-restablecimiento">Perfiles</a> · <a href="#colección-de-trofeos-y-estado-de-cada-uno">Trofeos</a> · <a href="#trucos-entrenamiento-y-cambios-en-el-progreso">Trucos</a> · <a href="#actualizaciones-descargas-y-sitios-externos">Actualizaciones</a> · <a href="#mi-trabajo-en-el-proyecto">Autor</a></p>
 
-<p><strong>Solución de problemas</strong> · <a href="#menú-principal-y-pasos-para-iniciar-el-juego">Jugar no está disponible</a> · <a href="#límites-de-importación-y-archivos-temporales">Error al importar</a> · <a href="#idioma-del-lanzador-idioma-del-juego-y-región">Falta un idioma</a> · <a href="#atajo-de-la-superposición-y-dispositivo-de-entrada">No se abre la superposición</a> · <a href="#rendimiento-y-tiempo-por-fotograma">Tirones</a> · <a href="#diagnosticar-y-comunicar-errores">Informar de un error</a></p>
+<p><strong>Solución de problemas</strong> · <a href="#menú-principal-y-pasos-para-iniciar-el-juego">«Jugar» no está disponible</a> · <a href="#límites-de-importación-y-archivos-temporales">Error al importar</a> · <a href="#idioma-del-lanzador-idioma-del-juego-y-región">Falta un idioma</a> · <a href="#atajo-de-la-superposición-y-dispositivo-de-entrada">No se abre la superposición</a> · <a href="#rendimiento-y-tiempo-por-fotograma">Tirones</a> · <a href="#diagnosticar-y-comunicar-errores">Informar de un error</a></p>
 
 ## 01 Resumen y primeros pasos
 
@@ -78,7 +78,7 @@
 
 <p>Si notas tirones, repite la misma escena después de preparar los shaders. Anota la resolución, el límite de FPS y el momento en que se produce el tirón. Comprueba si ocurre solo la primera vez o en cada repetición.</p>
 
-<p>Al informar de un error, indica la versión del lanzador, el ID del título y la versión del juego. Describe los pasos, el resultado esperado y lo que ocurrió. Comprueba si se repite al reiniciar. No adjuntes partidas, archivos de perfil ni archivos del juego.</p>
+<p>Al informar de un error, indica la versión del lanzador, el ID del título y la versión del juego. Describe los pasos, el resultado esperado y lo que ocurrió. Si puedes hacerlo sin riesgo de perder datos, comprueba si el problema se repite después de reiniciar. No adjuntes partidas guardadas, archivos de perfil ni archivos del juego.</p>
 
 <sub>Temas relacionados · <a href="#rendimiento-y-tiempo-por-fotograma">Rendimiento y tiempo por fotograma</a> · <a href="#supervisión-e-interpretación-de-métricas">Supervisión e interpretación de métricas</a> · <a href="#contenido-de-un-archivo-de-perfil">Contenido de un archivo de perfil</a> · <a href="#informes-vídeos-y-complementos">Informes, vídeos y complementos</a> · <a href="#datos-privacidad-y-redes">Datos, privacidad y redes</a></sub>
 
@@ -96,9 +96,9 @@
 
 <p>En la primera fase prevemos desarrollar mods en paralelo con las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
-<p>La siguiente fase combinará la versión para <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS con la integración de <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync. Después prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Más adelante podríamos considerar una versión para <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
+<p>En la siguiente fase tenemos previsto desarrollar la versión para <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS e integrar <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync. Después prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Más adelante podríamos considerar una versión para <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android y de los mods, o durante la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha.</p>
+<p>El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los mods y las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android o en la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha.</p>
 
 <p>Cada plataforma necesita su propia compilación. Cuando esté disponible, comprueba el sistema operativo, la arquitectura y la versión en <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> del repositorio de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
 
@@ -110,7 +110,7 @@
 
 **Versión actual**
 
-<p>Se recomienda <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. Para <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a>, el objetivo de compatibilidad es la versión 22H2. Comprueba el controlador compatible con <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> y <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Abrir el menú solo confirma que funciona la interfaz del lanzador. Comprueba por separado cómo se renderiza el juego.</p>
+<p>Se recomienda <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. Para <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a>, el objetivo de compatibilidad es la versión 22H2. Comprueba que el controlador gráfico sea compatible con <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> y que tengas instalado <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Abrir el menú solo confirma que funciona la interfaz del lanzador. Comprueba por separado cómo se renderiza el juego.</p>
 
 <p>Está previsto probar el juego con 8 GB de RAM. Aún no se ha confirmado que el rendimiento sea estable con esa capacidad. La memoria de vídeo se cuenta aparte.</p>
 
@@ -166,7 +166,7 @@
 
 **Previsto**
 
-<p>Después de la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS, prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Aún no hay una versión disponible para la consola. Tras las pruebas se definirán los objetivos de software del sistema, almacenamiento y FPS.</p>
+<p>Después de la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS, prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Aún no hay una versión disponible para la consola. Después de las pruebas se definirán los requisitos de software del sistema y de almacenamiento, así como el objetivo de FPS.</p>
 
 <p>Primero hay que evaluar los límites de memoria, los gráficos y los controles. Después se probarán los modos portátil y TV. Se desconoce si el juego será compatible.</p>
 
@@ -226,7 +226,7 @@
 
 <p>El paquete para <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 incluye <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET</a>. La interfaz requiere <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a>.</p>
 
-<p>Interfaz y juego. Los menús requieren <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Si la ventana aparece en blanco, comprueba la instalación de este componente y, si es necesario, repárala con el instalador de <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>. El motor gráfico del juego necesita un controlador compatible con <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Obtén las actualizaciones del controlador del fabricante de la tarjeta gráfica o del PC.</p>
+<p>Interfaz y juego. Los menús requieren <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Si la ventana aparece en blanco, comprueba la instalación de este componente y, si es necesario, repárala con el instalador de <a href="https://www.microsoft.com/"><picture><img src="../marks/microsoft.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft</a>. El motor gráfico del juego necesita un controlador compatible con <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Descarga las actualizaciones del controlador desde el sitio del fabricante de la tarjeta gráfica o del PC.</p>
 
 <sub>Temas relacionados · <a href="#guía-de-hardware-para-windows">Guía de hardware para Windows</a> · <a href="#preparación-del-juego-y-verificación-de-versiones">Preparar juego</a> · <a href="#certificados-firmas-digitales-y-verificación-de-archivos">Certificados, firmas digitales y verificación de archivos</a></sub>
 
@@ -250,7 +250,7 @@
 
 <p>Verificación. Pulsa «Comprobar» para actualizar el estado de los archivos instalados. El estado «Listo» confirma que se han superado las comprobaciones técnicas. No acredita el origen de la copia ni otorga derechos de uso. Abre «Base de datos» para localizar los archivos de origen y los preparados.</p>
 
-<p>Partidas guardadas. Crea un perfil o importa tu propio archivo de perfil. Haz una copia de seguridad de tu progreso antes de importar datos o restablecerlo. Guarda el juego original, las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.</p>
+<p>Partidas guardadas. Crea un perfil o importa tu propio archivo de perfil. Haz una copia de seguridad de tu progreso antes de importar datos o restablecer el progreso. Guarda el juego original, las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.</p>
 
 <sub>Temas relacionados · <a href="#preparación-del-juego-y-verificación-de-versiones">Preparar juego</a> · <a href="#descarga-e-instalación-del-software-del-sistema">Descarga e instalación del software del sistema</a> · <a href="#importar-archivos-zip-7z-rar-y-pkg">Importar archivos ZIP, 7z, RAR y PKG</a></sub>
 
@@ -260,9 +260,9 @@
 
 <p>Cómo guardar los cambios. Los ajustes habituales se aplican al modificarlos. Elige «Guardar» para conservarlos. Si aparece un aviso al salir, elige «Guardar» o «Cancelar». Los preajustes con nombre se crean por separado.</p>
 
-<p>En la pantalla de inicio, selecciona el disco para pausar o reanudar la música. Si la pista no se carga, vuelve a seleccionar el disco. Arrastra el puntero o el dedo sobre la onda de audio para cambiar de posición. Selecciona la barra de reproducción y usa las flechas izquierda y derecha para retroceder o avanzar un segundo por pulsación. Con el mando, selecciona la barra, confirma y pulsa izquierda o derecha en la cruceta. Para salir de este modo, vuelve a confirmar o pulsa el botón de volver.</p>
+<p>En la pantalla de inicio, selecciona el disco para pausar o reanudar la música. Si la pista no se carga, vuelve a seleccionar el disco. Arrastra el puntero o el dedo sobre la onda de audio para cambiar de posición. Con el botón del disco seleccionado, pulsa Tab para pasar a la barra de reproducción. Usa las flechas izquierda y derecha para retroceder o avanzar un segundo por pulsación. Con el mando, selecciona la barra, confirma y pulsa izquierda o derecha en la cruceta. Para salir de este modo, vuelve a confirmar o pulsa el botón de volver.</p>
 
-<p>Enlaces y disponibilidad. Los tres códigos QR de la parte superior abren el perfil de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> en <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>, el repositorio de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> y la página del autor en <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. El menú principal incluye un enlace a <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Mods y Native Sync aún no están disponibles. La integración con <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync está prevista para la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS.</p>
+<p>Enlaces y disponibilidad. Los tres códigos QR de la parte superior abren el perfil de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> en <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>, el repositorio de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> y la página del autor en <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. El menú principal incluye un enlace a <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Las opciones «Modificaciones» y «Native Sync» aún no están disponibles. La integración con <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync está prevista para la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS.</p>
 
 <sub>Temas relacionados · <a href="#inicio-y-personalización">Inicio y personalización</a> · <a href="#abrir-la-superposición-y-cambiar-su-tamaño">Abrir la superposición y cambiar su tamaño</a> · <a href="#actualizaciones-descargas-y-sitios-externos">Actualizaciones</a></sub>
 
@@ -276,7 +276,7 @@
 
 <p>Carpetas y paquetes. Si ya has extraído los datos, selecciona la carpeta del juego. El selector de paquetes muestra archivos PKG, <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, <a href="https://www.7-zip.org/7z.html">7z</a> y <a href="https://www.rarlab.com/">RAR</a>. La extensión permite seleccionar el archivo, pero su contenido debe tener la estructura prevista. Una actualización no sustituye al juego base.</p>
 
-<p>Si la verificación falla. Comprueba que puedas acceder a la carpeta, que haya espacio libre en la unidad y que la versión del paquete sea la correcta. Haz una copia de seguridad de tu progreso antes de volver a importar. No mezcles archivos de instalaciones ajenas.</p>
+<p>Si la verificación falla. Comprueba que puedas acceder a la carpeta, que haya espacio libre en la unidad y que la versión del paquete sea la correcta. Haz una copia de seguridad de tu progreso antes de volver a importar. No mezcles archivos de distintas instalaciones.</p>
 
 <p>PCSE00097 — Inglés PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
@@ -314,7 +314,7 @@
 
 <p>Tras la instalación, el lanzador comprueba tres archivos de sistema necesarios. Si la carpeta existe pero el software sigue apareciendo como no instalado, vuelve a descargar la actualización desde el sitio de <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o elige el archivo PUP original. No borres la carpeta.</p>
 
-<p>Actualizaciones separadas. El software del sistema y las actualizaciones del juego tienen funciones distintas. Instalar uno no actualiza el otro. La descarga del software del sistema no incluye niveles, partidas guardadas ni la actualización del juego.</p>
+<p>Actualizaciones separadas. La actualización del software del sistema y la del juego cumplen funciones distintas. Instalar una no instala la otra. La descarga del software del sistema no incluye niveles, partidas guardadas ni la actualización del juego.</p>
 
 <sub>Temas relacionados · <a href="#preparación-del-juego-y-verificación-de-versiones">Preparar juego</a> · <a href="#actualizaciones-descargas-y-sitios-externos">Actualizaciones</a></sub>
 
@@ -334,7 +334,7 @@
 
 <p>Ubicación de los archivos. En «Preparar juego» → «Base de datos», elige una edición instalada. Según los datos disponibles, podrás localizar el paquete de origen, los archivos extraídos, el contenido multimedia, los recursos, el software del sistema, el perfil, el lanzador y los datos de diagnóstico. «Mostrar» selecciona el archivo en el Explorador. «Abrir» abre la carpeta.</p>
 
-<p>Escritura en disco. La importación, la extracción, la preparación, los cambios de ajustes y las partidas crean o actualizan archivos locales. Guarda copias independientes de la imagen original y de la actualización del sistema. No consideres la biblioteca de trabajo un archivo que se conserva sin cambios.</p>
+<p>Escritura en disco. La importación, la extracción, la preparación, los cambios de ajustes y las partidas crean o actualizan archivos locales. Guarda copias independientes de la imagen original y de la actualización del sistema. El contenido de la biblioteca de trabajo puede cambiar.</p>
 
 <p>Antes de mover archivos. Cierra el juego y espera a que terminen las operaciones con archivos. Exporta por separado los perfiles que necesites. Tras el traslado, comprueba que se detecte la biblioteca, se carguen los perfiles y se conserve tu progreso antes de eliminar las copias anteriores.</p>
 
@@ -468,7 +468,7 @@
 
 ### Mando, palancas, movimiento y vibración
 
-<p>Distribución. Gaming Station, Play Box y Portable Console cambian los símbolos de los botones. El color seleccionado indica la conexión y las funciones disponibles. Al pulsar un botón se resaltan las acciones asignadas. El diagrama muestra el movimiento de las palancas.</p>
+<p>Distribución. Gaming Station, Play Box y Portable Console cambian los símbolos de los botones. Los indicadores de conexión y de funciones disponibles usan el color de la distribución elegida. Al pulsar un botón se resaltan las acciones asignadas. El diagrama muestra el movimiento de las palancas.</p>
 
 <p>Información del dispositivo. Para seleccionar el mando activo, el lanzador usa <a href="https://github.com/libsdl-org/SDL">SDL</a> para leer su ID, familia y tipo de conexión y comprobar si admite vibración y giroscopio. Los diagnósticos usan los valores de los ejes y el estado de los botones. La prueba del giroscopio mide la velocidad angular en tres ejes. Estos datos se procesan en el PC del jugador.</p>
 
@@ -478,7 +478,7 @@
 
 <p><a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Gaming Station Controller</a> — DualShock 3, DualShock 4, <a href="https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/">DualSense</a>. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Play Box Controller</a> — <a href="https://www.xbox.com/">Xbox 360</a>, <a href="https://www.xbox.com/"><picture><img src="../marks/xbox.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Xbox</a> One, <a href="https://www.xbox.com/">Xbox</a> Series. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Portable Console Controller</a> — Switch Pro, <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> (L/R), <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller.</p>
 
-<p>Los nombres identifican familias de distribuciones de botones. Los ejes, los botones y los sensores disponibles dependen de lo que detecten <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> y <a href="https://github.com/libsdl-org/SDL">SDL</a>. <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U requiere un controlador o adaptador compatible. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> carece de una segunda palanca. Usa un par que el sistema reconozca como un único mando.</p>
+<p>Los nombres identifican familias de distribuciones de botones. Los ejes, los botones y los sensores disponibles dependen de lo que detecten <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> y <a href="https://github.com/libsdl-org/SDL">SDL</a>. Para usar el <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller necesitas un controlador o un adaptador compatible. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> carece de una segunda palanca. Usa un par que el sistema reconozca como un único mando.</p>
 
 <sub>Temas relacionados · <a href="#acciones-asignaciones-e-iconos">Acciones, asignaciones e iconos</a> · <a href="#teclado-ratón-e-indicaciones-en-pantalla">Controles</a> · <a href="#atajo-de-la-superposición-y-dispositivo-de-entrada">Atajo de la superposición y dispositivo de entrada</a></sub>
 
@@ -500,7 +500,7 @@
 
 <p>Indicaciones. El icono de cada acción refleja la asignación actual. Para colocarlo, selecciona el grupo correspondiente del HUD. Al cambiar la escala, deja espacio para nombres largos, números y símbolos de teclas. Prueba la distribución en distintos modos de juego.</p>
 
-<p>Elementos transitorios. Los cambios de equipo, los avisos y las interacciones dependen de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.</p>
+<p>Elementos transitorios. Los cambios de equipamiento, los avisos y las interacciones dependen de lo que ocurra en el juego. Al activar un elemento, este podrá aparecer cuando se produzca el evento correspondiente. El editor puede mantener una muestra visible para que la coloques.</p>
 
 <p>Vídeos. Mantén pulsado el botón indicado hasta que se complete el contorno. Si lo sueltas antes, se cancela la acción.</p>
 
@@ -520,7 +520,7 @@
 
 <p>Sincronización. El desfase adelanta o retrasa el audio respecto al vídeo en milisegundos. Haz pequeños ajustes y compara el mismo evento. Vuelve a comprobar la sincronización si cambias de dispositivo de salida.</p>
 
-<p>La música del lanzador tiene su propio volumen. Pulsa el disco para pausar o reanudar la reproducción. El altavoz silencia la música sin pausarla. Ajusta el volumen con el deslizador o la rueda sobre el control.</p>
+<p>La música del lanzador tiene su propio volumen. Pulsa el disco para pausar o reanudar la reproducción. El altavoz silencia la música sin pausarla. Para ajustar el volumen, arrastra el deslizador o sitúa el puntero sobre el control y gira la rueda del ratón.</p>
 
 <sub>Temas relacionados · <a href="#pantalla-audio-y-supervisión-durante-la-partida">Pantalla, audio y supervisión durante la partida</a> · <a href="#guardar-cancelar-y-restablecer">Guardar, cancelar y restablecer</a></sub>
 
@@ -620,7 +620,7 @@
 
 <p>Exportar e importar. Al exportar tu perfil se crea un archivo <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> con el nombre del perfil, los ajustes y el progreso. Elige un nombre de archivo nuevo. El lanzador no sobrescribe los archivos existentes. Guarda la copia de seguridad en un lugar seguro y no la compartas. Tras importarla, comprueba tus partidas guardadas y preajustes.</p>
 
-<p>Restablecimiento y eliminación. Al restablecer el progreso se borran los resultados del juego y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil seleccionado, se borrará todo su contenido. Crea otro perfil antes de eliminar el último.</p>
+<p>Restablecimiento y eliminación. Al restablecer el progreso se borran los resultados del juego y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil seleccionado, se borrará todo su contenido. Si solo tienes un perfil, no podrás eliminarlo hasta que crees otro.</p>
 
 <sub>Temas relacionados · <a href="#inicio-y-personalización">Inicio y personalización</a> · <a href="#contenido-de-un-archivo-de-perfil">Contenido de un archivo de perfil</a> · <a href="#qué-ocurre-al-restablecer-el-progreso">Qué ocurre al restablecer el progreso</a></sub>
 
@@ -714,7 +714,7 @@
 
 <p>Interruptores. El lanzador guarda los valores de los modificadores de juego en los ajustes del perfil. Al iniciar el juego, el entorno de ejecución aplica esos ajustes para cambiar su comportamiento. El efecto puede variar según el modo y según si la escena usa la mecánica correspondiente.</p>
 
-<p>Práctica y partida normal. Para entrenar en la versión 1.02, activa los modificadores de combate en Trucos y pulsa Jugar en el menú principal. Las partidas y los trofeos de entrenamiento se guardan por separado. Para volver al juego normal, sal de la sesión, desactiva todos los modificadores de combate, incluida la invulnerabilidad de los aliados, y pulsa Jugar de nuevo. Los cambios directos en el progreso del perfil se conservan.</p>
+<p>Práctica y partida normal. Para entrenar en la versión 1.02, activa al menos un modificador de combate en Trucos y pulsa Jugar en el menú principal. Las partidas y los trofeos de entrenamiento se guardan por separado. Para volver al juego normal, sal de la sesión, desactiva todos los modificadores de combate, incluida la invulnerabilidad de los aliados, y pulsa Jugar de nuevo. Los cambios directos en el progreso del perfil se conservan.</p>
 
 <sub>Temas relacionados · <a href="#trucos-entrenamiento-y-cambios-en-el-progreso">Trucos</a> · <a href="#colección-de-trofeos-y-estado-de-cada-uno">Colección de trofeos y estado de cada uno</a> · <a href="#qué-ocurre-al-restablecer-el-progreso">Qué ocurre al restablecer el progreso</a></sub>
 
@@ -732,7 +732,7 @@
 
 <b>Game Producer</b> · <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>
 
-<p>Planifico las etapas del proyecto, priorizo las sugerencias de los jugadores y decido qué cambios incluir en cada actualización.</p>
+<p>Planifico las etapas del proyecto, establezco prioridades a partir de los comentarios de los jugadores y decido qué cambios incluir en cada actualización.</p>
 
 <b>Visual Designer</b> · <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>
 
@@ -836,9 +836,9 @@
 
 <p>El análisis identifica los límites de las funciones y los saltos entre ellas. El procesador de <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> admite dos codificaciones de instrucciones, <a href="https://www.arm.com/">ARM</a> y Thumb. Para interpretar cada instrucción hay que conocer su dirección y el modo de ejecución.</p>
 
-<p>El código C generado reproduce el funcionamiento de los registros, los indicadores y los saltos. Por ejemplo, un salto condicional puede depender de los indicadores que haya activado la operación anterior. La traducción conserva esa relación. No recupera los comentarios ni los nombres originales de las variables.</p>
+<p>El código C generado reproduce el funcionamiento de los registros, los indicadores y los saltos. Por ejemplo, un salto condicional puede depender de los valores que la operación anterior haya asignado a los indicadores de estado. La traducción conserva esa relación. No recupera los comentarios ni los nombres originales de las variables.</p>
 
-<p>Un compilador para PC compila de antemano el código C y el entorno de ejecución en un programa para x64. Por eso se habla de recompilación estática. No es necesario traducir de nuevo todas las funciones cada vez que se inicia el juego. La preparación de shaders de la GPU es un proceso independiente.</p>
+<p>Antes de ejecutar el juego, un compilador para PC convierte el código C y el entorno de ejecución en un programa para x64. Por eso se habla de recompilación estática. No es necesario traducir de nuevo todas las funciones cada vez que se inicia el juego. La preparación de shaders de la GPU es un proceso independiente.</p>
 
 <sub>Temas relacionados · <a href="#ingeniería-inversa-y-recompilación-estática">Ingeniería inversa y recompilación estática</a> · <a href="#memoria-llamadas-al-sistema-y-compatibilidad">Memoria, llamadas al sistema y compatibilidad</a> · <a href="#cómo-se-compilan-los-shaders">Cómo se compilan los shaders</a> · <a href="#derechos-de-adaptación-y-distribución">Derechos de adaptación y distribución</a></sub>
 
@@ -864,7 +864,7 @@
 
 <p>La ingeniería inversa estudia cómo interactúa un programa con su entorno de ejecución. Por ejemplo, la compatibilidad con un mando depende de cuándo lee el juego las entradas, del orden de los estados de los botones y del intervalo de valores de los ejes.</p>
 
-<p>La descompilación expresa las instrucciones de máquina en un lenguaje de nivel superior. Pueden perderse los nombres, los comentarios y la estructura original del proyecto. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> no necesita, modifica ni distribuye los archivos de código fuente originales del desarrollador.</p>
+<p>La descompilación expresa las instrucciones de máquina en un lenguaje de nivel superior. Pueden perderse los nombres, los comentarios y la estructura original del proyecto. <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> no requiere los archivos originales del código fuente del desarrollador, ni los modifica ni los distribuye.</p>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> traduce las instrucciones <a href="https://www.arm.com/">ARM</a> a C y las compila para x64 antes de la ejecución. El código resultante implementa la lógica del juego. Los derechos de reproducción, adaptación y distribución deben evaluarse por separado, incluso si el paquete no incluye el proyecto original con su código fuente.</p>
 
@@ -890,7 +890,7 @@
 
 <p>Compilación para <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Los scripts de <a href="https://www.python.org/"><picture><img src="../marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python</a> y <a href="https://learn.microsoft.com/powershell/">PowerShell</a> coordinan la preparación y la compilación. <a href="https://llvm.org/"><picture><img src="../marks/llvm.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;LLVM</a> y <a href="https://clang.llvm.org/">Clang</a> de <a href="https://github.com/mstorsjo/llvm-mingw">llvm-mingw</a> compilan el código nativo. La aplicación en <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a> usa <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">.NET 8</a> y <a href="https://learn.microsoft.com/dotnet/desktop/winforms/">Windows Forms</a>. <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> muestra la interfaz local creada con <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">HTML</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">CSS</a> y <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a>.</p>
 
-<p>Gráficos y medios. El proyecto utiliza <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> y <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> se basa en código de shaders y tablas de consulta publicados. El inventario de <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> también menciona la decodificación multimedia con <a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../marks/ffmpeg.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a>, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> y los coeficientes <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> de <a href="https://github.com/vgmstream/vgmstream">vgmstream</a>. El contenido del paquete depende de la plataforma y de la compilación.</p>
+<p>Gráficos y medios. El proyecto utiliza <a href="https://github.com/libsdl-org/SDL"><picture><img src="../marks/libsdl-org.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> y <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. <a href="https://github.com/iryoku/smaa">SMAA</a> se basa en código de shaders y tablas de consulta publicados. El inventario de <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> también menciona <a href="https://github.com/FFmpeg/FFmpeg"><picture><img src="../marks/ffmpeg.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;FFmpeg</a> para la decodificación multimedia, <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a> y los coeficientes <a href="https://github.com/vgmstream/vgmstream">HE‑VAG</a> de <a href="https://github.com/vgmstream/vgmstream">vgmstream</a>. El contenido del paquete depende de la plataforma y de la compilación.</p>
 
 <p>Fuentes y avisos. El archivo <a href="https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md">THIRD_PARTY.md</a> del proyecto de origen recoge las contribuciones derivadas de <a href="https://github.com/Vita3K/Vita3K"><picture><img src="../marks/vita3k.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita3K</a>, la base de datos de identificadores de <a href="https://vitasdk.org/"><picture><img src="../marks/vitasdk.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VitaSDK</a> y las bibliotecas auxiliares. <a href="https://github.com/libsdl-org/SDL">SDL</a> usa la licencia <a href="https://www.zlib.net/">zlib</a> y <a href="https://github.com/Thealexbarney/LibAtrac9">LibAtrac9</a>, la licencia <a href="https://opensource.org/license/mit">MIT</a>. Consulta la versión, las condiciones y el texto de los avisos aplicables a cada componente.</p>
 
@@ -954,7 +954,7 @@
 
 <p>Transferencias de datos. El lanzador no envía al autor estadísticas de juego, partidas guardadas ni archivos de perfil. Para jugar en local no necesitas subir el juego a un servidor del proyecto. La sección de red enumera las solicitudes externas.</p>
 
-<p>Servicios del juego. El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android y de los mods, o durante la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha. La versión actual no se conecta a los servidores oficiales del juego, no inicia sesión en ninguna cuenta en línea ni sincroniza trofeos con <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
+<p>Servicios del juego. El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los mods y las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android o en la fase de <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha. La versión actual no se conecta a los servidores oficiales del juego, no inicia sesión en ninguna cuenta en línea ni sincroniza trofeos con <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
 
 <p>Antes de compartir una grabación, revisa la cabecera de la superposición y las notificaciones. Podrían verse tu apodo, tu avatar y tus trofeos. Si vas a informar de un error, recorta la imagen para mostrar solo la zona relevante.</p>
 
@@ -972,7 +972,7 @@
 
 <p>Interfaz de la aplicación. <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> abre la carpeta local LauncherWeb en la dirección virtual reclassified.local. La ayuda y la búsqueda funcionan sin conexión. Los enlaces y códigos QR de arriba llevan a <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> y <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. La pantalla de inicio también incluye un enlace a <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>.</p>
 
-<p>Al abrir la pantalla de inicio, el lanzador solicita la lista pública de personas que apoyan el proyecto a <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a>. Mientras la pantalla esté visible, la comprueba aproximadamente cada hora y al recuperar la conexión. La última copia válida se conserva en este equipo. La solicitud no incluye datos del perfil. Puedes jugar sin la lista. Si la comprobación falla, el lanzador vuelve a intentarlo al cabo de un minuto. Si el problema persiste, el intervalo aumenta de forma gradual hasta un máximo de 15 minutos.</p>
+<p>Al abrir la pantalla de inicio, el lanzador solicita a <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a> la lista pública de personas que apoyan el proyecto. Mientras la pantalla esté visible, la comprueba aproximadamente cada hora y al recuperar la conexión. La última copia válida se conserva en este equipo. La solicitud no incluye datos del perfil. Puedes jugar sin la lista. Si la comprobación falla, el lanzador vuelve a intentarlo al cabo de un minuto. Si el problema persiste, el intervalo aumenta de forma gradual hasta un máximo de 15 minutos.</p>
 
 <p>Búsqueda de nuevas versiones. Si el paquete indica un repositorio de versiones, el lanzador puede consultar <a href="https://docs.github.com/en/rest">api.github.com</a> al iniciarse para buscar la última versión publicada. La comparación de versiones se realiza en local. La solicitud no incluye archivos de perfil, el archivo del juego ni estadísticas de juego. Si no hay un repositorio configurado, el lanzador usa la información de versión local.</p>
 
@@ -996,7 +996,7 @@
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> es un proyecto no comercial dedicado a un solo juego. La compilación interna incluye material de vista previa. No incluye el juego completo, sus actualizaciones, el software del sistema ni las claves de acceso.</p>
 
-<p>Trabajar con instrucciones de máquina no equivale a acceder al proyecto original del estudio. No distribuimos el código fuente de los desarrolladores del juego. El código traducido, las imágenes, los sonidos y las bibliotecas de terceros pueden tener distintos titulares. Hay que comprobar por separado qué permite usar cada material.</p>
+<p>Trabajar con instrucciones de máquina no equivale a acceder al proyecto original del estudio. No distribuimos el código fuente de los desarrolladores del juego. El código traducido, las imágenes, los sonidos y las bibliotecas de terceros pueden tener distintos titulares. Hay que comprobar por separado qué fundamento jurídico permite utilizar cada material.</p>
 
 <sub>Temas relacionados · <a href="#tu-copia-del-juego-y-el-software-del-sistema">Tu copia del juego y el software del sistema</a> · <a href="#créditos-derechos-y-licencias">Créditos, derechos y licencias</a> · <a href="#capturas-de-pantalla-logotipos-sonido-y-recursos-del-hud">Capturas de pantalla, logotipos, sonido y recursos del HUD</a> · <a href="#recompilación-estática-paso-a-paso">Recompilación estática paso a paso</a></sub>
 
@@ -1006,7 +1006,7 @@
 
 <p>Si tienes acceso al repositorio privado, busca informes similares en <a href="https://github.com/VasyanVC/Reclassified/issues">GitHub Issues</a>. Indica las versiones del lanzador y del juego, el ID del título, los pasos para reproducir el problema, el resultado esperado y el resultado real. No incluyas partidas guardadas, datos personales, claves ni archivos del juego.</p>
 
-<p>Puedes apoyar al desarrollador en <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. La instalación, los ajustes y las actualizaciones son gratuitos. El apoyo no concede derechos sobre el juego ni su distribución.</p>
+<p>Puedes apoyar al desarrollador en <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. La instalación, los ajustes y las actualizaciones son gratuitos. Apoyar el proyecto no te otorga derechos sobre el juego ni te autoriza a distribuir sus materiales.</p>
 
 <sub>Temas relacionados · <a href="#apoyo-voluntario-al-autor">Apoyo voluntario al autor</a> · <a href="#datos-privacidad-y-redes">Datos, privacidad y redes</a> · <a href="#acceso-a-internet-registro-y-suscripciones">Acceso a Internet, registro y suscripciones</a></sub>
 
@@ -1102,7 +1102,7 @@
 
 ### Modificaciones y optimización
 
-<p>Funciones disponibles actualmente. Los ajustes gráficos, el editor del HUD y los modificadores de juego integrados funcionan independientemente del futuro menú de modificaciones. Elige un perfil y abre el panel correspondiente. Este menú todavía no permite instalar complementos de terceros.</p>
+<p>Funciones disponibles actualmente. Los ajustes gráficos, el editor del HUD y los modificadores de juego integrados funcionan independientemente del futuro menú «Modificaciones». Elige un perfil y abre el panel correspondiente para cambiar los ajustes. Aún no puedes instalar complementos de terceros desde «Modificaciones».</p>
 
 <p>Qué modifican los ajustes. Los ajustes del perfil determinan cómo procesa los fotogramas el entorno de ejecución y dónde coloca el HUD. La preparación de shaders crea una caché local. Para cambiar la gamma, la escala del HUD o el suavizado de bordes, el lanzador no necesita sobrescribir los archivos del juego que has proporcionado.</p>
 
@@ -1110,7 +1110,7 @@
 
 <p>Compatibilidad y progreso. Las mejoras de rendimiento dependen de la escena, el hardware y el controlador. Haz una copia de seguridad de tu perfil antes de hacer pruebas. Desactivar un ajuste no revierte los resultados registrados, los cambios en las partidas guardadas ni los trofeos obtenidos.</p>
 
-<p>La participación en el desarrollo y las pruebas es voluntaria. No tengo previsto vender mis complementos, cobrar por activarlos, ofrecer suscripciones ni conceder privilegios a quienes hagan donaciones. Para publicar un complemento de terceros en nombre del proyecto se necesita una autorización específica del autor de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
+<p>La participación en el desarrollo y las pruebas de mis complementos es voluntaria. En el caso de estos complementos, no tengo previsto venderlos, cobrar por activarlos, ofrecer suscripciones ni conceder privilegios a quienes hagan donaciones. Para publicar un complemento de terceros en nombre del proyecto se necesita una autorización específica del autor de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
 
 <p>Entre las ideas para los mods se incluyen nuevos modos de jugar la campaña y mejoras en las secuencias de vídeo. La selección aún no es definitiva. Prevemos desarrollar los mods en paralelo con las versiones para <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
@@ -1122,7 +1122,7 @@
 
 <p>Antes de la publicación. Indica el autor del complemento, la versión, la compilación compatible, las dependencias y los pasos para desinstalarlo. Explica qué datos podrían cambiar y cómo afectaría a las partidas guardadas. Conserva los avisos de derechos de autor e incluye los textos de las licencias cuando así lo exijan sus condiciones.</p>
 
-<p>Evaluación jurídica. Distribuir un mod gratis y conservar los archivos originales no basta para determinar si compartirlo es legal. En la Unión Europea, los artículos 4 a 6 de la <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directiva 2009/24/CE</a> distinguen los derechos exclusivos sobre el software de las excepciones. Las condiciones aplicables dependen del acto concreto, su finalidad y la legislación aplicable.</p>
+<p>Evaluación jurídica. Distribuir un mod gratis y conservar los archivos originales no basta para determinar si compartirlo es legal. En la Unión Europea, los artículos 4 a 6 de la <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directiva 2009/24/CE</a> distinguen los derechos exclusivos sobre el software de las excepciones. Las condiciones dependen del acto concreto, de su finalidad y de la legislación aplicable.</p>
 
 <p>Cambios en la memoria. En el asunto <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159">C‑159/23</a>, el Tribunal de Justicia de la Unión Europea examinó los valores de las variables almacenadas en la memoria RAM que no permitían reproducir ni recrear el programa. Esta conclusión no se extiende automáticamente a los parches de ejecutables, la distribución de recursos del juego ni la elusión de protecciones técnicas.</p>
 
@@ -1202,7 +1202,7 @@
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/">Lexmark International v. Static Control Components</a>, 387 F.3d 522 (US, 2004). El Tribunal de Apelaciones del Sexto Circuito anuló una medida cautelar y devolvió el caso al tribunal de origen. Al evaluar un programa para cartuchos de tóner, examinó los condicionantes técnicos que limitaban las opciones de implementación. El caso ilustra la utilidad de documentar por separado los requisitos de compatibilidad y las razones de cada decisión de programación.</p>
 
-<p>Evaluación de una compilación concreta. Distingue el código del entorno de ejecución escrito de forma independiente, las instrucciones traducidas y los recursos del juego. Exigir una copia propia no resuelve los derechos sobre los archivos ya incluidos en el paquete. Documenta el contenido, la procedencia y la base para distribuir cada versión. El acceso gratuito y la atribución no sustituyen los permisos necesarios.</p>
+<p>Evaluación de una compilación concreta. Distingue el código del entorno de ejecución escrito de forma independiente, las instrucciones traducidas y los recursos del juego. Exigir al usuario su propia copia del juego no resuelve la cuestión de los derechos sobre los archivos ya incluidos en el paquete. Documenta el contenido, la procedencia y la base para distribuir cada versión. El acceso gratuito y la atribución no sustituyen los permisos necesarios.</p>
 
 <sub>Temas relacionados · <a href="#ingeniería-inversa-y-recompilación-estática">Ingeniería inversa y recompilación estática</a> · <a href="#casos-sobre-programas-informáticos-y-licencias">Casos sobre programas informáticos y licencias</a></sub>
 
@@ -1210,7 +1210,7 @@
 
 <p>Tratados. El <a href="https://www.wipo.int/edocs/pubdocs/en/wipo_pub_287-accessible1.pdf">Convenio de Berna</a> (arts. 5, 9 y 12) regula la reproducción y la adaptación. El Acuerdo sobre los ADPIC (<a href="https://www.wto.org/ENGLISH/docs_e/legal_e/31bis_trips_04_e.htm">TRIPS</a>, arts. 9, 10 y 13) protege el código fuente y el código objeto. El <a href="https://www.wipo.int/edocs/mdocs/diplconf/en/crnr_dc/crnr_dc_94.html">Tratado de la OMPI sobre Derecho de Autor</a> (arts. 2, 4, 10 y 11) distingue las ideas de su expresión y trata las excepciones y las medidas tecnológicas. La legislación aplicable determina el alcance del uso permitido.</p>
 
-<p>Unión Europea. Los artículos 4 a 6 de la <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directiva 2009/24/CE</a> distinguen los derechos exclusivos, la observación de un programa y la descompilación. Para descompilar con el fin de lograr la interoperabilidad de un programa creado de forma independiente deben cumplirse condiciones específicas. En particular, la información no debe estar fácilmente disponible y los actos deben limitarse a las partes necesarias. También se restringe el uso y la divulgación de esa información.</p>
+<p>Unión Europea. Los artículos 4 a 6 de la <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">Directiva 2009/24/CE</a> distinguen los derechos exclusivos, la observación de un programa y la descompilación. Para descompilar con el fin de lograr la interoperabilidad de un programa creado de forma independiente deben cumplirse condiciones específicas. En particular, la información no debe estar fácilmente disponible y los actos deben limitarse a las partes necesarias. También se restringen el uso y la divulgación de esa información.</p>
 
 <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406">SAS Institute v. World Programming</a>, C‑406/10 (2012). El Tribunal de Justicia de la UE distinguió la funcionalidad de la forma de expresión protegida. Reproducir el comportamiento de un programa no autoriza por sí solo a copiar su código.</p>
 

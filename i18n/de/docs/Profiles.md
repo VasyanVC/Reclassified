@@ -195,7 +195,7 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 
 #### Wenn Ergebnisse voneinander abweichen
 
-<p>Fehlen Belegungen oder Trophäen? Prüfe Profil, Region und Layout. Erstelle vor dem Import oder Zurücksetzen eine Sicherung. Beim Zurücksetzen können sich Daten ändern, die für die Fehlersuche wichtig sind.</p>
+<p>Fehlen Belegungen oder Trophäen? Prüfe deinen Spitznamen, die Spielregion und das aktive Layout. Sichere dein aktuelles Profil, bevor du ein Archiv importierst oder das Profil zurücksetzt. Beim Zurücksetzen können sich Daten ändern, die für die Fehlersuche wichtig sind.</p>
 
 <p>Ruckelt das Spiel, wiederhole nach der Shader-Vorbereitung dieselbe Szene. Notiere Auflösung, FPS-Limit und Zeitpunkt des Ruckelns. Prüfe, ob es nur beim ersten Mal oder bei jedem Durchlauf auftritt. Ist es gefahrlos möglich, prüfe das Verhalten auch nach einem Neustart. Nenne in deiner <a href="Reports.md#welche-angaben-gehören-in-die-meldung">Fehlermeldung</a> Launcher-Version, Titel-ID, Spielversion, Schritte, erwartetes Ergebnis und tatsächliches Verhalten. Lass Spielstände, Profilarchive und Spieldateien weg.</p>
 </details>
@@ -253,7 +253,7 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 
 <p><strong>Zeitpunkt der Freischaltung.</strong> Datum und Uhrzeit richten sich nach deiner <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Zeitzone und der im Launcher gewählten Sprache. Wechselst du die Zeitzone, kann für eine um Mitternacht herum freigeschaltete Trophäe ein anderes Datum erscheinen.</p>
 
-<p><strong>Fehlende Datumsangaben.</strong> Fehlt der Zeitstempel oder ist er ungültig, bleibt das Datumsfeld leer. Der Launcher trägt weder das heutige Datum noch das Importdatum des Profils oder das Veröffentlichungsdatum eines Leitfadens ein. Eine Trophäe kann auch ohne genaues Datum als freigeschaltet gelten.</p>
+<p><strong>Fehlende Datumsangaben.</strong> Fehlt der Zeitstempel oder ist er ungültig, bleibt das Datumsfeld leer. Der Launcher trägt weder das heutige Datum noch das Importdatum des Profils noch das Veröffentlichungsdatum eines Leitfadens ein. Eine Trophäe kann auch ohne genaues Datum als freigeschaltet gelten.</p>
 
 <p><strong>Dauer.</strong> Unter einer Minute zeigt der Zähler Sekunden an, danach Minuten und Sekunden. Ab einer Stunde zeigt er Stunden und volle Minuten an. Ein Strich steht für einen fehlenden oder ungültigen Wert. Der Zeitraum zwischen erstem und letztem Start umfasst auch Pausen und entspricht nicht der Spielzeit.</p>
 
@@ -302,7 +302,7 @@ Wechsle nach einer Übertragung zum importierten Profil und setze beide Filter z
 
 <p>Im Gespräch sind unter anderem Mods mit neuen Kampagnenmodi und verbesserten Zwischensequenzen. Die endgültige Auswahl ist noch offen. Wir planen, die Mods parallel zu den Portierungen auf <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux und <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android zu entwickeln. <a href="ROADMAP.md#reihenfolge-der-plattformen">Entwicklungsphasen</a></p>
 
-<p><strong>Kompatibilität und Spielfortschritt.</strong> Leistungsgewinne hängen von Szene, Hardware und Treiber ab. Sichere dein Profil, bevor du experimentierst. Das Deaktivieren einer Option macht weder aufgezeichnete Ergebnisse noch Änderungen an Spielständen oder bereits freigeschaltete Trophäen rückgängig.</p>
+<p><strong>Kompatibilität und Spielfortschritt.</strong> Leistungsgewinne hängen von Szene, Hardware und Treiber ab. Sichere dein Profil, bevor du experimentierst. Wenn du eine Option deaktivierst, bleiben aufgezeichnete Ergebnisse, Änderungen an Spielständen und bereits freigeschaltete Trophäen erhalten.</p>
 
 <p>Die Beteiligung an Entwicklung und Tests ist freiwillig. Für meine Erweiterungen plane ich weder Verkauf noch kostenpflichtige Aktivierung, Abonnements oder Vorteile für Spender. Wer eine Erweiterung von Dritten im Namen des Projekts veröffentlichen möchte, braucht dafür die gesonderte Zustimmung des Projektautors.</p>
 </details>

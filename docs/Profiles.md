@@ -185,11 +185,11 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 #### Trophy progress and guides
 
-<p>Trophies lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the list without deleting records.</p>
+<p>The Trophies tab lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the list without deleting records.</p>
 
 <p>The card tracks the objective. For example, 3 / 5 means two steps remain. Check the lock for award status. Platinum counts the other 33 trophies.</p>
 
-<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Guides opens the full list. The overlay uses <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
+<p>The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking. Select Guides to open the full list on <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
 <p><strong>Missing an award?</strong> Scroll over the cards. Hover over the grade counter and select the first row to show all grades. Click the active status filter again to clear it. Changing a filter returns the list to the top.</p>
 
@@ -210,7 +210,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Export and import.</strong> Export creates a profile ZIP. Choose a new filename. Existing archives are left untouched. It may contain personal preferences, name and progress. Keep it as a private backup. Verify an archive’s source before import and check that your saves and presets are still available afterward.</p>
 
-<p><strong>Reset and deletion.</strong> Progress reset concerns game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. Create another profile before deleting your last one.</p>
+<p><strong>Reset and deletion.</strong> Resetting progress affects game results and trophies. Reset individual settings from their own menus. Deletion affects the entire selected profile. If you have only one profile, you’ll need to create another before you can delete it.</p>
 
 #### Inside a profile archive
 
@@ -224,7 +224,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Affected data.</strong> A reset affects saves, trophy records, local cheat snapshots, play time, and combat counters for the active profile. Confirm the selected player first.</p>
 
-<p><strong>Retained data.</strong> Launcher configuration and HUD layout files are outside the progress reset list. Use the individual settings panels to restore graphics, sound or controls.</p>
+<p><strong>Retained data.</strong> Resetting progress leaves your launcher settings and HUD layouts intact. Use the individual settings panels to restore graphics, sound or controls.</p>
 
 <p><strong>Remaining data.</strong> Reset can move previous records into an internal profile backup directory. It is not a secure disk erasure function. Separately exported archives also remain at their chosen destinations.</p>
 
@@ -234,7 +234,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Combined totals.</strong> Combat statistics combine recorded events across modes, including eliminations, headshots, equipment events and movement. A breakdown and a total can refer to the same events. Do not add them together.</p>
 
-<p><strong>Limits.</strong> Some values require new gameplay events. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
+<p><strong>Limits.</strong> Some counters update only when the corresponding event occurs in the game. Older saves may lack counters needed to reconstruct a complete history. Resets and edited results can affect comparisons.</p>
 </details>
 
 <details open><summary><strong>📅 Trophy dates and external guides</strong></summary>
@@ -255,7 +255,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Missing dates.</strong> An invalid or missing timestamp leaves the date blank. The launcher does not substitute today’s date, the profile import date or a guide’s publication date. A trophy can have an earned status without an exact date.</p>
 
-<p><strong>Duration.</strong> The counter shows seconds below one minute, then minutes and seconds. From one hour it shows hours and whole minutes. A dash means no valid value is available. The interval between first and last launch includes breaks and does not measure playing time.</p>
+<p><strong>Duration.</strong> The counter shows seconds below one minute, then minutes and seconds. Once you reach an hour, it shows hours and whole minutes. A dash means no valid value is available. The interval between first and last launch includes breaks and does not measure playing time.</p>
 
 <p><strong>Using a guide.</strong> Match the trophy name and requirement to the launcher entry. For a console guide, identify the action and look up its current binding in Controls. A broken link does not change the local trophy status.</p>
 
@@ -265,7 +265,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Placement terms.</strong> These links are provided for reference. The <a href="https://github.com/VasyanVC"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified author</a> has no promotional arrangements with the sites, receives no referral fees and does not represent their operators.</p>
 
-<p><strong>What the link includes.</strong> The launcher opens the address in the system browser only on your action. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p>
+<p><strong>What the link includes.</strong> The launcher opens the address in the system browser only when you select the link. A link can identify a particular achievement. It does not embed your nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a guide site.</p>
 
 <p><strong>External site policies.</strong> After navigation, the browser connects to the selected site. Its operator sets terms of use, request processing and cookie policies. Guide authors and other rightsholders retain rights to their materials. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not control publications, advertising, availability or the accuracy of advice.</p>
 </details>
@@ -280,7 +280,7 @@ To check progress after a transfer, switch to the imported profile and clear bot
 
 <p><strong>Resetting a result.</strong> When previous values were saved before activation, reset uses those values. Without a snapshot, the selected result may return to its default. Restoring a snapshot may replace a more recent result. Export a backup first.</p>
 
-<p><strong>Training.</strong> Always offer training restores the invitation each time you enter the relevant menu. Turning it off restores normal behavior. Repeating training does not require wiping your profile.</p>
+<p><strong>Training.</strong> With Always offer training enabled, you’ll see the invitation each time you open the relevant menu. Turning it off restores normal behavior. Repeating training does not require wiping your profile.</p>
 
 #### How local modifiers are applied
 

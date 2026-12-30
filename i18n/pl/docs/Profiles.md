@@ -189,13 +189,13 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 <p>Karta pokazuje postęp w realizacji celu. Na przykład 3 / 5 oznacza, że pozostały dwa kroki. Kłódka wskazuje, czy trofeum jest już odblokowane. Do zdobycia platyny liczą się pozostałe 33 trofea.</p>
 
-<p>Strzałka pod pucharem otwiera poradnik dotyczący zablokowanego trofeum. Po zdobyciu trofeum strzałka znika. Wybierz „Poradniki”, aby otworzyć pełną listę. Nakładka korzysta z serwisu <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
+<p>Strzałka pod pucharem otwiera poradnik dotyczący zablokowanego trofeum. Po zdobyciu trofeum strzałka znika. Aby otworzyć pełną listę, wybierz „Poradniki” w launcherze lub „Przewodniki” w nakładce. W nakładce lista otwiera się w serwisie <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../../../docs/marks/stratege.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a>.</p>
 
 <p><strong>Brakuje trofeum?</strong> Przewijaj listę kółkiem myszy nad kartami. Najedź na licznik rang i wybierz pierwszy wiersz, aby wyświetlić wszystkie rangi. Kliknij ponownie aktywny filtr stanu, aby go wyłączyć. Po zmianie filtra lista wraca na początek.</p>
 
 #### Gdy wyniki się różnią
 
-<p>Brakuje przypisań lub trofeów? Sprawdź profil, region i układ. Przed importem lub resetem wykonaj kopię zapasową. Reset może zmienić dane potrzebne do ustalenia przyczyny problemu.</p>
+<p>Brakuje przypisań lub trofeów? Sprawdź pseudonim, region gry i aktywny układ sterowania. Przed importem lub resetowaniem utwórz kopię zapasową profilu. Resetowanie może zmienić dane potrzebne do ustalenia przyczyny problemu.</p>
 
 <p>Jeśli gra się przycina, po przygotowaniu shaderów powtórz tę samą scenę. Zanotuj rozdzielczość, limit FPS i moment wystąpienia przycięcia. Sprawdź, czy zdarza się to tylko za pierwszym razem, czy przy każdym przejściu. Jeśli jest to bezpieczne, sprawdź też, czy problem powraca po ponownym uruchomieniu. Przygotuj <a href="Reports.md#co-należy-uwzględnić">zgłoszenie błędu</a> i podaj wersję launchera, identyfikator i wersję gry, wykonane kroki, oczekiwany rezultat i rzeczywisty wynik. Nie dołączaj zapisów gry, archiwów profili ani plików gry.</p>
 </details>
@@ -224,7 +224,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 <p><strong>Dane objęte zmianą.</strong> Resetowanie obejmuje zapisy gry, dane o trofeach, lokalne migawki stanu kodów, czas gry i statystyki walki aktywnego profilu. Najpierw sprawdź, który gracz jest wybrany.</p>
 
-<p><strong>Zachowane dane.</strong> Resetowanie postępów nie obejmuje konfiguracji launchera ani plików układu HUD. Grafikę, dźwięk i sterowanie możesz przywrócić w odpowiednich panelach ustawień.</p>
+<p><strong>Zachowane dane.</strong> Resetowanie postępów nie obejmuje konfiguracji launchera ani plików układu HUD. Domyślne ustawienia grafiki, dźwięku i sterowania możesz przywrócić w odpowiednich panelach.</p>
 
 <p><strong>Pozostałe dane.</strong> Podczas resetowania wcześniejsze dane mogą trafić do wewnętrznego folderu kopii zapasowych profilu. Resetowanie nie służy do bezpiecznego wymazywania danych z dysku. Wyeksportowane osobno archiwa pozostają w wybranych lokalizacjach.</p>
 
@@ -255,7 +255,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 <p><strong>Brakujące daty.</strong> Jeśli brakuje znacznika czasu lub jest on nieprawidłowy, pole daty pozostaje puste. Launcher nie wstawia w to miejsce bieżącej daty, daty importu profilu ani daty publikacji poradnika. Trofeum może być oznaczone jako zdobyte mimo braku dokładnej daty.</p>
 
-<p><strong>Czas trwania.</strong> Poniżej minuty licznik pokazuje sekundy, a następnie minuty i sekundy. Od godziny wyświetla godziny i pełne minuty. Kreska oznacza brak prawidłowej wartości. Czas między pierwszym a ostatnim uruchomieniem obejmuje przerwy i nie jest miarą czasu gry.</p>
+<p><strong>Czas trwania.</strong> Przez pierwszą minutę licznik pokazuje sekundy, a następnie minuty i sekundy. Po upływie godziny pokazuje godziny i pełne minuty. Kreska oznacza brak prawidłowej wartości. Czas między pierwszym a ostatnim uruchomieniem obejmuje przerwy i nie jest miarą czasu gry.</p>
 
 <p><strong>Korzystanie z poradnika.</strong> Porównaj nazwę trofeum i warunek jego zdobycia z wpisem w launcherze. Jeśli korzystasz z poradnika dla konsoli, ustal, o jaką czynność chodzi, i sprawdź jej aktualne przypisanie w sekcji „Sterowanie”. Niedziałający link nie zmienia lokalnego statusu trofeum.</p>
 
@@ -280,7 +280,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 <p><strong>Resetowanie wyniku.</strong> Jeśli poprzednie wartości zapisano przed włączeniem opcji, resetowanie je przywróci. Bez migawki wybrany wynik może wrócić do wartości domyślnej. Przywrócenie migawki może zastąpić nowszy wynik. Najpierw wyeksportuj kopię zapasową.</p>
 
-<p><strong>Trening.</strong> Po włączeniu opcji „Zawsze proponuj trening” propozycja treningu pojawi się przy każdym otwarciu odpowiedniego menu. Wyłączenie tej opcji przywraca zwykłe działanie gry. Aby powtórzyć trening, nie musisz usuwać danych profilu.</p>
+<p><strong>Samouczek.</strong> Jeśli włączysz opcję „Zawsze proponuj trening”, przy każdym otwarciu odpowiedniego menu gra zaproponuje przejście samouczka. Wyłączenie tej opcji przywraca zwykłe działanie gry. Aby powtórzyć samouczek, nie musisz usuwać danych profilu.</p>
 
 #### Jak stosowane są lokalne modyfikatory
 
@@ -294,7 +294,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 #### Modyfikacje i optymalizacja
 
-<p><strong>Obecnie dostępne funkcje.</strong> Ustawienia grafiki, edytor HUD i wbudowane modyfikatory rozgrywki działają niezależnie od planowanego menu modyfikacji. Wybierz profil i otwórz odpowiedni panel ustawień. W tym menu nie można jeszcze instalować dodatków innych twórców.</p>
+<p><strong>Obecnie dostępne funkcje.</strong> Ustawienia grafiki, edytor HUD i wbudowane modyfikatory rozgrywki działają niezależnie od planowanego menu „Modyfikacje”. Wybierz profil i otwórz odpowiedni panel ustawień. W tym menu nie można jeszcze instalować dodatków innych twórców.</p>
 
 <p><strong>Na co wpływają ustawienia.</strong> Ustawienia profilu określają sposób przetwarzania klatek i rozmieszczenie elementów HUD w środowisku wykonawczym. Podczas przygotowywania shaderów powstaje lokalna pamięć podręczna. Zmiana współczynnika gamma, skali HUD lub wygładzania krawędzi nie wymaga nadpisania przez launcher dostarczonych plików gry.</p>
 
@@ -304,7 +304,7 @@ Aby sprawdzić postępy po przeniesieniu danych, wybierz zaimportowany profil i 
 
 <p><strong>Zgodność i postępy w grze.</strong> Wzrost wydajności zależy od sceny, sprzętu i sterownika. Przed eksperymentami wykonaj kopię zapasową profilu. Wyłączenie opcji nie cofa zapisanych wyników, zmian w zapisach gry ani przyznanych trofeów.</p>
 
-<p>Udział w tworzeniu projektu i testach jest dobrowolny. W przypadku moich dodatków nie planuję sprzedaży, płatnej aktywacji, abonamentów ani przywilejów dla darczyńców. Opublikowanie dodatku innego twórcy w imieniu projektu wymaga osobnej zgody autora projektu.</p>
+<p>Udział w tworzeniu i testowaniu moich dodatków jest dobrowolny. W przypadku moich dodatków nie planuję sprzedaży, płatnej aktywacji, abonamentów ani przywilejów dla darczyńców. Opublikowanie dodatku innego twórcy w imieniu projektu wymaga osobnej zgody autora projektu.</p>
 </details>
 
 ---

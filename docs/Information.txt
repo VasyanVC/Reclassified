@@ -17,11 +17,11 @@ create player profiles and customize graphics, audio, controls and the HUD.
 
 VasyanVC · I live in the Russian Federation / Republic of Crimea / Hero City of Sevastopol
 
-I’m an independent developer aged 20 to 35. Reclassified is my first project.
+I’m an independent developer. I’m between 20 and 35 years old. Reclassified is my first project.
 
-I trained as an economist and finance specialist. I want people to be able to play the games
-they love regardless of the original platform. That is why I support open development that
-helps keep games accessible.
+I studied economics and finance. I want people to be able to play the games they love
+regardless of the original platform. That is why I support open development that helps keep
+games accessible.
 
 I respect copyright and believe it must always be upheld. For me, that means using material
 lawfully, crediting creators and complying with license terms. Making games more accessible
@@ -35,15 +35,15 @@ changes to include.
 
 AI tools GLM (ZCode) · DeepSeek (OpenCode) · ChatGPT (Codex)
 
-The game is not included. Supply files from your legally purchased copy and unmodified
-official PS Vita system software from Sony. The launcher currently accepts only version 3.74.
-The base game (1.00) is enough for normal play. Practice requires the matching regional 1.02
-update. Other games are unsupported.
+The game is not included. You’ll need the files from your own legally purchased copy of the
+game and the official, unmodified PS Vita system software from Sony. The launcher currently
+accepts only version 3.74. The base game (1.00) is enough for normal play. Practice requires
+the matching regional 1.02 update. Other games are unsupported.
 
 Original PlayStation® Vita game © 2012 Activision Publishing, Inc.
 
-Searching in the launcher. Search for several words together. Press Enter for the next match
-or Shift + Enter for the previous one.
+Searching in the launcher. Enter one or more words. Press Enter for the next match or Shift +
+Enter for the previous one.
 
 Getting started · Requirements / First run / Game setup / Shaders / Database / Language and
 region
@@ -80,7 +80,7 @@ files on that card and run the check again. Then check whether the shaders are r
 See also · First launch and personalization / Your game and system software / Game setup /
 Shaders
 
-03  Checking changes in game
+03  How to test settings while playing
 
 Choose a quiet moment in the game. Opening the overlay does not pause the game. Change one
 setting, close the overlay with its assigned key or button and compare the results in the same
@@ -107,8 +107,8 @@ cap and when the stutter occurs. Check whether it happens only the first time or
 pass.
 
 When reporting a bug, include the launcher version, title ID and game version. Describe your
-steps, the expected result and what happened. Check whether it happens again after restarting.
-Omit saves, profile archives and game files.
+steps, the expected result and what happened. If you can do so without risking data loss,
+check whether the issue recurs after a restart. Omit saves, profile archives and game files.
 
 See also · Performance and frame time / Monitoring and interpreting metrics / Inside a profile
 archive / Reports, videos and add-ons / Data, privacy and networking
@@ -124,7 +124,7 @@ and its interface will remain priorities at every stage.
 
 We plan to develop mods alongside the Linux x86‑64 and Android ports in the first phase.
 
-The next phase pairs the macOS port with Vita Sync integration. We then plan to port the game
+We plan to integrate Vita Sync while developing the macOS port. We then plan to port the game
 to the original Nintendo Switch. A Wii U port is a possibility after that.
 
 Multiplayer is currently unavailable. It may launch during work on the Linux and Android ports
@@ -147,14 +147,14 @@ Prefer Windows 11 x64. The Windows 10 x64 compatibility target is 22H2. Check th
 driver and Microsoft Edge WebView2 Runtime. Opening the menu confirms that the launcher works,
 but it does not test game rendering.
 
-8 GB of RAM is a test target. Stable performance at this capacity is unconfirmed. Video memory
-is separate.
+We plan to test systems with 8 GB of RAM. We haven’t confirmed whether the game runs reliably
+with that much memory. Video memory is separate.
 
 We tested the project on a laptop with Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM and
 NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.
 
-A lower test target is 4 cores, 8 threads, 8 GB RAM and 4 GB VRAM. Stable 30 or 60 FPS on that
-hardware has yet to be verified.
+We also plan to test a less powerful PC with 4 cores, 8 threads, 8 GB of RAM and 4 GB of VRAM.
+Stable 30 or 60 FPS on that hardware has yet to be verified.
 
 Allow space for the extracted game, update, system software, shader cache and profiles. Check
 available space before extraction because the archive and extracted files can coexist during
@@ -184,7 +184,7 @@ FUTURE VERSIONS
 
 Planned
 
-Proposed first target: Ubuntu 24.04 LTS x86‑64, 16 GB RAM and a GPU with a Vulkan driver.
+We plan to start with Ubuntu 24.04 LTS x86‑64, 16 GB of RAM and a GPU with a Vulkan driver.
 We’ll compare this configuration with Windows and test other distributions separately.
 
 We plan to keep SDL3 and Vulkan. We’ll test Mesa and vendor drivers separately and check
@@ -227,8 +227,8 @@ testing.
 First we’ll evaluate memory limits, graphics and input, then compare handheld and TV modes.
 Compatibility is still unconfirmed.
 
-Portable Console selects PC button prompts. With Joy-Con or a Pro Controller attached to a PC,
-use the PC build.
+The Portable Console layout changes the button prompts you see on PC. With Joy-Con or a Pro
+Controller attached to a PC, use the PC build.
 
 See also · Controllers / Actions, bindings and icons / Porting and distribution rights
 
@@ -243,15 +243,15 @@ Use the pencil icon to change the avatar. Your nickname must contain 10–24 cha
 spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at
 least one uppercase letter, one digit and one of these symbols.
 
-Nine segments show progress. After naming your profile, set up display, graphics, sound,
-controls and HUD, then review game files, optional cheats and information.
+The nine segments at the bottom show your progress. After naming your profile, set up display,
+graphics, sound, controls and HUD, then review game files, optional cheats and information.
 
 Changes are saved as you go. Back and Next switch steps. Once the name is saved, reopening the
-launcher resumes setup. Create profile opens the main menu.
+launcher resumes setup. Select Create profile to open the main menu.
 
 The first profile is required. To discard an additional profile during setup, select Cancel
-below the progress bar. After two seconds, select Stop. Check which profile is active
-afterward.
+below the progress bar. After two seconds, select Stop to delete the unfinished profile. Check
+which profile is active afterward.
 
 See also · Before your first launch / Platforms and system requirements / Game setup / Save,
 cancel and reset / Profiles
@@ -268,7 +268,7 @@ rights granted under those licenses.
 
 This build runs only Call of Duty®: Black Ops Declassified. The launcher selects a runtime by
 edition and version. The runtime checks required components against known SHA-256 hashes.
-Renaming another title cannot change those hashes. Mismatches block launch.
+Renaming another game’s folder won’t change those hashes. Mismatches block launch.
 
 See also · Your game and system software / Reverse engineering and static recompilation /
 Interoperability and limits on code use
@@ -279,7 +279,8 @@ You can support the development and testing of Reclassified on Boosty. Check tha
 is VasyanVC. Contributions are optional.
 
 Equal access. Access to the application, features and updates is independent of contributions.
-Support conveys no game rights, priority service or promise to implement a feature.
+Contributing does not grant rights to the game, priority support or a guarantee that a feature
+will be added.
 
 The supporter board lists one-time donations in rubles first, followed by subscription tiers
 from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
@@ -311,7 +312,7 @@ The Windows x64 package includes .NET. The interface also requires WebView2 Runt
 
 Interface and game. Menus require Microsoft Edge WebView2 Runtime. If the window is blank,
 check the runtime and repair it using Microsoft’s installer if needed. The game renderer needs
-a Vulkan driver. Obtain driver updates from the graphics or PC manufacturer.
+a Vulkan driver. Download driver updates from the manufacturer of your graphics card or PC.
 
 See also · Windows hardware guide / Game setup / Certificates, digital signatures and file
 verification
@@ -348,9 +349,9 @@ Verification. Select Check to refresh the status of installed files. A ready sta
 that technical checks passed. It cannot establish the origin of a copy or grant rights to use
 it. Open Database to locate the source and prepared files.
 
-Saves. Start with a new profile or import your own archive. Back up your progress before
-importing or resetting it. Keep your original game, updates and personal files separate from
-the working library.
+Saves. Start with a new profile or import your own profile archive. Back up your progress
+before importing or resetting it. Keep your original game, updates and personal files separate
+from the working library.
 
 See also · Game setup / Downloading and installing system software / Importing ZIP, 7z, RAR
 and PKG
@@ -361,14 +362,14 @@ Getting started. Select a profile in the main menu. If Play is unavailable, chec
 beneath it. Verify the game and system software first, then prepare shaders. Display,
 graphics, controls, HUD and sound can be configured before starting a mission.
 
-Saving changes. Standard settings apply as you edit. Select Save to keep them. If prompted
-when leaving, choose Save or Cancel. Named presets are created separately.
+Saving changes. Most settings take effect as you change them. Select Save to keep them. If
+prompted when leaving, choose Save or Cancel. Named presets are created separately.
 
 On the home screen, select the record to pause or resume playback. If the track fails to load,
 select the record again to retry. Drag across the waveform with your mouse or finger to seek.
-Focus the timeline and press the left or right arrow key to move one second at a time. On a
-controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press
-Confirm or Back to finish.
+With the record button focused, press Tab to reach the timeline. Press the left or right arrow
+key to move one second at a time. On a controller, focus the timeline, press Confirm, then
+press left or right on the D-pad. Press Confirm or Back to finish.
 
 Links and availability. The three QR codes at the top open VasyanVC’s GitHub profile, the
 Reclassified repository and the creator’s Boosty page. The main menu links to Project Nativ.
@@ -394,8 +395,8 @@ files again. The active profile remembers your selection. Use separate profiles 
 progress apart.
 
 Folders and packages. Select the game directory for extracted data. The package picker lists
-PKG, ZIP, 7z and RAR. An extension lets you select a file, but the contents still need the
-expected layout. An update cannot substitute for the base game.
+PKG, ZIP, 7z and RAR. The file extension determines which files appear in the picker. The
+contents must also follow the expected layout. An update cannot substitute for the base game.
 
 If verification fails. Check that the folder is accessible, that the drive has free space and
 that the package version matches. Back up progress before importing again. Avoid mixing in
@@ -414,8 +415,8 @@ Downloading and installing system software / Shaders
 19  Importing ZIP, 7z, RAR and PKG
 
 Using the launcher. In Game setup, choose the package option. For ZIP, 7z and RAR this version
-calls the Windows installation of 7-Zip at C:/Program Files/7-Zip/7z.exe. A standalone PKG can
-be selected directly without first putting it into a ZIP.
+calls the Windows installation of 7-Zip at C:/Program Files/7-Zip/7z.exe. You can select a PKG
+file directly without putting it in a ZIP archive.
 
 What can go together. Use one edition per archive. Include one base game and one update, or
 just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo.
@@ -434,9 +435,9 @@ Before extraction. The importer checks the entry list. It rejects encrypted entr
 duplicate paths and paths escaping the extraction folder. This archive importer accepts at
 most 50,000 entries and 8 GiB of total uncompressed data.
 
-Free space. The temporary drive needs room for the uncompressed data plus at least 256 MiB.
-The working library also occupies space at its destination. Check the Windows temporary drive
-even when the library is on another disk.
+Free space. The drive containing the temporary folder needs room for the uncompressed data
+plus at least 256 MiB. The working library also occupies space at its destination. Check the
+Windows temporary drive even when the library is on another disk.
 
 After extraction. Extraction has a five-minute timeout. The importer then checks resulting
 paths, package types and editions. Normal cleanup removes the temporary staging directory.
@@ -522,9 +523,9 @@ GPU programs. For supported GXP programs, Project Nativ translates graphics inst
 SPIR-V. On Windows the Vulkan® backend accepts this intermediate representation. Built-in
 image processing programs and shaders derived from game resources have different origins.
 
-Preparing pipelines. Drawing an object takes shaders and compatible render state. These form a
-graphics pipeline. The launcher prebuilds known combinations. The driver can reuse earlier
-compilation work on later runs.
+Preparing pipelines. To draw an object, the GPU needs shaders and compatible rendering
+settings. These form a graphics pipeline. The launcher prebuilds known combinations. The
+driver can reuse earlier compilation work on later runs.
 
 What Shaders ready means. The check compares known modules with successful builds, accounting
 separately for variants skipped at the selected scale. It checks pipeline completion, errors
@@ -571,8 +572,8 @@ overlay / Interface (HUD) / Controls
 27  Display, frame rate and field of view
 
 Game window. Auto follows the primary Windows display during play. Select a display by name to
-keep using it. The list shows aspect ratio, resolution and refresh rate. Hz and the FPS cap
-are separate.
+keep using it. The list shows aspect ratio, resolution and refresh rate. The refresh rate in
+Hz is independent of the FPS cap.
 
 Frame rate and sync. 30 fps matches the original target. At 60 fps the system must prepare
 frames more frequently. Vertical sync coordinates presentation with display refresh and can
@@ -615,9 +616,9 @@ AMD FSR. AMD FSR is off by default. Turning it on selects Native AA. Choose vers
 Switching graphics presets preserves your FSR settings.
 
 Choosing a mode. Native AA processes the full scene. Quality renders about 44% of its pixels,
-Balanced about 35% and Performance 25%. They all reconstruct to the same size. These
-percentages describe the input image. FPS depends on CPU and GPU load. If moving objects leave
-trails, try Quality, Native AA or turn FSR off.
+Balanced about 35% and Performance 25%. All three modes reconstruct the image at the same
+output resolution. These percentages describe the input image. FPS depends on CPU and GPU
+load. If moving objects leave trails, try Quality, Native AA or turn FSR off.
 
 Internal resolution. The game renders the scene at the selected resolution and presents it in
 the window. Increasing it can improve fine detail and increase GPU work. A scale change can
@@ -652,8 +653,8 @@ and lookup tables to compute blending weights. The final pass blends neighboring
 those weights. Strong sharpening afterwards can emphasize edges again.
 
 Comparison limits. A preview frame helps examine still details. Launch a level to judge
-movement, latency and intermittent slowdowns. The preview monitor numbers do not measure your
-PC.
+movement, latency and intermittent slowdowns. The preview shows sample values. It doesn’t
+measure your PC’s performance.
 
 See also · Graphics, filtering and sharpness / Monitoring and interpreting metrics
 
@@ -691,9 +692,9 @@ instance, depend on press duration. The keyboard offers a separate prone binding
 Labels. Prompts use the active layout. If a symbol looks unexpected, check the profile, input
 device and saved changes. HUD icon sizing is separate from binding an action.
 
-Auto switches to the active input. Try a key or mouse movement, then a pad button or stick.
-Watch the prompts change. Movement is not added across devices. For a nonstandard device
-choose Custom device and map buttons and both directions of each axis.
+Auto switches to the active input. Press a key or move the mouse, then press a controller
+button or move a stick. Watch the prompts change. Movement is not added across devices. For a
+nonstandard device choose Custom device and map buttons and both directions of each axis.
 
 In the overlay, expand the front or rear view of the console. Click a highlighted area to jump
 to its action group. To restore a single modified binding, right-click its row and select
@@ -704,8 +705,8 @@ Interface (HUD)
 
 32  Controller, sticks, motion and vibration
 
-Layout. Gaming Station, Play Box and Portable Console change button symbols. The selected
-color identifies connectivity and available features. Pressing a button highlights its
+Layout. Gaming Station, Play Box and Portable Console change button symbols. The connection
+and feature indicators use the color of the selected layout. Pressing a button highlights its
 assigned actions, and the diagram shows stick movement.
 
 Device information. To select the active controller, the launcher uses SDL to read its ID,
@@ -716,16 +717,17 @@ player’s PC.
 Input tests. Use stick and gyro tests before changing sensitivity. Observe the resting state
 and then move the device. Changing the icon layout cannot supply missing sensor input.
 
-Feedback. Vibration enablement and strength apply to local gameplay events. Motors and effect
-support vary. If there is no response, check the selected controller and vibration setting.
+Feedback. The vibration toggle and strength setting control feedback during local play.
+Supported effects depend on the controller’s motors. If there is no response, check the
+selected controller and vibration setting.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
 Controller.
 
 Names indicate layout families. Axes, buttons and sensors depend on Windows and SDL detection.
-Wii U requires a compatible driver or adapter. A single Joy-Con lacks a second stick. Use a
-pair recognized as one pad.
+The Wii U Pro Controller requires a compatible driver or adapter. A single Joy-Con lacks a
+second stick. Use a pair recognized as one pad.
 
 See also · Actions, bindings and icons / Controls / Overlay shortcut and input device
 
@@ -770,9 +772,9 @@ AUDIO
 
 35  Audio, samples and synchronization
 
-Auto follows the default Windows output during play. If connecting headphones changes that
-default, audio switches without restarting. The icon shows the device type. Select a name to
-pin an output. Use the arrows to refresh.
+In Auto mode, the game uses the default audio output in Windows. If connecting headphones
+changes that default, audio switches without restarting. The icon shows the device type.
+Select a name to pin an output. Use the arrows to refresh.
 
 Volume levels. Master volume controls the overall level. Effects, voices and music have
 separate controls. Raising one category cannot restore sound while the master level is zero.
@@ -798,8 +800,8 @@ ACCESS AND CONTROLS
 
 36  Opening and resizing the overlay
 
-The Overlay hint shows the current shortcut. Press it to open or close the panel. Its five
-tabs are Trophies, Display, Audio, Controls and Cheats.
+The Overlay hint shows the current shortcut. Press the indicated key or button to open or
+close the panel. Its five tabs are Trophies, Display, Audio, Controls and Cheats.
 
 Gameplay continues while the panel is open. Pause the game first if needed. The header shows
 your avatar, nickname, language and active input device.
@@ -821,8 +823,8 @@ and monitoring in game / Trophy progress and guides
 In Controls, select the device, expand Overlay toggle button and select Open / close. Press
 the new key or controller button.
 
-Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused button to
-avoid opening it during play.
+Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused key or
+button so you don’t open the overlay by accident.
 
 If the shortcut fails, check the input source. Keyboard, gamepad and custom device have
 separate bindings. The adjacent reset icon restores the default.
@@ -833,7 +835,7 @@ overlay
 38  Actions, bindings and icons
 
 Find the action by name in Controls. Keyboard and mouse, gamepad and custom device can each
-use a different binding. Match guide instructions by action.
+use a different binding. If a guide uses a different layout, follow the action name.
 
 For Pause, read the icon beside the action for the selected source. Changing icon families
 changes prompts. Select the action to rebind it.
@@ -863,19 +865,20 @@ If you connect a monitor or headphones during play, open Display or Audio in the
 Select the circular arrows beside the device list, then choose the device. Hover over a row to
 see its full name.
 
-See also · Checking changes in game / Display, frame rate and field of view / Monitoring and
-interpreting metrics / Audio, samples and synchronization / Save, cancel and reset
+See also · How to test settings while playing / Display, frame rate and field of view /
+Monitoring and interpreting metrics / Audio, samples and synchronization / Save, cancel and
+reset
 
 40  Trophy progress and guides
 
-Trophies lists 34 awards. Open the counter to select a grade. Locked and Unlocked filter the
-list without deleting records.
+The Trophies tab lists 34 awards. Open the counter to select a grade. Locked and Unlocked
+filter the list without deleting records.
 
 The card tracks the objective. For example, 3 / 5 means two steps remain. Check the lock for
 award status. Platinum counts the other 33 trophies.
 
 The arrow below the cup opens a guide for a locked trophy. It disappears after unlocking.
-Guides opens the full list. The overlay uses Stratege.
+Select Guides to open the full list on Stratege.
 
 Scroll over the trophy cards. If a trophy is missing, hover over the counter and choose the
 first row to show all grades. Click the active status filter again to clear it. Changing a
@@ -888,8 +891,8 @@ See also · Trophy collection and status / Trophy links and third-party guides /
 In the launcher toolbar, Undo reverses the last edit. Reset restores section defaults. Use the
 adjacent reset icon where available for a single value.
 
-The Save changes dialog has no timer. Save keeps edits. Cancel restores the previous settings
-and leaves your profile intact.
+The Save changes dialog has no timer. Save keeps edits. In this dialog, Cancel discards all
+pending changes and restores the previous settings without resetting your profile.
 
 In Cheats, temporary effects and changes to your records work differently. Export a backup
 first. Before changing a record, check the active profile and wait for the confirmation button
@@ -919,9 +922,9 @@ Export and import. Export creates a ZIP file with your profile name, settings an
 Choose a new filename. The launcher leaves existing archives untouched. Keep the backup
 private. After importing it, check your saves and presets.
 
-Reset and deletion. Progress reset concerns game results and trophies. Reset individual
-settings from their own menus. Deletion affects the entire selected profile. Create another
-profile before deleting your last one.
+Reset and deletion. Resetting progress affects game results and trophies. Reset individual
+settings from their own menus. Deletion affects the entire selected profile. If you have only
+one profile, you’ll need to create another before you can delete it.
 
 See also · First launch and personalization / Inside a profile archive / What resetting
 progress does
@@ -948,8 +951,8 @@ does
 Affected data. Reset covers saves, trophy records, local cheat snapshots, play time and combat
 counters for the active profile. Confirm the selected player first.
 
-Retained data. Launcher configuration and HUD layout files are outside the progress reset
-list. Use the individual settings panels to restore graphics, sound or controls.
+Retained data. Resetting progress leaves your launcher settings and HUD layouts intact. Use
+the individual settings panels to restore graphics, sound or controls.
 
 Remaining data. Reset can move previous records into an internal profile backup directory. It
 is not a secure disk erasure function. Separately exported archives also remain at their
@@ -968,8 +971,9 @@ Combined totals. Combat statistics combine recorded events across modes, includi
 eliminations, headshots, equipment events and movement. A breakdown and a total can refer to
 the same events. Do not add them together.
 
-Limits. Some values require new gameplay events. Older saves may lack counters needed to
-reconstruct a complete history. Resets and edited results can affect comparisons.
+Limits. Some counters update only when the corresponding event occurs in the game. Older saves
+may lack counters needed to reconstruct a complete history. Resets and edited results can
+affect comparisons.
 
 See also · Profiles / Trophy collection and status
 
@@ -1000,9 +1004,9 @@ Missing dates. An invalid or missing timestamp leaves the date blank. The launch
 substitute today’s date, the profile import date or a guide’s publication date. A trophy can
 have an earned status without an exact date.
 
-Duration. The counter shows seconds below one minute, then minutes and seconds. From one hour
-it shows hours and whole minutes. A dash means no valid value is available. The interval
-between first and last launch includes breaks and does not measure playing time.
+Duration. The counter shows seconds below one minute, then minutes and seconds. Once you reach
+an hour, it shows hours and whole minutes. A dash means no valid value is available. The
+interval between first and last launch includes breaks and does not measure playing time.
 
 Using a guide. Match the trophy name and requirement to the launcher entry. For a console
 guide, identify the action and look up its current binding in Controls. A broken link does not
@@ -1020,10 +1024,10 @@ Placement terms. These links are provided for reference. The Reclassified author
 promotional arrangements with the sites, receives no referral fees and does not represent
 their operators.
 
-What the link includes. The launcher opens the address in the system browser only on your
-action. A link can identify a particular achievement. It does not embed your nickname, unlock
-status, timestamp, saves or player statistics. Local trophy viewing requires no visit to a
-guide site.
+What the link includes. The launcher opens the address in the system browser only when you
+select the link. A link can identify a particular achievement. It does not embed your
+nickname, unlock status, timestamp, saves or player statistics. Local trophy viewing requires
+no visit to a guide site.
 
 External site policies. After navigation, the browser connects to the selected site. Its
 operator sets terms of use, request processing and cookie policies. Guide authors and other
@@ -1046,16 +1050,16 @@ Resetting a result. When previous values were saved before activation, reset use
 values. Without a snapshot, the selected result may return to its default. Restoring a
 snapshot may replace a more recent result. Export a backup first.
 
-Training. Always offer training restores the invitation each time you enter the relevant menu.
-Turning it off restores normal behavior. Repeating training does not require wiping your
-profile.
+Training. With Always offer training enabled, you’ll see the invitation each time you open the
+relevant menu. Turning it off restores normal behavior. Repeating training does not require
+wiping your profile.
 
 See also · How local modifiers are applied / Inside a profile archive / Save, cancel and reset
 
 50  How local modifiers are applied
 
-No recoil or spread. In practice, toggle recoil and spread in the overlay for hip fire and
-aiming down sights.
+No recoil or spread. During a practice session, use the overlay to toggle recoil and spread
+both when firing from the hip and when aiming down sights.
 
 Operations. The Invulnerable allies option is intended to protect allies from ordinary damage.
 Its effect in combat still needs verification. Scripted events can remove characters. Skip
@@ -1065,10 +1069,10 @@ Toggles. The launcher records gameplay modifier values in profile settings. At l
 runtime uses those settings to change game behavior. The effect can depend on the mode and
 whether the scene uses the relevant mechanic.
 
-Practice and normal play. To start practice in version 1.02, enable combat modifiers in Cheats
-and select Play on the home screen. Practice saves and trophies are separate. To resume normal
-play, exit the session, turn off all combat modifiers, including ally invincibility, and
-select Play again. Direct changes to profile progress persist.
+Practice and normal play. To start practice in version 1.02, enable at least one combat
+modifier in Cheats and select Play on the home screen. Practice saves and trophies are
+separate. To resume normal play, exit the session, turn off all combat modifiers, including
+ally invincibility, and select Play again. Direct changes to profile progress persist.
 
 See also · Cheats / Trophy collection and status / What resetting progress does
 
@@ -1080,7 +1084,7 @@ Project Creator · VasyanVC
 I define the project vision and decide which original features to preserve on PC.
 
 Game Producer · VasyanVC
-I plan milestones, prioritize player feedback and decide which changes go into each update.
+I plan milestones, set priorities based on player feedback and decide which changes go into each update.
 
 Visual Designer · VasyanVC
 I design the visual identity, logos, typography and window animations.
@@ -1254,7 +1258,7 @@ from llvm-mingw compile native code. The C# shell uses .NET 8 and Windows Forms.
 renders the local HTML, CSS and JavaScript interface.
 
 Graphics and media. The project uses SDL3 and Vulkan. SMAA draws on published shader code and
-lookup tables. Project Nativ’s inventory also lists FFmpeg media decoding, LibAtrac9 and
+lookup tables. Project Nativ’s inventory also lists FFmpeg for media decoding, LibAtrac9 and
 HE‑VAG coefficients from vgmstream. Actual package contents depend on platform and build.
 
 Sources and notices. Upstream THIRD_PARTY.md records contributions derived from Vita3K, the
@@ -1673,10 +1677,10 @@ Free access. Make the listing and download free of charge. Under this permission
 the file must not require payment, a premium subscription, a mandatory donation, a separate
 purchase or installation of a paid downloader. Support for the author remains voluntary.
 
-Attribution. Identify Reclassified, its author VasyanVC, the version and the original release
-link on the download page. Until there is a public release, you may link to the author’s
-profile. Identify independent mirrors as such and retain copyright and license notices.
-Hosting does not imply endorsement.
+Attribution. On the download page, name Reclassified and its author, VasyanVC, specify the
+version and link to the original release. Until there is a public release, you may link to the
+author’s profile. Identify independent mirrors as such and retain copyright and license
+notices. Hosting does not imply endorsement.
 
 No bundled game. This permission does not cover the game, its patches, firmware, keys,
 extracted assets or other players’ saves. Do not bundle them in an archive, installer or
@@ -1707,10 +1711,11 @@ Redistributing files is subject to their respective licenses. Identify the updat
 provider. Disclose additional components, network requests and data practices separately.
 Reclassified’s privacy disclosures cover the application itself.
 
-Modified versions. Review repository licensing and individual file terms before reusing code.
-Identify changes, dates and authors. For binaries under GNU GPL v2, comply with section 3 on
-corresponding source. An upstream archive missing your changes may be insufficient. Do not
-label a modification as a VasyanVC release.
+Modified versions. Review the repository licensing terms and check for additional conditions
+on individual files before reusing code. Identify changes, dates and authors. For binaries
+under GNU GPL v2, comply with section 3 on providing the corresponding source code. An
+upstream archive missing your changes may be insufficient. Do not label a modification as a
+VasyanVC release.
 
 See also · Certificates, digital signatures and file verification / Distribution and
 third-party packages
@@ -1733,8 +1738,8 @@ See also · Before publishing / Use, warranties and liability
 
 81  Use, warranties and liability
 
-Before launch. Use materials only in ways you are entitled to use them. Terms can vary by
-territory, edition and update. This application grants no permission to bypass access
+Before launch. Make sure you have the right to use the materials as intended. Terms can vary
+by territory, edition and update. This application grants no permission to bypass access
 controls, obtain other users’ data or share protected files.
 
 Compatibility. To the extent permitted by law, the software is supplied as is. Error-free
@@ -1755,10 +1760,10 @@ This voluntary project has no profit motive. The author charges nothing for the 
 updates or original mods. Donations grant no exclusive access. Users must obtain the game,
 patches and system software separately and lawfully.
 
-Russia. Article 1280 distinguishes observation during permitted use from decompilation.
-Paragraph 3 requires lawful possession and necessity for interoperability of an independently
-developed program. The information must have been unavailable elsewhere and analysis is
-limited to necessary parts.
+Russia. Article 1280 distinguishes observation during permitted use from decompilation. Under
+paragraph 3, you must lawfully possess a copy, and decompilation must be necessary for an
+independently developed program to interoperate with other programs. The information must have
+been unavailable elsewhere and analysis is limited to necessary parts.
 
 Use and disclosure are restricted to what interoperability requires. The information may not
 be used to develop a substantially similar program or otherwise infringe exclusive rights.
@@ -1769,9 +1774,9 @@ EU and US. Article 6 of Directive 2009/24/EC and 17 USC § 1201(f) set different
 for interoperability. Sony v. Connectix concerned intermediate BIOS copies in emulator
 development. Its holding does not automatically cover distribution of translated game logic.
 
-Bug reports should include edition ID, game and launcher versions, steps, expected and actual
-results. Remove personal data from logs. Omit game images, memory dumps, firmware and
-decompiled code.
+When reporting a bug, include the edition ID, game and launcher versions, steps to reproduce
+the issue, what you expected and what actually happened. Remove personal data from logs. Omit
+game images, memory dumps, firmware and decompiled code.
 
 See also · Personal use and sharing / Reverse engineering and static recompilation / Case law
 / Before publishing / Add-on rights
@@ -1783,10 +1788,10 @@ execution. It can keep software usable on newer hardware and enable different co
 display options. Legal assessment depends on development inputs, what the output reproduces
 and what reaches users.
 
-US interoperability. In Sega v. Accolade and Sony v. Connectix, the court found intermediate
-copying to study functional compatibility requirements fair use on those facts. The need for
-analysis and the nature of the resulting product mattered. Those holdings do not generally
-authorize distributing translated game code.
+US interoperability. In Sega v. Accolade and Sony v. Connectix, the court found that, in the
+circumstances of each case, making intermediate copies to study compatibility requirements was
+fair use. The need for analysis and the nature of the resulting product mattered. Those
+holdings do not generally authorize distributing translated game code.
 
 Function and expression in the EU. SAS Institute v. World Programming distinguishes program
 functionality from protected expression. Article 5(3) of Directive 2009/24/EC concerns
@@ -1840,8 +1845,9 @@ during emulator development to be fair use. The finished emulator contained no c
 Sony material. Distribution of translated game code requires separate review. US access
 controls are also subject to 17 USC § 1201.
 
-Scope. These decisions concern specific disputes. None adjudicates Reclassified. Assessment of
-a particular build depends on its contents, distribution method and applicable law.
+Scope. These decisions concern specific disputes. None of the cases involved Reclassified.
+Assessment of a particular build depends on its contents, distribution method and applicable
+law.
 
 See also · Interoperability and limits on code use / Compatibility, modifications and
 licensing / Cases on software and licensing / Cases on interfaces, presentation and purpose
@@ -1854,7 +1860,7 @@ produce an independent fixed version. The holding does not automatically extend 
 of a modified game.
 
 Micro Star v. FormGen, 154 F.3d 1107 (US, 1998). In a dispute about a commercial level
-collection, the Ninth Circuit found likely success for the rightsholder and directed a
+collection, the Ninth Circuit found that the rights holder was likely to prevail and ordered a
 preliminary injunction. Map files described new episodes using existing game art. Omitting the
 textures from the package did not settle the issue.
 
@@ -1888,8 +1894,8 @@ code.
 
 Jacobsen v. Katzer, 535 F.3d 1373 (US, 2008). The Federal Circuit treated the relevant
 Artistic License provisions as copyright license conditions and remanded for further
-proceedings. Zero price does not displace attribution and licensing duties. The GNU GPL must
-be assessed under its own terms.
+proceedings. Even when software is available at no charge, attribution and licensing
+requirements still apply. The GNU GPL must be assessed under its own terms.
 
 MDY Industries v. Blizzard Entertainment, 629 F.3d 928 (US, 2010). The Ninth Circuit
 distinguished contractual promises from conditions limiting a copyright license. Technological
@@ -1910,8 +1916,8 @@ judgment for the plaintiffs. Distinguishing rules from their expression matters 
 evaluating visual copying.
 
 Campbell v. Acuff-Rose Music, 510 U.S. 569 (US, 1994). In a music parody dispute, the Supreme
-Court rejected treating commercial character as dispositive. Fair use factors are weighed
-together. The decision does not imply that every free application qualifies.
+Court rejected the idea that commercial use alone decides the issue. Fair use factors are
+weighed together. The decision does not imply that every free application qualifies.
 
 Andy Warhol Foundation v. Goldsmith, 598 U.S. 508 (US, 2023). The Supreme Court considered the
 first fair use factor for a specific magazine image license. The purpose and context of the

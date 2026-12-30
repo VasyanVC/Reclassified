@@ -156,7 +156,7 @@ flowchart TD
 
 #### До первого запуска
 
-<p>Создайте профиль, проверьте язык меню и откройте «Подготовка игры». Если доступно несколько изданий, перед выбором языка игры сверьте код региона с кодом вашей копии.</p>
+<p>Создайте профиль, проверьте язык меню и откройте раздел «Подготовка игры». Если доступно несколько изданий, перед выбором языка игры сверьте код региона с кодом вашей копии.</p>
 
 <p>Проверьте файлы игры и системное ПО по отдельности. Если проверка не пройдена, выберите нужные файлы в соответствующей карточке и повторите проверку. Затем проверьте готовность шейдеров.</p>
 </details>
@@ -173,7 +173,7 @@ flowchart TD
 
 #### Статическая рекомпиляция по шагам
 
-<p>Анализатор определяет границы функций и переходы между ними. Процессор <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita поддерживает два набора кодировок команд, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> и Thumb. Чтобы правильно прочитать инструкцию, нужно знать и адрес, и режим исполнения.</p>
+<p>Анализатор определяет границы функций и переходы между ними. Процессор <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita поддерживает два формата кодирования команд — <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> и Thumb. Чтобы правильно прочитать инструкцию, нужно знать и адрес, и режим исполнения.</p>
 
 <p>Рекомпилятор описывает действия инструкций на языке C. Например, для условного перехода важны флаги, которые выставила предыдущая операция. Перевод сохраняет эту зависимость. Имена переменных и комментарии авторов из машинного кода так не восстанавливаются.</p>
 
@@ -191,7 +191,7 @@ flowchart TD
 
 <p>Игровая логика определяет, что показать. Графический слой обрабатывает команды <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM и готовит ресурсы для видеокарты. Шейдеры отвечают за отдельные вычисления, например за преобразование вершин и цвет пикселей.</p>
 
-<p>Кэш позволяет повторно использовать подготовленные результаты. После смены видеокарты или драйвера проверьте статус в лаунчере. Повторная подготовка графики сама по себе не означает потери сохранений.</p>
+<p>Кэш позволяет повторно использовать подготовленные результаты. После смены видеокарты или драйвера проверьте готовность шейдеров в лаунчере. Повторная подготовка шейдеров не удаляет сохранения.</p>
 </details>
 
 <details open><summary><strong>🎨 Преобразование кода <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM, подготовка шейдеров и кэш</strong></summary>
@@ -220,7 +220,7 @@ flowchart TD
 
 <p>Назначение. Шейдеры задают операции, которые видеокарта выполняет при выводе изображения. Лаунчер заранее обрабатывает известные варианты шейдеров, чтобы уменьшить нагрузку при первом показе сцены. Эта операция выполняется отдельно от перевода кода процессора.</p>
 
-<p><strong>Проверка готовности.</strong> После проверки игры и системного ПО запустите компиляцию шейдеров. Лаунчер проверяет результат подготовки и записывает локальную отметку о завершении. Дождитесь доступности кнопки «Играть». Прерывание операции может потребовать повторного запуска подготовки.</p>
+<p><strong>Проверка готовности.</strong> После проверки игры и системного ПО запустите компиляцию шейдеров. Лаунчер проверяет результат подготовки и записывает локальную отметку о завершении. Дождитесь, пока кнопка «Играть» станет доступна. Если прервать подготовку, её может потребоваться запустить заново.</p>
 
 <p><strong>Задержки при первом запуске.</strong> Даже после подготовки драйвер может дополнительно обработать отдельные сцены, особенно после обновления или очистки кэша.</p>
 
@@ -228,7 +228,7 @@ flowchart TD
 
 <p><strong>Программы графического процессора.</strong> Для поддерживаемых игровых программ <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXP графическая часть <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> переводит инструкции в промежуточное представление <a href="https://www.khronos.org/spirv/"><picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPIR-V</a>. В <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows его принимает графическая подсистема <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan®</a>. Встроенные программы обработки изображения и шейдеры, полученные из игровых ресурсов, имеют разное происхождение.</p>
 
-<p><strong>Подготовка конвейеров.</strong> Для вывода объекта нужны шейдеры и согласованные настройки отрисовки. Вместе они образуют графический конвейер. Лаунчер запускает предварительное создание известных сочетаний. Драйвер может повторно использовать результаты при последующих запусках.</p>
+<p><strong>Подготовка конвейеров.</strong> Для вывода объекта нужны шейдеры и согласованные настройки отрисовки. Вместе они образуют графический конвейер. Лаунчер заранее создаёт конвейеры для известных сочетаний. Драйвер может повторно использовать результаты при последующих запусках.</p>
 
 <p><strong>Что означает «Шейдеры готовы».</strong> Проверка сопоставляет число известных модулей с числом успешно обработанных и отдельно учитывает варианты, пропущенные для выбранного масштаба. Проверяются результаты подготовки конвейеров, отсутствие ошибок и наличие локальной записи warm.txt. Отметка подтверждает выполнение этой проверки для конкретной конфигурации.</p>
 
@@ -249,7 +249,7 @@ flowchart TD
 
 <p><a href="https://fonts.google.com/specimen/Onest"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest</a><strong>.</strong> Основной интерфейс использует встроенный вариативный шрифт <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest. Он загружается из пакета лаунчера. Для части экранных элементов используется та же гарнитура. Набор символов для подписей клавиш подготовлен заранее из <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest. © 2021 The <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Onest Project Authors. Лицензия <a href="https://openfontlicense.org/open-font-license-official-text/"><picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL Open Font License 1.1</a>.</p>
 
-<p><strong>Системные гарнитуры.</strong> Для небольших кодов изданий и числовых значений применяются моноширинные гарнитуры, включая <a href="https://learn.microsoft.com/en-us/typography/font-list/consolas"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Consolas</a> при наличии. Резервный список интерфейса содержит <a href="https://learn.microsoft.com/en-us/typography/font-list/segoe-ui"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Segoe UI</a> и стандартный шрифт без засечек. <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows выбирает доступный шрифт, если основной символ отсутствует. Указание названия системной гарнитуры не предоставляет право передавать её файл.</p>
+<p><strong>Системные гарнитуры.</strong> Для кодов изданий и некоторых числовых показателей применяются моноширинные гарнитуры, включая <a href="https://learn.microsoft.com/en-us/typography/font-list/consolas"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Consolas</a> при наличии. Резервный список интерфейса содержит <a href="https://learn.microsoft.com/en-us/typography/font-list/segoe-ui"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Segoe UI</a> и стандартный шрифт без засечек. <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows выбирает доступный шрифт, если основной символ отсутствует. Указание названия системной гарнитуры не предоставляет право передавать её файл.</p>
 
 <p><a href="https://github.com/googlefonts/roboto-3-classic"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Roboto Condensed</a> и <a href="https://github.com/Outfitio/Outfit-Fonts"><picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Outfit</a>. В исходном дереве есть <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Roboto Condensed с латиницей и кириллицей для нативного интерфейса и <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Outfit в ресурсах оформления. Наличие файла в проекте не означает его использование в каждом окне. © 2011 The <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Roboto Project Authors. © 2021 The <picture><img src="../../../docs/marks/font.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Outfit Project Authors. Для обоих указана <picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SIL Open Font License 1.1.</p>
 

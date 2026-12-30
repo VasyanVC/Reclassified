@@ -33,7 +33,7 @@
 
 ## Kompatibilität und Leistung
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L120)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L121)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L243)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L244)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L587)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L590)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L872)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L877)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L994)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1000)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1194)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1200)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1293)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1299)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1584)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1591)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2180)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2191)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

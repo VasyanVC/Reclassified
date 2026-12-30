@@ -11,7 +11,7 @@
 | Objectif | Où aller |
 | --- | --- |
 | 🎛️ Changer le raccourci de la superposition | **Commandes → Touche de l’interface en jeu → Ouvrir / fermer** · [Vérifier l’affectation des touches](#si-le-raccourci-cesse-de-fonctionner) |
-| 📈 Afficher les temps par image | **Graphismes → Suivi des performances** dans le lanceur ou Affichage → Suivi des performances dans la superposition · Sélectionnez « Cadence des images ». |
+| 📈 Afficher les temps par image | **Graphismes → Suivi des performances** dans le lanceur ou Affichage → Surveillance dans la superposition · Sélectionnez « Cadence des images ». |
 | 🖥️ Comparer deux préréglages d’image | **Graphismes** · Choisissez une scène et faites glisser la ligne de séparation. Zoomez pour examiner le même détail des deux côtés. |
 | 🧩 Déplacer un élément du HUD | [Éditeur HUD](#éditeur-hud) · Sélectionnez le mode et la scène avant de modifier la disposition. |
 | ⌨️ Naviguer dans le menu d’accueil | Utilisez les touches Haut et Bas pour sélectionner une option du menu. Survoler votre profil ouvre le panneau du compte. Le bouton de confirmation de la manette ouvre toujours l’option sélectionnée. Pour naviguer dans le panneau, déplacez-y la sélection. |
@@ -39,7 +39,7 @@ La recherche s’effectue dans la langue du lanceur. Les [textes des licences](N
 
 Choisissez une touche du clavier ou un bouton de la manette pour ouvrir et fermer la superposition. Chaque profil conserve séparément les affectations du clavier, de la manette standard et de la manette personnalisée.
 
-Les boutons et la molette de la souris ainsi que les axes des sticks ne peuvent pas servir à ouvrir ou fermer la superposition. Les modifications apportées dans la superposition sont immédiatement enregistrées dans le profil actif. Dans le lanceur, choisissez « Enregistrer » pour conserver les réglages ordinaires ou « Annuler » pour abandonner les modifications en attente.
+Les boutons et la molette de la souris ainsi que les axes des sticks ne peuvent pas servir à ouvrir ou fermer la superposition. Les modifications apportées dans la superposition sont immédiatement enregistrées dans le profil actif. Lorsque vous quittez le panneau de réglages du lanceur, choisissez « Enregistrer » pour conserver les modifications ou « Annuler » pour abandonner toutes les modifications en attente.
 
 | Commandes de la superposition | Jeu 1.00 | Jeu 1.02 |
 | --- | :---: | :---: |
@@ -138,7 +138,7 @@ L’écran d’accueil dispose d’un lecteur distinct pour Black Standard de <p
 
 | Commande | Action |
 | --- | --- |
-| À relever | Mettez la lecture en pause ou reprenez-la. Si le chargement échoue, sélectionnez à nouveau le disque pour réessayer depuis la dernière position. |
+| Disque | Mettez la lecture en pause ou reprenez-la. Si le chargement échoue, sélectionnez à nouveau le disque pour réessayer depuis la dernière position. |
 | Forme d’onde | Cliquez ou faites glisser le pointeur pour vous déplacer dans le morceau. Sur un écran tactile, faites glisser un doigt, puis relevez-le pour terminer. Un deuxième contact ne devrait pas déplacer l’aperçu. |
 | Clavier ou manette | Lorsque le bouton du disque est sélectionné, appuyez sur <kbd>Tab</kbd> pour passer à la forme d’onde. Utilisez ← ou → pour reculer ou avancer d’une seconde à la fois. À la manette, sélectionnez la forme d’onde et appuyez sur « Confirmer ». Appuyez à gauche ou à droite sur la croix directionnelle pour vous déplacer dans le morceau, puis sur « Confirmer » ou « Retour » pour terminer. |
 | Haut-parleur | Coupez ou rétablissez le son. La lecture se poursuit même lorsque le son est coupé. |
@@ -218,23 +218,23 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 <p>Faites glisser le bord droit pour régler la taille de 70 à 140 %. Un double-clic sur ce bord rétablit l’échelle de 100 %. La taille du HUD reste inchangée.</p>
 
-<p>« Fenêtré » et « Plein écran » permettent de changer de mode d’affichage. « Quitter le jeu » demande une confirmation. Vous risquez de perdre toute progression non sauvegardée. Utilisez la molette au-dessus du contenu de l’onglet pour le faire défiler. Cliquez sur un titre accompagné d’une flèche pour développer ou réduire la section. Essayez Affichage → Suivi des performances.</p>
+<p>« Fenêtré » et « Plein écran » permettent de changer de mode d’affichage. « Quitter le jeu » demande une confirmation. Vous risquez de perdre toute progression non sauvegardée. Utilisez la molette au-dessus du contenu de l’onglet pour le faire défiler. Cliquez sur un titre accompagné d’une flèche pour développer ou réduire la section. Essayez Affichage → Surveillance.</p>
 
 #### Affichage, son et suivi en jeu
 
 <p>Les modifications apportées dans la superposition s’appliquent immédiatement et sont enregistrées dans le profil actif. Après avoir quitté le jeu, ouvrez ce profil dans le lanceur. Aucun enregistrement séparé n’est nécessaire.</p>
 
-<p>Dans la superposition, ouvrez « Affichage » pour l’étalonnage et le suivi des performances. La version 1.02 permet aussi d’y régler le champ de vision. Dans le lanceur, « Suivi des performances » se trouve sous « Graphismes ». Choisissez le GPU de rendu dans le lanceur avant de démarrer le jeu.</p>
+<p>Dans la superposition, ouvrez « Affichage » pour accéder à l’étalonnage et à la section « Surveillance ». La version 1.02 permet aussi d’y régler le champ de vision. Dans le lanceur, « Suivi des performances » se trouve sous « Graphismes ». Choisissez le GPU de rendu dans le lanceur avant de démarrer le jeu.</p>
 
 <p>Dans la superposition, « Audio » permet de régler la sortie, le volume général et le décalage. La version 1.02 ajoute le réglage de chaque canal. Dans le lanceur, ouvrez « Son » et sélectionnez le haut-parleur pour tester un canal. « Réinitialiser » ne s’applique qu’au réglage concerné. Le volume général est de 100 % par défaut. Si vous entendez mal les voix, baissez d’abord la musique ou les effets.</p>
 
 <p><strong>Vous avez branché un écran ou un casque en cours de partie ?</strong> Ouvrez « Affichage » ou « Audio » et sélectionnez les flèches circulaires à côté de la liste des périphériques. Survolez une ligne pour voir le nom complet, puis sélectionnez le périphérique. Le choix est enregistré dans le profil utilisé pour lancer la partie.</p>
 
-#### Tester les réglages
+#### Vérifier les réglages en jeu
 
 <p>Choisissez une scène sans danger. La superposition ne met pas le jeu en pause. Modifiez un seul réglage, fermez le panneau avec la commande attribuée et comparez la même scène.</p>
 
-<p>Dans une scène avec des voix et de la musique, vérifiez le volume général puis chaque canal. Comparez les ombres et les hautes lumières sans modifier le champ de vision.</p>
+<p>Pour le son, choisissez une scène avec des dialogues et de la musique. Vérifiez le volume général avant de régler chaque canal. Pour l’image, comparez les détails dans les ombres et les hautes lumières sans modifier le champ de vision.</p>
 
 <p>Dans le lanceur, rouvrez le même profil. En cas d’écart, vérifiez si vous avez enregistré les modifications dans le lanceur ou restauré d’anciens réglages depuis une archive.</p>
 
@@ -242,7 +242,7 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 <p>Dans la barre d’outils du lanceur, « Annuler » revient sur la dernière modification. « Réinitialiser » rétablit les valeurs par défaut de la section. Pour ne réinitialiser qu’un réglage, utilisez l’icône à côté de celui-ci si elle est disponible.</p>
 
-<p>La boîte de dialogue « Enregistrer les modifications » n’impose aucune limite de temps. Choisissez « Enregistrer » pour conserver vos modifications ou « Annuler » pour rétablir les paramètres précédents et quitter la page. Pour rester sur la page, appuyez sur Échap ou utilisez la commande « Retour » de la manette. Si vous étiez en train de saisir une valeur numérique, le curseur revient dans le champ concerné pour vous permettre de continuer. · <kbd>Esc</kbd></p>
+<p>La boîte de dialogue « Enregistrer les modifications ? » n’impose aucune limite de temps. Choisissez « Enregistrer » pour conserver vos modifications ou « Annuler » pour rétablir les paramètres précédents et quitter la page. Pour rester sur la page, appuyez sur Échap (<kbd>Esc</kbd>) ou utilisez la commande « Retour » de la manette. Si vous étiez en train de saisir une valeur numérique, le curseur revient dans le champ concerné pour vous permettre de continuer.</p>
 
 <p>Dans « Codes de triche », distinguez les options qui activent un effet de celles qui modifient la progression. Avant de modifier une donnée enregistrée, vérifiez le profil actif et attendez que le bouton de confirmation soit disponible. Exportez votre profil avant tout essai.</p>
 </details>
@@ -281,13 +281,13 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 #### Suivre et interpréter les indicateurs de performance
 
-<p><strong>Choix de la vue.</strong> Pour garder un compteur à l’écran, choisissez « FPS seulement ». La vue compacte indique aussi la régularité de l’affichage. Les vues système et détaillée permettent de comparer la charge et les durées. Le graphique de régularité montre les variations du temps de rendu par image.</p>
+<p><strong>Choix de la vue.</strong> Pour garder un compteur à l’écran, choisissez « FPS seulement ». La vue compacte indique aussi la régularité de l’affichage. Les vues « Système » et « Détaillé » permettent de comparer la charge et les temps de rendu. Le graphique « Cadence des images » montre les variations du temps de rendu par image.</p>
 
 <p><strong>Interprétation des valeurs.</strong> À 60 images par seconde, chaque image dispose d’environ 16,7 ms, contre 33,3 ms à 30 images par seconde. Les pics indiquent des images plus longues à produire. L’indicateur « 1% low » révèle les ralentissements ponctuels que la moyenne peut masquer.</p>
 
 <p><strong>Aperçu et mesure.</strong> Le lanceur affiche des exemples de valeurs pour vous aider à régler la position et la taille de l’indicateur. Les mesures réelles apparaissent en jeu. Comparez la même scène dans des conditions similaires et ne modifiez qu’un réglage à la fois.</p>
 
-<p>Si le compteur masque la mini-carte, ouvrez « Affichage » dans la superposition. Dans « Suivi des performances », réglez sa position horizontale et verticale ou sa taille (75 à 150 %). Choisissez « Désactivé » pour le masquer.</p>
+<p>Si le compteur masque la mini-carte, ouvrez « Affichage » dans la superposition. Dans « Surveillance », réglez sa position horizontale et verticale ou sa taille (75 à 150 %). Choisissez « Désactivé » pour le masquer.</p>
 </details>
 
 <details open><summary><strong>🔊 Canaux audio et paramètres par profil</strong></summary>
@@ -310,7 +310,7 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 <p><strong>Commandes.</strong> Associez des actions aux touches du clavier, aux boutons de la souris et à la molette. Choisissez une disposition pour la manette et réglez les sticks et les vibrations. Les indications à l’écran tiennent compte du périphérique sélectionné et des commandes attribuées. Les vibrations dépendent du matériel et du type de connexion.</p>
 
-<p><strong>Éditeur du HUD.</strong> Choisissez un mode et une scène. Déplacez les éléments dans l’aperçu, redimensionnez-les ou modifiez leur visibilité. Ajoutez les éléments fréquents aux favoris avec l’étoile et comparez votre disposition à celle d’origine.</p>
+<p><strong>Éditeur du HUD.</strong> Choisissez un mode et une scène. Déplacez les éléments dans l’aperçu, redimensionnez-les ou modifiez leur visibilité. Ajoutez les éléments que vous utilisez souvent aux favoris avec l’étoile et comparez votre disposition à celle d’origine.</p>
 
 <p><strong>Audio et suivi des performances.</strong> Réglez le volume général et celui de chaque catégorie audio. Choisissez un simple compteur de FPS ou un relevé détaillé des temps de rendu par image. Dans l’aperçu, déplacez ou redimensionnez cet indicateur.</p>
 
@@ -321,7 +321,7 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 #### Raccourci de la superposition et périphérique d’entrée
 
-<p>Dans « Commandes », sélectionnez le périphérique, puis « Touche de l’interface en jeu » et « Ouvrir / fermer ». Appuyez sur la nouvelle touche ou le bouton de la manette.</p>
+<p>Dans « Commandes », sélectionnez le périphérique, développez « Touche de l’interface en jeu », puis choisissez « Ouvrir / fermer ». Appuyez sur la touche du clavier ou le bouton de la manette à utiliser.</p>
 
 <p>Les axes des sticks, la molette et les boutons de la souris ne permettent pas d’ouvrir ou de fermer la superposition. Choisissez une touche ou un bouton libre pour éviter de l’ouvrir par inadvertance en jouant.</p>
 
@@ -366,7 +366,7 @@ Les tests ont été réalisés avec un profil local distinct. Le champ de vision
 
 <p><strong>Vibrations.</strong> Gardez la fenêtre du lanceur active. Activez les vibrations, choisissez une intensité faible mais supérieure à zéro et sélectionnez une seule fois « Tester les vibrations ». Attendez que le bouton redevienne disponible. S’il disparaît lorsque vous changez de connexion, vérifiez si la nouvelle connexion indique que les vibrations sont prises en charge. Comparez le test à un événement précis en jeu et <a href="../SUPPORT.md#vérifier-la-manette">signalez les deux résultats séparément</a>. L’intensité s’applique aux événements locaux du jeu. La prise en charge des moteurs et des effets dépend de la manette et de la connexion.</p>
 
-<p>Chaque nom désigne une famille de dispositions. Les axes, boutons et capteurs disponibles dépendent de la détection par <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. Pour la <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U, il faut un pilote ou un adaptateur compatible. Un <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> ne possède qu’un stick. Pour en avoir deux, utilisez une paire de Joy-Con reconnue comme une seule manette.</p>
+<p>Chaque nom désigne une famille de dispositions. Les axes, boutons et capteurs disponibles dépendent de la détection par <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows et <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. Pour la manette <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller, il faut un pilote ou un adaptateur compatible. Un <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> ne possède qu’un stick. Pour en avoir deux, utilisez une paire de Joy-Con reconnue comme une seule manette.</p>
 
 #### Éditeur du HUD, favoris et préréglages
 

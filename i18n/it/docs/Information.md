@@ -22,7 +22,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Panoramica e primi passi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L58)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L59)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -33,7 +33,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Compatibilità e prestazioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L121)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L123)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -46,7 +46,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Configurazione e avvio
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L245)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L247)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -68,7 +68,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Impostazioni di gioco su PC
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L589)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L592)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -85,7 +85,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Pannello e impostazioni in gioco
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L878)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L883)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -98,7 +98,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Profilo e progressi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L995)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1002)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -114,7 +114,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Il mio lavoro sul progetto
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1190)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1199)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -122,7 +122,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Tecnologia e dati
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1289)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1298)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -143,7 +143,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Diritti e condizioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1575)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1586)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -173,7 +173,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Testi di licenza e avvisi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L2169)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L2182)</sub>
 
 [Consulta i 25 avvisi sui componenti](Notices.md) oppure [apri i testi originali](../../../docs/NOTICES.txt). Questo inventario comprende il progetto e i suoi strumenti di compilazione. I componenti inclusi possono variare da una versione all’altra.
 

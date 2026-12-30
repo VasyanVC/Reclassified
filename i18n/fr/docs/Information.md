@@ -22,31 +22,31 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Vue d’ensemble et premiers pas
 
-<sub>[Lire cette section en texte brut](Information.txt#L62)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L63)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Différences entre la version PC et le jeu original sur <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](TECHNOLOGY.md#ce-qui-a-changé-depuis-la-version-playstation-vita) | Comparer les commandes, les profils et les réglages d’image sur PC. |
 | [Avant le premier lancement](TECHNOLOGY.md#avant-le-premier-lancement) | Vérifier que l’identifiant du titre correspond à votre exemplaire, puis contrôler séparément le jeu et le logiciel système. |
-| [Tester les réglages](PLAYER.md#tester-les-réglages) | Mettre d’abord le jeu en pause si nécessaire. Comparer l’effet d’une seule modification dans la même scène et vérifier le profil actif. |
+| [Vérifier les réglages en jeu](PLAYER.md#vérifier-les-réglages-en-jeu) | Mettre d’abord le jeu en pause si nécessaire. Comparer l’effet d’une seule modification dans la même scène et vérifier le profil actif. |
 | [Diagnostiquer et signaler un problème](Profiles.md#en-cas-de-résultats-différents) | Vérifier si une saccade se reproduit et noter ce qui s’est passé. |
 
 ## Compatibilité et performances
 
-<sub>[Lire cette section en texte brut](Information.txt#L121)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L125)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Plateformes et configuration requise](Installation.md#plateformes-et-configuration-requise) | Consulter la version actuelle et les [phases de développement](ROADMAP.md#ordre-des-portages). |
 | [Matériel pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#matériel-pour-windows) | **Version actuelle** · Comparer le PC testé avec 16 Go de RAM à la configuration visée de 8 Go de RAM, qui reste à tester. |
-| [Performances et temps de trame](Installation.md#performances-et-temps-de-trame) | Parcourir deux fois le même trajet et repérer les pics de temps de rendu par image. |
+| [Performances et temps de rendu par image](Installation.md#performances-et-temps-de-rendu-par-image) | Parcourir deux fois le même trajet et repérer les pics de temps de rendu par image. |
 | [Tests <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#tests-linux) | **Prévu** · Examiner la configuration proposée pour le premier test. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS et <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-et-apple-silicon) | **Prévu** · Consulter les objectifs concernant la mémoire et les shaders ainsi que les projets d’intégration de Vita Sync. |
 | [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch d’origine](Installation.md#nintendo-switch-dorigine) | **Prévu** · Distinguer le portage sur console des indications de boutons de manette sur PC. |
 
 ## Configuration et lancement
 
-<sub>[Lire cette section en texte brut](Information.txt#L243)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L249)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L600)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L605)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L890)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L898)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1015)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1024)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1220)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1229)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1321)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1330)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1614)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1625)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2218)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L2231)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

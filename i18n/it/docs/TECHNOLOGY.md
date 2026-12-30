@@ -177,7 +177,7 @@ La build attuale supporta il gioco in locale. Sono previste due possibili fasi p
 
 <p>Il codice C generato riproduce il funzionamento dei registri, dei flag e dei salti. Ad esempio, un salto condizionato può dipendere dai flag impostati dall’operazione precedente. La traduzione conserva questa dipendenza. Non recupera i commenti degli autori né i nomi originali delle variabili.</p>
 
-<p>Un compilatore per PC compila in anticipo il codice C e il runtime in un programma per x64. Per questo si parla di ricompilazione statica. Non occorre tradurre di nuovo tutte le funzioni a ogni avvio del gioco. La preparazione degli shader della GPU è un processo separato.</p>
+<p>Prima dell’esecuzione del gioco, un compilatore per PC converte il codice C e il runtime in un programma per x64. Per questo si parla di ricompilazione statica. Non occorre tradurre di nuovo tutte le funzioni a ogni avvio del gioco. La preparazione degli shader della GPU è un processo separato.</p>
 
 #### Memoria, chiamate di sistema e compatibilità
 
@@ -200,7 +200,7 @@ La build attuale supporta il gioco in locale. Sono previste due possibili fasi p
 
 <p>L’ingegneria inversa studia come un programma interagisce con il suo runtime. Ad esempio, il supporto per un controller dipende dal momento in cui il gioco legge gli input, dall’ordine degli stati dei pulsanti e dall’intervallo di valori degli assi.</p>
 
-<p>La decompilazione esprime le istruzioni macchina in un linguaggio di livello superiore. I nomi, i commenti e la struttura originale del progetto possono andare perduti. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified non richiede, modifica né distribuisce i file sorgente originali dello sviluppatore.</p>
+<p>La decompilazione esprime le istruzioni macchina in un linguaggio di livello superiore. I nomi, i commenti e la struttura originale del progetto possono andare perduti. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified non richiede i file sorgente originali dello sviluppatore, non li modifica e non li distribuisce.</p>
 
 <p><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified traduce le istruzioni <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> in C e le compila per x64 prima dell’esecuzione. Il codice risultante implementa la logica di gioco. I diritti di riproduzione, adattamento e distribuzione vanno valutati separatamente anche se il pacchetto non include il progetto sorgente originale.</p>
 

@@ -65,7 +65,7 @@ Kennst du die Version nicht, nenne nur das Werkzeug. Weise darauf hin, wenn eine
 
 <p>Diese Aufgaben überschneiden sich. Sie beschreiben meine Arbeitsweise und sagen nichts über die Urheberschaft einzelner Codezeilen aus.</p>
 
-<p><strong>Daten und Zugriff.</strong> Zum Spielen brauchst du weder KI-Modelle noch API-Schlüssel oder Konten bei diesen Diensten. Der Launcher übermittelt ihnen keine Controller-Eingaben, Profile, Spielstände oder Statistiken. Für die Nutzung der Entwicklungswerkzeuge durch den Autor gelten die Bedingungen der Anbieter. Ihre Nennung bedeutet nicht, dass sie das Projekt veröffentlichen oder befürworten.</p>
+<p><strong>Daten und Zugriff.</strong> Zum Spielen brauchst du weder KI-Modelle noch API-Schlüssel noch Konten bei diesen Diensten. Der Launcher übermittelt ihnen keine Controller-Eingaben, Profile, Spielstände oder Statistiken. Für die Nutzung der Entwicklungswerkzeuge durch den Autor gelten die Bedingungen der Anbieter. Ihre Nennung bedeutet nicht, dass sie das Projekt veröffentlichen oder befürworten.</p>
 </details>
 
 ---

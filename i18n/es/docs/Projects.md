@@ -110,7 +110,7 @@ Los tres primeros enlaces muestran los cambios de la documentación de este repo
 
 <p><strong>Project Creator</strong> — Defino la visión del proyecto y decido qué funciones originales conservar en PC.</p>
 
-<p><strong>Game Producer</strong> — Planifico las etapas del proyecto, priorizo las sugerencias de los jugadores y decido qué cambios incluir en cada actualización.</p>
+<p><strong>Game Producer</strong> — Planifico las etapas del proyecto, establezco prioridades a partir de los comentarios de los jugadores y decido qué cambios incluir en cada actualización.</p>
 
 <p><strong>Visual Designer</strong> — Diseño la identidad visual, los logotipos, la tipografía y las animaciones de las ventanas.</p>
 

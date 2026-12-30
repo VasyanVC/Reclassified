@@ -28,7 +28,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 | --- | --- |
 | [How the PC version differs from the <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita original](TECHNOLOGY.md#what-changed-since-playstation-vita) | Compare PC controls, profiles and picture settings. |
 | [Before your first launch](TECHNOLOGY.md#before-your-first-launch) | Match your title ID and check the game and system software separately. |
-| [Checking changes in game](PLAYER.md#checking-changes-in-game) | Pause first if needed. Compare one change in the same scene and check the active profile. |
+| [How to test settings while playing](PLAYER.md#how-to-test-settings-while-playing) | Pause first if needed. Compare one change in the same scene and check the active profile. |
 | [Troubleshooting and reporting bugs](Profiles.md#when-results-differ) | Check whether a stutter repeats and record what happened. |
 
 ## Compatibility and performance
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L543)</sub>
+<sub>[Read this section in plain text](Information.txt#L544)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L795)</sub>
+<sub>[Read this section in plain text](Information.txt#L797)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L900)</sub>
+<sub>[Read this section in plain text](Information.txt#L903)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1075)</sub>
+<sub>[Read this section in plain text](Information.txt#L1079)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1159)</sub>
+<sub>[Read this section in plain text](Information.txt#L1163)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1421)</sub>
+<sub>[Read this section in plain text](Information.txt#L1425)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L1944)</sub>
+<sub>[Read this section in plain text](Information.txt#L1950)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

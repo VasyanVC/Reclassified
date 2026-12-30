@@ -67,7 +67,7 @@
 
 <p><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は 1 本のゲームを対象とした非営利プロジェクトです。ご自身で正規に購入したゲーム、それに対応する更新データ、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェアを使ってください。内部ビルドにはプレビュー用の素材が含まれます。ゲーム本編、更新データ、システムソフトウェア、アクセスキーは含まれません。</p>
 
-<p>機械語の命令を扱うことと、開発元のソースプロジェクトにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
+<p>機械語の命令を扱うことと、開発元のソースコードにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
 
 #### 費用をかけずに協力する方法と金銭的な支援
 
@@ -111,7 +111,7 @@
 
 <p><strong>オープンソース。</strong> <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ は <a href="https://github.com/TheLostPantheon/nativ/blob/main/LICENSE"><picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL バージョン 2</a> 以降で提供されています。対象コードはライセンスの条件に従って調査、改変、共有できます。バイナリを配布する際は、対応するソースコード、ライセンス本文、著作権表示、変更記録に関する要件を守ってください。</p>
 
-<p><strong>ライセンスの適用範囲。</strong> 外部ライブラリにはそれぞれのライセンスが適用されます。原作、システムソフトウェア、キャラクター、モデル、音楽、音声収録、画像、商標の権利は各権利者に帰属します。このアプリを無料で利用できても、それらの素材に関する権利は得られません。</p>
+<p><strong>ライセンスの適用範囲。</strong> 外部ライブラリにはそれぞれのライセンスが適用されます。原作、システムソフトウェア、キャラクター、モデル、音楽、録音された音声、画像、商標の権利は各権利者に帰属します。このアプリを無料で利用できても、それらの素材に関する権利は得られません。</p>
 
 #### ゲーム、プラットフォーム、商標
 
@@ -127,7 +127,7 @@
 
 #### スクリーンショット、ロゴ、サウンド、HUD素材
 
-<p><strong>アプリケーションに表示されるもの。</strong> 画面にはミッションの静止画、アイコンの例、イラスト、トロフィー名、音声の一部が含まれることがあります。設定がゲームの映像や音声にどう反映されるかを確認するためのものです。プレビューで表示されても、再利用の許可が得られるわけではありません。</p>
+<p><strong>アプリ内の素材。</strong> アプリではミッションの静止画、アイコンの例、イラスト、トロフィー名が表示されたり、音声の一部が再生されたりすることがあります。設定がゲームの映像や音声にどう反映されるかを確認するためのものです。プレビューで表示されても、再利用の許可が得られるわけではありません。</p>
 
 <p><strong>個別の権利。</strong> シェルのコード、元のプロジェクトのコード、依存コンポーネント、原作の素材は出所が異なります。同じファイルに含まれる場合でも、複製できる範囲は各要素の出所、ライセンス、適用法によって決まります。</p>
 
@@ -164,7 +164,7 @@
 
 <p><strong>クレジット表記。</strong> ダウンロードページには <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の名称、作者 <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC、バージョン、元のリリースへのリンクを明記してください。一般公開までは作者のプロフィールへのリンクを掲載できます。独立したミラーであることを明示し、著作権表示とライセンス表記を残してください。配布していること自体は作者による推奨を意味しません。</p>
 
-<p><strong>ゲーム本体は付属しません。</strong> この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
+<p><strong>ゲーム本体の同梱禁止。</strong> この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
 
 <p><strong>独立したライセンス。</strong> これらの条件は、作者が権利を持つ素材について作者が与える許可にのみ適用されます。各コンポーネントのライセンスで認められた権利は独立しています。特に <a href="https://github.com/TheLostPantheon/nativ/blob/main/LICENSE"><picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL v2</a> はコピーの引き渡しに対する課金を認め、許諾した権利への追加制限を禁じています。無償ミラー配布の条件によってこのライセンスが変更されることはありません。</p>
 
@@ -172,7 +172,7 @@
 
 <p><strong>ゲームを起動する前に。</strong> 素材は利用する権限のある範囲でのみ使用してください。条件は地域、エディション、更新内容によって異なる場合があります。このアプリは、アクセス制御の回避、他の利用者のデータの取得、保護されたファイルの共有を許可するものではありません。</p>
 
-<p><strong>互換性。</strong> 法令で認められる範囲で、本ソフトウェアは現状のまま提供されます。不具合のない動作、ゲームの全バージョン、すべてのドライバーや機器との互換性、バージョン変更時の進行状況の引き継ぎは保証されません。</p>
+<p><strong>互換性。</strong> 法令で認められる範囲で、本ソフトウェアは現状のまま提供されます。不具合のない動作、ゲームの全バージョンとの互換性、すべてのドライバーや機器への対応、バージョン変更時の進行状況の引き継ぎは保証されません。</p>
 
 <p><strong>責任。</strong> 適用法で認められる範囲で、作者はプログラムの利用に伴うデータの消失やその他の損害について責任を負いません。契約で排除できない権利や保証はすべて引き続き有効です。</p>
 
@@ -180,7 +180,7 @@
 
 <p><strong>目的と影響。</strong> <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国著作権法（<picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;17 USC § 107）では、利用目的、著作物の性質、利用した部分の量、市場への影響を考慮します。無償配布や作者の明記だけでフェアユースが認められるとは限りません。例外の規定は国や地域によって異なります。</p>
 
-<p><strong>パッケージの内容。</strong> 実行ファイル、埋め込み画像、音声サンプル、キャッシュ、アーカイブ、ドキュメントを確認してください。各項目の出所と配布権限を確認し、再配布の根拠を確認できないものは除外してください。</p>
+<p><strong>パッケージの内容。</strong> 実行ファイル、埋め込み画像、音声サンプル、キャッシュ、アーカイブ、ドキュメントを確認してください。各項目の出所と配布権限を調べ、再配布の根拠を確認できないものは除外してください。</p>
 
 <p><strong>フリーソフトウェア。</strong> <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"><picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> の対象となるコンポーネントについては、適用されるライセンスの版と、必要なビルドスクリプトを含む対応するソースコードの提供方法を確認してください。元のプロジェクトへのリンクだけでは変更部分のソースコードの代わりになりません。依存コンポーネントごとの条件も確認してください。</p>
 
@@ -191,7 +191,7 @@
 
 #### 相互運用性とコードの利用範囲
 
-<p>このプロジェクトは有志による非営利の取り組みです。作者はランチャー、更新、自作の MOD を無料で提供します。寄付による限定アクセスはありません。ゲームのインストールパッケージ、更新データ、ゲーム機のシステムソフトウェアは別途適法に入手してください。</p>
+<p>このプロジェクトは有志による非営利の取り組みです。作者はランチャーやその更新に料金を請求しません。自作の MOD も無料で提供する予定です。寄付による限定アクセスはありません。ゲームのインストールパッケージ、更新データ、ゲーム機のシステムソフトウェアは別途適法に入手してください。</p>
 
 <p><picture><img src="../../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;ロシア。ロシア民法第<a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/">1280</a>条は、許可された利用中にプログラムの動作を調べることと逆コンパイルを区別しています。同条第3項は、逆コンパイルの条件としてプログラムの複製物を適法に所持し、独自に開発したプログラムの相互運用性を確保するために逆コンパイルが必要であることを求めています。必要な情報が他の情報源から入手できなかったことも条件で、解析の対象は必要なコード部分に限られます。</p>
 
@@ -226,7 +226,7 @@
 
 <p><a href="https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A62012CJ0355"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo v. PC Box</a>, <strong>C‑355/12 (2014).</strong> 裁判所はゲーム独自の画像と音声が保護対象になり得ると認め、技術的保護手段の相当性を検討しました。コードとゲーム素材は別々に評価する必要があります。</p>
 
-<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony Computer Entertainment Europe v. Datel</a>, <strong>C‑159/23 (2024).</strong> 2024年10月17日の判決の第50～52段落では、データの性質と、元のプログラムを同時に実行する必要があることが、なぜ重要だったかを説明しています。判決の適用範囲については「アドオンの権利と公開条件」を参照してください。</p>
+<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony Computer Entertainment Europe v. Datel</a>, <strong>C‑159/23 (2024).</strong> EU 司法裁判所は 2024 年 10 月 17 日の判決の第 50～52 段落で、データの性質と元のプログラムを同時に実行する必要性がなぜ判断の鍵となったのかを説明しています。判決の適用範囲については「アドオンの権利と公開条件」を参照してください。</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sega v. Accolade</a>, 977 F.2d 1510 (<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US, 1992). 第 9 巡回区控訴裁判所は、正当な目的で保護対象外の機能的要素にアクセスする唯一の手段が逆アセンブルだった事例で、フェアユースを認めました。完成品に関する別の論点については判断を留保しました。</p>
 
@@ -256,7 +256,7 @@
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/ca9/09-15932/09-15932-2011-02-25.html"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;MDY Industries v. Blizzard Entertainment</a>, 629 F.3d 928 (<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US, 2010). 第 9 巡回区控訴裁判所は、契約上の約束と著作権の利用許諾の範囲を限定する条件を区別しました。技術的手段は別に検討されました。オンラインゲームの自動化をめぐる紛争から、ローカルでゲームの動作を変える機能全般に通用する規則は導けません。</p>
 
-#### インターフェイス、表現方法、利用目的に関する判例
+#### インターフェース、表現方法、利用目的に関する判例
 
 <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393"><picture><img src="../../../docs/marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;BSA v. Ministerstvo kultury</a>, C‑393/09 (<picture><img src="../../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EU, 2010). 裁判所は、プログラムの保護とそのグラフィカルインターフェースの保護を区別しました。創作性のあるインターフェースは、それ自体が著作物として認められる可能性があります。プログラムのライセンスがすべての視覚素材に及ぶとは限りません。</p>
 

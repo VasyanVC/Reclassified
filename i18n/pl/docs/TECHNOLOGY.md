@@ -150,13 +150,13 @@ Te poradniki opisują główną gałąź <picture><img src="../../../docs/nativ-
 
 #### Co zmieniło się względem wersji na PlayStation Vita
 
-<p>Gra na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych. Na PC podpowiedzi zależą od aktywnego urządzenia i przypisanych przycisków.</p>
+<p>Gra na <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych konsoli. Na PC podpowiedzi zależą od aktywnego urządzenia oraz przypisanych klawiszy i przycisków.</p>
 
 <p>Profile przechowują ustawienia. Część z nich możesz zmieniać w nakładce podczas gry. Skala HUD, pole widzenia i korekcja kolorów wpływają na obraz. Dostępne misje zależą od wersji gry.</p>
 
 #### Przed pierwszym uruchomieniem
 
-<p>Utwórz profil i sprawdź język menu. Otwórz sekcję „Przygotowanie gry”. Przed wyborem języka gry porównaj kod regionu z kodem swojej kopii.</p>
+<p>Utwórz profil, sprawdź język menu i otwórz sekcję „Przygotowanie gry”. Jeśli masz do wyboru kilka wydań, przed wyborem języka gry porównaj kod regionu z kodem swojej kopii.</p>
 
 <p>Sprawdź osobno pliki gry i oprogramowanie systemowe. Jeśli weryfikacja się nie powiedzie, wybierz właściwe pliki na odpowiedniej karcie i powtórz sprawdzanie. Następnie sprawdź, czy shadery są gotowe.</p>
 </details>
@@ -173,15 +173,15 @@ Obecna kompilacja obsługuje grę lokalną. Uruchomienie [trybu wieloosobowego](
 
 #### Rekompilacja statyczna krok po kroku
 
-<p>Analizator ustala granice funkcji i skoki między nimi. Procesor Vity obsługuje dwa sposoby kodowania instrukcji, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> i Thumb. Do prawidłowego odczytania instrukcji trzeba znać jej adres i tryb wykonywania.</p>
+<p>Analizator ustala granice funkcji i skoki między nimi. Procesor konsoli PS Vita obsługuje dwa sposoby kodowania instrukcji, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> i Thumb. Do prawidłowego odczytania instrukcji trzeba znać jej adres i tryb wykonywania.</p>
 
-<p>Wygenerowany kod w języku C odwzorowuje rejestry, flagi i rozgałęzienia. Na przykład skok warunkowy może zależeć od flag ustawionych przez poprzednią operację. Przekład zachowuje tę zależność. Nie odtwarza oryginalnych komentarzy ani nazw zmiennych nadanych przez autorów.</p>
+<p>Rekompilator odwzorowuje działanie każdej instrukcji w języku C. Na przykład skok warunkowy może zależeć od flag ustawionych przez wcześniejszą operację. Przekład zachowuje tę zależność. Nie odtwarza oryginalnych komentarzy ani nazw zmiennych nadanych przez autorów.</p>
 
 <p>Kompilator na PC z wyprzedzeniem tworzy z kodu C i środowiska wykonawczego program dla architektury x64. Stąd nazwa „rekompilacja statyczna”. Przy uruchamianiu gry nie trzeba ponownie tłumaczyć wszystkich funkcji. Przygotowanie shaderów dla GPU to osobne zadanie.</p>
 
 #### Pamięć, wywołania systemowe i zgodność
 
-<p>Środowisko wykonawcze przypisuje adresom w przestrzeni adresowej gry na konsolę PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita odpowiednie obszary pamięci na PC. Reguły określające, skąd pobrać argumenty funkcji i gdzie zapisać jej wynik, są częścią interfejsu binarnego aplikacji (ABI).</p>
+<p>Środowisko wykonawcze przypisuje adresom w przestrzeni adresowej gry na konsolę PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita odpowiednie obszary pamięci na PC. Przy wywołaniu funkcji stosuje reguły określające, skąd pobrać argumenty i gdzie zapisać wynik. Reguły te są częścią interfejsu binarnego aplikacji (ABI).</p>
 
 <p>Część wywołań obsługują przetłumaczone moduły. W pozostałych przypadkach środowisko wykonawcze odtwarza potrzebną funkcję systemową za pomocą emulacji wysokiego poziomu (HLE). Na przykład podczas odczytu pliku gra oczekuje danych i kodu wyniku w znanym jej formacie.</p>
 
@@ -191,7 +191,7 @@ Obecna kompilacja obsługuje grę lokalną. Uruchomienie [trybu wieloosobowego](
 
 <p>Logika gry określa, co wyświetlić. Warstwa graficzna przetwarza polecenia <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GXM i przygotowuje zasoby dla GPU. Shadery wykonują poszczególne obliczenia, na przykład przekształcają wierzchołki i wyznaczają kolory pikseli.</p>
 
-<p>Pamięć podręczna pozwala ponownie wykorzystać przygotowane wyniki. Po zmianie układu GPU lub sterownika sprawdź stan pamięci podręcznej w launcherze. Samo ponowne przygotowanie shaderów nie oznacza utraty zapisów gry.</p>
+<p>Pamięć podręczna pozwala ponownie wykorzystać przygotowane dane. Po zmianie układu GPU lub sterownika sprawdź w launcherze, czy shadery są gotowe. Ponowne przygotowanie shaderów nie usuwa zapisów gry.</p>
 </details>
 
 <details open><summary><strong>🎨 Translacja kodu <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM, przygotowanie shaderów i pamięć podręczna</strong></summary>
@@ -214,7 +214,7 @@ Obecna kompilacja obsługuje grę lokalną. Uruchomienie [trybu wieloosobowego](
 
 <p><strong>Przygotowanie na komputerze.</strong> Launcher sprawdza i rozpakowuje wybrane dane, przygotowuje bibliotekę i stosuje ustawienia aktywnego profilu. Tworzy pliki robocze, konfigurację i pamięć podręczną. Poziomy, tekstury i dźwięk nadal wymagają danych z Twojego egzemplarza gry.</p>
 
-<p><strong>Podczas działania programu.</strong> Środowisko uruchomieniowe obsługuje wywołania systemowe, dane wejściowe i dźwięk. Wersja na PC korzysta z <a href="https://github.com/libsdl-org/SDL"><picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> i interfejsu graficznego <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a>. Wcześniejsze przygotowanie shaderów zmniejsza obciążenie podczas renderowania. Wydajność zależy od układu GPU, sterownika i rozdzielczości.</p>
+<p><strong>Podczas działania programu.</strong> Środowisko wykonawcze obsługuje wywołania systemowe, dane wejściowe i dźwięk. Wersja na PC korzysta z <a href="https://github.com/libsdl-org/SDL"><picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL3</a> i interfejsu <a href="https://www.vulkan.org/"><picture><img src="../../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> API. Wcześniejsze przygotowanie shaderów zmniejsza obciążenie podczas renderowania. Wydajność zależy od układu GPU, sterownika i rozdzielczości.</p>
 
 #### Shadery, pamięć podręczna i gotowość do uruchomienia gry
 

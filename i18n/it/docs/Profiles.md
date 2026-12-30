@@ -210,7 +210,7 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 <p><strong>Esportazione e importazione.</strong> Esporta crea uno ZIP del profilo. Scegli un nuovo nome per il file. Gli archivi esistenti restano intatti. Lo ZIP può contenere preferenze personali, nome e progressi. Conservalo come backup privato. Prima di importare verifica l’origine dell’archivio e al termine controlla che i salvataggi e le preimpostazioni siano ancora disponibili.</p>
 
-<p><strong>Ripristino ed eliminazione.</strong> L’azzeramento dei progressi riguarda i risultati di gioco e i trofei. Ripristina le singole impostazioni dai rispettivi menu. L’eliminazione riguarda l’intero profilo selezionato. Prima di eliminare l’ultimo profilo, creane un altro.</p>
+<p><strong>Ripristino ed eliminazione.</strong> L’azzeramento dei progressi riguarda i risultati di gioco e i trofei. Ripristina le singole impostazioni dai rispettivi menu. L’eliminazione riguarda l’intero profilo selezionato. Se hai un solo profilo, non puoi eliminarlo finché non ne crei un altro.</p>
 
 #### Contenuto di un archivio del profilo
 
@@ -234,7 +234,7 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 <p><strong>Totale combinato.</strong> Le statistiche di combattimento riuniscono gli eventi registrati nelle diverse modalità, tra cui eliminazioni, colpi alla testa, uso dell’equipaggiamento e spostamenti. Il totale e le singole voci possono riferirsi agli stessi eventi. Non sommarli.</p>
 
-<p><strong>Limiti.</strong> Alcuni valori richiedono nuovi eventi di gioco. Nei salvataggi più vecchi possono mancare i contatori necessari per ricostruire la cronologia completa. Gli azzeramenti e i risultati modificati possono influire sui confronti.</p>
+<p><strong>Limiti.</strong> Alcuni valori si aggiornano solo quando si verificano nuovi eventi di gioco. Nei salvataggi più vecchi possono mancare i contatori necessari per ricostruire la cronologia completa. Gli azzeramenti e i risultati modificati possono influire sui confronti.</p>
 </details>
 
 <details open><summary><strong>📅 Date dei trofei e guide esterne</strong></summary>
@@ -265,7 +265,7 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 <p><strong>Condizioni per l’inserimento dei link.</strong> Questi link sono forniti a titolo informativo. L’<a href="https://github.com/VasyanVC">autore di <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> non ha accordi promozionali con questi siti, non riceve commissioni per le visite e non rappresenta i gestori.</p>
 
-<p><strong>Che cosa include il link.</strong> Il launcher apre l’indirizzo nel browser di sistema solo su tua richiesta. Il link può identificare un trofeo specifico, ma non contiene il tuo soprannome, lo stato di sblocco, la data e l’ora, i salvataggi o le tue statistiche. Puoi consultare i trofei in locale senza visitare siti di guide.</p>
+<p><strong>Che cosa include il link.</strong> Il launcher apre l’indirizzo nel browser di sistema solo su tua richiesta. Il link può identificare un trofeo specifico, ma non contiene il tuo nome giocatore, lo stato di sblocco, la data e l’ora, i salvataggi o le tue statistiche. Puoi consultare i trofei in locale senza visitare siti di guide.</p>
 
 <p><strong>Politiche dei siti esterni.</strong> Quando apri un link, il browser si collega al sito selezionato. Il gestore stabilisce le condizioni d’uso e le regole per il trattamento delle richieste e l’uso dei cookie. Gli autori delle guide e gli altri titolari conservano i diritti sui rispettivi materiali. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified non controlla le pubblicazioni, la pubblicità, la disponibilità o l’accuratezza dei consigli.</p>
 </details>
@@ -294,9 +294,9 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 #### Modifiche e ottimizzazione
 
-<p><strong>Funzioni disponibili oggi.</strong> Le impostazioni grafiche, l’editor dell’HUD e i modificatori di gioco integrati funzionano indipendentemente dal menu delle modifiche previsto per il futuro. Scegli un profilo e apri il pannello corrispondente. Il menu non consente ancora di installare componenti aggiuntivi di terze parti.</p>
+<p><strong>Funzioni disponibili oggi.</strong> Le impostazioni grafiche, l’editor dell’HUD e i modificatori di gioco integrati funzionano indipendentemente dal futuro menu «Modifiche». Scegli un profilo e apri il pannello corrispondente per regolare le impostazioni. Non puoi ancora installare componenti aggiuntivi di terze parti dal menu «Modifiche».</p>
 
-<p><strong>Cosa modificano le impostazioni.</strong> Le impostazioni del profilo determinano come il runtime elabora i fotogrammi e posiziona l’HUD. La preparazione degli shader crea una cache locale. Per modificare la gamma, la scala dell’HUD o l’antialiasing, il launcher non deve sovrascrivere i file di gioco che hai fornito.</p>
+<p><strong>Cosa modificano le impostazioni.</strong> Le impostazioni del profilo determinano come il runtime elabora i fotogrammi e posiziona l’HUD. La preparazione degli shader crea una cache locale. Per modificare la gamma, la scala dell’HUD o l’antialiasing, il launcher non ha bisogno di sovrascrivere i file di gioco che hai fornito.</p>
 
 <p><strong>Progetti per le mod create dall’autore.</strong> Intendo offrire le mie mod gratuitamente, senza richiedere contributi. Prevedo di salvare i componenti aggiuntivi separatamente e di applicare le modifiche all’avvio del gioco, preservando i file originali forniti dall’utente. Prima della pubblicazione documenterò i formati dei pacchetti, la procedura di attivazione e le versioni compatibili.</p>
 
@@ -304,7 +304,7 @@ Per verificare i progressi dopo un trasferimento, passa al profilo importato e r
 
 <p><strong>Compatibilità e progresso.</strong> I miglioramenti delle prestazioni dipendono dalla scena, dall’hardware e dal driver. Fai una copia di sicurezza del profilo prima delle prove. Disattivare un’impostazione non annulla i risultati registrati, le modifiche ai salvataggi o i trofei ottenuti.</p>
 
-<p>La partecipazione allo sviluppo e ai test è volontaria. Per i miei componenti aggiuntivi non prevedo vendite, attivazioni a pagamento, abbonamenti o privilegi per i donatori. Per pubblicare un componente aggiuntivo di terzi a nome del progetto occorre un’autorizzazione specifica dell’autore di Reclassified.</p>
+<p>La partecipazione allo sviluppo e ai test delle mie mod è volontaria. Per i miei componenti aggiuntivi non prevedo vendite, attivazioni a pagamento, abbonamenti o privilegi per i donatori. Per pubblicare un componente aggiuntivo di terzi a nome del progetto occorre un’autorizzazione specifica dell’autore di Reclassified.</p>
 </details>
 
 ---

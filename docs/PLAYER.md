@@ -230,7 +230,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Connected a monitor or headphones during play?</strong> Open <strong>Display</strong> or <strong>Audio</strong> and select the circular arrows beside the device list. Hover over a row to see the full name, then select the device. The choice is saved to the profile you launched with.</p>
 
-#### Checking changes in game
+#### How to test settings while playing
 
 <p>Choose a quiet moment in the game. Opening the overlay does not pause the game. Change one setting, close the overlay with its assigned key or button and compare the results in the same scene.</p>
 
@@ -242,7 +242,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p>In the launcher toolbar, Undo reverses the last edit. Reset restores section defaults. Use the adjacent reset icon where available for a single value.</p>
 
-<p>The <strong>Save changes</strong> dialog has no time limit. Choose <strong>Save</strong> to keep your edits or <strong>Cancel</strong> to restore the previous settings and leave the page. Press <kbd>Esc</kbd> or use the controller’s <strong>Back</strong> action to stay on the page. If you were typing in a number field, focus returns to that field so you can continue editing.</p>
+<p>The <strong>Save changes?</strong> dialog has no time limit. Choose <strong>Save</strong> to keep your edits or <strong>Cancel</strong> to restore the previous settings and leave the page. Press <kbd>Esc</kbd> or use the controller’s <strong>Back</strong> action to stay on the page. If you were typing in a number field, focus returns to that field so you can continue editing.</p>
 
 <p>In Cheats, distinguish effect switches from progress changes. Before changing a record, check the active profile and wait for the confirmation button to become available. Export your profile before experimenting.</p>
 </details>
@@ -277,7 +277,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>How <picture><img src="marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA works.</strong> The algorithm detects edges from luminance differences, then uses nearby edges and lookup tables to compute blending weights. The final pass blends neighboring pixels with those weights. Applying strong sharpening afterward can emphasize edges again.</p>
 
-<p><strong>Comparison limits.</strong> A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview monitor numbers do not measure your PC.</p>
+<p><strong>Comparison limits.</strong> A preview frame helps examine still details. Launch a level to judge movement, latency and intermittent slowdowns. The preview shows sample values. It doesn’t measure your PC’s performance.</p>
 
 #### Monitoring and interpreting metrics
 
@@ -323,13 +323,13 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p>In Controls, select the device, expand Overlay toggle button and select Open / close. Press the new key or controller button.</p>
 
-<p>Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused button to avoid opening it during play.</p>
+<p>Stick axes, the wheel and mouse buttons cannot toggle the overlay. Choose an unused key or button so you don’t open the overlay by accident.</p>
 
 <p>If the shortcut fails, check the input source. Keyboard, gamepad and custom device have separate bindings. The adjacent reset icon restores the default.</p>
 
 #### Actions, bindings and icons
 
-<p>Find the action by name in Controls. Keyboard and mouse, gamepad and custom device can each use a different binding. Match guide instructions by action.</p>
+<p>Find the action by name in Controls. Keyboard and mouse, gamepad and custom device can each use a different binding. If a guide uses a different layout, follow the action name.</p>
 
 <p>For Pause, read the icon beside the action for the selected source. Changing icon families changes prompts. Select the action to rebind it.</p>
 
@@ -346,13 +346,13 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Labels.</strong> Prompts use the active layout. If a symbol looks unexpected, check the profile, input device and saved changes. HUD icon sizing is separate from binding an action.</p>
 
-<p>Auto switches to the active input. Try a key or mouse movement, then a pad button or stick. Watch the prompts change. Movement is not added across devices. For a nonstandard device choose Custom device and map buttons and both directions of each axis.</p>
+<p>Auto switches to the active input. Press a key or move the mouse, then press a controller button or move a stick. Watch the prompts change. Movement is not added across devices. For a nonstandard device choose Custom device and map buttons and both directions of each axis.</p>
 
 <p>In the overlay, expand the front or rear console view and click a highlighted area to jump to its action group. To restore just one binding, right-click the modified row and select <strong>Reset binding</strong>.</p>
 
 #### Controller, sticks, motion and vibration
 
-<p><strong>Layout.</strong> <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box and <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console change button symbols. The selected color identifies connectivity and available features. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
+<p><strong>Layout.</strong> <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box and <picture><img src="marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console change button symbols. The connection and feature indicators use the color of the selected layout. Pressing a button highlights its assigned actions, and the diagram shows stick movement.</p>
 
 | Symbol family | Examples |
 | --- | --- |
@@ -366,7 +366,7 @@ Tests used a separate local profile. Field of view, volume and display settings 
 
 <p><strong>Vibration.</strong> Keep the launcher in focus. Enable vibration, choose a low strength above zero and select <strong>Test vibration</strong> once. Wait for the button to become available again. If it disappears when you switch connections, check whether the new connection reports vibration support. Compare the test with a specific in-game event and <a href="../SUPPORT.md#controller-checks">report the two results separately</a>. Strength applies to local game events. Motor and effect support depend on the controller and connection.</p>
 
-<p>Names indicate layout families. Axes, buttons and sensors depend on <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL detection. <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
+<p>Names indicate layout families. Axes, buttons and sensors depend on <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows and <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL detection. The <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller requires a compatible driver or adapter. A single <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> lacks a second stick. Use a pair recognized as one pad.</p>
 
 #### HUD editor, favorites and presets
 

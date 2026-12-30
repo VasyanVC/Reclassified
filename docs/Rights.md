@@ -162,7 +162,7 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p><strong>Free access.</strong> Make the listing and download free of charge. Under this permission, access to the file must not require payment, a premium subscription, a mandatory donation, a separate purchase or installation of a paid downloader. Support for the author remains voluntary.</p>
 
-<p><strong>Attribution.</strong> Identify <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified, its author <picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC, the version and the original release link on the download page. Until there is a public release, you may link to the author’s profile. Identify independent mirrors as such and retain copyright and license notices. Hosting does not imply endorsement.</p>
+<p><strong>Attribution.</strong> On the download page, name <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified and its author, <picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC, specify the version and link to the original release. Until there is a public release, you may link to the author’s profile. Identify independent mirrors as such and retain copyright and license notices. Hosting does not imply endorsement.</p>
 
 <p><strong>No bundled game.</strong> This permission does not cover the game, its patches, firmware, keys, extracted assets or other players’ saves. Do not bundle them in an archive, installer or companion download. Users supply their own lawfully obtained files. If uncertain about package contents, link to the author’s publication only.</p>
 
@@ -170,7 +170,7 @@ These notes describe the internal build and plans for future releases. Reference
 
 #### Use, warranties and liability
 
-<p><strong>Before launch.</strong> Use materials only in ways you are entitled to use them. Terms can vary by territory, edition and update. This application grants no permission to bypass access controls, obtain other users’ data or share protected files.</p>
+<p><strong>Before launch.</strong> Make sure you have the right to use the materials as intended. Terms can vary by territory, edition and update. This application grants no permission to bypass access controls, obtain other users’ data or share protected files.</p>
 
 <p><strong>Compatibility.</strong> To the extent permitted by law, the software is supplied as is. Error-free operation, compatibility with every game version, driver or device and preservation of progress across versions are not guaranteed.</p>
 
@@ -193,13 +193,13 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p>This voluntary project has no profit motive. The author charges nothing for the launcher, updates or original mods. Donations grant no exclusive access. Users must obtain the game, patches and system software separately and lawfully.</p>
 
-<p><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1280</a> distinguishes observation during permitted use from decompilation. Paragraph 3 requires lawful possession and necessity for interoperability of an independently developed program. The information must have been unavailable elsewhere and analysis is limited to necessary parts.</p>
+<p><picture><img src="marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;Russia. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1280</a> distinguishes observation during permitted use from decompilation. Under paragraph 3, you must lawfully possess a copy, and decompilation must be necessary for an independently developed program to interoperate with other programs. The information must have been unavailable elsewhere and analysis is limited to necessary parts.</p>
 
 <p>Use and disclosure are restricted to what interoperability requires. The information may not be used to develop a substantially similar program or otherwise infringe exclusive rights. This gives no blanket authorization to port an entire game. <a href="https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Article 1299</a> separately addresses technological protection measures.</p>
 
 <p><picture><img src="marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EU and <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US. Article 6 of <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Directive 2009/24/EC</a> and <a href="https://www.law.cornell.edu/uscode/text/17/1201"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;17 USC § 1201</a>(f) set different requirements for interoperability. <a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony v. Connectix</a> concerned intermediate BIOS copies in emulator development. Its holding does not automatically cover distribution of translated game logic.</p>
 
-<p>Bug reports should include edition ID, game and launcher versions, steps, expected and actual results. Remove personal data from logs. Omit game images, memory dumps, firmware and decompiled code.</p>
+<p>When reporting a bug, include the edition ID, game and launcher versions, steps to reproduce the issue, what you expected and what actually happened. Remove personal data from logs. Omit game images, memory dumps, firmware and decompiled code.</p>
 
 #### Recompilation and interoperability in case law
 
@@ -232,7 +232,7 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p><strong><a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony v. Connectix</a>, 203 F.3d 596 (<picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US, 2000).</strong> The Ninth Circuit found intermediate copying during emulator development to be fair use. The finished emulator contained no copyrighted <a href="https://www.sony.com/en/"><picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> material. Distribution of translated game code requires separate review. <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US access controls are also subject to <a href="https://www.law.cornell.edu/uscode/text/17/1201"><picture><img src="marks/law.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;17 USC § 1201</a>.</p>
 
-<p><strong>Scope.</strong> These decisions concern specific disputes. None adjudicates <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified. Assessment of a particular build depends on its contents, distribution method and applicable law.</p>
+<p><strong>Scope.</strong> These decisions concern specific disputes. None of the cases involved <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified. Assessment of a particular build depends on its contents, distribution method and applicable law.</p>
 
 #### Compatibility, modifications and licensing
 

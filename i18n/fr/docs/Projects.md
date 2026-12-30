@@ -116,7 +116,7 @@ Les trois premiers liens permettent de suivre l’évolution de la documentation
 
 <p><strong>Concepteur UI/UX</strong> — Je conçois la navigation, la recherche et la disposition des paramètres selon la taille de la fenêtre.</p>
 
-<p><strong>Programmeur d’interface</strong> — Je programme les transitions entre les panneaux, la navigation à la manette d’une commande à l’autre et l’enregistrement durable des paramètres.</p>
+<p><strong>Programmeur d’interface</strong> — Je programme les transitions entre les panneaux, la navigation à la manette d’une commande à l’autre et la conservation des paramètres d’une session à l’autre.</p>
 
 <p><strong>Développeur du lanceur</strong> — Je développe la configuration initiale, la vérification des éditions, la base de données et la migration des profils.</p>
 
@@ -136,7 +136,7 @@ Les trois premiers liens permettent de suivre l’évolution de la documentation
 
 <p><strong>Ingénieur en optimisation des performances</strong> — J’analyse les temps de rendu par image, j’optimise la préparation des shaders et je configure le suivi des performances.</p>
 
-<p><strong>Programmeur des commandes</strong> — Je prends en charge les commandes à la souris, au clavier et à la manette, leur réaffectation et les vibrations.</p>
+<p><strong>Programmeur des commandes</strong> — Je programme les commandes à la souris, au clavier et à la manette, leur réaffectation et les vibrations.</p>
 
 <p><strong>Programmeur des mécaniques de jeu</strong> — Je programme les commandes de changement de posture, les options d’entraînement et les modificateurs de jeu intégrés.</p>
 

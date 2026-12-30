@@ -210,7 +210,7 @@ Para comprobar el progreso tras una transferencia, cambia al perfil importado y 
 
 <p>Exportación e importación. Exportar crea un ZIP del perfil. Elige un nombre de archivo nuevo. Los archivos existentes se conservan intactos. El ZIP puede incluir preferencias personales, el nombre y el progreso. Consérvalo como copia de seguridad privada. Verifica la procedencia del archivo antes de importarlo y comprueba después que tus partidas y preajustes sigan disponibles.</p>
 
-<p><strong>Restablecimiento y eliminación.</strong> Al restablecer el progreso se borran los resultados del juego y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil seleccionado, se borrará todo su contenido. Crea otro perfil antes de eliminar el último.</p>
+<p><strong>Restablecimiento y eliminación.</strong> Al restablecer el progreso se borran los resultados del juego y los trofeos. Restablece cada ajuste desde su propio menú. Si eliminas el perfil seleccionado, se borrará todo su contenido. Si solo tienes un perfil, no podrás eliminarlo hasta que crees otro.</p>
 
 #### Contenido de un archivo de perfil
 
@@ -294,7 +294,7 @@ Para comprobar el progreso tras una transferencia, cambia al perfil importado y 
 
 #### Modificaciones y optimización
 
-<p><strong>Funciones disponibles actualmente.</strong> Los ajustes gráficos, el editor del HUD y los modificadores de juego integrados funcionan independientemente del futuro menú de modificaciones. Elige un perfil y abre el panel correspondiente. Este menú todavía no permite instalar complementos de terceros.</p>
+<p><strong>Funciones disponibles actualmente.</strong> Los ajustes gráficos, el editor del HUD y los modificadores de juego integrados funcionan independientemente del futuro menú «Modificaciones». Elige un perfil y abre el panel correspondiente para cambiar los ajustes. Aún no puedes instalar complementos de terceros desde «Modificaciones».</p>
 
 <p><strong>Qué modifican los ajustes.</strong> Los ajustes del perfil determinan cómo procesa los fotogramas el entorno de ejecución y dónde coloca el HUD. La preparación de shaders crea una caché local. Para cambiar la gamma, la escala del HUD o el suavizado de bordes, el lanzador no necesita sobrescribir los archivos del juego que has proporcionado.</p>
 
@@ -304,7 +304,7 @@ Para comprobar el progreso tras una transferencia, cambia al perfil importado y 
 
 <p><strong>Compatibilidad y progreso.</strong> Las mejoras de rendimiento dependen de la escena, el hardware y el controlador. Haz una copia de seguridad de tu perfil antes de hacer pruebas. Desactivar un ajuste no revierte los resultados registrados, los cambios en las partidas guardadas ni los trofeos obtenidos.</p>
 
-<p>La participación en el desarrollo y las pruebas es voluntaria. No tengo previsto vender mis complementos, cobrar por activarlos, ofrecer suscripciones ni conceder privilegios a quienes hagan donaciones. Para publicar un complemento de terceros en nombre del proyecto se necesita una autorización específica del autor de Reclassified.</p>
+<p>La participación en el desarrollo y las pruebas de mis complementos es voluntaria. En el caso de estos complementos, no tengo previsto venderlos, cobrar por activarlos, ofrecer suscripciones ni conceder privilegios a quienes hagan donaciones. Para publicar un complemento de terceros en nombre del proyecto se necesita una autorización específica del autor de Reclassified.</p>
 </details>
 
 ---

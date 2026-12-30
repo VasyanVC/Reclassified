@@ -3,7 +3,7 @@ Overlay,shortcut binding open close,Controls → Overlay toggle button,Choose Op
 Overlay,field of view FOV voice channels unavailable,In-game overlay,The overlay controls for field of view and individual audio channels require game update 1.02.
 Overlay,resize panel width,In-game overlay,Drag the right edge between 70% and 140%. Double-click it to restore 100%.
 Overlay,pause gameplay,In-game overlay,"If needed, pause the game manually before changing settings."
-Overlay,save changes undo cancel,Active profile,"The overlay saves changes immediately. In the launcher, Undo reverses the last change. In the Save changes dialog, select Save to keep your edits or Cancel to restore the previous settings and close the panel."
+Overlay,save changes undo cancel,Active profile,"The overlay saves changes immediately. In the launcher, Undo reverses the last change. In the Save changes? dialog, select Save to keep your edits or Cancel to restore the previous settings and close the panel."
 Overlay,new device refresh list monitor headphones,Overlay → Display or Audio,"Select the circular arrows to refresh the list. Hover over a row to see the full device name, then select the device."
 Monitoring,FPS counter hide,Launcher → Graphics → Monitoring,Choose FPS for a small counter or Off to hide it.
 Monitoring,frame pacing stutter spikes,Overlay → Display → Monitoring,Choose Frame pacing in the overlay and repeat the same route after shader preparation.

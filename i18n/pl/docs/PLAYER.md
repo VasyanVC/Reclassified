@@ -138,7 +138,7 @@ Na ekranie głównym jest osobny odtwarzacz utworu Black Standard autorstwa <pic
 
 | Element sterujący | Działanie |
 | --- | --- |
-| Co zanotować | Wstrzymaj lub wznów odtwarzanie. Jeśli wczytywanie się nie powiedzie, wybierz płytę ponownie, aby spróbować od ostatniej pozycji. |
+| Płyta | Wstrzymaj lub wznów odtwarzanie. Jeśli wczytywanie się nie powiedzie, wybierz płytę ponownie, aby spróbować od ostatniej pozycji. |
 | Wykres fali dźwiękowej | Kliknij lub przeciągnij, aby przewinąć utwór. Na ekranie dotykowym przeciągnij jednym palcem i unieś go, aby zakończyć. Dotknięcie drugim palcem nie powinno przesunąć podglądu. |
 | Klawiatura lub kontroler | Gdy zaznaczony jest przycisk z płytą, naciśnij <kbd>Tab</kbd>, aby przejść do wykresu fali dźwiękowej. Strzałkami ← lub → przesuwaj pozycję o sekundę. Na kontrolerze zaznacz wykres i naciśnij „Potwierdź”. Naciśnij krzyżak w lewo lub w prawo, aby przewinąć utwór. Na koniec naciśnij „Potwierdź” lub „Wstecz”. |
 | Głośnik | Wycisz lub przywróć dźwięk. Po wyciszeniu odtwarzanie utworu trwa nadal. |
@@ -214,7 +214,7 @@ W testach użyto osobnego profilu lokalnego. W grze zmieniono pole widzenia, gł
 
 <p>Po uruchomieniu gry odszukaj podpowiedź dotyczącą nakładki. Pokazuje klawisz lub przycisk przypisany do aktywnego urządzenia. Naciśnij go, aby otworzyć nakładkę, a następnie ponownie, aby ją zamknąć. Nakładka ma pięć kart — Trofea, Ekran, Dźwięk, Sterowanie i Kody.</p>
 
-<p>Gra trwa nadal, gdy nakładka jest otwarta. W razie potrzeby najpierw ją wstrzymaj. W nagłówku widać awatar, nick, język i aktywne urządzenie wejściowe.</p>
+<p>Gra trwa nadal, gdy nakładka jest otwarta. W razie potrzeby najpierw wstrzymaj grę. W nagłówku widać awatar, pseudonim, język i aktywne urządzenie wejściowe.</p>
 
 <p>Przeciągnij prawą krawędź nakładki, aby ustawić skalę od 70% do 140%. Kliknij dwukrotnie tę krawędź, aby przywrócić 100%. Rozmiar HUD pozostanie bez zmian.</p>
 
@@ -232,7 +232,7 @@ W testach użyto osobnego profilu lokalnego. W grze zmieniono pole widzenia, gł
 
 #### Sprawdzanie zmian w grze
 
-<p>Wybierz spokojny fragment gry. Nakładka nie wstrzymuje gry. Zmień jeden parametr, zamknij nakładkę przypisanym przyciskiem i porównaj tę samą scenę.</p>
+<p>Wybierz spokojny fragment gry. Nakładka nie wstrzymuje rozgrywki. Zmień jeden parametr, zamknij nakładkę przypisanym klawiszem lub przyciskiem i porównaj wynik w tej samej scenie.</p>
 
 <p>Do testu dźwięku wybierz scenę z dialogiem i muzyką. Najpierw sprawdź głośność ogólną, a potem zmieniaj głośność poszczególnych kanałów. Porównaj szczegóły w cieniach i jasnych partiach obrazu bez zmiany pola widzenia.</p>
 
@@ -240,9 +240,9 @@ W testach użyto osobnego profilu lokalnego. W grze zmieniono pole widzenia, gł
 
 #### Zapis, anulowanie i reset
 
-<p>Na pasku narzędzi launchera „Cofnij” odwraca ostatnią zmianę, a „Resetuj” przywraca domyślne ustawienia sekcji. Jeśli obok wartości widnieje ikona resetowania, możesz jej użyć, aby przywrócić tylko tę wartość.</p>
+<p>Na pasku narzędzi launchera wybierz „Cofnij”, aby cofnąć ostatnią zmianę, lub „Resetuj”, aby przywrócić domyślne ustawienia sekcji. Jeśli obok wartości widnieje ikona resetowania, możesz jej użyć, aby przywrócić tylko tę wartość.</p>
 
-<p>Okno „Zapisz zmiany” nie ma limitu czasu. Wybierz „Zapisz”, aby zachować zmiany, lub „Anuluj”, aby przywrócić poprzednie ustawienia i opuścić stronę. Naciśnij <kbd>Esc</kbd> lub przycisk powrotu na kontrolerze, aby pozostać na stronie. Jeśli trwała edycja pola liczbowego, kursor powróci do tego pola i będzie można kontynuować wpisywanie.</p>
+<p>Okno „Zapisać zmiany?” nie ma limitu czasu. Wybierz „Zapisz”, aby zachować zmiany, lub „Anuluj”, aby przywrócić poprzednie ustawienia i opuścić stronę. Naciśnij <kbd>Esc</kbd> lub przycisk powrotu na kontrolerze, aby pozostać na stronie. Jeśli trwała edycja pola liczbowego, kursor powróci do tego pola i będzie można kontynuować wpisywanie.</p>
 
 <p>W sekcji „Kody” odróżniaj przełączniki efektów od opcji zmieniających postępy. Przed zmianą wyniku sprawdź aktywny profil i poczekaj, aż przycisk potwierdzenia będzie dostępny. Przed eksperymentami wyeksportuj profil.</p>
 </details>
@@ -342,7 +342,7 @@ W testach użyto osobnego profilu lokalnego. W grze zmieniono pole widzenia, gł
 
 <p><strong>Zmiana przypisań.</strong> Wybierz urządzenie wejściowe i czynność, a następnie naciśnij wybrany klawisz lub przycisk. Aby przypisać przewijanie, obróć kółko myszy. Oba kierunki mają wspólne przypisanie. Kliknięcie kółkiem jest osobnym poleceniem. Po zmianach sprawdź, czy powiązane czynności nadal są dostępne.</p>
 
-<p><strong>Działanie w zależności od sytuacji.</strong> Krótkie naciśnięcie i przytrzymanie przycisku mogą wywołać różne akcje. Na przykład czas naciśnięcia decyduje o przeładowaniu broni lub interakcji. Na klawiaturze możesz przypisać osobny klawisz do położenia się.</p>
+<p><strong>Działanie w zależności od sytuacji.</strong> Krótkie naciśnięcie i przytrzymanie przycisku mogą wywołać różne akcje. Na przykład czas naciśnięcia decyduje o przeładowaniu broni lub interakcji. Na klawiaturze możesz przypisać osobny klawisz do przyjęcia pozycji leżącej.</p>
 
 <p><strong>Etykiety.</strong> Podpowiedzi odpowiadają aktywnemu układowi. Jeśli widzisz inny symbol niż oczekiwany, sprawdź profil, urządzenie wejściowe i zapisane zmiany. Rozmiar ikon HUD nie wpływa na przypisania akcji.</p>
 
@@ -370,7 +370,7 @@ W testach użyto osobnego profilu lokalnego. W grze zmieniono pole widzenia, gł
 
 #### Edytor HUD, ulubione i ustawienia wstępne
 
-<p><strong>Wybór sceny.</strong> Wybierz tryb „Operacje”, „Próby czasowe” lub „Wrogowie”. Kliknij miniaturę lub użyj strzałek. W widoku porównania obok twojego projektu widać oryginalną klatkę. Zmiana podglądu nie uruchamia misji ani nie odblokowuje jej w profilu.</p>
+<p><strong>Wybór sceny.</strong> Wybierz tryb „Operacje”, „Próby czasowe” lub „Wrogowie”. Kliknij miniaturę lub użyj strzałek. W widoku porównania obok Twojego układu widać oryginalną klatkę. Zmiana podglądu nie uruchamia misji ani nie odblokowuje jej w profilu.</p>
 
 <p><strong>Katalog.</strong> Wyszukaj element po nazwie. Gwiazdka oznacza ulubione, a ikona oka steruje widocznością w grze. Po usunięciu z ulubionych element pozostaje w pełnym katalogu i zachowuje ustawienie widoczności.</p>
 

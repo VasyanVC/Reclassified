@@ -175,9 +175,9 @@ La versión actual permite jugar en local. Hay dos posibles fases de lanzamiento
 
 <p>El análisis identifica los límites de las funciones y los saltos entre ellas. El procesador de PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita admite dos codificaciones de instrucciones, <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> y Thumb. Para interpretar cada instrucción hay que conocer su dirección y el modo de ejecución.</p>
 
-<p>El código C generado reproduce el funcionamiento de los registros, los indicadores y los saltos. Por ejemplo, un salto condicional puede depender de los indicadores que haya activado la operación anterior. La traducción conserva esa relación. No recupera los comentarios ni los nombres originales de las variables.</p>
+<p>El código C generado reproduce el funcionamiento de los registros, los indicadores y los saltos. Por ejemplo, un salto condicional puede depender de los valores que la operación anterior haya asignado a los indicadores de estado. La traducción conserva esa relación. No recupera los comentarios ni los nombres originales de las variables.</p>
 
-<p>Un compilador para PC compila de antemano el código C y el entorno de ejecución en un programa para x64. Por eso se habla de recompilación estática. No es necesario traducir de nuevo todas las funciones cada vez que se inicia el juego. La preparación de shaders de la GPU es un proceso independiente.</p>
+<p>Antes de ejecutar el juego, un compilador para PC convierte el código C y el entorno de ejecución en un programa para x64. Por eso se habla de recompilación estática. No es necesario traducir de nuevo todas las funciones cada vez que se inicia el juego. La preparación de shaders de la GPU es un proceso independiente.</p>
 
 #### Memoria, llamadas al sistema y compatibilidad
 
@@ -200,7 +200,7 @@ La versión actual permite jugar en local. Hay dos posibles fases de lanzamiento
 
 <p>La ingeniería inversa estudia cómo interactúa un programa con su entorno de ejecución. Por ejemplo, la compatibilidad con un mando depende de cuándo lee el juego las entradas, del orden de los estados de los botones y del intervalo de valores de los ejes.</p>
 
-<p>La descompilación expresa las instrucciones de máquina en un lenguaje de nivel superior. Pueden perderse los nombres, los comentarios y la estructura original del proyecto. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified no necesita, modifica ni distribuye los archivos de código fuente originales del desarrollador.</p>
+<p>La descompilación expresa las instrucciones de máquina en un lenguaje de nivel superior. Pueden perderse los nombres, los comentarios y la estructura original del proyecto. <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified no requiere los archivos originales del código fuente del desarrollador, ni los modifica ni los distribuye.</p>
 
 <p><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified traduce las instrucciones <a href="https://www.arm.com/"><picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM</a> a C y las compila para x64 antes de la ejecución. El código resultante implementa la lógica del juego. Los derechos de reproducción, adaptación y distribución deben evaluarse por separado, incluso si el paquete no incluye el proyecto original con su código fuente.</p>
 

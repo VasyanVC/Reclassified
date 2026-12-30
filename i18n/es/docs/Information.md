@@ -22,7 +22,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Resumen y primeros pasos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L62)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L63)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -33,7 +33,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L124)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L126)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -46,7 +46,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L246)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L248)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L591)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L593)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L878)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L881)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L995)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L998)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1195)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1199)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1295)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1299)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1589)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1593)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L2195)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L2200)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

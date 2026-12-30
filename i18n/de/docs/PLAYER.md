@@ -11,7 +11,7 @@
 | Ziel | Anlaufstelle |
 | --- | --- |
 | 🎛️ Overlay-Taste ändern | **Steuerung → Overlay-Taste → Öffnen / schließen** · [Tastenbelegung prüfen](#wenn-das-tastenkürzel-nicht-mehr-funktioniert) |
-| 📈 Bildzeiten anzeigen | **Grafik → Leistungsanzeige** im Launcher oder Anzeige → Leistungsanzeige im Overlay · Wähle „Bildabstände“. |
+| 📈 Bildzeiten anzeigen | **Grafik → Leistungsanzeige** im Launcher oder Anzeige → Überwachung im Overlay · Wähle „Bildabstände“. |
 | 🖥️ Zwei Bildvoreinstellungen vergleichen | **Grafik** · Wähle eine Szene und verschiebe die Trennlinie. Vergrößere das Bild, um auf beiden Seiten dasselbe Detail zu prüfen. |
 | 🧩 Ein HUD-Element verschieben | [HUD-Editor](#hud-editor) · Wähle Modus und Szene, bevor du das Layout änderst. |
 | ⌨️ Im Hauptmenü navigieren | Wähle mit den Pfeiltasten nach oben oder nach unten einen Menüpunkt aus. Wenn du den Mauszeiger über dein Profil bewegst, öffnet sich das Kontomenü. Die Bestätigungstaste des Controllers öffnet weiterhin den ausgewählten Menüpunkt. Zum Navigieren im Kontomenü verschiebe den Fokus dorthin. |
@@ -138,7 +138,7 @@ Auf dem Startbildschirm gibt es einen eigenen Player für „Black Standard“ v
 
 | Bedienelement | Aktion |
 | --- | --- |
-| Erfassen | Pausiere die Wiedergabe oder setze sie fort. Schlägt das Laden fehl, wähle die Schallplatte erneut aus, um es ab der letzten Position noch einmal zu versuchen. |
+| Schallplatte | Pausiere die Wiedergabe oder setze sie fort. Schlägt das Laden fehl, wähle die Schallplatte erneut aus, um es ab der letzten Position noch einmal zu versuchen. |
 | Wellenform | Klicke auf die Wellenform oder ziehe den Abspielkopf an die gewünschte Stelle. Ziehe auf einem Touchscreen mit einem Finger und hebe ihn zum Abschluss ab. Eine zweite Berührung sollte die Vorschauposition nicht verändern. |
 | Tastatur oder Controller | Ist die Schallplatte ausgewählt, drücke <kbd>Tab</kbd>, um zur Wellenform zu wechseln. Mit ← oder → springst du jeweils eine Sekunde zurück oder vor. Wähle mit dem Controller die Wellenform aus und drücke „Bestätigen“. Spule mit dem Steuerkreuz nach links oder rechts und drücke zum Abschluss „Bestätigen“ oder „Zurück“. |
 | Lautsprecher | Schalte den Ton aus oder wieder ein. Das Stück läuft auch bei ausgeschaltetem Ton weiter. |
@@ -218,13 +218,13 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 
 <p>Ziehe am rechten Rand, um die Größe des Overlays zwischen 70 und 140 % einzustellen. Ein Doppelklick auf den Rand stellt 100 % wieder her. Die Größe des HUD bleibt unverändert.</p>
 
-<p>Mit „Fenstermodus“ und „Vollbild“ wechselst du den Anzeigemodus. „Spiel beenden“ erfordert eine Bestätigung. Nicht gespeicherter Fortschritt kann verloren gehen. Scrolle mit dem Mausrad über dem Inhalt eines Tabs. Klicke auf eine Überschrift mit Pfeil, um den Abschnitt ein- oder auszuklappen. Probiere das unter „Anzeige → Leistungsanzeige“ aus.</p>
+<p>Mit „Fenstermodus“ und „Vollbild“ wechselst du den Anzeigemodus. „Spiel beenden“ erfordert eine Bestätigung. Nicht gespeicherter Fortschritt kann verloren gehen. Scrolle mit dem Mausrad über dem Inhalt eines Tabs. Klicke auf eine Überschrift mit Pfeil, um den Abschnitt ein- oder auszuklappen. Probiere das unter „Anzeige → Überwachung“ aus.</p>
 
 #### Anzeige, Ton und Leistungsanzeige im Spiel
 
 <p>Änderungen im Overlay gelten sofort und werden im aktiven Profil gespeichert. Öffne dieses Profil nach dem Beenden im Launcher. Du musst die Änderungen nicht gesondert speichern.</p>
 
-<p>Unter „Anzeige“ findest du im Overlay die Kalibrierung und die Leistungsanzeige. In Version 1.02 kannst du hier auch das Sichtfeld einstellen. Im Launcher findest du die Leistungsanzeige unter „Grafik“. Wähle die GPU zum Rendern vor dem Spielstart im Launcher aus.</p>
+<p>Unter „Anzeige“ findest du im Overlay die Kalibrierung und den Abschnitt „Überwachung“. In Version 1.02 kannst du hier auch das Sichtfeld einstellen. Im Launcher findest du die Leistungsanzeige unter „Grafik“. Wähle die GPU zum Rendern vor dem Spielstart im Launcher aus.</p>
 
 <p>Unter „Audio“ stellst du im Overlay die Ausgabe, die Gesamtlautstärke und den Tonversatz ein. Ab Version 1.02 kannst du auch die Lautstärke der einzelnen Kanäle regeln. Öffne im Launcher „Ton“ und wähle das Lautsprechersymbol, um einen Kanal zu testen. „Zurücksetzen“ wirkt sich nur auf diese Einstellung aus. Die Gesamtlautstärke beträgt standardmäßig 100 %. Ist die Sprache schwer zu verstehen, stelle zuerst Musik oder Effekte leiser.</p>
 
@@ -242,7 +242,7 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 
 <p>Mit „Rückgängig“ in der Symbolleiste des Launchers nimmst du die letzte Änderung zurück. „Zurücksetzen“ stellt die Standardwerte des Abschnitts wieder her. Einzelne Werte kannst du über das Symbol daneben zurücksetzen, sofern es vorhanden ist.</p>
 
-<p>Für den Dialog „Änderungen speichern“ gibt es kein Zeitlimit. Mit „Speichern“ behältst du die Änderungen bei. Mit „Abbrechen“ stellst du die vorherigen Einstellungen wieder her und verlässt die Seite. Drücke <kbd>Esc</kbd> oder wähle auf dem Controller „Zurück“, um auf der Seite zu bleiben. Hast du gerade eine Zahl eingegeben, kehrt der Fokus in das Feld zurück und du kannst die Eingabe fortsetzen.</p>
+<p>Für den Dialog „Änderungen speichern?“ gibt es kein Zeitlimit. Mit „Speichern“ behältst du die Änderungen bei. Mit „Abbrechen“ stellst du die vorherigen Einstellungen wieder her und verlässt die Seite. Drücke <kbd>Esc</kbd> oder wähle auf dem Controller „Zurück“, um auf der Seite zu bleiben. Hast du gerade eine Zahl eingegeben, kehrt der Fokus in das Feld zurück und du kannst die Eingabe fortsetzen.</p>
 
 <p>Unterscheide unter „Cheats“ zwischen Schaltern für einzelne Effekte und Änderungen am Spielfortschritt. Prüfe vor dem Ändern eines Eintrags das aktive Profil und warte, bis die Schaltfläche zum Bestätigen verfügbar ist. Exportiere dein Profil, bevor du experimentierst.</p>
 </details>
@@ -287,7 +287,7 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 
 <p><strong>Vorschau und Messung.</strong> Der Launcher zeigt Beispielwerte, damit du Position und Größe einstellen kannst. Echte Messwerte siehst du im Spiel. Vergleiche dieselbe Szene unter ähnlichen Bedingungen und ändere jeweils nur eine Einstellung.</p>
 
-<p>Verdeckt der Zähler die Minikarte? Öffne im Overlay „Anzeige“. Unter „Leistungsanzeige“ kannst du den Zähler horizontal oder vertikal verschieben und die Größe auf 75–150 % einstellen. Wähle „Aus“, um ihn auszublenden.</p>
+<p>Verdeckt der Zähler die Minikarte? Öffne im Overlay „Anzeige“. Unter „Überwachung“ kannst du den Zähler horizontal oder vertikal verschieben und die Größe auf 75–150 % einstellen. Wähle „Aus“, um ihn auszublenden.</p>
 </details>
 
 <details open><summary><strong>🔊 Audiokanäle und Einstellungen je Profil</strong></summary>
@@ -346,7 +346,7 @@ Für die Tests wurde ein separates lokales Profil verwendet. Sichtfeld, Lautstä
 
 <p><strong>Beschriftungen.</strong> Die Tastenhinweise richten sich nach dem aktiven Layout. Bei einem unerwarteten Symbol prüfe Profil, Eingabegerät und gespeicherte Änderungen. Die Größe der HUD-Symbole ist unabhängig von der Tastenbelegung.</p>
 
-<p>„Auto“ wechselt zum aktiven Eingabegerät. Drücke eine Taste oder bewege die Maus und betätige dann eine Gamepad-Taste oder einen Stick. Beobachte die Tastenhinweise. Bewegungen verschiedener Geräte werden nicht addiert. Wähle für andere Geräte „Benutzerdefiniertes Gerät“ und belege die Tasten sowie beide Richtungen jeder Achse.</p>
+<p>„Auto“ wechselt zum aktiven Eingabegerät. Drücke eine Taste oder bewege die Maus und betätige dann eine Gamepad-Taste oder einen Stick. Beobachte die Tastenhinweise. Bewegungen verschiedener Geräte werden nicht addiert. Wähle für Geräte, die vom Standard abweichen, „Benutzerdefiniertes Gerät“ und belege die Tasten sowie beide Richtungen jeder Achse.</p>
 
 <p>Klappe im Overlay die Vorder- oder Rückansicht der Konsole auf und klicke auf einen hervorgehobenen Bereich, um zur zugehörigen Aktionsgruppe zu springen. Um nur eine Belegung zurückzusetzen, klicke mit der rechten Maustaste auf die geänderte Zeile und wähle „Belegung zurücksetzen“.</p>
 

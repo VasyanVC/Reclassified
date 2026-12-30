@@ -3,7 +3,7 @@ Overlay,scorciatoia assegnazione aprire chiudere,Comandi → Pulsante per mostra
 Overlay,campo visivo FOV voce canali non disponibili,Overlay in gioco,Per regolare il campo visivo e i singoli canali audio dall’overlay serve l’aggiornamento 1.02 del gioco.
 Overlay,ridimensionare larghezza pannello,Overlay in gioco,Trascina il bordo destro per regolare la larghezza dal 70% al 140%. Fai doppio clic sul bordo per tornare al 100%.
 Overlay,mettere in pausa partita,Overlay in gioco,"Se la scena lo richiede, metti in pausa il gioco separatamente prima di modificare le impostazioni."
-Overlay,salvare modifiche annullare,Profilo attivo,"Le modifiche nell’overlay si salvano subito. Nel launcher, Annulla ripristina il valore precedente all’ultima modifica. Nella finestra Salva modifiche, scegli Salva per mantenerle o Annulla per ripristinare le impostazioni precedenti e uscire dal pannello."
+Overlay,salvare modifiche annullare,Profilo attivo,"Le modifiche nell’overlay si salvano subito. Nel launcher, Annulla ripristina il valore precedente all’ultima modifica. Nella finestra «Salvare le modifiche?», scegli Salva per mantenerle o Annulla per ripristinare le impostazioni precedenti e uscire dal pannello."
 Overlay,nuovo dispositivo aggiornare elenco monitor cuffie,Overlay → Schermo o Audio,Usa le frecce circolari per aggiornare l’elenco. Passa il puntatore su una riga per leggere il nome completo del dispositivo e selezionarlo.
 Monitoraggio,contatore FPS nascondere,Launcher → Grafica → Monitoraggio,Scegli FPS per vedere un piccolo contatore o Disattivato per nasconderlo.
 Monitoraggio,cadenza dei fotogrammi scatti picchi,Overlay → Schermo → Monitoraggio,Scegli Cadenza dei fotogrammi nell’overlay e ripeti lo stesso percorso dopo la preparazione degli shader.

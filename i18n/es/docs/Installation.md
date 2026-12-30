@@ -60,9 +60,9 @@ El portátil de prueba usa <picture><img src="../../../docs/windows-mini.svg" wi
 
 <p>En la primera fase prevemos desarrollar mods en paralelo con las versiones para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
-<p>La siguiente fase combinará la versión para <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS con la integración de Vita Sync. Después prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Más adelante podríamos considerar una versión para <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
+<p>En la siguiente fase tenemos previsto desarrollar la versión para <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS e integrar Vita Sync. Después prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Más adelante podríamos considerar una versión para <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de las versiones para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android y de los mods, o durante la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha.</p>
+<p>El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los mods y las versiones para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android o en la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aún no hay fecha.</p>
 
 [Fases de desarrollo](ROADMAP.md#orden-de-desarrollo-por-plataforma) · [Multijugador](ROADMAP.md#multijugador)
 
@@ -117,7 +117,7 @@ El portátil de prueba usa <picture><img src="../../../docs/windows-mini.svg" wi
 
 #### Nintendo Switch original
 
-<p>Después de la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Aún no hay una versión disponible para la consola. Tras las pruebas se definirán los objetivos de software del sistema, almacenamiento y FPS.</p>
+<p>Después de la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, prevemos adaptar el juego a la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> original. Aún no hay una versión disponible para la consola. Después de las pruebas se definirán los requisitos de software del sistema y de almacenamiento, así como el objetivo de FPS.</p>
 
 <p>Primero hay que evaluar los límites de memoria, los gráficos y los controles. Después se probarán los modos portátil y TV. Se desconoce si el juego será compatible.</p>
 
@@ -332,7 +332,7 @@ Primera diferencia observada
 
 <p><strong>Verificación.</strong> Selecciona Comprobar para actualizar el estado de los archivos instalados. El estado Listo indica que se han superado las comprobaciones de compatibilidad técnica. Estas comprobaciones no acreditan la procedencia de los archivos ni otorgan derechos. La base de datos muestra dónde se encuentran los datos originales y los preparados.</p>
 
-<p><strong>Partidas guardadas.</strong> Crea un perfil o importa tu propio archivo de perfil. Haz una copia de seguridad de tu progreso antes de importar datos o restablecerlo. Guarda el juego original, las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.</p>
+<p><strong>Partidas guardadas.</strong> Crea un perfil o importa tu propio archivo de perfil. Haz una copia de seguridad de tu progreso antes de importar datos o restablecer el progreso. Guarda el juego original, las actualizaciones y tus archivos personales fuera de la biblioteca de trabajo.</p>
 
 #### Preparación del juego y verificación de versiones
 
@@ -371,7 +371,7 @@ Primera diferencia observada
 
 <p>Cómo funciona Descargar. El lanzador solicita la página del proveedor y localiza la actualización del sistema. La disponibilidad depende del proveedor. Las direcciones, la disponibilidad regional y las condiciones pueden cambiar. Si falla la descarga, puedes seleccionar un archivo compatible que hayas obtenido legalmente antes. El enlace PSVUPDAT.PUP abre la página del software del sistema de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Si el lanzador sigue indicando que faltan archivos, deja la carpeta en su sitio. <a href="#4-configura-el-software-del-sistema">Vuelve a instalar el software del sistema</a> con Descargar o con el PUP original 3.74. El lanzador comprueba el registro de versión y dos módulos necesarios.</p>
 
-<p><strong>Actualizaciones separadas.</strong> El software del sistema y las actualizaciones del juego tienen funciones distintas. Instalar uno no actualiza el otro. La descarga del software del sistema no incluye niveles, partidas guardadas ni la actualización del juego.</p>
+<p><strong>Actualizaciones separadas.</strong> La actualización del software del sistema y la del juego cumplen funciones distintas. Instalar una no instala la otra. La descarga del software del sistema no incluye niveles, partidas guardadas ni la actualización del juego.</p>
 
 #### Idioma del lanzador, idioma del juego y región
 
@@ -385,7 +385,7 @@ Primera diferencia observada
 
 <p>Ubicaciones de los archivos. Abre Preparar juego → Base de datos. Elige una edición instalada para localizar el paquete de origen, los archivos extraídos, el contenido multimedia, los recursos, el software del sistema, el perfil, el lanzador y los diagnósticos. Mostrar selecciona un archivo y Abrir entra en una carpeta. Las entradas dependen de los datos disponibles.</p>
 
-<p><strong>Escritura en disco.</strong> La importación, la extracción, la preparación, los cambios de ajustes y las partidas crean o actualizan archivos locales. Guarda copias independientes de la imagen original y de la actualización del sistema. No consideres la biblioteca de trabajo un archivo que se conserva sin cambios.</p>
+<p><strong>Escritura en disco.</strong> La importación, la extracción, la preparación, los cambios de ajustes y las partidas crean o actualizan archivos locales. Guarda copias independientes de la imagen original y de la actualización del sistema. El contenido de la biblioteca de trabajo puede cambiar.</p>
 
 <p><strong>Antes de mover archivos.</strong> Cierra el juego y espera a que terminen las operaciones con archivos. Exporta por separado los perfiles que necesites. Tras el traslado, comprueba que se detecte la biblioteca, se carguen los perfiles y se conserve tu progreso antes de eliminar las copias anteriores.</p>
 </details>

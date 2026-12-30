@@ -25,8 +25,8 @@ grać w ulubione gry bez względu na platformę, na której pierwotnie się ukaz
 wspieram otwarty rozwój projektów, które pomagają zachować dostęp do gier.
 
 Szanuję prawa autorskie i uważam, że zawsze należy ich przestrzegać. Oznacza to dla mnie
-zgodne z prawem korzystanie z materiałów, podawanie autorów i przestrzeganie licencji.
-Ułatwianie dostępu do gier nigdy nie usprawiedliwia naruszania praw twórców.
+korzystanie z materiałów zgodnie z prawem, podawanie autorów i przestrzeganie warunków
+licencji. Ułatwianie dostępu do gier nigdy nie usprawiedliwia naruszania praw twórców.
 
 Samodzielnie rozwijam ten niekomercyjny projekt. Gotowe wydania zamierzam publikować w
 serwisie GitHub. Wsparcie przez Boosty jest dobrowolne.
@@ -43,26 +43,26 @@ akceptuje tylko wersję 3.74. Do zwykłej gry wystarczy wersja 1.00. Trening wym
 
 Oryginalna gra na PlayStation® Vita © 2012 Activision Publishing, Inc.
 
-Wyszukiwanie · Możesz wyszukać kilka słów naraz. Enter przechodzi do następnego wyniku, a
-Shift + Enter do poprzedniego.
+Wyszukiwanie · Możesz wyszukać kilka słów naraz. Naciśnij Enter, aby przejść do następnego
+wyniku, lub Shift + Enter, aby wrócić do poprzedniego.
 
-Pierwsze kroki · Wymagania / Pierwszy start / Przygotowanie / Shadery / Baza danych / Język i
-region
+Pierwsze kroki · Wymagania / Pierwsze uruchomienie / Przygotowanie gry / Shadery / Baza danych
+/ Język i region
 
 Obraz, dźwięk i sterowanie · Ekran / Grafika / Monitorowanie / Dźwięk / Sterowanie / Edytor
 HUD
 
-Gra i projekt · Nakładka / Profil / Trofea / Kody / Aktualizacje / Autor
+Gra i projekt · Nakładka / Profile graczy / Trofea / Kody / Aktualizacje / Autor
 
-Rozwiązywanie problemów · Nieaktywna opcja Graj / Błąd importu / Brak języka / Nakładka się
-nie otwiera / Gra się zacina / Zgłaszanie błędu
+Rozwiązywanie problemów · Nieaktywny przycisk „Graj” / Błąd importu / Brak języka / Nakładka
+się nie otwiera / Gra się zacina / Zgłaszanie błędu
 
 === Przegląd i pierwsze kroki ===
 
 01  Czym wersja na PC różni się od oryginału na PS Vita
 
-Gra na PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych. Na PC podpowiedzi
-zależą od aktywnego urządzenia i przypisanych przycisków.
+Gra na PS Vita korzysta z ekranu, przycisków i powierzchni dotykowych konsoli. Na PC
+podpowiedzi zależą od aktywnego urządzenia oraz przypisanych klawiszy i przycisków.
 
 Profile przechowują ustawienia. Część z nich możesz zmieniać w nakładce podczas gry. Skala
 HUD, pole widzenia i korekcja kolorów wpływają na obraz. Dostępne misje zależą od wersji gry.
@@ -72,8 +72,8 @@ Rekompilacja statyczna krok po kroku
 
 02  Przed pierwszym uruchomieniem
 
-Utwórz profil i sprawdź język menu. Otwórz sekcję „Przygotowanie gry”. Przed wyborem języka
-gry porównaj kod regionu z kodem swojej kopii.
+Utwórz profil, sprawdź język menu i otwórz sekcję „Przygotowanie gry”. Jeśli masz do wyboru
+kilka wydań, przed wyborem języka gry porównaj kod regionu z kodem swojej kopii.
 
 Sprawdź osobno pliki gry i oprogramowanie systemowe. Jeśli weryfikacja się nie powiedzie,
 wybierz właściwe pliki na odpowiedniej karcie i powtórz sprawdzanie. Następnie sprawdź, czy
@@ -84,8 +84,8 @@ systemowe / Przygotowanie gry / Shadery
 
 03  Sprawdzanie zmian w grze
 
-Wybierz spokojny fragment gry. Nakładka nie wstrzymuje gry. Zmień jeden parametr, zamknij
-nakładkę przypisanym przyciskiem i porównaj tę samą scenę.
+Wybierz spokojny fragment gry. Nakładka nie wstrzymuje rozgrywki. Zmień jeden parametr,
+zamknij nakładkę przypisanym klawiszem lub przyciskiem i porównaj wynik w tej samej scenie.
 
 Do testu dźwięku wybierz scenę z dialogiem i muzyką. Najpierw sprawdź głośność ogólną, a potem
 zmieniaj głośność poszczególnych kanałów. Porównaj szczegóły w cieniach i jasnych partiach
@@ -99,16 +99,17 @@ liczba klatek na sekundę i pole widzenia / Monitorowanie i interpretacja wskaź
 
 04  Diagnozowanie i zgłaszanie błędów
 
-Brakuje przypisań lub trofeów? Sprawdź profil, region i układ. Przed importem lub resetem
-wykonaj kopię zapasową. Reset może zmienić dane potrzebne do ustalenia przyczyny problemu.
+Brakuje przypisań lub trofeów? Sprawdź pseudonim, region gry i aktywny układ sterowania. Przed
+importem lub resetowaniem utwórz kopię zapasową profilu. Resetowanie może zmienić dane
+potrzebne do ustalenia przyczyny problemu.
 
 Jeśli gra się zacina, po przygotowaniu shaderów przejdź jeszcze raz ten sam fragment. Zapisz
 rozdzielczość, limit FPS i moment zacięcia. Podaj, czy problem wystąpił tylko przy pierwszym
 wyświetleniu sceny, czy powtarza się za każdym razem.
 
-Zgłaszając błąd, podaj wersję programu, identyfikator tytułu i wersję gry. Opisz kolejne kroki
-oraz oczekiwany i rzeczywisty wynik. Sprawdź, czy błąd powtarza się po ponownym uruchomieniu.
-Nie dołączaj zapisów, archiwów profilu ani plików gry.
+Zgłaszając błąd, podaj wersję launchera, identyfikator i wersję gry. Opisz kolejne kroki oraz
+oczekiwany i rzeczywisty wynik. Jeśli nie grozi to utratą danych, sprawdź, czy błąd powtarza
+się po ponownym uruchomieniu. Nie dołączaj zapisów gry, archiwów profili ani plików gry.
 
 Zobacz też · Wydajność i czas klatki / Monitorowanie i interpretacja wskaźników / Zawartość
 archiwum profilu / Zgłoszenia, filmy i dodatki / Dane, prywatność i połączenia sieciowe
@@ -146,17 +147,18 @@ Switch pierwszej generacji
 
 06  Sprzęt dla Windows Obecna wersja
 
-Zalecany Windows 11 x64. Cel zgodności to Windows 10 x64 22H2. Sprawdź sterownik Vulkan i
-środowisko Microsoft Edge WebView2 Runtime. Otwarcie menu potwierdza jedynie działanie
-interfejsu. Renderowanie obrazu w grze sprawdź osobno.
+Zalecamy Windows 11 x64. W przypadku Windows 10 x64 docelową wersją jest 22H2. Sprawdź
+sterownik Vulkan i środowisko Microsoft Edge WebView2 Runtime. Otwarcie menu potwierdza
+jedynie działanie interfejsu. Renderowanie obrazu w grze sprawdź osobno.
 
-8 GB RAM to cel testów. Stabilność nie jest potwierdzona. Pamięć wideo liczy się osobno.
+Planujemy testy na komputerze z 8 GB RAM. Nie potwierdziliśmy jeszcze stabilności działania na takim sprzęcie. Pamięć wideo liczy się osobno.
 
-Laptop testowy z systemem Windows 11 Pro, procesorem AMD Ryzen 5 7535HS, 16 GB RAM i kartą
-NVIDIA GeForce RTX 4060 Laptop GPU z 8 GB VRAM.
+Projekt przetestowaliśmy na laptopie z systemem Windows 11 Pro, procesorem AMD Ryzen 5 7535HS,
+16 GB RAM i kartą NVIDIA GeForce RTX 4060 Laptop GPU z 8 GB VRAM.
 
-Planowany test na 4 rdzeniach, 8 wątkach, 8 GB RAM i 4 GB VRAM. Stabilne 30 lub 60 FPS do
-potwierdzenia.
+Na potrzeby testu słabszego komputera przewidujemy konfigurację z 4 rdzeniami, 8 wątkami, 8 GB
+RAM i 4 GB VRAM. Nie potwierdziliśmy jeszcze, czy na takim sprzęcie można utrzymać stałe 30
+lub 60 FPS.
 
 Zarezerwuj miejsce na rozpakowaną grę, aktualizację, oprogramowanie systemowe, pamięć
 podręczną shaderów i profile. Podczas importu na dysku mogą jednocześnie znajdować się
@@ -191,7 +193,7 @@ Plan testów obejmuje Ubuntu 24.04 LTS x86‑64, 16 GB RAM i GPU ze sterownikiem
 Porównamy tę konfigurację z systemem Windows, a obsługę innych dystrybucji sprawdzimy osobno.
 
 Planujemy zachować SDL3 i Vulkan. Osobno przetestujemy sterowniki Mesa i sterowniki
-producentów, sprawdzając shadery, dźwięk, sterowanie i odstępy między klatkami.
+producentów. Sprawdzimy kompilację shaderów, dźwięk, sterowanie i odstępy między klatkami.
 
 Trzeba dostosować okno launchera, ścieżki profili i blokady plików. Nie sprawdziliśmy jeszcze
 działania gry w Wine ani w Protonie.
@@ -205,9 +207,9 @@ Pierwsze testy planujemy na komputerze MacBook Air (M1, 2020) z systemem macOS S
 Porównamy modele z 8 i 16 GB pamięci zunifikowanej, zaczynając od modelu z 16 GB. Minimalna
 wersja systemu macOS nie została jeszcze ustalona.
 
-Procesory Apple wymagają wersji ARM64. Planujemy użyć Metal i tłumaczyć shadery z formatu
-SPIR-V na język Metal Shading Language. Nie przenoś pamięci podręcznej shaderów z wersji dla
-systemu Windows.
+Do natywnego uruchomienia gry na układach Apple Silicon potrzebna jest kompilacja ARM64.
+Planujemy użyć Metal i tłumaczyć shadery z formatu SPIR-V na język Metal Shading Language. Nie
+przenoś pamięci podręcznej shaderów z wersji dla systemu Windows.
 
 CPU i GPU współdzielą pamięć. Sprawdzimy przesyłanie tekstur, obciążenie pamięci i regularność
 wyświetlania klatek po rozgrzaniu sprzętu. Obecny plan nie obejmuje komputerów Mac z
@@ -222,15 +224,15 @@ przenoszenia gry na inne platformy i jej dystrybucji
 10  Nintendo Switch pierwszej generacji W planach
 
 Po etapie prac nad wersją na macOS planujemy przenieść grę na konsolę Nintendo Switch
-pierwszej generacji. Wersja konsolowa nie jest jeszcze dostępna. Wymagania dotyczące
-oprogramowania systemowego, miejsca na dysku i docelową liczbę klatek na sekundę określimy po
-testach.
+pierwszej generacji. Wersja konsolowa nie jest jeszcze dostępna. Po testach określimy wymaganą
+wersję oprogramowania systemowego, ilość potrzebnego miejsca na dysku i docelową liczbę klatek
+na sekundę.
 
-Najpierw ocenimy ograniczenia pamięci, grafikę i sterowanie, a potem sprawdzimy tryb przenośny
-i tryb TV. Zgodność nie jest jeszcze potwierdzona.
+Najpierw ocenimy ograniczenia pamięci, grafikę i sterowanie, a potem porównamy działanie gry w
+trybie przenośnym i trybie TV. Zgodność nie jest jeszcze potwierdzona.
 
-Portable Console zmienia ikony na PC. Podłączając Joy-Con lub Pro Controller do komputera,
-używaj wersji PC.
+Opcja Portable Console zmienia symbole przycisków w podpowiedziach na PC. Jeśli podłączasz
+Joy-Con lub Pro Controller do komputera, użyj wersji na PC.
 
 Zobacz też · Kontrolery / Akcje, przypisania i ikony / Prawa do przenoszenia gry na inne
 platformy i jej dystrybucji
@@ -382,10 +384,10 @@ zestawy ustawień tworzy się osobno.
 
 Na ekranie głównym wybierz płytę, aby wstrzymać lub wznowić odtwarzanie. Jeśli utwór się nie
 wczyta, ponownie wybierz płytę. Aby przewinąć utwór, przeciągnij wskaźnik lub przesuń palcem
-po wykresie fali dźwiękowej. Wybierz pasek odtwarzania i naciśnij strzałkę w lewo lub w prawo
-na klawiaturze, aby zmienić pozycję o sekundę. Na kontrolerze wybierz pasek i zatwierdź wybór.
-Naciśnij krzyżak w lewo lub w prawo. Aby wyjść z tego trybu, ponownie zatwierdź wybór lub
-naciśnij przycisk powrotu.
+po wykresie fali dźwiękowej. Gdy zaznaczony jest przycisk z płytą, naciśnij Tab, aby przejść
+do paska odtwarzania. Naciśnij strzałkę w lewo lub w prawo na klawiaturze, aby zmienić pozycję
+o sekundę. Na kontrolerze wybierz pasek i zatwierdź wybór. Naciśnij krzyżak w lewo lub w
+prawo. Aby wyjść z tego trybu, ponownie zatwierdź wybór lub naciśnij przycisk powrotu.
 
 Odnośniki i dostępność funkcji. Trzy kody QR u góry prowadzą do profilu VasyanVC w serwisie
 GitHub, repozytorium Reclassified i strony autora w serwisie Boosty. Menu zawiera link do
@@ -407,8 +409,8 @@ PCSG00135 (Japonia) korzystają z osobnych folderów. Wersja 1.00 wymaga środow
 dla danego regionu. Opcjonalna aktualizacja 1.02 musi odpowiadać regionowi gry. Dostępne
 języki zależą od wydania. Część ulepszeń i kodów opracowano dla wersji 1.02.
 
-Zmiana wydania gry. W sekcji „Przygotowanie gry” wybierz zainstalowaną edycję i język. Jeśli
-zmieniasz edycję, kliknij „Sprawdź i zastosuj”, a następnie sprawdź, czy shadery są gotowe.
+Zmiana wydania gry. W sekcji „Przygotowanie gry” wybierz zainstalowane wydanie i język. Jeśli
+zmieniasz wydanie, kliknij „Sprawdź i zastosuj”, a następnie sprawdź, czy shadery są gotowe.
 Nie musisz ponownie importować plików. Wybór zostanie zapisany w aktywnym profilu. Aby
 zachować osobne postępy, używaj różnych profili.
 
@@ -423,7 +425,7 @@ plików z plikami z cudzej instalacji.
 PCSE00097 — Angielski PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Przy imporcie innej edycji ponownie wybierz grę podstawową i opcjonalnie aktualizację z tego
+Aby zaimportować nowe wydanie, wybierz podstawową wersję gry i opcjonalnie aktualizację z tego
 samego regionu. Pliki możesz dodawać w dowolnej kolejności. Jeśli wybierzesz plik PUP,
 launcher najpierw zainstaluje oprogramowanie systemowe.
 
@@ -432,10 +434,10 @@ Pobieranie i instalowanie oprogramowania systemowego / Shadery
 
 19  Import plików ZIP, 7z, RAR i PKG
 
-Korzystanie z launchera. W sekcji przygotowania gry wybierz opcję pakietu. Do obsługi plików
-ZIP, 7z i RAR ta wersja korzysta z programu 7-Zip zainstalowanego w systemie Windows pod
-adresem C:/Program Files/7-Zip/7z.exe. Plik PKG możesz wybrać bezpośrednio, bez pakowania go
-do archiwum ZIP.
+Korzystanie z launchera. W sekcji „Przygotowanie gry” wybierz „Pakiet”. Do obsługi plików ZIP,
+7z i RAR ta wersja korzysta z programu 7-Zip zainstalowanego w systemie Windows pod adresem
+C:/Program Files/7-Zip/7z.exe. Plik PKG możesz wybrać bezpośrednio, bez pakowania go do
+archiwum ZIP.
 
 Co można umieścić w jednym archiwum. W jednym archiwum umieść pliki tylko jednego wydania.
 Może ono zawierać grę podstawową i jedną aktualizację albo tylko jeden z tych elementów.
@@ -471,8 +473,8 @@ Zobacz też · Baza danych / Przygotowanie gry
 
 Dwie metody instalacji. Pobierz oprogramowanie systemowe ze strony Sony lub wybierz
 oryginalny, niezmodyfikowany plik PUP. Obecnie launcher akceptuje tylko wersję 3.74. Planujemy
-dodawać obsługę nowszych wersji po ich sprawdzeniu. W obu przypadkach sprawdza rozmiar pliku i
-jego sumę kontrolną SHA-256.
+dodawać obsługę nowszych wersji po ich sprawdzeniu. W obu przypadkach launcher sprawdza
+rozmiar pliku i jego sumę kontrolną SHA-256.
 
 Jak działa przycisk pobierania. Launcher łączy się ze stroną dostawcy i wyszukuje aktualizację
 systemu. Jej dostępność zależy od dostawcy. Adresy, dostępność w poszczególnych regionach i
@@ -497,7 +499,7 @@ Język launchera. Po zastosowaniu języka gry zmieni się też język programu u
 nakładki. W menu profilu możesz potem wybrać inny język interfejsu. Wybór zostanie zapisany w
 profilu. Teksty i dialogi w grze zależą od wydania.
 
-Język gry. Dostępne języki zależą od edycji. Zatwierdzenie języka gry zmienia też język
+Język gry. Dostępne języki zależą od wydania. Zatwierdzenie języka gry zmienia też język
 interfejsu. Sama zmiana języka menu nie wpływa na język dialogów ani nie powoduje pobrania
 tłumaczeń.
 
@@ -511,10 +513,10 @@ DANE I PAMIĘĆ PODRĘCZNA
 
 23  Miejsce na dysku, pliki robocze i kopie zapasowe
 
-Lokalizacje plików. Wybierz „Przygotowanie gry” → „Baza danych” i zainstalowane wydanie. Lista
-może zawierać pakiety źródłowe, rozpakowane pliki gry, multimedia, zasoby, oprogramowanie
-systemowe, profile, program uruchamiający i diagnostykę. „Pokaż” zaznacza plik w
-Eksploratorze. „Otwórz” otwiera folder.
+Lokalizacje plików. Otwórz „Przygotowanie gry” → „Baza danych” i wybierz zainstalowane
+wydanie. Zależnie od dostępnych danych zobaczysz, gdzie znajdują się pakiet źródłowy,
+rozpakowane pliki gry, multimedia, zasoby, oprogramowanie systemowe, profil, launcher i pliki
+diagnostyczne. „Pokaż” zaznacza plik w Eksploratorze. „Otwórz” otwiera folder.
 
 Zapis na dysku. Import, rozpakowywanie, przygotowanie gry, zmiany ustawień i sama rozgrywka
 powodują tworzenie lub aktualizowanie plików lokalnych. Zachowaj oddzielne kopie oryginalnego
@@ -522,7 +524,7 @@ obrazu gry i aktualizacji systemu. Biblioteka służy do przechowywania plików 
 
 Przed przenoszeniem plików. Zamknij grę i poczekaj na zakończenie operacji na plikach. Każdy
 potrzebny profil wyeksportuj osobno. Po przeniesieniu sprawdź, czy launcher wykrywa bibliotekę
-i poprawnie wczytuje profil oraz postępy. Dopiero wtedy usuń stare kopie.
+i poprawnie wczytuje profil oraz postępy. Zrób to przed ewentualnym usunięciem starych kopii.
 
 Zobacz też · Zawartość archiwum profilu / Gdzie dane są przetwarzane i kto ma do nich dostęp
 
@@ -649,7 +651,7 @@ wersji 1.00 oba ustawienia są niedostępne.
 
 AMD FSR. Domyślnie funkcja AMD FSR jest wyłączona. Po jej włączeniu aktywny jest tryb Native
 AA. Możesz wybrać wersję 3.1.6 lub 2.3.4. FSR korzysta z danych z poprzednich klatek i nie
-generuje klatek pośrednich. Przełączenie profilu grafiki nie zmienia ustawień FSR.
+generuje klatek pośrednich. Zmiana zestawu ustawień grafiki nie zmienia ustawień FSR.
 
 Wybór trybu. Native AA przetwarza całą scenę w pełnej rozdzielczości. Tryb Jakość renderuje
 około 44% pikseli, Zrównoważony około 35%, a Wydajność 25%. Każdy z nich odtwarza obraz o tej
@@ -671,7 +673,8 @@ zmniejsz wartość. Wyostrzanie uwydatnia istniejące krawędzie, ale nie odtwar
 szczegółów tekstur.
 
 Po zmianie monitora lub urządzenia renderującego sprawdź stan shaderów przed uruchomieniem
-gry. Powtórz przygotowanie tylko na żądanie. Sama zmiana wyjścia audio nie wymaga kompilacji.
+gry. Przygotuj je ponownie tylko wtedy, gdy launcher o to poprosi. Sama zmiana wyjścia dźwięku
+nie wymaga kompilacji shaderów.
 
 Gdy FSR jest włączone, oddzielne ustawienia SMAA i wyostrzania CAS są niedostępne. Aby
 dostosować je ręcznie, wyłącz FSR. Filtrowanie anizotropowe można regulować niezależnie.
@@ -729,7 +732,7 @@ możesz przypisać inną akcję. Na koniec sprawdź pozostałe przypisania.
 
 Działanie w zależności od sytuacji. Krótkie naciśnięcie i przytrzymanie przycisku mogą wywołać
 różne akcje. Na przykład czas naciśnięcia decyduje o przeładowaniu broni lub interakcji. Na
-klawiaturze możesz przypisać osobny klawisz do położenia się.
+klawiaturze możesz przypisać osobny klawisz do przyjęcia pozycji leżącej.
 
 Etykiety. Podpowiedzi odpowiadają aktywnemu układowi. Jeśli widzisz inny symbol niż
 oczekiwany, sprawdź profil, urządzenie wejściowe i zapisane zmiany. Rozmiar ikon HUD nie
@@ -758,9 +761,10 @@ Odczytuje identyfikator i rodzinę urządzenia, typ połączenia oraz informacje
 wibracji i żyroskopu. Diagnostyka wykorzystuje wartości osi i stany przycisków. Test żyroskopu
 mierzy prędkość kątową wokół trzech osi. Odczyty są przetwarzane na komputerze gracza.
 
-Testy urządzeń wejściowych. Przed zmianą czułości przetestuj drążki i żyroskop. Najpierw
-sprawdź odczyty w spoczynku, a potem porusz urządzeniem. Zmiana układu ikon nie zastąpi
-brakujących danych z czujnika.
+Testy urządzeń wejściowych. Przed zmianą czułości wybierz „Przetestuj drążki” oraz, jeśli
+opcja jest dostępna, „Przetestuj żyroskop”. Najpierw sprawdź odczyty w spoczynku, a następnie
+porusz drążkami i przechyl kontroler. Zmiana układu ikon nie zastąpi brakujących danych z
+czujnika.
 
 Reakcja kontrolera. Włączenie wibracji i ustawienie ich siły dotyczą zdarzeń w grze lokalnej.
 Dostępne silniki wibracyjne i obsługiwane efekty zależą od urządzenia. Jeśli nie czujesz
@@ -779,7 +783,7 @@ Zobacz też · Akcje, przypisania i ikony / Sterowanie / Skrót nakładki i urz�
 33  Edytor HUD, ulubione i ustawienia wstępne
 
 Wybór sceny. Wybierz tryb „Operacje”, „Próby czasowe” lub „Wrogowie”. Kliknij miniaturę lub
-użyj strzałek. W widoku porównania obok twojego projektu widać oryginalną klatkę. Zmiana
+użyj strzałek. W widoku porównania obok Twojego układu widać oryginalną klatkę. Zmiana
 podglądu nie uruchamia misji ani nie odblokowuje jej w profilu.
 
 Katalog. Wyszukaj element po nazwie. Gwiazdka oznacza ulubione, a ikona oka steruje
@@ -832,16 +836,18 @@ kategorii nie przywróci dźwięku.
 Jeśli po odłączeniu słuchawek głośniki milczą, sprawdź wyjście i głośność gry w mikserze
 głośności systemu Windows. Wyciszenie może być ustawione osobno dla każdego wyjścia.
 
-Podgląd. Przyciski głośnika testują kanały. Próbka głosu jest rosyjska w rosyjskim menu, a
-poza nim angielska. Dialogi zależą od wydania i języka gry.
+Odsłuch. Za pomocą przycisków z ikoną głośnika możesz sprawdzić poszczególne kanały. Jeśli
+interfejs launchera jest w języku rosyjskim, usłyszysz próbkę głosu po rosyjsku. W pozostałych
+wersjach językowych usłyszysz ją po angielsku. Język dialogów w grze zależy od wydania gry i
+wybranego w niej języka.
 
 Synchronizacja. Przesunięcie określa różnicę w czasie między dźwiękiem a obrazem w
 milisekundach. Wprowadzaj niewielkie zmiany i porównuj to samo zdarzenie. Sprawdź
 synchronizację ponownie po zmianie urządzenia wyjściowego.
 
-Muzyka w programie ma osobną regulację głośności. Kliknij płytę, aby wstrzymać lub wznowić
-odtwarzanie. Głośnik wycisza muzykę bez zatrzymywania. Użyj suwaka lub kółka myszy nad
-regulatorem.
+Głośność muzyki w launcherze ustawiasz osobno. Kliknij płytę, aby wstrzymać lub wznowić
+odtwarzanie. Kliknięcie ikony głośnika wycisza muzykę bez zatrzymywania odtwarzania. Aby
+zmienić głośność, przeciągnij suwak lub najedź na regulator i obróć kółko myszy.
 
 Zobacz też · Ekran, dźwięk i monitorowanie w grze / Zapis, anulowanie i reset
 
@@ -854,8 +860,8 @@ DOSTĘP I STEROWANIE
 Podpowiedź dotycząca nakładki pokazuje aktualny skrót. Użyj go, aby otworzyć lub zamknąć
 nakładkę. Ma ona pięć kart: Trofea, Ekran, Dźwięk, Sterowanie i Kody.
 
-Gra trwa nadal, gdy nakładka jest otwarta. W razie potrzeby najpierw ją wstrzymaj. W nagłówku
-widać awatar, nick, język i aktywne urządzenie wejściowe.
+Gra trwa nadal, gdy nakładka jest otwarta. W razie potrzeby najpierw wstrzymaj grę. W nagłówku
+widać awatar, pseudonim, język i aktywne urządzenie wejściowe.
 
 Przeciągnij prawą krawędź nakładki, aby ustawić skalę od 70% do 140%. Kliknij dwukrotnie tę
 krawędź, aby przywrócić 100%. Rozmiar HUD pozostanie bez zmian.
@@ -901,9 +907,9 @@ ZMIANY PODCZAS GRY
 
 39  Ekran, dźwięk i monitorowanie w grze
 
-Zmiany w nakładce działają od razu. Monitor i wyjście audio są zapisywane w profilu użytym do
-uruchomienia gry. Po wyjściu z gry otwórz ten profil. Nie musisz ręcznie zapisywać zmian w
-nakładce.
+Zmiany w nakładce działają od razu. Wybór monitora i wyjścia dźwięku jest zapisywany w profilu
+użytym do uruchomienia gry. Po wyjściu z gry otwórz ten profil. Nie musisz ręcznie zapisywać
+zmian w nakładce.
 
 W nakładce możesz wybrać monitor i wyjście audio, dostosować kolory, głośność ogólną i
 opóźnienie dźwięku. Regulacja pola widzenia i głośności poszczególnych kanałów w nakładce
@@ -932,8 +938,8 @@ Kłódka wskazuje, czy trofeum jest już odblokowane. Do zdobycia platyny liczą
 trofea.
 
 Strzałka pod pucharem otwiera poradnik dotyczący zablokowanego trofeum. Po zdobyciu trofeum
-strzałka znika. Wybierz „Poradniki”, aby otworzyć pełną listę. Nakładka korzysta z serwisu
-Stratege.
+strzałka znika. Aby otworzyć pełną listę, wybierz „Poradniki” w launcherze lub „Przewodniki” w
+nakładce. W nakładce lista otwiera się w serwisie Stratege.
 
 Przewijaj listę kółkiem myszy nad kartami trofeów. Jeśli brakuje trofeum, najedź na licznik i
 wybierz pierwszy wiersz, aby pokazać wszystkie rangi. Kliknij ponownie aktywny filtr stanu,
@@ -944,9 +950,9 @@ poradniki / Kody
 
 41  Zapis, anulowanie i reset
 
-Na pasku narzędzi launchera „Cofnij” odwraca ostatnią zmianę, a „Resetuj” przywraca domyślne
-ustawienia sekcji. Jeśli obok wartości widnieje ikona resetowania, możesz jej użyć, aby
-przywrócić tylko tę wartość.
+Na pasku narzędzi launchera wybierz „Cofnij”, aby cofnąć ostatnią zmianę, lub „Resetuj”, aby
+przywrócić domyślne ustawienia sekcji. Jeśli obok wartości widnieje ikona resetowania, możesz
+jej użyć, aby przywrócić tylko tę wartość.
 
 Okno zapisywania zmian nie ma limitu czasu. „Zapisz” zachowuje zmiany, a „Anuluj” przywraca
 poprzednie ustawienia i pozostawia profil bez zmian.
@@ -1013,7 +1019,8 @@ kodów, czas gry i statystyki walki aktywnego profilu. Najpierw sprawdź, który
 wybrany.
 
 Zachowane dane. Resetowanie postępów nie obejmuje konfiguracji launchera ani plików układu
-HUD. Grafikę, dźwięk i sterowanie możesz przywrócić w odpowiednich panelach ustawień.
+HUD. Domyślne ustawienia grafiki, dźwięku i sterowania możesz przywrócić w odpowiednich
+panelach.
 
 Pozostałe dane. Podczas resetowania wcześniejsze dane mogą trafić do wewnętrznego folderu
 kopii zapasowych profilu. Resetowanie nie służy do bezpiecznego wymazywania danych z dysku.
@@ -1068,9 +1075,9 @@ Brakujące daty. Jeśli brakuje znacznika czasu lub jest on nieprawidłowy, pole
 puste. Launcher nie wstawia w to miejsce bieżącej daty, daty importu profilu ani daty
 publikacji poradnika. Trofeum może być oznaczone jako zdobyte mimo braku dokładnej daty.
 
-Czas trwania. Poniżej minuty licznik pokazuje sekundy, a następnie minuty i sekundy. Od
-godziny wyświetla godziny i pełne minuty. Kreska oznacza brak prawidłowej wartości. Czas
-między pierwszym a ostatnim uruchomieniem obejmuje przerwy i nie jest miarą czasu gry.
+Czas trwania. Przez pierwszą minutę licznik pokazuje sekundy, a następnie minuty i sekundy. Po
+upływie godziny pokazuje godziny i pełne minuty. Kreska oznacza brak prawidłowej wartości.
+Czas między pierwszym a ostatnim uruchomieniem obejmuje przerwy i nie jest miarą czasu gry.
 
 Korzystanie z poradnika. Porównaj nazwę trofeum i warunek jego zdobycia z wpisem w launcherze.
 Jeśli korzystasz z poradnika dla konsoli, ustal, o jaką czynność chodzi, i sprawdź jej
@@ -1118,9 +1125,9 @@ Resetowanie wyniku. Jeśli poprzednie wartości zapisano przed włączeniem opcj
 przywróci. Bez migawki wybrany wynik może wrócić do wartości domyślnej. Przywrócenie migawki
 może zastąpić nowszy wynik. Najpierw wyeksportuj kopię zapasową.
 
-Trening. Po włączeniu opcji „Zawsze proponuj trening” propozycja treningu pojawi się przy
-każdym otwarciu odpowiedniego menu. Wyłączenie tej opcji przywraca zwykłe działanie gry. Aby
-powtórzyć trening, nie musisz usuwać danych profilu.
+Samouczek. Jeśli włączysz opcję „Zawsze proponuj trening”, przy każdym otwarciu odpowiedniego
+menu gra zaproponuje przejście samouczka. Wyłączenie tej opcji przywraca zwykłe działanie gry.
+Aby powtórzyć samouczek, nie musisz usuwać danych profilu.
 
 Zobacz też · Jak stosowane są lokalne modyfikatory / Zawartość archiwum profilu / Zapis,
 anulowanie i reset
@@ -1139,11 +1146,11 @@ Przełączniki. Launcher zapisuje wartości modyfikatorów rozgrywki w ustawieni
 uruchomieniu środowisko wykonawcze stosuje te ustawienia, by zmienić zachowanie gry. Efekt
 może zależeć od trybu oraz od tego, czy w danej scenie występuje odpowiednia mechanika.
 
-Trening i zwykła gra. Aby rozpocząć trening w wersji 1.02, włącz modyfikatory walki w sekcji
-„Kody” i wybierz „Graj” w menu głównym. Zapisy i trofea z treningu są przechowywane
-oddzielnie. Aby wrócić do zwykłej gry, zakończ sesję, wyłącz wszystkie modyfikatory walki, w
-tym nietykalność sojuszników, i ponownie wybierz „Graj”. Bezpośrednie zmiany postępów w
-profilu pozostają zapisane.
+Trening i zwykła gra. Aby rozpocząć trening w wersji 1.02, włącz co najmniej jeden modyfikator
+walki w sekcji „Kody” i wybierz „Graj” w menu głównym. Zapisy i trofea z treningu są
+przechowywane oddzielnie. Aby wrócić do zwykłej gry, zakończ sesję, wyłącz wszystkie
+modyfikatory walki, w tym opcję „Nietykalni sojusznicy”, i ponownie wybierz „Graj”.
+Bezpośrednie zmiany postępów w profilu pozostają zapisane.
 
 Zobacz też · Kody / Kolekcja trofeów i stan ich odblokowania / Skutki zresetowania postępów
 
@@ -1165,8 +1172,8 @@ UI/UX Designer · VasyanVC
 Projektuję nawigację, wyszukiwarkę i układy ustawień dostosowujące się do wielkości okna.
 
 UI Programmer · VasyanVC
-Wdrażam przejścia między panelami, nawigację kontrolerem i zapisywanie ustawień między
-sesjami.
+Wdrażam przejścia między panelami, przenoszenie zaznaczenia między elementami za pomocą
+kontrolera i zapisywanie ustawień między sesjami.
 
 Launcher Developer · VasyanVC
 Tworzę mechanizmy wstępnej konfiguracji, weryfikacji wydań i migracji profili oraz bazę
@@ -1208,7 +1215,7 @@ Input Programmer · VasyanVC
 Wdrażam obsługę myszy, klawiatury i kontrolera, zmianę przypisań oraz wibracje.
 
 Gameplay Programmer · VasyanVC
-Wdrażam sterowanie postawą postaci, opcje treningowe i wbudowane modyfikatory rozgrywki.
+Wdrażam obsługę zmiany postawy postaci, opcje treningowe i wbudowane modyfikatory rozgrywki.
 
 Systems Designer · VasyanVC
 Określam, jak ustawienia treningu wpływają na postępy i które wyniki są zapisywane w profilu
@@ -1249,13 +1256,13 @@ OD KODU DO OBRAZU
 
 52  Rekompilacja statyczna krok po kroku
 
-Analizator ustala granice funkcji i skoki między nimi. Procesor Vity obsługuje dwa sposoby
-kodowania instrukcji, ARM i Thumb. Do prawidłowego odczytania instrukcji trzeba znać jej adres
-i tryb wykonywania.
+Analizator ustala granice funkcji i skoki między nimi. Procesor konsoli PS Vita obsługuje dwa
+sposoby kodowania instrukcji, ARM i Thumb. Do prawidłowego odczytania instrukcji trzeba znać
+jej adres i tryb wykonywania.
 
-Wygenerowany kod w języku C odwzorowuje rejestry, flagi i rozgałęzienia. Na przykład skok
-warunkowy może zależeć od flag ustawionych przez poprzednią operację. Przekład zachowuje tę
-zależność. Nie odtwarza oryginalnych komentarzy ani nazw zmiennych nadanych przez autorów.
+Rekompilator odwzorowuje działanie każdej instrukcji w języku C. Na przykład skok warunkowy
+może zależeć od flag ustawionych przez wcześniejszą operację. Przekład zachowuje tę zależność.
+Nie odtwarza oryginalnych komentarzy ani nazw zmiennych nadanych przez autorów.
 
 Kompilator na PC z wyprzedzeniem tworzy z kodu C i środowiska wykonawczego program dla
 architektury x64. Stąd nazwa „rekompilacja statyczna”. Przy uruchamianiu gry nie trzeba
@@ -1268,8 +1275,9 @@ jej dystrybucji
 53  Pamięć, wywołania systemowe i zgodność
 
 Środowisko wykonawcze przypisuje adresom w przestrzeni adresowej gry na konsolę PS Vita
-odpowiednie obszary pamięci na PC. Reguły określające, skąd pobrać argumenty funkcji i gdzie
-zapisać jej wynik, są częścią interfejsu binarnego aplikacji (ABI).
+odpowiednie obszary pamięci na PC. Przy wywołaniu funkcji stosuje reguły określające, skąd
+pobrać argumenty i gdzie zapisać wynik. Reguły te są częścią interfejsu binarnego aplikacji
+(ABI).
 
 Część wywołań obsługują przetłumaczone moduły. W pozostałych przypadkach środowisko wykonawcze
 odtwarza potrzebną funkcję systemową za pomocą emulacji wysokiego poziomu (HLE). Na przykład
@@ -1287,9 +1295,9 @@ Logika gry określa, co wyświetlić. Warstwa graficzna przetwarza polecenia GXM
 zasoby dla GPU. Shadery wykonują poszczególne obliczenia, na przykład przekształcają
 wierzchołki i wyznaczają kolory pikseli.
 
-Pamięć podręczna pozwala ponownie wykorzystać przygotowane wyniki. Po zmianie układu GPU lub
-sterownika sprawdź stan pamięci podręcznej w launcherze. Samo ponowne przygotowanie shaderów
-nie oznacza utraty zapisów gry.
+Pamięć podręczna pozwala ponownie wykorzystać przygotowane dane. Po zmianie układu GPU lub
+sterownika sprawdź w launcherze, czy shadery są gotowe. Ponowne przygotowanie shaderów nie
+usuwa zapisów gry.
 
 Zobacz też · Jak przebiega kompilacja shaderów / Shadery / Monitorowanie i interpretacja
 wskaźników / Grafika, filtrowanie i ostrość
@@ -1330,8 +1338,8 @@ Przygotowanie na komputerze. Launcher sprawdza i rozpakowuje wybrane dane, przyg
 bibliotekę i stosuje ustawienia aktywnego profilu. Tworzy pliki robocze, konfigurację i pamięć
 podręczną. Poziomy, tekstury i dźwięk nadal wymagają danych z Twojego egzemplarza gry.
 
-Podczas działania programu. Środowisko uruchomieniowe obsługuje wywołania systemowe, dane
-wejściowe i dźwięk. Wersja na PC korzysta z SDL3 i interfejsu graficznego Vulkan. Wcześniejsze
+Podczas działania programu. Środowisko wykonawcze obsługuje wywołania systemowe, dane
+wejściowe i dźwięk. Wersja na PC korzysta z SDL3 i interfejsu Vulkan API. Wcześniejsze
 przygotowanie shaderów zmniejsza obciążenie podczas renderowania. Wydajność zależy od układu
 GPU, sterownika i rozdzielczości.
 
@@ -1347,10 +1355,10 @@ danych i kompilację. LLVM i Clang z pakietu llvm-mingw kompilują kod natywny. 
 w C# korzysta z .NET 8 i Windows Forms. WebView2 wyświetla lokalny interfejs utworzony w HTML,
 CSS i JavaScript.
 
-Grafika i media. Projekt korzysta z SDL3 i Vulkan. SMAA wykorzystuje opublikowany kod shaderów
-i tablice wyszukiwania. W wykazie Project Nativ wymieniono również dekodowanie multimediów
-przez FFmpeg, LibAtrac9 i współczynniki HE‑VAG z vgmstream. Faktyczna zawartość pakietu zależy
-od platformy i wersji programu.
+Grafika i media. Projekt korzysta z biblioteki SDL3 i interfejsu Vulkan. SMAA wykorzystuje
+opublikowany kod shaderów i tablice wyszukiwania. W wykazie Project Nativ wymieniono również
+dekodowanie multimediów przez FFmpeg, LibAtrac9 i współczynniki HE‑VAG z vgmstream. Faktyczna
+zawartość pakietu zależy od platformy i wersji programu.
 
 Źródła i informacje licencyjne. Plik THIRD_PARTY.md projektu bazowego wymienia elementy
 pochodzące z Vita3K, bazy identyfikatorów VitaSDK i bibliotek pomocniczych. SDL jest objęte
@@ -1398,8 +1406,8 @@ konfiguracji. Każdy pakiet wymaga osobnego wykazu zawartości.
 
 Znaczenie tych odniesień. Zapoznanie się z dokumentacją nie oznacza wykorzystania kodu,
 nawiązania współpracy ani objęcia Reclassified licencją innego projektu. Faktycznie używane
-zależności wymieniono osobno. Informacje o materiałach wyłączonych z pakietu danego projektu
-dotyczą wyłącznie tego pakietu.
+zależności i ich źródła wymieniono osobno. Informacje o materiałach wyłączonych z pakietu
+danego projektu dotyczą wyłącznie tego pakietu.
 
 Zobacz też · Jak działa / Przeanalizowane rekompilatory i SDK
 
@@ -1410,10 +1418,10 @@ sp00nznet/vitarecomp opisuje analizę plików binarnych, tłumaczenie kodu ARM n
 środowiska wykonawczego. Podobne nazwy narzędzi w różnych repozytoriach nie świadczą o
 pochodzeniu plików. Autorstwo wskazujemy zgodnie z faktycznie użytym źródłem.
 
-ReXGlue SDK i Conan Recompiled. Dokumentacja ReXGlue opisuje narzędzia i środowisko
-uruchomieniowe dla projektów Xbox 360 oraz wymienia projekt Xenia. Conan Recompiled opisuje
-tłumaczenie kodu PowerPC na C++ dla Windows x64 i odróżnia licencję własnego kodu od licencji
-zależności. Oba projekty posłużyły jako przykłady architektury i sposobu podawania autorstwa.
+ReXGlue SDK i Conan Recompiled. Dokumentacja ReXGlue opisuje narzędzia i środowisko wykonawcze
+dla projektów Xbox 360 oraz wymienia projekt Xenia. Conan Recompiled opisuje tłumaczenie kodu
+PowerPC na C++ dla Windows x64 i odróżnia licencję własnego kodu od licencji zależności. Oba
+projekty posłużyły jako przykłady architektury i sposobu podawania autorstwa.
 
 VitaSDK i biblioteki pomocnicze. Pliki nagłówkowe, identyfikatory funkcji i przykładowe
 programy mają różne zastosowania. Project Nativ wskazuje bazę identyfikatorów VitaSDK jako
@@ -1449,8 +1457,8 @@ Zobacz też · Aktualizacje / Wydania, kod źródłowy i launchery innych produc
 Korzystanie z programu lokalnie. Po zakończeniu konfiguracji możesz grać w trybie
 jednoosobowym i przeglądać lokalne dane bez internetu. Połączenie jest potrzebne do
 odświeżania tablicy podziękowań, pobierania oprogramowania systemowego, sprawdzania
-dostępności nowych wersji i otwierania zewnętrznych stron. Utrata połączenia nie uniemożliwia
-gry lokalnej.
+dostępności nowych wersji i otwierania zewnętrznych stron. Po utracie połączenia nadal możesz
+grać lokalnie.
 
 Konta. Reclassified nie wymaga rejestracji, adresu e-mail, weryfikacji telefonicznej,
 subskrypcji ani karty płatniczej. Launcher nie prowadzi listy mailingowej ani nie zbiera
@@ -1467,8 +1475,8 @@ grze. Monitor wydajności korzysta z wyników pomiarów. Dzienniki diagnostyczne
 ścieżki plików, numery wersji i informacje o błędach.
 
 Przekazywanie danych. Launcher nie przesyła autorowi statystyk, zapisów gry ani archiwów
-profili. Gra lokalna nie wymaga wysyłania gry na serwer projektu. Listę żądań kierowanych do
-usług zewnętrznych znajdziesz w sekcji poświęconej sieci.
+profili. Aby grać lokalnie, nie musisz wysyłać plików gry na serwer projektu. Listę żądań
+kierowanych do usług zewnętrznych znajdziesz w sekcji poświęconej sieci.
 
 Usługi sieciowe gry. Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie
 prac nad wersjami na systemy Linux i Android oraz modyfikacjami albo na etapie prac nad wersją
@@ -1490,9 +1498,9 @@ daty i godziny modyfikacji oraz sumy kontrolne. Gra przetwarza dane wejściowe, 
 czujników i czasy renderowania klatek na komputerze gracza.
 
 Dostęp do danych i ich przechowywanie. Dostęp do plików regulują uprawnienia systemu Windows.
-Profil gracza rozdziela ustawienia aplikacji, ale nie chroni ich hasłem ani nie szyfruje.
-Lokalizacje sieciowe i foldery synchronizowane z chmurą mogą przesyłać kopie za pośrednictwem
-własnych usług niezależnie od launchera.
+Profile pozwalają przechowywać ustawienia aplikacji osobno dla każdego gracza, ale nie chronią
+ich hasłem ani nie szyfrują. Lokalizacje sieciowe i foldery synchronizowane z chmurą mogą
+przesyłać kopie za pośrednictwem własnych usług niezależnie od launchera.
 
 Zobacz też · Baza danych / Zawartość archiwum profilu / Przed publikacją
 
@@ -1522,9 +1530,9 @@ Twoje żądanie. Witryna może otrzymać adres sieciowy i nagłówki techniczne 
 połączenia mają zastosowanie zasady danej witryny. Te dane są niezależne od lokalnych
 statystyk walki.
 
-W menu profilu sprawdzisz wersję programu. Bez źródła aktualizacji widoczna jest tylko
+W menu profilu sprawdzisz wersję launchera. Bez źródła aktualizacji widoczna jest tylko
 zainstalowana wersja. Odnośnik Reclassified otwiera repozytorium projektu. Jeśli jest
-prywatne, zaloguj się na konto GitHub z dostępem do niego.
+prywatne, zaloguj się na konto GitHub, które ma do niego dostęp.
 
 Zobacz też · Certyfikaty, podpisy cyfrowe i weryfikacja plików / Publikacja
 
@@ -1538,8 +1546,8 @@ Reclassified to niekomercyjny projekt poświęcony jednej grze. Wewnętrzna wers
 materiały do podglądu. Nie zawiera pełnej gry, aktualizacji, oprogramowania systemowego ani
 kluczy dostępu.
 
-Praca z instrukcjami maszynowymi nie oznacza dostępu do pierwotnego projektu studia. Nie
-rozpowszechniamy oryginalnego kodu źródłowego twórców gry. Prawa do przetłumaczonego kodu,
+Praca z instrukcjami maszynowymi nie oznacza dostępu do oryginalnego kodu źródłowego studia.
+Nie rozpowszechniamy oryginalnego kodu źródłowego twórców gry. Prawa do przetłumaczonego kodu,
 obrazów, nagrań dźwiękowych i bibliotek zewnętrznych mogą należeć do różnych podmiotów. Każdy
 materiał wymaga osobnej podstawy prawnej do jego wykorzystania.
 
@@ -1548,11 +1556,11 @@ ekranu, logo, dźwięk i elementy HUD / Rekompilacja statyczna krok po kroku
 
 67  Dobrowolne wsparcie
 
-Możesz dobrowolnie pomóc, zgłaszając błędy, poprawiając tłumaczenia, udostępniając link do
-projektu lub testując grę na swoim sprzęcie.
+Udział w projekcie jest dobrowolny. Możesz zgłosić błąd, zaproponować poprawkę tłumaczenia,
+udostępnić link do projektu lub pomóc w testach na innej konfiguracji sprzętowej.
 
 Jeśli masz dostęp do prywatnego repozytorium, poszukaj podobnych zgłoszeń w GitHub Issues.
-Podaj wersje launchera i gry oraz identyfikator edycji. Opisz, jak odtworzyć błąd, jakiego
+Podaj wersje launchera i gry oraz identyfikator wydania. Opisz, jak odtworzyć błąd, jakiego
 wyniku oczekujesz i co się faktycznie dzieje. Nie dołączaj zapisów gry, danych osobowych,
 kluczy ani plików gry.
 
@@ -1568,10 +1576,10 @@ Art. 1270 rosyjskiego kodeksu cywilnego obejmuje kopiowanie i rozpowszechnianie 
 również bez celu zarobkowego. Nawet bezpłatne przekazanie kopii wymaga podstawy prawnej.
 Udostępnij link do strony projektu. Nie przekazuj swojego folderu z grą.
 
-Art. 1280 rosyjskiego kodeksu cywilnego rozróżnia obserwację działania programu i dekompilację
-w celu zapewnienia interoperacyjności. W przypadku dekompilacji sprawdź, czy informacje są
-niezbędne i niedostępne z innych źródeł oraz czy analiza ogranicza się do koniecznych części
-programu. Dalsze udostępnianie wyników wymaga osobnej oceny.
+Art. 1280 rosyjskiego kodeksu cywilnego określa odrębne warunki badania działania programu i
+jego dekompilacji w celu zapewnienia interoperacyjności. W przypadku dekompilacji sprawdź, czy
+informacje są niezbędne i niedostępne z innych źródeł oraz czy analiza ogranicza się do
+koniecznych części programu. Dalsze udostępnianie wyników wymaga osobnej oceny.
 
 Art. 1299 rosyjskiego kodeksu cywilnego dotyczy technicznych środków ochrony. Samo posiadanie
 egzemplarza nie uprawnia do obchodzenia ograniczeń dostępu. Zasady zależą od kraju i
@@ -1587,9 +1595,9 @@ W zgłoszeniu podaj wersję launchera, region, ustawienia i krótką listę krok
 odtworzenia problemu. Ukryj nazwę użytkownika, prywatne ścieżki i dane kont. Usuń z
 załączników archiwa profili, zrzuty pamięci i pliki gry.
 
-Przed publikacją filmu sprawdź warunki korzystania z obrazu gry i muzyki. W przypadku dodatku
-sporządź listę plików, autorów, źródeł i licencji. Jeśli zgoda dotyczy tylko Twojego kodu,
-usuń z archiwum cudze zasoby i wskaż, skąd można je legalnie uzyskać.
+Przed publikacją filmu sprawdź warunki korzystania z nagrań z gry i muzyki. W przypadku
+dodatku sporządź listę plików, autorów, źródeł i licencji. Jeśli zgoda dotyczy tylko Twojego
+kodu, usuń z archiwum cudze zasoby i wskaż, skąd można je legalnie uzyskać.
 
 Zobacz też · Dane, prywatność i połączenia sieciowe / Prawa do dodatków / Wydania, kod
 źródłowy i launchery innych producentów / Przed publikacją
@@ -1598,14 +1606,14 @@ AUTORZY I MATERIAŁY
 
 70  Narzędzia AI używane przy tworzeniu projektu
 
-GLM (ZCode). Z pomocą GLM od Z.ai w ZCode zaprojektowałem architekturę Reclassified i
-napisałem kluczowe części kodu projektu. Określiłem zadania poszczególnych modułów, sposób ich
-współpracy i przepływ danych między nimi.
+GLM (ZCode). Korzystając w ZCode z modelu GLM firmy Z.ai, zaprojektowałem architekturę
+Reclassified i napisałem kluczowe części kodu projektu. Określiłem zadania poszczególnych
+modułów, sposób ich współpracy i przepływ danych między nimi.
 
 DeepSeek (OpenCode). Do testowania i ulepszania Reclassified używałem głównie DeepSeek w
 OpenCode. Z jego pomocą odtwarzałem błędy, ustalałem i usuwałem ich przyczyny, poprawiałem
-wydajność i dodawałem nowe funkcje. Dopracowałem też wygląd launchera, nawigację i działanie
-elementów interfejsu.
+wydajność i dodawałem nowe funkcje. Za pomocą tego narzędzia dopracowałem też układ interfejsu
+launchera, nawigację i działanie elementów sterujących.
 
 ChatGPT (Codex). Z narzędzia Codex firmy OpenAI korzystałem rzadziej, do konkretnych zadań.
 Analizowałem dzienniki kompilacji, wprowadzałem poprawki w wybranych fragmentach kodu i
@@ -1729,8 +1737,8 @@ DODATKI I PUBLIKACJA
 76  Modyfikacje i optymalizacja
 
 Obecnie dostępne funkcje. Ustawienia grafiki, edytor HUD i wbudowane modyfikatory rozgrywki
-działają niezależnie od planowanego menu modyfikacji. Wybierz profil i otwórz odpowiedni panel
-ustawień. W tym menu nie można jeszcze instalować dodatków innych twórców.
+działają niezależnie od planowanego menu „Modyfikacje”. Wybierz profil i otwórz odpowiedni
+panel ustawień. W tym menu nie można jeszcze instalować dodatków innych twórców.
 
 Na co wpływają ustawienia. Ustawienia profilu określają sposób przetwarzania klatek i
 rozmieszczenie elementów HUD w środowisku wykonawczym. Podczas przygotowywania shaderów
@@ -1746,9 +1754,9 @@ Zgodność i postępy w grze. Wzrost wydajności zależy od sceny, sprzętu i st
 eksperymentami wykonaj kopię zapasową profilu. Wyłączenie opcji nie cofa zapisanych wyników,
 zmian w zapisach gry ani przyznanych trofeów.
 
-Udział w tworzeniu projektu i testach jest dobrowolny. W przypadku moich dodatków nie planuję
-sprzedaży, płatnej aktywacji, abonamentów ani przywilejów dla darczyńców. Opublikowanie
-dodatku innego twórcy w imieniu projektu wymaga osobnej zgody autora projektu.
+Udział w tworzeniu i testowaniu moich dodatków jest dobrowolny. W przypadku moich dodatków nie
+planuję sprzedaży, płatnej aktywacji, abonamentów ani przywilejów dla darczyńców.
+Opublikowanie dodatku innego twórcy w imieniu projektu wymaga osobnej zgody autora projektu.
 
 Wśród pomysłów na modyfikacje są nowe tryby rozgrywki w kampanii i ulepszone przerywniki
 filmowe. Lista nie jest jeszcze ostateczna. Modyfikacje mają powstawać równolegle z wersjami
@@ -1774,9 +1782,9 @@ rozróżniają prawa wyłączne do oprogramowania i wyjątki od tych praw. Warun
 konkretnej czynności, jej celu i właściwego prawa.
 
 Zmiany w pamięci. W sprawie C‑159/23 Trybunał Sprawiedliwości Unii Europejskiej rozpatrywał
-dane zmiennych w pamięci, które nie pozwalały na powielenie ani odtworzenie programu. Wniosek
-ten nie rozciąga się automatycznie na poprawki plików wykonywalnych, rozpowszechnianie zasobów
-gry ani obchodzenie zabezpieczeń technicznych.
+wartości zmiennych przechowywanych w pamięci, które nie pozwalały na powielenie ani
+odtworzenie programu. Wniosek ten nie rozciąga się automatycznie na poprawki plików
+wykonywalnych, rozpowszechnianie zasobów gry ani obchodzenie zabezpieczeń technicznych.
 
 Jeśli zastosowanie ma prawo rosyjskie, uwzględnij planowany sposób wykorzystania i zakres
 przyznanych praw. Sam brak zysku nie oznacza zgody. Art. 1270 rosyjskiego kodeksu cywilnego
@@ -1800,10 +1808,11 @@ jest dobrowolne.
 
 Wskazanie autorstwa. Na stronie pobierania podaj nazwę Reclassified, autora VasyanVC, numer
 wersji i link do oryginalnego wydania. Do czasu publicznej premiery możesz podać link do
-profilu autora. Oznacz niezależne kopie lustrzane i zachowaj informacje o prawach autorskich
-oraz licencjach. Samo udostępnianie plików nie oznacza poparcia autora.
+profilu autora. Wyraźnie zaznacz, że prowadzisz niezależny serwer lustrzany, i zachowaj
+informacje o prawach autorskich oraz licencjach. Samo udostępnianie plików nie oznacza
+poparcia autora.
 
-Gra nie jest dołączona. Zezwolenie nie obejmuje gry, jej aktualizacji, oprogramowania
+Zakaz dołączania gry. Zezwolenie nie obejmuje gry, jej aktualizacji, oprogramowania
 systemowego, kluczy, wyodrębnionych zasobów ani zapisów gry innych osób. Nie dołączaj ich do
 archiwum, instalatora ani dodatkowego pliku do pobrania. Każdy użytkownik dostarcza własne,
 legalnie pozyskane pliki. Jeśli nie masz pewności co do zawartości pakietu, podaj tylko link
@@ -1884,8 +1893,9 @@ PRAWO I ORZECZENIA
 82  Interoperacyjność i granice użycia kodu
 
 Prace nad projektem są dobrowolne i nie mają na celu osiągania zysku. Autor nie pobiera opłat
-za launcher, aktualizacje ani własne modyfikacje. Darowizny nie dają wyłącznego dostępu. Grę,
-poprawki i oprogramowanie systemowe musisz pozyskać osobno i zgodnie z prawem.
+za launcher ani aktualizacje. Własne modyfikacje również zamierza udostępniać bezpłatnie.
+Darowizny nie dają wyłącznego dostępu. Grę, poprawki i oprogramowanie systemowe musisz
+pozyskać osobno i zgodnie z prawem.
 
 Rosja. Art. 1280 rosyjskiego kodeksu cywilnego rozróżnia obserwację działania programu w
 ramach dozwolonego korzystania z niego i dekompilację. Zgodnie z ust. 3 użytkownik musi
@@ -1915,8 +1925,8 @@ Orzecznictwo / Przed publikacją / Prawa do dodatków
 
 Cel. Rekompilacja statyczna polega na przetłumaczeniu instrukcji na inną architekturę przed
 uruchomieniem programu. Może umożliwić korzystanie z oprogramowania na nowszym sprzęcie oraz
-zmianę sterowania i sposobu wyświetlania obrazu. Ocena prawna zależy od materiałów użytych
-przy tworzeniu programu, tego, co odtwarza wynik, i tego, co trafia do użytkowników.
+zmianę sterowania i sposobu wyświetlania obrazu. Ocena prawna zależy od tego, jakich
+materiałów użyto podczas prac, co odtwarza powstały kod i co trafia do użytkowników.
 
 Interoperacyjność w prawie USA. W sprawach Sega v. Accolade i Sony v. Connectix sąd uznał, że
 w danych okolicznościach wykonanie kopii pośrednich w celu zbadania funkcjonalnych wymogów
@@ -1926,20 +1936,20 @@ przetłumaczonego kodu gry.
 
 Funkcjonalność i forma wyrażenia w prawie UE. W sprawie SAS Institute v. World Programming
 odróżniono funkcjonalność programu od chronionej formy wyrażenia. Art. 5 ust. 3 dyrektywy
-2009/24/WE dotyczy obserwacji podczas dozwolonych czynności. Art. 6 przewiduje wąski wyjątek
-umożliwiający uzyskanie informacji niezbędnych do interoperacyjności niezależnie stworzonego
-programu, jeśli nie były wcześniej łatwo dostępne. Ograniczenia dotyczą zarówno zakresu
-analizy, jak i późniejszego wykorzystania informacji.
+2009/24/WE dotyczy obserwacji działania programu w trakcie dozwolonych czynności. Art. 6
+przewiduje wąski wyjątek umożliwiający uzyskanie informacji niezbędnych do interoperacyjności
+niezależnie stworzonego programu, jeśli nie były wcześniej łatwo dostępne. Ograniczenia
+dotyczą zarówno zakresu analizy, jak i późniejszego wykorzystania informacji.
 
 Lexmark International v. Static Control Components, 387 F.3d 522 (US, 2004). Sąd apelacyjny
 szóstego okręgu uchylił tymczasowy zakaz i przekazał sprawę do ponownego rozpoznania.
-Oceniając program związany z tonerem, zbadał ograniczenia techniczne zawężające wybór sposobu
-implementacji. Warto osobno dokumentować wymogi zgodności i powody wyboru konkretnych
+Oceniając program monitorujący zużycie tonera, zbadał ograniczenia techniczne zawężające wybór
+sposobu implementacji. Warto osobno dokumentować wymogi zgodności i powody wyboru konkretnych
 rozwiązań w kodzie.
 
 Weryfikacja konkretnej wersji programu. Rozróżniaj niezależnie napisany kod środowiska
-uruchomieniowego, przetłumaczone instrukcje i zasoby gry. Wymóg posiadania własnej kopii gry
-nie rozstrzyga kwestii praw do plików zawartych w pakiecie. Dla każdego wydania udokumentuj
+wykonawczego, przetłumaczone instrukcje i zasoby gry. Wymóg posiadania własnej kopii gry nie
+rozstrzyga kwestii praw do plików zawartych w pakiecie. Dla każdego wydania udokumentuj
 zawartość, jej pochodzenie i podstawę dystrybucji. Bezpłatny dostęp i podanie autorstwa nie
 zastępują wymaganych zezwoleń.
 
@@ -2004,8 +2014,8 @@ istniejącej grafiki gry. Pominięcie tekstur w pakiecie nie rozstrzygało spraw
 
 Atari Games v. Nintendo, 975 F.2d 832 (US, 1992). Sąd apelacyjny okręgu federalnego utrzymał w
 mocy tymczasowy zakaz. Istotne były okoliczności uzyskania kodu źródłowego i skopiowania
-chronionej formy wyrażenia. Cel w postaci interoperacyjności nie uzasadnia korzystania z
-dowolnych źródeł.
+chronionej formy wyrażenia. Dążenie do zapewnienia interoperacyjności nie uzasadnia
+korzystania z dowolnych źródeł.
 
 Davidson & Associates v. Jung, 422 F.3d 630 (US, 2005). Sąd apelacyjny ósmego okręgu utrzymał
 w mocy wyrok na korzyść firm Blizzard i Vivendi w sporze o alternatywną usługę sieciową.
@@ -2026,16 +2036,16 @@ Zobacz też · Rekompilacja i interoperacyjność w orzecznictwie / Prawa do dod
 
 86  Sprawy dotyczące oprogramowania i licencjonowania
 
-Top System v. Belgian State, C‑13/20 (EU, 2021). Trybunał rozpatrywał dekompilację niezbędną
-do usunięcia przez legalnego nabywcę błędów wpływających na działanie programu. Znaczenie mają
-konieczność i zakres dekompilacji oraz właściwe postanowienia umowy. Wyrok nie zezwala na
-nieograniczoną publikację uzyskanego kodu.
+Top System v. Belgian State, C‑13/20 (EU, 2021). Trybunał rozpatrywał sytuację, w której
+legalny nabywca musiał zdekompilować program, by usunąć błędy wpływające na jego działanie.
+Znaczenie mają konieczność i zakres dekompilacji oraz właściwe postanowienia umowy. Wyrok nie
+zezwala na nieograniczoną publikację uzyskanego kodu.
 
-Jacobsen v. Katzer, 535 F.3d 1373 (US, 2008). Sąd apelacyjny okręgu federalnego uznał odnośne
-postanowienia Artistic License za warunki licencji prawnoautorskiej i przekazał sprawę do
-ponownego rozpoznania. Bezpłatne udostępnienie nie znosi obowiązków wynikających z licencji
-ani wymogu podania autorstwa. Licencję GNU GPL należy oceniać na podstawie jej własnych
-postanowień.
+Jacobsen v. Katzer, 535 F.3d 1373 (US, 2008). Sąd apelacyjny okręgu federalnego uznał
+rozpatrywane postanowienia Artistic License za warunki licencji prawnoautorskiej i przekazał
+sprawę do ponownego rozpoznania. Bezpłatne udostępnienie nie znosi obowiązków wynikających z
+licencji ani wymogu podania autorstwa. Licencję GNU GPL należy oceniać na podstawie jej
+własnych postanowień.
 
 MDY Industries v. Blizzard Entertainment, 629 F.3d 928 (US, 2010). Sąd apelacyjny dziewiątego
 okręgu odróżnił zobowiązania umowne od warunków ograniczających zakres licencji
@@ -2072,8 +2082,8 @@ Zobacz też · Zrzuty ekranu, logo, dźwięk i elementy HUD / Gra, platformy i z
 
 Cel i wpływ. Amerykańskie prawo autorskie (17 USC § 107) wymaga uwzględnienia celu użycia,
 charakteru utworu, zakresu wykorzystania i wpływu na rynek. Bezpłatna dystrybucja i wskazanie
-autora same w sobie nie gwarantują spełnienia warunków fair use. W innych krajach wyjątki mogą
-być inne.
+autora same w sobie nie gwarantują spełnienia warunków fair use. Zakres wyjątków może się
+różnić w zależności od kraju.
 
 Zawartość pakietu. Sprawdź pliki wykonywalne, osadzone obrazy, próbki dźwiękowe, pamięć
 podręczną, archiwa i dokumentację. Ustal pochodzenie każdego elementu i sprawdź prawa do jego

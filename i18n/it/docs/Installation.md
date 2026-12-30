@@ -62,7 +62,7 @@ Il portatile di prova usa <picture><img src="../../../docs/windows-mini.svg" wid
 
 <p>Nella fase successiva prevediamo di lavorare alla versione per <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS e all’integrazione di Vita Sync. Poi intendiamo portare il gioco sulla prima <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. In seguito potremmo valutare una versione per <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>Il multigiocatore non è ancora disponibile. Potrebbe arrivare durante lo sviluppo delle versioni per <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android e delle mod oppure nella fase dedicata a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata una data.</p>
+<p>Il multigiocatore non è ancora disponibile. Potrebbe arrivare durante lo sviluppo delle mod e delle versioni per <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android oppure nella fase dedicata a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata una data.</p>
 
 [Fasi di sviluppo](ROADMAP.md#ordine-di-sviluppo-per-piattaforma) · [Multigiocatore](ROADMAP.md#multigiocatore)
 
@@ -117,7 +117,7 @@ Il portatile di prova usa <picture><img src="../../../docs/windows-mini.svg" wid
 
 #### Nintendo Switch originale
 
-<p>Dopo la fase dedicata a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, intendiamo portare il gioco sulla prima <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. Non è ancora disponibile una build per la console. Dopo i test si definiranno gli obiettivi per il software di sistema, lo spazio di archiviazione e gli FPS.</p>
+<p>Dopo la fase dedicata a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, intendiamo portare il gioco sulla prima <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. Non è ancora disponibile una build per la console. Dopo i test si definiranno i requisiti per il software di sistema e lo spazio di archiviazione, oltre all’obiettivo in termini di FPS.</p>
 
 <p>Prima occorre valutare i limiti di memoria, la grafica e i comandi. Poi si proveranno le modalità portatile e TV. Non è ancora chiaro se il gioco sarà compatibile.</p>
 
@@ -332,7 +332,7 @@ Prima differenza rilevata
 
 <p><strong>Verifica.</strong> Seleziona "Check" per aggiornare lo stato dei file installati. Lo stato "Ready" indica che i controlli di compatibilità tecnica sono stati superati. Questi controlli non attestano la provenienza dei file né conferiscono diritti. Il database indica dove si trovano i dati di origine e quelli preparati.</p>
 
-<p><strong>Salvataggi.</strong> Crea un profilo o importa il tuo archivio. Fai una copia di sicurezza dei progressi prima di importarli o azzerarli. Conserva il gioco originale, gli aggiornamenti e i file personali separatamente dalla libreria di lavoro.</p>
+<p><strong>Salvataggi.</strong> Crea un profilo o importa il tuo archivio del profilo. Fai una copia di sicurezza dei progressi prima di importarli o azzerarli. Conserva il gioco originale, gli aggiornamenti e i file personali separatamente dalla libreria di lavoro.</p>
 
 #### Preparazione del gioco e verifica delle versioni
 
@@ -371,7 +371,7 @@ Prima differenza rilevata
 
 <p><strong>Come funziona il pulsante «Scarica».</strong> Il launcher consulta la pagina del fornitore e individua l’aggiornamento di sistema. La disponibilità dipende dal fornitore. Indirizzi, disponibilità regionale e condizioni possono cambiare. Se il download fallisce, puoi selezionare un file compatibile ottenuto legalmente in precedenza. Il link PSVUPDAT.PUP apre la pagina del software di sistema di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Se il launcher continua a segnalare file mancanti, lascia la cartella al suo posto. <a href="#4-configura-il-software-di-sistema">Reinstalla il software di sistema</a> usando Scarica o il PUP originale della versione 3.74. Il launcher verifica i dati della versione e due moduli necessari.</p>
 
-<p><strong>Aggiornamenti separati.</strong> Il software di sistema e gli aggiornamenti del gioco hanno funzioni diverse. Installare l’uno non aggiorna l’altro. Il download del software di sistema non include livelli, salvataggi o l’aggiornamento del gioco.</p>
+<p><strong>Aggiornamenti separati.</strong> L’aggiornamento del software di sistema e quello del gioco hanno funzioni diverse. Installando l’uno non si installa l’altro. Il download del software di sistema non include livelli, salvataggi o l’aggiornamento del gioco.</p>
 
 #### Lingua del launcher, lingua del gioco e regione
 

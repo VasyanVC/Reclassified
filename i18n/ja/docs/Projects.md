@@ -45,7 +45,7 @@
 
 <p><strong>ユーザーが用意するデータ。</strong> <a href="https://github.com/Zelda64Recomp/Zelda64Recomp"><picture><img src="../../../docs/marks/zelda64recomp.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Zelda64Recomp</a>、<a href="https://github.com/hedge-dev/UnleashedRecomp"><picture><img src="../../../docs/marks/hedge-dev.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;UnleashedRecomp</a>、<a href="https://github.com/HarbourMasters/Shipwright"><picture><img src="../../../docs/marks/harbourmasters.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ship of Harkinian</a> では、対応するゲームを用意する必要があることを説明しています。<a href="https://github.com/OpenMW/openmw"><picture><img src="../../../docs/marks/openmw.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;OpenMW</a> と <a href="https://github.com/scummvm/scummvm"><picture><img src="../../../docs/marks/scummvm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ScummVM</a> では利用者がゲームデータを用意する手順を紹介しています。いずれも設定ガイドの参考例です。配布物ごとに内容物の一覧を作成する必要があります。</p>
 
-<p><strong>これらの参照の意味。</strong> 資料を参照しても、コードの採用、提携、他のプロジェクトのライセンスの <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified への適用を意味するわけではありません。実際に使用した依存関係は別途記載しています。各プロジェクトの除外素材に関する説明は、その配布物だけに適用されます。</p>
+<p><strong>参考資料の位置付け。</strong> 資料の参照は、各プロジェクトのコードの採用や開発者との提携を意味しません。参照しただけで <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified に各プロジェクトのライセンスが適用されることもありません。実際に使用したコンポーネントとその出典は別途記載しています。配布物から除外した素材に関する各プロジェクトの説明は、そのプロジェクトの配布物にのみ当てはまります。</p>
 
 #### 調査した再コンパイラと SDK
 
@@ -177,7 +177,7 @@
 
 <p><strong>配布条件。</strong> 各コンポーネントの利用、改変、配布にはそれぞれのライセンスが適用されます。<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の無償配布方針によって、各ライセンスが認める権利に新たな制限が加わることはありません。</p>
 
-<p>このビルドで起動できるのは <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> のみです。ランチャーはエディションとバージョンに合ったランタイムを選びます。ランタイムは必須ファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> を既知の値と照合します。フォルダー名を変更しても内容は変わらず、不一致の場合は起動できません。</p>
+<p>このビルドで起動できるのは <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> のみです。ランチャーはエディションとバージョンに合ったランタイムを選びます。ランタイムは必須ファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final"><picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256</a> を既知の値と照合します。別のゲームの名前を変更してもハッシュ値は変わりません。値が一致しない場合は起動できません。</p>
 
 #### プロジェクトのメンテナンスとアップデート
 

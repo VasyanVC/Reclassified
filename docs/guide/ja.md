@@ -12,11 +12,11 @@
 
 <p>私は 20～35 歳の個人開発者です。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は私にとって初めてのプロジェクトです。</p>
 
-<p>経済学と金融を専門に学びました。発売当時の機種にかかわらず、誰もが好きなゲームを遊べるようにしたいと考えています。そのため、ゲームを将来も遊べるようにするオープンな開発を支持しています。</p>
+<p>経済学と金融を専門に学びました。発売当時の機種にかかわらず、誰もが好きなゲームを楽しめるようにしたいと考えています。そこで、将来もゲームを楽しめる環境を守るためのオープンな開発を支持しています。</p>
 
 <p>私は著作権を尊重し、常に守るべきだと考えています。素材を適法に利用し、作者を明記してライセンス条件に従うことを大切にしています。ゲームをより多くの人が遊べるようにするためでも、作者の権利を侵害することは正当化できません。</p>
 
-<p>この非営利プロジェクトを一人で開発しています。ビルドの配布準備が整い次第、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で公開する予定です。<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> での支援は任意です。</p>
+<p>この非営利プロジェクトを個人で運営しています。ビルドの配布準備が整い次第、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で公開する予定です。<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> での支援は任意です。</p>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の開発には AI を活用しています。作業内容を決め、結果を確認し、どの変更を採用するかは私が判断しています。</p>
 
@@ -24,7 +24,7 @@
 
 <p>ゲームは付属しません。ご自身で正規に購入したゲームのファイルと、<a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> が提供する未改変の <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 公式システムソフトウェアが必要です。現在対応しているのはバージョン 3.74 のみです。通常のプレイにはゲーム本編（1.00）で十分ですが、練習には同じ地域のアップデート 1.02 が必要です。ほかのゲームには対応していません。</p>
 
-<p><a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 原作ゲーム © 2012 <a href="https://www.activision.com/"><picture><img src="../marks/activision.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc.</a></p>
+<p>オリジナルの <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版 © 2012 <a href="https://www.activision.com/"><picture><img src="../marks/activision.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc.</a></p>
 
 ## 目次
 
@@ -56,15 +56,15 @@
 
 ### 起動前の確認
 
-<p>プロフィールを作成してメニューの言語を確認し、「ゲームの準備」を開きます。ゲームの言語を選ぶ前に、お持ちのゲームと地域コードが一致するか確認してください。</p>
+<p>プロフィールを作成してメニューの言語を確認し、「ゲームの準備」を開きます。複数のエディションがある場合は、ゲームの言語を選ぶ前に、お持ちのゲームと地域コードが一致するか確認してください。</p>
 
-<p>ゲームファイルとシステムソフトウェアを別々に確認します。検証に失敗した項目の読み込み元を修正して再検証し、シェーダーの準備状況を確認してください。</p>
+<p>ゲームファイルとシステムソフトウェアを別々に確認します。検証に失敗した場合は、該当するカードで正しいファイルを選び直し、再度検証してください。最後にシェーダーの準備状況を確認します。</p>
 
 <sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#お手持ちのゲームとシステムソフトウェア">お手持ちのゲームとシステムソフトウェア</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></sub>
 
 ### 変更の確認
 
-<p>安全な場面を選んでください。オーバーレイを開いてもゲームは一時停止しません。設定を一つだけ変更し、割り当てたボタンでパネルを閉じて同じ場面で比較します。</p>
+<p>ゲーム内で落ち着いて操作できる場面を選んでください。オーバーレイを開いてもゲームは一時停止しません。設定を一つだけ変更し、割り当てたキーまたはボタンでオーバーレイを閉じて、同じ場面で結果を比較します。</p>
 
 <p>セリフと音楽が流れる場面で全体音量を確認し、次に各チャンネルの音量を調整します。視野角を固定し、暗部と明部の細部を比較してください。</p>
 
@@ -76,9 +76,9 @@
 
 <p>キーの割り当てやトロフィーが見つからない場合は、ニックネーム、ゲームの地域、現在のボタン配置を確認してください。インポートやリセットの前に、使用中のプロフィールを別途バックアップします。リセットすると原因の特定に必要なデータが変わる場合があります。</p>
 
-<p>シェーダーの準備後に同じ場面を再現し、解像度、FPS 上限、遅延が発生したタイミングを記録してください。初回だけの引っかかりか、毎回発生するフレームレートの低下かを区別します。</p>
+<p>映像がカクつく場合は、シェーダーの準備後に同じ場面をもう一度プレイします。解像度、FPS 上限、カクつきが発生したタイミングを記録し、初回だけか、毎回発生するかを確認してください。</p>
 
-<p>不具合の報告にはランチャーのバージョン、タイトル ID、ゲームのバージョンを記載してください。操作手順、期待した結果、実際の動作を説明し、再起動後も再現するか確認してください。セーブデータ、プロフィールのアーカイブ、ゲームファイルは添付しないでください。</p>
+<p>不具合の報告にはランチャーのバージョン、タイトル ID、ゲームのバージョンを記載してください。操作手順、期待した結果、実際の動作を説明してください。データが失われるおそれがなければ、再起動後も不具合が再現するか確認してください。セーブデータ、プロフィールのアーカイブ、ゲームファイルは添付しないでください。</p>
 
 <sub>関連項目 · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a> · <a href="#プロフィールのアーカイブに含まれるデータ">プロフィールのアーカイブに含まれるデータ</a> · <a href="#報告動画追加コンテンツ">報告、動画、追加コンテンツ</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a></sub>
 
@@ -94,11 +94,11 @@
 
 <p>現在の内部テスト版は <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。どの段階でも、パフォーマンスの最適化と安定性の向上に取り組み、ランチャーとそのインターフェースを改善し続けます。</p>
 
-<p>最初の段階では、<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発に並行して、Mod を制作する予定です。</p>
+<p>最初の段階では、<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発と並行して MOD を制作する予定です。</p>
 
 <p>次の段階では、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植と <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync との連携を進める予定です。続いて初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を計画しています。その後、<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版を開発する可能性もありますが、まだ未定です。</p>
 
-<p>マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
+<p>マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
 
 <p>プラットフォームごとに専用のビルドが必要です。公開後は <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> リポジトリの <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で、対象 OS、アーキテクチャ、バージョンを確認してください。</p>
 
@@ -116,9 +116,9 @@
 
 <p>テスト用ノート PC の構成は <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro、<picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS、メモリ 16 GB、<picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU（VRAM 8 GB）です。</p>
 
-<p>4コア8スレッド、メモリ8 GB、VRAM 4 GB の構成も試験候補です。30 または60 FPS の安定動作は未確認です。</p>
+<p>性能の低い PC でのテストには、4 コア 8 スレッド、メモリ 8 GB、VRAM 4 GB の構成を想定しています。この構成で 30 FPS または 60 FPS を安定して維持できるかは未確認です。</p>
 
-<p>展開後のゲーム、更新データ、システムソフトウェア、シェーダーキャッシュ、プロフィールの保存に必要な空き容量を確保してください。インポート中はアーカイブと展開後のファイルが同時に存在することがあります。</p>
+<p>展開後のゲーム、更新データ、システムソフトウェア、シェーダーキャッシュ、プロフィールを保存するための空き容量を確保してください。インポート中はアーカイブと展開後のファイルが同時に存在することがあるため、展開前に空き容量を確認します。</p>
 
 <sub>関連項目 · <a href="#windows-11windows-10pc-の設定">Windows 11、Windows 10、PC の設定</a> · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a></sub>
 
@@ -126,7 +126,7 @@
 
 ### パフォーマンスとフレーム時間
 
-<p>低い描画解像度と30 FPSから始めます。1フレームは30 FPSで約33.3 ms、60 FPSで約16.7 msです。平均値だけでは瞬間的な遅延が分かりません。</p>
+<p>描画解像度を低めに設定し、30 FPS から始めます。1 フレームに使える時間は 30 FPS で約 33.3 ms、60 FPS で約 16.7 ms です。平均 FPS だけでは瞬間的なカクつきを見落とすことがあります。</p>
 
 <p>「モニタリング」で「フレーム間隔」を選び、シェーダー準備後に電源設定、解像度、垂直同期をそろえて同じ区間を 2 回プレイします。</p>
 
@@ -166,9 +166,9 @@
 
 **計画中**
 
-<p><picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植後、初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を予定しています。現時点でコンソール版はありません。システム要件、空き容量、目標 FPS は試験後に決定します。</p>
+<p><picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植後、初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を予定しています。現時点でコンソール版はありません。必要なシステムソフトウェアのバージョン、空き容量、目標 FPS はテスト後に決定します。</p>
 
-<p>メモリの制約、描画、入力を評価したうえで、携帯モードとテレビモードでテストする必要があります。互換性は未確認です。</p>
+<p>まずメモリの制約、描画、入力を評価し、次に携帯モードとテレビモードでの動作を比較します。互換性は未確認です。</p>
 
 <p>Portable Console は PC のボタン表示設定です。PC に <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> や Pro Controller を接続した場合は PC 版を使用します。</p>
 
@@ -186,7 +186,7 @@
 
 <p>初回起動時やプロフィールの作成時に、アバターとメニューの言語を選んでください。鉛筆のアイコンからアバターを変更できます。ニックネームはスペースを入れずに 10～24 文字で入力します。使えるのは半角の英字（A–Z、a–z）、数字（0–9）、記号（! ? . _ -）のみです。英大文字、数字、記号をそれぞれ 1 文字以上含めてください。</p>
 
-<p>進行状況は9段階で表示します。名前の後は画面、グラフィック、サウンド、操作、HUD、ゲームの準備、任意のチート、情報の順です。</p>
+<p>進行状況は 9 段階で表示されます。名前を入力したら、画面、グラフィック、サウンド、操作、HUD を設定し、「ゲームの準備」でファイルを確認します。続いて「チート」と「情報」を確認します。チートを有効にする必要はありません。</p>
 
 <p>設定は自動で保存されます。「戻る」と「次へ」で手順を切り替えます。名前を保存すると次回も続きから設定できます。「プロフィールを作成」でメインメニューが開きます。</p>
 
@@ -200,7 +200,7 @@
 
 <p>配布条件。 各コンポーネントの利用、改変、配布にはそれぞれのライセンスが適用されます。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の無償配布方針によって、各ライセンスが認める権利に新たな制限が加わることはありません。</p>
 
-<p>このビルドで起動できるのは <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> のみです。ランチャーはエディションとバージョンに合ったランタイムを選びます。ランタイムは必須ファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> を既知の値と照合します。フォルダー名を変更しても内容は変わらず、不一致の場合は起動できません。</p>
+<p>このビルドで起動できるのは <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> のみです。ランチャーはエディションとバージョンに合ったランタイムを選びます。ランタイムは必須ファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> を既知の値と照合します。別のゲームの名前を変更してもハッシュ値は変わりません。値が一致しない場合は起動できません。</p>
 
 <sub>関連項目 · <a href="#お手持ちのゲームとシステムソフトウェア">お手持ちのゲームとシステムソフトウェア</a> · <a href="#リバースエンジニアリングと静的再コンパイル">リバースエンジニアリングと静的再コンパイル</a> · <a href="#相互運用性とコードの利用範囲">相互運用性とコードの利用範囲</a></sub>
 
@@ -260,7 +260,7 @@
 
 <p>変更の保存。 通常の設定は変更するとすぐに反映されます。変更を残すには「保存」を選択します。終了時に確認画面が表示された場合は、「保存」または「キャンセル」を選択します。名前付きのプリセットは別途作成します。</p>
 
-<p>ホーム画面でレコードを選ぶと、音楽の一時停止と再生を切り替えられます。曲を読み込めなかった場合は、もう一度レコードを選んでください。波形をマウスや指でドラッグすると、再生位置を変更できます。再生バーを選んでキーボードの左右の矢印キーを押すと、1秒ずつ前後に移動します。コントローラーでは、再生バーを選んで決定ボタンを押し、方向キーの左右で再生位置を調整します。調整を終えるには、決定ボタンか戻るボタンを押してください。</p>
+<p>ホーム画面でレコードを選ぶと、音楽の一時停止と再生を切り替えられます。曲を読み込めなかった場合は、もう一度レコードを選んでください。波形をマウスや指でドラッグすると、再生位置を変更できます。レコードのボタンにフォーカスがあるときに Tab を押すと、再生バーに移動します。キーボードの左右の矢印キーで再生位置を 1 秒ずつ前後に移動できます。コントローラーでは、再生バーを選んで決定ボタンを押し、方向キーの左右で再生位置を調整します。調整を終えるには、決定ボタンか戻るボタンを押してください。</p>
 
 <p>リンクと機能の提供状況。 上部の 3 つの QR コードから、<a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> の <a href="https://github.com/VasyanVC"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> プロフィール、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のリポジトリ、作者の <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> ページを開けます。メインメニューには <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> へのリンクがあります。MOD と Native Sync は未対応です。<picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync との連携は <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植時に追加する予定です。</p>
 
@@ -286,7 +286,7 @@
 
 ### ZIP、7z、RAR、PKG のインポート
 
-<p>ランチャーの使い方。 ゲームの準備画面でパッケージを選択します。このバージョンでは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>、<a href="https://www.7-zip.org/7z.html">7z</a>、<a href="https://www.rarlab.com/">RAR</a> の展開に <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の C:/Program Files/<a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a> にインストールされた <a href="https://www.7-zip.org/">7-Zip</a> を使用します。PKG ファイルは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に圧縮せず、そのまま選択できます。</p>
+<p>ランチャーの使い方。 「ゲームの準備」で「パッケージ」を選択します。このバージョンでは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>、<a href="https://www.7-zip.org/7z.html">7z</a>、<a href="https://www.rarlab.com/">RAR</a> の展開に <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> にインストールされた <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>（C:/Program Files/<a href="https://www.7-zip.org/">7-Zip</a>/<a href="https://www.7-zip.org/">7z.exe</a>） を使用します。PKG ファイルは <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に圧縮せず、そのまま選択できます。</p>
 
 <p>同じアーカイブにまとめられるもの。 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。ゲームがアーカイブ内の <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に入っている場合は、先にその <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> を別途展開してください。</p>
 
@@ -296,7 +296,7 @@
 
 ### インポートの制限と一時ファイル
 
-<p>展開前の確認。 展開前にアーカイブ内の項目を確認します。暗号化された項目、リンク、重複するパス、展開先フォルダーの外を指すパスがある場合はインポートできません。上限は 50,000 項目、展開後の合計サイズは 8 GiB です。これらの制限は、このバージョンでのアーカイブのインポートに適用されます。</p>
+<p>展開前の確認。 インポート機能がアーカイブ内の項目を確認します。暗号化された項目、リンク、重複するパス、展開先フォルダーの外を指すパスがある場合はインポートできません。上限は 50,000 項目、展開後の合計サイズは 8 GiB です。これらの制限は、このバージョンでのアーカイブのインポートに適用されます。</p>
 
 <p>ディスクの空き容量。 一時フォルダーのあるドライブには、展開後のデータ容量に加えて 256 MiB 以上の空きが必要です。作業用ライブラリの保存先にも別途空き容量が必要です。ライブラリを別のドライブに保存する場合も、<a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の一時フォルダーがあるドライブの空き容量を確認してください。</p>
 
@@ -378,7 +378,7 @@
 
 <p>画面とグラフィック。 「画面」ではウィンドウモード、フレームレート、視野角、色を設定します。「グラフィック」では描画解像度、テクスチャフィルタリング、アンチエイリアス、シャープネスを調整します。</p>
 
-<p>操作方法。 キーボードのキー、マウスボタン、ホイールの回転に操作を割り当てます。コントローラーの配置を選び、スティックと振動を調整してください。操作ガイドは選択中の機器と割り当てに応じて変わります。振動の可否は機器と接続方法によって異なります。</p>
+<p>操作方法。 キーボードのキー、マウスボタン、ホイールの回転に操作を割り当てます。コントローラーのボタン配置を選び、スティックと振動を調整してください。操作ガイドは選択中の機器と割り当てに応じて変わります。振動の可否は機器と接続方法によって異なります。</p>
 
 <p>HUDエディタ。 モードとシーンを選びます。プレビューでは各要素をドラッグして移動し、サイズや表示・非表示を変更できます。よく使う項目に星を付け、編集した配置と元の配置を比較してください。</p>
 
@@ -390,7 +390,7 @@
 
 ### 画面、フレームレート、視野角
 
-<p>ゲームウィンドウ。 自動では <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> のメイン画面に追従します。固定するには画面名を選択します。括弧内は縦横比、解像度、リフレッシュレートです。FPS 上限は別に設定します。</p>
+<p>ゲームウィンドウ。 「自動」ではプレイ中も <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> のメインディスプレイに合わせて表示先が切り替わります。表示先を固定するにはモニター名を選択します。一覧には縦横比、解像度、リフレッシュレート（Hz）が表示されます。FPS 上限は別に設定します。</p>
 
 <p>フレームレートと同期。 原作の目標は 30 fps です。60 fps では、より短い間隔でフレームを準備する必要があります。垂直同期はフレームの表示を画面の更新に合わせるため、入力遅延に影響することがあります。</p>
 
@@ -402,13 +402,13 @@
 
 ### グラフィック、フィルタリング、シャープネス
 
-<p>自動は性能を優先します。専用 GPU、内蔵 GPU、診断用の CPU 描画（SwiftShader）を選べます。モニターは画面設定で別に指定します。</p>
+<p>描画デバイスの初期設定は、性能を優先する「自動」です。専用 GPU や内蔵 GPU を手動で選んだり、診断用の CPU 描画（SwiftShader）を使ったりできます。モニターは「画面」で別に指定します。</p>
 
 <p>画質プリセット。 5 種類のプリセットから選択します。枠と見出しで選択中の設定を確認できます。手動で調整する場合は「カスタマイズ」に切り替えられます。起動前に変更を保存してください。</p>
 
-<p>プリセットの比較。 作戦と 2 つの設定を選び、境界線を動かします。2× または 4× で影やテクスチャを比較できます。プレビューはゲーム設定に影響しません。</p>
+<p>プリセットの比較。 画像の上にあるメニューで作戦と 2 つの設定を選び、境界線を動かして同じ箇所を左右で比較します。2× または 4× で影やテクスチャを比較できます。プレビューはゲーム設定に影響しません。</p>
 
-<p>影とライティング。 影は 4 段階です。最低と低は 1024×1024 で、低では輪郭が滑らかになります。中は 2048×2048、最高は 3072×3072 です。影の位置は光源で決まります。</p>
+<p>影とライティング。 影の品質は 4 段階で、シャドウマップのサイズは三種類です。「最低」と「低」は 1024×1024 で、「低」では輪郭が滑らかになります。「中」は 2048×2048、「最高」は 3072×3072 です。影の位置はシーンの照明によって決まります。</p>
 
 <p>テクスチャとモデル。 バージョン 1.02 ではテクスチャとモデルの詳細度をそれぞれ 5 段階で調整できます。表面の鮮明さや遠くの物体の見え方が変わります。バージョン 1.00 ではどちらも設定できません。</p>
 
@@ -440,13 +440,13 @@
 
 ### 計測値の確認と読み方
 
-<p>表示方法の選択。 「FPS のみ」はカウンターを常に表示したい場合に便利です。コンパクト表示ではフレーム間隔も確認できます。システム表示と詳細表示では負荷と処理時間を比較できます。フレームペーシングのグラフはフレーム時間の変化を示します。</p>
+<p>表示方法の選択。 「FPSのみ」はカウンターを常に表示したい場合に便利です。コンパクト表示ではフレーム間隔も確認できます。システム表示と詳細表示では負荷と処理時間を比較できます。「フレーム間隔」のグラフはフレーム時間の変化を示します。</p>
 
 <p>数値の読み方。 安定した 60 fps では 1 フレームあたり約 16.7 ミリ秒、30 fps では約 33.3 ミリ秒です。グラフの山は処理に時間がかかったフレームを示します。1% low は平均値に表れにくい一時的なフレームレートの低下を確認するのに役立ちます。</p>
 
 <p>プレビューと測定。 ランチャーには位置やサイズを調整するためのサンプル値が表示されます。実測値はプレイ中に表示されます。同じ場面を同様の条件で比較し、設定は一度に 1 項目ずつ変更してください。</p>
 
-<p>表示がミニマップに重なる場合は、オーバーレイの「画面」から「モニタリング」を開き、位置やサイズ（75～150%）を調整します。非表示にするには「オフ」を選びます。</p>
+<p>表示がミニマップに重なる場合は、オーバーレイの「画面」から「モニタリング」を開き、水平・垂直方向の位置やサイズ（75～150%）を調整します。非表示にするには「オフ」を選びます。</p>
 
 <sub>関連項目 · <a href="#パフォーマンスとフレーム時間">パフォーマンスとフレーム時間</a> · <a href="#ゲーム中の画面音声モニタリング">ゲーム中の画面、音声、モニタリング</a> · <a href="#画質設定の選び方">画質設定の選び方</a></sub>
 
@@ -456,13 +456,13 @@
 
 <p>操作の割り当て変更。 入力機器と操作を選び、割り当てたいキーまたはボタンを押します。マウスホイールを上に回しても下に回しても、同じ操作になります。ホイールの押し込みには別の操作を割り当てられます。変更後はほかの割り当ても確認してください。</p>
 
-<p>状況に応じた操作。 短押しと長押しで別の操作ができます。例えば、ボタンを押す長さでリロードと周囲の物への操作を使い分けられます。キーボードでは、伏せる動作に専用のキーを割り当てられます。</p>
+<p>状況に応じた操作。 短押しと長押しで別の操作ができます。例えば、ボタンを押す長さでリロードと周囲の物に対する操作を使い分けられます。キーボードでは、伏せる動作に専用のキーを割り当てられます。</p>
 
 <p>ラベル。 操作ガイドには現在の配置が反映されます。予想と違う記号が表示された場合は、プロフィール、入力機器、保存した変更を確認してください。HUD のアイコンの大きさと操作の割り当ては別々に設定できます。</p>
 
 <p>「自動」では操作した機器に入力元が切り替わります。キーを押すかマウスを動かし、次にコントローラーのボタンを押すかスティックを倒して、操作ガイドが切り替わることを確認してください。両方の機器の移動量は合算されません。標準の配置に対応しない機器では「カスタム機器」を選び、各ボタンと各軸の両方向に操作を割り当てます。</p>
 
-<p>オーバーレイで本体の前面図または背面図を開きます。強調表示された部分をクリックすると対応する操作グループに移動します。変更した割り当てを一つだけ元に戻すには、その行を右クリックしてリセットを選びます。</p>
+<p>オーバーレイで本体の前面図または背面図を開きます。強調表示された部分をクリックすると対応する操作グループに移動します。変更した割り当てを一つだけ元に戻すには、その行を右クリックして「割り当てをリセット」を選びます。</p>
 
 <sub>関連項目 · <a href="#操作割り当てアイコン">操作、割り当て、アイコン</a> · <a href="#オーバーレイの開閉ボタンと入力機器">オーバーレイの開閉ボタンと入力機器</a> · <a href="#コントローラースティックモーション振動">ゲームパッド</a> · <a href="#hudエディタお気に入りプリセット">インターフェース (HUD)</a></sub>
 
@@ -472,13 +472,13 @@
 
 <p>デバイス情報。 ランチャーは使用するコントローラーを選ぶために、<a href="https://github.com/libsdl-org/SDL">SDL</a> で機器 ID、種類、接続方式、振動やジャイロへの対応状況を読み取ります。診断には各軸の値とボタンの状態を使用します。ジャイロテストでは 3 軸の角速度を読み取ります。これらの値はプレイヤーの PC 上で処理されます。</p>
 
-<p>入力テスト。 感度を変更する前にスティックとジャイロをテストしてください。まず静止状態の値を確認し、次に機器を動かします。アイコンの配置を変えても、取得できないセンサー入力を補うことはできません。</p>
+<p>入力テスト。 感度を変更する前に「スティックをテスト」と、利用できる場合は「ジャイロをテスト」を選んでください。静止状態の値を確認し、次にスティックを動かしたり、コントローラーを傾けたりしてみてください。アイコンの配置を変えても、取得できないセンサー入力を補うことはできません。</p>
 
 <p>フィードバック。 振動のオン・オフと強さはローカルプレイ中の出来事に適用されます。振動モーターや対応する効果は機器によって異なります。反応がない場合は、選択中のコントローラーと振動設定を確認してください。</p>
 
 <p><a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Gaming Station Controller</a> — DualShock 3, DualShock 4, <a href="https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/">DualSense</a>. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Play Box Controller</a> — <a href="https://www.xbox.com/">Xbox 360</a>, <a href="https://www.xbox.com/"><picture><img src="../marks/xbox.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Xbox</a> One, <a href="https://www.xbox.com/">Xbox</a> Series. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Portable Console Controller</a> — Switch Pro, <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> (L/R), <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller.</p>
 
-<p>名前はボタン配置の種類を表します。使える軸、ボタン、センサーは <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> と <a href="https://github.com/libsdl-org/SDL">SDL</a> の認識結果によって異なります。<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U には対応ドライバーかアダプターが必要です。<a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> 単体にはスティックが 1 本しかありません。2 本使うには左右の <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> を 1 台のコントローラーとして認識させます。</p>
+<p>名前はボタン配置の種類を表します。使える軸、ボタン、センサーは <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> と <a href="https://github.com/libsdl-org/SDL">SDL</a> の認識結果によって異なります。<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller には対応ドライバーかアダプターが必要です。<a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> 単体にはスティックが 1 本しかありません。2 本使うには左右の <a href="https://www.nintendo.com/us/gaming-systems/switch/">Joy-Con</a> を 1 台のコントローラーとして認識させます。</p>
 
 <sub>関連項目 · <a href="#操作割り当てアイコン">操作、割り当て、アイコン</a> · <a href="#キーボードマウス操作ガイド">操作</a> · <a href="#オーバーレイの開閉ボタンと入力機器">オーバーレイの開閉ボタンと入力機器</a></sub>
 
@@ -502,7 +502,7 @@
 
 <p>一時的に表示される要素。 装備変更の表示、警告、操作案内はゲーム内の出来事に応じて表示されます。要素を有効にすると、条件を満たしたときに表示されます。エディターでは位置を調整しやすいように表示例が残ることがあります。</p>
 
-<p>動画。 枠が満ちるまで表示されたボタンを長押しします。途中で離すとキャンセルされます。</p>
+<p>動画。 動画をスキップするには、表示されたボタンを枠がいっぱいになるまで押し続けます。途中で離すとキャンセルされます。</p>
 
 <sub>関連項目 · <a href="#hudエディタお気に入りプリセット">インターフェース (HUD)</a> · <a href="#コントローラースティックモーション振動">ゲームパッド</a></sub>
 
@@ -510,13 +510,13 @@
 
 ### 音声の試聴と同期
 
-<p>自動ではゲーム中も <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の既定の出力に追従します。ヘッドホン接続時に既定の出力が変わると再起動せずに切り替わります。アイコンは機器の種類です。名前を選ぶと固定でき、矢印で一覧を更新できます。</p>
+<p>「自動」ではプレイ中も <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の既定の音声出力先を使います。ヘッドホンの接続時に既定の出力先が変わると、ゲームを再起動しなくても音声の出力先が切り替わります。アイコンは機器の種類を示します。機器名を選ぶと出力先を固定できます。矢印で一覧を更新できます。</p>
 
 <p>音量設定。 マスター音量は音声全体に適用されます。効果音、ボイス、音楽の音量は個別に調整できます。マスター音量がゼロのときは、個別の音量を上げても音は出ません。</p>
 
 <p>ヘッドホンを外しても音が出ない場合は <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> の音量ミキサーでゲームの出力と音量を確認してください。ミュートは出力ごとに異なる場合があります。</p>
 
-<p>プレビュー。 スピーカーのボタンで各チャンネルを確認できます。音声サンプルはロシア語の画面ではロシア語、それ以外は英語です。ゲーム内音声はエディションと言語設定によります。</p>
+<p>プレビュー。 スピーカーのボタンで各チャンネルを確認できます。ボイスのサンプルは、ランチャーの表示言語がロシア語の場合はロシア語、それ以外の場合は英語で再生されます。ゲーム内のセリフの言語は、エディションとゲームの言語設定によって決まります。</p>
 
 <p>同期。 オフセットで映像に対する音声のタイミングをミリ秒単位で調整します。少しずつ変更し、同じ場面で比較してください。出力機器を変更した後も同期を確認してください。</p>
 
@@ -534,11 +534,11 @@
 
 ### オーバーレイの開閉とサイズ
 
-<p>表示されたボタンでオーバーレイを開閉します。タブはトロフィー、画面、音声、操作、チートの 5 つです。</p>
+<p>オーバーレイの操作ガイドには現在のショートカットが表示されます。表示されたキーやボタンを押すと、パネルを開閉できます。タブはトロフィー、画面、音声、操作、チートの 5 つです。</p>
 
-<p>表示中もゲームは進行します。必要なら先に一時停止してください。上部にはアバター、名前、言語、入力機器が表示されます。</p>
+<p>表示中もゲームは進行します。必要なら先に一時停止してください。上部にはアバター、ニックネーム、言語、使用中の入力機器が表示されます。</p>
 
-<p>右端をドラッグすると70～140%に拡大縮小できます。ダブルクリックで100%に戻ります。HUDの大きさは変わりません。</p>
+<p>右端をドラッグすると、パネルの表示倍率を 70～140% の範囲で調整できます。右端をダブルクリックすると 100% に戻ります。HUD の大きさは変わりません。</p>
 
 <p>ウィンドウ表示と全画面表示を切り替えられます。ゲームを終了するときは確認画面が表示されます。終了を確定すると未保存の進行状況が失われる場合があります。</p>
 
@@ -548,7 +548,7 @@
 
 ### オーバーレイの開閉ボタンと入力機器
 
-<p>操作設定で機器を選び、オーバーレイの切り替えボタンの設定を開いて「開く／閉じる」を選びます。新しいキーまたはコントローラーのボタンを押します。</p>
+<p>「操作」で機器を選び、「オーバーレイの開閉ボタン」を展開して「開く／閉じる」を選びます。新しいキーまたはコントローラーのボタンを押します。</p>
 
 <p>スティックの軸、マウスホイール、マウスボタンではオーバーレイを開閉できません。プレイ中に誤って開かないよう、未使用のキーかボタンを選んでください。</p>
 
@@ -576,7 +576,7 @@
 
 <p>ランチャーの「サウンド」でスピーカーのアイコンを選ぶと、各チャンネルの音を確認できます。右側のリセットボタンは、その項目だけを初期値に戻します。マスター音量の初期値は 100% です。セリフが聞き取りにくい場合は、音楽や効果音の音量を下げてください。</p>
 
-<p>プレイ中にモニターやヘッドホンを接続したら、オーバーレイで「画面」または「音声」を開きます。機器一覧の横にある円形の矢印ボタンを押し、機器を選んでください。各行にポインターを合わせると機器名がすべて表示されます。</p>
+<p>プレイ中にモニターやヘッドホンを接続したら、オーバーレイで「画面」または「音声」を開きます。機器一覧の横にある円形の矢印ボタンを押し、機器を選んでください。行にポインターを合わせると、その機器の名前が省略されずに表示されます。</p>
 
 <sub>関連項目 · <a href="#変更の確認">変更の確認</a> · <a href="#画面フレームレート視野角">画面、フレームレート、視野角</a> · <a href="#計測値の確認と読み方">計測値の確認と読み方</a> · <a href="#音声の試聴と同期">音声の試聴と同期</a> · <a href="#保存キャンセルリセット">保存、キャンセル、リセット</a></sub>
 
@@ -586,15 +586,15 @@
 
 <p>カードのカウンターは目標の達成状況を示します。例えば 3 / 5 なら残りは 2 段階です。獲得状況は鍵のマークで確認できます。プラチナトロフィーの獲得には残り 33 件のトロフィーが必要です。</p>
 
-<p>未獲得のトロフィーは、カップの下にある矢印から攻略ガイドを開けます。獲得後に矢印は消えます。「攻略ガイド」で一覧を開けます。オーバーレイから開くと <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../marks/stratege.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a> の一覧が表示されます。</p>
+<p>未獲得のトロフィーは、カップの下にある矢印から攻略ガイドを開けます。獲得後に矢印は消えます。ランチャーでは「攻略ガイド」を選ぶと一覧が開きます。オーバーレイでは「ガイド」を選ぶと <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../marks/stratege.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a> の一覧が表示されます。</p>
 
-<p>トロフィーのカードにポインターを合わせてスクロールします。目当てのトロフィーが見つからない場合は、カウンターにポインターを合わせ、先頭の行で全ランクを表示します。選択中の状態フィルターはもう一度押すと解除できます。絞り込みを変更すると一覧の先頭に戻ります。</p>
+<p>トロフィーのカードにポインターを合わせてスクロールします。目当てのトロフィーが見つからない場合は、カウンターにポインターを合わせ、先頭の行を選んですべてのグレードを表示します。選択中の状態フィルターはもう一度押すと解除できます。絞り込みを変更すると一覧の先頭に戻ります。</p>
 
 <sub>関連項目 · <a href="#トロフィーコレクションとステータス">トロフィーコレクションとステータス</a> · <a href="#トロフィーのリンクと外部の攻略ガイド">トロフィーのリンクと外部の攻略ガイド</a> · <a href="#チートトレーニング進行状況の変化">チート</a></sub>
 
 ### 保存、キャンセル、リセット
 
-<p>ツールバーの「元に戻す」で直前の変更を取り消します。「リセット」は項目全体、値の隣のアイコンはその値だけを既定値に戻します。</p>
+<p>ランチャーのツールバーで「元に戻す」を選ぶと、直前の変更を取り消せます。「リセット」を選ぶとセクション全体の設定が初期値に戻ります。値の横にリセットアイコンがある場合は、その値だけを初期値に戻せます。</p>
 
 <p>保存の確認に制限時間はありません。「保存」で変更を確定し、「キャンセル」で変更前の値に戻します。プロフィールはリセットされません。</p>
 
@@ -612,7 +612,7 @@
 
 ### プロフィール、アーカイブ、リセット
 
-<p>27 種類のアバターから選択できます。名前と画像はランチャーとオーバーレイに表示されます。プロフィール変更前にゲームを終了してください。</p>
+<p>27 種類のアバターから選択できます。選択中のプレイヤーの名前とアバターはランチャーとオーバーレイに表示されます。プロフィール変更前にゲームを終了してください。</p>
 
 <p>プロフィールを追加するときは、「次へ」を選ぶと名前が保存されます。保存後に設定が中断された場合は、最後に保存した手順から再開します。「キャンセル」を選ぶと確認画面が開きます。「続ける」を選ぶと設定に戻ります。「中断」を選ぶと作成中のプロフィールが削除されます。インポート後は、同じアーカイブを再び開く前にプレイヤー一覧を確認してください。</p>
 
@@ -620,7 +620,7 @@
 
 <p>エクスポートとインポート。 エクスポートすると、プロフィール名、設定、ゲームの進行状況を含む <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> ファイルが作成されます。ランチャーは既存のファイルを上書きしないため、新しいファイル名を指定してください。バックアップは他の人がアクセスできない場所に保管し、インポート後にセーブデータとプリセットを確認してください。</p>
 
-<p>リセットと削除。 進行状況をリセットすると、ゲームの成績やトロフィーが初期化されます。個別の設定は各メニューでリセットしてください。プロフィールの削除は選択中のプロフィール全体に及びます。最後のプロフィールを削除する前に、別のプロフィールを作成してください。</p>
+<p>リセットと削除。 進行状況をリセットすると、ゲームの成績やトロフィーが初期化されます。個別の設定は各メニューでリセットしてください。プロフィールを削除すると、選択したプロフィールのデータがすべて削除されます。最後のプロフィールを削除する前に、別のプロフィールを作成してください。</p>
 
 <sub>関連項目 · <a href="#初回設定とカスタマイズ">初回設定とカスタマイズ</a> · <a href="#プロフィールのアーカイブに含まれるデータ">プロフィールのアーカイブに含まれるデータ</a> · <a href="#進行状況をリセットするとどうなるか">進行状況をリセットするとどうなるか</a></sub>
 
@@ -664,7 +664,7 @@
 
 <p>ローカルに保存される記録。 トロフィーの獲得状態と日時は現在のプロフィールの記録です。チートの操作で一覧が変わる場合があります。ローカルのトロフィーは変更を加えずにクリアしたことの証明にはならず、公式アカウントとも同期されません。</p>
 
-<p>プロフィールでトロフィーの項目を開き、ランク一覧の下の「すべてのトロフィー」を選びます。右のオレンジ色の数字は目標で、達成すると左の数字もオレンジ色になります。</p>
+<p>プロフィールでトロフィーの項目を開き、グレード一覧の下の「すべてのトロフィー」を選びます。右のオレンジ色の数字は目標で、達成すると左の数字もオレンジ色になります。</p>
 
 <sub>関連項目 · <a href="#トロフィーの進行状況と攻略">トロフィーの進行状況と攻略</a> · <a href="#トロフィーの獲得日時とプレイ時間の見方">トロフィーの獲得日時とプレイ時間の見方</a> · <a href="#トロフィーのリンクと外部の攻略ガイド">トロフィーのリンクと外部の攻略ガイド</a></sub>
 
@@ -684,7 +684,7 @@
 
 <p>ランチャーの表示言語がロシア語の場合、トロフィーのリンクから <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies"><picture><img src="../marks/stratege.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Stratege</a> が開きます。ほかの言語では <a href="https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/">PlayStationTrophies</a> の英語の攻略ガイドが開きます。ガイドの先頭が表示された場合は、トロフィーの英語名でページ内を検索してください。オーバーレイではすべての言語で <a href="https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies">Stratege</a> が開きます。</p>
 
-<p>リンクの掲載条件。 これらのリンクは参考情報です。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の作者は各サイトと宣伝契約を結んでおらず、紹介料も受け取っていません。また、サイト運営者を代理していません。</p>
+<p>リンクの掲載条件。 これらのリンクは参考情報です。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の作者は各サイトと宣伝契約を結んでおらず、紹介料も受け取っていません。また、サイト運営者の代理人でもありません。</p>
 
 <p>リンクに含まれる情報。 ランチャーはユーザーが操作したときだけ、既定のブラウザーでリンクを開きます。リンクは特定のトロフィーを指す場合がありますが、ニックネーム、獲得状況、日時、セーブデータ、プレイヤーの統計は含みません。トロフィーは攻略サイトを開かずにローカルで確認できます。</p>
 
@@ -696,7 +696,7 @@
 
 ### チート、トレーニング、進行状況の変化
 
-<p>ゲームプレイ。 戦闘用の変更機能を使うと、セーブデータが一時的に作成されます。そのセッションの進行状況は通常のセーブデータに引き継がれません。ムービーのスキップだけでは練習モードになりません。</p>
+<p>ゲームプレイ。 戦闘用のチートを有効にすると、一時的なセーブデータが使われます。そのセッションの進行状況は通常のセーブデータに引き継がれません。ムービーのスキップだけでは練習モードになりません。</p>
 
 <p>結果。 レベル、ミッションの解放状況、星、スコア、タイム、トロフィーは選択中のプロフィールに保存されます。確定前に使用中のプロフィールを確認してください。試すときは別のプロフィールを使ってください。</p>
 
@@ -708,13 +708,13 @@
 
 ### ゲーム内でのチートの適用方法
 
-<p>反動・拡散なし。 練習中はオーバーレイから腰撃ちと照準時の反動と弾のばらつきを切り替えられます。</p>
+<p>反動・拡散なし。 練習中は、腰撃ち時と照準器を使うときの反動や弾のばらつきの有無をオーバーレイで切り替えられます。</p>
 
 <p>作戦。 「味方を無敵にする」は、通常のダメージから味方を守るための設定です。戦闘中の効果はまだ確認できていません。シナリオ上のイベントでキャラクターが退場することがあります。「ムービーをスキップ」を使うと、「作戦」のムービー全 10 本をスキップできます。ゲームエンジンで描画されるシーンとリザルト画面は引き続き表示されます。</p>
 
-<p>オンとオフの切り替え。 ランチャーはゲームプレイの変更項目の値をプロフィール設定に保存します。起動時にランタイムが設定をゲームに反映します。効果はモードや、その場面で該当する仕組みが使われているかどうかによって変わります。</p>
+<p>オンとオフの切り替え。 ランチャーはゲームプレイに影響するチートの設定をプロフィールに保存します。起動時にランタイムが設定をゲームに反映します。効果はモードや、その場面で該当する仕組みが使われているかどうかによって変わります。</p>
 
-<p>練習と通常プレイ。 バージョン 1.02 で練習するには、「チート」で戦闘用の設定を有効にし、メインメニューで「プレイ」を選びます。練習用のセーブデータとトロフィーは別に保存されます。通常プレイに戻るには、セッションを終了し、味方の無敵化を含む戦闘用の設定をすべてオフにしてから、もう一度「プレイ」を選びます。プロフィールの進行状況に直接加えた変更は残ります。</p>
+<p>練習と通常プレイ。 バージョン 1.02 で練習するには、「チート」で戦闘用のチートを少なくとも一つ有効にし、メインメニューで「プレイ」を選びます。練習用のセーブデータとトロフィーは別に保存されます。通常プレイに戻るには、セッションを終了し、「味方を無敵にする」を含む戦闘用のチートをすべてオフにしてから、もう一度「プレイ」を選びます。プロフィールの進行状況に直接加えた変更は残ります。</p>
 
 <sub>関連項目 · <a href="#チートトレーニング進行状況の変化">チート</a> · <a href="#トロフィーコレクションとステータス">トロフィーコレクションとステータス</a> · <a href="#進行状況をリセットするとどうなるか">進行状況をリセットするとどうなるか</a></sub>
 
@@ -836,7 +836,7 @@
 
 <p>解析ツールは関数の範囲と関数間の分岐を特定します。Vita のプロセッサは <a href="https://www.arm.com/">ARM</a> と Thumb の 2 種類の命令形式に対応しています。命令を正しく読み取るには、アドレスと実行モードの両方が必要です。</p>
 
-<p>再コンパイラはレジスタの操作や分岐など、各命令の動作を C で表します。例えば、条件分岐が直前の演算で設定されたフラグに依存する場合も、その関係が保たれます。機械語から元の変数名や開発者のコメントを復元することはできません。</p>
+<p>再コンパイラはレジスタの操作や分岐など、各命令の動作を C で表します。例えば、条件分岐がそれ以前の演算で設定されたフラグに依存する場合も、その関係が保たれます。機械語から元の変数名や開発者のコメントを復元することはできません。</p>
 
 <p>PC のコンパイラが、この C コードとランタイムをあらかじめ x64 用のプログラムにまとめます。これが「静的」と呼ばれる理由です。通常の起動時に全関数を変換し直す必要はありません。GPU 用のシェーダーの準備は別の工程です。</p>
 
@@ -844,17 +844,17 @@
 
 ### メモリ、システムコール、互換性
 
-<p>Vita のメモリアドレスはゲームのアドレス空間内の位置を示します。ランタイムはその位置を PC のメモリ領域に対応付けます。関数の呼び出し時に引数をどこから読み取り、結果をどこに書き込むかを定める規則は、アプリケーションバイナリインターフェース（ABI）の一部です。</p>
+<p>Vita のメモリアドレスはゲームのアドレス空間内の位置を示します。ランタイムはその位置を PC のメモリ領域に対応付けます。また、関数の呼び出し時には、引数の読み取り元と戻り値の書き込み先を定めた規則に従います。これらの規則は、アプリケーションバイナリインターフェース（ABI）の一部です。</p>
 
 <p>一部の呼び出しは変換済みのモジュールが処理します。それ以外はランタイムが高レベルエミュレーション（HLE）で必要なシステム機能を再現します。例えば、ファイルの読み込み時には、ゲームが想定する形式でデータと結果コードを返す必要があります。</p>
 
-<p>この方式は事前にコンパイルしたコードと一部のシステムサービスのエミュレーションを組み合わせます。関数とその対応付けは特定のゲーム向けです。別の実行ファイルではアドレス、分岐、インポートの一覧が異なる場合があります。</p>
+<p>この方式は事前にコンパイルしたコードと一部のシステムサービスのエミュレーションを組み合わせます。使用する関数の組み合わせとその対応付けは、特定のゲームに合わせて決められています。別の実行ファイルではアドレス、分岐、インポートの一覧が異なる場合があります。</p>
 
 <sub>関連項目 · <a href="#静的再コンパイルの手順">静的再コンパイルの手順</a> · <a href="#reclassified-の仕組み">仕組み</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a></sub>
 
 ### 描画命令からフレームの生成まで
 
-<p>ゲームのロジックが表示内容を決め、描画処理を担う部分が GXM コマンドを処理して GPU 用のリソースを準備します。シェーダーは頂点の座標変換やピクセルの色の計算などを担当します。</p>
+<p>ゲームのロジックが表示内容を決め、グラフィックス層が GXM コマンドを処理して GPU 用のリソースを準備します。シェーダーは頂点の座標変換やピクセルの色の計算などを担当します。</p>
 
 <p>キャッシュがあると準備済みのデータを再利用できます。GPU やドライバーを変更したら、ランチャーでシェーダーの準備状況を確認してください。シェーダーを再度準備しても、セーブデータは消えません。</p>
 
@@ -914,7 +914,7 @@
 
 <p>ユーザーが用意するデータ。 <a href="https://github.com/Zelda64Recomp/Zelda64Recomp">Zelda64Recomp</a>、<a href="https://github.com/Hedge-dev/UnleashedRecomp">UnleashedRecomp</a>、<a href="https://github.com/HarbourMasters/Shipwright">Ship of Harkinian</a> では、対応するゲームを用意する必要があることを説明しています。<a href="https://github.com/OpenMW/openmw">OpenMW</a> と <a href="https://github.com/scummvm/scummvm">ScummVM</a> では利用者がゲームデータを用意する手順を紹介しています。いずれも設定ガイドの参考例です。配布物ごとに内容物の一覧を作成する必要があります。</p>
 
-<p>これらの参照の意味。 資料を参照しても、コードの採用、提携、他のプロジェクトのライセンスの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> への適用を意味するわけではありません。実際に使用した依存関係は別途記載しています。各プロジェクトの除外素材に関する説明は、その配布物だけに適用されます。</p>
+<p>参考資料の位置付け。 資料の参照は、各プロジェクトのコードの採用や開発者との提携を意味しません。参照しただけで <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> に各プロジェクトのライセンスが適用されることもありません。実際に使用したコンポーネントとその出典は別途記載しています。配布物から除外した素材に関する各プロジェクトの説明は、そのプロジェクトの配布物にのみ当てはまります。</p>
 
 <sub>関連項目 · <a href="#reclassified-の仕組み">仕組み</a> · <a href="#調査した再コンパイラと-sdk">調査した再コンパイラと SDK</a></sub>
 
@@ -954,7 +954,7 @@
 
 <p>データ転送。 ランチャーはゲーム統計、セーブデータ、プロフィールのアーカイブを作者に送信しません。ローカルで遊ぶためにゲームをプロジェクトのサーバーにアップロードする必要はありません。外部へのリクエストはネットワーク通信の項目に記載しています。</p>
 
-<p>ゲームのオンラインサービス。 マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。現行版は公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a> とのトロフィー同期に対応していません。</p>
+<p>ゲームのオンラインサービス。 マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。現行版は公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a> とのトロフィー同期に対応していません。</p>
 
 <p>録画を公開する前に、オーバーレイのヘッダーや通知にニックネーム、アバター、獲得したトロフィーが映っていないか確認してください。不具合を報告するときは、関係する部分だけを切り取ってください。</p>
 
@@ -970,7 +970,7 @@
 
 ### 更新、ダウンロード、外部サイト
 
-<p>シェル。 <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> は仮想アドレス reclassified.local からローカルの LauncherWeb フォルダーを読み込みます。ヘルプと検索はオフラインでも利用できます。上のリンクと QR コードは <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> と <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> に移動します。ホーム画面には <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> へのリンクもあります。</p>
+<p>シェル。 <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> は仮想アドレス reclassified.local からローカルの LauncherWeb フォルダーを読み込みます。ヘルプと検索はオフラインでも利用できます。上部のリンクと QR コードから <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> と <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開けます。ホーム画面には <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> へのリンクもあります。</p>
 
 <p>ホーム画面を開くと、ランチャーは <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a> から公開の支援者一覧を取得します。ホーム画面の表示中は約 1 時間ごとに、また接続の復旧時にも確認します。最後に正常に取得した一覧をこの PC に保存します。リクエストにプロフィール情報は含まれません。一覧を取得できなくてもプレイできます。確認に失敗した場合は 1 分後に再試行します。失敗が続くと、再試行の間隔は段階的に延び、最長で 15 分になります。</p>
 
@@ -996,7 +996,7 @@
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は、1本のゲームを対象とした非営利プロジェクトです。内部ビルドにはプレビュー用の素材が含まれます。ゲーム本編、更新データ、システムソフトウェア、アクセスキーは付属しません。</p>
 
-<p>機械語の命令を扱うことと、開発元のソースプロジェクトにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
+<p>機械語の命令を扱うことと、開発元のソースコードにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
 
 <sub>関連項目 · <a href="#お手持ちのゲームとシステムソフトウェア">お手持ちのゲームとシステムソフトウェア</a> · <a href="#クレジット権利ライセンス">クレジット、権利、ライセンス</a> · <a href="#スクリーンショットロゴサウンドhud素材">スクリーンショット、ロゴ、サウンド、HUD素材</a> · <a href="#静的再コンパイルの手順">静的再コンパイルの手順</a></sub>
 
@@ -1034,11 +1034,11 @@
 
 <p><a href="https://docs.z.ai/guides/overview/overview"><picture><img src="../glm-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLM</a> (<a href="https://zcode.z.ai/en"><picture><img src="../zcode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ZCode</a>). <a href="https://zcode.z.ai/en">ZCode</a> で <a href="https://z.ai/">Z.ai</a> の <a href="https://docs.z.ai/guides/overview/overview">GLM</a> を使い、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のアーキテクチャを設計し、プロジェクトの中核となるコードを書きました。各モジュールの役割や連携方法、データの流れを定めました。</p>
 
-<p><a href="https://www.deepseek.com/"><picture><img src="../deepseek-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><picture><img src="../opencode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;OpenCode</a>). <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のテストと改良には主に <a href="https://opencode.ai/docs/">OpenCode</a> で <a href="https://www.deepseek.com/">DeepSeek</a> を使いました。不具合の再現、原因の特定と修正、パフォーマンスの改善、新機能の統合に活用しました。ランチャーのデザインや画面遷移、操作部の動作も見直しました。</p>
+<p><a href="https://www.deepseek.com/"><picture><img src="../deepseek-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;DeepSeek</a> (<a href="https://opencode.ai/docs/"><picture><img src="../opencode-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;OpenCode</a>). <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のテストと改良には主に <a href="https://opencode.ai/docs/">OpenCode</a> で <a href="https://www.deepseek.com/">DeepSeek</a> を使いました。不具合の再現、原因の特定と修正、パフォーマンスの改善、新機能の統合に活用しました。ランチャーの画面配置やナビゲーション、各操作部の動作の改善にも使いました。</p>
 
 <p><a href="https://chatgpt.com/"><picture><img src="../chatgpt-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;ChatGPT</a> (<a href="https://openai.com/codex/"><picture><img src="../codex-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Codex</a>). <a href="https://openai.com/"><picture><img src="../marks/openai.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;OpenAI</a> の <a href="https://openai.com/codex/">Codex</a> はほかのツールほど頻繁には使わず、ビルドログの確認、コードの部分的な修正、新機能が従来の操作手順や画面に与える影響の確認といった個別の作業に活用しました。</p>
 
-<p>データおよびアクセス。 プレイには AI モデル、API キー、これらのサービスのアカウントは不要です。ランチャーはコントローラー入力、プロフィール、セーブデータ、統計を各サービスに送信しません。作者による開発ツールの利用には各提供元の規約が適用されます。提供元の名前の記載は、プロジェクトの公開への関与や推奨を意味しません。</p>
+<p>データおよびアクセス。 プレイには AI モデル、API キー、これらのサービスのアカウントは不要です。ランチャーはコントローラー入力、プロフィール、セーブデータ、統計を各サービスに送信しません。作者による開発ツールの利用には各提供元の規約が適用されます。提供元の名前を記載していても、その提供元がプロジェクトの公開に関与したり、プロジェクトを推奨したりしているわけではありません。</p>
 
 <sub>関連項目 · <a href="#作者の担当作業">作者の担当作業</a> · <a href="#コードの出所と開発ツール">コードの出所と開発ツール</a> · <a href="#データプライバシーネットワーク通信">データ、プライバシー、ネットワーク通信</a></sub>
 
@@ -1058,7 +1058,7 @@
 
 <p>オープンソース。 <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> は <a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> バージョン 2 以降で提供されています。対象コードはライセンスの条件に従って調査、改変、共有できます。バイナリを配布する際は、対応するソースコード、ライセンス本文、著作権表示、変更記録に関する要件を守ってください。</p>
 
-<p>ライセンスの適用範囲。 外部ライブラリにはそれぞれのライセンスが適用されます。原作、システムソフトウェア、キャラクター、モデル、音楽、音声収録、画像、商標の権利は各権利者に帰属します。このアプリを無料で利用できても、それらの素材に関する権利は得られません。</p>
+<p>ライセンスの適用範囲。 外部ライブラリにはそれぞれのライセンスが適用されます。原作、システムソフトウェア、キャラクター、モデル、音楽、録音された音声、画像、商標の権利は各権利者に帰属します。このアプリを無料で利用できても、それらの素材に関する権利は得られません。</p>
 
 <sub>関連項目 · <a href="#配布内容と別途用意するもの">配布内容と別途用意するもの</a> · <a href="#移植と配布の権利">移植と配布の権利</a> · <a href="#ゲームプラットフォーム商標">ゲーム、プラットフォーム、商標</a> · <a href="#コンポーネントのバージョンと利用条件">コンポーネントのバージョンと利用条件</a> · <a href="#スクリーンショットロゴサウンドhud素材">スクリーンショット、ロゴ、サウンド、HUD素材</a></sub>
 
@@ -1082,7 +1082,7 @@
 
 <p><a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 版ランチャーのシェル。 x64 版には <a href="https://learn.microsoft.com/en-us/dotnet/core/install/windows">Microsoft .NET</a> 8.0.34 と <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Microsoft Edge WebView2</a> SDK 1.0.4370.26 を使用しています。SDK はシェルと画面をつなぎます。インストール済みの <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">WebView2 Runtime</a> は別途更新されるため、バージョンが異なる場合があります。ビルドに使用したパッケージの注意事項とライセンスはこのガイドの末尾にあります。</p>
 
-<p><a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>. ここでは外部の圧縮・展開ソフト <a href="https://www.7-zip.org/">7-Zip</a> 26.05 を取り上げています。コードの大部分には <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU LGPL</a>、一部には <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause</a> が適用されます。また、一部のコードには、互換性のある <a href="https://www.rarlab.com/">RAR</a> 圧縮ソフトの開発に関する制限など、<a href="https://www.7-zip.org/license.txt">unRAR</a> の制限が適用されます。インストールしたバージョンが異なる場合は、その版の <a href="https://www.7-zip.org/license.txt">License.txt</a> を確認してください。</p>
+<p><a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> © 1999–2026 <a href="https://www.7-zip.org/license.txt">Igor Pavlov</a>. ここでは外部の圧縮・展開ソフト <a href="https://www.7-zip.org/">7-Zip</a> 26.05 を取り上げています。コードの大部分には <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU LGPL</a>、一部には <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause</a> が適用されます。一部のコードには <a href="https://www.7-zip.org/license.txt">unRAR</a> の制限が適用され、<a href="https://www.rarlab.com/">RAR</a> 形式と互換性のある圧縮ソフトの開発などが制限されます。インストールしたバージョンが異なる場合は、その版の <a href="https://www.7-zip.org/license.txt">License.txt</a> を確認してください。</p>
 
 <p>画像、圧縮、オーディオ。 ソースツリーには画像入出力用の <a href="https://github.com/nothings/stb">stb_image</a> と <a href="https://github.com/nothings/stb">stb_image_write</a> が含まれ、<a href="https://opensource.org/license/mit">MIT</a> ライセンスまたはパブリックドメインの扱いを選べます。<a href="https://www.zlib.net/">zlib</a> 1.3.1 のライセンス表記には Jean-loup Gailly と Mark Adler が定めた条件が記載されています。<a href="https://github.com/vgmstream/vgmstream">vgmstream</a> 由来の <a href="https://github.com/vgmstream/vgmstream">HE-VAG</a> 係数には <a href="https://opensource.org/license/isc">ISC</a> ライセンスを適用しています。</p>
 
@@ -1090,13 +1090,13 @@
 
 ### スクリーンショット、ロゴ、サウンド、HUD素材
 
-<p>アプリケーションに表示されるもの。 画面にはミッションの静止画、アイコンの例、イラスト、トロフィー名、音声の一部が含まれることがあります。設定がゲームの映像や音声にどう反映されるかを確認するためのものです。プレビューで表示されても、再利用の許可が得られるわけではありません。</p>
+<p>アプリ内の素材。 アプリではミッションの静止画、アイコンの例、イラスト、トロフィー名が表示されたり、音声の一部が再生されたりすることがあります。設定がゲームの映像や音声にどう反映されるかを確認するためのものです。プレビューで表示されても、再利用の許可が得られるわけではありません。</p>
 
 <p>個別の権利。 シェルのコード、元のプロジェクトのコード、依存コンポーネント、原作の素材は出所が異なります。同じファイルに含まれる場合でも、複製できる範囲は各要素の出所、ライセンス、適用法によって決まります。</p>
 
 <p>画像の公開。 スクリーンショット、録画・録音、画像素材集を投稿する前に、画像、音楽、フォント、ロゴの利用条件を個別に確認してください。作者の名前を記載することと許可を得ることは別です。公開したくない個人情報は削除してください。</p>
 
-<sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#インターフェイス表現方法利用目的に関する判例">インターフェイス、表現方法、利用目的に関する判例</a></sub>
+<sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#インターフェース表現方法利用目的に関する判例">インターフェース、表現方法、利用目的に関する判例</a></sub>
 
 <sub><b>アドオンと公開</b></sub>
 
@@ -1112,7 +1112,7 @@
 
 <p>私が作るアドオンの開発やテストへの参加は任意です。MOD の販売、有料での有効化、サブスクリプション、寄付者への特典は予定していません。第三者のアドオンをプロジェクト名義で公開するには、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の作者の承認が別途必要です。</p>
 
-<p>Mod の候補には、キャンペーンの新しいプレイモードや映像の品質を高めたムービーがあります。内容はまだ確定していません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発に並行して制作する予定です。</p>
+<p>MOD の候補には、キャンペーンの新しいプレイモードや画質を改善したムービーがあります。内容はまだ確定していません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発と並行して制作する予定です。</p>
 
 <sub>関連項目 · <a href="#アドオンの権利と公開条件">追加機能の権利</a> · <a href="#github-以外での公開">配布</a></sub>
 
@@ -1138,7 +1138,7 @@
 
 <p>クレジット表記。 ダウンロードページには <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の名称、作者 <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>、バージョン、元のリリースへのリンクを明記してください。一般公開までは作者のプロフィールへのリンクを掲載できます。独立したミラーであることを明示し、著作権表示とライセンス表記を残してください。配布していること自体は作者による推奨を意味しません。</p>
 
-<p>ゲーム本体は付属しません。 この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
+<p>ゲーム本体の同梱禁止。 この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
 
 <p>独立したライセンス。 これらの条件は、作者が権利を持つ素材について作者が与える許可にのみ適用されます。各コンポーネントのライセンスで認められた権利は独立しています。特に <a href="https://choosealicense.com/licenses/gpl-2.0/">GNU GPL v2</a> はコピーの引き渡しに対する課金を認め、許諾した権利への追加制限を禁じています。無償ミラー配布の条件によってこのライセンスが変更されることはありません。</p>
 
@@ -1170,7 +1170,7 @@
 
 <p>ゲームを起動する前に。 素材は利用する権限のある範囲でのみ使用してください。条件は地域、エディション、更新内容によって異なる場合があります。このアプリは、アクセス制御の回避、他の利用者のデータの取得、保護されたファイルの共有を許可するものではありません。</p>
 
-<p>互換性。 法令で認められる範囲で、本ソフトウェアは現状のまま提供されます。不具合のない動作、ゲームの全バージョン、すべてのドライバーや機器との互換性、バージョン変更時の進行状況の引き継ぎは保証されません。</p>
+<p>互換性。 法令で認められる範囲で、本ソフトウェアは現状のまま提供されます。不具合のない動作、ゲームの全バージョンとの互換性、すべてのドライバーや機器への対応、バージョン変更時の進行状況の引き継ぎは保証されません。</p>
 
 <p>責任。 適用法で認められる範囲で、作者はプログラムの利用に伴うデータの消失やその他の損害について責任を負いません。契約で排除できない権利や保証はすべて引き続き有効です。</p>
 
@@ -1180,7 +1180,7 @@
 
 ### 相互運用性とコードの利用範囲
 
-<p>このプロジェクトは有志による非営利の取り組みです。作者はランチャー、更新、自作の MOD を無料で提供します。寄付による限定アクセスはありません。ゲームのインストールパッケージ、更新データ、ゲーム機のシステムソフトウェアは別途適法に入手してください。</p>
+<p>このプロジェクトは有志による非営利の取り組みです。作者はランチャーやその更新に料金を請求しません。自作の MOD も無料で提供する予定です。寄付による限定アクセスはありません。ゲームのインストールパッケージ、更新データ、ゲーム機のシステムソフトウェアは別途適法に入手してください。</p>
 
 <p>ロシア。<a href="https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/">ロシア民法第1280条</a>は、許可された利用中にプログラムの動作を調べることと逆コンパイルを区別しています。同条第3項は、逆コンパイルの条件としてプログラムの複製物を適法に所持し、独自に開発したプログラムの相互運用性を確保するために逆コンパイルが必要であることを求めています。必要な情報が他の情報源から入手できなかったことも条件で、解析の対象は必要なコード部分に限られます。</p>
 
@@ -1198,9 +1198,9 @@
 
 <p>米国における相互運用性。 <a href="https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/">Sega v. Accolade</a> と <a href="https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/">Sony v. Connectix</a> では、機能上の互換性要件を調べるための中間的な複製が、各事件の事情の下でフェアユースに当たると判断されました。分析の必要性と完成した製品の性質が考慮されました。変換したゲームコードの配布を一律に認めた判決ではありません。</p>
 
-<p>EUにおける機能と表現。 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406">SAS Institute v. World Programming</a> では、プログラムの機能と保護される表現が区別されました。<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">指令 2009/24/EC</a> 第5条第3項は、許可された操作中の観察を扱います。第6条は、独自に作成したプログラムの相互運用に必要で、それまで容易に入手できなかった情報を得るための限定的な例外を定めています。分析の範囲と、その後の情報の利用には制限があります。</p>
+<p>EU における機能と表現。 <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406">SAS Institute v. World Programming</a> では、プログラムの機能と保護される表現が区別されました。<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024">指令 2009/24/EC</a> 第5条第3項は、許可された操作を行う際にプログラムの動作を観察することについて定めています。第6条は、独自に作成したプログラムの相互運用に必要で、それまで容易に入手できなかった情報を得るための限定的な例外を定めています。分析の範囲と、その後の情報の利用には制限があります。</p>
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/">Lexmark International v. Static Control Components</a>, 387 F.3d 522 (US, 2004). 米国第6巡回区控訴裁判所は仮差止命令を取り消し、審理を差し戻しました。トナー関連のプログラムについて、実装方法の選択を狭める技術的制約を検討しました。互換性の要件と、特定の実装方法を選んだ理由を分けて記録することの重要性を示す例です。</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/">Lexmark International v. Static Control Components</a>, 387 F.3d 522 (US, 2004). 米国第6巡回区控訴裁判所は仮差止命令を取り消し、事件を原審に差し戻しました。トナーの使用量を管理するプログラムについて、実装方法の選択を狭める技術的制約を検討しました。互換性の要件と、特定の実装方法を選んだ理由を分けて記録することの重要性を示す例です。</p>
 
 <p>特定のビルドの確認。 独自に作成したランタイムのコード、変換した命令、ゲームの素材は区別してください。利用者にゲームの所有を求めても、配布物に含まれるファイルの権利関係は解決しません。リリースごとに内容、出所、配布の根拠を記録してください。無償提供や作者の明記だけでは必要な許諾に代えられません。</p>
 
@@ -1216,7 +1216,7 @@
 
 <p><a href="https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A62012CJ0355">Nintendo v. PC Box</a>, C‑355/12 (2014). 裁判所はゲーム独自の画像と音声が保護対象になり得ると認め、技術的保護手段の相当性を検討しました。コードとゲーム素材は別々に評価する必要があります。</p>
 
-<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159">Sony Computer Entertainment Europe v. Datel</a>, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159">C‑159/23</a> (2024). 2024年10月17日の判決の第50～52段落では、データの性質と、元のプログラムを同時に実行する必要があることが、なぜ重要だったかを説明しています。判決の適用範囲については「アドオンの権利と公開条件」を参照してください。</p>
+<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159">Sony Computer Entertainment Europe v. Datel</a>, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159">C‑159/23</a> (2024). EU 司法裁判所は 2024 年 10 月 17 日の判決の第 50～52 段落で、データの性質と元のプログラムを同時に実行する必要性がなぜ判断の鍵となったのかを説明しています。判決の適用範囲については「アドオンの権利と公開条件」を参照してください。</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/">Sega v. Accolade</a>, 977 F.2d 1510 (US, 1992). 米国第9巡回区控訴裁判所は、正当な目的で保護対象外の機能要素を調べる唯一の手段が逆アセンブルだった場合に、フェアユースを認めました。完成品に関する別の論点については判断を留保しました。</p>
 
@@ -1224,13 +1224,13 @@
 
 <p>適用範囲。 これらの判決は個別の紛争に関するものであり、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> について判断したものはありません。特定のビルドの評価は内容、配布方法、適用法によって異なります。</p>
 
-<sub>関連項目 · <a href="#相互運用性とコードの利用範囲">相互運用性とコードの利用範囲</a> · <a href="#互換性改変ライセンス">互換性、改変、ライセンス</a> · <a href="#ソフトウェアとライセンスに関する判例">ソフトウェアとライセンスに関する判例</a> · <a href="#インターフェイス表現方法利用目的に関する判例">インターフェイス、表現方法、利用目的に関する判例</a></sub>
+<sub>関連項目 · <a href="#相互運用性とコードの利用範囲">相互運用性とコードの利用範囲</a> · <a href="#互換性改変ライセンス">互換性、改変、ライセンス</a> · <a href="#ソフトウェアとライセンスに関する判例">ソフトウェアとライセンスに関する判例</a> · <a href="#インターフェース表現方法利用目的に関する判例">インターフェース、表現方法、利用目的に関する判例</a></sub>
 
 ### 互換性、改変、ライセンス
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Lewis Galoob Toys v. Nintendo</a>, 964 F.2d 965 (US, 1992). 米国第9巡回区控訴裁判所は <a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Game Genie</a> のメーカーの勝訴判決を維持しました。表示の変更は原作に依存しており、独立して固定された別の版を作るものではありませんでした。この判断が改変版ゲームのアーカイブにも当然に及ぶわけではありません。</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Lewis Galoob Toys v. Nintendo</a>, 964 F.2d 965 (US, 1992). 米国第9巡回区控訴裁判所は <a href="https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/">Game Genie</a> のメーカーを勝訴とした原判決を維持しました。表示の変更は原作に依存しており、独立して固定された別の版を作るものではありませんでした。この判断が改変版ゲームのアーカイブにも当然に及ぶわけではありません。</p>
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/">Micro Star v. FormGen</a>, 154 F.3d 1107 (US, 1998). 有料のステージ集をめぐる訴訟で、米国第9巡回区控訴裁判所は権利者の勝訴の見込みを認め、仮差止命令を出すよう指示しました。マップファイルは既存のゲーム画像を使って新たなエピソードを構成していました。パッケージからテクスチャを除いただけでは問題は解決しませんでした。</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/">Micro Star v. FormGen</a>, 154 F.3d 1107 (US, 1998). 有料のステージ集をめぐる訴訟で、米国第9巡回区控訴裁判所は権利者が勝訴する可能性が高いと判断し、仮差止命令を出すよう指示しました。マップファイルは既存のゲーム画像を使って新たなエピソードを構成していました。パッケージからテクスチャを除いただけでは問題は解決しませんでした。</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/F2/975/832/163650/">Atari Games v. Nintendo</a>, 975 F.2d 832 (US, 1992). 米国連邦巡回区控訴裁判所は仮差止命令を維持しました。ソースコードの入手経緯と、保護される表現を複製した状況が重視されました。相互運用を目的としても、どのような出所の資料でも利用できるわけではありません。</p>
 
@@ -1246,15 +1246,15 @@
 
 <p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62020CJ0013#page=13">Top System v. Belgian State</a>, C‑13/20 (EU, 2021). 裁判所は、適法にプログラムを入手した人が動作に影響する不具合を修正するために必要な逆コンパイルを検討しました。必要性、作業範囲、適用される契約条件が重要です。得られたコードを無制限に公開できるという判断ではありません。</p>
 
-<p><a href="https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html">Jacobsen v. Katzer</a>, 535 F.3d 1373 (US, 2008). 米国連邦巡回区控訴裁判所は Artistic License の該当条項を著作権ライセンスの条件と判断し、審理を差し戻しました。無償提供でも作者の明記やライセンス上の義務はなくなりません。<a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> はその条項に基づいて個別に評価する必要があります。</p>
+<p><a href="https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html">Jacobsen v. Katzer</a>, 535 F.3d 1373 (US, 2008). 米国連邦巡回区控訴裁判所は Artistic License の該当条項を著作権ライセンスの条件と判断し、事件を原審に差し戻しました。無償提供でも作者の明記やライセンス上の義務はなくなりません。<a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> はその条項に基づいて個別に評価する必要があります。</p>
 
 <p><a href="https://law.justia.com/cases/federal/appellate-courts/ca9/09-15932/09-15932-2011-02-25.html">MDY Industries v. Blizzard Entertainment</a>, 629 F.3d 928 (US, 2010). 米国第9巡回区控訴裁判所は契約上の約束と著作権ライセンスの範囲を限定する条件を区別しました。技術的保護手段は別に検討されました。オンラインゲームの自動化に関する訴訟から、ローカルの変更機能に一律に適用できる規則は導けません。</p>
 
 <sub>関連項目 · <a href="#相互運用性とコードの利用範囲">相互運用性とコードの利用範囲</a> · <a href="#コードの出所と開発ツール">コードの出所と開発ツール</a></sub>
 
-### インターフェイス、表現方法、利用目的に関する判例
+### インターフェース、表現方法、利用目的に関する判例
 
-<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393">BSA v. Ministerstvo kultury</a>, C‑393/09 (EU, 2010). 裁判所はプログラムの保護とグラフィカルインターフェイスの保護を区別しました。独創的なインターフェイスは独立した著作物として認められる場合があります。プログラムのライセンスがすべての画像や画面表示に及ぶとは限りません。</p>
+<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393">BSA v. Ministerstvo kultury</a>, C‑393/09 (EU, 2010). 裁判所はプログラムの保護とグラフィカルユーザーインターフェースの保護を区別しました。独創的なインターフェースは独立した著作物として認められる場合があります。プログラムのライセンスがすべての画像や画面表示に及ぶとは限りません。</p>
 
 <p><a href="https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2009cv06115/235418/61/">Tetris Holding v. Xio Interactive</a>, 863 F. Supp. 2d 394 (US, 2012). 米国ニュージャージー地区連邦地方裁判所はゲームの視覚表現と特徴的な見せ方を検討し、原告側に有利な略式判決を下しました。視覚表現の模倣を評価する際には、ルールとその表現を区別することが重要です。</p>
 
@@ -1268,7 +1268,7 @@
 
 <p>目的と影響。 米国著作権法（17 USC § 107）では、利用目的、著作物の性質、利用した部分の量、市場への影響を考慮します。無償配布や作者の明記だけでフェアユースが認められるとは限りません。例外の規定は国や地域によって異なります。</p>
 
-<p>パッケージの内容。 実行ファイル、埋め込み画像、音声サンプル、キャッシュ、アーカイブ、ドキュメントを確認してください。各項目の出所と配布権限を確認し、再配布の根拠を確認できないものは除外してください。</p>
+<p>パッケージの内容。 実行ファイル、埋め込み画像、音声サンプル、キャッシュ、アーカイブ、ドキュメントを確認してください。各項目の出所と配布権限を調べ、再配布の根拠を確認できないものは除外してください。</p>
 
 <p>フリーソフトウェア。 <a href="https://choosealicense.com/licenses/gpl-2.0/"><picture><img src="../marks/gnu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL</a> の対象となるコンポーネントについては、適用されるライセンスの版と、必要なビルドスクリプトを含む対応するソースコードの提供方法を確認してください。元のプロジェクトへのリンクだけでは変更部分のソースコードの代わりになりません。依存コンポーネントごとの条件も確認してください。</p>
 

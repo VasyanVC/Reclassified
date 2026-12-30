@@ -55,8 +55,8 @@ Bild, Ton und Steuerung · Anzeige / Grafik / Leistungsanzeige / Audio / Steueru
 
 Spiel und Projekt · Overlay / Profil / Trophäen / Cheats / Aktualisierungen / Über den Autor
 
-Fehlerbehebung · Spielen ist gesperrt / Import fehlgeschlagen / Sprache fehlt / Overlay öffnet
-sich nicht / Spiel ruckelt / Fehler melden
+Fehlerbehebung · „Spielen“ ist deaktiviert / Import fehlgeschlagen / Sprache fehlt / Overlay
+öffnet sich nicht / Spiel ruckelt / Fehler melden
 
 === Überblick und Einstieg ===
 
@@ -74,8 +74,9 @@ Rekompilierung Schritt für Schritt
 
 02  Vor dem ersten Start
 
-Erstelle ein Profil und prüfe die Menüsprache. Öffne „Spiel einrichten“. Vergleiche den
-Regionscode mit deiner Spielkopie, bevor du die Spielsprache wählst.
+Erstelle ein Profil und prüfe die Menüsprache. Öffne „Spiel einrichten“. Sind mehrere
+Editionen verfügbar, vergleiche zuerst den Regionscode mit dem deiner Spielkopie. Wähle dann
+die Spielsprache.
 
 Prüfe Spieldateien und Systemsoftware getrennt. Schlägt eine Prüfung fehl, wähle auf der
 entsprechenden Karte die richtigen Dateien aus und wiederhole die Prüfung. Prüfe anschließend,
@@ -101,9 +102,9 @@ Anzeige, Bildrate und Sichtfeld / Leistungswerte anzeigen und verstehen
 
 04  Fehler eingrenzen und melden
 
-Fehlen Belegungen oder Trophäen? Prüfe Profil, Region und Layout. Erstelle vor dem Import oder
-Zurücksetzen eine Sicherung. Beim Zurücksetzen können sich Daten ändern, die für die
-Fehlersuche wichtig sind.
+Fehlen Belegungen oder Trophäen? Prüfe deinen Spitznamen, die Spielregion und das aktive
+Layout. Sichere dein aktuelles Profil, bevor du ein Archiv importierst oder das Profil
+zurücksetzt. Beim Zurücksetzen können sich Daten ändern, die für die Fehlersuche wichtig sind.
 
 Wenn das Spiel ruckelt, wiederhole nach der Shader-Vorbereitung denselben Abschnitt. Notiere
 Auflösung, FPS-Limit und Zeitpunkt des Rucklers. Gib an, ob er nur beim ersten Anzeigen der
@@ -111,8 +112,8 @@ Szene oder jedes Mal auftritt.
 
 Nenne bei einer Fehlermeldung die Launcher-Version, die Titel-ID und die Spielversion.
 Beschreibe deine Schritte sowie das erwartete und das tatsächliche Ergebnis. Prüfe, ob der
-Fehler nach einem Neustart erneut auftritt. Sende keine Spielstände, Profilarchive oder
-Spieldateien.
+Fehler nach einem Neustart erneut auftritt, sofern das gefahrlos möglich ist. Sende keine
+Spielstände, Profilarchive oder Spieldateien.
 
 Siehe auch · Leistung und Framezeit / Leistungswerte anzeigen und verstehen / Inhalt eines
 Profilarchivs / Berichte, Videos und Mods / Daten, Datenschutz und Netzwerk
@@ -133,9 +134,9 @@ In der nächsten Phase planen wir die Portierung auf macOS und die Integration v
 Danach soll die Portierung auf die ursprüngliche Nintendo Switch folgen. Eine Version für Wii
 U kommt erst anschließend infrage.
 
-Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Arbeit an den Versionen
-für Linux und Android und den Mods oder in der macOS-Phase erscheinen. Ein Termin steht noch
-nicht fest.
+Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Entwicklung der Mods und
+der Versionen für Linux und Android oder bei der anschließenden Portierung auf macOS
+erscheinen. Ein Termin steht noch nicht fest.
 
 Jede Plattform benötigt eine eigene Version. Sobald eine Version für deine Plattform verfügbar
 ist, prüfe unter GitHub Releases im Reclassified-Repository das Betriebssystem, die
@@ -154,14 +155,14 @@ Windows 11 x64 empfohlen. Kompatibilitätsziel für Windows 10 x64 ist 22H2. Pr�
 Vulkan-Treiber und die Microsoft Edge WebView2 Runtime. Wenn sich das Menü öffnet, weißt du
 nur, dass die Benutzeroberfläche funktioniert. Prüfe die Bildausgabe im Spiel separat.
 
-8 GB RAM sind ein Testziel. Stabile Leistung ist noch nicht bestätigt. Grafikspeicher zählt
-separat.
+Geplant sind Tests mit 8 GB RAM. Ob das Spiel damit stabil läuft, ist noch ungeklärt. Der
+Grafikspeicher zählt separat.
 
 Testlaptop mit Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM und NVIDIA GeForce RTX 4060
 Laptop GPU mit 8 GB VRAM.
 
-Weiteres Testziel sind 4 Kerne, 8 Threads, 8 GB RAM und 4 GB VRAM. Stabile 30 oder 60 FPS sind
-unbestätigt.
+Als schwächere Testkonfiguration sind 4 Kerne, 8 Threads, 8 GB RAM und 4 GB VRAM vorgesehen.
+Ob diese Hardware stabile 30 oder 60 FPS erreicht, ist noch ungeklärt.
 
 Plane Platz für entpacktes Spiel, Update, Systemsoftware, Shader-Cache und Profile ein. Beim
 Import können das Archiv und die entpackten Dateien gleichzeitig Speicherplatz belegen. Prüfe
@@ -197,7 +198,7 @@ vorgesehen. Wir vergleichen diese Konfiguration mit Windows und testen andere Di
 separat.
 
 SDL3 und Vulkan sollen erhalten bleiben. Wir testen Mesa und die Herstellertreiber getrennt
-und prüfen jeweils Shader, Audio, Eingabe und Bildabstände.
+und prüfen jeweils die Shader-Kompilierung, die Tonausgabe, die Eingabe und die Bildabstände.
 
 Das Launcher-Fenster, Profilpfade und Dateisperren müssen angepasst werden. Wine und Proton
 sind ungeprüft.
@@ -208,8 +209,8 @@ Verbreitung
 09  macOS und Apple Silicon Geplant
 
 Die ersten Tests sind auf einem MacBook Air (M1, 2020) mit macOS Sequoia 15 geplant. Wir
-vergleichen 8 und 16 GB gemeinsamen Arbeitsspeicher und beginnen mit 16 GB. Die Mindestversion
-von macOS steht noch nicht fest.
+vergleichen Konfigurationen mit 8 und 16 GB gemeinsamem Arbeitsspeicher und beginnen mit 16
+GB. Die Mindestversion von macOS steht noch nicht fest.
 
 Für Apple Silicon ist eine ARM64-Version nötig. Wir planen, Metal zu verwenden und
 SPIR-V-Shader in die Metal Shading Language zu übersetzen. Übernimm den Shader-Cache der
@@ -231,11 +232,11 @@ Nach der macOS-Phase planen wir eine Portierung auf die Nintendo Switch der erst
 Es gibt noch keine Konsolenversion. Anforderungen an die Systemsoftware, Speicherplatzbedarf
 und angestrebte Bildrate legen wir nach den Tests fest.
 
-Zunächst prüfen wir Speichergrenzen, Grafik und Eingabe, danach den Handheld- und den
-TV-Modus. Die Kompatibilität ist noch offen.
+Zunächst prüfen wir die Speichergrenzen, die Grafik und die Eingabe. Dann vergleichen wir den
+Handheld- und den TV-Modus. Die Kompatibilität ist noch nicht bestätigt.
 
-Portable Console legt PC-Symbole fest. Nutze mit Joy-Con oder Pro Controller am PC die
-PC-Version.
+Die Belegung „Portable Console“ bestimmt die Tastensymbole am PC. Wenn du Joy-Con oder einen
+Pro Controller am PC anschließt, verwende weiterhin die PC-Version.
 
 Siehe auch · Controller / Aktionen, Belegung und Symbole / Rechte zur Portierung und
 Verbreitung
@@ -389,15 +390,17 @@ oder „Abbrechen“. Benannte Voreinstellungen werden separat erstellt.
 
 Wähle auf dem Startbildschirm die Schallplatte aus, um die Musik anzuhalten oder fortzusetzen.
 Falls der Titel nicht geladen wird, wähle die Schallplatte erneut aus. Ziehe den Mauszeiger
-oder deinen Finger über die Wellenform, um zu einer anderen Stelle zu springen. Wähle die
-Zeitleiste aus. Mit der linken oder rechten Pfeiltaste springst du jeweils eine Sekunde zurück
-oder vor. Drücke auf dem Gamepad die Bestätigungstaste und dann auf dem Steuerkreuz nach links
-oder rechts. Drücke zum Beenden die Bestätigungs- oder die Zurück-Taste.
+oder deinen Finger über die Wellenform, um zu einer anderen Stelle zu springen. Wenn die
+Schaltfläche mit der Schallplatte ausgewählt ist, drücke die Tabulatortaste, um zur Zeitleiste
+zu wechseln. Mit der linken oder rechten Pfeiltaste springst du jeweils eine Sekunde zurück
+oder vor. Wähle auch auf dem Gamepad zuerst die Zeitleiste aus. Drücke die Bestätigungstaste
+und dann auf dem Steuerkreuz nach links oder rechts. Drücke zum Beenden die Bestätigungs- oder
+die Zurück-Taste.
 
 Links und Verfügbarkeit. Die drei QR-Codes oben führen zum GitHub-Profil von VasyanVC, zum
-Reclassified-Repository und zur Boosty-Seite des Entwicklers. Das Hauptmenü verlinkt Project
-Nativ. Mods und Native Sync sind noch nicht verfügbar. Die Integration von Vita Sync ist für
-die macOS-Phase geplant.
+Reclassified-Repository und zur Boosty-Seite des Entwicklers. Unten im Hauptmenü findest du
+den Link zu Project Nativ. Die Menüpunkte „Modifikationen“ und „Native Sync“ sind noch nicht
+verfügbar. Die Integration von Vita Sync ist für die macOS-Phase geplant.
 
 Siehe auch · Erster Start und Anpassung / Overlay öffnen und skalieren / Launcher-Updates
 
@@ -481,7 +484,7 @@ Siehe auch · Datenbank / Spiel einrichten
 Zwei Installationsmethoden. Lade die Systemsoftware von Sony herunter oder wähle die
 unveränderte Originaldatei im PUP-Format aus. Derzeit akzeptiert der Launcher nur Version
 3.74. Wir planen, neuere Versionen nach und nach zu unterstützen, sobald wir sie geprüft
-haben. In beiden Fällen prüft er die Dateigröße und den SHA-256-Hash.
+haben. In beiden Fällen prüft der Launcher die Dateigröße und den SHA-256-Hash.
 
 So funktioniert der Download. Der Launcher ruft die Website des Anbieters auf und sucht dort
 nach dem Systemupdate. Die Verfügbarkeit hängt vom Anbieter ab. Adressen, regionale
@@ -504,7 +507,7 @@ Siehe auch · Spiel einrichten / Launcher-Updates
 
 Sprache des Launchers. Wenn du die Spielsprache übernimmst, gilt sie auch für Launcher und
 Overlay. Im Profilmenü kannst du danach eine andere Sprache für die Oberfläche wählen. Diese
-Wahl wird im Profil gespeichert. Texte und Sprachausgabe im Spiel hängen von deiner Ausgabe
+Wahl wird im Profil gespeichert. Texte und Sprachausgabe im Spiel hängen von deiner Edition
 ab.
 
 Spielsprache. Welche Sprachen verfügbar sind, hängt von der Edition ab. Wenn du eine
@@ -654,9 +657,10 @@ Voreinstellungen vergleichen. Wähle über dem Bild eine Operation und zwei Vari
 Trennlinie über dasselbe Bilddetail. Prüfe Schatten und Texturen bei 2× oder 4× Vergrößerung.
 Die Vorschau ändert keine Spieleinstellungen.
 
-Schatten und Beleuchtung. Die vier Schattenstufen verwenden drei Größen für die
-Schattenkarten. Minimum und Niedrig verwenden 1024×1024, Niedrig hat weichere Kanten. Mittel
-nutzt 2048×2048, Maximum 3072×3072. Das Licht bestimmt die Position.
+Schatten und Beleuchtung. Für die vier Schattenstufen gibt es drei Größen von Schattenkarten.
+„Minimum“ und „Niedrig“ verwenden 1024×1024, wobei „Niedrig“ die Kanten weicher zeichnet.
+„Mittel“ verwendet 2048×2048 und „Maximum“ 3072×3072. Die Beleuchtung der Szene bestimmt, wo
+die Schatten liegen.
 
 Texturen und Modelle. In Version 1.02 kannst du für Texturen und Modelle jeweils eine von fünf
 Detailstufen wählen. Diese Einstellungen beeinflussen die Schärfe von Oberflächen und die
@@ -686,9 +690,9 @@ Vergleiche beide Hälften desselben Bildes. Verringere den Wert, wenn helle Säu
 Bildrauschen auftreten. Nachschärfen betont vorhandene Kanten, kann aber fehlende
 Texturdetails nicht wiederherstellen.
 
-Prüfe nach einem Wechsel des Monitors oder des Rendering-Geräts vor dem Start den
-Shader-Status. Wiederhole die Vorbereitung nur auf Aufforderung. Ein Wechsel der Audioausgabe
-allein erfordert keine Kompilierung.
+Prüfe nach einem Wechsel des Monitors oder des Rendergeräts vor dem Spielstart, ob die Shader
+bereit sind. Wiederhole die Vorbereitung nur auf Aufforderung. Wenn du nur die Audioausgabe
+wechselst, musst du die Shader nicht neu kompilieren.
 
 Bei aktivem FSR lassen sich SMAA und CAS-Schärfe nicht separat einstellen. Deaktiviere FSR, um
 sie manuell anzupassen. Die anisotrope Filterung bleibt unabhängig davon einstellbar.
@@ -729,9 +733,9 @@ Vorschau und Messung. Der Launcher zeigt Beispielwerte, damit du Position und Gr
 kannst. Echte Messwerte siehst du im Spiel. Vergleiche dieselbe Szene unter ähnlichen
 Bedingungen und ändere jeweils nur eine Einstellung.
 
-Verdeckt der Zähler die Minikarte? Öffne im Overlay „Anzeige“. Unter „Leistungsanzeige“ kannst
-du den Zähler horizontal oder vertikal verschieben und die Größe auf 75–150 % einstellen.
-Wähle „Aus“, um ihn auszublenden.
+Verdeckt der Zähler die Minikarte? Öffne im Overlay „Anzeige“. Unter „Überwachung“ kannst du
+den Zähler horizontal oder vertikal verschieben und die Größe auf 75–150 % einstellen. Wähle
+„Aus“, um ihn auszublenden.
 
 Siehe auch · Leistung und Framezeit / Anzeige, Ton und Leistungsanzeige im Spiel /
 Bildeinstellungen wählen
@@ -755,8 +759,8 @@ HUD-Symbole ist unabhängig von der Tastenbelegung.
 
 „Auto“ wechselt zum aktiven Eingabegerät. Drücke eine Taste oder bewege die Maus und betätige
 dann eine Gamepad-Taste oder einen Stick. Beobachte die Tastenhinweise. Bewegungen
-verschiedener Geräte werden nicht addiert. Wähle für andere Geräte „Benutzerdefiniertes Gerät“
-und belege die Tasten sowie beide Richtungen jeder Achse.
+verschiedener Geräte werden nicht addiert. Wähle für Geräte, die vom Standard abweichen,
+„Benutzerdefiniertes Gerät“ und belege die Tasten sowie beide Richtungen jeder Achse.
 
 Klappe im Overlay die Vorder- oder Rückansicht der Konsole auf. Klicke auf einen
 hervorgehobenen Bereich, um zur Aktionsgruppe zu springen. Um eine einzelne geänderte Belegung
@@ -833,8 +837,8 @@ Vorübergehend sichtbare Elemente. Ausrüstungswechsel, Warnungen und Interaktio
 Spielgeschehen ab. Aktivierte Elemente erscheinen, sobald das passende Ereignis eintritt. Im
 Editor kann ein Beispiel dauerhaft sichtbar bleiben, damit du es platzieren kannst.
 
-Videos. Halte die angezeigte Taste gedrückt, bis der Rahmen gefüllt ist. Lässt du früher los,
-wird das Video nicht übersprungen.
+Videos. Halte die angezeigte Taste gedrückt, bis die Linie einmal um den Hinweis gelaufen ist.
+Lässt du früher los, wird das Video nicht übersprungen.
 
 Siehe auch · Oberfläche (HUD) / Controller
 
@@ -855,8 +859,9 @@ Bleiben die Lautsprecher nach dem Abziehen der Kopfhörer stumm, prüfe Ausgabe 
 des Spiels im Windows-Lautstärkemixer. Die Stummschaltung kann für jeden Ausgang anders
 eingestellt sein.
 
-Vorschau. Die Lautsprechertasten testen die Kanäle. Die Sprachprobe ist im russischen Menü
-russisch, sonst englisch. Die Dialoge im Spiel hängen von Edition und Spielsprache ab.
+Vorschau. Teste die Kanäle mit den Lautsprechersymbolen. Bei russischer Menüsprache hörst du
+eine russische Sprachprobe, bei allen anderen eine englische. Die Dialoge im Spiel hängen von
+Edition und Spielsprache ab.
 
 Synchronisation. Mit dem Versatz verschiebst du den Ton gegenüber dem Bild in Millisekunden.
 Passe den Wert in kleinen Schritten an und vergleiche jeweils dasselbe Ereignis. Prüfe die
@@ -864,7 +869,7 @@ Synchronisierung nach einem Wechsel des Ausgabegeräts erneut.
 
 Die Musik im Launcher hat einen eigenen Lautstärkeregler. Klicke zum Pausieren oder Fortsetzen
 auf die Schallplatte. Der Lautsprecher schaltet den Ton stumm, ohne die Wiedergabe anzuhalten.
-Nutze den Regler oder das Mausrad darüber.
+Ziehe den Lautstärkeregler oder bewege den Mauszeiger darüber und drehe das Mausrad.
 
 Siehe auch · Anzeige, Ton und Leistungsanzeige im Spiel / Speichern, Abbrechen und
 Zurücksetzen
@@ -888,8 +893,8 @@ Du kannst zwischen Fenster- und Vollbildmodus wechseln. Wenn du das Spiel beende
 wirst du um Bestätigung gebeten. Nicht gespeicherter Fortschritt kann verloren gehen.
 
 Bewege den Zeiger über den Inhalt des Tabs und scrolle mit dem Mausrad. Ein Klick auf eine
-Überschrift mit Pfeil klappt den Abschnitt auf oder zu. Probiere es unter „Anzeige“ mit der
-„Leistungsanzeige“ aus.
+Überschrift mit Pfeil klappt den Abschnitt auf oder zu. Probiere es unter „Anzeige“ mit dem
+Abschnitt „Überwachung“ aus.
 
 Siehe auch · Aktionen, Belegung und Symbole / Overlay-Taste und Eingabegerät / Anzeige, Ton
 und Leistungsanzeige im Spiel / Trophäenfortschritt und Leitfäden
@@ -966,9 +971,10 @@ Der Pfeil unter dem Pokal öffnet den Leitfaden für eine gesperrte Trophäe. Na
 Freischalten verschwindet er. Unter „Leitfäden“ findest du die vollständige Liste. Das Overlay
 nutzt Stratege.
 
-Scrolle über den Trophäenkarten. Fehlt eine Trophäe, zeige auf den Zähler und wähle die erste
-Zeile für alle Ränge. Klicke erneut auf den aktiven Statusfilter, um ihn aufzuheben. Bei
-Filteränderungen springt die Liste zum Anfang.
+Bewege den Mauszeiger über die Trophäenkarten und scrolle mit dem Mausrad. Fehlt eine Trophäe,
+zeige auf den Zähler und wähle die erste Zeile, um alle Ränge anzuzeigen. Klicke erneut auf
+den aktiven Statusfilter, um ihn aufzuheben. Bei Filteränderungen springt die Liste zum
+Anfang.
 
 Siehe auch · Trophäensammlung und Freischaltstatus / Trophäenlinks und Leitfäden von
 Drittanbietern / Cheats
@@ -1044,8 +1050,8 @@ Zurücksetzen des Spielfortschritts passiert
 
 44  Was beim Zurücksetzen des Spielfortschritts passiert
 
-Betroffene Daten. Das Zurücksetzen betrifft die Spielstände, Trophäendaten, lokalen
-Cheat-Snapshots, die Spielzeit und die Kampfstatistiken des aktiven Profils. Prüfe zuerst,
+Betroffene Daten. Beim Zurücksetzen des Spielfortschritts im aktiven Profil sind Spielstände,
+Trophäendaten, lokale Cheat-Snapshots, Spielzeit und Kampfzähler betroffen. Prüfe zuerst,
 welcher Spieler ausgewählt ist.
 
 Aufbewahrte Daten. Die Launcher-Konfiguration und die Dateien für das HUD-Layout bleiben beim
@@ -1103,7 +1109,7 @@ Zeitzone kann sich das angezeigte Datum für Trophäen, die du um Mitternacht he
 hast, um einen Tag verschieben.
 
 Fehlende Datumsangaben. Fehlt der Zeitstempel oder ist er ungültig, bleibt das Datumsfeld
-leer. Der Launcher trägt weder das heutige Datum noch das Importdatum des Profils oder das
+leer. Der Launcher trägt weder das heutige Datum noch das Importdatum des Profils noch das
 Veröffentlichungsdatum eines Leitfadens ein. Eine Trophäe kann auch ohne genaues Datum als
 freigeschaltet gelten.
 
@@ -1147,9 +1153,9 @@ Siehe auch · Trophäenfortschritt und Leitfäden / Launcher-Updates
 
 49  Cheats, Training und Änderungen am Spielfortschritt
 
-Gameplay. Kampfmodifikatoren verwenden einen temporären Spielstand. Der Fortschritt dieser
-Sitzung wird nicht in deinen Hauptspielstand übernommen. Das Überspringen von
-Zwischensequenzen allein startet keine Trainingssitzung.
+Spielablauf. Bei aktivierten Kampfmodifikatoren verwendet das Spiel einen temporären
+Spielstand. Der Fortschritt dieser Sitzung wird nicht in deinen Hauptspielstand übernommen.
+Das Überspringen von Zwischensequenzen allein startet keine Trainingssitzung.
 
 Ergebnisse. Stufe, freigeschaltete Missionen, Sterne, Punktzahlen, Zeiten und Trophäen werden
 im ausgewählten Profil gespeichert. Prüfe vor dem Bestätigen, welches Profil aktiv ist.
@@ -1182,10 +1188,10 @@ Schalter. Der Launcher speichert die Werte der Spielmodifikatoren in den Profile
 Beim Start wendet die Laufzeitumgebung diese Einstellungen auf das Spiel an. Die Wirkung kann
 vom Modus und davon abhängen, ob die jeweilige Spielmechanik in der Szene zum Einsatz kommt.
 
-Training und normales Spiel. Für ein Training in Version 1.02 aktivierst du unter „Cheats“ die
-Kampfmodifikatoren und wählst im Hauptmenü „Spielen“. Spielstände und Trophäen des Trainings
-werden separat gespeichert. Beende die Sitzung, schalte alle Kampfmodifikatoren einschließlich
-der Unverwundbarkeit von Verbündeten aus und wähle erneut „Spielen“, um normal
+Training und normales Spiel. Für ein Training in Version 1.02 aktivierst du unter „Cheats“
+mindestens einen Kampfmodifikator und wählst im Hauptmenü „Spielen“. Spielstände und Trophäen
+des Trainings werden separat gespeichert. Beende die Sitzung, schalte alle Kampfmodifikatoren
+einschließlich „Unverwundbare Verbündete“ aus und wähle erneut „Spielen“, um normal
 weiterzuspielen. Direkte Änderungen am Profilfortschritt bleiben erhalten.
 
 Siehe auch · Cheats / Trophäensammlung und Freischaltstatus / Was beim Zurücksetzen des
@@ -1296,14 +1302,14 @@ VOM CODE ZUM BILD
 
 52  Statische Rekompilierung Schritt für Schritt
 
-Die Analyse ermittelt die Grenzen der Funktionen und die Sprünge zwischen ihnen. Der
+Das Analysewerkzeug ermittelt die Grenzen der Funktionen und die Sprünge zwischen ihnen. Der
 Vita-Prozessor unterstützt zwei Befehlskodierungen, ARM und Thumb. Zum korrekten Lesen einer
 Anweisung braucht man ihre Adresse und den Ausführungsmodus.
 
-Der erzeugte C-Code bildet Register, Flags und Verzweigungen nach. Ein bedingter Sprung kann
-etwa von den Flags abhängen, die der vorherige Befehl gesetzt hat. Die Übersetzung erhält
-diese Abhängigkeit. Die ursprünglichen Kommentare und Variablennamen der Entwickler lassen
-sich damit nicht wiederherstellen.
+Der Recompiler beschreibt in C, wie sich die einzelnen Befehle auf Register, Flags und
+Verzweigungen auswirken. Ein bedingter Sprung kann etwa von den Flags abhängen, die der
+vorherige Befehl gesetzt hat. Die Übersetzung erhält diese Abhängigkeit. Die ursprünglichen
+Kommentare und Variablennamen der Entwickler lassen sich damit nicht wiederherstellen.
 
 Der PC-Compiler erstellt aus dem C-Code und der Laufzeitumgebung vorab ein Programm für x64.
 Daher spricht man von statischer Rekompilierung. Beim Spielstart müssen die Funktionen nicht
@@ -1336,9 +1342,9 @@ Die Spiellogik legt fest, was zu sehen sein soll. Die Grafikschicht verarbeitet 
 GXM-Befehle und bereitet Ressourcen für die GPU vor. Shader übernehmen einzelne Berechnungen
 wie die Transformation von Eckpunkten und die Bestimmung der Pixelfarben.
 
-Der Cache ermöglicht die Wiederverwendung vorbereiteter Ergebnisse. Prüfe nach einem Wechsel
-der GPU oder des Treibers den Cache-Status im Launcher. Eine erneute Shader-Vorbereitung
-bedeutet für sich genommen keinen Verlust von Spielständen.
+Dank des Caches kann das Spiel bereits vorbereitete Daten wiederverwenden. Prüfe nach einem
+Wechsel der GPU oder des Treibers im Launcher, ob die Shader einsatzbereit sind. Wenn du die
+Shader erneut vorbereitest, bleiben deine Spielstände erhalten.
 
 Siehe auch · So funktioniert die Shader-Kompilierung / Shader / Leistungswerte anzeigen und
 verstehen / Grafik, Filterung und Schärfe
@@ -1447,10 +1453,11 @@ erläutern, dass ein kompatibles Spiel bereitgestellt werden muss. OpenMW und Sc
 beschreiben, wie Nutzer die Spieldaten bereitstellen. Diese Anleitungen dienen als Beispiele
 für die Dokumentation der Einrichtung. Jede Distribution benötigt eine eigene Bestandsliste.
 
-Bedeutung dieser Referenzen. Die Durchsicht von Dokumentation bedeutet weder eine Übernahme
-von Code noch eine Partnerschaft oder die Übertragung der Lizenz eines anderen Projekts auf
-Reclassified. Tatsächlich verwendete Abhängigkeiten sind gesondert aufgeführt. Angaben zu
-ausgeschlossenen Inhalten gelten nur für das Paket des jeweiligen Projekts.
+Bedeutung dieser Referenzen. Aus der Durchsicht der Dokumentation lässt sich weder auf eine
+Übernahme von Code noch auf eine Partnerschaft schließen. Auch die Lizenz des jeweiligen
+Projekts geht dadurch nicht auf Reclassified über. Tatsächlich verwendete Abhängigkeiten sind
+gesondert aufgeführt. Angaben zu ausgeschlossenen Inhalten gelten nur für das Paket des
+jeweiligen Projekts.
 
 Siehe auch · So funktioniert Reclassified / Untersuchte Recompiler und SDKs
 
@@ -1487,8 +1494,8 @@ Versionsnummer allein belegt die Herkunft einer Datei nicht.
 
 Künftige Versionen. Falls eine künftige Version signiert ist, öffne in Windows die
 Dateieigenschaften und prüfe unter „Digitale Signaturen“ den Unterzeichner und die Gültigkeit.
-Vergleiche einen veröffentlichten SHA-256-Prüfwert mit dem der heruntergeladenen Datei genau
-dieser Version. Brich die Installation bei Abweichungen ab.
+Falls für diese Version ein SHA-256-Prüfwert veröffentlicht wurde, vergleiche ihn mit dem der
+heruntergeladenen Datei. Brich die Installation bei Abweichungen ab.
 
 Verbindungssicherheit. Ein HTTPS-Zertifikat bestätigt die Identität der Downloadseite, sagt
 aber nichts darüber aus, wer die Datei erstellt hat. Prüfe bei einer Zertifikatswarnung die
@@ -1515,18 +1522,18 @@ Siehe auch · Daten, Datenschutz und Netzwerk / Freiwillige Unterstützung des A
 
 Auf deinem PC. Der Launcher liest ausgewählte Dateien und Geräteinformationen. Er speichert
 Einstellungen, Spitznamen, Avatar, Spielfortschritt, Trophäen, Spielzeit und Zählerstände aus
-dem Spiel lokal. Die Leistungsanzeige verwendet Messwerte zur Spielleistung.
+dem Spiel lokal. Für die Leistungsanzeige wertet der Launcher Messdaten aus.
 Diagnoseprotokolle können Dateipfade, Versionen und Fehler enthalten.
 
 Datenübermittlungen. Der Launcher sendet dem Autor weder Spielstatistiken noch Spielstände
 oder Profilarchive. Für lokale Partien ist kein Hochladen des Spiels auf einen Projektserver
 nötig. Im Abschnitt zum Netzwerk findest du die externen Anfragen.
 
-Spieldienste. Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Arbeit an
-den Versionen für Linux und Android und den Mods oder in der macOS-Phase erscheinen. Ein
-Termin steht noch nicht fest. Die aktuelle Version verbindet sich nicht mit den offiziellen
-Spielservern, meldet dich bei keinem Onlinekonto an und synchronisiert keine Trophäen mit
-PlayStation.
+Spieldienste. Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Entwicklung
+der Mods und der Versionen für Linux und Android oder bei der anschließenden Portierung auf
+macOS erscheinen. Ein Termin steht noch nicht fest. Die aktuelle Version verbindet sich nicht
+mit den offiziellen Spielservern, meldet dich bei keinem Onlinekonto an und synchronisiert
+keine Trophäen mit PlayStation.
 
 Prüfe vor dem Teilen einer Aufnahme die Kopfzeile des Overlays und die Benachrichtigungen.
 Dein Spitzname, dein Avatar und deine Trophäen können dort sichtbar sein. Schneide Aufnahmen
@@ -1541,10 +1548,10 @@ Metadaten. Dateiprüfungen verwenden lokale Pfade, Editions-IDs, Dateigrößen, 
 und Prüfsummen. Das Spiel verarbeitet Eingaben, Sensorwerte und Bildzeiten auf dem PC des
 Spielers.
 
-Zugriff und Aufbewahrung. Windows-Berechtigungen regeln den Dateizugriff. Ein Spielerprofil
-trennt die Einstellungen der Anwendung, bietet aber weder Passwortschutz noch Verschlüsselung.
-Netzwerkordner und mit der Cloud synchronisierte Ordner können unabhängig vom Launcher über
-eigene Dienste Kopien übertragen.
+Zugriff und Aufbewahrung. Windows-Berechtigungen regeln den Dateizugriff. Die Anwendung
+speichert die Einstellungen für jedes Spielerprofil getrennt. Das Profil selbst bietet weder
+Passwortschutz noch Verschlüsselung. Netzwerkordner und mit der Cloud synchronisierte Ordner
+können unabhängig vom Launcher über eigene Dienste Kopien übertragen.
 
 Siehe auch · Datenbank / Inhalt eines Profilarchivs / Vor Veröffentlichung
 
@@ -1591,19 +1598,20 @@ Reclassified ist ein nicht kommerzielles Projekt für ein einziges Spiel. Die in
 enthält Vorschaumaterial. Das vollständige Spiel, Updates, Systemsoftware und Zugangsschlüssel
 sind nicht enthalten.
 
-Die Arbeit mit Maschinenbefehlen ist kein Zugriff auf das ursprüngliche Projekt des
-Entwicklerstudios. Wir geben die Originalquelltexte des Spiels nicht weiter. Die Rechte an
-übersetztem Code, Bildern, Tonaufnahmen und Bibliotheken Dritter können bei unterschiedlichen
-Personen liegen. Die Rechtsgrundlage für die Nutzung ist für jeden Bestandteil gesondert zu
-prüfen.
+Wer Maschinenbefehle analysiert, erhält dadurch keinen Zugriff auf den ursprünglichen
+Quellcode des Entwicklerstudios. Wir geben die Originalquelltexte des Spiels nicht weiter. Die
+Rechte an übersetztem Code, Bildern, Tonaufnahmen und Bibliotheken Dritter können bei
+unterschiedlichen Personen liegen. Die Rechtsgrundlage für die Nutzung ist für jeden
+Bestandteil gesondert zu prüfen.
 
 Siehe auch · Dein Spiel und die Systemsoftware / Credits, Rechte und Lizenzen / Screenshots,
 Logos, Ton und HUD-Elemente / Statische Rekompilierung Schritt für Schritt
 
 67  Freiwillige Hilfe
 
-Du kannst freiwillig helfen, indem du Fehler meldest, Übersetzungen korrigierst, den
-Projektlink teilst oder das Spiel auf deiner Hardware testest.
+Deine Mithilfe ist freiwillig. Du kannst einen Fehler melden, eine Korrektur der Übersetzung
+vorschlagen, den Link zur Projektseite teilen oder das Spiel auf einer anderen
+Hardwarekonfiguration testen.
 
 Wenn du Zugriff auf das private Repository hast, suche in GitHub Issues nach ähnlichen
 Fehlermeldungen. Gib die Versionen von Launcher und Spiel sowie die Titel-ID an. Beschreibe
@@ -1626,7 +1634,7 @@ eine Rechtsgrundlage. Teile den Link zur Projektseite und behalte deinen Spielor
 Art. 1280 des russischen Zivilgesetzbuchs unterscheidet zwischen der Beobachtung des
 Programmablaufs und der Dekompilierung zur Herstellung der Interoperabilität. Prüfe bei der
 Dekompilierung, ob die Informationen erforderlich und anderweitig nicht verfügbar sind und ob
-die Analyse auf die nötigen Teile beschränkt bleibt. Die Weitergabe der Ergebnisse ist
+die Analyse auf die nötigen Teile beschränkt bleibt. Die Veröffentlichung der Ergebnisse ist
 gesondert zu prüfen.
 
 Art. 1299 des russischen Zivilgesetzbuchs betrifft technische Schutzmaßnahmen. Der Besitz
@@ -1639,9 +1647,9 @@ Pakete von Drittanbietern / Vor Veröffentlichung
 
 69  Berichte, Videos und Mods
 
-Gib im Fehlerbericht Launcher-Version, Region, Einstellungen und eine kurze Schrittfolge zum
-Nachstellen des Problems an. Mache Benutzernamen, persönliche Pfade und Kontodaten
-unkenntlich. Entferne Profilarchive, Speicherabbilder und Spieldateien aus den Anhängen.
+Gib im Fehlerbericht Launcher-Version, Region, Einstellungen und die Schritte zum Nachstellen
+des Problems an. Mache Benutzernamen, persönliche Pfade und Kontodaten unkenntlich. Entferne
+Profilarchive, Speicherabbilder und Spieldateien aus den Anhängen.
 
 Prüfe vor der Veröffentlichung eines Videos die Nutzungsbedingungen für Spielbilder und Musik.
 Liste bei Erweiterungen die Dateien, Urheber, Quellen und Lizenzen auf. Gilt die Erlaubnis nur
@@ -1668,7 +1676,7 @@ ChatGPT (Codex). Codex von OpenAI kam seltener zum Einsatz. Damit habe ich Build
 ausgewertet, gezielt Code korrigiert und geprüft, wie sich neue Funktionen auf bestehende
 Abläufe und die Oberfläche auswirken.
 
-Daten und Zugriff. Zum Spielen brauchst du weder KI-Modelle noch API-Schlüssel oder Konten bei
+Daten und Zugriff. Zum Spielen brauchst du weder KI-Modelle noch API-Schlüssel noch Konten bei
 diesen Diensten. Der Launcher übermittelt ihnen keine Controller-Eingaben, Profile,
 Spielstände oder Statistiken. Für die Nutzung der Entwicklungswerkzeuge durch den Autor gelten
 die Bedingungen der Anbieter. Ihre Nennung bedeutet nicht, dass sie das Projekt
@@ -1698,7 +1706,7 @@ der Komponenten / Vor Veröffentlichung
 72  Credits, Rechte und Lizenzen
 
 Unabhängige Arbeit. Reclassified wird weder von Activision noch von Sony Interactive
-Entertainment oder dem Team von Project Nativ veröffentlicht. Die Namen verweisen auf die
+Entertainment noch vom Team von Project Nativ veröffentlicht. Die Namen verweisen auf die
 Herkunft der Technologien und die Kompatibilität mit Spiel und Plattform.
 
 Open Source. Project Nativ steht unter der GNU GPL Version 2 oder höher. Nach ihren
@@ -1754,9 +1762,9 @@ und Lizenzen zu den Build-Paketen findest du am Ende dieses Leitfadens.
 
 7-Zip © 1999–2026 Igor Pavlov. Der Hinweis bezieht sich auf das externe Archivprogramm 7-Zip
 26.05. Der größte Teil des Codes steht unter der GNU LGPL, einzelne Teile unter BSD 3-Clause.
-Für Teile des Codes gilt die unRAR-Beschränkung, unter anderem für die Entwicklung eines
-kompatiblen RAR-Kompressors. Lies bei einer abweichenden Version die Datei License.txt der
-installierten Version.
+Für Teile des Codes gilt die unRAR-Beschränkung. Sie schränkt insbesondere die Verwendung
+dieser Teile zur Entwicklung eines kompatiblen RAR-Kompressors ein. Lies bei einer
+abweichenden Version die Datei License.txt der installierten Version.
 
 Bilder, Kompression und Audio. Der Quellbaum enthält stb_image und stb_image_write zum Lesen
 und Schreiben von Bildern, wahlweise unter der MIT-Lizenz oder als gemeinfreie Software. Der
@@ -1803,9 +1811,9 @@ anzuwenden. Die bereitgestellten Originaldateien bleiben dabei erhalten. Vor der
 Veröffentlichung dokumentiere ich Paketformate, Aktivierung und kompatible Versionen.
 
 Kompatibilität und Spielfortschritt. Leistungsgewinne hängen von Szene, Hardware und Treiber
-ab. Sichere dein Profil, bevor du experimentierst. Das Deaktivieren einer Option macht weder
-aufgezeichnete Ergebnisse noch Änderungen an Spielständen oder bereits freigeschaltete
-Trophäen rückgängig.
+ab. Sichere dein Profil, bevor du experimentierst. Wenn du eine Option deaktivierst, bleiben
+aufgezeichnete Ergebnisse, Änderungen an Spielständen und bereits freigeschaltete Trophäen
+erhalten.
 
 Die Beteiligung an Entwicklung und Tests ist freiwillig. Für meine Erweiterungen plane ich
 weder Verkauf noch kostenpflichtige Aktivierung, Abonnements oder Vorteile für Spender. Wer
@@ -1827,8 +1835,8 @@ Lizenz, die Zustimmung des Rechteinhabers oder eine andere einschlägige Rechtsg
 
 Vor der Veröffentlichung. Nenne Autor und Version der Erweiterung, die kompatible
 Programmversion, die Abhängigkeiten und die Schritte zur Deinstallation. Erkläre, welche Daten
-sich ändern können und welche Folgen das für Spielstände hat. Behalte vorgeschriebene
-Urheberrechtshinweise bei und füge Lizenztexte bei, soweit die Bedingungen das verlangen.
+sich ändern können und welche Folgen das für Spielstände hat. Erhalte die vorgeschriebenen
+Urheberrechtshinweise und lege die Lizenztexte bei, soweit die Bedingungen das verlangen.
 
 Rechtsbeurteilung. Dass eine Mod kostenlos weitergegeben wird und die Originaldateien erhalten
 bleiben, reicht allein nicht aus, um die Rechtmäßigkeit der Weitergabe zu belegen. In der
@@ -1837,10 +1845,10 @@ ausschließlichen Rechten an Software und Ausnahmen. Die Voraussetzungen hängen
 jeweiligen Handlung, ihrem Zweck und dem geltenden Recht ab.
 
 Änderungen im Arbeitsspeicher. In der Rechtssache C‑159/23 befasste sich der Gerichtshof der
-Europäischen Union mit variablen Daten im Arbeitsspeicher, mit denen das Programm weder
-vervielfältigt noch rekonstruiert werden konnte. Das Ergebnis lässt sich nicht ohne Weiteres
-auf Änderungen an ausführbaren Dateien, die Weitergabe von Spielressourcen oder die Umgehung
-technischer Schutzmaßnahmen übertragen.
+Europäischen Union mit dem Inhalt von Variablen im Arbeitsspeicher. Anhand dieser Daten ließ
+sich das Programm weder vervielfältigen noch rekonstruieren. Das Ergebnis lässt sich nicht
+ohne Weiteres auf Änderungen an ausführbaren Dateien, die Weitergabe von Spielressourcen oder
+die Umgehung technischer Schutzmaßnahmen übertragen.
 
 Wenn russisches Recht gilt, prüfe die geplante Nutzung und die eingeräumten Rechte. Ein
 fehlender Gewinn allein begründet keine Erlaubnis. Art. 1270 des russischen Zivilgesetzbuchs
@@ -1864,17 +1872,17 @@ voraus, dass der Zugriff auf die Datei weder eine Zahlung noch ein Premium-Abo, 
 Pflichtspende, einen separaten Kauf oder die Installation eines kostenpflichtigen
 Downloadprogramms erfordert. Die Unterstützung des Autors bleibt freiwillig.
 
-Urheberangaben. Nenne auf der Downloadseite Reclassified, den Autor VasyanVC und die Version
-und verlinke die Originalveröffentlichung. Bis eine öffentliche Version vorliegt, kannst du
-auf das Profil des Autors verweisen. Kennzeichne unabhängige Spiegelserver als solche und
-behalte die Urheberrechts- und Lizenzhinweise bei. Die Bereitstellung bedeutet keine
-Empfehlung durch den Autor.
+Urheberangaben. Nenne auf der Downloadseite den Projektnamen Reclassified, den Autor VasyanVC
+und die Versionsnummer. Verlinke dort die Originalveröffentlichung. Bis eine öffentliche
+Version vorliegt, kannst du auf das Profil des Autors verweisen. Kennzeichne unabhängige
+Spiegelserver als solche und behalte die Urheberrechts- und Lizenzhinweise bei. Die
+Bereitstellung bedeutet keine Empfehlung durch den Autor.
 
 Spiel nicht enthalten. Diese Erlaubnis gilt nicht für das Spiel, dessen Patches, Firmware,
-Schlüssel, extrahierte Ressourcen oder Spielstände anderer Spieler. Liefere diese Inhalte
-weder in einem Archiv noch in einem Installationsprogramm oder als ergänzenden Download mit.
-Nutzer stellen ihre eigenen rechtmäßig erworbenen Dateien bereit. Wenn du dir über den
-Paketinhalt unsicher bist, verlinke nur auf die Veröffentlichung des Autors.
+Schlüssel, extrahierte Ressourcen oder Spielstände anderer Spieler. Nimm diese Inhalte weder
+in ein Archiv noch in ein Installationsprogramm auf. Biete sie auch nicht als ergänzenden
+Download an. Nutzer stellen ihre eigenen rechtmäßig erworbenen Dateien bereit. Wenn du dir
+über den Paketinhalt unsicher bist, verlinke nur auf die Veröffentlichung des Autors.
 
 Unabhängige Lizenzen. Diese Bedingungen gelten nur für die vom Autor erteilte Erlaubnis zu
 Inhalten, an denen er die Rechte besitzt. Die Rechte aus den Lizenzen einzelner Komponenten
@@ -1893,10 +1901,10 @@ im Repository. Eine Windows-Version ist separat erhältlich, sofern der Autor si
 Ein Eintrag auf GitHub allein belegt weder die Herkunft noch das Recht zur Weitergabe.
 
 Überprüfen eines Downloads. Vergleiche den SHA-256-Prüfwert der heruntergeladenen Datei mit
-einer vertrauenswürdigen, vom Downloadspiegel unabhängigen Quelle, etwa den Versionshinweisen
-des Autors. Befolge bei unveränderlichen Releases, die GitHubs Versionsprüfung unterstützen,
-die verlinkte Anleitung. Gleiche Prüfwerte bestätigen die Übereinstimmung der Dateien, sagen
-aber nichts über Sicherheit oder Rechtslage aus.
+dem Wert aus einer vertrauenswürdigen, vom Spiegelserver unabhängigen Quelle, etwa den
+Versionshinweisen des Autors. Befolge bei unveränderlichen Releases, die GitHubs
+Versionsprüfung unterstützen, die verlinkte Anleitung. Gleiche Prüfwerte bestätigen die
+Übereinstimmung der Dateien, sagen aber nichts über Sicherheit oder Rechtslage aus.
 
 Softwareverzeichnisse und Launcher. Ein anderer Launcher kann die Seite mit den
 veröffentlichten Versionen des Autors öffnen. Für die Weitergabe der Dateien gelten die
@@ -1905,10 +1913,11 @@ Komponenten, Netzwerkanfragen und den Umgang mit Daten gesondert. Die Datenschut
 Reclassified gelten für die Anwendung selbst.
 
 Modifizierte Versionen. Prüfe vor der Wiederverwendung von Code die Lizenz des Repositorys und
-die Bedingungen der einzelnen Dateien. Halte Änderungen, Datum und Urheber fest. Beachte für
-Binärdateien unter der GNU GPL v2 Abschnitt 3 zum zugehörigen Quellcode. Ein Archiv des
-Ursprungsprojekts ohne deine Änderungen reicht möglicherweise nicht aus. Gib eine Änderung
-nicht als Veröffentlichung von VasyanVC aus.
+die Bedingungen der einzelnen Dateien. Dokumentiere die Änderungen mit dem jeweiligen Datum
+und dem Namen des Urhebers. Beachte für Binärdateien unter der GNU GPL v2 Abschnitt 3 zum
+zugehörigen Quellcode. Ein Archiv des Ursprungsprojekts ohne deine Änderungen reicht
+möglicherweise nicht aus. Gib eine geänderte Version nicht als Veröffentlichung von VasyanVC
+aus.
 
 Siehe auch · Zertifikate, digitale Signaturen und Dateiprüfung / Weitergabe und Pakete von
 Drittanbietern
@@ -1955,8 +1964,8 @@ GESETZE UND URTEILE
 
 Die Arbeit am Projekt ist freiwillig und nicht auf Gewinn ausgerichtet. Für den Launcher,
 Updates und seine eigenen Mods verlangt der Autor kein Geld. Spenden verschaffen keinen
-exklusiven Zugang. Spiel, Patches und Systemsoftware musst du dir separat und rechtmäßig
-beschaffen.
+exklusiven Zugang. Die Installationsdateien des Spiels, die Patches und die Systemsoftware der
+Konsole musst du dir separat und rechtmäßig beschaffen.
 
 Russland. Art. 1280 des russischen Zivilgesetzbuchs unterscheidet zwischen der Beobachtung des
 Programmablaufs bei zulässiger Nutzung und der Dekompilierung. Nach Absatz 3 muss der Nutzer
@@ -1966,10 +1975,11 @@ zuvor nicht aus anderen Quellen verfügbar gewesen sein. Die Analyse ist auf die
 Programmteile beschränkt.
 
 Nutzung und Weitergabe der Informationen sind auf das für die Interoperabilität erforderliche
-Maß beschränkt. Die Informationen dürfen weder zur Entwicklung eines im Wesentlichen ähnlichen
-Programms noch zur sonstigen Verletzung ausschließlicher Rechte verwendet werden. Daraus
-ergibt sich keine allgemeine Erlaubnis, ein ganzes Spiel zu portieren. Art. 1299 des
-russischen Zivilgesetzbuchs regelt technische Schutzmaßnahmen gesondert.
+Maß beschränkt. Die Informationen dürfen weder zur Entwicklung eines in seiner Ausdrucksform
+im Wesentlichen ähnlichen Programms noch zur sonstigen Verletzung ausschließlicher Rechte
+verwendet werden. Daraus ergibt sich keine allgemeine Erlaubnis, ein ganzes Spiel zu
+portieren. Art. 1299 des russischen Zivilgesetzbuchs regelt technische Schutzmaßnahmen
+gesondert.
 
 EU und USA. Art. 6 der Richtlinie 2009/24/EG und 17 USC § 1201(f) legen unterschiedliche
 Voraussetzungen für die Herstellung der Interoperabilität fest. Im Fall Sony v. Connectix ging
@@ -2051,8 +2061,8 @@ du unter „Rechte an Erweiterungen und Bedingungen für die Veröffentlichung�
 
 Sega v. Accolade, 977 F.2d 1510 (US, 1992). Das Berufungsgericht des neunten
 US-Gerichtsbezirks wertete die Disassemblierung als Fair Use, weil sie das einzige Mittel war,
-um zu einem legitimen Zweck auf ungeschützte funktionale Elemente zuzugreifen. Die gesonderte
-Frage der Endprodukte ließ es offen.
+um zu einem legitimen Zweck auf ungeschützte funktionale Elemente zuzugreifen. Die rechtliche
+Beurteilung der fertigen Produkte ließ es offen.
 
 Sony v. Connectix, 203 F.3d 596 (US, 2000). Das Berufungsgericht des neunten
 US-Gerichtsbezirks wertete Zwischenkopien bei der Entwicklung eines Emulators als Fair Use.
@@ -2138,8 +2148,9 @@ alle grafischen Elemente.
 
 Tetris Holding v. Xio Interactive, 863 F. Supp. 2d 394 (US, 2012). Das Bundesbezirksgericht
 für New Jersey untersuchte die visuelle Gestaltung und die charakteristische Präsentation des
-Spiels. Es entschied im Verfahren des „summary judgment“ zugunsten der Kläger. Beim Beurteilen
-visueller Kopien kommt es darauf an, die Regeln von ihrer Darstellung zu unterscheiden.
+Spiels. Es entschied im Verfahren des „summary judgment“ zugunsten der Kläger. Um zu
+beurteilen, ob die grafische Gestaltung kopiert wurde, muss man die Spielregeln von ihrer
+Darstellung unterscheiden.
 
 Campbell v. Acuff-Rose Music, 510 U.S. 569 (US, 1994). Im Streit um eine Musikparodie lehnte
 es der Oberste Gerichtshof ab, allein den kommerziellen Charakter entscheiden zu lassen. Die

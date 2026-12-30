@@ -39,7 +39,7 @@ La ricerca usa la lingua selezionata nel launcher. I [testi delle licenze](Notic
 
 Scegli un tasto o un pulsante del controller per aprire e chiudere l’overlay. Le assegnazioni per tastiera, controller standard e controller personalizzato vengono salvate separatamente per ogni profilo.
 
-I pulsanti del mouse, la rotellina e gli assi delle levette non possono aprire o chiudere l’overlay. Le modifiche effettuate nell’overlay vengono salvate subito nel profilo attivo. Nel launcher usa Salva per conservare le normali impostazioni o Annulla per scartare le modifiche in sospeso.
+I pulsanti del mouse, la rotellina e gli assi delle levette non possono aprire o chiudere l’overlay. Le modifiche effettuate nell’overlay vengono salvate subito nel profilo attivo. Quando esci dal pannello delle impostazioni del launcher, scegli Salva per conservare le modifiche o Annulla per scartare tutte le modifiche in sospeso.
 
 | Comandi dell’overlay | Gioco 1.00 | Gioco 1.02 |
 | --- | :---: | :---: |
@@ -138,7 +138,7 @@ La schermata iniziale ha un lettore separato per Black Standard di <picture><img
 
 | Comando | Azione |
 | --- | --- |
-| Dati da annotare | Metti in pausa o riprendi la riproduzione. Se il caricamento fallisce, seleziona di nuovo il disco per riprovare dall’ultima posizione. |
+| Disco | Metti in pausa o riprendi la riproduzione. Se il caricamento fallisce, seleziona di nuovo il disco per riprovare dall’ultima posizione. |
 | Forma d'onda | Fai clic o trascina per spostarti nel brano. Su uno schermo tattile trascina con un dito e sollevalo per terminare. Un secondo tocco dovrebbe lasciare ferma l’anteprima. |
 | Tastiera o controller | Dal pulsante del disco premi <kbd>Tab</kbd> per selezionare la forma d’onda. Usa ← o → per spostarti di un secondo alla volta. Con il controller, seleziona la forma d’onda e premi Conferma. Premi sinistra o destra sulla croce direzionale per spostarti nel brano, poi Conferma o Indietro per terminare. |
 | Altoparlante | Disattiva o riattiva l’audio. La traccia continua ad avanzare anche quando l’audio è disattivato. |
@@ -240,9 +240,9 @@ I test hanno usato un profilo locale separato. Campo visivo, volume e impostazio
 
 #### Salva, annulla e ripristina
 
-<p>Nella barra degli strumenti del launcher, «Annulla» elimina l’ultima modifica e «Ripristina» riporta la sezione ai valori predefiniti. Per ripristinare un solo valore, usa l’icona accanto al valore, se presente.</p>
+<p>Nella barra degli strumenti del launcher, «Annulla» agisce solo sull’ultima modifica. «Ripristina» riporta l’intera sezione ai valori predefiniti. Per ripristinare un solo valore, usa l’icona di ripristino accanto a quel valore, se presente.</p>
 
-<p>La finestra Salva modifiche non ha limiti di tempo. Scegli Salva per mantenere le modifiche o Annulla per ripristinare le impostazioni precedenti e lasciare la pagina. Premi <kbd>Esc</kbd> o usa Indietro sul controller per restare nella pagina. Se stavi inserendo un numero, il cursore torna nel campo per permetterti di continuare.</p>
+<p>La finestra «Salvare le modifiche?» non ha limiti di tempo. Scegli Salva per mantenere le modifiche o Annulla per ripristinare le impostazioni precedenti e lasciare la pagina. Premi <kbd>Esc</kbd> o usa Indietro sul controller per restare nella pagina. Se stavi inserendo un numero, il cursore torna nel campo per permetterti di continuare.</p>
 
 <p>In Trucchi distingui gli interruttori degli effetti dalle modifiche ai progressi. Prima di modificare un risultato, verifica il profilo attivo e attendi che il pulsante di conferma sia disponibile. Esporta il profilo prima di fare esperimenti.</p>
 </details>
@@ -323,7 +323,7 @@ I test hanno usato un profilo locale separato. Campo visivo, volume e impostazio
 
 <p>In «Comandi», scegli il dispositivo, espandi «Pulsante per mostrare o nascondere l’overlay» e seleziona «Apri / chiudi». Premi il nuovo tasto o pulsante del controller.</p>
 
-<p>Non puoi aprire o chiudere l’overlay con gli assi delle levette, la rotellina o i pulsanti del mouse. Scegli un pulsante libero per evitare di aprirlo per errore durante la partita.</p>
+<p>Non puoi aprire o chiudere l’overlay con gli assi delle levette, la rotellina o i pulsanti del mouse. Scegli un pulsante libero per evitare di aprire l’overlay per errore durante la partita.</p>
 
 <p>Se la scorciatoia non funziona, controlla il dispositivo di input. Tastiera, controller e dispositivo personalizzato hanno assegnazioni distinte. L’icona di ripristino accanto al comando ripristina l’assegnazione predefinita.</p>
 
@@ -352,7 +352,7 @@ I test hanno usato un profilo locale separato. Campo visivo, volume e impostazio
 
 #### Controller, levette, movimento e vibrazione
 
-<p><strong>Disposizione.</strong> <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box e <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console cambiano i simboli dei pulsanti. Il colore selezionato indica la connessione e le funzioni disponibili. Quando premi un pulsante, si evidenziano le azioni assegnate. Il diagramma mostra il movimento delle levette.</p>
+<p><strong>Disposizione.</strong> <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Gaming Station, <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Play Box e <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console cambiano i simboli dei pulsanti. Gli indicatori della connessione e delle funzioni disponibili usano il colore dello schema selezionato. Quando premi un pulsante, si evidenziano le azioni assegnate. Il diagramma mostra il movimento delle levette.</p>
 
 | Famiglia di simboli | Esempi |
 | --- | --- |
@@ -366,7 +366,7 @@ I test hanno usato un profilo locale separato. Campo visivo, volume e impostazio
 
 <p><strong>Vibrazione.</strong> Mantieni attiva la finestra del launcher. Abilita la vibrazione, scegli un’intensità bassa ma superiore a zero e seleziona Prova vibrazione una volta. Attendi che il pulsante torni disponibile. Se scompare quando cambi connessione, controlla se la nuova connessione segnala il supporto per la vibrazione. Confronta il test con un evento specifico in gioco e <a href="../SUPPORT.md#verifiche-del-controller">riporta i due risultati separatamente</a>. L’intensità si applica agli eventi di gioco locali. Il supporto per motori ed effetti dipende dal controller e dalla connessione.</p>
 
-<p>I nomi indicano il tipo di disposizione dei pulsanti. Gli assi, i pulsanti e i sensori disponibili dipendono da ciò che rilevano <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows e <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U richiede un driver o un adattatore compatibile. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> non ha una seconda levetta. Usa una coppia di Joy-Con riconosciuta come un unico controller.</p>
+<p>I nomi indicano il tipo di disposizione dei pulsanti. Gli assi, i pulsanti e i sensori disponibili dipendono da ciò che rilevano <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows e <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL. Per usare il <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller serve un driver o un adattatore compatibile. Un solo <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> non ha una seconda levetta. Usa una coppia di Joy-Con riconosciuta come un unico controller.</p>
 
 #### Editor dell’HUD, preferiti e preimpostazioni
 

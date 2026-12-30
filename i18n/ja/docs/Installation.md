@@ -78,13 +78,13 @@
 
 <p>テスト用ノート PC の構成は <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro、<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS、メモリ 16 GB、<picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU（VRAM 8 GB）です。</p>
 
-<p>4コア8スレッド、メモリ8 GB、VRAM 4 GB の構成も試験候補です。30 または60 FPS の安定動作は未確認です。</p>
+<p>性能の低い PC でのテストには、4 コア 8 スレッド、メモリ 8 GB、VRAM 4 GB の構成を想定しています。この構成で 30 FPS または 60 FPS を安定して維持できるかは未確認です。</p>
 
-<p>展開後のゲーム、更新データ、システムソフトウェア、シェーダーキャッシュ、プロフィールの保存に必要な空き容量を確保してください。インポート中はアーカイブと展開後のファイルが同時に存在することがあります。</p>
+<p>展開後のゲーム、更新データ、システムソフトウェア、シェーダーキャッシュ、プロフィールを保存するための空き容量を確保してください。インポート中はアーカイブと展開後のファイルが同時に存在することがあるため、展開前に空き容量を確認します。</p>
 
 #### パフォーマンスとフレーム時間
 
-<p>低い描画解像度と30 FPSから始めます。1フレームは30 FPSで約33.3 ms、60 FPSで約16.7 msです。平均値だけでは瞬間的な遅延が分かりません。</p>
+<p>描画解像度を低めに設定し、30 FPS から始めます。1 フレームに使える時間は 30 FPS で約 33.3 ms、60 FPS で約 16.7 ms です。平均 FPS だけでは瞬間的なカクつきを見落とすことがあります。</p>
 
 <p>「モニタリング」で「フレーム間隔」を選び、シェーダー準備後に電源設定、解像度、垂直同期をそろえて同じ区間を 2 回プレイします。</p>
 
@@ -117,9 +117,9 @@
 
 #### 初代 Nintendo Switch
 
-<p><picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植後、初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を予定しています。現時点でコンソール版はありません。システム要件、空き容量、目標 FPS は試験後に決定します。</p>
+<p><picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植後、初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を予定しています。現時点でコンソール版はありません。必要なシステムソフトウェアのバージョン、空き容量、目標 FPS はテスト後に決定します。</p>
 
-<p>メモリの制約、描画、入力を評価したうえで、携帯モードとテレビモードでテストする必要があります。互換性は未確認です。</p>
+<p>まずメモリの制約、描画、入力を評価し、次に携帯モードとテレビモードでの動作を比較します。互換性は未確認です。</p>
 
 <p><picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console は PC のボタン表示設定です。PC に <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con や <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller を接続した場合は PC 版を使用します。</p>
 
@@ -305,7 +305,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p>初回起動時やプロフィールの追加時に、鉛筆のアイコンを押して 27 種類のアバターから 1 つ選びます。メニューの言語を選んでください。ニックネームはスペースを入れずに 10–24 文字で入力します。使えるのは半角の英字、数字、記号（<code>! ? . _ -</code>）のみです。英大文字、数字、これらの記号をそれぞれ 1 文字以上含めてください。</p>
 
-<p>進行状況は9段階で表示します。名前の後は画面、グラフィック、サウンド、操作、HUD、ゲームの準備、任意のチート、情報の順です。</p>
+<p>進行状況は 9 段階で表示されます。名前を入力したら、画面、グラフィック、サウンド、操作、HUD を設定し、「ゲームの準備」でファイルを確認します。続いて「チート」と「情報」を確認します。チートを有効にする必要はありません。</p>
 
 <p>設定は自動で保存されます。「戻る」と「次へ」で手順を切り替えます。名前を保存すると次回も続きから設定できます。「プロフィールを作成」でメインメニューが開きます。</p>
 

@@ -62,7 +62,7 @@ Le portable de test fonctionne sous <picture><img src="../../../docs/windows-min
 
 <p>La phase suivante associera le portage sur <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS à l’intégration de Vita Sync. Nous prévoyons ensuite un portage sur la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> d’origine. Un portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U reste envisageable par la suite.</p>
 
-<p>Le multijoueur n’est pas encore disponible. Il pourrait être lancé pendant le développement des versions <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android et des mods ou lors de la phase <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aucune date n’est fixée.</p>
+<p>Le multijoueur n’est pas encore disponible. Il pourrait être lancé pendant le développement des mods et des versions pour <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ou lors du portage sur <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aucune date n’est fixée.</p>
 
 [Phases de développement](ROADMAP.md#ordre-des-portages) · [Multijoueur](ROADMAP.md#multijoueur)
 
@@ -78,13 +78,13 @@ Le portable de test fonctionne sous <picture><img src="../../../docs/windows-min
 
 <p>Le portable de test du projet utilise <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 Pro, un <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 Go de RAM et un <picture><img src="../../../docs/marks/nvidia.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU avec 8 Go de mémoire vidéo.</p>
 
-<p>Autre cible de test avec 4 cœurs, 8 threads, 8 Go de RAM et 4 Go de mémoire vidéo. 30 ou 60 FPS stables à confirmer.</p>
+<p>Nous prévoyons aussi de tester une configuration plus modeste avec 4 cœurs, 8 threads, 8 Go de RAM et 4 Go de mémoire vidéo. Il reste à vérifier si elle permet de maintenir 30 ou 60 FPS.</p>
 
 <p>Prévoyez de la place pour le jeu extrait, la mise à jour, le logiciel système, le cache des shaders et les profils. Vérifiez l’espace libre avant l’extraction, car l’archive et les fichiers extraits peuvent coexister pendant l’importation.</p>
 
-#### Performances et temps de trame
+#### Performances et temps de rendu par image
 
-<p>Commencez à 30 FPS et basse résolution. Comptez 33,3 ms par image à 30 FPS et 16,7 ms à 60 FPS. La moyenne peut masquer les saccades.</p>
+<p>Commencez à 30 FPS avec une résolution de rendu modérée. Comptez 33,3 ms par image à 30 FPS et 16,7 ms à 60 FPS. La moyenne peut masquer les saccades.</p>
 
 <p>Dans « Suivi des performances », sélectionnez « Cadence des images ». Après la préparation des shaders, parcourez deux fois le même trajet sans changer les réglages d’alimentation, de résolution ou de VSync.</p>
 
@@ -119,9 +119,9 @@ Le portable de test fonctionne sous <picture><img src="../../../docs/windows-min
 
 <p>Après la phase <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS, nous prévoyons de porter le jeu sur la <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> d’origine. Aucune version pour console n’est encore disponible. Les essais permettront de préciser la version du logiciel système, l’espace nécessaire et la fréquence d’images visée.</p>
 
-<p>Nous devons évaluer les limites de mémoire, le rendu et les commandes, puis tester les modes portable et TV. La compatibilité reste à confirmer.</p>
+<p>Nous devons évaluer les limites de mémoire, le rendu et les commandes, puis comparer les modes portable et TV. La compatibilité reste à confirmer.</p>
 
-<p><picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console règle les icônes sur PC. Utilisez la version PC avec <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con ou <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller connecté au PC.</p>
+<p>Sur PC, la disposition « <picture><img src="../../../docs/marks/controller.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Portable Console » détermine les symboles des boutons à l’écran. Si vous connectez des <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con ou une manette <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Pro Controller à votre ordinateur, utilisez la version PC.</p>
 
 #### Wii U
 
@@ -307,7 +307,7 @@ Première différence constatée
 
 <p>Neuf segments indiquent la progression. Après avoir choisi votre pseudo, réglez l’affichage, les graphismes, le son, les commandes et le HUD. Passez ensuite aux rubriques « Préparer le jeu », « Codes de triche » et « Informations ». L’activation des codes de triche est facultative.</p>
 
-<p>Les réglages sont enregistrés au fur et à mesure. Utilisez Retour et Suivant pour changer d’étape. Une fois le pseudo enregistré, la configuration reprend à la prochaine ouverture du lanceur. Créer le profil ouvre le menu principal.</p>
+<p>Les réglages sont enregistrés au fur et à mesure. Utilisez « Retour » et « Suivant » pour changer d’étape. Une fois le pseudo enregistré, la configuration reprend à la prochaine ouverture du lanceur. « Créer le profil » ouvre le menu principal.</p>
 
 <p>Le premier profil est obligatoire. Pour supprimer un profil supplémentaire en cours de création, sélectionnez « Annuler » sous la barre de progression, puis « Interrompre » au bout de deux secondes. Vérifiez ensuite quel profil est actif.</p>
 
@@ -356,7 +356,7 @@ Première différence constatée
 
 #### Limites d’importation et fichiers temporaires
 
-<p><strong>Avant l’extraction.</strong> Le lanceur vérifie le contenu de l’archive. Il refuse les entrées chiffrées, les liens, les chemins en double et ceux qui pointent hors du dossier de destination. L’importation est limitée à 50 000 entrées et à un total de 8 GiB de données non compressées par archive. Ces limites s’appliquent à l’importation d’archives dans cette version du lanceur.</p>
+<p><strong>Avant l’extraction.</strong> Le lanceur vérifie le contenu de l’archive. Il refuse les entrées chiffrées, les liens, les chemins en double et ceux qui pointent hors du dossier de destination. Dans cette version du lanceur, chaque archive importée est limitée à 50 000 entrées et à un total de 8 GiB de données non compressées.</p>
 
 <p><strong>Espace disque disponible.</strong> Le disque qui héberge les fichiers temporaires doit pouvoir accueillir les données décompressées et disposer d’au moins 256 MiB supplémentaires. La bibliothèque de travail occupe aussi de l’espace à sa destination. Vérifiez le disque des fichiers temporaires de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows même si la bibliothèque se trouve sur un autre disque.</p>
 

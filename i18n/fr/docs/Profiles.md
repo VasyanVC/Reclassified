@@ -185,7 +185,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Progression et guides des trophées
 
-<p>La liste « Trophées » compte 34 trophées. Ouvrez le compteur pour choisir un grade. Les filtres « Verrouillés » et « Obtenus » modifient la liste sans effacer de données.</p>
+<p>La liste « Trophées » compte 34 trophées. Ouvrez le compteur pour choisir un grade. Les filtres « Verrouillés » et « Débloqués » modifient la liste sans effacer de données.</p>
 
 <p>Le compteur de la fiche indique votre progression vers l’objectif. Par exemple, à 3 / 5, il reste deux étapes. Le cadenas indique si vous avez obtenu le trophée. Le trophée de platine tient compte des 33 autres trophées.</p>
 
@@ -284,7 +284,7 @@ Pour vérifier la progression après un transfert, passez au profil importé et 
 
 #### Comment les modificateurs locaux sont appliqués
 
-<p><strong>Ni recul ni dispersion.</strong> À l’entraînement hors ligne, utilisez la superposition pour activer ou désactiver le recul et la dispersion au tir à la hanche ou en visant.</p>
+<p><strong>Sans recul ni dispersion.</strong> À l’entraînement hors ligne, utilisez la superposition pour activer ou désactiver le recul et la dispersion au tir à la hanche ou en visant.</p>
 
 <p><strong>Opérations.</strong> L’option « Alliés invulnérables » vise à protéger les alliés des dégâts ordinaires. Son effet en combat reste à vérifier. Les événements programmés peuvent faire disparaître des personnages. « Passer les vidéos » s’applique aux dix vidéos du mode Opérations. Les séquences en jeu et les résultats des missions restent visibles.</p>
 
