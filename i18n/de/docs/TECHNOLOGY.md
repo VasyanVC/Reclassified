@@ -14,11 +14,26 @@
 
 </details>
 
-[Ablaufdiagramm zum Spielstart](#ablaufdiagramm-zum-spielstart) · [Glossar](#glossar) · [Originalspiel](#originalspiel) · [Mitwirkende und verwandte Projekte](Projects.md#mitwirkende)
+[Sprachen und Werkzeuge](#sprachen-und-werkzeuge) · [Ablaufdiagramm zum Spielstart](#ablaufdiagramm-zum-spielstart) · [Glossar](#glossar) · [Originalspiel](#originalspiel) · [Mitwirkende und verwandte Projekte](Projects.md#mitwirkende)
 
 <sub>Diese Seite beschreibt die <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. Die [Plattform-Roadmap](ROADMAP.md#reihenfolge-der-plattformen) informiert über geplante Portierungen.</sub>
 
 Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisch die passende vorab erstellte <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>-Datei aus. Dein PC muss den Spielcode nicht kompilieren.
+
+## Sprachen und Werkzeuge
+
+| Sprache oder Format | Einsatzbereich |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Neu kompilierter Spielcode, native Laufzeitumgebung und Darstellung mit <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Kommunikation zwischen Launcher und Laufzeitumgebung sowie das Overlay im Spiel. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Die <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows-Anwendung und ihre Anbindung an <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Aufbau, Gestaltung und Verhalten der Launcher-Oberfläche. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Shader für Grafikeffekte, die beim Erstellen des Spiels in SPIR-V übersetzt werden. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Werkzeuge für die statische Rekompilierung und mitgelieferte Hilfsprogramme für den Dateiimport und die Profilverwaltung. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Skripte zum Erstellen und Testen der Anwendung während der Entwicklung. |
+| Markdown · YAML | Anleitungen, Workflows für <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, Formulare für Fehlermeldungen und Diskussionsvorlagen. |
+
+> ℹ️ Der Bereich [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) wertet die Dateien im Standardbranch aus. Dieses Repository enthält Dokumentation, Skripte und <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub-Konfigurationen. Der Code im ZIP-Archiv des Releases fließt nicht in diese Statistik ein.
 
 ## Ablaufdiagramm zum Spielstart
 

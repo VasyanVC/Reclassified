@@ -14,11 +14,26 @@
 
 </details>
 
-[起動の流れ](#起動の流れ) · [用語集](#用語集) · [オリジナル版](#オリジナル版) · [クレジットと関連プロジェクト](Projects.md#クレジット)
+[使用言語とツール](#使用言語とツール) · [起動の流れ](#起動の流れ) · [用語集](#用語集) · [オリジナル版](#オリジナル版) · [クレジットと関連プロジェクト](Projects.md#クレジット)
 
 <sub>このページでは <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows のバージョン 0.0.1について説明します。今後の移植予定は[プラットフォーム別のロードマップ](ROADMAP.md#プラットフォーム別の開発順序)を参照してください。</sub>
 
 ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。
+
+## 使用言語とツール
+
+| 言語・形式 | 用途 |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | 再コンパイルしたゲームコード、ネイティブ実行環境、<picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan による描画に使用します。 |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | ランチャーとゲームの間の通信やゲーム内オーバーレイを処理します。 |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows アプリのウィンドウと <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2 の連携を実装します。 |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | ランチャー画面の構成、デザイン、操作時の動作を定義します。 |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | グラフィック効果に使うシェーダーを記述します。ビルド時に SPIR-V にコンパイルします。 |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | 静的再コンパイル用のツールや、ファイルの取り込みとプロフィール管理を行う付属ツールに使用します。 |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | 開発時にビルドとテストを実行するスクリプトに使用します。 |
+| Markdown · YAML | ガイドの作成、<picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions のワークフロー、報告フォーム、ディスカッションのテンプレートに使用します。 |
+
+> ℹ️ [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) 欄はデフォルトブランチのファイルを集計したものです。このリポジトリにはドキュメント、スクリプト、<picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub の設定ファイルを公開しています。リリースに添付した ZIP 内のコードは集計の対象外です。
 
 ## 起動の流れ
 

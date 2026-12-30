@@ -14,11 +14,26 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-[Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
+[Languages and tools](#languages-and-tools) · [Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
 
 <sub>This guide covers the <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
 
 The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
+
+## Languages and tools
+
+| Language or format | What it does |
+| --- | --- |
+| <picture><img src="marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Recompiled game code, the native runtime and <picture><img src="marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan rendering. |
+| <picture><img src="marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Communication between the launcher and game runtime, plus the in-game overlay. |
+| <picture><img src="marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | The <picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows desktop shell and its <picture><img src="marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2 integration. |
+| <picture><img src="marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | The structure, appearance and behavior of launcher screens. |
+| <picture><img src="marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Graphics shaders compiled to SPIR-V during the build. |
+| <picture><img src="marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Static recompilation tools and bundled helpers for importing files and managing profiles. |
+| <picture><img src="marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Build and test scripts for developers. |
+| Markdown · YAML | Guides, <picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions workflows, issue forms and discussion templates. |
+
+> ℹ️ The [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) panel reflects files on the default branch. This repository publishes documentation, scripts and <picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub configuration. Code inside the ZIP attached to a release does not count toward those percentages.
 
 ## Launch diagram
 

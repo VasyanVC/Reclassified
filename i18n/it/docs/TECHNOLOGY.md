@@ -14,11 +14,26 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-[Schema di avvio](#schema-di-avvio) · [Glossario](#glossario) · [Gioco originale](#gioco-originale) · [Crediti e progetti correlati](Projects.md#crediti)
+[Linguaggi e strumenti](#linguaggi-e-strumenti) · [Schema di avvio](#schema-di-avvio) · [Glossario](#glossario) · [Gioco originale](#gioco-originale) · [Crediti e progetti correlati](Projects.md#crediti)
 
 <sub>Questa pagina descrive la build per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per i porting futuri consulta il [piano di sviluppo per piattaforma](ROADMAP.md#ordine-di-sviluppo-per-piattaforma).</sub>
 
 Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
+
+## Linguaggi e strumenti
+
+| Linguaggio o formato | Funzione |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Codice ricompilato del gioco, ambiente di esecuzione nativo e rendering con <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Comunicazione tra il launcher e il gioco e gestione dell’overlay durante la partita. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Applicazione per <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows e integrazione con <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Struttura, aspetto e comportamento delle schermate del launcher. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Shader per gli effetti grafici, compilati in SPIR-V durante la creazione della versione. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Strumenti di ricompilazione statica e utilità incluse per importare file e gestire profili. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Script di compilazione e di test per lo sviluppo. |
+| Markdown · YAML | Guide, flussi di lavoro di <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, moduli di segnalazione e modelli di discussione. |
+
+> ℹ️ La sezione [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) rispecchia i file del ramo predefinito. Il repository contiene la documentazione, gli script e la configurazione di <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Il codice nello ZIP allegato alla versione pubblicata è escluso da queste percentuali.
 
 ## Schema di avvio
 

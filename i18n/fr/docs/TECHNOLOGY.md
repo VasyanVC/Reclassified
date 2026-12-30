@@ -14,11 +14,26 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-[Schéma de lancement](#schéma-de-lancement) · [Glossaire](#glossaire) · [Jeu d’origine](#jeu-dorigine) · [Crédits et projets connexes](Projects.md#crédits)
+[Langages et outils](#langages-et-outils) · [Schéma de lancement](#schéma-de-lancement) · [Glossaire](#glossaire) · [Jeu d’origine](#jeu-dorigine) · [Crédits et projets connexes](Projects.md#crédits)
 
 <sub>Cette page décrit la version pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Pour les futurs portages, consultez la [feuille de route des plateformes](ROADMAP.md#ordre-des-portages).</sub>
 
 Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu.
+
+## Langages et outils
+
+| Langage ou format | Rôle |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Code du jeu recompilé, environnement d’exécution natif et rendu avec <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Communication entre le lanceur et le jeu, ainsi que l’interface superposée en jeu. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Application <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows et intégration de <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Structure, apparence et comportement des écrans du lanceur. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Shaders des effets graphiques, compilés en SPIR-V lors de la création de la version. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Outils de recompilation statique et utilitaires intégrés pour importer les fichiers et gérer les profils. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Scripts de compilation et de test destinés au développement. |
+| Markdown · YAML | Guides, workflows <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, formulaires de signalement et modèles de discussion. |
+
+> ℹ️ La rubrique [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) tient compte des fichiers de la branche par défaut. Ce dépôt contient la documentation, les scripts et la configuration de <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Le code inclus dans le ZIP joint à la version publiée est exclu de ces statistiques.
 
 ## Schéma de lancement
 

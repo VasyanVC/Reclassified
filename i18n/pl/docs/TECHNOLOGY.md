@@ -14,11 +14,26 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-[Schemat uruchamiania gry](#schemat-uruchamiania-gry) · [Słownik pojęć](#słownik-pojęć) · [Oryginalna gra](#oryginalna-gra) · [Twórcy i powiązane projekty](Projects.md#twórcy)
+[Języki i narzędzia](#języki-i-narzędzia) · [Schemat uruchamiania gry](#schemat-uruchamiania-gry) · [Słownik pojęć](#słownik-pojęć) · [Oryginalna gra](#oryginalna-gra) · [Twórcy i powiązane projekty](Projects.md#twórcy)
 
 <sub>Ta strona opisuje wewnętrzną kompilację dla systemu <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Informacje o kolejnych portach znajdziesz w [planie rozwoju projektu](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy).</sub>
 
 Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze.
+
+## Języki i narzędzia
+
+| Język lub format | Zastosowanie |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Przekompilowany kod gry, natywne środowisko uruchomieniowe i renderowanie za pomocą interfejsu <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Komunikacja launchera z grą oraz nakładka w grze. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Aplikacja dla systemu <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows i integracja z <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Układ, wygląd i działanie ekranów launchera. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Shadery efektów graficznych kompilowane do formatu SPIR-V podczas tworzenia wersji. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Narzędzia do rekompilacji statycznej oraz dołączone narzędzia do importowania plików i zarządzania profilami. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Skrypty do kompilacji i testów używane podczas prac nad projektem. |
+| Markdown · YAML | Poradniki, przepływy pracy <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, formularze zgłoszeń i szablony dyskusji. |
+
+> ℹ️ Sekcja [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) uwzględnia pliki z gałęzi domyślnej. W tym repozytorium znajdują się dokumentacja, skrypty i konfiguracja <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Kod z archiwum ZIP dołączonego do wydania nie wlicza się do tych statystyk.
 
 ## Schemat uruchamiania gry
 

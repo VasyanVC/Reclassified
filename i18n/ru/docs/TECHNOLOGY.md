@@ -14,11 +14,26 @@
 
 </details>
 
-[Схема запуска](#схема-запуска) · [Словарь](#словарь) · [Оригинальная игра](#оригинальная-игра) · [Участники и связанные проекты](Projects.md#авторы-и-участники)
+[Языки и инструменты](#языки-и-инструменты) · [Схема запуска](#схема-запуска) · [Словарь](#словарь) · [Оригинальная игра](#оригинальная-игра) · [Участники и связанные проекты](Projects.md#авторы-и-участники)
 
 <sub>Здесь описана сборка для <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. О других версиях читайте в разделе [планов по переносу на другие платформы](ROADMAP.md#порядок-переноса-на-платформы).</sub>
 
 Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно.
+
+## Языки и инструменты
+
+| Язык или формат | Для чего используется |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Скомпилированный код игры, игровая среда и рендеринг через <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Связь лаунчера с игровым модулем и оверлей в игре. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Оконная оболочка <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows и взаимодействие с <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Структура, оформление и поведение экранов лаунчера. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Шейдеры графических эффектов. При сборке их компилируют в SPIR-V. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Инструменты статической рекомпиляции и встроенные средства импорта файлов и работы с профилями. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Сценарии сборки и проверки для разработчика. |
+| Markdown · YAML | Текст руководств, настройки <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, формы обращений и шаблоны обсуждений. |
+
+> ℹ️ Раздел [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) показывает состав файлов основной ветки. В этом репозитории опубликованы документация, скрипты и настройки <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Код внутри ZIP из раздела Releases в эту статистику не входит.
 
 ## Схема запуска
 

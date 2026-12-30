@@ -14,11 +14,26 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-[Diagrama de inicio](#diagrama-de-inicio) · [Glosario](#glosario) · [Juego original](#juego-original) · [Créditos y proyectos relacionados](Projects.md#créditos)
+[Lenguajes y herramientas](#lenguajes-y-herramientas) · [Diagrama de inicio](#diagrama-de-inicio) · [Glosario](#glosario) · [Juego original](#juego-original) · [Créditos y proyectos relacionados](Projects.md#créditos)
 
 <sub>Esta página describe la versión para <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Para conocer las futuras adaptaciones, consulta la [hoja de ruta por plataforma](ROADMAP.md#orden-de-desarrollo-por-plataforma).</sub>
 
 El lanzador detecta la región y la versión de tu copia y selecciona automáticamente el ejecutable de <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondiente, ya compilado. No hace falta compilar el código del juego en tu equipo.
+
+## Lenguajes y herramientas
+
+| Lenguaje o formato | Función |
+| --- | --- |
+| <picture><img src="../../../docs/marks/chip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C | Código recompilado del juego, entorno de ejecución nativo y renderizado con <picture><img src="../../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan. |
+| <picture><img src="../../../docs/marks/cplusplus.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C++ | Comunicación entre el lanzador y el juego, además de la interfaz superpuesta durante la partida. |
+| <picture><img src="../../../docs/marks/csharp.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;C# · <picture><img src="../../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET 8 | Aplicación de <picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows e integración con <picture><img src="../../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2. |
+| <picture><img src="../../../docs/marks/html5.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;HTML · <picture><img src="../../../docs/marks/css3.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;CSS · <picture><img src="../../../docs/marks/javascript.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;JavaScript | Estructura, aspecto y comportamiento de las pantallas del lanzador. |
+| <picture><img src="../../../docs/marks/gpu.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GLSL | Sombreadores de efectos gráficos que se compilan a SPIR-V al generar la versión. |
+| <picture><img src="../../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python | Herramientas de recompilación estática y utilidades incluidas para importar archivos y gestionar perfiles. |
+| <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Scripts de compilación y pruebas para el desarrollo. |
+| Markdown · YAML | Guías, flujos de trabajo de <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, formularios de incidencias y plantillas de debate. |
+
+> ℹ️ La sección [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) refleja los archivos de la rama predeterminada. Este repositorio contiene la documentación, los scripts y la configuración de <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. El código del ZIP adjunto a la versión publicada no se incluye en esos porcentajes.
 
 ## Diagrama de inicio
 
