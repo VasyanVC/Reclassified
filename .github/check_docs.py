@@ -279,7 +279,7 @@ names = "Русский English Deutsch Français Español Italiano Polski 日�
 
 def language_rows(content):
     return [line for line in content.splitlines()
-            if 'width="18" height="12"' in line and 'marks/ru.svg' in line]
+            if '🌐' in line and 'width="21" height="14"' in line and 'marks/ru.svg' in line]
 
 captions = {
     "ru": "Выбор языка",
@@ -300,18 +300,16 @@ def switches(row, code):
     end = '</tr></tbody></table>'
     if not row.startswith(start) or not row.endswith(end):
         return []
-    items = re.findall(r'<td align="center" valign="top" width="70">(.*?)</td>', row[len(start):-len(end)])
+    items = re.findall(r'<td align="center" valign="top" width="77">(.*?)</td>', row[len(start):-len(end)])
     if len(items) != len(languages):
         return []
     refs = []
     for item, lang, name, flag in zip(items, languages, names, flags):
         current = code == lang
         match = re.fullmatch(
-            ('<strong>' if current else '') +
             r'<a href="([^"]+)"><img src="(?:\.\./|docs/)*marks/' + flag +
-            r'\.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;' +
-            ('✅' if current else '☐') + '<br>' + name + '</a>' +
-            ('</strong>' if current else ''), item)
+            r'\.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;' +
+            ('✅' if current else '⬜') + '<br>&nbsp;' + name.replace('日本語', '日&#8288;本&#8288;語') + '&nbsp;</a>', item)
         if not match:
             return []
         refs.append(match[1])
@@ -393,7 +391,7 @@ for code in languages:
 
     for article in ('README.md', 'docs/Projects.md'):
         section = docs[localized(code, article)]
-        if not re.search(r'<a href="https://boosty\.to/vasyanvc"><img src="(?:docs/)?boosty\.svg" width="330"', section):
+        if not re.search(r'<a href="https://boosty\.to/vasyanvc"><img src="(?:docs/)?support-card\.svg" width="330"', section):
             errors.append((code, article, 'check linked Boosty QR banner'))
     rates = tier_rows('README.md')
     if len(rates) != 5 or rates != tier_rows('docs/Projects.md'):

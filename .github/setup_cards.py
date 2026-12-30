@@ -184,14 +184,13 @@ def language_buttons():
     names = "Русский English Deutsch Français Español Italiano Polski 日本語".split()
     links = []
     for code, flag, name in zip(codes, flags, names):
-        flag_image = (f'<img src="marks/{flag}.svg" width="18" height="12" '
+        flag_image = (f'<img src="marks/{flag}.svg" width="21" height="14" '
                       'align="absmiddle" alt=""/>')
         ref = "Setup.md" if code == "en" else f"../i18n/{code}/docs/Setup.md"
-        square = '✅' if code == 'en' else '☐'
-        link = f'<a href="{ref}">{flag_image}&nbsp;{square}<br>{name}</a>'
-        if code == "en":
-            link = f'<strong>{link}</strong>'
-        links.append(f'<td align="center" valign="top" width="70">{link}</td>')
+        square = '✅' if code == 'en' else '⬜'
+        label = name.replace("日本語", "日&#8288;本&#8288;語")
+        link = f'<a href="{ref}">{flag_image}&nbsp;{square}<br>&nbsp;{label}&nbsp;</a>'
+        links.append(f'<td align="center" valign="top" width="77">{link}</td>')
     return ('<table align="center"><thead><tr><th colspan="8" align="center">'
             '🌐 Select language · English</th></tr></thead><tbody><tr>'
             + ''.join(links) + '</tr></tbody></table>')
