@@ -186,15 +186,17 @@ def language_buttons():
     for code, flag, name in zip(codes, flags, names):
         key = (f'<img src="marks/{flag}.svg" width="18" height="12" '
                f'align="absmiddle" alt=""/>&nbsp;{name}')
-        links.append(f"**[{key}&nbsp;✓](Setup.md)**" if code == "en" else f"[{key}](../i18n/{code}/docs/Setup.md)")
-    return " · ".join(links)
+        ref = "Setup.md" if code == "en" else f"../i18n/{code}/docs/Setup.md"
+        link = f'<a href="{ref}">{key}</a>'
+        links.append(f'<strong>{link}&nbsp;✓</strong>' if code == "en" else link)
+    return '<p align="center">🌐&nbsp; ' + " · ".join(links) + "</p>"
 
 
 def guide():
     parts = [
         "# First launch by edition", "",
         language_buttons(), "",
-        "<sub>[Reclassified](../README.md#start-here) › [All guides](README.md) › [🎮 First launch](README.md#first-launch)</sub>", "",
+        '<p align="center"><sub><a href="../README.md#start-here">Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>', "",
         "**Internal Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",
@@ -221,7 +223,6 @@ def guide():
                   "</details>", ""])
     parts.extend(card(row) for row in rows)
     parts.extend(["<sub>[↑ Back to editions](#choose-your-copy) · [All guides](README.md) · [Get help](../SUPPORT.md#troubleshoot-by-symptom)</sub>", ""])
-    parts.extend([language_buttons(), ""])
     return guide_marks("\n".join(parts))
 
 

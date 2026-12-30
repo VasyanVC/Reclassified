@@ -1,8 +1,8 @@
 # Guida al progetto
 
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Projects.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Projects.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Projects.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Projects.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Projects.md) · **[<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano&nbsp;✓](Projects.md)** · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Projects.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Projects.md)
+<p align="center">🌐&nbsp; <a href="../../ru/docs/Projects.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Projects.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Projects.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Projects.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Projects.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <strong><a href="Projects.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a>&nbsp;✓</strong> · <a href="../../pl/docs/Projects.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Projects.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#primi-passi) › [Tutte le guide](README.md) › [🧩 Documentazione di riferimento del progetto](README.md#documentazione-di-riferimento-del-progetto)</sub>
+<p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#documentazione-di-riferimento-del-progetto">🧩 Documentazione di riferimento del progetto</a></sub></p>
 
 [🧩 Avvisi sui componenti](Notices.md) · [📜 Licenze](Rights.md) · [👥 Crediti](#crediti) · [Con l’aiuto dell’IA](AI.md)
 
@@ -201,6 +201,24 @@ I primi tre link documentano le modifiche alla documentazione di questo reposito
 
 La schermata iniziale mostra un’anteprima. Quando sono disponibili dei nomi, espandi l’elenco per cercare un soprannome o passare a un gruppo. In una finestra compatta apri Bacheca dei sostenitori. Puoi ingrandire il codice QR di <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Per vedere un aggiornamento in sospeso, chiudi il codice ingrandito e la bacheca espansa.
 
+### Sostegno su Boosty
+
+[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sicurezza dei pagamenti](../SECURITY.md#sicurezza-dei-pagamenti)
+
+Il sostegno è facoltativo. Gli abbonamenti e le donazioni singole non influiscono sull’accesso a funzionalità, aggiornamenti o build.
+
+| 🎖️ Grado nel launcher | Al mese |
+| --- | ---: |
+| **Maresciallo** | 5 000 ₽ |
+| **Generale** | 2 500 ₽ |
+| **Capitano** | 1 000 ₽ |
+| **Sergente** | 500 ₽ |
+| **Soldato** | 250 ₽ |
+
+<sub>Prezzi in rubli al 30 dicembre 2026. Prima di pagare, verifica importo e valuta su <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.</sub>
+
+L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati di pagamento. Consulta i prezzi aggiornati su <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+
 | Sezione | Che cosa appare |
 | --- | --- |
 | ₽ **Donazioni una tantum** | Soprannomi e importi in rubli. L’elenco è ordinato per soprannome indipendentemente dall’importo. |
@@ -215,5 +233,3 @@ Aggiorno manualmente l’[elenco pubblico dei sostenitori](https://gist.github.c
 ---
 
 <sub>[↑ Torna alla documentazione di riferimento del progetto](README.md#documentazione-di-riferimento-del-progetto) · [Tutte le guide](README.md) · [Ricevere assistenza](../SUPPORT.md#soluzioni-per-sintomo)</sub>
-
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Projects.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Projects.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Projects.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Projects.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Projects.md) · **[<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano&nbsp;✓](Projects.md)** · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Projects.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Projects.md)

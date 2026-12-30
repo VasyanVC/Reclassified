@@ -1,13 +1,23 @@
 # Sicherheitsrichtlinie
 
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/SECURITY.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../SECURITY.md) · **[<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](SECURITY.md)** · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/SECURITY.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/SECURITY.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/SECURITY.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/SECURITY.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/SECURITY.md)
+<p align="center">🌐&nbsp; <a href="../ru/SECURITY.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../SECURITY.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <strong><a href="SECURITY.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a>&nbsp;✓</strong> · <a href="../fr/SECURITY.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/SECURITY.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/SECURITY.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/SECURITY.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../ja/SECURITY.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#erste-schritte) › [Alle Anleitungen](docs/README.md) › [🔒 Sicherheit](docs/README.md#projektreferenz)</sub>
+<p align="center"><sub><a href="README.md#erste-schritte"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="docs/README.md#projektreferenz">🔒 Sicherheit</a></sub></p>
 
 Für <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified gibt es noch keine öffentliche Version. Dieses Repository stellt Dokumentation und Vorlagen für die Community bereit.
 
-Behandle sensible Meldungen vertraulich. Wenn <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub unter „Security“ die Option „Report a vulnerability“ anzeigt, nutze diesen privaten Meldeweg. Warte andernfalls, bis ein privater Meldeweg bekannt gegeben wird. Veröffentliche in Issues oder Discussions keine Einzelheiten zur Ausnutzung von Schwachstellen, Schlüssel, personenbezogenen Daten, Speicherabbilder, Spieldateien, Firmware oder vollständigen Protokolle.
+## Angaben zum Problem
+
+🔒 Solange dieses Repository privat ist, steht das Formular für vertrauliche Schwachstellenmeldungen auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nicht zur Verfügung. Du kannst um einen privaten Kontaktweg bitten, ohne Details zu nennen.
+
+> Veröffentliche in Issues oder Discussions keine Einzelheiten zur Ausnutzung von Schwachstellen, Schlüssel, personenbezogenen Daten, Speicherabbilder, Spieldateien, Firmware oder vollständigen Protokolle.
+
+Nenne die Version, die betroffene Funktion und mögliche Auswirkungen. Teile vertrauliche Details erst über einen privaten Kanal. Nutze bei gewöhnlichen Fehlern das passende Supportformular.
+
+## Sicher bezahlen
+
+Zahlungen laufen über <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Veröffentliche in einer Meldung niemals Belege, Passwörter oder Bestätigungscodes. Wende dich bei Fragen zu Abbuchungen an den Zahlungsdienstleister.
+
+[Ehrentafel](docs/Projects.md#ehrentafel) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
 
 [Allgemeine Hilfe](SUPPORT.md)
-
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/SECURITY.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../SECURITY.md) · **[<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch&nbsp;✓](SECURITY.md)** · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/SECURITY.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/SECURITY.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/SECURITY.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/SECURITY.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/SECURITY.md)

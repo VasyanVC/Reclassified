@@ -1,8 +1,8 @@
 # Launcher information
 
-<sub>[<picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#start-here) › [All guides](README.md) › Information</sub>
+<p align="center">🌐&nbsp; <a href="../i18n/ru/docs/Information.md"><img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="Information.md"><img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="../i18n/de/docs/Information.md"><img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../i18n/fr/docs/Information.md"><img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../i18n/es/docs/Information.md"><img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../i18n/it/docs/Information.md"><img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../i18n/pl/docs/Information.md"><img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../i18n/ja/docs/Information.md"><img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Information.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Information.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Information.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Information.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Information.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Information.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Information.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Information.md)
+<p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › ℹ️&nbsp;Information</sub></p>
 
 📚 [Full guide](guide/en.md)
 
@@ -16,9 +16,9 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Sections
 
-[Overview](#overview-and-first-steps) · [Compatibility](#compatibility-and-performance) · [Setup](#setup-and-launch) · [Settings](#pc-game-settings) · [Overlay](#in-game-overlay-and-settings)
+[🚀&nbsp;Overview](#overview-and-first-steps) · [🖥️&nbsp;Compatibility](#compatibility-and-performance) · [📦&nbsp;Setup](#setup-and-launch) · [🎮&nbsp;Settings](#pc-game-settings) · [🎛️&nbsp;Overlay](#in-game-overlay-and-settings)
 
-[Profiles](#profile-and-progress) · [Developer](#my-work-on-the-project) · [Technology](#technology-and-data) · [Rights](#rights-and-terms) · [Notices](#license-texts-and-notices)
+[👤&nbsp;Profiles](#profile-and-progress) · [🛠️&nbsp;Developer](#my-work-on-the-project) · [⚙️&nbsp;Technology](#technology-and-data) · [⚖️&nbsp;Rights](#rights-and-terms) · [📜&nbsp;Notices](#license-texts-and-notices)
 
 ## Overview and first steps
 
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L605)</sub>
+<sub>[Read this section in plain text](Information.txt#L611)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L870)</sub>
+<sub>[Read this section in plain text](Information.txt#L876)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L976)</sub>
+<sub>[Read this section in plain text](Information.txt#L982)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1160)</sub>
+<sub>[Read this section in plain text](Information.txt#L1166)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1244)</sub>
+<sub>[Read this section in plain text](Information.txt#L1250)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1506)</sub>
+<sub>[Read this section in plain text](Information.txt#L1512)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,12 +173,10 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L2031)</sub>
+<sub>[Read this section in plain text](Information.txt#L2037)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 
 ---
 
 <sub>[↑ Sections](#sections) · [All guides](README.md) · [Report a documentation issue](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
-
-[<img src="marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../i18n/ru/docs/Information.md) · **[<img src="marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](Information.md)** · [<img src="marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../i18n/de/docs/Information.md) · [<img src="marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../i18n/fr/docs/Information.md) · [<img src="marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../i18n/es/docs/Information.md) · [<img src="marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../i18n/it/docs/Information.md) · [<img src="marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../i18n/pl/docs/Information.md) · [<img src="marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../i18n/ja/docs/Information.md)

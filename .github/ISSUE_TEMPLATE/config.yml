@@ -9,3 +9,6 @@ contact_links:
 - name: Protect a save or move a profile
   url: https://github.com/VasyanVC/Reclassified/blob/HEAD/docs/Profiles.md
   about: Check what a profile contains before resetting or importing data.
+- name: Read the security policy
+  url: https://github.com/VasyanVC/Reclassified/blob/HEAD/SECURITY.md
+  about: Check private reporting options before sharing sensitive details. Keep receipts and secrets out of issues.

@@ -1,8 +1,26 @@
 # Reclassified · 情報
 
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md)**
+<p align="center">🌐&nbsp; <a href="ru.md"><img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="en.md"><img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="de.md"><img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="fr.md"><img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="es.md"><img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="it.md"><img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="pl.md"><img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="ja.md"><img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
 
-[プロジェクト](../../i18n/ja/README.md) · [目次](#目次) · [ロードマップ](../../i18n/ja/docs/ROADMAP.md#プラットフォーム別の開発順序) · [ガイド一覧](../../i18n/ja/docs/README.md)
+<p align="center"><sub><a href="../../i18n/ja/README.md">🏠&nbsp;プロジェクト</a> · <a href="#目次">📑&nbsp;目次</a> · <a href="../../i18n/ja/docs/ROADMAP.md#プラットフォーム別の開発順序">🗺️&nbsp;ロードマップ</a> · <a href="../../i18n/ja/docs/README.md">🧭&nbsp;ガイド一覧</a></sub></p>
+
+<details>
+<summary>📚 他の言語で章を開く</summary>
+
+| 章 | 🌐 |
+| --- | --- |
+| 🚀 01 概要と使い方 | [RU](ru.md#01-обзор-и-первые-шаги) · [EN](en.md#01-overview-and-first-steps) · [DE](de.md#01-überblick-und-einstieg) · [FR](fr.md#01-vue-densemble-et-premiers-pas) · [ES](es.md#01-resumen-y-primeros-pasos) · [IT](it.md#01-panoramica-e-primi-passi) · [PL](pl.md#01-przegląd-i-pierwsze-kroki) · [JA](ja.md#01-概要と使い方) |
+| 🖥️ 02 互換性とパフォーマンス | [RU](ru.md#02-совместимость-и-производительность) · [EN](en.md#02-compatibility-and-performance) · [DE](de.md#02-kompatibilität-und-leistung) · [FR](fr.md#02-compatibilité-et-performances) · [ES](es.md#02-compatibilidad-y-rendimiento) · [IT](it.md#02-compatibilità-e-prestazioni) · [PL](pl.md#02-zgodność-i-wydajność) · [JA](ja.md#02-互換性とパフォーマンス) |
+| 📦 03 セットアップと起動 | [RU](ru.md#03-подготовка-и-запуск) · [EN](en.md#03-setup-and-launch) · [DE](de.md#03-einrichtung-und-start) · [FR](fr.md#03-configuration-et-lancement) · [ES](es.md#03-configuración-e-inicio) · [IT](it.md#03-configurazione-e-avvio) · [PL](pl.md#03-konfiguracja-i-uruchomienie) · [JA](ja.md#03-セットアップと起動) |
+| 🎮 04 PCゲームの設定 | [RU](ru.md#04-настройки-игры-на-пк) · [EN](en.md#04-pc-game-settings) · [DE](de.md#04-spieleinstellungen-auf-dem-pc) · [FR](fr.md#04-paramètres-de-jeu-sur-pc) · [ES](es.md#04-ajustes-del-juego-en-pc) · [IT](it.md#04-impostazioni-di-gioco-su-pc) · [PL](pl.md#04-ustawienia-gry-na-pc) · [JA](ja.md#04-pcゲームの設定) |
+| 🎛️ 05 ゲーム内のオーバーレイと設定 | [RU](ru.md#05-оверлей-и-настройки-во-время-игры) · [EN](en.md#05-in-game-overlay-and-settings) · [DE](de.md#05-overlay-und-einstellungen-im-spiel) · [FR](fr.md#05-superposition-et-réglages-en-jeu) · [ES](es.md#05-interfaz-y-ajustes-en-el-juego) · [IT](it.md#05-pannello-e-impostazioni-in-gioco) · [PL](pl.md#05-nakładka-i-ustawienia-w-grze) · [JA](ja.md#05-ゲーム内のオーバーレイと設定) |
+| 👤 06 プロフィールと進行状況 | [RU](ru.md#06-профиль-и-прогресс) · [EN](en.md#06-profile-and-progress) · [DE](de.md#06-profil-und-spielfortschritt) · [FR](fr.md#06-profil-et-progression) · [ES](es.md#06-perfil-y-progreso) · [IT](it.md#06-profilo-e-progressi) · [PL](pl.md#06-profil-i-postępy) · [JA](ja.md#06-プロフィールと進行状況) |
+| 🛠️ 07 作者の担当作業 | [RU](ru.md#07-моя-работа-над-проектом) · [EN](en.md#07-my-work-on-the-project) · [DE](de.md#07-meine-arbeit-am-projekt) · [FR](fr.md#07-mon-travail-sur-le-projet) · [ES](es.md#07-mi-trabajo-en-el-proyecto) · [IT](it.md#07-il-mio-lavoro-sul-progetto) · [PL](pl.md#07-moja-praca-nad-projektem) · [JA](ja.md#07-作者の担当作業) |
+| ⚙️ 08 技術とデータ | [RU](ru.md#08-технологии-и-данные) · [EN](en.md#08-technology-and-data) · [DE](de.md#08-technologie-und-daten) · [FR](fr.md#08-technologie-et-données) · [ES](es.md#08-tecnología-y-datos) · [IT](it.md#08-tecnologia-e-dati) · [PL](pl.md#08-technologia-i-dane) · [JA](ja.md#08-技術とデータ) |
+| ⚖️ 09 権利と条件 | [RU](ru.md#09-права-и-условия) · [EN](en.md#09-rights-and-terms) · [DE](de.md#09-rechte-und-bedingungen) · [FR](fr.md#09-droits-et-conditions) · [ES](es.md#09-derechos-y-condiciones) · [IT](it.md#09-diritti-e-condizioni) · [PL](pl.md#09-prawa-i-warunki) · [JA](ja.md#09-権利と条件) |
+| 📜 10 ライセンス本文と注意事項 | [RU](ru.md#10-тексты-лицензий-и-уведомления) · [EN](en.md#10-license-texts-and-notices) · [DE](de.md#10-lizenztexte-und-hinweise) · [FR](fr.md#10-textes-de-licence-et-mentions-légales) · [ES](es.md#10-textos-y-avisos-de-licencia) · [IT](it.md#10-testi-di-licenza-e-avvisi) · [PL](pl.md#10-teksty-licencji-i-wymagane-informacje) · [JA](ja.md#10-ライセンス本文と注意事項) |
+
+</details>
 
 <sub>ロシアより愛をこめて · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Boosty でプロジェクトを支援</a></sub>
 
@@ -30,9 +48,9 @@
 
 <p><strong>ランチャー内の検索</strong> · 複数の単語をまとめて検索できます。Enter で次の結果に、Shift + Enter で前の結果に移動します。</p>
 
-[概要と使い方](#01-概要と使い方) · [互換性とパフォーマンス](#02-互換性とパフォーマンス) · [セットアップと起動](#03-セットアップと起動) · [PCゲームの設定](#04-pcゲームの設定) · [ゲーム内のオーバーレイと設定](#05-ゲーム内のオーバーレイと設定)
+[🚀&nbsp;概要と使い方](#01-概要と使い方) · [🖥️&nbsp;互換性とパフォーマンス](#02-互換性とパフォーマンス) · [📦&nbsp;セットアップと起動](#03-セットアップと起動) · [🎮&nbsp;PCゲームの設定](#04-pcゲームの設定) · [🎛️&nbsp;ゲーム内のオーバーレイと設定](#05-ゲーム内のオーバーレイと設定)
 
-[プロフィールと進行状況](#06-プロフィールと進行状況) · [作者の担当作業](#07-作者の担当作業) · [技術とデータ](#08-技術とデータ) · [権利と条件](#09-権利と条件) · [ライセンス本文と注意事項](#10-ライセンス本文と注意事項)
+[👤&nbsp;プロフィールと進行状況](#06-プロフィールと進行状況) · [🛠️&nbsp;作者の担当作業](#07-作者の担当作業) · [⚙️&nbsp;技術とデータ](#08-技術とデータ) · [⚖️&nbsp;権利と条件](#09-権利と条件) · [📜&nbsp;ライセンス本文と注意事項](#10-ライセンス本文と注意事項)
 
 <p><strong>はじめに</strong> · <a href="#対応環境と動作要件">動作環境</a> · <a href="#初回設定とカスタマイズ">初回設定</a> · <a href="#ゲームの準備とバージョンの確認">ゲームの準備</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a> · <a href="#データベース作業ファイルバックアップ">データベース</a> · <a href="#ランチャー言語ゲーム言語地域">言語と地域</a></p>
 
@@ -43,8 +61,6 @@
 <p><strong>トラブルシューティング</strong> · <a href="#メインメニューと起動の流れ">「プレイ」が選べない</a> · <a href="#インポートの制限と一時ファイル">インポートの失敗</a> · <a href="#ランチャー言語ゲーム言語地域">言語が見つからない</a> · <a href="#オーバーレイの開閉ボタンと入力機器">オーバーレイが開かない</a> · <a href="#パフォーマンスとフレーム時間">映像がカクつく</a> · <a href="#不具合の調査と報告">不具合の報告</a></p>
 
 ## 01 概要と使い方
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#01-обзор-и-первые-шаги) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#01-overview-and-first-steps) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#01-überblick-und-einstieg) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#01-vue-densemble-et-premiers-pas) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#01-resumen-y-primeros-pasos) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#01-panoramica-e-primi-passi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#01-przegląd-i-pierwsze-kroki) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#01-概要と使い方)**
 
 ### PC 版とオリジナルの PS Vita 版の違い
 
@@ -113,8 +129,6 @@
 ↑ [目次](#目次)
 
 ## 02 互換性とパフォーマンス
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#02-совместимость-и-производительность) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#02-compatibility-and-performance) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#02-kompatibilität-und-leistung) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#02-compatibilité-et-performances) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#02-compatibilidad-y-rendimiento) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#02-compatibilità-e-prestazioni) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#02-zgodność-i-wydajność) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#02-互換性とパフォーマンス)**
 
 <sub><b>動作環境</b></sub>
 
@@ -206,8 +220,6 @@
 
 ## 03 セットアップと起動
 
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#03-подготовка-и-запуск) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#03-setup-and-launch) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#03-einrichtung-und-start) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#03-configuration-et-lancement) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#03-configuración-e-inicio) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#03-configurazione-e-avvio) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#03-konfiguracja-i-uruchomienie) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#03-セットアップと起動)**
-
 <sub><b>はじめに</b></sub>
 
 ### 初回設定とカスタマイズ
@@ -242,7 +254,11 @@
 
 <p>利用条件の公平性。 支援の有無にかかわらず、アプリや各機能、アップデートを利用できます。支援によってゲームの権利や優先サポートが得られるわけではなく、機能の実装も保証されません。</p>
 
+<p>月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。ランクは上位から順に元帥、将軍、大尉、軍曹、二等兵です。</p>
+
 <p>支援者一覧には、単発の寄付と金額（ルーブル）、続いて月額支援の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。</p>
+
+<p>一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金は<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>でご確認ください。</p>
 
 <p>支援者一覧が空の場合は、まだ表示する名前がありません。一覧を取得できない場合は、インターネット接続を確認してホーム画面に戻ってください。更新後の一覧を見るには、拡大表示した QR コードを閉じ、一覧を折りたたんでください。プロジェクトへの支援は任意です。</p>
 
@@ -399,8 +415,6 @@
 ↑ [目次](#目次)
 
 ## 04 PCゲームの設定
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#04-настройки-игры-на-пк) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#04-pc-game-settings) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#04-spieleinstellungen-auf-dem-pc) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#04-paramètres-de-jeu-sur-pc) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#04-ajustes-del-juego-en-pc) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#04-impostazioni-di-gioco-su-pc) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#04-ustawienia-gry-na-pc) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#04-pcゲームの設定)**
 
 <sub><b>映像と性能</b></sub>
 
@@ -568,8 +582,6 @@
 
 ## 05 ゲーム内のオーバーレイと設定
 
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#05-оверлей-и-настройки-во-время-игры) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#05-in-game-overlay-and-settings) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#05-overlay-und-einstellungen-im-spiel) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#05-superposition-et-réglages-en-jeu) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#05-interfaz-y-ajustes-en-el-juego) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#05-pannello-e-impostazioni-in-gioco) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#05-nakładka-i-ustawienia-w-grze) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#05-ゲーム内のオーバーレイと設定)**
-
 <sub><b>操作</b></sub>
 
 ### オーバーレイの開閉とサイズ
@@ -645,8 +657,6 @@
 ↑ [目次](#目次)
 
 ## 06 プロフィールと進行状況
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#06-профиль-и-прогресс) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#06-profile-and-progress) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#06-profil-und-spielfortschritt) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#06-profil-et-progression) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#06-perfil-y-progreso) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#06-profilo-e-progressi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#06-profil-i-postępy) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#06-プロフィールと進行状況)**
 
 <sub><b>セーブ</b></sub>
 
@@ -764,8 +774,6 @@
 
 ## 07 作者の担当作業
 
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#07-моя-работа-над-проектом) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#07-my-work-on-the-project) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#07-meine-arbeit-am-projekt) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#07-mon-travail-sur-le-projet) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#07-mi-trabajo-en-el-proyecto) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#07-il-mio-lavoro-sul-progetto) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#07-moja-praca-nad-projektem) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#07-作者の担当作業)**
-
 ### 作者の担当作業
 
 <b>Project Creator</b> · <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>
@@ -869,8 +877,6 @@
 ↑ [目次](#目次)
 
 ## 08 技術とデータ
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#08-технологии-и-данные) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#08-technology-and-data) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#08-technologie-und-daten) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#08-technologie-et-données) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#08-tecnología-y-datos) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#08-tecnologia-e-dati) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#08-technologia-i-dane) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#08-技術とデータ)**
 
 <sub><b>コードから映像へ</b></sub>
 
@@ -1029,8 +1035,6 @@
 ↑ [目次](#目次)
 
 ## 09 権利と条件
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#09-права-и-условия) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#09-rights-and-terms) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#09-rechte-und-bedingungen) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#09-droits-et-conditions) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#09-derechos-y-condiciones) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#09-diritti-e-condizioni) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#09-prawa-i-warunki) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#09-権利と条件)**
 
 <sub><b>実用上の質問</b></sub>
 
@@ -1322,8 +1326,6 @@
 
 ## 10 ライセンス本文と注意事項
 
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md#10-тексты-лицензий-и-уведомления) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md#10-license-texts-and-notices) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md#10-lizenztexte-und-hinweise) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md#10-textes-de-licence-et-mentions-légales) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md#10-textos-y-avisos-de-licencia) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md#10-testi-di-licenza-e-avvisi) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md#10-teksty-licencji-i-wymagane-informacje) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md#10-ライセンス本文と注意事項)**
-
 <p>ここではプロジェクトとビルドに使用するコンポーネントの資料を原文で掲載しています。リリースごとに内容が異なる場合があります。</p>
 
 1. [Project Nativ · GNU GPL v2+](../NOTICES.txt#L30)
@@ -1353,5 +1355,3 @@
 25. [SMAA](../NOTICES.txt#L3270)
 
 ↑ [目次](#目次) · [プロジェクト](../../i18n/ja/README.md)
-
-[<img src="../marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](ru.md) · [<img src="../marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](en.md) · [<img src="../marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](de.md) · [<img src="../marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](fr.md) · [<img src="../marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](es.md) · [<img src="../marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](it.md) · [<img src="../marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](pl.md) · **[<img src="../marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](ja.md)**

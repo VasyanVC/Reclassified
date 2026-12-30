@@ -369,10 +369,17 @@ créateur est bien VasyanVC. Toute contribution est facultative.
 d’aucune contribution. Un soutien financier ne donne aucun droit sur le jeu et ne garantit ni
 assistance prioritaire ni ajout d’une fonctionnalité.
 
+Votre abonnement soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade
+correspondant à votre abonnement. Par ordre décroissant, les grades sont Maréchal, Général,
+Capitaine, Sergent et Soldat.
+
 Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux
 d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder
 à un niveau. VasyanVC met la liste à jour manuellement. Un paiement n’ajoute pas
 automatiquement votre pseudo.
+
+La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez
+ni reçus ni données de paiement. Consultez les tarifs en vigueur sur Boosty.
 
 Un mur des soutiens vide signifie qu’il n’y a pas encore de noms à afficher. Si la liste est
 indisponible, vérifiez votre connexion et revenez à l’écran d’accueil. Fermez le code QR

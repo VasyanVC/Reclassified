@@ -1,8 +1,8 @@
 # ランチャーの情報
 
-<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › 情報</sub>
+<p align="center">🌐&nbsp; <a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../../fr/docs/Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
 
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](Information.md)**
+<p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › ℹ️&nbsp;情報</sub></p>
 
 📚 [ガイド全文](../../../docs/guide/ja.md)
 
@@ -16,9 +16,9 @@
 
 ## セクション
 
-[概要](#概要と使い方) · [互換性](#互換性とパフォーマンス) · [セットアップ](#セットアップと起動) · [設定](#pcゲームの設定) · [オーバーレイ](#ゲーム内のオーバーレイと設定)
+[🚀&nbsp;概要](#概要と使い方) · [🖥️&nbsp;互換性](#互換性とパフォーマンス) · [📦&nbsp;セットアップ](#セットアップと起動) · [🎮&nbsp;設定](#pcゲームの設定) · [🎛️&nbsp;オーバーレイ](#ゲーム内のオーバーレイと設定)
 
-[プロフィール](#プロフィールと進行状況) · [開発者](#作者の担当作業) · [テクノロジー](#技術とデータ) · [権利](#権利と条件) · [ライセンス表記](#ライセンス本文と注意事項)
+[👤&nbsp;プロフィール](#プロフィールと進行状況) · [🛠️&nbsp;開発者](#作者の担当作業) · [⚙️&nbsp;テクノロジー](#技術とデータ) · [⚖️&nbsp;権利](#権利と条件) · [📜&nbsp;ライセンス表記](#ライセンス本文と注意事項)
 
 ## 概要と使い方
 
@@ -68,7 +68,7 @@
 
 ## PCゲームの設定
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L461)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L465)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## ゲーム内のオーバーレイと設定
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L661)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L665)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## プロフィールと進行状況
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L739)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L743)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## 作者の担当作業
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L883)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L887)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## 技術とデータ
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L960)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L964)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## 権利と条件
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L1166)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L1170)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -173,12 +173,10 @@
 
 ## ライセンス本文と注意事項
 
-<sub>[このセクションをプレーンテキストで読む](Information.txt#L1542)</sub>
+<sub>[このセクションをプレーンテキストで読む](Information.txt#L1546)</sub>
 
 [25 件のコンポーネント別ライセンス表記を確認](Notices.md)するか、[原文を開く](../../../docs/NOTICES.txt)ことができます。この一覧にはプロジェクト本体とビルドツールが含まれます。実際に含まれるコンポーネントはリリースごとに異なる場合があります。
 
 ---
 
 <sub>[↑ セクション](#セクション) · [ガイド一覧](README.md) · [ドキュメントの誤りを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
-
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · [<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../../fr/docs/Information.md) · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · **[<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](Information.md)**

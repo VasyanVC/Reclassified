@@ -1,12 +1,19 @@
 # Documentation feedback
 
-[<img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](i18n/ru/CONTRIBUTING.md) · **[<img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](CONTRIBUTING.md)** · [<img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](i18n/de/CONTRIBUTING.md) · [<img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](i18n/fr/CONTRIBUTING.md) · [<img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](i18n/es/CONTRIBUTING.md) · [<img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](i18n/it/CONTRIBUTING.md) · [<img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](i18n/pl/CONTRIBUTING.md) · [<img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](i18n/ja/CONTRIBUTING.md)
+<p align="center">🌐&nbsp; <a href="i18n/ru/CONTRIBUTING.md"><img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <strong><a href="CONTRIBUTING.md"><img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a>&nbsp;✓</strong> · <a href="i18n/de/CONTRIBUTING.md"><img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="i18n/fr/CONTRIBUTING.md"><img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="i18n/es/CONTRIBUTING.md"><img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="i18n/it/CONTRIBUTING.md"><img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="i18n/pl/CONTRIBUTING.md"><img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="i18n/ja/CONTRIBUTING.md"><img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-<sub>[<picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#start-here) › [All guides](docs/README.md) › [🛠️ Contributing](docs/README.md#project-reference)</sub>
+<p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#project-reference">🛠️ Contributing</a></sub></p>
 
 [Overview](README.md) · [Test history](CHANGELOG.md)
 
+## How to help
+
+📝 [Documentation feedback](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · 🔒 [Security policy](SECURITY.md) · 🗺️ [Development roadmap](docs/ROADMAP.md)
+
 Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.
+
+> [!CAUTION]
+> <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub’s private vulnerability reporting form is unavailable while this repository is private. You can ask for a private contact channel without disclosing the issue. [Payment safety](SECURITY.md#payment-safety)
 
 Link to the affected section, explain the problem, and suggest a correction. For compatibility questions, the title ID and game version are the only details we need to identify your edition. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
 
@@ -44,7 +51,7 @@ If Actions is unavailable, create the missing names manually from the [label lis
 | --- | --- |
 | 📝 **Files changed** | Check the wording and scope. For a generated checklist, review the [generator](.github/setup_cards.py) alongside the output. |
 | 👁️ **Rendered Markdown** | Open the file on the proposed branch. Expand each edited section and check that tables, lists, and code blocks end where intended. |
-| 🔗 **Reader navigation** | Start at [All guides](docs/README.md), follow the edited link, then return using the page footer. For an issue form, verify the linked guide and the exact option names. |
+| 🔗 **Reader navigation** | Start at [All guides](docs/README.md), follow the edited link, then return via the link at the top. For an issue form, verify the linked guide and the exact option names. |
 | 🌐 **Launcher translations** | Match the [Information topic](docs/Information.md#sections) by its section and purpose. Check all eight languages for the same prerequisites, warnings, version numbers and steps. Update all eight guides and use the menu labels shown in each language. |
 
 For a fix that depends on a particular view, describe the page, section, and screen width you checked. Avoid including private screenshots.
@@ -80,8 +87,12 @@ If the repository name or category slugs change, update the links and the issue 
 
 Use the documentation form for text and link changes. The test form is for reproducible observations by testers with access to the named build. Public binaries are unavailable. Keep all personal and game data out of reports.
 
+### Support on Boosty
+
+Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds. The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty for current prices.
+
+[Supporter board](docs/Projects.md#supporter-board) · [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Payment safety](SECURITY.md#payment-safety)
+
 ## Sources and AI assistance
 
 Credit any material you reused and link to its source and terms. If AI helped, name the tool, identify the affected files and describe what you checked yourself. Include any untested steps. Omit private prompts, credentials and game data. See [contribution guidance](docs/AI.md#contributing-with-ai).
-
-[<img src="docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](i18n/ru/CONTRIBUTING.md) · **[<img src="docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English&nbsp;✓](CONTRIBUTING.md)** · [<img src="docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](i18n/de/CONTRIBUTING.md) · [<img src="docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](i18n/fr/CONTRIBUTING.md) · [<img src="docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](i18n/es/CONTRIBUTING.md) · [<img src="docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](i18n/it/CONTRIBUTING.md) · [<img src="docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](i18n/pl/CONTRIBUTING.md) · [<img src="docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](i18n/ja/CONTRIBUTING.md)

@@ -1,12 +1,19 @@
 # Обратная связь по документации
 
-**[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](CONTRIBUTING.md)** · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../CONTRIBUTING.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/CONTRIBUTING.md) · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/CONTRIBUTING.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/CONTRIBUTING.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/CONTRIBUTING.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/CONTRIBUTING.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/CONTRIBUTING.md)
+<p align="center">🌐&nbsp; <strong><a href="CONTRIBUTING.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a>&nbsp;✓</strong> · <a href="../../CONTRIBUTING.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/CONTRIBUTING.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/CONTRIBUTING.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/CONTRIBUTING.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/CONTRIBUTING.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/CONTRIBUTING.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../ja/CONTRIBUTING.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#с-чего-начать) › [Все руководства](docs/README.md) › [🛠️ Как помочь проекту](docs/README.md#о-проекте)</sub>
+<p align="center"><sub><a href="README.md#с-чего-начать"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Все руководства</a> › <a href="docs/README.md#о-проекте">🛠️ Как помочь проекту</a></sub></p>
 
 [Обзор](README.md) · [История проверок](CHANGELOG.md)
 
+## Как помочь
+
+📝 [Обратная связь по документации](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · 🔒 [Политика безопасности](SECURITY.md) · 🗺️ [Дорожная карта](docs/ROADMAP.md)
+
 Если не хватает пояснения, вы нашли ошибку в таблице совместимости или неработающую ссылку, сначала поищите похожие обращения. Чтобы создать новое, выберите Issues → New issue. Пишите по-английски.
+
+> [!CAUTION]
+> В закрытом репозитории <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub форма для конфиденциальных сообщений об уязвимостях недоступна. Можно запросить приватный канал связи, не раскрывая подробностей проблемы. [Безопасность платежей](SECURITY.md#безопасность-платежей)
 
 Дайте ссылку на нужный раздел, объясните проблему и предложите исправление. По вопросам совместимости укажите только код и версию игры. Не прикладывайте игровые файлы, ключи, прошивку, профили, скриншоты с личной информацией и журналы без удаления конфиденциальных данных.
 
@@ -44,7 +51,7 @@
 | --- | --- |
 | 📝 **Files changed** | Проверьте текст и объём изменений. Если список создан автоматически, проверьте и [генератор](../../.github/setup_cards.py), и результат. |
 | 👁️ **Предпросмотр Markdown** | Откройте файл в ветке с предложенными изменениями. Разверните каждый изменённый раздел и проверьте границы таблиц, списков и блоков кода. |
-| 🔗 **Навигация по руководствам** | Начните со страницы «[Все руководства](docs/README.md)», перейдите по изменённой ссылке и вернитесь по ссылке внизу страницы. Для формы обращения проверьте ссылку на руководство и точность названий вариантов ответа. |
+| 🔗 **Навигация по руководствам** | Начните со страницы «[Все руководства](docs/README.md)», перейдите по изменённой ссылке и вернитесь по ссылке вверху страницы. Для формы обращения проверьте ссылку на руководство и точность названий вариантов ответа. |
 | 🌐 **Переводы лаунчера** | Найдите соответствующую [тему в разделе «Информация»](docs/Information.md#разделы) по её расположению и содержанию. На всех восьми языках сверьте требования, предупреждения, версии и порядок действий. Обновите все восемь руководств, сохраняя названия пунктов меню из соответствующего перевода. |
 
 Если исправление зависит от способа отображения, укажите проверенные страницу, раздел и ширину экрана. Не прикладывайте скриншоты с личными данными.
@@ -80,8 +87,12 @@ python3 -I .github/setup_cards.py --check
 
 Для исправлений текста и ссылок используйте форму обратной связи по документации. Форма для результатов тестов предназначена для воспроизводимых наблюдений участников, у которых есть доступ к указанной сборке. Публичных сборок пока нет. Не включайте в отчёты личные данные и игровые файлы.
 
+### Поддержка на Boosty
+
+Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам. Список общедоступен. Выберите ник, который готовы показать другим. Не публикуйте чеки и платёжные данные. Актуальные цены смотрите на <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+
+[Доска благодарностей](docs/Projects.md#доска-благодарностей) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Безопасность платежей](SECURITY.md#безопасность-платежей)
+
 ## Источники и использование ИИ
 
 Укажите авторов заимствованных материалов, ссылки на источники и условия использования. Если вы пользовались ИИ, назовите инструмент и файлы, с которыми работали. Опишите, что вы проверили лично и что осталось непроверенным. Не публикуйте личные запросы, учётные данные и материалы игры. См. [рекомендации для участников](docs/AI.md#как-участвовать-в-проекте-с-помощью-ии).
-
-**[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский&nbsp;✓](CONTRIBUTING.md)** · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../CONTRIBUTING.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/CONTRIBUTING.md) · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/CONTRIBUTING.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/CONTRIBUTING.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/CONTRIBUTING.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/CONTRIBUTING.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/CONTRIBUTING.md)

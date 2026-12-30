@@ -1,13 +1,23 @@
 # セキュリティポリシー
 
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/SECURITY.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../SECURITY.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/SECURITY.md) · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/SECURITY.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/SECURITY.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/SECURITY.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/SECURITY.md) · **[<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](SECURITY.md)**
+<p align="center">🌐&nbsp; <a href="../ru/SECURITY.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../SECURITY.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/SECURITY.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <a href="../fr/SECURITY.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a> · <a href="../es/SECURITY.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/SECURITY.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/SECURITY.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <strong><a href="SECURITY.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a>&nbsp;✓</strong></p>
 
-<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#はじめに) › [ガイド一覧](docs/README.md) › [🔒 セキュリティ](docs/README.md#プロジェクト資料)</sub>
+<p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#プロジェクト資料">🔒 セキュリティ</a></sub></p>
 
 <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の一般公開版はまだありません。このリポジトリではドキュメントとコミュニティ向けのテンプレートを配布しています。
 
-機密情報を含む報告は非公開で行ってください。<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の「Security」に「Report a vulnerability」が表示される場合は、そこから非公開で報告してください。表示されない場合は、非公開の報告窓口が案内されるまでお待ちください。脆弱性の悪用手順、キー、個人情報、ダンプ、ゲームファイル、ファームウェア、ログ全文は Issues や Discussions に投稿しないでください。
+## 報告に含める情報
+
+🔒 リポジトリが非公開の間は、<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubの脆弱性の非公開報告フォームは利用できません。問題の詳細を明かさずに、非公開の連絡先を問い合わせることができます。
+
+> 脆弱性の悪用手順、キー、個人情報、ダンプ、ゲームファイル、ファームウェア、ログ全文は Issues や Discussions に投稿しないでください。
+
+バージョン、該当する機能、想定される影響を記載してください。機密情報は非公開の連絡手段が確保できてから共有してください。通常の不具合は該当するサポートフォームから報告できます。
+
+## 支払い時の注意
+
+決済は<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで行います。報告に領収書、パスワード、認証コードを添付しないでください。請求に関するお問い合わせは決済事業者にお願いします。
+
+[支援者一覧](docs/Projects.md#支援者一覧) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
 
 [一般的なサポート](SUPPORT.md)
-
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/SECURITY.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../SECURITY.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/SECURITY.md) · [<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français](../fr/SECURITY.md) · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/SECURITY.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/SECURITY.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/SECURITY.md) · **[<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語&nbsp;✓](SECURITY.md)**

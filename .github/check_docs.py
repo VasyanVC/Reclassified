@@ -194,7 +194,7 @@ for path, text in docs.items():
 index = root / 'docs/README.md'
 def linked_pages(page):
     return {resolve(page.parent, unquote(ref))
-            for ref in re.findall(r'\]\(([^)#]+)', docs.get(page, ''))
+            for ref in re.findall(r'(?:\]\(|href=")([^)"#]+)', docs.get(page, ''))
             if not ref.startswith('https://')}
 
 indexed = linked_pages(index)
@@ -259,7 +259,7 @@ for phrase in ['Linux x86‑64 and Android ports', 'We plan to integrate Vita Sy
 if re.search(r'\b2027\b', plain_reader):
     errors.append(('Information.txt', 'review the superseded release window'))
 
-# The launcher routes keep readers in the same section when they switch languages.
+# The guide index links each chapter to all eight translations.
 languages = ('ru', 'en', 'de', 'fr', 'es', 'it', 'pl', 'ja')
 guides = root / 'docs/guide'
 # Each page opens its own translations. A normal article link must stay in the
@@ -282,29 +282,29 @@ def language_rows(content):
             if 'width="18" height="12"' in line and 'marks/ru.svg' in line]
 
 def switches(row, code):
-    items = row.split(' · ')
+    start, end = '<p align="center">🌐&nbsp; ', '</p>'
+    if not row.startswith(start) or not row.endswith(end):
+        return []
+    items = row[len(start):-len(end)].split(' · ')
     if len(items) != len(languages):
         return []
     refs = []
     for item, lang, name, flag in zip(items, languages, names, flags):
         current = code == lang
-        label = name + ('&nbsp;✓' if current else '')
-        marker = '**' if current else ''
         match = re.fullmatch(
-            re.escape(marker) + r'\[<img src="(?:\.\./|docs/)*marks/' + flag +
+            ('<strong>' if current else '') +
+            r'<a href="([^"]+)"><img src="(?:\.\./|docs/)*marks/' + flag +
             r'\.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;' +
-            label + r'\]\(([^)]+)\)' + re.escape(marker), item)
+            name + '</a>' + ('&nbsp;✓</strong>' if current else ''), item)
         if not match:
             return []
         refs.append(match[1])
     return refs
 
-def check_controls(page, content, code, count):
+def check_controls(page, content, code):
     rows = language_rows(content)
-    if (len(rows) != count or rows[0] != rows[-1] or
-            not content.rstrip().endswith(rows[-1]) or
-            not all(switches(row, code) for row in rows)):
-        errors.append((page.name, code, 'check language order, active language and footer'))
+    if len(rows) != 1 or content.splitlines()[2:3] != rows or not switches(rows[0], code):
+        errors.append((page.name, code, 'expected a single centered language selector after the title'))
     return rows
 
 articles = [p.relative_to(root) for p in docs if p.parent in (root, root / 'docs')]
@@ -314,7 +314,7 @@ for article in articles:
         page = localized(code, article)
         text = docs.get(page, '')
         expected = [localized(lang, article) for lang in languages]
-        rows = check_controls(page, text, code, 2)
+        rows = check_controls(page, text, code)
         links = switches(rows[0], code) if rows else []
         if [resolve(page.parent, unquote(ref)) for ref in links] != expected:
             errors.append((code, str(article), 'wrong language control'))
@@ -376,29 +376,25 @@ print('Checked', len(articles), 'articles in', len(languages), 'languages')
 for code in languages:
     page = guides / (code + '.md')
     text = docs.get(page, '')
-    controls = check_controls(page, text, code, 12)
-    if controls:
-        text = text.rstrip().removesuffix(controls[-1])
+    controls = check_controls(page, text, code)
+    if not controls or switches(controls[0], code) != [lang + '.md' for lang in languages]:
+        errors.append((page.name, 'wrong guide language destination'))
     groups = re.split(r'^## (.+)$', text, flags=re.M)
     counts = [len(re.findall(r'^### ', block, re.M)) for block in groups[4::2]]
     if counts != list(sections.values()):
         errors.append((page.name, 'check chapter and topic counts'))
     if len(re.findall(r'\(\.\./NOTICES\.txt#L\d+\)', text)) != 25:
         errors.append((page.name, 'check original notices'))
-    for i, block in enumerate([groups[0], *groups[4::2]]):
-        links = []
-        for row in language_rows(block):
-            for target in switches(row, code):
-                match = re.fullmatch(r'([a-z]+)\.md(#[^)]*)?', target)
-                if match:
-                    links.append((match[1], match[2] or ''))
-        if [lang for lang, _ in links] != list(languages):
-            errors.append((page.name, i, 'missing language switch'))
-        for lang, ref in links:
+    # Chapter-specific links live in one compact index near the top of each guide.
+    chapter_refs = re.findall(r'\[([A-Z]{2})\]\(([a-z]+\.md#[^)]+)\)', groups[0])
+    expected_refs = []
+    for i in range(1, 11):
+        for lang in languages:
             titles = re.findall(r'^## (.+)$', docs.get(guides / (lang + '.md'), ''), re.M)
-            expected = ('#' + slug(titles[i])) if i and i < len(titles) else ''
-            if ref != expected:
-                errors.append((page.name, i, 'wrong chapter in ' + lang))
+            if i < len(titles):
+                expected_refs.append((lang.upper(), lang + '.md#' + slug(titles[i])))
+    if len(chapter_refs) != 80 or chapter_refs != expected_refs:
+        errors.append((page.name, 'check all ten chapters in all eight languages'))
     if re.search(r'\b2027\b', text):
         errors.append((page.name, 'check for a superseded date'))
     if code == 'en':

@@ -364,9 +364,16 @@ Igualdad de acceso. El acceso a la aplicación, sus funciones y las actualizacio
 de tus aportaciones. El apoyo económico no otorga derechos sobre el juego ni atención
 prioritaria, y tampoco garantiza que se añada una función.
 
+Tu suscripción ayuda a financiar este proyecto y los que vengan después. Añado tu alias al
+nivel que elijas. De mayor a menor, los rangos son Mariscal, General, Capitán, Sargento y
+Soldado.
+
 El muro de agradecimientos muestra primero las donaciones puntuales en rublos y después los
 niveles de suscripción de mayor a menor. Amplía el panel para buscar un apodo o ir a un nivel.
 VasyanVC actualiza la lista manualmente. El pago no añade tu apodo de forma automática.
+
+La lista es pública. Elige un alias que quieras compartir. No publiques recibos ni datos de
+pago. Consulta los precios actuales en Boosty.
 
 Si el muro está vacío, aún no hay nombres que mostrar. Si la lista no está disponible,
 comprueba tu conexión y vuelve a la pantalla de inicio. Para ver los cambios pendientes,

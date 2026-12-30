@@ -1,12 +1,19 @@
 # Commentaires sur la documentation
 
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/CONTRIBUTING.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../CONTRIBUTING.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/CONTRIBUTING.md) · **[<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✓](CONTRIBUTING.md)** · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/CONTRIBUTING.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/CONTRIBUTING.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/CONTRIBUTING.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/CONTRIBUTING.md)
+<p align="center">🌐&nbsp; <a href="../ru/CONTRIBUTING.md"><img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../CONTRIBUTING.md"><img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../de/CONTRIBUTING.md"><img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="CONTRIBUTING.md"><img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a>&nbsp;✓</strong> · <a href="../es/CONTRIBUTING.md"><img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../it/CONTRIBUTING.md"><img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../pl/CONTRIBUTING.md"><img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../ja/CONTRIBUTING.md"><img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-<sub>[<picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](README.md#premiers-pas) › [Tous les guides](docs/README.md) › [🛠️ Contribuer](docs/README.md#documentation-de-référence)</sub>
+<p align="center"><sub><a href="README.md#premiers-pas"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tous les guides</a> › <a href="docs/README.md#documentation-de-référence">🛠️ Contribuer</a></sub></p>
 
 [Vue d’ensemble](README.md) · [Historique des tests](CHANGELOG.md)
 
+## Comment participer
+
+📝 [Commentaires sur la documentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml) · 🔒 [Politique de sécurité](SECURITY.md) · 🗺️ [Feuille de route du développement](docs/ROADMAP.md)
+
 Pour signaler une explication manquante, une erreur dans le tableau de compatibilité ou un lien cassé, utilisez « Issues → New issue ». Rédigez votre message en anglais. Recherchez d’abord les signalements existants.
+
+> [!CAUTION]
+> Le formulaire de signalement confidentiel des vulnérabilités de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub est indisponible tant que ce dépôt reste privé. Vous pouvez demander un moyen de contact privé sans dévoiler la faille. [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
 
 Ajoutez un lien vers la section concernée, expliquez le problème et proposez une correction. Pour les questions de compatibilité, indiquez uniquement l’identifiant du titre et la version. Ne joignez ni fichiers du jeu, ni clés, ni micrologiciel, ni profils, ni captures d’écran contenant des données personnelles, ni journaux non expurgés.
 
@@ -44,7 +51,7 @@ Si Actions est indisponible, créez manuellement les étiquettes manquantes à p
 | --- | --- |
 | 📝 **Files changed** | Vérifiez la formulation et la portée des modifications. Pour une liste de contrôle générée automatiquement, examinez à la fois le [générateur](../../.github/setup_cards.py) et son résultat. |
 | 👁️ **Rendu Markdown** | Ouvrez le fichier sur la branche proposée. Dépliez chaque section modifiée et vérifiez que les tableaux, les listes et les blocs de code se terminent aux endroits prévus. |
-| 🔗 **Parcours du lecteur** | Partez de « [Tous les guides](docs/README.md) », suivez le lien modifié et revenez au point de départ par le pied de page. Pour un formulaire de signalement, vérifiez le guide associé et les noms exacts des options. |
+| 🔗 **Parcours du lecteur** | Partez de « [Tous les guides](docs/README.md) », suivez le lien modifié et revenez au point de départ via le lien en haut de page. Pour un formulaire de signalement, vérifiez le guide associé et les noms exacts des options. |
 | 🌐 **Traductions du lanceur** | Repérez la [rubrique correspondante dans « Informations »](docs/Information.md#sections) d’après sa section et son objectif. Vérifiez que les prérequis, avertissements, numéros de version et étapes concordent dans les huit langues. Mettez à jour les huit guides en reprenant les libellés de menu affichés dans chaque langue. |
 
 Si une correction dépend d’un affichage particulier, indiquez la page, la section et la largeur d’écran testées. Évitez de joindre des captures d’écran privées.
@@ -80,8 +87,12 @@ Si le nom du dépôt ou les identifiants des catégories dans les URL changent, 
 
 Utilisez le formulaire de documentation pour proposer des changements de texte ou de liens. Le formulaire de test est réservé aux observations reproductibles de testeurs ayant accès à la version indiquée. Aucun exécutable n’est disponible publiquement. N’incluez aucune donnée personnelle ni donnée du jeu dans vos signalements.
 
+### Soutenir le projet sur Boosty
+
+Le soutien est facultatif. Les abonnements et les dons ponctuels ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel. La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez ni reçus ni données de paiement. Consultez les tarifs en vigueur sur <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+
+[Mur des soutiens](docs/Projects.md#mur-des-soutiens) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
+
 ## Sources et aide de l’IA
 
 Pour tout contenu réutilisé, citez l’auteur et ajoutez des liens vers la source et les conditions d’utilisation. Si vous avez eu recours à l’IA, nommez l’outil, précisez les fichiers concernés et décrivez vos propres vérifications. Indiquez les étapes non testées. Ne communiquez ni requêtes privées, ni identifiants de connexion, ni données du jeu. Consultez les [consignes de contribution](docs/AI.md#contribuer-avec-laide-de-lia).
-
-[<img src="../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../ru/CONTRIBUTING.md) · [<img src="../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../CONTRIBUTING.md) · [<img src="../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../de/CONTRIBUTING.md) · **[<img src="../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✓](CONTRIBUTING.md)** · [<img src="../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../es/CONTRIBUTING.md) · [<img src="../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../it/CONTRIBUTING.md) · [<img src="../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../pl/CONTRIBUTING.md) · [<img src="../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../ja/CONTRIBUTING.md)

@@ -360,10 +360,17 @@ Gleicher Zugang. Der Zugriff auf Anwendung, Funktionen und Updates ist unabhäng
 finanziellen Unterstützung. Ein Beitrag gewährt weder Rechte am Spiel noch bevorzugten Support
 oder eine Zusage, eine Funktion umzusetzen.
 
+Mit einem Abo unterstützt du dieses und künftige Projekte. Ich trage deinen Spitznamen unter
+deiner Abostufe ein. Die Ränge von oben nach unten sind Marschall, General, Hauptmann,
+Feldwebel und Soldat.
+
 Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis
 zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu
 springen. VasyanVC pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem
 Eintrag.
+
+Die Liste ist öffentlich. Wähle einen Spitznamen, den andere sehen dürfen. Veröffentliche
+keine Belege oder Zahlungsdaten. Die aktuellen Preise findest du auf Boosty.
 
 Ist die Ehrentafel leer, liegen noch keine Namen vor. Ist die Liste nicht verfügbar, prüfe
 deine Internetverbindung und kehre zum Startbildschirm zurück. Schließe den vergrößerten

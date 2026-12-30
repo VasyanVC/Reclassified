@@ -1,8 +1,8 @@
 # Informations du lanceur
 
-<sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#premiers-pas) › [Tous les guides](README.md) › Informations</sub>
+<p align="center">🌐&nbsp; <a href="../../ru/docs/Information.md"><img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский</a> · <a href="../../../docs/Information.md"><img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English</a> · <a href="../../de/docs/Information.md"><img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch</a> · <strong><a href="Information.md"><img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français</a>&nbsp;✓</strong> · <a href="../../es/docs/Information.md"><img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español</a> · <a href="../../it/docs/Information.md"><img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano</a> · <a href="../../pl/docs/Information.md"><img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski</a> · <a href="../../ja/docs/Information.md"><img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語</a></p>
 
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · **[<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)
+<p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › ℹ️&nbsp;Informations</sub></p>
 
 📚 [Guide complet](../../../docs/guide/fr.md)
 
@@ -16,9 +16,9 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Sections
 
-[Vue d’ensemble](#vue-densemble-et-premiers-pas) · [Compatibilité](#compatibilité-et-performances) · [Installation](#configuration-et-lancement) · [Paramètres](#paramètres-de-jeu-sur-pc) · [Superposition](#superposition-et-réglages-en-jeu)
+[🚀&nbsp;Vue d’ensemble](#vue-densemble-et-premiers-pas) · [🖥️&nbsp;Compatibilité](#compatibilité-et-performances) · [📦&nbsp;Installation](#configuration-et-lancement) · [🎮&nbsp;Paramètres](#paramètres-de-jeu-sur-pc) · [🎛️&nbsp;Superposition](#superposition-et-réglages-en-jeu)
 
-[Profils](#profil-et-progression) · [Développeur](#mon-travail-sur-le-projet) · [Technologie](#technologie-et-données) · [Droits](#droits-et-conditions) · [Mentions légales](#textes-de-licence-et-mentions-légales)
+[👤&nbsp;Profils](#profil-et-progression) · [🛠️&nbsp;Développeur](#mon-travail-sur-le-projet) · [⚙️&nbsp;Technologie](#technologie-et-données) · [⚖️&nbsp;Droits](#droits-et-conditions) · [📜&nbsp;Mentions légales](#textes-de-licence-et-mentions-légales)
 
 ## Vue d’ensemble et premiers pas
 
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L673)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L680)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L981)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L988)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1107)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1114)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1322)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1329)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1423)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1430)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1718)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1725)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,12 +173,10 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2324)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L2331)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 
 ---
 
 <sub>[↑ Sections](#sections) · [Tous les guides](README.md) · [Signaler une erreur dans la documentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)</sub>
-
-[<img src="../../../docs/marks/ru.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Русский](../../ru/docs/Information.md) · [<img src="../../../docs/marks/gb.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;English](../../../docs/Information.md) · [<img src="../../../docs/marks/de.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Deutsch](../../de/docs/Information.md) · **[<img src="../../../docs/marks/fr.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Français&nbsp;✓](Information.md)** · [<img src="../../../docs/marks/es.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Español](../../es/docs/Information.md) · [<img src="../../../docs/marks/it.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Italiano](../../it/docs/Information.md) · [<img src="../../../docs/marks/pl.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;Polski](../../pl/docs/Information.md) · [<img src="../../../docs/marks/jp.svg" width="18" height="12" align="absmiddle" alt=""/>&nbsp;日本語](../../ja/docs/Information.md)

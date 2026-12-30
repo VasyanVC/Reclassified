@@ -343,9 +343,15 @@ Equal access. Access to the application, features and updates is independent of 
 Contributing does not grant rights to the game, priority support or a guarantee that a feature
 will be added.
 
+Subscriptions help fund this project and future work. I list your nickname under your tier.
+From highest to lowest, the tiers are Marshal, General, Captain, Sergeant and Private.
+
 The supporter board lists one-time donations in rubles first, followed by subscription tiers
 from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
 updates the list manually. Payments do not add names automatically.
+
+The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment
+details private. Check Boosty for current prices.
 
 An empty board means there are no names to show yet. If the list is unavailable, check your
 connection and return to the home screen. Close the enlarged QR code and the expanded board to

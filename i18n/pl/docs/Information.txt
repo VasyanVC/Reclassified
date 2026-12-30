@@ -354,10 +354,16 @@ Równy dostęp. Dostęp do aplikacji, funkcji i aktualizacji nie zależy od wpł
 daje praw do gry ani pierwszeństwa w obsłudze i nie gwarantuje wprowadzenia konkretnej
 funkcji.
 
+Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią
+rangą. Od najwyższej do najniższej są to Marszałek, Generał, Kapitan, Sierżant i Szeregowy.
+
 Na tablicy podziękowań najpierw widać jednorazowe wpłaty w rublach, a następnie poziomy
 subskrypcji od najwyższego do najniższego. Rozwiń tablicę, aby wyszukać pseudonim lub przejść
 do wybranego poziomu. VasyanVC aktualizuje listę ręcznie. Wpłata nie dodaje pseudonimu
 automatycznie.
+
+Lista jest publiczna. Wybierz pseudonim, który chcesz udostępnić. Nie publikuj potwierdzeń
+wpłat ani danych płatniczych. Aktualne ceny znajdziesz na Boosty.
 
 Pusta tablica oznacza, że nie ma jeszcze pseudonimów do wyświetlenia. Jeśli lista jest
 niedostępna, sprawdź połączenie z internetem i wróć na ekran główny. Aby zobaczyć
