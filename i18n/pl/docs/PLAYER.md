@@ -189,6 +189,8 @@ Nazwy układów określają wygląd podpowiedzi. Nie dodają urządzeniu czujnik
 | Klawiatura i mysz | Używane podczas sesji w Operacji 1 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Wykryto w teście w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Sprawdź problem ze sterowaniem](../SUPPORT.md#sprawdzanie-kontrolera) |
 
+> ✅ **Potwierdzone przez twórcę** · Wibracje działały na kontrolerach przetestowanych przez twórcę. Działanie wibracji może się różnić w zależności od producenta, modelu i wersji kontrolera, sterownika oraz sposobu połączenia.
+
 <details><summary>Które funkcje <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense zostały przetestowane?</summary>
 
 Podczas testu w trybie okienkowym 12 grudnia 2026 r. biblioteka <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL zgłosiła obsługę panelu dotykowego, żyroskopu i wibracji w podłączonym kontrolerze <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense. W trybie kontrolera gra otrzymywała zdarzenia ze skryptu.

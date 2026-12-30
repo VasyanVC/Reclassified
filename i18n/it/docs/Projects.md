@@ -247,6 +247,12 @@ Compaiono prima i nomi che iniziano con 0–9, poi quelli che iniziano con A–Z
 
 Aggiorno manualmente l’[elenco pubblico dei sostenitori](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Un pagamento non aggiunge automaticamente un nome. Il launcher consulta l’elenco nella schermata iniziale e può mostrarne una copia in cache offline. Per i dettagli consulta l’[accesso alla rete](TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) e la [risoluzione dei problemi](../SUPPORT.md#bacheca-dei-sostenitori). Non includere dati di pagamento o ricevute nelle segnalazioni pubbliche.
 
+### Chi aggiorna l’elenco
+
+🔐 **VasyanVC** · Chiunque può consultare e scaricare l’elenco. Solo il titolare dell’account dello sviluppatore può modificare l’originale.
+
+Il launcher scarica l’elenco solo dall’indirizzo indicato dallo sviluppatore. Le modifiche a una copia locale non influiscono su ciò che vedono gli altri giocatori. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Elenco ufficiale · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Logo completo](../../../docs/reclassified-wordmark.svg) · [Logo abbreviato](../../../docs/reclassified-app-icon.svg) · [Torna all’inizio](../README.md#primi-passi)
 
 ---

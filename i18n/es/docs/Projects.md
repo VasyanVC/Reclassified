@@ -247,6 +247,12 @@ Primero aparecen los nombres que empiezan por 0–9, después los que empiezan p
 
 Actualizo a mano la [lista pública de colaboradores](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Un pago no añade automáticamente un nombre. El lanzador consulta la lista en la pantalla de inicio y puede mostrar una copia en caché sin conexión. Para más detalles, consulta el [acceso a la red](TECHNOLOGY.md#datos-locales-y-acceso-a-la-red) y la [solución de problemas](../SUPPORT.md#panel-de-colaboradores). No incluyas datos de pago ni recibos en informes públicos.
 
+### Quién actualiza la lista
+
+🔐 **VasyanVC** · Cualquiera puede consultar y descargar la lista. Solo el titular de la cuenta del desarrollador puede editar el original.
+
+El lanzador solo consulta la dirección que ha fijado el desarrollador. Editar una copia local no cambia lo que ven los demás jugadores. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lista oficial · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Logotipo completo](../../../docs/reclassified-wordmark.svg) · [Marca abreviada](../../../docs/reclassified-app-icon.svg) · [Volver al inicio](../README.md#primeros-pasos)
 
 ---

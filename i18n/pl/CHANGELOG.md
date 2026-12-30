@@ -22,7 +22,11 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Wyniki testów
 
-29 grudnia 2026 r. · Launcher dla systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Wersja wewnętrzna 0.0.1
+> **Potwierdzone przez twórcę** · Twórca ukończył wszystkie misje i przeszedł je ponownie. Nie napotkał błędów uniemożliwiających dalszą grę. Wibracje działały na kontrolerach przetestowanych przez twórcę. Gra działała na wszystkich konfiguracjach sprzętowych sprawdzonych przez twórcę. Testy rozgrywki przeprowadzone przez twórcę i pomiary wydajności wykonano osobno.
+
+[Wibracje](docs/ROADMAP.md#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Ponowne przejścia każdej edycji](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej)
+
+**Wyniki w dniu testu** · 29 grudnia 2026 r. · Launcher dla systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Wersja wewnętrzna 0.0.1
 
 | Obszar | Sprawdzono lokalnie | Co jeszcze trzeba sprawdzić |
 | --- | --- | --- |
@@ -43,7 +47,7 @@ W 30 próbach uruchomienia użyto przygotowanych plików lokalnych i osobnych pr
 - **Weryfikacja oprogramowania systemowego** · Launcher ponownie sprawdza wybrany plik przed instalacją. [Weryfikacja oprogramowania systemowego](docs/Installation.md#4-skonfiguruj-oprogramowanie-systemowe) wymaga oryginalnego, niezmodyfikowanego pliku PUP firmy <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Docelowo planujemy obsługę wersji 3.74 i nowszych. Ta kompilacja przyjmuje tylko wersję 3.74.
 - Wydajność układu <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · [Powtórne testy przy zasilaniu sieciowym](docs/Performance.md#powtórne-testy-przy-zasilaniu-sieciowym) dały niejednoznaczne wyniki. W [osobnym teście misji 7](docs/Performance.md#powtarzalność-wyników-w-misji-7) średnia z dwóch ostatnich prób wyniosła 15,53 FPS. W żadnej z nich nie udało się utrzymać 60 FPS.
 
-Prywatna wersja rozwojowa · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Stan testów na 15 grudnia 2026 r.
+**Wyniki w dniu testu** · Prywatna wersja rozwojowa · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Stan testów na 15 grudnia 2026 r.
 
 | Obszar | Co zaobserwowano w wersji testowej | Co pozostaje do sprawdzenia |
 | --- | --- | --- |

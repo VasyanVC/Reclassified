@@ -22,7 +22,11 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 ## Risultati dei test
 
-29 dicembre 2026 · Launcher per <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Build interna 0.0.1
+> **Verificato dallo sviluppatore** · Lo sviluppatore ha completato tutte le missioni e le ha rigiocate senza riscontrare problemi che impedissero di proseguire. La vibrazione ha funzionato sui controller provati dallo sviluppatore. Il gioco ha funzionato su tutte le configurazioni PC provate dallo sviluppatore. Le prove di gioco dello sviluppatore e le misurazioni delle prestazioni sono state eseguite separatamente.
+
+[Vibrazione](docs/ROADMAP.md#5-verificare-la-vibrazione-di-un-controller-fisico) · [Nuove partite complete per edizione](docs/ROADMAP.md#6-completare-il-gioco-per-ogni-regione)
+
+**Risultati alla data del test** · 29 dicembre 2026 · Launcher per <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Build interna 0.0.1
 
 | Ambito | Verifiche locali | Verifiche da completare |
 | --- | --- | --- |
@@ -43,7 +47,7 @@ Le 30 prove di avvio hanno usato file locali già preparati e profili di prova s
 - **Verifiche del firmware** · Il launcher [ricontrolla il file selezionato](docs/Installation.md#4-configura-il-software-di-sistema) prima dell’installazione. Per verificare il software di sistema serve un file PUP ufficiale di <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modificato. L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74.
 - Prestazioni su <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · Le [nuove prove con alimentazione da rete](docs/Performance.md#nuovi-test-con-alimentazione-da-rete) hanno dato risultati contrastanti. In un [test separato della missione 7](docs/Performance.md#ripetibilità-dei-risultati-della-missione-7) la media delle due prove finali è stata di 15,53 FPS. Nessuna delle due ha mantenuto i 60 FPS.
 
-Build di sviluppo privata · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Situazione dei test al 15 dicembre 2026
+**Risultati alla data del test** · Build di sviluppo privata · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Situazione dei test al 15 dicembre 2026
 
 | Ambito | Osservazioni sulla build di prova | Aspetti da verificare |
 | --- | --- | --- |

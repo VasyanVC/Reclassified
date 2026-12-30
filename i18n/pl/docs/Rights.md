@@ -49,6 +49,8 @@ Możesz prywatnie uruchamiać i modyfikować te narzędzia. Rozpowszechniając k
 
 To zezwolenie nie obejmuje tekstu poradnika, tabel danych, szablonów formularzy, logo, grafiki okładkowej ani materiałów podmiotów trzecich. Nie udziela licencji na grę, oprogramowanie systemowe, launcher ani adaptację gry na inną platformę. Komponenty i akcje podmiotów trzecich zachowują własne warunki. Sprawdź [informacje prawne o komponentach](Notices.md).
 
+🔐 **Kto aktualizuje listę** · Zezwolenie na korzystanie z kodu nie daje dostępu do edycji oficjalnej listy wspierających. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **Wkład z pomocą AI.** Odnotuj źródła i opisz istotną pomoc narzędzi. Wygenerowana propozycja nadal wymaga sprawdzenia pochodzenia, poprawności i zgodności licencji. Zobacz informacje o [wykorzystaniu AI](AI.md).
 
 ## Udostępnianie i podawanie autorstwa

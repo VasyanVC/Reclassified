@@ -22,7 +22,11 @@
 
 ## Testergebnisse
 
-29. Dezember 2026 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher · Interne Version 0.0.1
+> **Vom Entwickler bestätigt** · Der Entwickler hat alle Missionen abgeschlossen und erneut gespielt. Dabei traten keine Fehler auf, die den Spielfortschritt blockierten. Auf den vom Entwickler getesteten Controllern funktionierte die Vibration. Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Die Spieltests des Entwicklers und die Leistungsmessungen wurden getrennt durchgeführt.
+
+[Vibration](docs/ROADMAP.md#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen)
+
+**Ergebnisse zum Testzeitpunkt** · 29. Dezember 2026 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher · Interne Version 0.0.1
 
 | Bereich | Lokal geprüft | Ausstehende Prüfungen |
 | --- | --- | --- |
@@ -43,7 +47,7 @@ Für die 30 Startprüfungen wurden vorbereitete lokale Dateien und separate Test
 - **Firmware-Prüfungen** · Vor der Installation prüft der Launcher die ausgewählte Datei erneut. Die [Systemsoftware](docs/Installation.md#4-systemsoftware-einrichten) lässt sich nur mit einer unveränderten offiziellen PUP-Datei von <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony verifizieren. Geplant ist die Unterstützung ab 3.74. Diese Version akzeptiert nur 3.74.
 - <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon-Leistung · Die [Wiederholungstests im Netzbetrieb](docs/Performance.md#wiederholungstests-im-netzbetrieb) ergaben ein gemischtes Bild. Ein [separater Test in Mission 7](docs/Performance.md#reproduzierbarkeit-der-tests-in-mission-7) erreichte über die letzten beiden Durchläufe hinweg im Mittel 15,53 FPS. Keiner der beiden Durchläufe hielt durchgehend 60 FPS.
 
-Private Entwicklungsversion · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Teststand vom 15. Dezember 2026
+**Ergebnisse zum Testzeitpunkt** · Private Entwicklungsversion · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Teststand vom 15. Dezember 2026
 
 | Bereich | Beobachtungen in der Testversion | Offene Fragen |
 | --- | --- | --- |

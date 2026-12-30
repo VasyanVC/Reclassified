@@ -189,6 +189,8 @@ Die Layoutnamen beziehen sich auf die Tastenhinweise. Sie erweitern das Gerät n
 | Tastatur und Maus | In der Testsitzung mit Operation 1 verwendet |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Bei einem <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Test erkannt. [Eingabeproblem prüfen](../SUPPORT.md#controller-überprüfen) |
 
+> ✅ **Vom Entwickler bestätigt** · Auf den vom Entwickler getesteten Controllern funktionierte die Vibration. Je nach Hersteller, Modell, Hardwareversion, Treiber und Verbindungsart kann die Vibration unterschiedlich ausfallen.
+
 <details><summary>Welche <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense-Funktionen wurden getestet?</summary>
 
 Bei einem Test im Fenstermodus am 12. Dezember 2026 meldete <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL für einen angeschlossenen <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense-Controller Unterstützung für Touchpad, Gyroskop und Vibration. Im Controller-Modus lief das Spiel mit skriptgesteuerten Ereignissen.

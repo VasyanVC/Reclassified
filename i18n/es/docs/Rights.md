@@ -49,6 +49,8 @@ Puedes ejecutar y modificar estas herramientas en privado. Al distribuir copias 
 
 Esta autorización excluye los textos de las guías, las tablas de datos, las plantillas de formularios, los logotipos, las portadas y el material de terceros. No otorga ninguna licencia sobre el juego, el firmware, el lanzador ni la adaptación. Los componentes y las acciones de terceros conservan sus propias condiciones. Consulta los [avisos sobre los componentes](Notices.md).
 
+🔐 **Quién actualiza la lista** · El permiso para usar el código no da acceso de escritura a la lista oficial de colaboradores. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lista oficial · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **Aportaciones con ayuda de IA.** Registra las fuentes y describe cualquier ayuda sustancial de las herramientas. Las sugerencias generadas también requieren revisar su procedencia, exactitud y compatibilidad con las licencias. Consulta la declaración sobre el [uso de IA](AI.md).
 
 ## Distribución y atribución

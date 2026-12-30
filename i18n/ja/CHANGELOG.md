@@ -22,7 +22,11 @@
 
 ## テスト結果
 
-2026年12月29日 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャー · 内部テスト版 0.0.1
+> **開発者による確認** · 開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。 開発者がテストしたコントローラーでは振動が正常に作動しました。 開発者は構成の異なる複数の PC でゲームの動作を確認しました。 開発者によるプレイテストと性能測定は別々に実施しました。
+
+[振動](docs/ROADMAP.md#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)
+
+**テスト実施時点の結果** · 2026年12月29日 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャー · 内部テスト版 0.0.1
 
 | 項目 | 手元の環境で確認したこと | 今後の確認事項 |
 | --- | --- | --- |
@@ -43,7 +47,7 @@
 - **ファームウェアの確認** · ランチャーはインストール前に選択したファイルを再確認します。[システムソフトウェアの検証](docs/Installation.md#4-システムソフトウェアを設定する)には、<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP ファイルが必要です。対応目標は 3.74 以降ですが、現行版で使用できるのは 3.74 のみです。
 - <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon での性能 · [AC 電源接続時の再テスト](docs/Performance.md#ac-電源接続時の再テスト)では、結果にばらつきがありました。[別のミッション 7 のテスト](docs/Performance.md#ミッション-7-の測定結果の再現性)では、最後の 2 回を合わせた平均が 15.53 FPS でした。どちらも 60 FPS を維持できませんでした。
 
-非公開の開発版 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · 2026年12月15日時点のテスト結果
+**テスト実施時点の結果** · 非公開の開発版 · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · 2026年12月15日時点のテスト結果
 
 | 項目 | テスト版で確認したこと | 未確認の項目 |
 | --- | --- | --- |

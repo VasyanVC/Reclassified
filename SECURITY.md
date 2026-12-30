@@ -28,6 +28,10 @@ Include the version, affected feature and potential impact. Wait for a private c
 
 Payments take place on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Never share receipts, passwords or verification codes in an issue. Contact the payment provider about charges.
 
+🔐 **Who updates the list** · Anyone can view and download the list. Only the owner of the developer account can edit the original. [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
+The launcher reads the list only from the address set by the developer. Editing a local copy has no effect on other players’ boards.
+
 [Supporter board](docs/Projects.md#supporter-board) · [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate)
 
 [General support](SUPPORT.md)

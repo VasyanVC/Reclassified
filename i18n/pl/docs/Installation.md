@@ -25,7 +25,9 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Wymagania
 
-Planujemy testy na komputerze z 8 GB pamięci RAM. Dotychczasowe testy w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows przeprowadziliśmy na sprzęcie z 16 GB. Nie potwierdziliśmy jeszcze stabilnej pracy przy 8 GB. Pamięć karty graficznej jest liczona osobno.
+Gra działała na wszystkich konfiguracjach sprzętowych sprawdzonych przez twórcę. Komputer użyty do pomiarów wydajności w systemie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows miał 16 GB pamięci RAM.
+
+🔎 **[8 GB RAM](ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram)** · Gra nie była jeszcze testowana na komputerze z 8 GB pamięci RAM. Pamięć karty graficznej jest liczona osobno.
 
 | Pozycja | Obecna konfiguracja testowa |
 | --- | --- |

@@ -33,12 +33,12 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Compatibilité et performances
 
-<sub>🖥️ <a href="../../../docs/guide/fr.md#02-compatibilité-et-performances">02 Compatibilité et performances</a> · [Lire cette section en texte brut](Information.txt#L206)</sub>
+<sub>🖥️ <a href="../../../docs/guide/fr.md#02-compatibilité-et-performances">02 Compatibilité et performances</a> · [Lire cette section en texte brut](Information.txt#L208)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Plateformes et configuration requise](Installation.md#plateformes-et-configuration-requise) | Consulter la version actuelle et les [phases de développement](ROADMAP.md#ordre-des-portages). |
-| [Matériel pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#matériel-pour-windows) | **Version actuelle** · Comparer le PC testé avec 16 Go de RAM à la configuration visée de 8 Go de RAM, qui reste à tester. |
+| [Matériel pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#matériel-pour-windows) | **Version actuelle** · Comparer le PC testé avec 16 Go de RAM à la configuration visée de 8 Go de RAM, qui reste à tester. Le jeu a fonctionné sur les différentes configurations PC testées par le développeur. |
 | [Performances et temps de rendu par image](Installation.md#performances-et-temps-de-rendu-par-image) | Parcourir deux fois le même trajet et repérer les pics de temps de rendu par image. |
 | [Tests <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#tests-linux) | **Prévu** · Examiner la configuration proposée pour le premier test. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS et <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-et-apple-silicon) | **Prévu** · Consulter les objectifs concernant la mémoire et les shaders ainsi que les projets d’intégration de Vita Sync. |
@@ -46,7 +46,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>📦 <a href="../../../docs/guide/fr.md#03-configuration-et-lancement">03 Configuration et lancement</a> · [Lire cette section en texte brut](Information.txt#L343)</sub>
+<sub>📦 <a href="../../../docs/guide/fr.md#03-configuration-et-lancement">03 Configuration et lancement</a> · [Lire cette section en texte brut](Information.txt#L346)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L729)</sub>
+<sub>🎮 <a href="../../../docs/guide/fr.md#04-paramètres-de-jeu-sur-pc">04 Paramètres de jeu sur PC</a> · [Lire cette section en texte brut](Information.txt#L733)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1039)</sub>
+<sub>🎛️ <a href="../../../docs/guide/fr.md#05-superposition-et-réglages-en-jeu">05 Superposition et réglages en jeu</a> · [Lire cette section en texte brut](Information.txt#L1045)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1165)</sub>
+<sub>👤 <a href="../../../docs/guide/fr.md#06-profil-et-progression">06 Profil et progression</a> · [Lire cette section en texte brut](Information.txt#L1171)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1382)</sub>
+<sub>🛠️ <a href="../../../docs/guide/fr.md#07-mon-travail-sur-le-projet">07 Mon travail sur le projet</a> · [Lire cette section en texte brut](Information.txt#L1388)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1483)</sub>
+<sub>⚙️ <a href="../../../docs/guide/fr.md#08-technologie-et-données">08 Technologie et données</a> · [Lire cette section en texte brut](Information.txt#L1489)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1779)</sub>
+<sub>⚖️ <a href="../../../docs/guide/fr.md#09-droits-et-conditions">09 Droits et conditions</a> · [Lire cette section en texte brut](Information.txt#L1786)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2395)</sub>
+<sub>📜 <a href="../../../docs/guide/fr.md#10-textes-de-licence-et-mentions-légales">10 Textes de licence et mentions légales</a> · [Lire cette section en texte brut](Information.txt#L2402)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

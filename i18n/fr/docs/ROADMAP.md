@@ -20,8 +20,8 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 | État | Signification | Aller à une tâche |
 | --- | --- | --- |
-| ✅ **Vérifié** | Les résultats de la vérification indiquée ont été consignés. | [Paquet <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-vérifier-le-paquet-pour-windows-x64) · [Éditions](#2-vérifier-deux-versions-de-chacune-des-quatre-éditions) · [Mesures de performance](#3-comparer-les-résultats-des-tests-de-performances-de-lopération-1) |
-| 🔎 **À vérifier** | Des tests ou une vérification restent nécessaires. | [8 GB RAM](#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) · [Vibrations](#5-tester-les-vibrations-sur-une-manette-physique) · [Nouvelles parties complètes par édition](#6-terminer-le-jeu-pour-chaque-région) · [Vérification avant publication](#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet) |
+| ✅ **Vérifié** | Ces résultats regroupent les contrôles techniques et les essais du développeur. | [Paquet <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-vérifier-le-paquet-pour-windows-x64) · [Éditions](#2-vérifier-deux-versions-de-chacune-des-quatre-éditions) · [Mesures de performance](#3-comparer-les-résultats-des-tests-de-performances-de-lopération-1) <br>[Vibrations](#5-tester-les-vibrations-sur-une-manette-physique) · [Nouvelles parties complètes par édition](#6-terminer-le-jeu-pour-chaque-région) |
+| 🔎 **À vérifier** | Des tests ou une vérification restent nécessaires. | [8 GB RAM](#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) · [Vérification avant publication](#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet) |
 | 🗓️ **Prévu** | Les travaux sont prévus, sans date de sortie fixée. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-évaluer-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-planifier-le-portage-vers-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-évaluer-macos-sur-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-évaluer-la-nintendo-switch-dorigine) |
 
 💭 **À l’étude** · Après la phase consacrée à la <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch, nous pourrions étudier un [portage sur <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#portage-éventuel-sur-wii-u). Aucun travail n’est programmé.
@@ -111,19 +111,19 @@ Refaire le même parcours une fois le cache de shaders prêt. Mesurer le 99e cen
 
 ### 5 Tester les vibrations sur une manette physique
 
-**À vérifier** · Commandes
+**Vérifié** · Commandes
 
-Vérifier la détection, les indications de touches et les vibrations ressenties sur une manette physique.
+Les vibrations fonctionnent sur les manettes testées par le développeur. Les vibrations peuvent varier selon le fabricant, le modèle et la version de la manette, le pilote et le mode de connexion.
 
-[Éléments de preuve et contexte](PLAYER.md#commandes) · [Tâche connexe 1](#1-vérifier-le-paquet-pour-windows-x64)
+[Éléments de preuve et contexte](PLAYER.md#commandes-de-la-version-de-test) · [Tâche connexe 1](#1-vérifier-le-paquet-pour-windows-x64)
 
 ### 6 Terminer le jeu pour chaque région
 
-**À vérifier** · Éditions
+**Vérifié** · Éditions
 
-Le développeur confirme qu’il est possible de terminer la campagne dans les quatre éditions, en version 1.00 comme en version 1.02. Pour chaque essai, noter l’édition, le correctif, l’opération et la reproductibilité du résultat.
+Le développeur a terminé toutes les missions et les a rejouées sans rencontrer de problème bloquant. Le développeur confirme qu’il est possible de terminer la campagne dans les quatre éditions, en version 1.00 comme en version 1.02.
 
-[Éléments de preuve et contexte](Installation.md) · [Tâche connexe 2](#2-vérifier-deux-versions-de-chacune-des-quatre-éditions)
+[Éléments de preuve et contexte](Editions.md#interpréter-les-résultats) · [Tâche connexe 2](#2-vérifier-deux-versions-de-chacune-des-quatre-éditions)
 
 <a name="desktop-ports"></a>
 

@@ -25,7 +25,9 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## Requirements
 
-We plan to test a PC with **8 GB of system RAM**. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows tests to date used 16 GB. Stable performance at 8 GB remains unverified. Video memory is separate.
+The game ran on each of the PC configurations the developer tested. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows benchmark PC had 16 GB of system RAM.
+
+🔎 **[8 GB RAM](ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram)** · The developer hasn’t tested a PC with 8 GB of system RAM yet. Video memory is separate.
 
 | Item | Current development setup |
 | --- | --- |

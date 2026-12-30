@@ -247,6 +247,12 @@ Zuerst erscheinen Namen mit den Anfangszeichen 0–9, dann Namen mit A–Z oder 
 
 Ich aktualisiere die [öffentliche Unterstützerliste](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) von Hand. Eine Zahlung fügt keinen Namen automatisch hinzu. Der Launcher prüft die Liste auf dem Startbildschirm und kann offline eine zwischengespeicherte Kopie anzeigen. Einzelheiten findest du unter „[Netzwerkzugriff](TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff)“ und „[Fehlerbehebung](../SUPPORT.md#ehrentafel)“. Lass Zahlungsdaten und Belege in öffentlichen Meldungen weg.
 
+### Wer die Liste aktualisiert
+
+🔐 **VasyanVC** · Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos kann das Original bearbeiten.
+
+Der Launcher ruft die Liste nur von der vom Entwickler festgelegten Adresse ab. Änderungen an einer lokalen Kopie wirken sich nicht auf die Anzeige bei anderen Spielern aus. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Vollständiger Schriftzug](../../../docs/reclassified-wordmark.svg) · [Kurzlogo](../../../docs/reclassified-app-icon.svg) · [Zurück zum Start](../README.md#erste-schritte)
 
 ---

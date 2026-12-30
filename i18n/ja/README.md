@@ -39,6 +39,8 @@
 
 [支援者の公開リスト](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)は私が手動で更新しています。支払い後に名前が自動で追加されることはありません。ランチャーはホーム画面で一覧を確認し、オフラインではキャッシュを表示できます。詳しくは[ネットワークアクセス](docs/TECHNOLOGY.md#ローカルデータとネットワークアクセス)と[トラブルシューティング](SUPPORT.md#支援者一覧)を参照してください。公開の報告に決済情報や領収書を含めないでください。
 
+🔐 **一覧の更新権限** · 一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。
+
 🎖️ [支援者一覧](docs/Projects.md#支援者一覧) · 🔒 [セキュリティポリシー](SECURITY.md)
 
 </details>
@@ -97,9 +99,9 @@
 
 | 項目 | できること |
 | --- | --- |
-| ✅ **[キャンペーン](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)** | 全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。 |
+| ✅ **[キャンペーン](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)** | 全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。 開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。 |
 | ✅ **[ゲームモード](docs/PLAYER.md#hudエディタ)** | オフラインの 3 つのモードすべてでプレイできます。「作戦」「タイムトライアル」「敵部隊」から選べます。 |
-| ✅ **[操作](docs/PLAYER.md#操作)** | キーボードとマウス、またはコントローラーでプレイできます。オリジナル版でタッチスクリーンや背面タッチパッドを使っていた操作も、キーやボタンに割り当て直せます。 |
+| ✅ **[操作](docs/PLAYER.md#操作)** | キーボードとマウス、またはコントローラーでプレイできます。オリジナル版でタッチスクリーンや背面タッチパッドを使っていた操作も、キーやボタンに割り当て直せます。 開発者がテストしたコントローラーでは振動が正常に作動しました。 |
 | ✅ **[3D グラフィック](docs/PLAYER.md#グラフィックとパフォーマンス)** | 描画解像度、影、テクスチャフィルタリングを変更できます。バージョン 1.02 ではテクスチャとモデルの精細度も調整できます。 |
 | ✅ **[サウンドと HUD](../../docs/guide/ja.md#音声の試聴と同期)** | ボイス、効果音、音楽の音量を個別に調整できます。モードごとに HUD の表示を確認し、好みのレイアウトを保存できます。 |
 | ✅ **[練習とチート](../../docs/guide/ja.md#チートトレーニング進行状況の変化)** | バージョン 1.02 では 8 種類の戦闘用チートが使えます。個別テストで [8 種類のうち 7 種類の効果](docs/Feedback.md#既知の制限と未検証の項目)を確認しました。戦闘中に味方を保護する効果は未確認です。 |
@@ -123,7 +125,7 @@
 
 | プラットフォーム | 状況 | テスト結果と計画 |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>現在</sub> | 内部テスト版 | [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 でのテスト](docs/Performance.md#作戦-1)にはメモリ 16 GB の PC を使用しました。[メモリ 8 GB でのテスト](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)はまだ実施していません。 |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>現在</sub> | 内部テスト版 | 開発者は構成の異なる複数の PC でゲームの動作を確認しました。 [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 でのテスト](docs/Performance.md#作戦-1)にはメモリ 16 GB の PC を使用しました。[メモリ 8 GB でのテスト](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)はまだ実施していません。 |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>第1段階</sub> | 計画中 | まずは [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS と <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan の組み合わせ](docs/ROADMAP.md#7-linux-x86-64-での動作を評価する)でテストする予定です。並行して Mod への対応も進める計画です。 |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>第1段階</sub> | 計画中 | <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版の開発や Mod への対応と並行して進める予定です。[対応端末](docs/ROADMAP.md#11-android-への移植を計画する)はまだ確定していません。 |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>第2段階</sub> | 計画中 | 次の段階では macOS への移植と Vita Sync との連携を進める予定です。[<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon と <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal の組み合わせ](docs/ROADMAP.md#8-apple-silicon-搭載機で-macos-版を評価する)でテストします。 |
@@ -147,8 +149,8 @@
 
 ### 結果と今後の検証
 
-✅ **検証済み** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](docs/ROADMAP.md#1-windows-x64-版のパッケージを検証する) · [エディション](docs/ROADMAP.md#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](docs/ROADMAP.md#3-作戦-1-のベンチマーク結果を比較する)<br>
-🔎 **要検証** · [8 GB RAM](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する) · [振動](docs/ROADMAP.md#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする) · [リリース前の確認](docs/ROADMAP.md#10-配布権とパッケージの内容を確認する)<br>
+✅ **検証済み** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](docs/ROADMAP.md#1-windows-x64-版のパッケージを検証する) · [エディション](docs/ROADMAP.md#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](docs/ROADMAP.md#3-作戦-1-のベンチマーク結果を比較する) · [振動](docs/ROADMAP.md#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)<br>
+🔎 **要検証** · [8 GB RAM](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する) · [リリース前の確認](docs/ROADMAP.md#10-配布権とパッケージの内容を確認する)<br>
 🛠️ **協力するには** · [プロジェクトボード](https://github.com/users/VasyanVC/projects/1/views/2) · [貢献する](CONTRIBUTING.md) · [ドキュメントへの意見](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### エディションの選択

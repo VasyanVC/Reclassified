@@ -22,7 +22,11 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 ## Résultats des tests
 
-29 décembre 2026 · Lanceur <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Version interne 0.0.1
+> **Vérifié par le développeur** · Le développeur a terminé toutes les missions et les a rejouées sans rencontrer de problème bloquant. Les vibrations fonctionnent sur les manettes testées par le développeur. Le jeu a fonctionné sur les différentes configurations PC testées par le développeur. Les essais du développeur et les mesures de performances ont été réalisés séparément.
+
+[Vibrations](docs/ROADMAP.md#5-tester-les-vibrations-sur-une-manette-physique) · [Nouvelles parties complètes par édition](docs/ROADMAP.md#6-terminer-le-jeu-pour-chaque-région)
+
+**Résultats à la date du test** · 29 décembre 2026 · Lanceur <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows · Version interne 0.0.1
 
 | Domaine | Vérifié localement | Vérifications à effectuer |
 | --- | --- | --- |
@@ -43,7 +47,7 @@ Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et
 - **Vérification du micrologiciel** · Le lanceur vérifie à nouveau le fichier sélectionné avant l’installation. La [vérification du logiciel système](docs/Installation.md#4-configurer-le-logiciel-système) exige un fichier PUP officiel de <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. Le projet vise la version 3.74 ou ultérieure. Cette version du lanceur n’accepte que la 3.74.
 - Performances <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · Les [nouveaux tests sur secteur](docs/Performance.md#nouveaux-tests-sur-secteur) ont donné des résultats mitigés. Lors d’un [essai distinct de la mission 7](docs/Performance.md#reproductibilité-des-tests-de-la-mission-7), les deux derniers passages ont atteint une moyenne de 15,53 FPS. Aucun n’a maintenu 60 FPS.
 
-Version de développement privée · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Bilan des tests du 15 décembre 2026
+**Résultats à la date du test** · Version de développement privée · <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Bilan des tests du 15 décembre 2026
 
 | Domaine | Observations sur la version de test | Points restant à vérifier |
 | --- | --- | --- |

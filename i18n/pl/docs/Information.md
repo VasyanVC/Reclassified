@@ -33,12 +33,12 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Zgodność i wydajność
 
-<sub>🖥️ <a href="../../../docs/guide/pl.md#02-zgodność-i-wydajność">02 Zgodność i wydajność</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L194)</sub>
+<sub>🖥️ <a href="../../../docs/guide/pl.md#02-zgodność-i-wydajność">02 Zgodność i wydajność</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L196)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
 | [Platformy i wymagania](Installation.md#platformy-i-wymagania) | Sprawdź obecną wersję i [etapy rozwoju](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy). |
-| [Sprzęt dla <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#sprzęt-dla-windows) | **Obecna wersja** · Porównaj przetestowany komputer z 16 GB RAM z planowaną konfiguracją z 8 GB RAM, której jeszcze nie sprawdzono. |
+| [Sprzęt dla <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#sprzęt-dla-windows) | **Obecna wersja** · Porównaj przetestowany komputer z 16 GB RAM z planowaną konfiguracją z 8 GB RAM, której jeszcze nie sprawdzono. Gra działała na wszystkich konfiguracjach sprzętowych sprawdzonych przez twórcę. |
 | [Wydajność i czas klatki](Installation.md#wydajność-i-czas-klatki) | Pokonaj tę samą trasę dwa razy i sprawdź, czy czas klatki gwałtownie rośnie. |
 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Plan testów na Linuksie](Installation.md#plan-testów-na-linuksie) | **W planach** · Sprawdź konfigurację zaproponowaną do pierwszego testu. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS i <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-i-apple-silicon) | **W planach** · Sprawdź założenia dotyczące pamięci i shaderów oraz plany integracji z Vita Sync. |
@@ -46,7 +46,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Konfiguracja i uruchomienie
 
-<sub>📦 <a href="../../../docs/guide/pl.md#03-konfiguracja-i-uruchomienie">03 Konfiguracja i uruchomienie</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L330)</sub>
+<sub>📦 <a href="../../../docs/guide/pl.md#03-konfiguracja-i-uruchomienie">03 Konfiguracja i uruchomienie</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L334)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L696)</sub>
+<sub>🎮 <a href="../../../docs/guide/pl.md#04-ustawienia-gry-na-pc">04 Ustawienia gry na PC</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L701)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L992)</sub>
+<sub>🎛️ <a href="../../../docs/guide/pl.md#05-nakładka-i-ustawienia-w-grze">05 Nakładka i ustawienia w grze</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L998)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1104)</sub>
+<sub>👤 <a href="../../../docs/guide/pl.md#06-profil-i-postępy">06 Profil i postępy</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1110)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1304)</sub>
+<sub>🛠️ <a href="../../../docs/guide/pl.md#07-moja-praca-nad-projektem">07 Moja praca nad projektem</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1310)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1400)</sub>
+<sub>⚙️ <a href="../../../docs/guide/pl.md#08-technologia-i-dane">08 Technologia i dane</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1406)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1687)</sub>
+<sub>⚖️ <a href="../../../docs/guide/pl.md#09-prawa-i-warunki">09 Prawa i warunki</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1695)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2264)</sub>
+<sub>📜 <a href="../../../docs/guide/pl.md#10-teksty-licencji-i-wymagane-informacje">10 Teksty licencji i wymagane informacje</a> · [Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2272)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

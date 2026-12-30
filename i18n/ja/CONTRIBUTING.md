@@ -101,6 +101,8 @@ python3 -I .github/setup_cards.py --check
 
 支援は任意です。[月額支援](https://boosty.to/vasyanvc)や[単発の寄付](https://boosty.to/vasyanvc/donate)の有無にかかわらず、利用できる機能、更新、ビルドは同じです。 一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金は<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyでご確認ください。
 
+🔐 **一覧の更新権限** · 一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。 [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;公式の一覧 · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [支援者一覧](docs/Projects.md#支援者一覧) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) · [支払い時の注意](SECURITY.md#支払い時の注意)
 
 ## 情報源と AI による支援

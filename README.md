@@ -39,6 +39,8 @@
 
 I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](docs/TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
 
+🔐 **Who updates the list** · Anyone can view and download the list. Only the owner of the developer account can edit the original.
+
 🎖️ [Supporter board](docs/Projects.md#supporter-board) · 🔒 [Security policy](SECURITY.md)
 
 </details>
@@ -97,9 +99,9 @@ The developer reports the following results on the current <picture><img src="do
 
 | Feature | What works |
 | --- | --- |
-| ✅ **[Campaign](docs/ROADMAP.md#6-complete-playthroughs-by-region)** | You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02. |
+| ✅ **[Campaign](docs/ROADMAP.md#6-complete-playthroughs-by-region)** | You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02. The developer completed every mission and tested replays without encountering any issues that blocked progress. |
 | ✅ **[Game modes](docs/PLAYER.md#hud-editor)** | All three offline modes are playable. Choose Operations, Time Trials or Hostiles. |
-| ✅ **[Controls](docs/PLAYER.md#controls)** | Play with a keyboard and mouse or a controller. You can remap actions that used the touchscreen or rear touch pad. |
+| ✅ **[Controls](docs/PLAYER.md#controls)** | Play with a keyboard and mouse or a controller. You can remap actions that used the touchscreen or rear touch pad. Vibration worked on the controllers the developer tested. |
 | ✅ **[3D graphics](docs/PLAYER.md#graphics-and-performance)** | You can change the render resolution, shadows and texture filtering. Version 1.02 also supports texture and model detail settings. |
 | ✅ **[Audio and HUD](docs/guide/en.md#audio-samples-and-synchronization)** | Mix voices, effects and music separately. Preview the HUD in different modes and save your own layout. |
 | ✅ **[Practice and cheats](docs/guide/en.md#cheats-training-and-progress-changes)** | Version 1.02 offers eight combat modifiers. Separate tests confirmed [seven of the eight effects](docs/Feedback.md#known-limits-and-test-gaps). Ally protection still needs verification in combat. |
@@ -123,7 +125,7 @@ The developer reports the following results on the current <picture><img src="do
 
 | Platform | Status | Test results and plans |
 | --- | --- | --- |
-| <picture><img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Now</sub> | Internal build | [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| <picture><img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Now</sub> | Internal build | The game ran on each of the PC configurations the developer tested. [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
 | <picture><img src="docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Phase 1</sub> | Planned | [<picture><img src="docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS with <picture><img src="docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) will be the first configuration tested. Work on mods is planned in parallel. |
 | <picture><img src="docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Phase 1</sub> | Planned | We plan to develop the Android port alongside <picture><img src="docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and mods. [Device support](docs/ROADMAP.md#11-plan-the-android-port) is unconfirmed. |
 | <picture><img src="docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Phase 2</sub> | Planned | We plan to integrate Vita Sync as we develop the macOS port. We’ll test [<picture><img src="docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon with <picture><img src="docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon). |
@@ -147,8 +149,8 @@ The developer reports the following results on the current <picture><img src="do
 
 ### Results and next checks
 
-✅ **Verified** · [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](docs/ROADMAP.md#1-verify-the-windows-x64-package) · [Editions](docs/ROADMAP.md#2-check-four-editions-at-two-versions) · [Benchmarks](docs/ROADMAP.md#3-compare-operation-1-benchmarks)<br>
-🔎 **To verify** · [8 GB RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](docs/ROADMAP.md#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](docs/ROADMAP.md#6-complete-playthroughs-by-region) · [Release review](docs/ROADMAP.md#10-review-distribution-rights-and-package-contents)<br>
+✅ **Verified** · [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](docs/ROADMAP.md#1-verify-the-windows-x64-package) · [Editions](docs/ROADMAP.md#2-check-four-editions-at-two-versions) · [Benchmarks](docs/ROADMAP.md#3-compare-operation-1-benchmarks) · [Vibration](docs/ROADMAP.md#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](docs/ROADMAP.md#6-complete-playthroughs-by-region)<br>
+🔎 **To verify** · [8 GB RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) · [Release review](docs/ROADMAP.md#10-review-distribution-rights-and-package-contents)<br>
 🛠️ **How to help** · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Contribute](CONTRIBUTING.md) · [Documentation feedback](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Choose your edition

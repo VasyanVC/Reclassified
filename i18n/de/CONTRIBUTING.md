@@ -101,6 +101,8 @@ Verwende für Änderungen an Texten und Links das Dokumentationsformular. Das Te
 
 Die Unterstützung ist freiwillig. [Abos](https://boosty.to/vasyanvc) und [einmalige Spenden](https://boosty.to/vasyanvc/donate) haben keinen Einfluss auf den Zugang zu Funktionen, Updates oder Builds. Die Liste ist öffentlich. Wähle einen Spitznamen, den andere sehen dürfen. Veröffentliche keine Belege oder Zahlungsdaten. Die aktuellen Preise findest du auf <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 
+🔐 **Wer die Liste aktualisiert** · Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos kann das Original bearbeiten. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Ehrentafel](docs/Projects.md#ehrentafel) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate) · [Sicher bezahlen](SECURITY.md#sicher-bezahlen)
 
 ## Quellen und Unterstützung durch KI

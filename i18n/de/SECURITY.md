@@ -28,6 +28,10 @@ Nenne die Version, die betroffene Funktion und mögliche Auswirkungen. Teile ver
 
 Zahlungen laufen über <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Veröffentliche in einer Meldung niemals Belege, Passwörter oder Bestätigungscodes. Wende dich bei Fragen zu Abbuchungen an den Zahlungsdienstleister.
 
+🔐 **Wer die Liste aktualisiert** · Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos kann das Original bearbeiten. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
+Der Launcher ruft die Liste nur von der vom Entwickler festgelegten Adresse ab. Änderungen an einer lokalen Kopie wirken sich nicht auf die Anzeige bei anderen Spielern aus.
+
 [Ehrentafel](docs/Projects.md#ehrentafel) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate)
 
 [Allgemeine Hilfe](SUPPORT.md)

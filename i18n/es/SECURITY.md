@@ -28,6 +28,10 @@ Indica la versión, la función afectada y el posible impacto. Espera a contar c
 
 Los pagos se realizan en <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Nunca compartas recibos, contraseñas ni códigos de verificación en una incidencia. Si tienes dudas sobre un cargo, contacta con el proveedor de pagos.
 
+🔐 **Quién actualiza la lista** · Cualquiera puede consultar y descargar la lista. Solo el titular de la cuenta del desarrollador puede editar el original. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lista oficial · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
+El lanzador solo consulta la dirección que ha fijado el desarrollador. Editar una copia local no cambia lo que ven los demás jugadores.
+
 [Panel de colaboradores](docs/Projects.md#panel-de-colaboradores) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate)
 
 [Asistencia general](SUPPORT.md)

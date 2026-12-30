@@ -189,6 +189,8 @@ Layout names describe the prompts. They cannot add sensors or vibration to a dev
 | Keyboard and mouse | Used during the Operation 1 session |
 | <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Detected in a <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows test. [Check an input problem](../SUPPORT.md#controller-checks) |
 
+> ✅ **Verified by the developer** · Vibration worked on the controllers the developer tested. Vibration can vary by manufacturer, controller model and revision, driver, and connection type.
+
 <details><summary>Which <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense features were tested?</summary>
 
 During a test in windowed mode on December 12, 2026, <picture><img src="marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL reported support for the touchpad, gyroscope, and vibration on a connected <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense controller. The game used scripted events in controller mode.

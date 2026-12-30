@@ -25,7 +25,9 @@
 
 ## Anforderungen
 
-Wir planen einen Test auf einem PC mit 8 GB Arbeitsspeicher. Die bisherigen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Tests liefen mit 16 GB. Eine stabile Leistung mit 8 GB ist noch nicht bestätigt. Der Videospeicher zählt separat.
+Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Der Test-PC für die Leistungsmessungen unter <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows hatte 16 GB Arbeitsspeicher.
+
+🔎 **[8 GB RAM](ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen)** · Ein PC mit 8 GB Arbeitsspeicher wurde noch nicht getestet. Der Grafikspeicher zählt separat.
 
 | Komponente | Aktuelle Entwicklungsumgebung |
 | --- | --- |

@@ -20,8 +20,8 @@
 
 | 状況 | 意味 | タスクに移動 |
 | --- | --- | --- |
-| ✅ **検証済み** | 該当するテストの結果を記録済みです。 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](#1-windows-x64-版のパッケージを検証する) · [エディション](#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](#3-作戦-1-のベンチマーク結果を比較する) |
-| 🔎 **要検証** | 今後、テストまたはレビューが必要です。 | [8 GB RAM](#4-メモリ-8-gb-の-pc-で性能を測定する) · [振動](#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](#6-地域版ごとに最後まで通してプレイする) · [リリース前の確認](#10-配布権とパッケージの内容を確認する) |
+| ✅ **検証済み** | 技術的な検証と開発者による実機テストの結果です。 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](#1-windows-x64-版のパッケージを検証する) · [エディション](#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](#3-作戦-1-のベンチマーク結果を比較する) <br>[振動](#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](#6-地域版ごとに最後まで通してプレイする) |
+| 🔎 **要検証** | 今後、テストまたはレビューが必要です。 | [8 GB RAM](#4-メモリ-8-gb-の-pc-で性能を測定する) · [リリース前の確認](#10-配布権とパッケージの内容を確認する) |
 | 🗓️ **計画中** | 開発を予定しています。リリース日は未定です。 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-linux-x86-64-での動作を評価する) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-android-への移植を計画する) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-apple-silicon-搭載機で-macos-版を評価する) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-初代-nintendo-switch-への移植の可能性を評価する) |
 
 💭 **未定** · <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版の開発後に [<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U への移植](#wii-u-への移植の可能性)を検討する可能性があります。現時点で作業予定はありません。
@@ -111,19 +111,19 @@ flowchart TD
 
 ### 5 実機のコントローラーで振動をテストする
 
-**要検証** · 操作
+**検証済み** · 操作
 
-実機でコントローラーの認識、ボタンの操作ガイド、フィードバックを確認します。
+開発者がテストしたコントローラーでは振動が正常に作動しました。 振動の動作はメーカー、機種、ハードウェアのリビジョン、ドライバー、接続方法によって異なります。
 
-[根拠と背景](PLAYER.md#操作) · [関連タスク 1](#1-windows-x64-版のパッケージを検証する)
+[根拠と背景](PLAYER.md#テスト版の操作方法) · [関連タスク 1](#1-windows-x64-版のパッケージを検証する)
 
 ### 6 地域版ごとに最後まで通してプレイする
 
-**要検証** · エディション
+**検証済み** · エディション
 
-開発者は全 4 エディションのバージョン 1.00 と 1.02 の両方でキャンペーンをクリアできることを確認しています。 各回のエディション、パッチ、作戦、結果の再現性を記録します。
+開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。 開発者は全 4 エディションのバージョン 1.00 と 1.02 の両方でキャンペーンをクリアできることを確認しています。
 
-[根拠と背景](Installation.md) · [関連タスク 2](#2-各-2-バージョン全-4-エディションを検証する)
+[根拠と背景](Editions.md#結果の読み方) · [関連タスク 2](#2-各-2-バージョン全-4-エディションを検証する)
 
 <a name="desktop-ports"></a>
 

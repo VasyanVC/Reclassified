@@ -49,6 +49,8 @@ Puoi eseguire e modificare questi strumenti in privato. Quando distribuisci copi
 
 Questa concessione esclude testi delle guide, tabelle di dati, modelli dei moduli, loghi, immagini di copertina e materiali di terze parti. Non concede licenze sul gioco, sul firmware, sul launcher o sul porting. I componenti e le azioni di terze parti conservano le proprie condizioni. Consulta gli [avvisi sui componenti](Notices.md).
 
+🔐 **Chi aggiorna l’elenco** · Il permesso di usare il codice non dà accesso in scrittura all’elenco ufficiale dei sostenitori. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Elenco ufficiale · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **Contributi con l’aiuto dell’IA.** Documenta le fonti e descrivi l’eventuale assistenza sostanziale ricevuta dagli strumenti. Anche per una proposta generata occorre verificare la provenienza, l’accuratezza e la compatibilità delle licenze. Consulta la dichiarazione sull’[uso dell’IA](AI.md).
 
 ## Condivisione e attribuzione

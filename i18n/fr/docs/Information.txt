@@ -134,11 +134,13 @@ directement par des codes de triche sont enregistrés dans le profil sélectionn
 
 Jeu hors ligne. Les trois modes hors ligne sont jouables. Choisissez Opérations,
 Contre-la-montre ou Hostiles. Vous pouvez terminer la campagne de la première à la dernière
-opération dans les quatre éditions, en version 1.00 comme en version 1.02.
+opération dans les quatre éditions, en version 1.00 comme en version 1.02. Le développeur a
+terminé toutes les missions et les a rejouées sans rencontrer de problème bloquant.
 
 Configuration de la manette. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
 (Nintendo). Avant de jouer, vérifiez l’affectation des touches et la réponse des sticks. La
-visée gyroscopique et les vibrations dépendent de la manette et du pilote.
+visée gyroscopique et les vibrations dépendent de la manette et du pilote. Les vibrations
+fonctionnent sur les manettes testées par le développeur.
 
 Signaler un problème. Choisissez le formulaire adapté sur GitHub. Indiquez la version du
 lanceur, l’identifiant du titre, la version du jeu et les étapes pour reproduire le problème.
@@ -253,8 +255,9 @@ Windows 11 x64 est recommandé. La compatibilité avec Windows 10 x64 vise la ve
 Vérifiez le pilote Vulkan et Microsoft Edge WebView2 Runtime. Si le menu s’ouvre, l’interface
 du lanceur fonctionne. Vérifiez séparément le rendu du jeu.
 
-Nous prévoyons des essais avec 8 Go de RAM. La stabilité des performances avec cette capacité
-reste à vérifier. La mémoire vidéo est comptée séparément.
+Le jeu a fonctionné sur les différentes configurations PC testées par le développeur. Aucun
+test n’a encore été réalisé sur un PC doté de 8 Go de mémoire vive. La mémoire vidéo est
+comptée séparément.
 
 Le portable de test du projet utilise Windows 11 Pro, un AMD Ryzen 5 7535HS, 16 Go de RAM et
 un NVIDIA GeForce RTX 4060 Laptop GPU avec 8 Go de mémoire vidéo.
@@ -419,7 +422,8 @@ Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux
 d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder
 à un niveau. VasyanVC met la liste à jour manuellement. Un paiement n’ajoute pas
-automatiquement votre pseudo.
+automatiquement votre pseudo. Tout le monde peut consulter et télécharger la liste. Seul le
+titulaire du compte du développeur peut modifier l’original.
 Abonnement mensuel  ·  https://boosty.to/vasyanvc
 Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
@@ -931,7 +935,9 @@ peut pas compenser l’absence de données des capteurs.
 
 Retour par vibrations. L’activation et l’intensité des vibrations s’appliquent aux événements
 en jeu local. Les moteurs et les effets pris en charge varient selon la manette. En l’absence
-de réaction, vérifiez la manette sélectionnée et le réglage des vibrations.
+de réaction, vérifiez la manette sélectionnée et le réglage des vibrations. Les vibrations
+peuvent varier selon le fabricant, le modèle et la version de la manette, le pilote et le mode
+de connexion.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1753,7 +1759,8 @@ Gist. Tant que cet écran est visible, il la vérifie environ toutes les heures 
 rétablissement de la connexion. La dernière copie valide reste sur ce PC. La requête ne
 contient aucune donnée de profil. Vous pouvez jouer sans la liste. En cas d’échec, le lanceur
 réessaie au bout d’une minute. Si le problème persiste, le délai augmente progressivement
-jusqu’à 15 minutes.
+jusqu’à 15 minutes. Le lanceur ne consulte la liste qu’à l’adresse définie par le développeur.
+Modifier une copie locale ne change rien pour les autres joueurs.
 
 Recherche de nouvelles versions. Si le paquet indique un dépôt de publication, le lanceur peut
 interroger api.github.com au démarrage pour connaître la dernière version. La comparaison se

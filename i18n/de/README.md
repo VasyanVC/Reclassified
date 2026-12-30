@@ -39,6 +39,8 @@ Mit einem [Abo](https://boosty.to/vasyanvc) unterstützt du dieses und künftige
 
 Ich aktualisiere die [öffentliche Unterstützerliste](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) von Hand. Eine Zahlung fügt keinen Namen automatisch hinzu. Der Launcher prüft die Liste auf dem Startbildschirm und kann offline eine zwischengespeicherte Kopie anzeigen. Einzelheiten findest du unter „[Netzwerkzugriff](docs/TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff)“ und „[Fehlerbehebung](SUPPORT.md#ehrentafel)“. Lass Zahlungsdaten und Belege in öffentlichen Meldungen weg.
 
+🔐 **Wer die Liste aktualisiert** · Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos kann das Original bearbeiten.
+
 🎖️ [Ehrentafel](docs/Projects.md#ehrentafel) · 🔒 [Sicherheitsrichtlinie](SECURITY.md)
 
 </details>
@@ -97,9 +99,9 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 
 | Funktion | Was funktioniert |
 | --- | --- |
-| ✅ **[Kampagne](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen)** | In allen vier Editionen kannst du die Kampagne mit Version 1.00 und 1.02 von der ersten bis zur letzten Operation durchspielen. |
+| ✅ **[Kampagne](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen)** | In allen vier Editionen kannst du die Kampagne mit Version 1.00 und 1.02 von der ersten bis zur letzten Operation durchspielen. Der Entwickler hat alle Missionen abgeschlossen und erneut gespielt. Dabei traten keine Fehler auf, die den Spielfortschritt blockierten. |
 | ✅ **[Spielmodi](docs/PLAYER.md#hud-editor)** | Alle drei Offline-Modi sind spielbar. Wähle zwischen „Operationen“, „Zeitprüfungen“ und „Feinde“. |
-| ✅ **[Steuerung](docs/PLAYER.md#steuerung)** | Spiele mit Tastatur und Maus oder mit einem Controller. Aktionen, für die du ursprünglich den Touchscreen oder das rückseitige Touchpad benutzt hast, kannst du neu belegen. |
+| ✅ **[Steuerung](docs/PLAYER.md#steuerung)** | Spiele mit Tastatur und Maus oder mit einem Controller. Aktionen, für die du ursprünglich den Touchscreen oder das rückseitige Touchpad benutzt hast, kannst du neu belegen. Auf den vom Entwickler getesteten Controllern funktionierte die Vibration. |
 | ✅ **[3D-Grafik](docs/PLAYER.md#grafik-und-leistung)** | Du kannst die Renderauflösung, die Schatten und die Texturfilterung anpassen. In Version 1.02 kannst du auch die Detailstufen für Texturen und Modelle einstellen. |
 | ✅ **[Audio und HUD](../../docs/guide/de.md#audio-samples-und-synchronisation)** | Regle Stimmen, Effekte und Musik getrennt. Prüfe das HUD in der Vorschau für verschiedene Modi und speichere dein eigenes Layout. |
 | ✅ **[Training und Cheats](../../docs/guide/de.md#cheats-training-und-änderungen-am-spielfortschritt)** | Version 1.02 bietet acht Kampfmodifikatoren. Separate Tests bestätigten [sieben der acht Effekte](docs/Feedback.md#bekannte-einschränkungen-und-testlücken). Der Schutz von Verbündeten muss im Kampf noch überprüft werden. |
@@ -123,7 +125,7 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 
 | Plattform | Status | Testergebnisse und Pläne |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Aktuell</sub> | Interner Build | Die [Tests unter <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operation-1) liefen auf einem PC mit 16 GB RAM. [Tests mit 8 GB](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) stehen noch aus. |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Aktuell</sub> | Interner Build | Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Die [Tests unter <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operation-1) liefen auf einem PC mit 16 GB RAM. [Tests mit 8 GB](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) stehen noch aus. |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Phase 1</sub> | Geplant | Als erstes Testsystem ist [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS mit <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-linux-x86-64-evaluieren) vorgesehen. Parallel dazu ist die Unterstützung für Mods geplant. |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Phase 1</sub> | Geplant | Die Portierung ist parallel zur <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux-Version und zur Entwicklung von Mods geplant. Welche [Geräte unterstützt werden](docs/ROADMAP.md#11-portierung-auf-android-planen), steht noch nicht fest. |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Phase 2</sub> | Geplant | Die nächste Phase umfasst auch Vita Sync. Wir werden [<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon mit <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-macos-auf-apple-silicon-evaluieren) testen. |
@@ -147,8 +149,8 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 
 ### Ergebnisse und nächste Tests
 
-✅ **Geprüft** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Paket](docs/ROADMAP.md#1-paket-für-windows-x64-überprüfen) · [Editionen](docs/ROADMAP.md#2-vier-editionen-in-je-zwei-versionen-prüfen) · [Leistungstests](docs/ROADMAP.md#3-benchmarks-für-operation-1-vergleichen)<br>
-🔎 **Noch zu prüfen** · [8 GB RAM](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Vibration](docs/ROADMAP.md#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen) · [Prüfung vor der Veröffentlichung](docs/ROADMAP.md#10-vertriebsrechte-und-paketinhalt-prüfen)<br>
+✅ **Geprüft** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Paket](docs/ROADMAP.md#1-paket-für-windows-x64-überprüfen) · [Editionen](docs/ROADMAP.md#2-vier-editionen-in-je-zwei-versionen-prüfen) · [Leistungstests](docs/ROADMAP.md#3-benchmarks-für-operation-1-vergleichen) · [Vibration](docs/ROADMAP.md#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen)<br>
+🔎 **Noch zu prüfen** · [8 GB RAM](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Prüfung vor der Veröffentlichung](docs/ROADMAP.md#10-vertriebsrechte-und-paketinhalt-prüfen)<br>
 🛠️ **So kannst du helfen** · [Projektboard](https://github.com/users/VasyanVC/projects/1/views/2) · [Mitwirken](CONTRIBUTING.md) · [Feedback zur Dokumentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Edition auswählen

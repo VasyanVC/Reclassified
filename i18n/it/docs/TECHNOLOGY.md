@@ -108,6 +108,8 @@ Una compilazione riuscita mette alla prova la traduzione e la toolchain. La veri
 
 Il launcher controlla l’elenco alla prima apertura della schermata iniziale, circa una volta all’ora mentre è visibile e quando si ripristina la connessione. Se un controllo fallisce, riprova dopo un minuto. L’intervallo tra i tentativi successivi aumenta fino a 15 minuti. I controlli si interrompono quando la schermata iniziale è nascosta.
 
+[<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Elenco ufficiale · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · Il launcher scarica l’elenco solo dall’indirizzo indicato dallo sviluppatore. Le modifiche a una copia locale non influiscono su ciò che vedono gli altri giocatori.
+
 La copia locale contiene soprannomi, [livelli di abbonamento](https://boosty.to/vasyanvc) e importi delle [donazioni una tantum](https://boosty.to/vasyanvc/donate) in rubli. Mentre esegui una ricerca o scansioni un codice QR, il launcher mantiene visibile l’elenco che stai leggendo. Per vedere un aggiornamento in sospeso chiudi il codice ingrandito e la bacheca espansa.
 
 La richiesta non include il soprannome locale, i file del gioco, il profilo o i dati di pagamento. Il server può vedere l’indirizzo di rete e le intestazioni della richiesta. Una risposta assente o non valida non impedisce di giocare.
@@ -182,7 +184,7 @@ Queste guide seguono il ramo principale di <picture><img src="../../../docs/nati
 
 <p><strong>Comandi.</strong> Personalizza tastiera, mouse e controller. Al posto dei comandi touch puoi usare tasti o pulsanti per lanciare granate o trattenere il respiro. Le indicazioni seguono lo schema e le assegnazioni scelti.</p>
 
-<p><strong>Controller.</strong> Scegli uno schema per il controller o personalizza le assegnazioni. Attiva il passaggio automatico tra mouse e controller. Prova le levette e regola la zona morta. I controller compatibili supportano la mira con il giroscopio e la vibrazione.</p>
+<p><strong>Controller.</strong> Scegli uno schema per il controller o personalizza le assegnazioni. Attiva il passaggio automatico tra mouse e controller. Prova le levette e regola la zona morta. I controller compatibili supportano la mira con il giroscopio e la vibrazione. La vibrazione ha funzionato sui controller provati dallo sviluppatore.</p>
 
 <p><strong>HUD e overlay.</strong> Guarda in anteprima il layout dell’HUD nelle varie modalità, sposta, ridimensiona o nascondi gli elementi e salva le tue preimpostazioni. Assegna una scorciatoia per modificare le impostazioni senza mettere in pausa la partita. Nella versione 1.02, un breve lampo rosso conferma l’eliminazione di un nemico. L’indicatore di postura compare quando ti alzi, ti accovacci o ti sdrai.</p>
 

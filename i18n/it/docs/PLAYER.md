@@ -189,6 +189,8 @@ I nomi dei layout descrivono le indicazioni a schermo. Non possono aggiungere se
 | Tastiera e mouse | Usati durante la sessione dell’operazione 1 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Rilevato in una prova su <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Verifica un problema con i comandi](../SUPPORT.md#verifiche-del-controller) |
 
+> ✅ **Verificato dallo sviluppatore** · La vibrazione ha funzionato sui controller provati dallo sviluppatore. La risposta può variare in base al produttore, al modello e alla revisione del controller, al driver e al tipo di connessione.
+
 <details><summary>Quali funzioni di <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense sono state testate?</summary>
 
 In una prova in modalità finestra il 12 dicembre 2026, <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL ha segnalato il supporto per touchpad, giroscopio e vibrazione su un controller <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense collegato. Il gioco ha usato eventi programmati in modalità controller.

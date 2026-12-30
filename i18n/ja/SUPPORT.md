@@ -238,6 +238,8 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) · [支援方法の選び方](docs/Projects.md#支援方法の選び方)
 
+🔐 **一覧の更新権限** · ランチャーは開発者が指定したアドレスからのみ一覧を取得します。手元のコピーを編集しても、ほかのプレイヤーの表示には影響しません。 [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;公式の一覧 · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | 画面の表示 | 操作手順 |
 | --- | --- |
 | 支援者一覧を読み込み中… | ランチャーは最初の一覧が届くのを待っています。そのままランチャーを使用できます。 |

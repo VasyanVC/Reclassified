@@ -31,9 +31,9 @@
 | ゲームの言語 | 利用できる言語とムービーはエディションによって決まります。選択したゲーム言語はセリフにも反映されます。ランチャーの言語は、ランチャーの表示、トロフィー通知、スキップの案内に適用されます。 | [タイトル ID を確認](Editions.md)してください。対応言語を選んでも別の言語が表示される場合は、[誤ったテキストを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml)してください。 |
 | オーバーレイのショートカット | オーバーレイの開閉にはキーまたはコントローラーのボタンを割り当てられます。マウスボタンやスティックの軸は使えません。 | [機能しないボタン割り当てを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)するか、[他の入力方法への対応を要望](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)してください。 |
 | 統計データ | 日時の記録がない場合や、カウンターが記録されていない古いセーブデータでは、値が空欄になることがあります。 | [表示されない統計を確認](PLAYER.md#一部の統計が表示されない理由)してください。以前記録された値が消えた場合は、元のセーブデータをそのまま残してください。 |
-| キャンペーン | 全 8 通りの組み合わせで[起動とランチャーへの復帰の確認](Editions.md#起動テスト)に合格しました。別途記録したプレイ結果は PCSB00232 1.02 の作戦 1 が対象です。 | エディション、ミッション、最後に到達したチェックポイントを添えて[テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)してください。 |
+| キャンペーン | 開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。 全 8 通りの組み合わせで[起動とランチャーへの復帰の確認](Editions.md#起動テスト)に合格しました。別途記録したプレイ結果は PCSB00232 1.02 の作戦 1 が対象です。 | エディション、ミッション、最後に到達したチェックポイントを添えて[テスト結果を共有](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)してください。 |
 | マルチプレイ | 提供を開始する可能性のある段階は 2 つあります。時期は未定です。 | [ロードマップ](ROADMAP.md#マルチプレイ)をご覧ください。現行版ではローカルプレイが可能です。 |
-| 実機のコントローラー | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense の認識を確認済みです。ソフトウェアによる入力テストでは、実機の振動やモーション入力への対応は確認できません。 | [使用した機器](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)、接続方法、フィードバックが生じるはずの操作を記載してください。 |
+| 実機のコントローラー | 開発者がテストしたコントローラーでは振動が正常に作動しました。 <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense の認識を確認済みです。ソフトウェアによる入力テストでは、実機の振動やモーション入力への対応は確認できません。 | [使用した機器](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)、接続方法、フィードバックが生じるはずの操作を記載してください。 |
 | オフライン練習 | テストした 8 つの効果のうち 7 つで効果を裏付ける結果が得られました。味方を保護する効果は未確認です。 | [テスト報告](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml)にシーンと実際の結果を記録してください。 |
 | パフォーマンス | 掲載したノート PC の測定結果はメモリ 16 GB の環境で得たものです。同じ条件での 8 GB の測定記録はありません。 | [同じ区間、ドライバー、描画倍率、フレームレート上限で 2 回の結果を比較してください](Comparison.md)。 |
 

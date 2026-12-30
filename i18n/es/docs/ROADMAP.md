@@ -20,8 +20,8 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 | Estado | Qué significa | Ir a una tarea |
 | --- | --- | --- |
-| ✅ **Verificado** | Hay resultados registrados para la comprobación indicada. | [Paquete para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-verificar-el-paquete-para-windows-x64) · [Ediciones](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una) · [Pruebas de rendimiento](#3-comparar-las-pruebas-de-rendimiento-de-la-operación-1) |
-| 🔎 **Por verificar** | Aún hacen falta pruebas o una revisión. | [8 GB de RAM](#4-medir-el-rendimiento-en-un-pc-con-8-gb-de-ram) · [Vibración](#5-probar-la-vibración-de-un-mando-físico) · [Nuevas partidas completas por edición](#6-completar-el-juego-en-cada-región) · [Revisión previa a la publicación](#10-revisar-los-derechos-de-distribución-y-el-contenido-del-paquete) |
+| ✅ **Verificado** | Los resultados incluyen comprobaciones técnicas y pruebas del desarrollador. | [Paquete para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-verificar-el-paquete-para-windows-x64) · [Ediciones](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una) · [Pruebas de rendimiento](#3-comparar-las-pruebas-de-rendimiento-de-la-operación-1) <br>[Vibración](#5-probar-la-vibración-de-un-mando-físico) · [Nuevas partidas completas por edición](#6-completar-el-juego-en-cada-región) |
+| 🔎 **Por verificar** | Aún hacen falta pruebas o una revisión. | [8 GB de RAM](#4-medir-el-rendimiento-en-un-pc-con-8-gb-de-ram) · [Revisión previa a la publicación](#10-revisar-los-derechos-de-distribución-y-el-contenido-del-paquete) |
 | 🗓️ **Previsto** | El trabajo está previsto, pero no hay fecha de lanzamiento. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluar-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-planificar-la-adaptación-a-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluar-macos-en-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-evaluar-la-nintendo-switch-original) |
 
 💭 **Por decidir** · Podríamos estudiar una [adaptación a <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#posible-adaptación-a-wii-u) tras la fase de <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. No hay trabajo programado.
@@ -111,19 +111,19 @@ Repite el mismo recorrido después de precalentar los shaders. Mide el percentil
 
 ### 5 Probar la vibración de un mando físico
 
-**Por verificar** · Controles
+**Verificado** · Controles
 
-Comprueba la detección del mando, las indicaciones de los botones y la respuesta háptica en un dispositivo físico.
+La vibración funcionó en los mandos que probó el desarrollador. La vibración puede variar según el fabricante, el modelo y la revisión del mando, el controlador y el tipo de conexión.
 
-[Pruebas y contexto](PLAYER.md#controles) · [Tarea relacionada 1](#1-verificar-el-paquete-para-windows-x64)
+[Pruebas y contexto](PLAYER.md#controles-en-la-versión-de-prueba) · [Tarea relacionada 1](#1-verificar-el-paquete-para-windows-x64)
 
 ### 6 Completar el juego en cada región
 
-**Por verificar** · Ediciones
+**Verificado** · Ediciones
 
-El desarrollador confirma que se puede completar la campaña en las cuatro ediciones, tanto en la versión 1.00 como en la 1.02. Registra la edición, el parche, la operación y la reproducibilidad de cada prueba.
+El desarrollador completó todas las misiones y volvió a jugarlas sin encontrar errores que impidieran avanzar. El desarrollador confirma que se puede completar la campaña en las cuatro ediciones, tanto en la versión 1.00 como en la 1.02.
 
-[Pruebas y contexto](Installation.md) · [Tarea relacionada 2](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una)
+[Pruebas y contexto](Editions.md#cómo-leer-los-resultados) · [Tarea relacionada 2](#2-probar-cuatro-ediciones-en-dos-versiones-cada-una)
 
 <a name="desktop-ports"></a>
 

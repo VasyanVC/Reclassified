@@ -25,7 +25,9 @@
 
 ## 動作環境
 
-システムメモリ 8 GB の PC でもテストする予定です。これまでの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows でのテストには 16 GB のメモリを使用しました。8 GB での安定動作は未確認です。ビデオメモリは別です。
+開発者は構成の異なる複数の PC でゲームの動作を確認しました。 <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows での性能測定にはメモリ 16 GB の PC を使用しました。
+
+🔎 **[8 GB RAM](ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)** · システムメモリが 8 GB の PC ではまだテストしていません。ビデオメモリは別に扱います。
 
 | 項目 | 現在の開発環境 |
 | --- | --- |

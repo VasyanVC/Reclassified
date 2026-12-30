@@ -108,6 +108,8 @@ Eine erfolgreiche Kompilierung prüft die Übersetzung und die Toolchain. Eine P
 
 Der Launcher prüft die Liste beim ersten Öffnen des Startbildschirms, danach etwa stündlich, solange er sichtbar ist, und sobald deine Verbindung wieder besteht. Schlägt eine Prüfung fehl, folgt der erste neue Versuch nach einer Minute. Die Abstände zwischen weiteren Versuchen betragen bis zu 15 Minuten. Bei ausgeblendetem Startbildschirm pausieren die Prüfungen.
 
+[<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · Der Launcher ruft die Liste nur von der vom Entwickler festgelegten Adresse ab. Änderungen an einer lokalen Kopie wirken sich nicht auf die Anzeige bei anderen Spielern aus.
+
 Die lokale Kopie enthält Spitznamen, [Abonnementstufen](https://boosty.to/vasyanvc) und [einmalige Beiträge](https://boosty.to/vasyanvc/donate) in Rubel. Während du suchst oder einen QR-Code scannst, bleibt die angezeigte Liste unverändert. Schließe die vergrößerte Ansicht des Codes und die aufgeklappte Ehrentafel, um eine ausstehende Aktualisierung zu sehen.
 
 Die Anfrage enthält weder deinen lokalen Spitznamen noch Spieldateien, Profil oder Zahlungsdaten. Der Serverbetreiber kann die Netzwerkadresse und die Kopfzeilen der Anfrage sehen. Eine fehlende oder ungültige Antwort verhindert das Spielen nicht.
@@ -182,7 +184,7 @@ Diese Anleitungen beziehen sich auf den Hauptbranch von <picture><img src="../..
 
 <p><strong>Steuerung.</strong> Passe Tastatur, Maus und Controller an. Statt per Touch kannst du per Tastendruck Granaten werfen oder die Luft anhalten. Die Hinweise im Spiel folgen deinem Layout und deiner Belegung.</p>
 
-<p><strong>Controller.</strong> Wähle ein Controllerlayout oder lege eine eigene Belegung fest. Lass das Spiel automatisch zwischen Maus und Controller wechseln. Teste die Sticks und passe die Totzone an. Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration.</p>
+<p><strong>Controller.</strong> Wähle ein Controllerlayout oder lege eine eigene Belegung fest. Lass das Spiel automatisch zwischen Maus und Controller wechseln. Teste die Sticks und passe die Totzone an. Kompatible Controller unterstützen das Zielen per Gyroskop und Vibration. Auf den vom Entwickler getesteten Controllern funktionierte die Vibration.</p>
 
 <p><strong>HUD und Overlay.</strong> Sieh dir die HUD-Layouts verschiedener Spielmodi an. Verschiebe Elemente, ändere ihre Größe oder blende sie aus und speichere deine Voreinstellungen. Lege eine Taste fest, um Einstellungen im laufenden Spiel ohne Pause zu ändern. In Version 1.02 bestätigt ein kurzes rotes Aufleuchten, dass du einen Gegner ausgeschaltet hast. Die Haltungsanzeige zeigt, ob du stehst, hockst oder liegst.</p>
 

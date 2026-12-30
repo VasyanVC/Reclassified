@@ -189,6 +189,8 @@
 | キーボードとマウス | 作戦 1 のプレイ時に使用 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows でのテストで認識。[入力の問題を調べる](../SUPPORT.md#コントローラーの確認) |
 
+> ✅ **開発者による確認** · 開発者がテストしたコントローラーでは振動が正常に作動しました。 振動の動作はメーカー、機種、ハードウェアのリビジョン、ドライバー、接続方法によって異なります。
+
 <details><summary><picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense のどの機能をテストしましたか？</summary>
 
 2026 年 12 月 12 日のウィンドウモードでのテストでは、接続した <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense がタッチパッド、ジャイロ、振動に対応していると <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL が報告しました。ゲームはコントローラーモードで、スクリプトによるイベントを使用しました。

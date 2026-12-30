@@ -22,7 +22,11 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## Test results
 
-**December 29, 2026 · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher · Internal build 0.0.1**
+> **Verified by the developer** · The developer completed every mission and tested replays without encountering any issues that blocked progress. Vibration worked on the controllers the developer tested. The game ran on each of the PC configurations the developer tested. The developer’s playtests and the performance benchmarks were separate checks.
+
+[Vibration](docs/ROADMAP.md#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](docs/ROADMAP.md#6-complete-playthroughs-by-region)
+
+**Results at the time of testing** · **December 29, 2026 · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher · Internal build 0.0.1**
 
 | Area | Verified locally | Remaining checks |
 | --- | --- | --- |
@@ -43,7 +47,7 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
 - <picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither run sustained 60 FPS.
 
-**Private development build · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Test snapshot of December 15, 2026**
+**Results at the time of testing** · **Private development build · <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 · Test snapshot of December 15, 2026**
 
 | Area | Observed in the test build | What remains open |
 | --- | --- | --- |

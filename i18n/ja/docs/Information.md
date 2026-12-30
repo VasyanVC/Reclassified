@@ -33,12 +33,12 @@
 
 ## 互換性とパフォーマンス
 
-<sub>🖥️ <a href="../../../docs/guide/ja.md#02-互換性とパフォーマンス">02 互換性とパフォーマンス</a> · [このセクションをプレーンテキストで読む](Information.txt#L143)</sub>
+<sub>🖥️ <a href="../../../docs/guide/ja.md#02-互換性とパフォーマンス">02 互換性とパフォーマンス</a> · [このセクションをプレーンテキストで読む](Information.txt#L145)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
 | [対応環境と動作要件](Installation.md#対応環境と動作要件) | 現行版と[開発段階](ROADMAP.md#プラットフォーム別の開発順序)を確認します。 |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows のハードウェア](Installation.md#windows-のハードウェア) | **現行版** · テストに使用したメモリ 16 GB の PC と、今後検証する予定のメモリ 8 GB の構成を比較します。 |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows のハードウェア](Installation.md#windows-のハードウェア) | **現行版** · テストに使用したメモリ 16 GB の PC と、今後検証する予定のメモリ 8 GB の構成を比較します。 開発者は構成の異なる複数の PC でゲームの動作を確認しました。 |
 | [パフォーマンスとフレーム時間](Installation.md#パフォーマンスとフレーム時間) | 同じ区間を 2 回プレイし、フレーム時間が急に長くなる箇所がないか確認します。 |
 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 試験計画](Installation.md#linux-試験計画) | **計画中** · 初回テストで予定している構成を確認します。 |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS と <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-と-apple-silicon) | **計画中** · メモリとシェーダーに関する目標や Vita Sync との連携計画を確認します。 |
@@ -46,7 +46,7 @@
 
 ## セットアップと起動
 
-<sub>📦 <a href="../../../docs/guide/ja.md#03-セットアップと起動">03 セットアップと起動</a> · [このセクションをプレーンテキストで読む](Information.txt#L240)</sub>
+<sub>📦 <a href="../../../docs/guide/ja.md#03-セットアップと起動">03 セットアップと起動</a> · [このセクションをプレーンテキストで読む](Information.txt#L243)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## PCゲームの設定
 
-<sub>🎮 <a href="../../../docs/guide/ja.md#04-pcゲームの設定">04 PCゲームの設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L508)</sub>
+<sub>🎮 <a href="../../../docs/guide/ja.md#04-pcゲームの設定">04 PCゲームの設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L512)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## ゲーム内のオーバーレイと設定
 
-<sub>🎛️ <a href="../../../docs/guide/ja.md#05-ゲーム内のオーバーレイと設定">05 ゲーム内のオーバーレイと設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L710)</sub>
+<sub>🎛️ <a href="../../../docs/guide/ja.md#05-ゲーム内のオーバーレイと設定">05 ゲーム内のオーバーレイと設定</a> · [このセクションをプレーンテキストで読む](Information.txt#L714)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## プロフィールと進行状況
 
-<sub>👤 <a href="../../../docs/guide/ja.md#06-プロフィールと進行状況">06 プロフィールと進行状況</a> · [このセクションをプレーンテキストで読む](Information.txt#L788)</sub>
+<sub>👤 <a href="../../../docs/guide/ja.md#06-プロフィールと進行状況">06 プロフィールと進行状況</a> · [このセクションをプレーンテキストで読む](Information.txt#L792)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## 作者の担当作業
 
-<sub>🛠️ <a href="../../../docs/guide/ja.md#07-作者の担当作業">07 作者の担当作業</a> · [このセクションをプレーンテキストで読む](Information.txt#L934)</sub>
+<sub>🛠️ <a href="../../../docs/guide/ja.md#07-作者の担当作業">07 作者の担当作業</a> · [このセクションをプレーンテキストで読む](Information.txt#L938)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## 技術とデータ
 
-<sub>⚙️ <a href="../../../docs/guide/ja.md#08-技術とデータ">08 技術とデータ</a> · [このセクションをプレーンテキストで読む](Information.txt#L1011)</sub>
+<sub>⚙️ <a href="../../../docs/guide/ja.md#08-技術とデータ">08 技術とデータ</a> · [このセクションをプレーンテキストで読む](Information.txt#L1015)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## 権利と条件
 
-<sub>⚖️ <a href="../../../docs/guide/ja.md#09-権利と条件">09 権利と条件</a> · [このセクションをプレーンテキストで読む](Information.txt#L1217)</sub>
+<sub>⚖️ <a href="../../../docs/guide/ja.md#09-権利と条件">09 権利と条件</a> · [このセクションをプレーンテキストで読む](Information.txt#L1222)</sub>
 
 | 「情報」内の項目 | できること |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## ライセンス本文と注意事項
 
-<sub>📜 <a href="../../../docs/guide/ja.md#10-ライセンス本文と注意事項">10 ライセンス本文と注意事項</a> · [このセクションをプレーンテキストで読む](Information.txt#L1600)</sub>
+<sub>📜 <a href="../../../docs/guide/ja.md#10-ライセンス本文と注意事項">10 ライセンス本文と注意事項</a> · [このセクションをプレーンテキストで読む](Information.txt#L1605)</sub>
 
 [25 件のコンポーネント別ライセンス表記を確認](Notices.md)するか、[原文を開く](../../../docs/NOTICES.txt)ことができます。この一覧にはプロジェクト本体とビルドツールが含まれます。実際に含まれるコンポーネントはリリースごとに異なる場合があります。
 

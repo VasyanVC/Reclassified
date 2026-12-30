@@ -247,6 +247,12 @@ Najpierw pojawiają się pseudonimy zaczynające się od cyfr 0–9, następnie 
 
 Ręcznie aktualizuję [publiczną listę wspierających](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Wpłata nie dodaje pseudonimu automatycznie. Launcher sprawdza listę na ekranie głównym i może wyświetlić kopię z pamięci podręcznej offline. Szczegóły opisują sekcje „[Dostęp do sieci](TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci)” i „[Rozwiązywanie problemów](../SUPPORT.md#tablica-podziękowań)”. Nie podawaj danych płatności ani nie załączaj potwierdzeń wpłat w publicznych zgłoszeniach.
 
+### Kto aktualizuje listę
+
+🔐 **VasyanVC** · Każdy może wyświetlić i pobrać listę. Tylko właściciel konta twórcy może zmienić oryginał.
+
+Launcher pobiera listę tylko z adresu wskazanego przez twórcę. Zmiany w lokalnej kopii nie wpływają na to, co widzą inni gracze. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Pełny logotyp](../../../docs/reclassified-wordmark.svg) · [Skrócony znak](../../../docs/reclassified-app-icon.svg) · [Wróć do początku](../README.md#pierwsze-kroki)
 
 ---

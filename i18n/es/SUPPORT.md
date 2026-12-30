@@ -238,6 +238,8 @@ Abre el panel de colaboradores en la pantalla de inicio. Si la ventana es grande
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate) · [Cómo apoyar el proyecto](docs/Projects.md#cómo-apoyar-el-proyecto)
 
+🔐 **Quién actualiza la lista** · El lanzador solo consulta la dirección que ha fijado el desarrollador. Editar una copia local no cambia lo que ven los demás jugadores. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lista oficial · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | ¿Qué ves? | Qué hacer |
 | --- | --- |
 | Cargando colaboradores… | El lanzador sigue esperando la primera lista. Puedes seguir usándolo. |

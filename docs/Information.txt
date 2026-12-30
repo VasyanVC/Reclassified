@@ -120,11 +120,13 @@ selected profile.
 
 Offline play. All three offline modes are playable. Choose Operations, Time Trials or
 Hostiles. You can finish the campaign from the first operation to the last in all four
-editions, on both 1.00 and 1.02.
+editions, on both 1.00 and 1.02. The developer completed every mission and tested replays
+without encountering any issues that blocked progress.
 
 Controller layouts. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
 (Nintendo). Check button assignments and stick response before playing. Gyro aiming and
-vibration depend on your controller and driver.
+vibration depend on your controller and driver. Vibration worked on the controllers the
+developer tested.
 
 Report a problem. Choose the relevant form on GitHub. Include the launcher version, title ID,
 game version and steps to reproduce the issue. If the form allows log excerpts, include only
@@ -230,8 +232,8 @@ Prefer Windows 11 x64. The Windows 10 x64 compatibility target is 22H2. Check th
 driver and Microsoft Edge WebView2 Runtime. Opening the menu confirms that the launcher works,
 but it does not test game rendering.
 
-We plan to test systems with 8 GB of RAM. We haven’t confirmed whether the game runs reliably
-with that much memory. Video memory is separate.
+The game ran on each of the PC configurations the developer tested. The developer hasn’t
+tested a PC with 8 GB of system RAM yet. Video memory is separate.
 
 We tested the project on a laptop with Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM and
 NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.
@@ -390,7 +392,8 @@ Private — 250 ₽ · 3.30 USD · 3.10 EUR
 
 The supporter board lists one-time donations in rubles first, followed by subscription tiers
 from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
-updates the list manually. Payments do not add names automatically.
+updates the list manually. Payments do not add names automatically. Anyone can view and
+download the list. Only the owner of the developer account can edit the original.
 Monthly subscription  ·  https://boosty.to/vasyanvc
 One-time donation  ·  https://boosty.to/vasyanvc/donate
 
@@ -835,7 +838,8 @@ and then move the device. Changing the icon layout cannot supply missing sensor 
 
 Feedback. The vibration toggle and strength setting control feedback during local play.
 Supported effects depend on the controller’s motors. If there is no response, check the
-selected controller and vibration setting.
+selected controller and vibration setting. Vibration can vary by manufacturer, controller
+model and revision, driver, and connection type.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1541,7 +1545,8 @@ When the home screen opens, the launcher requests the public supporter list from
 While the home screen is visible, it checks again about once an hour and when the connection
 returns. It keeps the last valid copy on this PC. The request contains no profile data. You
 can play without the list. If a check fails, the launcher retries after a minute. Further
-failures gradually increase the delay to 15 minutes.
+failures gradually increase the delay to 15 minutes. The launcher reads the list only from the
+address set by the developer. Editing a local copy has no effect on other players’ boards.
 
 Release checks. When the package specifies a release repository, startup can query
 api.github.com for the latest release. Versions are compared locally. This request does not

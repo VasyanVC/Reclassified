@@ -189,6 +189,8 @@ Les noms des dispositions décrivent les indications à l’écran. Ils ne peuve
 | Clavier et souris | Utilisé lors de la session sur l’Opération 1 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Détecté lors d’un test sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Vérifier un problème de commandes](../SUPPORT.md#vérifier-la-manette) |
 
+> ✅ **Vérifié par le développeur** · Les vibrations fonctionnent sur les manettes testées par le développeur. Les vibrations peuvent varier selon le fabricant, le modèle et la version de la manette, le pilote et le mode de connexion.
+
 <details><summary>Quelles fonctions de la <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense ont été testées ?</summary>
 
 Lors d’un test en mode fenêtré le 12 décembre 2026, <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL a signalé que la manette <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense connectée prenait en charge le pavé tactile, le gyroscope et les vibrations. Le jeu a utilisé des événements programmés en mode manette.

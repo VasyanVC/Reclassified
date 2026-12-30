@@ -189,6 +189,8 @@
 | Клавиатура и мышь | Использовались в сеансе операции 1 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Обнаружен в тесте <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Проверить проблему с вводом](../SUPPORT.md#проверка-геймпада) |
 
+> ✅ **Проверено разработчиком** · На геймпадах, которые проверил разработчик, вибрация работает. Вибрация может работать по-разному в зависимости от производителя, модели, ревизии геймпада, драйвера и способа подключения.
+
 <details><summary>Какие функции <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense были протестированы?</summary>
 
 Во время теста в оконном режиме 12 декабря 2026 года <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL сообщил о поддержке сенсорной панели, гироскопа и вибрации подключённого геймпада <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense. В режиме геймпада игра получала события по заранее заданному сценарию.

@@ -25,7 +25,9 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 ## Configuration
 
-Nous prévoyons de tester un PC doté de 8 Go de RAM. Jusqu’ici, les tests sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows ont utilisé 16 Go. La stabilité des performances avec 8 Go reste à vérifier. La mémoire vidéo est comptée séparément.
+Le jeu a fonctionné sur les différentes configurations PC testées par le développeur. Le PC utilisé pour les mesures sous <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows disposait de 16 Go de mémoire vive.
+
+🔎 **[8 GB RAM](ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram)** · Aucun test n’a encore été réalisé sur un PC doté de 8 Go de mémoire vive. La mémoire vidéo est comptée séparément.
 
 | Élément | Configuration de développement actuelle |
 | --- | --- |

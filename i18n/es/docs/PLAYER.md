@@ -189,6 +189,8 @@ Los nombres de las distribuciones describen las indicaciones en pantalla. No añ
 | Teclado y ratón | Se usaron durante la sesión de la Operación 1 |
 | <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense | Detectado en una prueba en <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Comprobar un problema con los controles](../SUPPORT.md#comprobaciones-del-mando) |
 
+> ✅ **Verificado por el desarrollador** · La vibración funcionó en los mandos que probó el desarrollador. La vibración puede variar según el fabricante, el modelo y la revisión del mando, el controlador y el tipo de conexión.
+
 <details><summary>¿Qué funciones de <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense se probaron?</summary>
 
 En una prueba en modo de ventana el 12 de diciembre de 2026, <picture><img src="../../../docs/marks/libsdl-org.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SDL indicó que el mando <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense conectado admitía panel táctil, giroscopio y vibración. El juego usó eventos programados en modo de mando.

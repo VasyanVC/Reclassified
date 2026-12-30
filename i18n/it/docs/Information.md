@@ -33,12 +33,12 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Compatibilità e prestazioni
 
-<sub>🖥️ <a href="../../../docs/guide/it.md#02-compatibilità-e-prestazioni">02 Compatibilità e prestazioni</a> · [Leggi questa sezione in formato testo](Information.txt#L201)</sub>
+<sub>🖥️ <a href="../../../docs/guide/it.md#02-compatibilità-e-prestazioni">02 Compatibilità e prestazioni</a> · [Leggi questa sezione in formato testo](Information.txt#L203)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
 | [Piattaforme e requisiti](Installation.md#piattaforme-e-requisiti) | Consulta la versione attuale e le [fasi di sviluppo](ROADMAP.md#ordine-di-sviluppo-per-piattaforma). |
-| [Guida all’hardware per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#guida-allhardware-per-windows) | **Build attuale** · Confronta il sistema di prova da 16 GB con l’obiettivo di 8 GB, ancora da verificare. |
+| [Guida all’hardware per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#guida-allhardware-per-windows) | **Build attuale** · Confronta il sistema di prova da 16 GB con l’obiettivo di 8 GB, ancora da verificare. Il gioco ha funzionato su tutte le configurazioni PC provate dallo sviluppatore. |
 | [Prestazioni e tempo per fotogramma](Installation.md#prestazioni-e-tempo-per-fotogramma) | Ripeti due volte lo stesso percorso e controlla se ci sono picchi nel tempo per fotogramma. |
 | [Piano di test per <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#piano-di-test-per-linux) | **In programma** · Consulta la configurazione proposta per il primo test. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS e <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-e-apple-silicon) | **In programma** · Esamina gli obiettivi per la memoria e gli shader e i piani per Vita Sync. |
@@ -46,7 +46,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Configurazione e avvio
 
-<sub>📦 <a href="../../../docs/guide/it.md#03-configurazione-e-avvio">03 Configurazione e avvio</a> · [Leggi questa sezione in formato testo](Information.txt#L338)</sub>
+<sub>📦 <a href="../../../docs/guide/it.md#03-configurazione-e-avvio">03 Configurazione e avvio</a> · [Leggi questa sezione in formato testo](Information.txt#L340)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -68,7 +68,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Impostazioni di gioco su PC
 
-<sub>🎮 <a href="../../../docs/guide/it.md#04-impostazioni-di-gioco-su-pc">04 Impostazioni di gioco su PC</a> · [Leggi questa sezione in formato testo](Information.txt#L712)</sub>
+<sub>🎮 <a href="../../../docs/guide/it.md#04-impostazioni-di-gioco-su-pc">04 Impostazioni di gioco su PC</a> · [Leggi questa sezione in formato testo](Information.txt#L715)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -85,7 +85,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Pannello e impostazioni in gioco
 
-<sub>🎛️ <a href="../../../docs/guide/it.md#05-pannello-e-impostazioni-in-gioco">05 Pannello e impostazioni in gioco</a> · [Leggi questa sezione in formato testo](Information.txt#L1020)</sub>
+<sub>🎛️ <a href="../../../docs/guide/it.md#05-pannello-e-impostazioni-in-gioco">05 Pannello e impostazioni in gioco</a> · [Leggi questa sezione in formato testo](Information.txt#L1025)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -98,7 +98,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Profilo e progressi
 
-<sub>👤 <a href="../../../docs/guide/it.md#06-profilo-e-progressi">06 Profilo e progressi</a> · [Leggi questa sezione in formato testo](Information.txt#L1139)</sub>
+<sub>👤 <a href="../../../docs/guide/it.md#06-profilo-e-progressi">06 Profilo e progressi</a> · [Leggi questa sezione in formato testo](Information.txt#L1144)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -114,7 +114,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Il mio lavoro sul progetto
 
-<sub>🛠️ <a href="../../../docs/guide/it.md#07-il-mio-lavoro-sul-progetto">07 Il mio lavoro sul progetto</a> · [Leggi questa sezione in formato testo](Information.txt#L1347)</sub>
+<sub>🛠️ <a href="../../../docs/guide/it.md#07-il-mio-lavoro-sul-progetto">07 Il mio lavoro sul progetto</a> · [Leggi questa sezione in formato testo](Information.txt#L1352)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -122,7 +122,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Tecnologia e dati
 
-<sub>⚙️ <a href="../../../docs/guide/it.md#08-tecnologia-e-dati">08 Tecnologia e dati</a> · [Leggi questa sezione in formato testo](Information.txt#L1446)</sub>
+<sub>⚙️ <a href="../../../docs/guide/it.md#08-tecnologia-e-dati">08 Tecnologia e dati</a> · [Leggi questa sezione in formato testo](Information.txt#L1451)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -143,7 +143,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Diritti e condizioni
 
-<sub>⚖️ <a href="../../../docs/guide/it.md#09-diritti-e-condizioni">09 Diritti e condizioni</a> · [Leggi questa sezione in formato testo](Information.txt#L1735)</sub>
+<sub>⚖️ <a href="../../../docs/guide/it.md#09-diritti-e-condizioni">09 Diritti e condizioni</a> · [Leggi questa sezione in formato testo](Information.txt#L1742)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -173,7 +173,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Testi di licenza e avvisi
 
-<sub>📜 <a href="../../../docs/guide/it.md#10-testi-di-licenza-e-avvisi">10 Testi di licenza e avvisi</a> · [Leggi questa sezione in formato testo](Information.txt#L2341)</sub>
+<sub>📜 <a href="../../../docs/guide/it.md#10-testi-di-licenza-e-avvisi">10 Testi di licenza e avvisi</a> · [Leggi questa sezione in formato testo](Information.txt#L2348)</sub>
 
 [Consulta i 25 avvisi sui componenti](Notices.md) oppure [apri i testi originali](../../../docs/NOTICES.txt). Questo inventario comprende il progetto e i suoi strumenti di compilazione. I componenti inclusi possono variare da una versione all’altra.
 

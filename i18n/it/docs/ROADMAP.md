@@ -20,8 +20,8 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 | Stato | Significato | Vai a un’attività |
 | --- | --- | --- |
-| ✅ **Verificato** | Sono disponibili risultati documentati per la verifica indicata. | [Pacchetto per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-verificare-il-pacchetto-per-windows-x64) · [Edizioni](#2-verificare-due-versioni-per-ciascuna-delle-quattro-edizioni) · [Test delle prestazioni](#3-confrontare-i-benchmark-delloperazione-1) |
-| 🔎 **Da verificare** | Servono ancora test o una revisione. | [8 GB di RAM](#4-misurare-le-prestazioni-su-un-pc-con-8-gb-di-ram) · [Vibrazione](#5-verificare-la-vibrazione-di-un-controller-fisico) · [Nuove partite complete per edizione](#6-completare-il-gioco-per-ogni-regione) · [Verifica prima della pubblicazione](#10-verificare-i-diritti-di-distribuzione-e-il-contenuto-del-pacchetto) |
+| ✅ **Verificato** | I risultati comprendono le verifiche tecniche e le prove dello sviluppatore. | [Pacchetto per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-verificare-il-pacchetto-per-windows-x64) · [Edizioni](#2-verificare-due-versioni-per-ciascuna-delle-quattro-edizioni) · [Test delle prestazioni](#3-confrontare-i-benchmark-delloperazione-1) <br>[Vibrazione](#5-verificare-la-vibrazione-di-un-controller-fisico) · [Nuove partite complete per edizione](#6-completare-il-gioco-per-ogni-regione) |
+| 🔎 **Da verificare** | Servono ancora test o una revisione. | [8 GB di RAM](#4-misurare-le-prestazioni-su-un-pc-con-8-gb-di-ram) · [Verifica prima della pubblicazione](#10-verificare-i-diritti-di-distribuzione-e-il-contenuto-del-pacchetto) |
 | 🗓️ **In programma** | Il lavoro è previsto, ma non è stata fissata una data di uscita. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-valutare-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-pianificare-il-porting-per-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-valutare-macos-su-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-valutare-la-nintendo-switch-originale) |
 
 💭 **Da valutare** · Potremmo valutare un [porting per <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#possibile-porting-per-wii-u) dopo la fase dedicata a <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch. Non è stato programmato alcun intervento.
@@ -111,19 +111,19 @@ Ripeti lo stesso percorso dopo il preriscaldamento degli shader. Misura il 99º 
 
 ### 5 Verificare la vibrazione di un controller fisico
 
-**Da verificare** · Comandi
+**Verificato** · Comandi
 
-Verifica il rilevamento del controller, le indicazioni sui pulsanti e il feedback aptico su un dispositivo fisico.
+La vibrazione ha funzionato sui controller provati dallo sviluppatore. La risposta può variare in base al produttore, al modello e alla revisione del controller, al driver e al tipo di connessione.
 
-[Riscontri e contesto](PLAYER.md#comandi) · [Attività correlata 1](#1-verificare-il-pacchetto-per-windows-x64)
+[Riscontri e contesto](PLAYER.md#comandi-nella-versione-di-prova) · [Attività correlata 1](#1-verificare-il-pacchetto-per-windows-x64)
 
 ### 6 Completare il gioco per ogni regione
 
-**Da verificare** · Edizioni
+**Verificato** · Edizioni
 
-Lo sviluppatore conferma che è possibile completare la campagna in tutte e quattro le edizioni con le versioni 1.00 e 1.02. Annota per ogni prova l’edizione, la patch, l’operazione e la riproducibilità del risultato.
+Lo sviluppatore ha completato tutte le missioni e le ha rigiocate senza riscontrare problemi che impedissero di proseguire. Lo sviluppatore conferma che è possibile completare la campagna in tutte e quattro le edizioni con le versioni 1.00 e 1.02.
 
-[Riscontri e contesto](Installation.md) · [Attività correlata 2](#2-verificare-due-versioni-per-ciascuna-delle-quattro-edizioni)
+[Riscontri e contesto](Editions.md#come-leggere-i-risultati) · [Attività correlata 2](#2-verificare-due-versioni-per-ciascuna-delle-quattro-edizioni)
 
 <a name="desktop-ports"></a>
 

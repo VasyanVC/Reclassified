@@ -49,6 +49,8 @@ Vous pouvez exécuter et modifier ces outils en privé. Si vous distribuez des c
 
 Cette licence exclut le texte des guides, les tableaux de données, les modèles de formulaires, les logos, les illustrations de couverture et les contenus de tiers. Elle ne s’applique ni au jeu, ni au logiciel système, ni au lanceur, ni au portage. Les composants et actions de tiers restent soumis à leurs propres conditions. Consultez les [mentions légales des composants](Notices.md).
 
+🔐 **Qui met à jour la liste** · L’autorisation d’utiliser le code ne donne pas le droit de modifier la liste officielle des soutiens. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Liste officielle · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **Contributions assistées par IA.** Consignez vos sources et décrivez l’aide substantielle apportée par les outils. Toute suggestion générée doit encore faire l’objet de vérifications quant à sa provenance, son exactitude et la compatibilité des licences. Consultez la déclaration sur l’[utilisation de l’IA](AI.md).
 
 ## Partage et mention des auteurs

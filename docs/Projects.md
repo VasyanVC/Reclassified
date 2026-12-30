@@ -247,6 +247,12 @@ Names starting with 0–9 appear first, followed by names starting with A–Z or
 
 I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](../SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
 
+### Who updates the list
+
+🔐 **VasyanVC** · Anyone can view and download the list. Only the owner of the developer account can edit the original.
+
+The launcher reads the list only from the address set by the developer. Editing a local copy has no effect on other players’ boards. [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Full wordmark](reclassified-wordmark.svg) · [Short mark](reclassified-app-icon.svg) · [Back to start](../README.md#start-here)
 
 ---

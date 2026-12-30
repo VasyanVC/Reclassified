@@ -131,11 +131,13 @@ directamente con trucos se guardan en el perfil seleccionado.
 
 Juego sin conexión. Puedes jugar a los tres modos sin conexión. Elige Operaciones,
 Contrarreloj o Enemigos. Puedes completar la campaña de la primera a la última operación en
-las cuatro ediciones, tanto en la versión 1.00 como en la 1.02.
+las cuatro ediciones, tanto en la versión 1.00 como en la 1.02. El desarrollador completó
+todas las misiones y volvió a jugarlas sin encontrar errores que impidieran avanzar.
 
 Distribución de botones. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
 (Nintendo). Antes de jugar, comprueba los botones asignados y la respuesta de las palancas. La
-vibración y el apuntado con giroscopio dependen del mando y de su controlador.
+vibración y el apuntado con giroscopio dependen del mando y de su controlador. La vibración
+funcionó en los mandos que probó el desarrollador.
 
 Informar de un problema. Elige el formulario adecuado en GitHub. Indica la versión del
 lanzador, el ID del título, la versión del juego y los pasos para reproducir el problema. Si
@@ -250,8 +252,8 @@ Se recomienda Windows 11 x64. Para Windows 10 x64, el objetivo de compatibilidad
 Microsoft Edge WebView2 Runtime. Abrir el menú solo confirma que funciona la interfaz del
 lanzador. Comprueba por separado cómo se renderiza el juego.
 
-Está previsto probar el juego con 8 GB de RAM. Aún no se ha confirmado que el rendimiento sea
-estable con esa capacidad. La memoria de vídeo se cuenta aparte.
+El juego funcionó en todas las configuraciones de PC que probó el desarrollador. Aún no se ha
+probado el juego en un PC con 8 GB de RAM. La memoria de vídeo se cuenta aparte.
 
 El portátil de prueba del proyecto usa Windows 11 Pro, un AMD Ryzen 5 7535HS, 16 GB de RAM y
 una NVIDIA GeForce RTX 4060 Laptop GPU con 8 GB de VRAM.
@@ -414,6 +416,8 @@ Soldado — 250 ₽ · 3,30 USD · 3,10 EUR
 El muro de agradecimientos muestra primero las donaciones puntuales en rublos y después los
 niveles de suscripción de mayor a menor. Amplía el panel para buscar un apodo o ir a un nivel.
 VasyanVC actualiza la lista manualmente. El pago no añade tu apodo de forma automática.
+Cualquiera puede consultar y descargar la lista. Solo el titular de la cuenta del
+desarrollador puede editar el original.
 Suscripción mensual  ·  https://boosty.to/vasyanvc
 Donación puntual  ·  https://boosty.to/vasyanvc/donate
 
@@ -912,7 +916,8 @@ iconos no suple la falta de datos de los sensores.
 
 Respuesta háptica. La activación y la intensidad de la vibración se aplican a los eventos de
 la partida local. Los motores y los efectos disponibles varían según el mando. Si no notas
-vibración, comprueba el mando seleccionado y el ajuste de vibración.
+vibración, comprueba el mando seleccionado y el ajuste de vibración. La vibración puede variar
+según el fabricante, el modelo y la revisión del mando, el controlador y el tipo de conexión.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1713,7 +1718,9 @@ personas que apoyan el proyecto. Mientras la pantalla esté visible, la comprueb
 aproximadamente cada hora y al recuperar la conexión. La última copia válida se conserva en
 este equipo. La solicitud no incluye datos del perfil. Puedes jugar sin la lista. Si la
 comprobación falla, el lanzador vuelve a intentarlo al cabo de un minuto. Si el problema
-persiste, el intervalo aumenta de forma gradual hasta un máximo de 15 minutos.
+persiste, el intervalo aumenta de forma gradual hasta un máximo de 15 minutos. El lanzador
+solo consulta la dirección que ha fijado el desarrollador. Editar una copia local no cambia lo
+que ven los demás jugadores.
 
 Búsqueda de nuevas versiones. Si el paquete indica un repositorio de versiones, el lanzador
 puede consultar api.github.com al iniciarse para buscar la última versión publicada. La

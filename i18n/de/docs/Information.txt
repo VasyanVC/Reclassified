@@ -128,11 +128,14 @@ schaltest du Trophäen frei, wird das im gewählten Profil gespeichert.
 
 Offline spielen. Alle drei Offline-Modi sind spielbar. Wähle zwischen „Operationen“,
 „Zeitprüfungen“ und „Feinde“. In allen vier Editionen kannst du die Kampagne mit Version 1.00
-und 1.02 von der ersten bis zur letzten Operation durchspielen.
+und 1.02 von der ersten bis zur letzten Operation durchspielen. Der Entwickler hat alle
+Missionen abgeschlossen und erneut gespielt. Dabei traten keine Fehler auf, die den
+Spielfortschritt blockierten.
 
 Controller-Layouts. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
 (Nintendo). Prüfe vor dem Spielen die Tastenbelegung und die Reaktion der Sticks. Ob du mit
 dem Gyroskop zielen und die Vibration nutzen kannst, hängt vom Controller und vom Treiber ab.
+Auf den vom Entwickler getesteten Controllern funktionierte die Vibration.
 
 Fehler melden. Wähle auf GitHub das passende Formular. Gib die Launcher-Version, die Titel-ID,
 die Spielversion und die Schritte zum Reproduzieren des Fehlers an. Falls das Formular
@@ -245,8 +248,8 @@ Windows 11 x64 empfohlen. Kompatibilitätsziel für Windows 10 x64 ist 22H2. Pr�
 Vulkan-Treiber und die Microsoft Edge WebView2 Runtime. Wenn sich das Menü öffnet, weißt du
 nur, dass die Benutzeroberfläche funktioniert. Prüfe die Bildausgabe im Spiel separat.
 
-Geplant sind Tests mit 8 GB RAM. Ob das Spiel damit stabil läuft, ist noch ungeklärt. Der
-Grafikspeicher zählt separat.
+Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Ein PC mit 8 GB
+Arbeitsspeicher wurde noch nicht getestet. Der Grafikspeicher zählt separat.
 
 Testlaptop mit Windows 11 Pro, AMD Ryzen 5 7535HS, 16 GB RAM und NVIDIA GeForce RTX 4060
 Laptop GPU mit 8 GB VRAM.
@@ -410,7 +413,8 @@ Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis
 zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu
 springen. VasyanVC pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem
-Eintrag.
+Eintrag. Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos
+kann das Original bearbeiten.
 Monatsabo  ·  https://boosty.to/vasyanvc
 Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
@@ -910,7 +914,8 @@ können fehlende Sensordaten nicht ersetzen.
 
 Vibrationsfeedback. Aktivierung und Stärke der Vibration gelten für lokale Spielereignisse.
 Motoren und unterstützte Effekte können je nach Gerät variieren. Bleibt die Vibration aus,
-prüfe den gewählten Controller und die Vibrationseinstellung.
+prüfe den gewählten Controller und die Vibrationseinstellung. Je nach Hersteller, Modell,
+Hardwareversion, Treiber und Verbindungsart kann die Vibration unterschiedlich ausfallen.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1713,7 +1718,9 @@ ab. Solange das Menü sichtbar ist, prüft er sie etwa stündlich und nach dem W
 der Verbindung. Die letzte gültige Kopie bleibt auf diesem PC. Die Anfrage enthält keine
 Profildaten. Du kannst auch ohne die Liste spielen. Schlägt eine Prüfung fehl, versucht es der
 Launcher nach einer Minute erneut. Bei weiteren Fehlern verlängert sich die Wartezeit
-schrittweise auf bis zu 15 Minuten.
+schrittweise auf bis zu 15 Minuten. Der Launcher ruft die Liste nur von der vom Entwickler
+festgelegten Adresse ab. Änderungen an einer lokalen Kopie wirken sich nicht auf die Anzeige
+bei anderen Spielern aus.
 
 Suche nach neuen Versionen. Wenn im Paket ein Repository für Veröffentlichungen angegeben ist,
 kann der Launcher beim Start die neueste Version über api.github.com abfragen. Die Versionen

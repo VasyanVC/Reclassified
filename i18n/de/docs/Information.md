@@ -33,12 +33,12 @@
 
 ## Kompatibilität und Leistung
 
-<sub>🖥️ <a href="../../../docs/guide/de.md#02-kompatibilität-und-leistung">02 Kompatibilität und Leistung</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L198)</sub>
+<sub>🖥️ <a href="../../../docs/guide/de.md#02-kompatibilität-und-leistung">02 Kompatibilität und Leistung</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L201)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
 | [Plattformen und Systemanforderungen](Installation.md#plattformen-und-systemanforderungen) | Die aktuelle Version und die [Entwicklungsphasen](ROADMAP.md#reihenfolge-der-plattformen) prüfen. |
-| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Hardware](Installation.md#windows-hardware) | **Aktuelle Version** · Die getestete Konfiguration mit 16 GB RAM und die noch ungeprüfte Zielkonfiguration mit 8 GB RAM vergleichen. |
+| [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Hardware](Installation.md#windows-hardware) | **Aktuelle Version** · Die getestete Konfiguration mit 16 GB RAM und die noch ungeprüfte Zielkonfiguration mit 8 GB RAM vergleichen. Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. |
 | [Leistung und Framezeit](Installation.md#leistung-und-framezeit) | Dieselbe Strecke zweimal zurücklegen und auf Spitzen bei den Bildzeiten achten. |
 | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux-Testplan](Installation.md#linux-testplan) | **Geplant** · Die vorgeschlagene Konfiguration für den ersten Test prüfen. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS und <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-und-apple-silicon) | **Geplant** · Die Ziele für Speicher und Shader sowie die Pläne für Vita Sync prüfen. |
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L334)</sub>
+<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L337)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L711)</sub>
+<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L715)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1014)</sub>
+<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1019)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1137)</sub>
+<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1142)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1347)</sub>
+<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1352)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1446)</sub>
+<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1451)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1739)</sub>
+<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1746)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2349)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2356)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

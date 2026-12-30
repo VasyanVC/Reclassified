@@ -39,6 +39,8 @@
 
 Ręcznie aktualizuję [publiczną listę wspierających](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Wpłata nie dodaje pseudonimu automatycznie. Launcher sprawdza listę na ekranie głównym i może wyświetlić kopię z pamięci podręcznej offline. Szczegóły opisują sekcje „[Dostęp do sieci](docs/TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci)” i „[Rozwiązywanie problemów](SUPPORT.md#tablica-podziękowań)”. Nie podawaj danych płatności ani nie załączaj potwierdzeń wpłat w publicznych zgłoszeniach.
 
+🔐 **Kto aktualizuje listę** · Każdy może wyświetlić i pobrać listę. Tylko właściciel konta twórcy może zmienić oryginał.
+
 🎖️ [Tablica podziękowań](docs/Projects.md#tablica-podziękowań) · 🔒 [Zasady bezpieczeństwa](SECURITY.md)
 
 </details>
@@ -97,9 +99,9 @@ Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><
 
 | Funkcja | Co działa |
 | --- | --- |
-| ✅ **[Kampania](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej)** | We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02. |
+| ✅ **[Kampania](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej)** | We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02. Twórca ukończył wszystkie misje i przeszedł je ponownie. Nie napotkał błędów uniemożliwiających dalszą grę. |
 | ✅ **[Tryby gry](docs/PLAYER.md#edytor-hud)** | Możesz grać we wszystkich trzech trybach offline. Wybierz „Operacje”, „Próby czasowe” lub „Wrogowie”. |
-| ✅ **[Sterowanie](docs/PLAYER.md#sterowanie)** | Graj za pomocą klawiatury i myszy lub kontrolera. Możesz zmienić przypisania czynności, które w oryginale wymagały użycia ekranu dotykowego lub tylnego panelu dotykowego. |
+| ✅ **[Sterowanie](docs/PLAYER.md#sterowanie)** | Graj za pomocą klawiatury i myszy lub kontrolera. Możesz zmienić przypisania czynności, które w oryginale wymagały użycia ekranu dotykowego lub tylnego panelu dotykowego. Wibracje działały na kontrolerach przetestowanych przez twórcę. |
 | ✅ **[Grafika 3D](docs/PLAYER.md#grafika-i-wydajność)** | Możesz zmienić rozdzielczość renderowania, ustawienia cieni i filtrowanie tekstur. Wersja 1.02 pozwala też dostosować szczegółowość tekstur i modeli. |
 | ✅ **[Dźwięk i HUD](../../docs/guide/pl.md#dźwięk-odsłuch-i-synchronizacja)** | Ustaw osobno głośność dialogów, efektów i muzyki. Sprawdź podgląd interfejsu w różnych trybach i zapisz własny układ. |
 | ✅ **[Trening i kody](../../docs/guide/pl.md#kody-trening-i-zmiany-w-postępach-gry)** | W wersji 1.02 dostępnych jest osiem modyfikatorów walki. W osobnych testach potwierdzono [siedem z ośmiu efektów](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów). Ochrona sojuszników w walce wymaga jeszcze sprawdzenia. |
@@ -123,7 +125,7 @@ Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><
 
 | Platforma | Stan | Wyniki i plany |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Teraz</sub> | Wersja wewnętrzna | [Testy w systemie <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operacja-1) przeprowadzono na komputerze z 16 GB pamięci RAM. [Testy z 8 GB pamięci RAM](docs/ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) są jeszcze przed nami. |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Teraz</sub> | Wersja wewnętrzna | Gra działała na wszystkich konfiguracjach sprzętowych sprawdzonych przez twórcę. [Testy w systemie <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operacja-1) przeprowadzono na komputerze z 16 GB pamięci RAM. [Testy z 8 GB pamięci RAM](docs/ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) są jeszcze przed nami. |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Etap 1</sub> | W planach | Pierwsze testy planujemy przeprowadzić w systemie [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS z obsługą <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-oceń-działanie-w-systemie-linux-x86-64). Równolegle będziemy pracować nad modyfikacjami. |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Etap 1</sub> | W planach | Planujemy rozwijać wersje na systemy <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i Android równolegle z modyfikacjami. Nie potwierdziliśmy jeszcze, [które urządzenia będą obsługiwane](docs/ROADMAP.md#11-zaplanuj-przeniesienie-gry-na-system-android). |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Etap 2</sub> | W planach | Kolejny etap obejmie także integrację z Vita Sync. Przetestujemy [<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon z obsługą <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-oceń-działanie-w-systemie-macos-na-komputerach-z-układami-apple-silicon). |
@@ -147,8 +149,8 @@ Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><
 
 ### Wyniki i kolejne testy
 
-✅ **Zweryfikowano** · [Pakiet dla systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](docs/ROADMAP.md#1-sprawdź-pakiet-dla-systemu-windows-x64) · [Wydania](docs/ROADMAP.md#2-sprawdź-cztery-wydania-w-dwóch-wersjach) · [Testy wydajności](docs/ROADMAP.md#3-porównaj-wyniki-testów-wydajności-w-operacji-1)<br>
-🔎 **Do weryfikacji** · [8 GB RAM](docs/ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) · [Wibracje](docs/ROADMAP.md#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Ponowne przejścia każdej edycji](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej) · [Kontrola przed wydaniem](docs/ROADMAP.md#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu)<br>
+✅ **Zweryfikowano** · [Pakiet dla systemu <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](docs/ROADMAP.md#1-sprawdź-pakiet-dla-systemu-windows-x64) · [Wydania](docs/ROADMAP.md#2-sprawdź-cztery-wydania-w-dwóch-wersjach) · [Testy wydajności](docs/ROADMAP.md#3-porównaj-wyniki-testów-wydajności-w-operacji-1) · [Wibracje](docs/ROADMAP.md#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Ponowne przejścia każdej edycji](docs/ROADMAP.md#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej)<br>
+🔎 **Do weryfikacji** · [8 GB RAM](docs/ROADMAP.md#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) · [Kontrola przed wydaniem](docs/ROADMAP.md#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu)<br>
 🛠️ **Jak pomóc** · [Tablica projektu](https://github.com/users/VasyanVC/projects/1/views/2) · [Współpraca](CONTRIBUTING.md) · [Uwagi do dokumentacji](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Wybierz wydanie

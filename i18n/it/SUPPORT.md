@@ -238,6 +238,8 @@ Apri la Bacheca dei sostenitori nella schermata iniziale. Nelle finestre più gr
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc) · [₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate) · [Come sostenere il progetto](docs/Projects.md#come-sostenere-il-progetto)
 
+🔐 **Chi aggiorna l’elenco** · Il launcher scarica l’elenco solo dall’indirizzo indicato dallo sviluppatore. Le modifiche a una copia locale non influiscono su ciò che vedono gli altri giocatori. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Elenco ufficiale · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | Che cosa vedi | Cosa fare |
 | --- | --- |
 | Caricamento dei sostenitori… | Il launcher attende ancora il primo elenco. Puoi continuare a usarlo. |

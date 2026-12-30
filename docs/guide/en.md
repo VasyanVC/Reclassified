@@ -98,9 +98,9 @@
 
 <p><strong>What carries over.</strong> When you exit practice normally, the game remembers your auto-sprint and subtitle settings. Editing scores or unlocking trophies directly through cheats changes the selected profile.</p>
 
-<p><strong>Offline play.</strong> All three offline modes are playable. Choose Operations, Time Trials or Hostiles. You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02.</p>
+<p><strong>Offline play.</strong> All three offline modes are playable. Choose Operations, Time Trials or Hostiles. You can finish the campaign from the first operation to the last in all four editions, on both 1.00 and 1.02. The developer completed every mission and tested replays without encountering any issues that blocked progress.</p>
 
-<p><strong>Controller layouts.</strong> Gaming Station (<picture><img src="../marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo). Check button assignments and stick response before playing. Gyro aiming and vibration depend on your controller and driver.</p>
+<p><strong>Controller layouts.</strong> Gaming Station (<picture><img src="../marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo). Check button assignments and stick response before playing. Gyro aiming and vibration depend on your controller and driver. Vibration worked on the controllers the developer tested.</p>
 
 <p><strong>Report a problem.</strong> Choose the relevant form on <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Include the launcher version, title ID, game version and steps to reproduce the issue. If the form allows log excerpts, include only relevant lines and remove personal information.</p>
 
@@ -172,7 +172,7 @@
 
 <p>Prefer <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64. The <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> compatibility target is 22H2. Check the <a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> driver and <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a>. Opening the menu confirms that the launcher works, but it does not test game rendering.</p>
 
-<p>We plan to test systems with 8 GB of RAM. We haven’t confirmed whether the game runs reliably with that much memory. Video memory is separate.</p>
+<p>The game ran on each of the PC configurations the developer tested. The developer hasn’t tested a PC with 8 GB of system RAM yet. Video memory is separate.</p>
 
 <p>We tested the project on a laptop with <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro, <picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS, 16 GB RAM and <picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU with 8 GB VRAM.</p>
 
@@ -286,7 +286,7 @@
 
 <p><strong>Private</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>The supporter board lists <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically.</p>
+<p>The supporter board lists <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically. Anyone can view and download the list. Only the owner of the developer account can edit the original.</p>
 
 <p>The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> for current prices.</p>
 
@@ -552,7 +552,7 @@
 
 <p>Input tests. Use stick and gyro tests before changing sensitivity. Observe the resting state and then move the device. Changing the icon layout cannot supply missing sensor input.</p>
 
-<p>Feedback. The vibration toggle and strength setting control feedback during local play. Supported effects depend on the controller’s motors. If there is no response, check the selected controller and vibration setting.</p>
+<p>Feedback. The vibration toggle and strength setting control feedback during local play. Supported effects depend on the controller’s motors. If there is no response, check the selected controller and vibration setting. Vibration can vary by manufacturer, controller model and revision, driver, and connection type.</p>
 
 <p><a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Gaming Station Controller</a> — DualShock 3, DualShock 4, <a href="https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/">DualSense</a>. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Play Box Controller</a> — <a href="https://www.xbox.com/">Xbox 360</a>, <a href="https://www.xbox.com/"><picture><img src="../marks/xbox.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Xbox</a> One, <a href="https://www.xbox.com/">Xbox</a> Series. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Portable Console Controller</a> — Switch Pro, <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> (L/R), <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller.</p>
 
@@ -1060,7 +1060,7 @@
 
 <p>Shell. <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> loads the local LauncherWeb folder at the virtual address reclassified.local. Help and search work offline. The links and QR codes above lead to <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> and <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. The home screen also links to <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>.</p>
 
-<p>When the home screen opens, the launcher requests the public supporter list from <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a>. While the home screen is visible, it checks again about once an hour and when the connection returns. It keeps the last valid copy on this PC. The request contains no profile data. You can play without the list. If a check fails, the launcher retries after a minute. Further failures gradually increase the delay to 15 minutes.</p>
+<p>When the home screen opens, the launcher requests the public supporter list from <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a>. While the home screen is visible, it checks again about once an hour and when the connection returns. It keeps the last valid copy on this PC. The request contains no profile data. You can play without the list. If a check fails, the launcher retries after a minute. Further failures gradually increase the delay to 15 minutes. The launcher reads the list only from the address set by the developer. Editing a local copy has no effect on other players’ boards.</p>
 
 <p>Release checks. When the package specifies a release repository, startup can query <a href="https://docs.github.com/en/rest">api.github.com</a> for the latest release. Versions are compared locally. This request does not include profile files, the game archive or gameplay statistics. Without a configured repository the launcher uses local release information.</p>
 

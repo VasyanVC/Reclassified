@@ -108,6 +108,8 @@ Una compilación correcta pone a prueba la traducción y la cadena de herramient
 
 El lanzador consulta la lista al abrir la pantalla de inicio por primera vez, aproximadamente cada hora mientras esté visible y cuando se restablezca la conexión. Si falla una consulta, vuelve a intentarlo al cabo de un minuto. Los siguientes intentos se espacian hasta 15 minutos. Las consultas se suspenden mientras la pantalla de inicio esté oculta.
 
+[<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Lista oficial · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · El lanzador solo consulta la dirección que ha fijado el desarrollador. Editar una copia local no cambia lo que ven los demás jugadores.
+
 La copia local contiene apodos, [niveles de suscripción](https://boosty.to/vasyanvc) e importes de las [aportaciones puntuales](https://boosty.to/vasyanvc/donate) en rublos. Mientras buscas o escaneas un código QR, el lanzador mantiene visible la lista que estabas leyendo. Cierra el código ampliado y el panel desplegado para ver cualquier actualización pendiente.
 
 La solicitud no incluye tu apodo local, archivos del juego, perfil ni datos de pago. El servidor puede ver la dirección de red y las cabeceras de la solicitud. Una respuesta ausente o no válida no impide jugar.
@@ -182,7 +184,7 @@ Estas guías siguen la rama principal de <picture><img src="../../../docs/nativ-
 
 <p><strong>Controles.</strong> Personaliza el teclado, el ratón y el mando. Sustituye los gestos táctiles por teclas o botones para lanzar granadas o contener la respiración. Las indicaciones se adaptan a tu configuración.</p>
 
-<p><strong>Mandos.</strong> Elige una distribución para el mando o asigna los botones a tu gusto. Activa el cambio automático entre el ratón y el mando. Prueba las palancas y ajusta la zona muerta. Los mandos compatibles permiten apuntar con el giroscopio y ofrecen vibración.</p>
+<p><strong>Mandos.</strong> Elige una distribución para el mando o asigna los botones a tu gusto. Activa el cambio automático entre el ratón y el mando. Prueba las palancas y ajusta la zona muerta. Los mandos compatibles permiten apuntar con el giroscopio y ofrecen vibración. La vibración funcionó en los mandos que probó el desarrollador.</p>
 
 <p><strong>HUD y superposición.</strong> Previsualiza la distribución del HUD en cada modo de juego. Mueve los elementos, cambia su tamaño u ocúltalos y guarda tus preajustes. Asigna un atajo para cambiar los ajustes sin pausar la partida. En la versión 1.02, un breve destello rojo confirma que has eliminado a un enemigo. El indicador de postura muestra si estás de pie, agachado o tumbado.</p>
 

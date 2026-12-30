@@ -39,6 +39,8 @@ Votre [abonnement](https://boosty.to/vasyanvc) soutient ce projet et les suivant
 
 Je mets à jour manuellement la [liste publique des soutiens](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Aucun paiement n’y ajoute automatiquement un nom. Le lanceur consulte la liste depuis l’écran d’accueil et peut afficher une copie en cache hors ligne. Pour en savoir plus, consultez les rubriques sur l’[accès au réseau](docs/TECHNOLOGY.md#données-locales-et-accès-au-réseau) et le [dépannage](SUPPORT.md#mur-des-soutiens). Ne joignez ni informations de paiement ni reçus à vos signalements publics.
 
+🔐 **Qui met à jour la liste** · Tout le monde peut consulter et télécharger la liste. Seul le titulaire du compte du développeur peut modifier l’original.
+
 🎖️ [Mur des soutiens](docs/Projects.md#mur-des-soutiens) · 🔒 [Politique de sécurité](SECURITY.md)
 
 </details>
@@ -97,9 +99,9 @@ Le développeur indique avoir obtenu les résultats suivants avec la version act
 
 | Fonctionnalité | Ce qui fonctionne |
 | --- | --- |
-| ✅ **[Campagne](docs/ROADMAP.md#6-terminer-le-jeu-pour-chaque-région)** | Vous pouvez terminer la campagne de la première à la dernière opération dans les quatre éditions, en version 1.00 comme en version 1.02. |
+| ✅ **[Campagne](docs/ROADMAP.md#6-terminer-le-jeu-pour-chaque-région)** | Vous pouvez terminer la campagne de la première à la dernière opération dans les quatre éditions, en version 1.00 comme en version 1.02. Le développeur a terminé toutes les missions et les a rejouées sans rencontrer de problème bloquant. |
 | ✅ **[Modes de jeu](docs/PLAYER.md#éditeur-hud)** | Les trois modes hors ligne sont jouables. Choisissez Opérations, Contre-la-montre ou Hostiles. |
-| ✅ **[Commandes](docs/PLAYER.md#commandes)** | Vous pouvez jouer au clavier et à la souris ou avec une manette. Vous pouvez réattribuer les actions qui utilisaient l’écran tactile ou le pavé tactile arrière. |
+| ✅ **[Commandes](docs/PLAYER.md#commandes)** | Vous pouvez jouer au clavier et à la souris ou avec une manette. Vous pouvez réattribuer les actions qui utilisaient l’écran tactile ou le pavé tactile arrière. Les vibrations fonctionnent sur les manettes testées par le développeur. |
 | ✅ **[Graphismes 3D](docs/PLAYER.md#graphismes-et-performances)** | Vous pouvez régler la résolution de rendu, les ombres et le filtrage des textures. La version 1.02 permet aussi de régler le niveau de détail des textures et des modèles. |
 | ✅ **[Son et HUD](../../docs/guide/fr.md#audio-échantillons-et-synchronisation)** | Réglez séparément le volume des voix, des effets et de la musique. Prévisualisez le HUD dans différents modes et enregistrez votre propre disposition. |
 | ✅ **[Entraînement et codes de triche](../../docs/guide/fr.md#codes-de-triche-entraînement-et-modification-de-la-progression)** | La version 1.02 propose huit modificateurs de combat. Des tests distincts ont confirmé [sept des huit effets](docs/Feedback.md#limites-connues-et-points-restant-à-tester). La protection des alliés reste à vérifier en combat. |
@@ -123,7 +125,7 @@ Le développeur indique avoir obtenu les résultats suivants avec la version act
 
 | Plateforme | État | Résultats et projets |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Actuellement</sub> | Version interne | Les [tests sous <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#opération-1) ont été réalisés sur un PC doté de 16 Go de RAM. Les [tests avec 8 Go](docs/ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) restent à effectuer. |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Actuellement</sub> | Version interne | Le jeu a fonctionné sur les différentes configurations PC testées par le développeur. Les [tests sous <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#opération-1) ont été réalisés sur un PC doté de 16 Go de RAM. Les [tests avec 8 Go](docs/ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) restent à effectuer. |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Phase 1</sub> | Prévu | Les premiers tests porteront sur [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS avec <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-évaluer-linux-x86-64). Le développement des mods est prévu en parallèle. |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Phase 1</sub> | Prévu | Ce portage est prévu en parallèle de celui vers <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et du développement des mods. La liste des [appareils compatibles](docs/ROADMAP.md#11-planifier-le-portage-vers-android) reste à confirmer. |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Phase 2</sub> | Prévu | La phase suivante inclut également Vita Sync. Nous testerons [<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon avec <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-évaluer-macos-sur-apple-silicon). |
@@ -147,8 +149,8 @@ Le développeur indique avoir obtenu les résultats suivants avec la version act
 
 ### Résultats et prochaines vérifications
 
-✅ **Vérifié** · [Paquet <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](docs/ROADMAP.md#1-vérifier-le-paquet-pour-windows-x64) · [Éditions](docs/ROADMAP.md#2-vérifier-deux-versions-de-chacune-des-quatre-éditions) · [Mesures de performance](docs/ROADMAP.md#3-comparer-les-résultats-des-tests-de-performances-de-lopération-1)<br>
-🔎 **À vérifier** · [8 GB RAM](docs/ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) · [Vibrations](docs/ROADMAP.md#5-tester-les-vibrations-sur-une-manette-physique) · [Nouvelles parties complètes par édition](docs/ROADMAP.md#6-terminer-le-jeu-pour-chaque-région) · [Vérification avant publication](docs/ROADMAP.md#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet)<br>
+✅ **Vérifié** · [Paquet <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](docs/ROADMAP.md#1-vérifier-le-paquet-pour-windows-x64) · [Éditions](docs/ROADMAP.md#2-vérifier-deux-versions-de-chacune-des-quatre-éditions) · [Mesures de performance](docs/ROADMAP.md#3-comparer-les-résultats-des-tests-de-performances-de-lopération-1) · [Vibrations](docs/ROADMAP.md#5-tester-les-vibrations-sur-une-manette-physique) · [Nouvelles parties complètes par édition](docs/ROADMAP.md#6-terminer-le-jeu-pour-chaque-région)<br>
+🔎 **À vérifier** · [8 GB RAM](docs/ROADMAP.md#4-mesurer-les-performances-dun-pc-doté-de-8-gb-de-ram) · [Vérification avant publication](docs/ROADMAP.md#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet)<br>
 🛠️ **Comment participer** · [Tableau du projet](https://github.com/users/VasyanVC/projects/1/views/2) · [Contribuer](CONTRIBUTING.md) · [Commentaires sur la documentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Choisir une édition

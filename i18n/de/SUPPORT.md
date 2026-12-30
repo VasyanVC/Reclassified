@@ -238,6 +238,8 @@ Rufe dieselbe Ansicht in einem Testprofil auf. Halte die Kamera still und änder
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate) · [So kannst du das Projekt unterstützen](docs/Projects.md#so-kannst-du-das-projekt-unterstützen)
 
+🔐 **Wer die Liste aktualisiert** · Der Launcher ruft die Liste nur von der vom Entwickler festgelegten Adresse ab. Änderungen an einer lokalen Kopie wirken sich nicht auf die Anzeige bei anderen Spielern aus. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | Was du siehst | Vorgehen |
 | --- | --- |
 | Liste wird geladen… | Der Launcher wartet noch auf die erste Liste. Du kannst ihn weiterverwenden. |

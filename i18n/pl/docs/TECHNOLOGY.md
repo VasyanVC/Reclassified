@@ -108,6 +108,8 @@ Każdy test odpowiada na inne pytanie. Udana kompilacja potwierdza, że narzędz
 
 Launcher sprawdza listę przy pierwszym wyświetleniu ekranu głównego, później mniej więcej co godzinę, gdy ekran jest widoczny, oraz po odzyskaniu połączenia. Jeśli sprawdzenie się nie powiedzie, launcher ponawia próbę po minucie. Odstępy między kolejnymi próbami rosną do 15 minut. Gdy ekran główny jest ukryty, sprawdzanie zostaje wstrzymane.
 
+[<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · Launcher pobiera listę tylko z adresu wskazanego przez twórcę. Zmiany w lokalnej kopii nie wpływają na to, co widzą inni gracze.
+
 Lokalna kopia zawiera pseudonimy, [poziomy subskrypcji](https://boosty.to/vasyanvc) i kwoty [jednorazowych wpłat](https://boosty.to/vasyanvc/donate) w rublach. Gdy wyszukujesz osobę lub skanujesz kod QR, widoczna lista pozostaje bez zmian. Aby zobaczyć oczekującą aktualizację, zamknij powiększony kod QR i zwiń tablicę.
 
 Żądanie nie zawiera lokalnego pseudonimu, plików gry, profilu ani danych płatniczych. Serwer widzi adres sieciowy i nagłówki żądania. Brak odpowiedzi lub nieprawidłowa odpowiedź nie uniemożliwiają gry.
@@ -182,7 +184,7 @@ Te poradniki opisują główną gałąź <picture><img src="../../../docs/nativ-
 
 <p><strong>Sterowanie.</strong> Dostosuj klawiaturę, mysz i kontroler. Zamiast gestów dotykowych używaj klawiszy lub przycisków do rzucania granatów i wstrzymywania oddechu. Podpowiedzi uwzględniają wybrany układ i przypisania.</p>
 
-<p><strong>Kontrolery.</strong> Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych kontrolerach możesz korzystać z celowania żyroskopem i wibracji.</p>
+<p><strong>Kontrolery.</strong> Wybierz układ przycisków kontrolera lub skonfiguruj własny. Włącz automatyczne przełączanie między myszą a kontrolerem. Przetestuj drążki i ustaw martwą strefę. Na zgodnych kontrolerach możesz korzystać z celowania żyroskopem i wibracji. Wibracje działały na kontrolerach przetestowanych przez twórcę.</p>
 
 <p><strong>HUD i nakładka.</strong> Sprawdź układ HUD w różnych trybach gry. Przesuwaj, skaluj lub ukrywaj elementy i zapisuj zestawy ustawień. Przypisz skrót do nakładki, by zmieniać ustawienia bez wstrzymywania gry. W wersji 1.02 krótki czerwony błysk potwierdza eliminację przeciwnika. Wskaźnik postawy pokazuje, czy stoisz, kucasz, czy leżysz.</p>
 

@@ -247,6 +247,12 @@
 
 [支援者の公開リスト](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)は私が手動で更新しています。支払い後に名前が自動で追加されることはありません。ランチャーはホーム画面で一覧を確認し、オフラインではキャッシュを表示できます。詳しくは[ネットワークアクセス](TECHNOLOGY.md#ローカルデータとネットワークアクセス)と[トラブルシューティング](../SUPPORT.md#支援者一覧)を参照してください。公開の報告に決済情報や領収書を含めないでください。
 
+### 一覧の更新権限
+
+🔐 **VasyanVC** · 一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。
+
+ランチャーは開発者が指定したアドレスからのみ一覧を取得します。手元のコピーを編集しても、ほかのプレイヤーの表示には影響しません。 [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;公式の一覧 · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [正式ロゴタイプ](../../../docs/reclassified-wordmark.svg) · [短縮版ロゴ](../../../docs/reclassified-app-icon.svg) · [先頭に戻る](../README.md#はじめに)
 
 ---

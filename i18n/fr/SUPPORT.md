@@ -238,6 +238,8 @@ Ouvrez « Mur des soutiens » sur l’écran d’accueil. Il est déjà visible 
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) · [Comment soutenir le projet](docs/Projects.md#comment-soutenir-le-projet)
 
+🔐 **Qui met à jour la liste** · Le lanceur ne consulte la liste qu’à l’adresse définie par le développeur. Modifier une copie locale ne change rien pour les autres joueurs. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Liste officielle · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | Ce que vous voyez | Marche à suivre |
 | --- | --- |
 | Chargement de la liste… | Le lanceur attend encore la première liste. Vous pouvez continuer à utiliser le lanceur. |

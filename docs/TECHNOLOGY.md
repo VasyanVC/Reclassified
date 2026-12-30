@@ -108,6 +108,8 @@ A successful build shows that the toolchain can translate and compile the code. 
 
 The launcher checks the list when you first open the home screen, about once an hour while it stays open and whenever your connection is restored. If a check fails, the launcher tries again after one minute. The interval between retries gradually increases to 15 minutes. Checks pause while the home screen is hidden.
 
+[<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · The launcher reads the list only from the address set by the developer. Editing a local copy has no effect on other players’ boards.
+
 The local copy lists nicknames, [subscription tiers](https://boosty.to/vasyanvc) and the amounts of [one-time donations](https://boosty.to/vasyanvc/donate) in rubles. The displayed list stays the same while you search or scan a QR code. Close the enlarged QR code and collapse the board to see any pending updates.
 
 The request does not include your local nickname, game files, profile or payment details. The host can see the network address and request headers. A missing or invalid response does not block play.
@@ -182,7 +184,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 <p><strong>Controls.</strong> Remap keyboard, mouse and controller inputs. Assign a key or button to throw grenades or hold your breath in place of touch controls. Prompts follow your layout and bindings.</p>
 
-<p><strong>Controllers.</strong> Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration.</p>
+<p><strong>Controllers.</strong> Choose a controller layout or create a custom mapping. Switch automatically between mouse and controller. Test the sticks and adjust the dead zone. Compatible controllers support gyro aiming and vibration. Vibration worked on the controllers the developer tested.</p>
 
 <p><strong>HUD and overlay.</strong> Preview the HUD in different modes. Move, resize or hide elements and save your layouts. Assign a shortcut to open the overlay and change settings while the game keeps running. A brief red flash confirms an elimination in 1.02. The stance indicator shows when you stand, crouch or go prone.</p>
 

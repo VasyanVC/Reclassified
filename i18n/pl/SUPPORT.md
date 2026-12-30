@@ -238,6 +238,8 @@ Na ekranie głównym otwórz „Tablicę podziękowań”. W większym oknie tab
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate) · [Jak wesprzeć projekt](docs/Projects.md#jak-wesprzeć-projekt)
 
+🔐 **Kto aktualizuje listę** · Launcher pobiera listę tylko z adresu wskazanego przez twórcę. Zmiany w lokalnej kopii nie wpływają na to, co widzą inni gracze. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | Co widzisz? | Co zrobić |
 | --- | --- |
 | Wczytywanie listy wspierających… | Launcher wciąż czeka na pierwszą listę. Możesz w tym czasie dalej z niego korzystać. |

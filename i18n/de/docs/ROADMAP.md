@@ -20,8 +20,8 @@
 
 | Status | Bedeutung | Zu einer Aufgabe springen |
 | --- | --- | --- |
-| ✅ **Geprüft** | Für die genannte Prüfung liegen dokumentierte Ergebnisse vor. | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Paket](#1-paket-für-windows-x64-überprüfen) · [Editionen](#2-vier-editionen-in-je-zwei-versionen-prüfen) · [Leistungstests](#3-benchmarks-für-operation-1-vergleichen) |
-| 🔎 **Noch zu prüfen** | Tests oder eine Überprüfung stehen noch aus. | [8 GB RAM](#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Vibration](#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](#6-spiel-für-jede-region-vollständig-durchspielen) · [Prüfung vor der Veröffentlichung](#10-vertriebsrechte-und-paketinhalt-prüfen) |
+| ✅ **Geprüft** | Die Ergebnisse umfassen technische Prüfungen und eigene Spieltests des Entwicklers. | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Paket](#1-paket-für-windows-x64-überprüfen) · [Editionen](#2-vier-editionen-in-je-zwei-versionen-prüfen) · [Leistungstests](#3-benchmarks-für-operation-1-vergleichen) <br>[Vibration](#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](#6-spiel-für-jede-region-vollständig-durchspielen) |
+| 🔎 **Noch zu prüfen** | Tests oder eine Überprüfung stehen noch aus. | [8 GB RAM](#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Prüfung vor der Veröffentlichung](#10-vertriebsrechte-und-paketinhalt-prüfen) |
 | 🗓️ **Geplant** | Die Arbeiten sind geplant. Ein Veröffentlichungstermin steht noch nicht fest. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-linux-x86-64-evaluieren) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-portierung-auf-android-planen) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-macos-auf-apple-silicon-evaluieren) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-die-ursprüngliche-nintendo-switch-prüfen) |
 
 💭 **Offen** · Nach der Phase für <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch könnten wir eine [Portierung auf <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#mögliche-portierung-auf-wii-u) prüfen. Arbeiten daran sind nicht eingeplant.
@@ -111,19 +111,19 @@ Nach der Aufwärmphase der Shader dieselbe Strecke wiederholen. Das 99. Perzenti
 
 ### 5 Vibration an einem echten Controller testen
 
-**Noch zu prüfen** · Steuerung
+**Geprüft** · Steuerung
 
-An einem echten Controller die Erkennung, die angezeigten Tastenhinweise und die Rückmeldung prüfen.
+Auf den vom Entwickler getesteten Controllern funktionierte die Vibration. Je nach Hersteller, Modell, Hardwareversion, Treiber und Verbindungsart kann die Vibration unterschiedlich ausfallen.
 
-[Nachweise und Kontext](PLAYER.md#steuerung) · [Verwandte Aufgabe 1](#1-paket-für-windows-x64-überprüfen)
+[Nachweise und Kontext](PLAYER.md#steuerung-in-der-testversion) · [Verwandte Aufgabe 1](#1-paket-für-windows-x64-überprüfen)
 
 ### 6 Spiel für jede Region vollständig durchspielen
 
-**Noch zu prüfen** · Editionen
+**Geprüft** · Editionen
 
-Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist. Dokumentiere bei jedem Durchlauf die Edition, den Patch, die Operation und ob sich das Ergebnis reproduzieren ließ.
+Der Entwickler hat alle Missionen abgeschlossen und erneut gespielt. Dabei traten keine Fehler auf, die den Spielfortschritt blockierten. Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist.
 
-[Nachweise und Kontext](Installation.md) · [Verwandte Aufgabe 2](#2-vier-editionen-in-je-zwei-versionen-prüfen)
+[Nachweise und Kontext](Editions.md#ergebnisse-richtig-einordnen) · [Verwandte Aufgabe 2](#2-vier-editionen-in-je-zwei-versionen-prüfen)
 
 <a name="desktop-ports"></a>
 

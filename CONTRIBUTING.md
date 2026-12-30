@@ -101,6 +101,8 @@ Use the documentation form for text and link changes. The test form is for repro
 
 Support is optional. [Subscriptions](https://boosty.to/vasyanvc) and [one-time donations](https://boosty.to/vasyanvc/donate) have no effect on access to features, updates or builds. The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty for current prices.
 
+🔐 **Who updates the list** · Anyone can view and download the list. Only the owner of the developer account can edit the original. [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Supporter board](docs/Projects.md#supporter-board) · [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) · [Payment safety](SECURITY.md#payment-safety)
 
 ## Sources and AI assistance

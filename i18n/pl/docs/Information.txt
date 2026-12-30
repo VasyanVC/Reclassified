@@ -126,11 +126,13 @@ wybranym profilu.
 
 Gra offline. Możesz grać we wszystkich trzech trybach offline. Wybierz „Operacje”, „Próby
 czasowe” lub „Wrogowie”. We wszystkich czterech wydaniach możesz przejść kampanię od pierwszej
-do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02.
+do ostatniej operacji, zarówno w wersji 1.00, jak i 1.02. Twórca ukończył wszystkie misje i
+przeszedł je ponownie. Nie napotkał błędów uniemożliwiających dalszą grę.
 
 Układy przycisków. Gaming Station (PlayStation), Play Box (Xbox), Portable Console (Nintendo).
 Przed grą sprawdź przypisanie przycisków i reakcję drążków. Celowanie żyroskopem i wibracje
-zależą od kontrolera i sterownika.
+zależą od kontrolera i sterownika. Wibracje działały na kontrolerach przetestowanych przez
+twórcę.
 
 Zgłaszanie problemów. Wybierz odpowiedni formularz w serwisie GitHub. Podaj wersję programu
 uruchamiającego, identyfikator tytułu, wersję gry i kroki pozwalające odtworzyć problem. Jeśli
@@ -241,7 +243,9 @@ Zalecamy Windows 11 x64. W przypadku Windows 10 x64 docelową wersją jest 22H2.
 sterownik Vulkan i środowisko Microsoft Edge WebView2 Runtime. Otwarcie menu potwierdza
 jedynie działanie interfejsu. Renderowanie obrazu w grze sprawdź osobno.
 
-Planujemy testy na komputerze z 8 GB RAM. Nie potwierdziliśmy jeszcze stabilności działania na takim sprzęcie. Pamięć wideo liczy się osobno.
+Gra działała na wszystkich konfiguracjach sprzętowych sprawdzonych przez twórcę. Gra nie była
+jeszcze testowana na komputerze z 8 GB pamięci RAM. Pamięć karty graficznej jest liczona
+osobno.
 
 Projekt przetestowaliśmy na laptopie z systemem Windows 11 Pro, procesorem AMD Ryzen 5 7535HS,
 16 GB RAM i kartą NVIDIA GeForce RTX 4060 Laptop GPU z 8 GB VRAM.
@@ -404,7 +408,8 @@ Szeregowy — 250 ₽ · 3,30 USD · 3,10 EUR
 Na tablicy podziękowań najpierw widać jednorazowe wpłaty w rublach, a następnie poziomy
 subskrypcji od najwyższego do najniższego. Rozwiń tablicę, aby wyszukać pseudonim lub przejść
 do wybranego poziomu. VasyanVC aktualizuje listę ręcznie. Wpłata nie dodaje pseudonimu
-automatycznie.
+automatycznie. Każdy może wyświetlić i pobrać listę. Tylko właściciel konta twórcy może
+zmienić oryginał.
 Subskrypcja miesięczna  ·  https://boosty.to/vasyanvc
 Jednorazowa wpłata  ·  https://boosty.to/vasyanvc/donate
 
@@ -890,7 +895,8 @@ czujnika.
 
 Reakcja kontrolera. Włączenie wibracji i ustawienie ich siły dotyczą zdarzeń w grze lokalnej.
 Dostępne silniki wibracyjne i obsługiwane efekty zależą od urządzenia. Jeśli nie czujesz
-wibracji, sprawdź wybrany kontroler i ustawienia wibracji.
+wibracji, sprawdź wybrany kontroler i ustawienia wibracji. Działanie wibracji może się różnić
+w zależności od producenta, modelu i wersji kontrolera, sterownika oraz sposobu połączenia.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1661,7 +1667,9 @@ Po otwarciu ekranu głównego launcher pobiera publiczną listę wspierających 
 ekran jest widoczny, sprawdza listę mniej więcej co godzinę i po odzyskaniu połączenia.
 Ostatnia poprawna kopia pozostaje na komputerze. Żądanie nie zawiera danych profilu. Lista nie
 jest potrzebna do gry. Jeśli sprawdzenie się nie powiedzie, program ponowi próbę po minucie.
-Po kolejnych nieudanych próbach odstęp stopniowo wzrasta do 15 minut.
+Po kolejnych nieudanych próbach odstęp stopniowo wzrasta do 15 minut. Launcher pobiera listę
+tylko z adresu wskazanego przez twórcę. Zmiany w lokalnej kopii nie wpływają na to, co widzą
+inni gracze.
 
 Sprawdzanie dostępności nowych wersji. Jeśli w pakiecie wskazano repozytorium wydań, launcher
 może przy uruchomieniu wysłać do api.github.com zapytanie o najnowsze wydanie. Porównanie

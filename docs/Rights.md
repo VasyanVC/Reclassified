@@ -49,6 +49,8 @@ You may run and modify these tools privately. When distributing covered copies, 
 
 This grant excludes guide text, data tables, form templates, logos, cover art and third-party material. It does not license the game, firmware, launcher or port. Third-party components and actions retain their own terms. See the [component notices](Notices.md).
 
+🔐 **Who updates the list** · Permission to use the code does not grant write access to the official supporter list. [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **AI-assisted contributions.** Record sources and describe material tool assistance. A generated suggestion still needs review for provenance, accuracy and license compatibility. See the [AI disclosure](AI.md).
 
 ## Sharing and attribution

@@ -238,6 +238,8 @@ Open **Supporter board** on the home screen. In a larger window, the board is al
 
 [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) · [Choosing how to support the project](docs/Projects.md#choosing-how-to-support-the-project)
 
+🔐 **Who updates the list** · The launcher reads the list only from the address set by the developer. Editing a local copy has no effect on other players’ boards. [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | What you see | What to do |
 | --- | --- |
 | Loading supporters… | The launcher is still waiting for the first list. You can continue using it. |

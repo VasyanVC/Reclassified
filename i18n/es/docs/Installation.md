@@ -25,7 +25,9 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Requisitos
 
-Tenemos previsto probar un PC con 8 GB de RAM del sistema. Hasta ahora, las pruebas en <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows se hicieron con 16 GB. No se ha verificado que el rendimiento sea estable con 8 GB. La memoria de vídeo se cuenta aparte.
+El juego funcionó en todas las configuraciones de PC que probó el desarrollador. El PC de las pruebas de rendimiento en <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows tenía 16 GB de RAM.
+
+🔎 **[8 GB de RAM](ROADMAP.md#4-medir-el-rendimiento-en-un-pc-con-8-gb-de-ram)** · Aún no se ha probado el juego en un PC con 8 GB de RAM. La memoria de vídeo se cuenta aparte.
 
 | Elemento | Configuración actual de desarrollo |
 | --- | --- |

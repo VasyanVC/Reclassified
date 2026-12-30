@@ -57,7 +57,7 @@ Wähle in der [Checkliste für deine Edition](Setup.md#eigene-spielkopie-auswäh
 
 ## Ergebnisse richtig einordnen
 
-✅ **Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist.**
+✅ **Der Entwickler bestätigt, dass die Kampagne in allen vier Editionen mit Version 1.00 und 1.02 durchspielbar ist.** Der Entwickler hat alle Missionen abgeschlossen und erneut gespielt. Dabei traten keine Fehler auf, die den Spielfortschritt blockierten.
 
 Diese Prüfungen beziehen sich auf die interne <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. Die Titel-ID bezeichnet die Edition des Spiels und gibt keine Auskunft über unterstützte Zielplattformen. [Plattformstatus prüfen](Installation.md#plattformen).
 

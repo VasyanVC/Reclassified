@@ -108,6 +108,8 @@ Une compilation réussie met à l’épreuve la traduction et la chaîne d’out
 
 Le lanceur vérifie la liste à la première ouverture de l’écran d’accueil, environ une fois par heure tant qu’il reste visible et au rétablissement de la connexion. En cas d’échec, il réessaie une minute plus tard. Le délai entre les tentatives suivantes peut atteindre 15 minutes. Les vérifications sont suspendues lorsque l’écran d’accueil est masqué.
 
+[<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Liste officielle · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) · Le lanceur ne consulte la liste qu’à l’adresse définie par le développeur. Modifier une copie locale ne change rien pour les autres joueurs.
+
 La copie locale contient les pseudos, les [niveaux d’abonnement](https://boosty.to/vasyanvc) et les montants des [dons ponctuels](https://boosty.to/vasyanvc/donate) en roubles. Le lanceur conserve la liste affichée pendant que vous effectuez une recherche ou scannez un code QR. Fermez le code agrandi et le mur déployé pour voir une mise à jour en attente.
 
 La requête ne contient ni votre pseudo local, ni les fichiers du jeu, ni votre profil, ni vos informations de paiement. L’hébergeur peut voir l’adresse réseau et les en-têtes de la requête. Une réponse absente ou invalide n’empêche pas de jouer.
@@ -182,7 +184,7 @@ Ces guides suivent la branche principale de <picture><img src="../../../docs/nat
 
 <p><strong>Commandes.</strong> Reconfigurez le clavier, la souris et la manette. Remplacez les gestes tactiles par des touches ou des boutons pour lancer une grenade ou retenir votre souffle. Les indications suivent la configuration choisie.</p>
 
-<p><strong>Manettes.</strong> Choisissez une disposition pour votre manette ou personnalisez les commandes. Activez le passage automatique entre la souris et la manette. Testez les sticks et réglez la zone morte. Les manettes compatibles permettent de viser au gyroscope et prennent en charge les vibrations.</p>
+<p><strong>Manettes.</strong> Choisissez une disposition pour votre manette ou personnalisez les commandes. Activez le passage automatique entre la souris et la manette. Testez les sticks et réglez la zone morte. Les manettes compatibles permettent de viser au gyroscope et prennent en charge les vibrations. Les vibrations fonctionnent sur les manettes testées par le développeur.</p>
 
 <p><strong>HUD et superposition.</strong> Prévisualisez le HUD des différents modes, déplacez, redimensionnez ou masquez ses éléments et enregistrez vos préréglages. Définissez un raccourci pour modifier les réglages sans interrompre la partie. Dans la version 1.02, un bref éclat rouge confirme l’élimination d’un ennemi. L’indicateur de posture s’affiche quand vous vous levez, vous accroupissez ou vous couchez.</p>
 

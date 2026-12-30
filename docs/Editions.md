@@ -57,7 +57,7 @@ Select a version in the [edition checklist](Setup.md#choose-your-copy) for repor
 
 ## How to read the results
 
-✅ **The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.**
+✅ **The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.** The developer completed every mission and tested replays without encountering any issues that blocked progress.
 
 These checks apply to the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build. A title ID identifies an edition of the game, not a supported host platform. [Check platform status](Installation.md#platforms).
 

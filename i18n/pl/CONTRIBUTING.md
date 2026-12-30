@@ -101,6 +101,8 @@ Zmiany w tekście i linkach zgłaszaj przez formularz dokumentacji. Formularz te
 
 Wsparcie jest dobrowolne. [Subskrypcje](https://boosty.to/vasyanvc) i [jednorazowe wpłaty](https://boosty.to/vasyanvc/donate) nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji. Lista jest publiczna. Wybierz pseudonim, który chcesz udostępnić. Nie publikuj potwierdzeń wpłat ani danych płatniczych. Aktualne ceny znajdziesz na <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 
+🔐 **Kto aktualizuje listę** · Każdy może wyświetlić i pobrać listę. Tylko właściciel konta twórcy może zmienić oryginał. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Tablica podziękowań](docs/Projects.md#tablica-podziękowań) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate) · [Bezpieczeństwo płatności](SECURITY.md#bezpieczeństwo-płatności)
 
 ## Źródła i pomoc AI

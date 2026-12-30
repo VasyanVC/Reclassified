@@ -28,6 +28,10 @@ Indiquez la version, la fonction concernée et les conséquences possibles. Atte
 
 Les paiements passent par <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Ne joignez jamais de reçu, de mot de passe ni de code de vérification à un signalement. Pour toute question sur un débit, contactez le prestataire de paiement.
 
+🔐 **Qui met à jour la liste** · Tout le monde peut consulter et télécharger la liste. Seul le titulaire du compte du développeur peut modifier l’original. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Liste officielle · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
+Le lanceur ne consulte la liste qu’à l’adresse définie par le développeur. Modifier une copie locale ne change rien pour les autres joueurs.
+
 [Mur des soutiens](docs/Projects.md#mur-des-soutiens) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate)
 
 [Assistance générale](SUPPORT.md)

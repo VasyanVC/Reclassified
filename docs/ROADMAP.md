@@ -20,8 +20,8 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 | Status | What it means | Jump to a task |
 | --- | --- | --- |
-| ✅ **Verified** | The named check has recorded results. | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) |
-| 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Vibration](#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](#6-complete-playthroughs-by-region) · [Release review](#10-review-distribution-rights-and-package-contents) |
+| ✅ **Verified** | These results include technical checks and hands-on testing by the developer. | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](#1-verify-the-windows-x64-package) · [Editions](#2-check-four-editions-at-two-versions) · [Benchmarks](#3-compare-operation-1-benchmarks) <br>[Vibration](#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](#6-complete-playthroughs-by-region) |
+| 🔎 **To verify** | Testing or review is still needed. | [8 GB RAM](#4-benchmark-a-pc-with-8-gb-ram) · [Release review](#10-review-distribution-rights-and-package-contents) |
 | 🗓️ **Planned** | Work is planned without a release date. | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-evaluate-linux-x86-64) · [<picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-plan-the-android-port) · [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-evaluate-macos-on-apple-silicon) · [<picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-assess-the-original-nintendo-switch) |
 
 💭 **Tentative** · We may explore a [<picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port](#possible-wii-u-port) after the <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch phase. No work is scheduled.
@@ -111,19 +111,19 @@ Repeat the same route after shader warm-up. Measure the 99th percentile frame ti
 
 ### 5 Test physical controller vibration
 
-**To verify** · Controls
+**Verified** · Controls
 
-Check detection, button prompts and feedback on physical hardware.
+Vibration worked on the controllers the developer tested. Vibration can vary by manufacturer, controller model and revision, driver, and connection type.
 
-[Evidence and context](PLAYER.md#controls) · [Related task 1](#1-verify-the-windows-x64-package)
+[Evidence and context](PLAYER.md#controls-in-the-test-build) · [Related task 1](#1-verify-the-windows-x64-package)
 
 ### 6 Complete playthroughs by region
 
-**To verify** · Editions
+**Verified** · Editions
 
-The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02. For each run, record the edition, patch, operation and whether you could reproduce the result.
+The developer completed every mission and tested replays without encountering any issues that blocked progress. The developer confirms that players can finish the campaign in all four editions on both 1.00 and 1.02.
 
-[Evidence and context](Installation.md) · [Related task 2](#2-check-four-editions-at-two-versions)
+[Evidence and context](Editions.md#how-to-read-the-results) · [Related task 2](#2-check-four-editions-at-two-versions)
 
 <a name="desktop-ports"></a>
 

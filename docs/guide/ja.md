@@ -98,9 +98,9 @@
 
 <p><strong>保存される内容。</strong> 練習を正常に終了すると、自動ダッシュと字幕の設定が保存されます。チートで直接変更したスコアや解除したトロフィーは、選択中のプロフィールに保存されます。</p>
 
-<p><strong>オフラインプレイ。</strong>オフラインの 3 つのモードすべてでプレイできます。「作戦」「タイムトライアル」「敵部隊」から選べます。全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。</p>
+<p><strong>オフラインプレイ。</strong>オフラインの 3 つのモードすべてでプレイできます。「作戦」「タイムトライアル」「敵部隊」から選べます。全 4 エディションのバージョン 1.00 と 1.02 のどちらでも、最初の作戦から最後の作戦までキャンペーンをクリアできます。開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。</p>
 
-<p><strong>ボタン配置。</strong>Gaming Station (<picture><img src="../marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo)。プレイ前にボタンの割り当てとスティックの反応を確認してください。ジャイロ照準と振動の対応状況はコントローラーとドライバーによって異なります。</p>
+<p><strong>ボタン配置。</strong>Gaming Station (<picture><img src="../marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation), Play Box (<picture><img src="../marks/xbox.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Xbox), Portable Console (<picture><img src="../marks/nintendo.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo)。プレイ前にボタンの割り当てとスティックの反応を確認してください。ジャイロ照準と振動の対応状況はコントローラーとドライバーによって異なります。開発者がテストしたコントローラーでは振動が正常に作動しました。</p>
 
 <p><strong>不具合の報告。</strong><a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で内容に合ったフォームを選び、ランチャーのバージョン、タイトル ID、ゲームのバージョン、再現手順を記入してください。ログを共有するときは個人情報を削除し、該当箇所だけを抜粋してください。ログの抜粋が許可されている場合は、個人情報を削除し、該当する行だけを記載してください。</p>
 
@@ -172,7 +172,7 @@
 
 <p>推奨は <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> x64、互換性の目標は <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2">Windows 10 x64</a> 22H2 です。<a href="https://www.vulkan.org/"><picture><img src="../marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan</a> ドライバーと <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution">Microsoft Edge WebView2 Runtime</a> を確認してください。メニューが開けばランチャーの画面は正常に動作しています。ゲーム自体の描画は別途確認してください。</p>
 
-<p>8 GB の RAM はテストの目安です。安定性は未確認です。ビデオメモリは別です。</p>
+<p>開発者は構成の異なる複数の PC でゲームの動作を確認しました。システムメモリが 8 GB の PC ではまだテストしていません。ビデオメモリは別に扱います。</p>
 
 <p>テスト用ノート PC の構成は <a href="https://www.microsoft.com/windows/windows-11">Windows 11</a> Pro、<picture><img src="../marks/amd.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;AMD Ryzen 5 7535HS、メモリ 16 GB、<picture><img src="../marks/nvidia.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;NVIDIA GeForce RTX 4060 Laptop GPU（VRAM 8 GB）です。</p>
 
@@ -286,7 +286,7 @@
 
 <p><strong>二等兵</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>支援者一覧には、<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>と金額（ルーブル）、続いて<a href="https://boosty.to/vasyanvc">月額支援</a>の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。</p>
+<p>支援者一覧には、<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>と金額（ルーブル）、続いて<a href="https://boosty.to/vasyanvc">月額支援</a>の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。</p>
 
 <p>一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金は<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>でご確認ください。</p>
 
@@ -552,7 +552,7 @@
 
 <p>入力テスト。 感度を変更する前に「スティックをテスト」と、利用できる場合は「ジャイロをテスト」を選んでください。静止状態の値を確認し、次にスティックを動かしたり、コントローラーを傾けたりしてみてください。アイコンの配置を変えても、取得できないセンサー入力を補うことはできません。</p>
 
-<p>フィードバック。 振動のオン・オフと強さはローカルプレイ中の出来事に適用されます。振動モーターや対応する効果は機器によって異なります。反応がない場合は、選択中のコントローラーと振動設定を確認してください。</p>
+<p>フィードバック。 振動のオン・オフと強さはローカルプレイ中の出来事に適用されます。振動モーターや対応する効果は機器によって異なります。反応がない場合は、選択中のコントローラーと振動設定を確認してください。振動の動作はメーカー、機種、ハードウェアのリビジョン、ドライバー、接続方法によって異なります。</p>
 
 <p><a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Gaming Station Controller</a> — DualShock 3, DualShock 4, <a href="https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/">DualSense</a>. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Play Box Controller</a> — <a href="https://www.xbox.com/">Xbox 360</a>, <a href="https://www.xbox.com/"><picture><img src="../marks/xbox.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Xbox</a> One, <a href="https://www.xbox.com/">Xbox</a> Series. <a href="https://wiki.libsdl.org/SDL3/SDL_GamepadType">Portable Console Controller</a> — Switch Pro, <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../marks/controller.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Joy-Con</a> (L/R), <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U Pro Controller.</p>
 
@@ -1060,7 +1060,7 @@
 
 <p>シェル。 <a href="https://developer.microsoft.com/microsoft-edge/webview2/"><picture><img src="../marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2</a> は仮想アドレス reclassified.local からローカルの LauncherWeb フォルダーを読み込みます。ヘルプと検索はオフラインでも利用できます。上部のリンクと QR コードから <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> と <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開けます。ホーム画面には <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> へのリンクもあります。</p>
 
-<p>ホーム画面を開くと、ランチャーは <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a> から公開の支援者一覧を取得します。ホーム画面の表示中は約 1 時間ごとに、また接続の復旧時にも確認します。最後に正常に取得した一覧をこの PC に保存します。リクエストにプロフィール情報は含まれません。一覧を取得できなくてもプレイできます。確認に失敗した場合は 1 分後に再試行します。失敗が続くと、再試行の間隔は段階的に延び、最長で 15 分になります。</p>
+<p>ホーム画面を開くと、ランチャーは <a href="https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae">GitHub Gist</a> から公開の支援者一覧を取得します。ホーム画面の表示中は約 1 時間ごとに、また接続の復旧時にも確認します。最後に正常に取得した一覧をこの PC に保存します。リクエストにプロフィール情報は含まれません。一覧を取得できなくてもプレイできます。確認に失敗した場合は 1 分後に再試行します。失敗が続くと、再試行の間隔は段階的に延び、最長で 15 分になります。ランチャーは開発者が指定したアドレスからのみ一覧を取得します。手元のコピーを編集しても、ほかのプレイヤーの表示には影響しません。</p>
 
 <p>新しいバージョンの確認。 パッケージにリリース用リポジトリが指定されている場合は、起動時に <a href="https://docs.github.com/en/rest">api.github.com</a> に最新版を問い合わせることがあります。バージョンの比較は PC 上で行います。リクエストにはプロフィールのファイル、ゲームのアーカイブ、プレイ統計は含まれません。リポジトリが未設定の場合はローカルのリリース情報を使用します。</p>
 

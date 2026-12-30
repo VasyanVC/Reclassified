@@ -238,6 +238,8 @@
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Подписка на месяц ↗](https://boosty.to/vasyanvc) · [₽ Разовый донат ↗](https://boosty.to/vasyanvc/donate) · [Как выбрать способ поддержки](docs/Projects.md#как-выбрать-способ-поддержки)
 
+🔐 **Кто обновляет список** · Лаунчер читает список только по адресу, который указал автор. Если изменить свою копию, доска у других игроков останется прежней. [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Официальный список · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 | Что на экране | Что делать |
 | --- | --- |
 | Загружается список… | Лаунчер ожидает первую загрузку списка. Им уже можно пользоваться. |

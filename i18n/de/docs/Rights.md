@@ -49,6 +49,8 @@ Du darfst diese Werkzeuge privat ausführen und ändern. Wenn du Kopien unter di
 
 Diese Erlaubnis gilt nicht für Anleitungstexte, Datentabellen, Formularvorlagen, Logos, Titelbilder oder Material Dritter. Sie gewährt keine Lizenz für das Spiel, die Firmware, den Launcher oder die Portierung. Für Komponenten und Actions von Drittanbietern gelten weiterhin deren eigene Bedingungen. Siehe die [Hinweise zu den Komponenten](Notices.md).
 
+🔐 **Wer die Liste aktualisiert** · Die Erlaubnis zur Nutzung des Codes umfasst keinen Schreibzugriff auf die offizielle Unterstützerliste. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Offizielle Liste · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 **Beiträge mit KI-Unterstützung.** Dokumentiere deine Quellen und beschreibe, in welchen wesentlichen Punkten Werkzeuge geholfen haben. Auch generierte Vorschläge müssen auf Herkunft, Richtigkeit und Lizenzverträglichkeit geprüft werden. Siehe die Angaben zum [KI-Einsatz](AI.md).
 
 ## Weitergabe und Urheberangaben

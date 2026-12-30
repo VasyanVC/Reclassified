@@ -33,12 +33,12 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>🖥️ <a href="../../../docs/guide/es.md#02-compatibilidad-y-rendimiento">02 Compatibilidad y rendimiento</a> · [Leer esta sección en texto sin formato](Information.txt#L204)</sub>
+<sub>🖥️ <a href="../../../docs/guide/es.md#02-compatibilidad-y-rendimiento">02 Compatibilidad y rendimiento</a> · [Leer esta sección en texto sin formato](Information.txt#L206)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
 | [Plataformas y requisitos](Installation.md#plataformas-y-requisitos) | Consulta la versión actual y las [fases de desarrollo](ROADMAP.md#orden-de-desarrollo-por-plataforma). |
-| [Guía de hardware para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#guía-de-hardware-para-windows) | **Versión actual** · Compara el equipo de prueba de 16 GB con el objetivo de 8 GB, aún sin verificar. |
+| [Guía de hardware para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](Installation.md#guía-de-hardware-para-windows) | **Versión actual** · Compara el equipo de prueba de 16 GB con el objetivo de 8 GB, aún sin verificar. El juego funcionó en todas las configuraciones de PC que probó el desarrollador. |
 | [Rendimiento y tiempo por fotograma](Installation.md#rendimiento-y-tiempo-por-fotograma) | Repite dos veces el mismo recorrido y comprueba si hay picos en el tiempo por fotograma. |
 | [Plan de pruebas para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](Installation.md#plan-de-pruebas-para-linux) | **Previsto** · Consulta la configuración propuesta para la primera prueba. |
 | [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS y <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-y-apple-silicon) | **Previsto** · Consulta los objetivos de memoria y shaders y los planes para Vita Sync. |
@@ -46,7 +46,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>📦 <a href="../../../docs/guide/es.md#03-configuración-e-inicio">03 Configuración e inicio</a> · [Leer esta sección en texto sin formato](Information.txt#L339)</sub>
+<sub>📦 <a href="../../../docs/guide/es.md#03-configuración-e-inicio">03 Configuración e inicio</a> · [Leer esta sección en texto sin formato](Information.txt#L341)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L714)</sub>
+<sub>🎮 <a href="../../../docs/guide/es.md#04-ajustes-del-juego-en-pc">04 Ajustes del juego en PC</a> · [Leer esta sección en texto sin formato](Information.txt#L718)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1016)</sub>
+<sub>🎛️ <a href="../../../docs/guide/es.md#05-interfaz-y-ajustes-en-el-juego">05 Interfaz y ajustes en el juego</a> · [Leer esta sección en texto sin formato](Information.txt#L1021)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1133)</sub>
+<sub>👤 <a href="../../../docs/guide/es.md#06-perfil-y-progreso">06 Perfil y progreso</a> · [Leer esta sección en texto sin formato](Information.txt#L1138)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1344)</sub>
+<sub>🛠️ <a href="../../../docs/guide/es.md#07-mi-trabajo-en-el-proyecto">07 Mi trabajo en el proyecto</a> · [Leer esta sección en texto sin formato](Information.txt#L1349)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1444)</sub>
+<sub>⚙️ <a href="../../../docs/guide/es.md#08-tecnología-y-datos">08 Tecnología y datos</a> · [Leer esta sección en texto sin formato](Information.txt#L1449)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1739)</sub>
+<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1746)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2356)</sub>
+<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2363)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

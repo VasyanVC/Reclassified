@@ -127,11 +127,13 @@ direttamente con i trucchi vengono salvati nel profilo selezionato.
 
 Gioco offline. Puoi giocare in tutte e tre le modalità offline. Scegli Operazioni, Prove a
 tempo oppure Ostili. Puoi completare la campagna dalla prima all’ultima operazione in tutte e
-quattro le edizioni, sia con la versione 1.00 sia con la 1.02.
+quattro le edizioni, sia con la versione 1.00 sia con la 1.02. Lo sviluppatore ha completato
+tutte le missioni e le ha rigiocate senza riscontrare problemi che impedissero di proseguire.
 
 Configurazione del controller. Gaming Station (PlayStation), Play Box (Xbox), Portable Console
 (Nintendo). Prima di giocare verifica i comandi assegnati e la risposta delle levette. La mira
-con giroscopio e la vibrazione dipendono dal controller e dal driver.
+con giroscopio e la vibrazione dipendono dal controller e dal driver. La vibrazione ha
+funzionato sui controller provati dallo sviluppatore.
 
 Segnalare un problema. Scegli il modulo adatto su GitHub. Indica la versione del launcher,
 l’ID del titolo, la versione del gioco e i passaggi per riprodurre il problema. Se il modulo
@@ -249,8 +251,8 @@ Si consiglia Windows 11 x64. Per Windows 10 x64 l’obiettivo è la compatibilit
 installato. L’apertura del menu conferma solo il funzionamento dell’interfaccia del launcher.
 Verifica separatamente il rendering del gioco.
 
-Sono previsti test con 8 GB di RAM. Resta da verificare se le prestazioni siano stabili con
-questa quantità di memoria. La memoria video si conta a parte.
+Il gioco ha funzionato su tutte le configurazioni PC provate dallo sviluppatore. Il gioco non
+è ancora stato provato su un PC con 8 GB di RAM. La memoria video si conteggia a parte.
 
 Il portatile usato per i test del progetto ha Windows 11 Pro, un AMD Ryzen 5 7535HS, 16 GB di
 RAM e una NVIDIA GeForce RTX 4060 Laptop GPU con 8 GB di VRAM.
@@ -413,7 +415,8 @@ Soldato — 250 ₽ · 3,30 USD · 3,10 EUR
 La bacheca dei sostenitori mostra prima le donazioni singole in rubli, poi i livelli di
 abbonamento in ordine decrescente. Espandi la bacheca per cercare un nome o passare a un
 livello. VasyanVC aggiorna l’elenco manualmente. Il pagamento non aggiunge il tuo nome in
-automatico.
+automatico. Chiunque può consultare e scaricare l’elenco. Solo il titolare dell’account dello
+sviluppatore può modificare l’originale.
 Abbonamento mensile  ·  https://boosty.to/vasyanvc
 Donazione una tantum  ·  https://boosty.to/vasyanvc/donate
 
@@ -913,7 +916,9 @@ compensare l’assenza di dati dai sensori.
 
 Feedback. L’attivazione e l’intensità della vibrazione si applicano agli eventi delle partite
 locali. I motori e gli effetti supportati variano a seconda del controller. Se non avverti
-vibrazioni, verifica il controller selezionato e l’impostazione della vibrazione.
+vibrazioni, verifica il controller selezionato e l’impostazione della vibrazione. La risposta
+può variare in base al produttore, al modello e alla revisione del controller, al driver e al
+tipo di connessione.
 
 Gaming Station Controller — DualShock 3, DualShock 4, DualSense. Play Box Controller — Xbox
 360, Xbox One, Xbox Series. Portable Console Controller — Switch Pro, Joy-Con (L/R), Wii U Pro
@@ -1710,6 +1715,8 @@ dei sostenitori. Finché la schermata è visibile, lo controlla circa ogni ora e
 della connessione. L’ultima copia valida rimane sul PC. La richiesta non contiene dati del
 profilo. Puoi giocare anche senza l’elenco. Se il controllo non riesce, il launcher riprova
 dopo un minuto. Se il problema persiste, l’intervallo aumenta gradualmente fino a 15 minuti.
+Il launcher scarica l’elenco solo dall’indirizzo indicato dallo sviluppatore. Le modifiche a
+una copia locale non influiscono su ciò che vedono gli altri giocatori.
 
 Verifica della disponibilità di nuove versioni. Se il pacchetto indica un repository per le
 versioni pubblicate, all’avvio il launcher può consultare api.github.com per verificare

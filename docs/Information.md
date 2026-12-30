@@ -33,12 +33,12 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Compatibility and performance
 
-<sub>🖥️ <a href="guide/en.md#02-compatibility-and-performance">02 Compatibility and performance</a> · [Read this section in plain text](Information.txt#L187)</sub>
+<sub>🖥️ <a href="guide/en.md#02-compatibility-and-performance">02 Compatibility and performance</a> · [Read this section in plain text](Information.txt#L189)</sub>
 
 | In Information | What you can do |
 | --- | --- |
 | [Platforms and system requirements](Installation.md#platforms-and-system-requirements) | Check the current build and [development phases](ROADMAP.md#platform-sequence). |
-| [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows hardware guide](Installation.md#windows-hardware-guide) | **Current build** · Compare the 16 GB test system with the unverified 8 GB target. |
+| [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows hardware guide](Installation.md#windows-hardware-guide) | **Current build** · Compare the 16 GB test system with the unverified 8 GB target. The game ran on each of the PC configurations the developer tested. |
 | [Performance and frame time](Installation.md#performance-and-frame-time) | Repeat the same route twice and check for frame-time spikes. |
 | [<picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux test plan](Installation.md#linux-test-plan) | **Planned** · Check the proposed first test configuration. |
 | [<picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS and <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon](Installation.md#macos-and-apple-silicon) | **Planned** · Review memory and shader targets and plans for Vita Sync. |
@@ -46,7 +46,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>📦 <a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a> · [Read this section in plain text](Information.txt#L318)</sub>
+<sub>📦 <a href="guide/en.md#03-setup-and-launch">03 Setup and launch</a> · [Read this section in plain text](Information.txt#L320)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L659)</sub>
+<sub>🎮 <a href="guide/en.md#04-pc-game-settings">04 PC game settings</a> · [Read this section in plain text](Information.txt#L662)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L928)</sub>
+<sub>🎛️ <a href="guide/en.md#05-in-game-overlay-and-settings">05 In-game overlay and settings</a> · [Read this section in plain text](Information.txt#L932)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1034)</sub>
+<sub>👤 <a href="guide/en.md#06-profile-and-progress">06 Profile and progress</a> · [Read this section in plain text](Information.txt#L1038)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1218)</sub>
+<sub>🛠️ <a href="guide/en.md#07-my-work-on-the-project">07 My work on the project</a> · [Read this section in plain text](Information.txt#L1222)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1302)</sub>
+<sub>⚙️ <a href="guide/en.md#08-technology-and-data">08 Technology and data</a> · [Read this section in plain text](Information.txt#L1306)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1565)</sub>
+<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1570)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2099)</sub>
+<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2104)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

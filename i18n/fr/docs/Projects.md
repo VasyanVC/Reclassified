@@ -247,6 +247,12 @@ Les noms commençant par un chiffre de 0 à 9 apparaissent en premier, suivis de
 
 Je mets à jour manuellement la [liste publique des soutiens](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Aucun paiement n’y ajoute automatiquement un nom. Le lanceur consulte la liste depuis l’écran d’accueil et peut afficher une copie en cache hors ligne. Pour en savoir plus, consultez les rubriques sur l’[accès au réseau](TECHNOLOGY.md#données-locales-et-accès-au-réseau) et le [dépannage](../SUPPORT.md#mur-des-soutiens). Ne joignez ni informations de paiement ni reçus à vos signalements publics.
 
+### Qui met à jour la liste
+
+🔐 **VasyanVC** · Tout le monde peut consulter et télécharger la liste. Seul le titulaire du compte du développeur peut modifier l’original.
+
+Le lanceur ne consulte la liste qu’à l’adresse définie par le développeur. Modifier une copie locale ne change rien pour les autres joueurs. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Liste officielle · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
+
 [Logotype complet](../../../docs/reclassified-wordmark.svg) · [Logo abrégé](../../../docs/reclassified-app-icon.svg) · [Retour au début](../README.md#premiers-pas)
 
 ---

@@ -20,8 +20,8 @@ Testy wewnętrzne obejmują wyłącznie <picture><img src="../../../docs/windows
 
 | Stan | Znaczenie | Przejdź do zadania |
 | --- | --- | --- |
-| ✅ **Zweryfikowano** | Wyniki wskazanego testu zostały udokumentowane. | [Pakiet dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-sprawdź-pakiet-dla-systemu-windows-x64) · [Wydania](#2-sprawdź-cztery-wydania-w-dwóch-wersjach) · [Testy wydajności](#3-porównaj-wyniki-testów-wydajności-w-operacji-1) |
-| 🔎 **Do weryfikacji** | Potrzebne są jeszcze testy lub przegląd. | [8 GB RAM](#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) · [Wibracje](#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Ponowne przejścia każdej edycji](#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej) · [Kontrola przed wydaniem](#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu) |
+| ✅ **Zweryfikowano** | Wyniki obejmują kontrole techniczne i testy przeprowadzone przez twórcę. | [Pakiet dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#1-sprawdź-pakiet-dla-systemu-windows-x64) · [Wydania](#2-sprawdź-cztery-wydania-w-dwóch-wersjach) · [Testy wydajności](#3-porównaj-wyniki-testów-wydajności-w-operacji-1) <br>[Wibracje](#5-sprawdź-wibracje-na-fizycznym-kontrolerze) · [Ponowne przejścia każdej edycji](#6-przejdź-grę-od-początku-do-końca-w-każdej-wersji-regionalnej) |
+| 🔎 **Do weryfikacji** | Potrzebne są jeszcze testy lub przegląd. | [8 GB RAM](#4-zmierz-wydajność-na-komputerze-z-8-gb-ram) · [Kontrola przed wydaniem](#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu) |
 | 🗓️ **W planach** | Prace są w planach. Nie ustalono terminu wydania. | [<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux](#7-oceń-działanie-w-systemie-linux-x86-64) · [<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android](#11-zaplanuj-przeniesienie-gry-na-system-android) · [<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS](#8-oceń-działanie-w-systemie-macos-na-komputerach-z-układami-apple-silicon) · [<picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch](#9-oceń-możliwości-konsoli-nintendo-switch-pierwszej-generacji) |
 
 💭 **Do rozważenia** · Po zakończeniu prac nad wersją na <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch możemy rozważyć [przeniesienie gry na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U](#możliwość-przeniesienia-gry-na-wii-u). Nie zaplanowano jeszcze żadnych prac.
@@ -111,19 +111,19 @@ Po rozgrzaniu pamięci podręcznej shaderów powtórz tę samą trasę. Zmierz 9
 
 ### 5 Sprawdź wibracje na fizycznym kontrolerze
 
-**Do weryfikacji** · Sterowanie
+**Zweryfikowano** · Sterowanie
 
-Na rzeczywistym kontrolerze sprawdź wykrywanie urządzenia, podpowiedzi przycisków i reakcję kontrolera na zdarzenia w grze.
+Wibracje działały na kontrolerach przetestowanych przez twórcę. Działanie wibracji może się różnić w zależności od producenta, modelu i wersji kontrolera, sterownika oraz sposobu połączenia.
 
-[Materiały potwierdzające i kontekst](PLAYER.md#sterowanie) · [Powiązane zadanie 1](#1-sprawdź-pakiet-dla-systemu-windows-x64)
+[Materiały potwierdzające i kontekst](PLAYER.md#sterowanie-w-wersji-testowej) · [Powiązane zadanie 1](#1-sprawdź-pakiet-dla-systemu-windows-x64)
 
 ### 6 Przejdź grę od początku do końca w każdej wersji regionalnej
 
-**Do weryfikacji** · Wydania
+**Zweryfikowano** · Wydania
 
-Twórca potwierdza, że we wszystkich czterech wydaniach można przejść kampanię zarówno w wersji 1.00, jak i 1.02. Dla każdej próby zapisz wydanie, wersję aktualizacji, operację oraz informację, czy wynik da się powtórzyć.
+Twórca ukończył wszystkie misje i przeszedł je ponownie. Nie napotkał błędów uniemożliwiających dalszą grę. Twórca potwierdza, że we wszystkich czterech wydaniach można przejść kampanię zarówno w wersji 1.00, jak i 1.02.
 
-[Materiały potwierdzające i kontekst](Installation.md) · [Powiązane zadanie 2](#2-sprawdź-cztery-wydania-w-dwóch-wersjach)
+[Materiały potwierdzające i kontekst](Editions.md#jak-interpretować-wyniki) · [Powiązane zadanie 2](#2-sprawdź-cztery-wydania-w-dwóch-wersjach)
 
 <a name="desktop-ports"></a>
 
