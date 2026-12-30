@@ -18,6 +18,6 @@ Include the version, affected feature and potential impact. Wait for a private c
 
 Payments take place on <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Never share receipts, passwords or verification codes in an issue. Contact the payment provider about charges.
 
-[Supporter board](docs/Projects.md#supporter-board) · [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[Supporter board](docs/Projects.md#supporter-board) · [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate)
 
 [General support](SUPPORT.md)

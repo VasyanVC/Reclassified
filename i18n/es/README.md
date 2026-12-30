@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#desarrollador"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Conoce al desarrollador</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">El apoyo es voluntario. Las suscripciones y los donativos puntuales no afectan al acceso a las funciones, las actualizaciones ni las compilaciones.</p>
+<p align="center">El apoyo es voluntario. Las <a href="https://boosty.to/vasyanvc">suscripciones</a> y los <a href="https://boosty.to/vasyanvc/donate">donativos puntuales</a> no afectan al acceso a las funciones, las actualizaciones ni las compilaciones.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Suscripción mensual</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Donación puntual</a></th></tr></thead><tbody><tr><td align="center">Alias bajo tu rango</td><td align="center">Alias e importe en rublos</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Suscripción mensual</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Donación puntual</a></th></tr></thead><tbody><tr><td align="center">Alias bajo tu rango</td><td align="center">Alias e importe en rublos</td></tr></tbody></table>
 
-<p align="center"><strong>Precios mensuales de las suscripciones a 30 de diciembre de 2026</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Precios mensuales de las suscripciones a 30 de diciembre de 2026</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Rango en el lanzador</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Mariscal</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Cómo funciona el panel de colaboradores</summary>
 
-Tu suscripción ayuda a financiar este proyecto y los que vengan después. Añado tu alias al nivel que elijas.
+Tu [suscripción](https://boosty.to/vasyanvc) ayuda a financiar este proyecto y los que vengan después. Añado tu alias al nivel que elijas.
 
-₽ **Donaciones puntuales** · Apodos e importes en rublos. La lista se ordena por apodo, sin tener en cuenta el importe.
+₽ **[Donaciones puntuales](https://boosty.to/vasyanvc/donate)** · Apodos e importes en rublos. La lista se ordena por apodo, sin tener en cuenta el importe.
 
 Actualizo a mano la [lista pública de colaboradores](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Un pago no añade automáticamente un nombre. El lanzador consulta la lista en la pantalla de inicio y puede mostrar una copia en caché sin conexión. Para más detalles, consulta el [acceso a la red](docs/TECHNOLOGY.md#datos-locales-y-acceso-a-la-red) y la [solución de problemas](SUPPORT.md#panel-de-colaboradores). No incluyas datos de pago ni recibos en informes públicos.
 

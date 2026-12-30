@@ -22,7 +22,7 @@
 
 </details>
 
-<sub>ロシアより愛をこめて · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Boosty でプロジェクトを支援</a></sub>
+<sub>ロシアより愛をこめて · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Boosty でプロジェクトを支援</a> · <a href="https://boosty.to/vasyanvc/donate">₽ 1 回限りの寄付 ↗</a></sub>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、<a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> 版『<a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a>』をほかのプラットフォームに移植します。現在のビルドは <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64 に対応しています。ランチャーではゲームの準備、プロフィールの作成、グラフィック、サウンド、操作方法、HUD の設定ができます。</p>
 
@@ -102,7 +102,7 @@
 
 <p><strong>不具合の報告。</strong><a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で内容に合ったフォームを選び、ランチャーのバージョン、タイトル ID、ゲームのバージョン、再現手順を記入してください。ログを共有するときは個人情報を削除し、該当箇所だけを抜粋してください。ログの抜粋が許可されている場合は、個人情報を削除し、該当する行だけを記載してください。</p>
 
-<p><strong>プロジェクトの支援方法。</strong>リンクまたは QR コードから <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> の <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> ページを開きます。月額支援と 1 回限りの寄付を選べます。支援者一覧には月額支援者のニックネームがランク別に表示されます。1 回限りの寄付はニックネームと金額（ルーブル）が表示されます。</p>
+<p><strong>プロジェクトの支援方法。</strong>リンクまたは QR コードから <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> の <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> ページを開きます。<a href="https://boosty.to/vasyanvc">月額支援</a>と <a href="https://boosty.to/vasyanvc/donate">1 回限りの寄付</a>を選べます。支援者一覧には<a href="https://boosty.to/vasyanvc">月額支援</a>者のニックネームがランク別に表示されます。<a href="https://boosty.to/vasyanvc/donate">1 回限りの寄付</a>はニックネームと金額（ルーブル）が表示されます。</p>
 
 <sub>関連項目 · <a href="#pcゲームの設定">PCゲームの設定</a> · <a href="#オーバーレイの開閉とサイズ">オーバーレイの開閉とサイズ</a> · <a href="#プロフィールアーカイブリセット">プロフィール</a> · <a href="#静的再コンパイルの手順">静的再コンパイルの手順</a></sub>
 
@@ -280,7 +280,7 @@
 
 <p><strong>二等兵</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>支援者一覧には、単発の寄付と金額（ルーブル）、続いて月額支援の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。</p>
+<p>支援者一覧には、<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>と金額（ルーブル）、続いて<a href="https://boosty.to/vasyanvc">月額支援</a>の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。</p>
 
 <p>一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金は<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>でご確認ください。</p>
 

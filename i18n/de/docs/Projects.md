@@ -189,7 +189,7 @@ Die ersten drei Links zeigen den Änderungsverlauf der Dokumentation in diesem R
 
 #### Freiwillige Unterstützung des Autors
 
-<p>Finanzielle Unterstützung ist freiwillig. Öffne <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> im Browser, um ein Abonnement abzuschließen oder einmalig etwas beizutragen. Du kannst auch den Link oder den QR-Code auf dem Startbildschirm des Launchers oder unter „Informationen“ nutzen. Prüfe vor einer Zahlung, ob die Seite <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> gehört.</p>
+<p>Finanzielle Unterstützung ist freiwillig. Öffne <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> im Browser, um <a href="https://boosty.to/vasyanvc">ein Abonnement abzuschließen</a> oder <a href="https://boosty.to/vasyanvc/donate">einmalig etwas beizutragen</a>. Du kannst auch den Link oder den QR-Code auf dem Startbildschirm des Launchers oder unter „Informationen“ nutzen. Prüfe vor einer Zahlung, ob die Seite <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> gehört.</p>
 
 <p><strong>Gleicher Zugang.</strong> Der Zugriff auf Anwendung, Funktionen und Updates ist unabhängig von einer finanziellen Unterstützung. Ein Beitrag gewährt weder Rechte am Spiel noch bevorzugten Support oder eine Zusage, eine Funktion umzusetzen.</p>
 
@@ -204,9 +204,14 @@ Der Startbildschirm zeigt eine Vorschau. Sind Namen verfügbar, klappe die Liste
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Reclassified unterstützen · Monatsabo oder einmalige Spende · Dein Spitzname auf der Ehrentafel im Launcher · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sicher bezahlen](../SECURITY.md#sicher-bezahlen) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### So kannst du das Projekt unterstützen
 
-Die Unterstützung ist freiwillig. Abos und einmalige Spenden haben keinen Einfluss auf den Zugang zu Funktionen, Updates oder Builds.
+- **[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc)** — Scanne den QR-Code und wähle auf der Seite des Entwicklers eine Abostufe aus.
+- **[₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate)** — Der Link öffnet das Formular für eine einmalige Spende. Dafür brauchst du kein Abo.
+
+[Sicher bezahlen](../SECURITY.md#sicher-bezahlen) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+Die Unterstützung ist freiwillig. [Abos](https://boosty.to/vasyanvc) und [einmalige Spenden](https://boosty.to/vasyanvc/donate) haben keinen Einfluss auf den Zugang zu Funktionen, Updates oder Builds.
 
 <p align="center"><strong>Monatliche Abopreise am 30. Dezember 2026</strong></p>
 
@@ -224,8 +229,8 @@ Die Liste ist öffentlich. Wähle einen Spitznamen, den andere sehen dürfen. Ve
 
 | Abschnitt | Was erscheint |
 | --- | --- |
-| ₽ **Einmalige Spenden** | Spitznamen und Beträge in Rubel. Die Liste ist unabhängig vom Betrag nach Spitznamen sortiert. |
-| 🎖️ **Abonnements** | Marschall, General, Hauptmann, Feldwebel und Soldat in dieser Reihenfolge. Jede Gruppe zeigt Spitznamen ohne Abonnementpreise. Leere Gruppen bleiben ausgeblendet. |
+| ₽ **[Einmalige Spenden](https://boosty.to/vasyanvc/donate)** | Spitznamen und Beträge in Rubel. Die Liste ist unabhängig vom Betrag nach Spitznamen sortiert. |
+| 🎖️ **[Abonnements](https://boosty.to/vasyanvc)** | Marschall, General, Hauptmann, Feldwebel und Soldat in dieser Reihenfolge. Jede Gruppe zeigt Spitznamen ohne Abonnementpreise. Leere Gruppen bleiben ausgeblendet. |
 
 Zuerst erscheinen Namen mit den Anfangszeichen 0–9, dann Namen mit A–Z oder a–z und schließlich alle übrigen Namen. Innerhalb der Gruppen werden Zahlen nach ihrem Wert sortiert, sodass 2Fox vor 12Fox steht.
 

@@ -225,6 +225,8 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ホーム画面で支援者一覧を開きます。ウィンドウが大きい場合は、すでに一覧が表示されています。<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty のアカウントがなくても、支援をしていなくてもプレイできます。
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) · [支援方法の選び方](docs/Projects.md#支援方法の選び方)
+
 | 画面の表示 | 操作手順 |
 | --- | --- |
 | 支援者一覧を読み込み中… | ランチャーは最初の一覧が届くのを待っています。そのままランチャーを使用できます。 |

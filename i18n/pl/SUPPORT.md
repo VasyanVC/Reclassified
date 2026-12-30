@@ -225,6 +225,8 @@ Wróć do tego samego widoku na profilu testowym. Nie poruszaj kamerą i zmienia
 
 Na ekranie głównym otwórz „Tablicę podziękowań”. W większym oknie tablica jest już widoczna. Aby grać, nie potrzebujesz konta <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ani nie musisz dokonywać wpłaty.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate) · [Jak wesprzeć projekt](docs/Projects.md#jak-wesprzeć-projekt)
+
 | Co widzisz? | Co zrobić |
 | --- | --- |
 | Wczytywanie listy wspierających… | Launcher wciąż czeka na pierwszą listę. Możesz w tym czasie dalej z niego korzystać. |

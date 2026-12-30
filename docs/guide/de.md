@@ -22,7 +22,7 @@
 
 </details>
 
-<sub>Aus Russland mit Liebe · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Projekt auf Boosty unterstützen</a></sub>
+<sub>Aus Russland mit Liebe · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Projekt auf Boosty unterstützen</a> · <a href="https://boosty.to/vasyanvc/donate">₽ Einmalige Spende ↗</a></sub>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> ist ein inoffizielles, nicht kommerzielles Projekt auf Basis von <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Durch statische Rekompilierung soll <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> von der <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> auf weitere Plattformen kommen. Die aktuelle Version läuft unter <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. Im Launcher kannst du das Spiel vorbereiten, Profile anlegen und Grafik, Ton, Steuerung und HUD anpassen.</p>
 
@@ -102,7 +102,7 @@
 
 <p><strong>Fehler melden.</strong> Wähle auf <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> das passende Formular. Gib die Launcher-Version, die Titel-ID, die Spielversion und die Schritte zum Reproduzieren des Fehlers an. Falls das Formular Protokollauszüge erlaubt, teile nur die relevanten Zeilen ohne persönliche Daten.</p>
 
-<p><strong>Das Projekt unterstützen.</strong> Öffne über den Link oder den QR-Code die <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>-Seite von <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>. Du kannst ein Monatsabo abschließen oder einmalig spenden. Auf der Ehrentafel stehen Abonnenten mit ihrem Spitznamen unter ihrem Rang. Bei einmaligen Spenden erscheinen der Spitzname und der Betrag in Rubel.</p>
+<p><strong>Das Projekt unterstützen.</strong> Öffne über den Link oder den QR-Code die <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>-Seite von <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>. Du kannst ein <a href="https://boosty.to/vasyanvc">Monatsabo</a> abschließen oder <a href="https://boosty.to/vasyanvc/donate">einmalig spenden</a>. Auf der Ehrentafel stehen Abonnenten mit ihrem Spitznamen unter ihrem Rang. Bei <a href="https://boosty.to/vasyanvc/donate">einmaligen Spenden</a> erscheinen der Spitzname und der Betrag in Rubel.</p>
 
 <sub>Verwandte Themen · <a href="#spieleinstellungen-auf-dem-pc">Spieleinstellungen auf dem PC</a> · <a href="#overlay-öffnen-und-skalieren">Overlay öffnen und skalieren</a> · <a href="#profile-archive-und-zurücksetzen">Profil</a> · <a href="#statische-rekompilierung-schritt-für-schritt">Statische Rekompilierung Schritt für Schritt</a></sub>
 
@@ -280,7 +280,7 @@
 
 <p><strong>Soldat</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
-<p>Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu springen. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem Eintrag.</p>
+<p>Die Ehrentafel zeigt zuerst <a href="https://boosty.to/vasyanvc/donate">einmalige Spenden</a> in Rubel, dann die Abostufen vom höchsten bis zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu springen. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem Eintrag.</p>
 
 <p>Die Liste ist öffentlich. Wähle einen Spitznamen, den andere sehen dürfen. Veröffentliche keine Belege oder Zahlungsdaten. Die aktuellen Preise findest du auf <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>.</p>
 

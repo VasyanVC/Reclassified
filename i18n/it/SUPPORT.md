@@ -225,6 +225,8 @@ Torna alla stessa inquadratura con un profilo di prova. Tieni ferma la visuale e
 
 Apri la Bacheca dei sostenitori nella schermata iniziale. Nelle finestre più grandi la bacheca è già visibile. Puoi giocare anche senza un account <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty e senza versare contributi.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc) · [₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate) · [Come sostenere il progetto](docs/Projects.md#come-sostenere-il-progetto)
+
 | Che cosa vedi | Cosa fare |
 | --- | --- |
 | Caricamento dei sostenitori… | Il launcher attende ancora il primo elenco. Puoi continuare a usarlo. |

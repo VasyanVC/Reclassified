@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#developer"><picture><img src="docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Meet&nbsp;the&nbsp;developer</a> · <a href="https://github.com/VasyanVC"><picture><img src="docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.</p>
+<p align="center">Support is optional. <a href="https://boosty.to/vasyanvc">Subscriptions</a> and <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> have no effect on access to features, updates or builds.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Monthly subscription</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">One-time donation</a></th></tr></thead><tbody><tr><td align="center">Nickname under your tier</td><td align="center">Nickname and amount in rubles</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Monthly subscription</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">One-time donation</a></th></tr></thead><tbody><tr><td align="center">Nickname under your tier</td><td align="center">Nickname and amount in rubles</td></tr></tbody></table>
 
-<p align="center"><strong>Monthly subscription prices as of December 30, 2026</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Monthly subscription prices as of December 30, 2026</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Launcher tier</th><th align="right" width="124"><picture><img src="docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Marshal</strong></td><td align="right">5 000</td><td align="right">65.00</td><td align="right">61.00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;How the supporter board works</summary>
 
-Subscriptions help fund this project and future work. I list your nickname under your tier.
+[Subscriptions](https://boosty.to/vasyanvc) help fund this project and future work. I list your nickname under your tier.
 
-₽ **One-time donations** · Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount.
+₽ **[One-time donations](https://boosty.to/vasyanvc/donate)** · Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount.
 
 I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) manually. A payment does not automatically add a name. The launcher checks the list on the home screen and can display a cached copy offline. For details, see [network access](docs/TECHNOLOGY.md#local-data-and-network-access) and [troubleshooting](SUPPORT.md#supporter-board). Keep payment details and receipts out of public reports.
 

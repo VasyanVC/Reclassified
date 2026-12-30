@@ -189,7 +189,7 @@
 
 #### Добровольная поддержка автора
 
-<p>Поддержка добровольна. Откройте <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> в браузере, чтобы подписаться или сделать разовый взнос. Можно также воспользоваться ссылкой или QR-кодом на главном экране лаунчера или в разделе «Информация». Перед оплатой убедитесь, что на странице указан автор <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
+<p>Поддержка добровольна. Откройте <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> в браузере, чтобы <a href="https://boosty.to/vasyanvc">подписаться</a> или <a href="https://boosty.to/vasyanvc/donate">сделать разовый взнос</a>. Можно также воспользоваться ссылкой или QR-кодом на главном экране лаунчера или в разделе «Информация». Перед оплатой убедитесь, что на странице указан автор <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Равный доступ.</strong> Ни сам взнос, ни его размер не влияют на доступ к программе, её функциям и обновлениям. Поддержка не даёт прав на игру, приоритета в обслуживании или гарантии реализации конкретной функции.</p>
 
@@ -204,9 +204,14 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Поддержать Reclassified · Подписка на месяц или разовый донат · Ваш ник на доске благодарностей в лаунчере · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Безопасность платежей](../SECURITY.md#безопасность-платежей) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### Как выбрать способ поддержки
 
-Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам.
+- **[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Подписка на месяц ↗](https://boosty.to/vasyanvc)** — QR-код открывает страницу автора. Выберите там уровень подписки.
+- **[₽ Разовый донат ↗](https://boosty.to/vasyanvc/donate)** — Ссылка открывает форму разового доната. Подписка для этого не нужна.
+
+[Безопасность платежей](../SECURITY.md#безопасность-платежей) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+Поддержка добровольна. [Подписка](https://boosty.to/vasyanvc) и [разовые донаты](https://boosty.to/vasyanvc/donate) не влияют на доступ к функциям, обновлениям или сборкам.
 
 <p align="center"><strong>Цены подписки за месяц на 30 декабря 2026 года</strong></p>
 
@@ -224,8 +229,8 @@
 
 | Раздел | Что отображается |
 | --- | --- |
-| ₽ **Разовые донаты** | Ники и суммы в рублях. Записи отсортированы по нику независимо от суммы. |
-| 🎖️ **Подписки** | Уровни идут в порядке «Маршал», «Генерал», «Капитан», «Сержант», «Рядовой». В каждой группе видны ники без стоимости подписки. Пустые группы скрыты. |
+| ₽ **[Разовые донаты](https://boosty.to/vasyanvc/donate)** | Ники и суммы в рублях. Записи отсортированы по нику независимо от суммы. |
+| 🎖️ **[Подписки](https://boosty.to/vasyanvc)** | Уровни идут в порядке «Маршал», «Генерал», «Капитан», «Сержант», «Рядовой». В каждой группе видны ники без стоимости подписки. Пустые группы скрыты. |
 
 Первыми идут ники, начинающиеся с цифр 0–9, затем с латинских букв A–Z или a–z, потом остальные. Внутри группы числа сравниваются по значению, поэтому 2Fox идёт перед 12Fox.
 

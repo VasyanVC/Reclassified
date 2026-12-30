@@ -225,6 +225,8 @@ Para [informar de un problema gráfico o del HUD](https://github.com/VasyanVC/Re
 
 Abre el panel de colaboradores en la pantalla de inicio. Si la ventana es grande, el panel ya está visible. Puedes jugar sin tener cuenta en <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ni hacer aportaciones.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate) · [Cómo apoyar el proyecto](docs/Projects.md#cómo-apoyar-el-proyecto)
+
 | ¿Qué ves? | Qué hacer |
 | --- | --- |
 | Cargando colaboradores… | El lanzador sigue esperando la primera lista. Puedes seguir usándolo. |

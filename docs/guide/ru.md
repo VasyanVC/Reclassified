@@ -22,7 +22,7 @@
 
 </details>
 
-<sub>Из России с любовью · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Поддержать проект на Boosty</a></sub>
+<sub>Из России с любовью · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Поддержать проект на Boosty</a> · <a href="https://boosty.to/vasyanvc/donate">₽ Разовый донат ↗</a></sub>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> — неофициальный некоммерческий проект на базе <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Его цель — перенести <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> с <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> на другие платформы с помощью статической рекомпиляции. Текущая сборка предназначена для <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. В лаунчере можно подготовить игру, создать профили и настроить изображение, звук, управление и HUD.</p>
 
@@ -102,7 +102,7 @@
 
 <p><strong>Как сообщить об ошибке.</strong> На <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> выберите форму по теме. Укажите версию лаунчера, код издания, версию игры и шаги для повторения ошибки. Если форма допускает выдержку из журнала, оставьте только нужные строки без личных данных.</p>
 
-<p><strong>Как поддержать проект.</strong> По ссылке или QR-коду откройте страницу <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Можно оформить ежемесячную подписку или сделать разовый донат. На доске благодарностей указываются ник и уровень подписки, а для разовых донатов — ник и сумма в рублях.</p>
+<p><strong>Как поддержать проект.</strong> По ссылке или QR-коду откройте страницу <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Можно оформить <a href="https://boosty.to/vasyanvc">ежемесячную подписку</a> или сделать <a href="https://boosty.to/vasyanvc/donate">разовый донат</a>. На доске благодарностей указываются ник и уровень подписки, а для <a href="https://boosty.to/vasyanvc/donate">разовых донатов</a> — ник и сумма в рублях.</p>
 
 <sub>См. также · <a href="#возможности-версии-для-пк">Возможности версии для ПК</a> · <a href="#как-открыть-оверлей-и-изменить-его-размер">Как открыть оверлей и изменить его размер</a> · <a href="#профили-архивы-и-сброс">Профили</a> · <a href="#статическая-рекомпиляция-по-шагам">Статическая рекомпиляция по шагам</a></sub>
 
@@ -280,7 +280,7 @@
 
 <p><strong>Рядовой</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
-<p>На доске благодарностей сначала идут разовые донаты с суммами в рублях, затем уровни подписки от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически.</p>
+<p>На доске благодарностей сначала идут <a href="https://boosty.to/vasyanvc/donate">разовые донаты</a> с суммами в рублях, затем уровни подписки от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически.</p>
 
 <p>Список общедоступен. Выберите ник, который готовы показать другим. Не публикуйте чеки и платёжные данные. Актуальные цены смотрите на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>.</p>
 

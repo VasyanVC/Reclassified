@@ -22,7 +22,7 @@
 
 ## Überblick und Einstieg
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L61)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L62)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -33,7 +33,7 @@
 
 ## Kompatibilität und Leistung
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L194)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L197)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -46,13 +46,13 @@
 
 ## Einrichtung und Start
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L330)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L333)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
 | [Erster Start und Anpassung](Installation.md#erster-start-und-anpassung) | Ein Profil anlegen und eine unterbrochene Einrichtung fortsetzen. |
 | [Projektziele und Verbreitung](Projects.md#projektziele-und-verbreitung) | Erfahren, warum sich diese Laufzeitumgebung nicht für ein anderes Spiel eignet. |
-| [Freiwillige Unterstützung des Autors](Projects.md#freiwillige-unterstützung-des-autors) | Die Identität des Entwicklers prüfen und den eigenen Eintrag auf der Ehrentafel finden. |
+| [Freiwillige Unterstützung des Autors](Projects.md#freiwillige-unterstützung-des-autors) | Die Identität des Entwicklers prüfen und den eigenen Eintrag auf der Ehrentafel finden.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 und PC-Einrichtung](Installation.md#windows-11-windows-10-und-pc-einrichtung) | Prüfen, was im Paket enthalten ist und was zusätzlich benötigt wird. |
 | [Projektpflege und Updates](Projects.md#projektpflege-und-updates) | Vor dem Wechsel zu einer anderen Version das Profil sichern. |
 | [Dein Spiel und die Systemsoftware](Installation.md#dein-spiel-und-die-systemsoftware) | Installierte Dateien prüfen und die Arbeitskopien finden. |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L701)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L706)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1002)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1007)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1125)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1130)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1334)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1339)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1433)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1438)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1725)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L1730)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2333)</sub>
+<sub>[Diesen Abschnitt als reinen Text lesen](Information.txt#L2338)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

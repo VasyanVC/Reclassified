@@ -189,7 +189,7 @@ I primi tre link documentano le modifiche alla documentazione di questo reposito
 
 #### Sostegno volontario all’autore
 
-<p>Il sostegno è facoltativo. Visita <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> nel browser per abbonarti o versare un contributo una tantum. Puoi anche usare il link o il codice QR nella schermata iniziale del launcher o in Informazioni. Prima di contribuire verifica che il creatore sia <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
+<p>Il sostegno è facoltativo. Visita <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> nel browser per <a href="https://boosty.to/vasyanvc">abbonarti</a> o <a href="https://boosty.to/vasyanvc/donate">versare un contributo una tantum</a>. Puoi anche usare il link o il codice QR nella schermata iniziale del launcher o in Informazioni. Prima di contribuire verifica che il creatore sia <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Parità di accesso.</strong> L’accesso all’applicazione, alle funzioni e agli aggiornamenti è indipendente dai contributi. Il sostegno economico non conferisce diritti sul gioco né assistenza prioritaria e non garantisce l’aggiunta di una funzione.</p>
 
@@ -204,9 +204,14 @@ La schermata iniziale mostra un’anteprima. Quando sono disponibili dei nomi, e
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Sostieni Reclassified · Abbonamento mensile o donazione una tantum · Il tuo nickname sulla bacheca dei sostenitori · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sicurezza dei pagamenti](../SECURITY.md#sicurezza-dei-pagamenti) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### Come sostenere il progetto
 
-Il sostegno è facoltativo. Gli abbonamenti e le donazioni singole non influiscono sull’accesso a funzionalità, aggiornamenti o build.
+- **[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc)** — Scansiona il codice QR per aprire la pagina dello sviluppatore e scegliere un livello di abbonamento.
+- **[₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate)** — Il link apre il modulo per una donazione una tantum. Non serve un abbonamento.
+
+[Sicurezza dei pagamenti](../SECURITY.md#sicurezza-dei-pagamenti) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+Il sostegno è facoltativo. Gli [abbonamenti](https://boosty.to/vasyanvc) e le [donazioni singole](https://boosty.to/vasyanvc/donate) non influiscono sull’accesso a funzionalità, aggiornamenti o build.
 
 <p align="center"><strong>Tariffe mensili degli abbonamenti al 30 dicembre 2026</strong></p>
 
@@ -224,8 +229,8 @@ L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare 
 
 | Sezione | Che cosa appare |
 | --- | --- |
-| ₽ **Donazioni una tantum** | Soprannomi e importi in rubli. L’elenco è ordinato per soprannome indipendentemente dall’importo. |
-| 🎖️ **Abbonamenti** | Maresciallo, Generale, Capitano, Sergente e Soldato, in quest’ordine. Ogni gruppo mostra i soprannomi senza i prezzi degli abbonamenti. I gruppi vuoti restano nascosti. |
+| ₽ **[Donazioni una tantum](https://boosty.to/vasyanvc/donate)** | Soprannomi e importi in rubli. L’elenco è ordinato per soprannome indipendentemente dall’importo. |
+| 🎖️ **[Abbonamenti](https://boosty.to/vasyanvc)** | Maresciallo, Generale, Capitano, Sergente e Soldato, in quest’ordine. Ogni gruppo mostra i soprannomi senza i prezzi degli abbonamenti. I gruppi vuoti restano nascosti. |
 
 Compaiono prima i nomi che iniziano con 0–9, poi quelli che iniziano con A–Z o a–z e infine tutti gli altri. All’interno di ogni gruppo i numeri seguono l’ordine naturale, quindi 2Fox precede 12Fox.
 

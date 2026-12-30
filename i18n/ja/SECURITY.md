@@ -18,6 +18,6 @@
 
 決済は<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boostyで行います。報告に領収書、パスワード、認証コードを添付しないでください。請求に関するお問い合わせは決済事業者にお願いします。
 
-[支援者一覧](docs/Projects.md#支援者一覧) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[支援者一覧](docs/Projects.md#支援者一覧) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate)
 
 [一般的なサポート](SUPPORT.md)

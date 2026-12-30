@@ -189,7 +189,7 @@ The first three links track this repository’s documentation. An upstream chang
 
 #### Voluntary support for the author
 
-<p>Support is optional. Visit <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> in your browser to subscribe or make a one-time contribution. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>. Before contributing, check that the creator is <a href="https://boosty.to/vasyanvc"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
+<p>Support is optional. Visit <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> in your browser to <a href="https://boosty.to/vasyanvc">subscribe</a> or <a href="https://boosty.to/vasyanvc/donate">make a one-time contribution</a>. You can also use the link or QR code on the launcher home screen or in <strong>Information</strong>. Before contributing, check that the creator is <a href="https://boosty.to/vasyanvc"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Equal access.</strong> Access to the application, features and updates is independent of contributions. Contributing does not grant rights to the game, priority support or a guarantee that a feature will be added.</p>
 
@@ -204,9 +204,14 @@ The home screen shows a preview. When names are available, expand the list to se
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Support Reclassified · Subscribe monthly or make a one-time donation · Your nickname on the launcher’s supporter board · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Payment safety](../SECURITY.md#payment-safety) · [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### Choosing how to support the project
 
-Support is optional. Subscriptions and one-time donations have no effect on access to features, updates or builds.
+- **[<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc)** — Scan the QR code to open the creator’s page and choose a subscription tier.
+- **[₽ One-time donation ↗](https://boosty.to/vasyanvc/donate)** — This link opens the one-time donation form. No subscription is required.
+
+[Payment safety](../SECURITY.md#payment-safety) · [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+Support is optional. [Subscriptions](https://boosty.to/vasyanvc) and [one-time donations](https://boosty.to/vasyanvc/donate) have no effect on access to features, updates or builds.
 
 <p align="center"><strong>Monthly subscription prices as of December 30, 2026</strong></p>
 
@@ -224,8 +229,8 @@ The list is public. Choose a nickname you’re comfortable sharing. Keep receipt
 
 | Section | What appears |
 | --- | --- |
-| ₽ **One-time donations** | Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount. |
-| 🎖️ **Subscriptions** | Marshal, General, Captain, Sergeant and Private, in that order. Each group lists nicknames without subscription prices. Empty groups stay hidden. |
+| ₽ **[One-time donations](https://boosty.to/vasyanvc/donate)** | Nicknames and amounts in rubles. The list is ordered by nickname, regardless of the amount. |
+| 🎖️ **[Subscriptions](https://boosty.to/vasyanvc)** | Marshal, General, Captain, Sergeant and Private, in that order. Each group lists nicknames without subscription prices. Empty groups stay hidden. |
 
 Names starting with 0–9 appear first, followed by names starting with A–Z or a–z, then all other names. Within each group, numbers sort naturally, so *2Fox* comes before *12Fox*.
 

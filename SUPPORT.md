@@ -225,6 +225,8 @@ Revisit the same view in a test profile. Keep the camera still and change one se
 
 Open **Supporter board** on the home screen. In a larger window, the board is already visible. You can play without a <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty account or a contribution.
 
+[<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) · [Choosing how to support the project](docs/Projects.md#choosing-how-to-support-the-project)
+
 | What you see | What to do |
 | --- | --- |
 | Loading supporters… | The launcher is still waiting for the first list. You can continue using it. |

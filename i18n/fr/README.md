@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#développeur"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Découvrir le développeur</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Le soutien est facultatif. Les abonnements et les dons ponctuels ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel.</p>
+<p align="center">Le soutien est facultatif. Les <a href="https://boosty.to/vasyanvc">abonnements</a> et les <a href="https://boosty.to/vasyanvc/donate">dons ponctuels</a> ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Abonnement mensuel</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Don ponctuel</a></th></tr></thead><tbody><tr><td align="center">Pseudo sous votre grade</td><td align="center">Pseudo et montant en roubles</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Abonnement mensuel</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Don ponctuel</a></th></tr></thead><tbody><tr><td align="center">Pseudo sous votre grade</td><td align="center">Pseudo et montant en roubles</td></tr></tbody></table>
 
-<p align="center"><strong>Tarifs mensuels des abonnements au 30 décembre 2026</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Tarifs mensuels des abonnements au 30 décembre 2026</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Grade dans le lanceur</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Maréchal</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Fonctionnement du mur des soutiens</summary>
 
-Votre abonnement soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade correspondant à votre abonnement.
+Votre [abonnement](https://boosty.to/vasyanvc) soutient ce projet et les suivants. J’inscris votre pseudonyme sous le grade correspondant à votre abonnement.
 
-₽ **Dons ponctuels** · Pseudos et montants en roubles. La liste est triée par pseudo, quel que soit le montant.
+₽ **[Dons ponctuels](https://boosty.to/vasyanvc/donate)** · Pseudos et montants en roubles. La liste est triée par pseudo, quel que soit le montant.
 
 Je mets à jour manuellement la [liste publique des soutiens](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Aucun paiement n’y ajoute automatiquement un nom. Le lanceur consulte la liste depuis l’écran d’accueil et peut afficher une copie en cache hors ligne. Pour en savoir plus, consultez les rubriques sur l’[accès au réseau](docs/TECHNOLOGY.md#données-locales-et-accès-au-réseau) et le [dépannage](SUPPORT.md#mur-des-soutiens). Ne joignez ni informations de paiement ni reçus à vos signalements publics.
 

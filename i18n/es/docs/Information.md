@@ -22,7 +22,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Resumen y primeros pasos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L63)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L64)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -33,7 +33,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Compatibilidad y rendimiento
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L201)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L204)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -46,13 +46,13 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Configuración e inicio
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L336)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L339)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
 | [Inicio y personalización](Installation.md#inicio-y-personalización) | Crea un perfil y reanuda la configuración si se interrumpe. |
 | [Objetivos y distribución del proyecto](Projects.md#objetivos-y-distribución-del-proyecto) | Descubre por qué otros juegos no pueden usar este entorno de ejecución. |
-| [Apoyo voluntario al autor](Projects.md#apoyo-voluntario-al-autor) | Comprueba la identidad del creador y busca tu nombre en el panel de colaboradores. |
+| [Apoyo voluntario al autor](Projects.md#apoyo-voluntario-al-autor) | Comprueba la identidad del creador y busca tu nombre en el panel de colaboradores.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate) |
 | [Configuración del PC con <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 o <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10](Installation.md#configuración-del-pc-con-windows-11-o-windows-10) | Comprueba qué incluye el paquete y qué necesitas conseguir por separado. |
 | [Mantenimiento y actualizaciones del proyecto](Projects.md#mantenimiento-y-actualizaciones-del-proyecto) | Haz una copia de seguridad de tu perfil antes de cambiar de versión. |
 | [Tu copia del juego y el software del sistema](Installation.md#tu-copia-del-juego-y-el-software-del-sistema) | Verifica los archivos instalados y localiza las copias de trabajo. |
@@ -68,7 +68,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Ajustes del juego en PC
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L706)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L711)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -85,7 +85,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Interfaz y ajustes en el juego
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1007)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1012)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -98,7 +98,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Perfil y progreso
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1124)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1129)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -114,7 +114,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Mi trabajo en el proyecto
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1333)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1338)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -122,7 +122,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Tecnología y datos
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1433)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1438)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L1727)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L1732)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>[Leer esta sección en texto sin formato](Information.txt#L2342)</sub>
+<sub>[Leer esta sección en texto sin formato](Information.txt#L2347)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

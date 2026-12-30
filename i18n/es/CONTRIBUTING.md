@@ -89,9 +89,9 @@ Usa el formulario de documentación para proponer cambios en textos y enlaces. E
 
 ### Apoyo en Boosty
 
-El apoyo es voluntario. Las suscripciones y los donativos puntuales no afectan al acceso a las funciones, las actualizaciones ni las compilaciones. La lista es pública. Elige un alias que quieras compartir. No publiques recibos ni datos de pago. Consulta los precios actuales en <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+El apoyo es voluntario. Las [suscripciones](https://boosty.to/vasyanvc) y los [donativos puntuales](https://boosty.to/vasyanvc/donate) no afectan al acceso a las funciones, las actualizaciones ni las compilaciones. La lista es pública. Elige un alias que quieras compartir. No publiques recibos ni datos de pago. Consulta los precios actuales en <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 
-[Panel de colaboradores](docs/Projects.md#panel-de-colaboradores) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Seguridad de los pagos](SECURITY.md#seguridad-de-los-pagos)
+[Panel de colaboradores](docs/Projects.md#panel-de-colaboradores) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate) · [Seguridad de los pagos](SECURITY.md#seguridad-de-los-pagos)
 
 ## Fuentes y asistencia de IA
 

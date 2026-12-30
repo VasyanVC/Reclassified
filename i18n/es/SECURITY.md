@@ -18,6 +18,6 @@ Indica la versión, la función afectada y el posible impacto. Espera a contar c
 
 Los pagos se realizan en <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Nunca compartas recibos, contraseñas ni códigos de verificación en una incidencia. Si tienes dudas sobre un cargo, contacta con el proveedor de pagos.
 
-[Panel de colaboradores](docs/Projects.md#panel-de-colaboradores) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[Panel de colaboradores](docs/Projects.md#panel-de-colaboradores) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Suscripción mensual ↗](https://boosty.to/vasyanvc) · [₽ Donación puntual ↗](https://boosty.to/vasyanvc/donate)
 
 [Asistencia general](SUPPORT.md)

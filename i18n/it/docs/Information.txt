@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Sostieni il progetto su Boosty  ·  https://boosty.to/vasyanvc
+Donazione una tantum  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified è un progetto non ufficiale e non commerciale basato su Project Nativ. Grazie
 alla ricompilazione statica, porta Call of Duty®: Black Ops Declassified da PlayStation® Vita
@@ -141,6 +142,8 @@ Come sostenere il progetto. Apri la pagina Boosty di VasyanVC tramite il link o 
 Puoi sottoscrivere un abbonamento mensile o fare una donazione una tantum. La bacheca dei
 sostenitori mostra i nickname degli abbonati per grado. Per le donazioni una tantum indica il
 nickname e l’importo in rubli.
+Abbonamento mensile  ·  https://boosty.to/vasyanvc
+Donazione una tantum  ·  https://boosty.to/vasyanvc/donate
 
 Vedi anche · Impostazioni di gioco su PC / Aprire e ridimensionare l’overlay / Profili /
 Ricompilazione statica passo per passo
@@ -411,6 +414,8 @@ La bacheca dei sostenitori mostra prima le donazioni singole in rubli, poi i liv
 abbonamento in ordine decrescente. Espandi la bacheca per cercare un nome o passare a un
 livello. VasyanVC aggiorna l’elenco manualmente. Il pagamento non aggiunge il tuo nome in
 automatico.
+Abbonamento mensile  ·  https://boosty.to/vasyanvc
+Donazione una tantum  ·  https://boosty.to/vasyanvc/donate
 
 L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati
 di pagamento. Consulta i prezzi aggiornati su Boosty.
@@ -2680,6 +2685,9 @@ https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/
 
 Sostieni il progetto su Boosty
 https://boosty.to/vasyanvc
+
+Donazione una tantum
+https://boosty.to/vasyanvc/donate
 
 SPIR-V
 https://www.khronos.org/spirv/

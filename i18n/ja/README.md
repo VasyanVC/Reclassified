@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#開発者"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;開発者について</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。</p>
+<p align="center">支援は任意です。<a href="https://boosty.to/vasyanvc">月額支援</a>や<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>の有無にかかわらず、利用できる機能、更新、ビルドは同じです。</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">月額支援</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">1 回限りの寄付</a></th></tr></thead><tbody><tr><td align="center">ランク別のニックネーム</td><td align="center">ニックネームと金額（ルーブル）</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">月額支援</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">1 回限りの寄付</a></th></tr></thead><tbody><tr><td align="center">ランク別のニックネーム</td><td align="center">ニックネームと金額（ルーブル）</td></tr></tbody></table>
 
-<p align="center"><strong>月額支援の料金（2026年12月30日時点）</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">月額支援の料金（2026年12月30日時点）</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">ランチャーでのランク</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>元帥</strong></td><td align="right">5 000</td><td align="right">65.00</td><td align="right">61.00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;支援者一覧の仕組み</summary>
 
-月額支援は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。
+[月額支援](https://boosty.to/vasyanvc)は、このプロジェクトと今後の開発に役立てます。選んだランクの欄に私がニックネームを掲載します。
 
-₽ **1 回限りの寄付** · ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。
+₽ **[1 回限りの寄付](https://boosty.to/vasyanvc/donate)** · ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。
 
 [支援者の公開リスト](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)は私が手動で更新しています。支払い後に名前が自動で追加されることはありません。ランチャーはホーム画面で一覧を確認し、オフラインではキャッシュを表示できます。詳しくは[ネットワークアクセス](docs/TECHNOLOGY.md#ローカルデータとネットワークアクセス)と[トラブルシューティング](SUPPORT.md#支援者一覧)を参照してください。公開の報告に決済情報や領収書を含めないでください。
 

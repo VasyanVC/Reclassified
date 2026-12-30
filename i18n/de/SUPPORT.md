@@ -225,6 +225,8 @@ Rufe dieselbe Ansicht in einem Testprofil auf. Halte die Kamera still und änder
 
 Öffne auf dem Startbildschirm die Ehrentafel. In einem größeren Fenster ist sie bereits sichtbar. Du kannst ohne <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty-Konto und ohne Beitrag spielen.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate) · [So kannst du das Projekt unterstützen](docs/Projects.md#so-kannst-du-das-projekt-unterstützen)
+
 | Was du siehst | Vorgehen |
 | --- | --- |
 | Liste wird geladen… | Der Launcher wartet noch auf die erste Liste. Du kannst ihn weiterverwenden. |

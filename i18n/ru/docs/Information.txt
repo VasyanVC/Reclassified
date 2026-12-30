@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Поддержать проект на Boosty  ·  https://boosty.to/vasyanvc
+Разовый донат  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified — неофициальный некоммерческий проект на базе Project Nativ. Его цель — перенести
 Call of Duty®: Black Ops Declassified с PlayStation® Vita на другие платформы с помощью
@@ -138,6 +139,8 @@ PlayStation Network.
 Как поддержать проект. По ссылке или QR-коду откройте страницу VasyanVC на Boosty. Можно
 оформить ежемесячную подписку или сделать разовый донат. На доске благодарностей указываются
 ник и уровень подписки, а для разовых донатов — ник и сумма в рублях.
+Подписка на месяц  ·  https://boosty.to/vasyanvc
+Разовый донат  ·  https://boosty.to/vasyanvc/donate
 
 См. также · Возможности версии для ПК / Как открыть оверлей и изменить его размер / Профили /
 Статическая рекомпиляция по шагам
@@ -394,6 +397,8 @@ Controller к компьютеру, продолжайте пользовать�
 На доске благодарностей сначала идут разовые донаты с суммами в рублях, затем уровни подписки
 от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню.
 VasyanVC обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически.
+Подписка на месяц  ·  https://boosty.to/vasyanvc
+Разовый донат  ·  https://boosty.to/vasyanvc/donate
 
 Список общедоступен. Выберите ник, который готовы показать другим. Не публикуйте чеки и
 платёжные данные. Актуальные цены смотрите на Boosty.
@@ -2658,6 +2663,9 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 
 Поддержать проект на Boosty
 https://boosty.to/vasyanvc
+
+Разовый донат
+https://boosty.to/vasyanvc/donate
 
 проверка целостности GitHub
 https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity

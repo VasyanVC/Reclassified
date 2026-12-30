@@ -98,7 +98,7 @@ Każdy test odpowiada na inne pytanie. Udana kompilacja potwierdza, że narzędz
 
 Launcher sprawdza listę przy pierwszym wyświetleniu ekranu głównego, później mniej więcej co godzinę, gdy ekran jest widoczny, oraz po odzyskaniu połączenia. Jeśli sprawdzenie się nie powiedzie, launcher ponawia próbę po minucie. Odstępy między kolejnymi próbami rosną do 15 minut. Gdy ekran główny jest ukryty, sprawdzanie zostaje wstrzymane.
 
-Lokalna kopia zawiera pseudonimy, poziomy subskrypcji i kwoty jednorazowych wpłat w rublach. Gdy wyszukujesz osobę lub skanujesz kod QR, widoczna lista pozostaje bez zmian. Aby zobaczyć oczekującą aktualizację, zamknij powiększony kod QR i zwiń tablicę.
+Lokalna kopia zawiera pseudonimy, [poziomy subskrypcji](https://boosty.to/vasyanvc) i kwoty [jednorazowych wpłat](https://boosty.to/vasyanvc/donate) w rublach. Gdy wyszukujesz osobę lub skanujesz kod QR, widoczna lista pozostaje bez zmian. Aby zobaczyć oczekującą aktualizację, zamknij powiększony kod QR i zwiń tablicę.
 
 Żądanie nie zawiera lokalnego pseudonimu, plików gry, profilu ani danych płatniczych. Serwer widzi adres sieciowy i nagłówki żądania. Brak odpowiedzi lub nieprawidłowa odpowiedź nie uniemożliwiają gry.
 

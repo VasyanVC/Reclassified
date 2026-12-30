@@ -22,7 +22,7 @@
 
 </details>
 
-<sub>De Russie avec amour · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Soutenir le projet sur Boosty</a></sub>
+<sub>De Russie avec amour · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Soutenir le projet sur Boosty</a> · <a href="https://boosty.to/vasyanvc/donate">₽ Don ponctuel ↗</a></sub>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> est un projet non officiel et non commercial fondé sur <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. La recompilation statique permet de porter <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> de la <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> vers d’autres plateformes. La version actuelle fonctionne sous <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. Le lanceur permet de préparer le jeu, de créer des profils et de régler les graphismes, le son, les commandes et le HUD.</p>
 
@@ -102,7 +102,7 @@
 
 <p><strong>Signaler un problème.</strong> Choisissez le formulaire adapté sur <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Indiquez la version du lanceur, l’identifiant du titre, la version du jeu et les étapes pour reproduire le problème. Si le formulaire autorise les extraits de journal, ne joignez que les lignes pertinentes, sans données personnelles.</p>
 
-<p><strong>Soutenir le projet.</strong> Ouvrez la page <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> via le lien ou le code QR. Vous pouvez souscrire un abonnement mensuel ou faire un don ponctuel. Le mur des soutiens affiche les pseudos des abonnés par grade. Pour les dons ponctuels, il indique le pseudo et le montant en roubles.</p>
+<p><strong>Soutenir le projet.</strong> Ouvrez la page <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> de <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> via le lien ou le code QR. Vous pouvez souscrire un <a href="https://boosty.to/vasyanvc">abonnement mensuel</a> ou faire un <a href="https://boosty.to/vasyanvc/donate">don ponctuel</a>. Le mur des soutiens affiche les pseudos des abonnés par grade. Pour les <a href="https://boosty.to/vasyanvc/donate">dons ponctuels</a>, il indique le pseudo et le montant en roubles.</p>
 
 <sub>Voir aussi · <a href="#paramètres-de-jeu-sur-pc">Paramètres de jeu sur PC</a> · <a href="#ouvrir-et-redimensionner-la-superposition">Ouvrir et redimensionner la superposition</a> · <a href="#profils-archives-et-réinitialisation">Profils</a> · <a href="#les-étapes-de-la-recompilation-statique">Les étapes de la recompilation statique</a></sub>
 
@@ -280,7 +280,7 @@
 
 <p><strong>Soldat</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
-<p>Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder à un niveau. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> met la liste à jour manuellement. Un paiement n’ajoute pas automatiquement votre pseudo.</p>
+<p>Le mur des soutiens affiche d’abord les <a href="https://boosty.to/vasyanvc/donate">dons ponctuels</a> en roubles, puis les niveaux d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder à un niveau. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> met la liste à jour manuellement. Un paiement n’ajoute pas automatiquement votre pseudo.</p>
 
 <p>La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez ni reçus ni données de paiement. Consultez les tarifs en vigueur sur <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>.</p>
 

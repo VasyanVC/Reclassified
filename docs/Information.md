@@ -22,7 +22,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Overview and first steps
 
-<sub>[Read this section in plain text](Information.txt#L58)</sub>
+<sub>[Read this section in plain text](Information.txt#L59)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -33,7 +33,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Compatibility and performance
 
-<sub>[Read this section in plain text](Information.txt#L183)</sub>
+<sub>[Read this section in plain text](Information.txt#L186)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -46,13 +46,13 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Setup and launch
 
-<sub>[Read this section in plain text](Information.txt#L314)</sub>
+<sub>[Read this section in plain text](Information.txt#L317)</sub>
 
 | In Information | What you can do |
 | --- | --- |
 | [First launch and personalization](Installation.md#first-launch-and-personalization) | Create a profile and resume an interrupted setup. |
 | [Project goals and distribution](Projects.md#project-goals-and-distribution) | Find out why a different game cannot use this runtime. |
-| [Voluntary support for the author](Projects.md#voluntary-support-for-the-author) | Verify the creator and find your entry on the supporter board. |
+| [Voluntary support for the author](Projects.md#voluntary-support-for-the-author) | Verify the creator and find your entry on the supporter board.<br>[<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 and PC setup](Installation.md#windows-11-windows-10-and-pc-setup) | Check what comes with the package and what you need separately. |
 | [Project maintenance and updates](Projects.md#project-maintenance-and-updates) | Back up your profile before changing builds. |
 | [Your game and system software](Installation.md#your-game-and-system-software) | Verify installed files and locate the working copies. |
@@ -68,7 +68,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## PC game settings
 
-<sub>[Read this section in plain text](Information.txt#L649)</sub>
+<sub>[Read this section in plain text](Information.txt#L654)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -85,7 +85,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## In-game overlay and settings
 
-<sub>[Read this section in plain text](Information.txt#L914)</sub>
+<sub>[Read this section in plain text](Information.txt#L919)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -98,7 +98,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Profile and progress
 
-<sub>[Read this section in plain text](Information.txt#L1020)</sub>
+<sub>[Read this section in plain text](Information.txt#L1025)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -114,7 +114,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## My work on the project
 
-<sub>[Read this section in plain text](Information.txt#L1204)</sub>
+<sub>[Read this section in plain text](Information.txt#L1209)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -122,7 +122,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Technology and data
 
-<sub>[Read this section in plain text](Information.txt#L1288)</sub>
+<sub>[Read this section in plain text](Information.txt#L1293)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>[Read this section in plain text](Information.txt#L1550)</sub>
+<sub>[Read this section in plain text](Information.txt#L1555)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>[Read this section in plain text](Information.txt#L2083)</sub>
+<sub>[Read this section in plain text](Information.txt#L2088)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

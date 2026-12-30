@@ -22,7 +22,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Panoramica e primi passi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L59)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L60)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -33,7 +33,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Compatibilità e prestazioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L198)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L201)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -46,13 +46,13 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Configurazione e avvio
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L335)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L338)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
 | [Primo avvio e personalizzazione](Installation.md#primo-avvio-e-personalizzazione) | Crea un profilo e riprendi la configurazione se si interrompe. |
 | [Obiettivi e distribuzione del progetto](Projects.md#obiettivi-e-distribuzione-del-progetto) | Scopri perché altri giochi non possono usare questo runtime. |
-| [Sostegno volontario all’autore](Projects.md#sostegno-volontario-allautore) | Verifica l’identità del creatore e cerca il tuo nome nella bacheca dei sostenitori. |
+| [Sostegno volontario all’autore](Projects.md#sostegno-volontario-allautore) | Verifica l’identità del creatore e cerca il tuo nome nella bacheca dei sostenitori.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc) · [₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate) |
 | [Configurazione del PC con <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 o <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10](Installation.md#configurazione-del-pc-con-windows-11-o-windows-10) | Controlla cosa include il pacchetto e cosa devi procurarti separatamente. |
 | [Manutenzione e aggiornamenti del progetto](Projects.md#manutenzione-e-aggiornamenti-del-progetto) | Esegui un backup del profilo prima di cambiare versione. |
 | [La tua copia del gioco e il software di sistema](Installation.md#la-tua-copia-del-gioco-e-il-software-di-sistema) | Verifica i file installati e individua le copie di lavoro. |
@@ -68,7 +68,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Impostazioni di gioco su PC
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L705)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L710)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -85,7 +85,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Pannello e impostazioni in gioco
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1010)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1015)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -98,7 +98,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Profilo e progressi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1129)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1134)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -114,7 +114,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Il mio lavoro sul progetto
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1336)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1341)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -122,7 +122,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Tecnologia e dati
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1435)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1440)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -143,7 +143,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Diritti e condizioni
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L1723)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L1728)</sub>
 
 | Nella sezione Informazioni | Cosa puoi fare |
 | --- | --- |
@@ -173,7 +173,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 
 ## Testi di licenza e avvisi
 
-<sub>[Leggi questa sezione in formato testo](Information.txt#L2327)</sub>
+<sub>[Leggi questa sezione in formato testo](Information.txt#L2332)</sub>
 
 [Consulta i 25 avvisi sui componenti](Notices.md) oppure [apri i testi originali](../../../docs/NOTICES.txt). Questo inventario comprende il progetto e i suoi strumenti di compilazione. I componenti inclusi possono variare da una versione all’altra.
 

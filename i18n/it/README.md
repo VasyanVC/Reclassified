@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#sviluppatore"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Conosci lo sviluppatore</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Il sostegno è facoltativo. Gli abbonamenti e le donazioni singole non influiscono sull’accesso a funzionalità, aggiornamenti o build.</p>
+<p align="center">Il sostegno è facoltativo. Gli <a href="https://boosty.to/vasyanvc">abbonamenti</a> e le <a href="https://boosty.to/vasyanvc/donate">donazioni singole</a> non influiscono sull’accesso a funzionalità, aggiornamenti o build.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Abbonamento mensile</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Donazione una tantum</a></th></tr></thead><tbody><tr><td align="center">Nickname sotto il tuo grado</td><td align="center">Nickname e importo in rubli</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Abbonamento mensile</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Donazione una tantum</a></th></tr></thead><tbody><tr><td align="center">Nickname sotto il tuo grado</td><td align="center">Nickname e importo in rubli</td></tr></tbody></table>
 
-<p align="center"><strong>Tariffe mensili degli abbonamenti al 30 dicembre 2026</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Tariffe mensili degli abbonamenti al 30 dicembre 2026</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Grado nel launcher</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Maresciallo</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Come funziona la bacheca dei sostenitori</summary>
 
-Il tuo abbonamento sostiene questo progetto e quelli futuri. Inserisco il tuo nickname nel livello che hai scelto.
+Il tuo [abbonamento](https://boosty.to/vasyanvc) sostiene questo progetto e quelli futuri. Inserisco il tuo nickname nel livello che hai scelto.
 
-₽ **Donazioni una tantum** · Soprannomi e importi in rubli. L’elenco è ordinato per soprannome indipendentemente dall’importo.
+₽ **[Donazioni una tantum](https://boosty.to/vasyanvc/donate)** · Soprannomi e importi in rubli. L’elenco è ordinato per soprannome indipendentemente dall’importo.
 
 Aggiorno manualmente l’[elenco pubblico dei sostenitori](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Un pagamento non aggiunge automaticamente un nome. Il launcher consulta l’elenco nella schermata iniziale e può mostrarne una copia in cache offline. Per i dettagli consulta l’[accesso alla rete](docs/TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) e la [risoluzione dei problemi](SUPPORT.md#bacheca-dei-sostenitori). Non includere dati di pagamento o ricevute nelle segnalazioni pubbliche.
 

@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Support the project on Boosty  ·  https://boosty.to/vasyanvc
+One-time donation  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified is an unofficial, non-commercial project built on Project Nativ. It uses static
 recompilation to bring Call of Duty®: Black Ops Declassified from PlayStation® Vita to other
@@ -132,6 +133,8 @@ relevant lines and remove personal information.
 How to support the project. Use the link or QR code to open VasyanVC’s Boosty page. Choose a
 monthly subscription or a one-time donation. The supporter board lists subscribers by nickname
 and tier. For one-time donations, it shows the nickname and amount in rubles.
+Monthly subscription  ·  https://boosty.to/vasyanvc
+One-time donation  ·  https://boosty.to/vasyanvc/donate
 
 See also · PC game settings / Opening and resizing the overlay / Profiles / Static
 recompilation step by step
@@ -387,6 +390,8 @@ Private — 250 ₽ · 3.30 USD · 3.10 EUR
 The supporter board lists one-time donations in rubles first, followed by subscription tiers
 from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
 updates the list manually. Payments do not add names automatically.
+Monthly subscription  ·  https://boosty.to/vasyanvc
+One-time donation  ·  https://boosty.to/vasyanvc/donate
 
 The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment
 details private. Check Boosty for current prices.
@@ -2448,6 +2453,9 @@ https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies
 
 Support the project on Boosty
 https://boosty.to/vasyanvc
+
+One-time donation
+https://boosty.to/vasyanvc/donate
 
 Tetris Holding v. Xio Interactive
 https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2009cv06115/235418/61/

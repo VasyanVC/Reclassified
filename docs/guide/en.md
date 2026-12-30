@@ -22,7 +22,7 @@
 
 </details>
 
-<sub>From Russia with Love · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Support the project on Boosty</a></sub>
+<sub>From Russia with Love · <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Support the project on Boosty</a> · <a href="https://boosty.to/vasyanvc/donate">₽ One-time donation ↗</a></sub>
 
 <p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> is an unofficial, non-commercial project built on <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../nativ-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. It uses static recompilation to bring <a href="https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified"><picture><img src="../marks/game.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty®: Black Ops Declassified</a> from <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation® Vita</a> to other platforms. The current build runs on <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows®</a> x64. Use the launcher to prepare the game, create player profiles and customize graphics, audio, controls and the HUD.</p>
 
@@ -102,7 +102,7 @@
 
 <p><strong>Report a problem.</strong> Choose the relevant form on <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Include the launcher version, title ID, game version and steps to reproduce the issue. If the form allows log excerpts, include only relevant lines and remove personal information.</p>
 
-<p><strong>How to support the project.</strong> Use the link or QR code to open <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>’s <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> page. Choose a monthly subscription or a one-time donation. The supporter board lists subscribers by nickname and tier. For one-time donations, it shows the nickname and amount in rubles.</p>
+<p><strong>How to support the project.</strong> Use the link or QR code to open <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>’s <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> page. Choose a <a href="https://boosty.to/vasyanvc">monthly subscription</a> or a <a href="https://boosty.to/vasyanvc/donate">one-time donation</a>. The supporter board lists subscribers by nickname and tier. For <a href="https://boosty.to/vasyanvc/donate">one-time donations</a>, it shows the nickname and amount in rubles.</p>
 
 <sub>Related topics · <a href="#pc-game-settings">PC game settings</a> · <a href="#opening-and-resizing-the-overlay">Opening and resizing the overlay</a> · <a href="#profiles-archives-and-reset">Profiles</a> · <a href="#static-recompilation-step-by-step">Static recompilation step by step</a></sub>
 
@@ -280,7 +280,7 @@
 
 <p><strong>Private</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>The supporter board lists one-time donations in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically.</p>
+<p>The supporter board lists <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically.</p>
 
 <p>The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> for current prices.</p>
 

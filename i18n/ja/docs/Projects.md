@@ -189,7 +189,7 @@
 
 #### 作者への任意の支援
 
-<p>支援は任意です。ブラウザーで <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開き、定期購読または 1 回限りの支援を選べます。ランチャーのホーム画面や「情報」にあるリンクや QR コードも使えます。支援の前に、クリエイター名が <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> であることを確認してください。</p>
+<p>支援は任意です。ブラウザーで <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開き、<a href="https://boosty.to/vasyanvc">定期購読</a>または <a href="https://boosty.to/vasyanvc/donate">1 回限りの支援</a>を選べます。ランチャーのホーム画面や「情報」にあるリンクや QR コードも使えます。支援の前に、クリエイター名が <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> であることを確認してください。</p>
 
 <p><strong>利用条件の公平性。</strong> 支援の有無にかかわらず、アプリや各機能、アップデートを利用できます。支援によってゲームの権利や優先サポートが得られるわけではなく、機能の実装も保証されません。</p>
 
@@ -204,9 +204,14 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Reclassified を支援する · 月額支援または 1 回限りの寄付 · ランチャーの支援者一覧にニックネームを掲載 · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [支払い時の注意](../SECURITY.md#支払い時の注意) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### 支援方法の選び方
 
-支援は任意です。月額支援や単発の寄付の有無にかかわらず、利用できる機能、更新、ビルドは同じです。
+- **[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc)** — QR コードから作者のページを開き、月額支援のプランを選びます。
+- **[₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate)** — リンクから 1 回限りの寄付フォームを開けます。月額支援への登録は不要です。
+
+[支払い時の注意](../SECURITY.md#支払い時の注意) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+支援は任意です。[月額支援](https://boosty.to/vasyanvc)や[単発の寄付](https://boosty.to/vasyanvc/donate)の有無にかかわらず、利用できる機能、更新、ビルドは同じです。
 
 <p align="center"><strong>月額支援の料金（2026年12月30日時点）</strong></p>
 
@@ -224,8 +229,8 @@
 
 | セクション | 表示内容 |
 | --- | --- |
-| ₽ **1 回限りの寄付** | ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。 |
-| 🎖️ **サブスクリプション** | 元帥、将軍、大尉、軍曹、二等兵の順です。グループごとにニックネームを表示し、購読料は表示しません。空のグループは非表示です。 |
+| ₽ **[1 回限りの寄付](https://boosty.to/vasyanvc/donate)** | ニックネームと寄付額（ルーブル）を表示します。金額にかかわらずニックネーム順に並びます。 |
+| 🎖️ **[サブスクリプション](https://boosty.to/vasyanvc)** | 元帥、将軍、大尉、軍曹、二等兵の順です。グループごとにニックネームを表示し、購読料は表示しません。空のグループは非表示です。 |
 
 先頭の文字が 0–9 の名前、A–Z または a–z の名前、その他の名前の順に並びます。各グループ内では数字を数値順に並べるので、2Fox は 12Fox より前に表示されます。
 

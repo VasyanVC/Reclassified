@@ -225,6 +225,8 @@
 
 Откройте доску благодарностей на главном экране. В большом окне она уже видна. Для игры не нужны ни учётная запись <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty, ни пожертвование.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Подписка на месяц ↗](https://boosty.to/vasyanvc) · [₽ Разовый донат ↗](https://boosty.to/vasyanvc/donate) · [Как выбрать способ поддержки](docs/Projects.md#как-выбрать-способ-поддержки)
+
 | Что на экране | Что делать |
 | --- | --- |
 | Загружается список… | Лаунчер ожидает первую загрузку списка. Им уже можно пользоваться. |

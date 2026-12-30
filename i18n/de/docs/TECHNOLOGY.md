@@ -98,7 +98,7 @@ Eine erfolgreiche Kompilierung prüft die Übersetzung und die Toolchain. Eine P
 
 Der Launcher prüft die Liste beim ersten Öffnen des Startbildschirms, danach etwa stündlich, solange er sichtbar ist, und sobald deine Verbindung wieder besteht. Schlägt eine Prüfung fehl, folgt der erste neue Versuch nach einer Minute. Die Abstände zwischen weiteren Versuchen betragen bis zu 15 Minuten. Bei ausgeblendetem Startbildschirm pausieren die Prüfungen.
 
-Die lokale Kopie enthält Spitznamen, Abonnementstufen und einmalige Beiträge in Rubel. Während du suchst oder einen QR-Code scannst, bleibt die angezeigte Liste unverändert. Schließe die vergrößerte Ansicht des Codes und die aufgeklappte Ehrentafel, um eine ausstehende Aktualisierung zu sehen.
+Die lokale Kopie enthält Spitznamen, [Abonnementstufen](https://boosty.to/vasyanvc) und [einmalige Beiträge](https://boosty.to/vasyanvc/donate) in Rubel. Während du suchst oder einen QR-Code scannst, bleibt die angezeigte Liste unverändert. Schließe die vergrößerte Ansicht des Codes und die aufgeklappte Ehrentafel, um eine ausstehende Aktualisierung zu sehen.
 
 Die Anfrage enthält weder deinen lokalen Spitznamen noch Spieldateien, Profil oder Zahlungsdaten. Der Serverbetreiber kann die Netzwerkadresse und die Kopfzeilen der Anfrage sehen. Eine fehlende oder ungültige Antwort verhindert das Spielen nicht.
 

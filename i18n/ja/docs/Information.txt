@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Boosty でプロジェクトを支援  ·  https://boosty.to/vasyanvc
+1 回限りの寄付  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified は Project Nativ を基盤とする非公式の非営利プロジェクトです。静的再コンパイルにより、PlayStation® Vita 版『Call of
 Duty®: Black Ops Declassified』をほかのプラットフォームに移植します。現在のビルドは Windows® x64
@@ -101,6 +102,8 @@ ID、ゲームのバージョン、再現手順を記入してください。ロ
 
 プロジェクトの支援方法。リンクまたは QR コードから VasyanVC の Boosty ページを開きます。月額支援と 1
 回限りの寄付を選べます。支援者一覧には月額支援者のニックネームがランク別に表示されます。1 回限りの寄付はニックネームと金額（ルーブル）が表示されます。
+月額支援  ·  https://boosty.to/vasyanvc
+1 回限りの寄付  ·  https://boosty.to/vasyanvc/donate
 
 関連項目 · PCゲームの設定 / オーバーレイの開閉とサイズ / プロフィール / 静的再コンパイルの手順
 
@@ -288,6 +291,8 @@ Boosty で Reclassified の開発やテストを支援できます。作者名�
 
 支援者一覧には、単発の寄付と金額（ルーブル）、続いて月額支援の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は VasyanVC
 が手動で更新します。支払い後に名前が自動で追加されることはありません。
+月額支援  ·  https://boosty.to/vasyanvc
+1 回限りの寄付  ·  https://boosty.to/vasyanvc/donate
 
 一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金はBoostyでご確認ください。
 
@@ -1663,6 +1668,9 @@ https://www.blizzard.com/
 
 Boosty でプロジェクトを支援
 https://boosty.to/vasyanvc
+
+1 回限りの寄付
+https://boosty.to/vasyanvc/donate
 
 BSA v. Ministerstvo kultury
 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393

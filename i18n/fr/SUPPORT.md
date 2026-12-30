@@ -225,6 +225,8 @@ Revenez au même point de vue avec un profil de test. Gardez la caméra immobile
 
 Ouvrez « Mur des soutiens » sur l’écran d’accueil. Il est déjà visible si la fenêtre est assez grande. Vous pouvez jouer sans compte <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ni contribution.
 
+[<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) · [Comment soutenir le projet](docs/Projects.md#comment-soutenir-le-projet)
+
 | Ce que vous voyez | Marche à suivre |
 | --- | --- |
 | Chargement de la liste… | Le lanceur attend encore la première liste. Vous pouvez continuer à utiliser le lanceur. |

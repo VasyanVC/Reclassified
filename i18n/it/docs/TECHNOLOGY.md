@@ -98,7 +98,7 @@ Una compilazione riuscita mette alla prova la traduzione e la toolchain. La veri
 
 Il launcher controlla l’elenco alla prima apertura della schermata iniziale, circa una volta all’ora mentre è visibile e quando si ripristina la connessione. Se un controllo fallisce, riprova dopo un minuto. L’intervallo tra i tentativi successivi aumenta fino a 15 minuti. I controlli si interrompono quando la schermata iniziale è nascosta.
 
-La copia locale contiene soprannomi, livelli di abbonamento e importi delle donazioni una tantum in rubli. Mentre esegui una ricerca o scansioni un codice QR, il launcher mantiene visibile l’elenco che stai leggendo. Per vedere un aggiornamento in sospeso chiudi il codice ingrandito e la bacheca espansa.
+La copia locale contiene soprannomi, [livelli di abbonamento](https://boosty.to/vasyanvc) e importi delle [donazioni una tantum](https://boosty.to/vasyanvc/donate) in rubli. Mentre esegui una ricerca o scansioni un codice QR, il launcher mantiene visibile l’elenco che stai leggendo. Per vedere un aggiornamento in sospeso chiudi il codice ingrandito e la bacheca espansa.
 
 La richiesta non include il soprannome locale, i file del gioco, il profilo o i dati di pagamento. Il server può vedere l’indirizzo di rete e le intestazioni della richiesta. Una risposta assente o non valida non impedisce di giocare.
 

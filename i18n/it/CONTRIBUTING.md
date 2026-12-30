@@ -89,9 +89,9 @@ Usa il modulo per la documentazione per proporre modifiche ai testi e ai link. I
 
 ### Sostegno su Boosty
 
-Il sostegno è facoltativo. Gli abbonamenti e le donazioni singole non influiscono sull’accesso a funzionalità, aggiornamenti o build. L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati di pagamento. Consulta i prezzi aggiornati su <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+Il sostegno è facoltativo. Gli [abbonamenti](https://boosty.to/vasyanvc) e le [donazioni singole](https://boosty.to/vasyanvc/donate) non influiscono sull’accesso a funzionalità, aggiornamenti o build. L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati di pagamento. Consulta i prezzi aggiornati su <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 
-[Bacheca dei sostenitori](docs/Projects.md#bacheca-dei-sostenitori) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sicurezza dei pagamenti](SECURITY.md#sicurezza-dei-pagamenti)
+[Bacheca dei sostenitori](docs/Projects.md#bacheca-dei-sostenitori) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc) · [₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate) · [Sicurezza dei pagamenti](SECURITY.md#sicurezza-dei-pagamenti)
 
 ## Fonti e assistenza dell’IA
 

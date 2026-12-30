@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Wesprzyj projekt na Boosty  ·  https://boosty.to/vasyanvc
+Jednorazowa wpłata  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified to nieoficjalny, niekomercyjny projekt oparty na Project Nativ. Dzięki
 rekompilacji statycznej przenosimy Call of Duty®: Black Ops Declassified z PlayStation® Vita
@@ -139,6 +140,8 @@ Jak wesprzeć projekt. Użyj linku lub kodu QR, aby otworzyć profil VasyanVC w 
 Możesz wykupić miesięczną subskrypcję lub dokonać jednorazowej wpłaty. Na tablicy podziękowań
 pseudonimy subskrybentów są pogrupowane według rangi. Przy jednorazowych wpłatach widnieje
 pseudonim i kwota w rublach.
+Subskrypcja miesięczna  ·  https://boosty.to/vasyanvc
+Jednorazowa wpłata  ·  https://boosty.to/vasyanvc/donate
 
 Zobacz też · Ustawienia gry na PC / Otwieranie i zmiana rozmiaru nakładki / Profil /
 Rekompilacja statyczna krok po kroku
@@ -401,6 +404,8 @@ Na tablicy podziękowań najpierw widać jednorazowe wpłaty w rublach, a nastę
 subskrypcji od najwyższego do najniższego. Rozwiń tablicę, aby wyszukać pseudonim lub przejść
 do wybranego poziomu. VasyanVC aktualizuje listę ręcznie. Wpłata nie dodaje pseudonimu
 automatycznie.
+Subskrypcja miesięczna  ·  https://boosty.to/vasyanvc
+Jednorazowa wpłata  ·  https://boosty.to/vasyanvc/donate
 
 Lista jest publiczna. Wybierz pseudonim, który chcesz udostępnić. Nie publikuj potwierdzeń
 wpłat ani danych płatniczych. Aktualne ceny znajdziesz na Boosty.
@@ -2662,6 +2667,9 @@ https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure
 
 Wesprzyj projekt na Boosty
 https://boosty.to/vasyanvc
+
+Jednorazowa wpłata
+https://boosty.to/vasyanvc/donate
 
 Windows 10
 https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025

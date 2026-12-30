@@ -399,6 +399,21 @@ for code in languages:
         )
         if section.count(card) != 1:
             errors.append((code, article, 'check linked Boosty QR banner'))
+    # The QR code is shared. Only the single payment action should bypass the profile.
+    creator = 'https://boosty.to/vasyanvc'
+    donation = creator + '/donate'
+    choices = re.findall(r'<th width="337" align="center"><a href="([^"]+)"', docs[localized(code, 'README.md')])
+    if choices != [creator, donation]:
+        errors.append((code, 'check monthly subscription and one-time donation destinations'))
+    for article in ('README.md', 'CONTRIBUTING.md', 'SECURITY.md', 'SUPPORT.md',
+                    'docs/Installation.md', 'docs/Projects.md', 'docs/TECHNOLOGY.md', 'docs/Information.md'):
+        section = docs[localized(code, article)]
+        urls = re.findall(r'(?:href="|\()(https://boosty\.to/[^")]+)', section)
+        if set(urls) != {creator, donation}:
+            errors.append((code, article, 'check both Boosty destinations'))
+    guide = docs[guides / (code + '.md')]
+    if guide.count(f'href="{donation}"') < 4 or txt.count(donation) < 4:
+        errors.append((code, 'check one-time donations in both editions of Information'))
     rates = tier_rows('README.md')
     if len(rates) != 5 or rates != tier_rows('docs/Projects.md'):
         errors.append((code, 'check all five monthly tiers in RUB, USD and EUR'))

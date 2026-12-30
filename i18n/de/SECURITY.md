@@ -18,6 +18,6 @@ Nenne die Version, die betroffene Funktion und mögliche Auswirkungen. Teile ver
 
 Zahlungen laufen über <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Veröffentliche in einer Meldung niemals Belege, Passwörter oder Bestätigungscodes. Wende dich bei Fragen zu Abbuchungen an den Zahlungsdienstleister.
 
-[Ehrentafel](docs/Projects.md#ehrentafel) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[Ehrentafel](docs/Projects.md#ehrentafel) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate)
 
 [Allgemeine Hilfe](SUPPORT.md)

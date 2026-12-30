@@ -98,7 +98,7 @@ A successful build shows that the toolchain can translate and compile the code. 
 
 The launcher checks the list when you first open the home screen, about once an hour while it stays open and whenever your connection is restored. If a check fails, the launcher tries again after one minute. The interval between retries gradually increases to 15 minutes. Checks pause while the home screen is hidden.
 
-The local copy lists nicknames, subscription tiers and the amounts of one-time donations in rubles. The displayed list stays the same while you search or scan a QR code. Close the enlarged QR code and collapse the board to see any pending updates.
+The local copy lists nicknames, [subscription tiers](https://boosty.to/vasyanvc) and the amounts of [one-time donations](https://boosty.to/vasyanvc/donate) in rubles. The displayed list stays the same while you search or scan a QR code. Close the enlarged QR code and collapse the board to see any pending updates.
 
 The request does not include your local nickname, game files, profile or payment details. The host can see the network address and request headers. A missing or invalid response does not block play.
 

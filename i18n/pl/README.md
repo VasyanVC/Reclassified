@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#twórca"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;O autorze</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Wsparcie jest dobrowolne. Subskrypcje i jednorazowe wpłaty nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.</p>
+<p align="center">Wsparcie jest dobrowolne. <a href="https://boosty.to/vasyanvc">Subskrypcje</a> i <a href="https://boosty.to/vasyanvc/donate">jednorazowe wpłaty</a> nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Subskrypcja miesięczna</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Jednorazowa wpłata</a></th></tr></thead><tbody><tr><td align="center">Pseudonim pod nazwą rangi</td><td align="center">Pseudonim i kwota w rublach</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Subskrypcja miesięczna</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Jednorazowa wpłata</a></th></tr></thead><tbody><tr><td align="center">Pseudonim pod nazwą rangi</td><td align="center">Pseudonim i kwota w rublach</td></tr></tbody></table>
 
-<p align="center"><strong>Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Ranga w launcherze</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Marszałek</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Jak działa tablica podziękowań</summary>
 
-Subskrypcja pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą.
+[Subskrypcja](https://boosty.to/vasyanvc) pomaga mi rozwijać ten projekt i kolejne. Wpisuję Twój pseudonim pod odpowiednią rangą.
 
-₽ **Jednorazowe wpłaty** · Pseudonimy i kwoty w rublach. Lista jest uporządkowana według pseudonimów niezależnie od wysokości wpłaty.
+₽ **[Jednorazowe wpłaty](https://boosty.to/vasyanvc/donate)** · Pseudonimy i kwoty w rublach. Lista jest uporządkowana według pseudonimów niezależnie od wysokości wpłaty.
 
 Ręcznie aktualizuję [publiczną listę wspierających](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae). Wpłata nie dodaje pseudonimu automatycznie. Launcher sprawdza listę na ekranie głównym i może wyświetlić kopię z pamięci podręcznej offline. Szczegóły opisują sekcje „[Dostęp do sieci](docs/TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci)” i „[Rozwiązywanie problemów](SUPPORT.md#tablica-podziękowań)”. Nie podawaj danych płatności ani nie załączaj potwierdzeń wpłat w publicznych zgłoszeniach.
 

@@ -22,7 +22,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Vue d’ensemble et premiers pas
 
-<sub>[Lire cette section en texte brut](Information.txt#L63)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L64)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -33,7 +33,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Compatibilité et performances
 
-<sub>[Lire cette section en texte brut](Information.txt#L203)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L206)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -46,13 +46,13 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Configuration et lancement
 
-<sub>[Lire cette section en texte brut](Information.txt#L340)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L343)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
 | [Premier lancement et personnalisation](Installation.md#premier-lancement-et-personnalisation) | Créer un profil et reprendre une configuration interrompue. |
 | [Objectifs et diffusion du projet](Projects.md#objectifs-et-diffusion-du-projet) | Comprendre pourquoi un autre jeu ne peut pas utiliser cet environnement d’exécution. |
-| [Soutien volontaire à l’auteur](Projects.md#soutien-volontaire-à-lauteur) | Vérifier l’identité du créateur et retrouver votre nom sur le mur des soutiens. |
+| [Soutien volontaire à l’auteur](Projects.md#soutien-volontaire-à-lauteur) | Vérifier l’identité du créateur et retrouver votre nom sur le mur des soutiens.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 et configuration du PC](Installation.md#windows-11-windows-10-et-configuration-du-pc) | Vérifier ce que contient le paquet et ce qu’il faut obtenir séparément. |
 | [Maintenance et mises à jour du projet](Projects.md#maintenance-et-mises-à-jour-du-projet) | Sauvegarder votre profil avant de changer de version. |
 | [Votre jeu et le logiciel système](Installation.md#votre-jeu-et-le-logiciel-système) | Vérifier les fichiers installés et localiser les copies de travail. |
@@ -68,7 +68,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Paramètres de jeu sur PC
 
-<sub>[Lire cette section en texte brut](Information.txt#L720)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L725)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -85,7 +85,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Superposition et réglages en jeu
 
-<sub>[Lire cette section en texte brut](Information.txt#L1028)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1033)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -98,7 +98,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Profil et progression
 
-<sub>[Lire cette section en texte brut](Information.txt#L1154)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1159)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -114,7 +114,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Mon travail sur le projet
 
-<sub>[Lire cette section en texte brut](Information.txt#L1369)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1374)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -122,7 +122,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Technologie et données
 
-<sub>[Lire cette section en texte brut](Information.txt#L1470)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1475)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -143,7 +143,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Droits et conditions
 
-<sub>[Lire cette section en texte brut](Information.txt#L1765)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L1770)</sub>
 
 | Dans « Informations » | Possibilités |
 | --- | --- |
@@ -173,7 +173,7 @@ Ouvrez « Informations » sur l’écran d’accueil. Les dix sections ci-dessou
 
 ## Textes de licence et mentions légales
 
-<sub>[Lire cette section en texte brut](Information.txt#L2379)</sub>
+<sub>[Lire cette section en texte brut](Information.txt#L2384)</sub>
 
 [Consulter les 25 notices des composants](Notices.md) ou [ouvrir les textes originaux](../../../docs/NOTICES.txt). Cet inventaire couvre le projet et ses outils de compilation. Les composants inclus peuvent varier selon la version.
 

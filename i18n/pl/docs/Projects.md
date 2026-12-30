@@ -189,7 +189,7 @@ Pierwsze trzy linki prowadzą do historii dokumentacji w tym repozytorium. Zmian
 
 #### Dobrowolne wsparcie autora
 
-<p>Wsparcie jest dobrowolne. Otwórz <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> w przeglądarce, aby wykupić subskrypcję lub dokonać jednorazowej wpłaty. Możesz też użyć linku lub kodu QR na ekranie głównym launchera albo w sekcji „Informacje”. Przed wpłatą sprawdź, czy twórcą jest <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
+<p>Wsparcie jest dobrowolne. Otwórz <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> w przeglądarce, aby <a href="https://boosty.to/vasyanvc">wykupić subskrypcję</a> lub <a href="https://boosty.to/vasyanvc/donate">dokonać jednorazowej wpłaty</a>. Możesz też użyć linku lub kodu QR na ekranie głównym launchera albo w sekcji „Informacje”. Przed wpłatą sprawdź, czy twórcą jest <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>.</p>
 
 <p><strong>Równy dostęp.</strong> Dostęp do aplikacji, funkcji i aktualizacji nie zależy od wpłat. Wsparcie nie daje praw do gry ani pierwszeństwa w obsłudze i nie gwarantuje wprowadzenia konkretnej funkcji.</p>
 
@@ -204,9 +204,14 @@ Na ekranie głównym widać podgląd. Gdy pojawią się pseudonimy, rozwiń list
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="support-card-mobile.svg"><img src="support-card.svg" width="100%" alt="Wesprzyj Reclassified · Miesięczna subskrypcja lub jednorazowa wpłata · Twój pseudonim na tablicy podziękowań w launcherze · boosty.to/vasyanvc"></picture></a></p>
 
-[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Bezpieczeństwo płatności](../SECURITY.md#bezpieczeństwo-płatności) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+#### Jak wesprzeć projekt
 
-Wsparcie jest dobrowolne. Subskrypcje i jednorazowe wpłaty nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.
+- **[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc)** — Zeskanuj kod QR, aby otworzyć stronę twórcy i wybrać poziom subskrypcji.
+- **[₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate)** — Ten link otwiera formularz jednorazowej wpłaty. Nie musisz wykupywać subskrypcji.
+
+[Bezpieczeństwo płatności](../SECURITY.md#bezpieczeństwo-płatności) · [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://github.com/VasyanVC/Reclassified)
+
+Wsparcie jest dobrowolne. [Subskrypcje](https://boosty.to/vasyanvc) i [jednorazowe wpłaty](https://boosty.to/vasyanvc/donate) nie wpływają na dostęp do funkcji, aktualizacji ani kompilacji.
 
 <p align="center"><strong>Miesięczne ceny subskrypcji na 30 grudnia 2026 r.</strong></p>
 
@@ -224,8 +229,8 @@ Lista jest publiczna. Wybierz pseudonim, który chcesz udostępnić. Nie publiku
 
 | Sekcja | Co się pojawia |
 | --- | --- |
-| ₽ **Jednorazowe wpłaty** | Pseudonimy i kwoty w rublach. Lista jest uporządkowana według pseudonimów niezależnie od wysokości wpłaty. |
-| 🎖️ **Subskrypcje** | Kolejno marszałek, generał, kapitan, sierżant i szeregowy. Każda grupa zawiera pseudonimy bez cen subskrypcji. Puste grupy są ukryte. |
+| ₽ **[Jednorazowe wpłaty](https://boosty.to/vasyanvc/donate)** | Pseudonimy i kwoty w rublach. Lista jest uporządkowana według pseudonimów niezależnie od wysokości wpłaty. |
+| 🎖️ **[Subskrypcje](https://boosty.to/vasyanvc)** | Kolejno marszałek, generał, kapitan, sierżant i szeregowy. Każda grupa zawiera pseudonimy bez cen subskrypcji. Puste grupy są ukryte. |
 
 Najpierw pojawiają się pseudonimy zaczynające się od cyfr 0–9, następnie od liter A–Z lub a–z, a potem wszystkie pozostałe. W każdej grupie liczby są sortowane według wartości, więc 2Fox poprzedza 12Fox.
 

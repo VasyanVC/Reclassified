@@ -98,7 +98,7 @@ Une compilation réussie met à l’épreuve la traduction et la chaîne d’out
 
 Le lanceur vérifie la liste à la première ouverture de l’écran d’accueil, environ une fois par heure tant qu’il reste visible et au rétablissement de la connexion. En cas d’échec, il réessaie une minute plus tard. Le délai entre les tentatives suivantes peut atteindre 15 minutes. Les vérifications sont suspendues lorsque l’écran d’accueil est masqué.
 
-La copie locale contient les pseudos, les niveaux d’abonnement et les montants des dons ponctuels en roubles. Le lanceur conserve la liste affichée pendant que vous effectuez une recherche ou scannez un code QR. Fermez le code agrandi et le mur déployé pour voir une mise à jour en attente.
+La copie locale contient les pseudos, les [niveaux d’abonnement](https://boosty.to/vasyanvc) et les montants des [dons ponctuels](https://boosty.to/vasyanvc/donate) en roubles. Le lanceur conserve la liste affichée pendant que vous effectuez une recherche ou scannez un code QR. Fermez le code agrandi et le mur déployé pour voir une mise à jour en attente.
 
 La requête ne contient ni votre pseudo local, ni les fichiers du jeu, ni votre profil, ni vos informations de paiement. L’hébergeur peut voir l’adresse réseau et les en-têtes de la requête. Une réponse absente ou invalide n’empêche pas de jouer.
 

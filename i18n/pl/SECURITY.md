@@ -18,6 +18,6 @@ Podaj wersję, funkcję, której dotyczy problem, oraz możliwe skutki. Z przeka
 
 Płatności odbywają się w serwisie <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Nie udostępniaj w zgłoszeniach potwierdzeń wpłat, haseł ani kodów weryfikacyjnych. Pytania o obciążenia kieruj do operatora płatności.
 
-[Tablica podziękowań](docs/Projects.md#tablica-podziękowań) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[Tablica podziękowań](docs/Projects.md#tablica-podziękowań) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate)
 
 [Pomoc ogólna](SUPPORT.md)

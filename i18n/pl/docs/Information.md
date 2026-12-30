@@ -22,7 +22,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Przegląd i pierwsze kroki
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L60)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L61)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -33,7 +33,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Zgodność i wydajność
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L190)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L193)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -46,13 +46,13 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Konfiguracja i uruchomienie
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L326)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L329)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
 | [Pierwsze uruchomienie i personalizacja](Installation.md#pierwsze-uruchomienie-i-personalizacja) | Utwórz profil i wznów przerwaną konfigurację. |
 | [Cele i dystrybucja projektu](Projects.md#cele-i-dystrybucja-projektu) | Dowiedz się, dlaczego to środowisko wykonawcze nie obsługuje innych gier. |
-| [Dobrowolne wsparcie autora](Projects.md#dobrowolne-wsparcie-autora) | Sprawdź tożsamość twórcy i znajdź swój wpis na tablicy podziękowań. |
+| [Dobrowolne wsparcie autora](Projects.md#dobrowolne-wsparcie-autora) | Sprawdź tożsamość twórcy i znajdź swój wpis na tablicy podziękowań.<br>[<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Subskrypcja miesięczna ↗](https://boosty.to/vasyanvc) · [₽ Jednorazowa wpłata ↗](https://boosty.to/vasyanvc/donate) |
 | [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11, <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 10 i konfiguracja komputera](Installation.md#windows-11-windows-10-i-konfiguracja-komputera) | Sprawdź, co zawiera pakiet i co trzeba przygotować osobno. |
 | [Utrzymanie projektu i jego aktualizacje](Projects.md#utrzymanie-projektu-i-jego-aktualizacje) | Przed zmianą wersji utwórz kopię zapasową profilu. |
 | [Twoja kopia gry i oprogramowanie systemowe](Installation.md#twoja-kopia-gry-i-oprogramowanie-systemowe) | Sprawdź zainstalowane pliki i znajdź ich kopie robocze. |
@@ -68,7 +68,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Ustawienia gry na PC
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L686)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L691)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -85,7 +85,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Nakładka i ustawienia w grze
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L978)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L983)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -98,7 +98,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Profil i postępy
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1090)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1095)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -114,7 +114,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Moja praca nad projektem
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1289)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1294)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -122,7 +122,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Technologia i dane
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1385)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1390)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -143,7 +143,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Prawa i warunki
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1671)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L1676)</sub>
 
 | W sekcji „Informacje” | Możliwości |
 | --- | --- |
@@ -173,7 +173,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 
 ## Teksty licencji i wymagane informacje
 
-<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2246)</sub>
+<sub>[Przeczytaj tę sekcję jako zwykły tekst](Information.txt#L2251)</sub>
 
 [Przejrzyj informacje licencyjne dotyczące 25 komponentów](Notices.md) lub [otwórz oryginalne teksty](../../../docs/NOTICES.txt). Wykaz obejmuje projekt i narzędzia używane do jego kompilacji. Zestaw komponentów może się różnić w poszczególnych wydaniach.
 

@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#entwickler"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Über den Entwickler</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Die Unterstützung ist freiwillig. Abos und einmalige Spenden haben keinen Einfluss auf den Zugang zu Funktionen, Updates oder Builds.</p>
+<p align="center">Die Unterstützung ist freiwillig. <a href="https://boosty.to/vasyanvc">Abos</a> und <a href="https://boosty.to/vasyanvc/donate">einmalige Spenden</a> haben keinen Einfluss auf den Zugang zu Funktionen, Updates oder Builds.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Monatsabo</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Einmalige Spende</a></th></tr></thead><tbody><tr><td align="center">Spitzname unter deinem Rang</td><td align="center">Spitzname und Betrag in Rubel</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Monatsabo</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Einmalige Spende</a></th></tr></thead><tbody><tr><td align="center">Spitzname unter deinem Rang</td><td align="center">Spitzname und Betrag in Rubel</td></tr></tbody></table>
 
-<p align="center"><strong>Monatliche Abopreise am 30. Dezember 2026</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Monatliche Abopreise am 30. Dezember 2026</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Rang im Launcher</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Marschall</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;So funktioniert die Ehrentafel</summary>
 
-Mit einem Abo unterstützt du dieses und künftige Projekte. Ich trage deinen Spitznamen unter deiner Abostufe ein.
+Mit einem [Abo](https://boosty.to/vasyanvc) unterstützt du dieses und künftige Projekte. Ich trage deinen Spitznamen unter deiner Abostufe ein.
 
-₽ **Einmalige Spenden** · Spitznamen und Beträge in Rubel. Die Liste ist unabhängig vom Betrag nach Spitznamen sortiert.
+₽ **[Einmalige Spenden](https://boosty.to/vasyanvc/donate)** · Spitznamen und Beträge in Rubel. Die Liste ist unabhängig vom Betrag nach Spitznamen sortiert.
 
 Ich aktualisiere die [öffentliche Unterstützerliste](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) von Hand. Eine Zahlung fügt keinen Namen automatisch hinzu. Der Launcher prüft die Liste auf dem Startbildschirm und kann offline eine zwischengespeicherte Kopie anzeigen. Einzelheiten findest du unter „[Netzwerkzugriff](docs/TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff)“ und „[Fehlerbehebung](SUPPORT.md#ehrentafel)“. Lass Zahlungsdaten und Belege in öffentlichen Meldungen weg.
 

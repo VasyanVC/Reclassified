@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Apoya el proyecto en Boosty  ·  https://boosty.to/vasyanvc
+Donación puntual  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified es un proyecto no oficial y sin fines comerciales basado en Project Nativ.
 Utiliza la recompilación estática para llevar Call of Duty®: Black Ops Declassified de
@@ -145,6 +146,8 @@ Cómo apoyar el proyecto. Abre la página de VasyanVC en Boosty con el enlace o 
 Puedes suscribirte cada mes o hacer una donación puntual. El panel de colaboradores muestra
 los alias por rango de suscripción. En las donaciones puntuales, indica el alias y la cantidad
 en rublos.
+Suscripción mensual  ·  https://boosty.to/vasyanvc
+Donación puntual  ·  https://boosty.to/vasyanvc/donate
 
 Véase también · Ajustes del juego en PC / Abrir la superposición y cambiar su tamaño /
 Perfiles / Recompilación estática paso a paso
@@ -411,6 +414,8 @@ Soldado — 250 ₽ · 3,30 USD · 3,10 EUR
 El muro de agradecimientos muestra primero las donaciones puntuales en rublos y después los
 niveles de suscripción de mayor a menor. Amplía el panel para buscar un apodo o ir a un nivel.
 VasyanVC actualiza la lista manualmente. El pago no añade tu apodo de forma automática.
+Suscripción mensual  ·  https://boosty.to/vasyanvc
+Donación puntual  ·  https://boosty.to/vasyanvc/donate
 
 La lista es pública. Elige un alias que quieras compartir. No publiques recibos ni datos de
 pago. Consulta los precios actuales en Boosty.
@@ -2410,6 +2415,9 @@ https://docs.github.com/en/rest
 
 Apoya el proyecto en Boosty
 https://boosty.to/vasyanvc
+
+Donación puntual
+https://boosty.to/vasyanvc/donate
 
 Apple Developer
 https://developer.apple.com/support/terms/

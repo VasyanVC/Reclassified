@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Projekt auf Boosty unterstützen  ·  https://boosty.to/vasyanvc
+Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified ist ein inoffizielles, nicht kommerzielles Projekt auf Basis von Project Nativ.
 Durch statische Rekompilierung soll Call of Duty®: Black Ops Declassified von der PlayStation®
@@ -141,6 +142,8 @@ Das Projekt unterstützen. Öffne über den Link oder den QR-Code die Boosty-Sei
 Du kannst ein Monatsabo abschließen oder einmalig spenden. Auf der Ehrentafel stehen
 Abonnenten mit ihrem Spitznamen unter ihrem Rang. Bei einmaligen Spenden erscheinen der
 Spitzname und der Betrag in Rubel.
+Monatsabo  ·  https://boosty.to/vasyanvc
+Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
 Siehe auch · Spieleinstellungen auf dem PC / Overlay öffnen und skalieren / Profil / Statische
 Rekompilierung Schritt für Schritt
@@ -407,6 +410,8 @@ Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom h
 zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu
 springen. VasyanVC pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem
 Eintrag.
+Monatsabo  ·  https://boosty.to/vasyanvc
+Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
 Die Liste ist öffentlich. Wähle einen Spitznamen, den andere sehen dürfen. Veröffentliche
 keine Belege oder Zahlungsdaten. Die aktuellen Preise findest du auf Boosty.
@@ -2635,6 +2640,9 @@ https://github.com/TheLostPantheon/nativ
 
 Projekt auf Boosty unterstützen
 https://boosty.to/vasyanvc
+
+Einmalige Spende
+https://boosty.to/vasyanvc/donate
 
 PSVUPDAT.PUP
 https://www.playstation.com/en-us/support/hardware/psvita/system-software/

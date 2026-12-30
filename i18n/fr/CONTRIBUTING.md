@@ -89,9 +89,9 @@ Utilisez le formulaire de documentation pour proposer des changements de texte o
 
 ### Soutenir le projet sur Boosty
 
-Le soutien est facultatif. Les abonnements et les dons ponctuels ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel. La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez ni reçus ni données de paiement. Consultez les tarifs en vigueur sur <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
+Le soutien est facultatif. Les [abonnements](https://boosty.to/vasyanvc) et les [dons ponctuels](https://boosty.to/vasyanvc/donate) ne changent rien à l’accès aux fonctionnalités, aux mises à jour ou aux versions du logiciel. La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez ni reçus ni données de paiement. Consultez les tarifs en vigueur sur <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty.
 
-[Mur des soutiens](docs/Projects.md#mur-des-soutiens) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc) · [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
+[Mur des soutiens](docs/Projects.md#mur-des-soutiens) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) · [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
 
 ## Sources et aide de l’IA
 

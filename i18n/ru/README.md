@@ -12,11 +12,11 @@
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><img src="../../docs/marks/boosty.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;boosty.to/vasyanvc</a> · <a href="docs/Projects.md#разработчик"><picture><img src="../../docs/author-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;Об авторе</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../docs/marks/github.svg" width="20" height="20" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a></p>
 
-<p align="center">Поддержка добровольна. Подписка и разовые донаты не влияют на доступ к функциям, обновлениям или сборкам.</p>
+<p align="center">Поддержка добровольна. <a href="https://boosty.to/vasyanvc">Подписка</a> и <a href="https://boosty.to/vasyanvc/donate">разовые донаты</a> не влияют на доступ к функциям, обновлениям или сборкам.</p>
 
-<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Подписка на месяц</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Разовый донат</a></th></tr></thead><tbody><tr><td align="center">Ник под названием уровня</td><td align="center">Ник и сумма в рублях</td></tr></tbody></table>
+<table align="center"><thead><tr><th width="337" align="center"><a href="https://boosty.to/vasyanvc">Подписка на месяц</a></th><th width="337" align="center"><a href="https://boosty.to/vasyanvc/donate">Разовый донат</a></th></tr></thead><tbody><tr><td align="center">Ник под названием уровня</td><td align="center">Ник и сумма в рублях</td></tr></tbody></table>
 
-<p align="center"><strong>Цены подписки за месяц на 30 декабря 2026 года</strong></p>
+<p align="center"><strong><a href="https://boosty.to/vasyanvc">Цены подписки за месяц на 30 декабря 2026 года</a></strong></p>
 
 <table align="center"><thead><tr><th align="left" width="248">Уровень в лаунчере</th><th align="right" width="124"><picture><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;RUB</th><th align="right" width="124"><picture><img src="../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USD</th><th align="right" width="124"><picture><img src="../../docs/marks/eu.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;EUR</th></tr></thead><tbody>
 <tr><td><strong>Маршал</strong></td><td align="right">5 000</td><td align="right">65,00</td><td align="right">61,00</td></tr>
@@ -31,9 +31,9 @@
 <details>
 <summary><picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Как работает доска благодарностей</summary>
 
-Подписка помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки.
+[Подписка](https://boosty.to/vasyanvc) помогает развивать этот и будущие проекты. В списке я указываю ваш ник и уровень подписки.
 
-₽ **Разовые донаты** · Ники и суммы в рублях. Записи отсортированы по нику независимо от суммы.
+₽ **[Разовые донаты](https://boosty.to/vasyanvc/donate)** · Ники и суммы в рублях. Записи отсортированы по нику независимо от суммы.
 
 Я обновляю [публичный список](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae) вручную. После платежа имя не появится автоматически. Лаунчер проверяет список на главном экране и может показывать сохранённую копию без сети. См. разделы о [доступе к сети](docs/TECHNOLOGY.md#локальные-данные-и-доступ-к-сети) и [решении проблем](SUPPORT.md#доска-благодарностей). Не публикуйте чеки и платёжные данные в отчётах.
 

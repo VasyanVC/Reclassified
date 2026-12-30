@@ -9,6 +9,7 @@ VasyanVC  ·  From Russia with Love
 https://github.com/VasyanVC
 https://github.com/VasyanVC/Reclassified
 Soutenir le projet sur Boosty  ·  https://boosty.to/vasyanvc
+Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
 Reclassified est un projet non officiel et non commercial fondé sur Project Nativ. La
 recompilation statique permet de porter Call of Duty®: Black Ops Declassified de la
@@ -148,6 +149,8 @@ Soutenir le projet. Ouvrez la page Boosty de VasyanVC via le lien ou le code QR.
 souscrire un abonnement mensuel ou faire un don ponctuel. Le mur des soutiens affiche les
 pseudos des abonnés par grade. Pour les dons ponctuels, il indique le pseudo et le montant en
 roubles.
+Abonnement mensuel  ·  https://boosty.to/vasyanvc
+Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
 Voir aussi · Paramètres de jeu sur PC / Ouvrir et redimensionner la superposition / Profils /
 Les étapes de la recompilation statique
@@ -417,6 +420,8 @@ Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les ni
 d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder
 à un niveau. VasyanVC met la liste à jour manuellement. Un paiement n’ajoute pas
 automatiquement votre pseudo.
+Abonnement mensuel  ·  https://boosty.to/vasyanvc
+Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
 La liste est publique. Choisissez un pseudonyme que vous acceptez de rendre public. Ne publiez
 ni reçus ni données de paiement. Consultez les tarifs en vigueur sur Boosty.
@@ -2735,6 +2740,9 @@ https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/
 
 Soutenir le projet sur Boosty
 https://boosty.to/vasyanvc
+
+Don ponctuel
+https://boosty.to/vasyanvc/donate
 
 SPIR-V
 https://www.khronos.org/spirv/

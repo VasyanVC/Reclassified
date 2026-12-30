@@ -18,6 +18,6 @@ Indica la versione, la funzione interessata e le possibili conseguenze. Attendi 
 
 I pagamenti avvengono su <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Non condividere ricevute, password o codici di verifica in una segnalazione. Per domande sugli addebiti, contatta il gestore dei pagamenti.
 
-[Bacheca dei sostenitori](docs/Projects.md#bacheca-dei-sostenitori) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty ↗](https://boosty.to/vasyanvc)
+[Bacheca dei sostenitori](docs/Projects.md#bacheca-dei-sostenitori) · [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abbonamento mensile ↗](https://boosty.to/vasyanvc) · [₽ Donazione una tantum ↗](https://boosty.to/vasyanvc/donate)
 
 [Assistenza generale](SUPPORT.md)
