@@ -4,7 +4,7 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🛟 トラブルシューティング](README.md#トラブルシューティング)</sub>
 
-**一度しか起きていない不具合でも、報告する価値があります。**進行状況が見つからない場合は、セーブデータを上書きしたり、バックアップをインポートしたり、プロフィールをリセットしたりする前に中断してください。可能なら自分専用のコピーを別に保管します。再現のためにデータを失う危険を冒さないでください。
+<strong>一度しか起きていない不具合でも、報告する価値があります。</strong>進行状況が見つからない場合は、セーブデータを上書きしたり、バックアップをインポートしたり、プロフィールをリセットしたりする前に中断してください。可能なら自分専用のコピーを別に保管します。再現のためにデータを失う危険を冒さないでください。
 
 [不具合を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=bug.yml) · [報告フォームを選ぶ](../SUPPORT.md#報告フォームを選ぶ) · [セキュリティ上の問題を非公開で報告する方法](../SECURITY.md)
 
@@ -44,9 +44,9 @@
 | タイトル別のリグレッション | [開いた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aopen+regression+in%3Atitle+sort%3Aupdated-desc) · [閉じた状態](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+is%3Aclosed+regression+in%3Atitle+sort%3Aupdated-desc) · [バージョン間の比較方法](Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
 | 自分が作成した Issue | [自分の報告](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+author%3A%40me)（サインイン時） |
 
-- **同じ問題が未解決の場合。**ビルド、エディション、スレッドにまだない情報を 1 つコメントに追加します。更新通知を受け取るには「Subscribe」を選びます。
-- **クローズ済みの場合。**終了時のコメントを読んでください。重複、対応方針の決定、修正などの理由でクローズされることがあります。後のビルドで再発した場合は[リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)し、以前の Issue を参照してください。
-- **該当する報告がない場合。**問題ごとに 1 件の Issue を作成します。クラッシュとそれとは別の音声の不具合は、別々に報告してください。
+- <strong>同じ問題が未解決の場合。</strong>ビルド、エディション、スレッドにまだない情報を 1 つコメントに追加します。更新通知を受け取るには「Subscribe」を選びます。
+- <strong>クローズ済みの場合。</strong>終了時のコメントを読んでください。重複、対応方針の決定、修正などの理由でクローズされることがあります。後のビルドで再発した場合は[リグレッションを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml)し、以前の Issue を参照してください。
+- <strong>該当する報告がない場合。</strong>問題ごとに 1 件の Issue を作成します。クラッシュとそれとは別の音声の不具合は、別々に報告してください。
 
 <sub>不具合の報告ではなくビルドのテストをしていますか？ [テスト段階別に結果を検索](Community.md#どのテスト段階を選べばよいですか)したり、[確認したことを共有](Community.md#互換性テストの結果を共有する)したりできます。</sub>
 

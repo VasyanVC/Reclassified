@@ -89,7 +89,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### 起動時の問題と画面の暗転
 
-**最後に表示されたのはどのウィンドウですか？**画面が黒いだけではクラッシュかどうか判断できません。以下から最も近い症状を選んでください。同じ条件で以前のビルドが動作していた場合は、重複して投稿せずに[リグレッションを報告](docs/Reports.md#以前は動作していましたか)してください。
+<strong>最後に表示されたのはどのウィンドウですか？</strong>画面が黒いだけではクラッシュかどうか判断できません。以下から最も近い症状を選んでください。同じ条件で以前のビルドが動作していた場合は、重複して投稿せずに[リグレッションを報告](docs/Reports.md#以前は動作していましたか)してください。
 
 | 確認した症状 | 確認・記載する内容 | 報告先 |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### コントローラーの確認
 
-**1 つのボタンについて 3 点を確認します。**安全に[操作](docs/PLAYER.md#操作)できるメニューで、実際に押したボタン、「操作」で割り当てた動作、実際に起きたことを記録します。動作は正しくてもアイコンが違う場合は、ボタン記号の種類も記録します。1 回押して 2 回移動した場合は、まず[二重入力](#入力の二重認識と操作ガイドの切り替わり)を確認してください。
+<strong>1 つのボタンについて 3 点を確認します。</strong>安全に[操作](docs/PLAYER.md#操作)できるメニューで、実際に押したボタン、「操作」で割り当てた動作、実際に起きたことを記録します。動作は正しくてもアイコンが違う場合は、ボタン記号の種類も記録します。1 回押して 2 回移動した場合は、まず[二重入力](#入力の二重認識と操作ガイドの切り替わり)を確認してください。
 
 **過去の報告を検索** · [<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;DualSense](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22DualSense%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/steam.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Steam Input](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Steam+Input%22+sort%3Aupdated-desc) · [<picture><img src="../../docs/marks/bluetooth.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Bluetooth](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Bluetooth%22+sort%3Aupdated-desc) · [振動](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue+in%3Atitle%2Cbody+%22Vibration%22+sort%3Aupdated-desc)
 
@@ -301,7 +301,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### インターネット接続、アカウント登録、サブスクリプション
 
-**ローカルでの利用。**ゲームと必要なコンポーネントの準備が完了すれば、シングルプレイやローカルデータの閲覧に常時接続は不要です。システムソフトウェアのダウンロード、支援者一覧の更新、リリースの確認、外部ページの閲覧にはインターネット接続を使用します。サイトの障害時も準備済みのファイルは引き続き使えます。
+<strong>ローカルでの利用。</strong>ゲームと必要なコンポーネントの準備が完了すれば、シングルプレイやローカルデータの閲覧に常時接続は不要です。システムソフトウェアのダウンロード、支援者一覧の更新、リリースの確認、外部ページの閲覧にはインターネット接続を使用します。サイトの障害時も準備済みのファイルは引き続き使えます。
 
 **アカウント。** <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の利用に登録、メールアドレス、電話認証、サブスクリプション、決済用カードは不要です。ランチャーはメーリングリストを管理せず、メールアドレスも収集しません。ローカルプロフィールの名前は自分で選べます。スクリーンショットを共有する場合は、名前に連絡先を含めないでください。
 
@@ -309,9 +309,9 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 **PC 上での処理。** ランチャーは選択したファイルとデバイス情報を読み取ります。設定、ニックネーム、アバター、進行状況、トロフィー、プレイ時間、ゲーム内の各種カウンターは PC に保存されます。モニタリングには性能の測定値を使用します。診断ログにはファイルのパス、バージョン、エラーが含まれる場合があります。
 
-**データ転送。**ランチャーはプレイ統計、セーブデータ、プロフィールのアーカイブを作者に送信しません。ローカルプレイのためにゲームをプロジェクトのサーバーにアップロードする必要もありません。外部へのリクエストについては「[更新、ダウンロード、外部サイト](#更新ダウンロード外部サイト)」をご覧ください。
+<strong>データ転送。</strong>ランチャーはプレイ統計、セーブデータ、プロフィールのアーカイブを作者に送信しません。ローカルプレイのためにゲームをプロジェクトのサーバーにアップロードする必要もありません。外部へのリクエストについては「[更新、ダウンロード、外部サイト](#更新ダウンロード外部サイト)」をご覧ください。
 
-**ゲームのオンラインサービス。**マルチプレイはまだ利用できません。<picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。[マルチプレイの計画](docs/ROADMAP.md#マルチプレイ)
+<strong>ゲームのオンラインサービス。</strong>マルチプレイはまだ利用できません。<picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。[マルチプレイの計画](docs/ROADMAP.md#マルチプレイ)
 
 現行版では公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期は行いません。プロフィールのトロフィーと成績にはローカルプレイの結果が記録されます。
 
@@ -331,7 +331,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 **シェル。**[<picture><img src="../../docs/marks/microsoftedge.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;WebView2](https://developer.microsoft.com/microsoft-edge/webview2/) は仮想アドレス `reclassified.local` をローカルの `LauncherWeb` ディレクトリに割り当てます。ヘルプの閲覧、ロゴの表示、テキスト検索にウェブサイトからのダウンロードは不要です。QR コードを読み取ると、お使いの機器で該当する <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub または <picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty のページを開けます。
 
-**支援者一覧。**ランチャーはホーム画面を開くと <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist の公開リストを確認します。ホーム画面の表示中は約 1 時間ごとに、また接続の復旧時にも確認します。失敗すると 1 分後に再試行し、失敗が続く場合は最大 15 分まで徐々に間隔を延ばします。最後に正常に取得した一覧を PC に保存します。リクエストにはプロフィール、セーブデータ、支払い情報を含めません。[支援者一覧のトラブルシューティング](#支援者一覧)をご覧ください。
+<strong>支援者一覧。</strong>ランチャーはホーム画面を開くと <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist の公開リストを確認します。ホーム画面の表示中は約 1 時間ごとに、また接続の復旧時にも確認します。失敗すると 1 分後に再試行し、失敗が続く場合は最大 15 分まで徐々に間隔を延ばします。最後に正常に取得した一覧を PC に保存します。リクエストにはプロフィール、セーブデータ、支払い情報を含めません。[支援者一覧のトラブルシューティング](#支援者一覧)をご覧ください。
 
 **新しいバージョンの確認。** パッケージにリリース用リポジトリが指定されている場合は、起動時に [<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;`api.github.com`](https://docs.github.com/en/rest) に最新版を問い合わせることがあります。バージョンの比較は PC 上で行います。リクエストにはプロフィールのファイル、ゲームのアーカイブ、プレイ統計は含まれません。リポジトリが未設定の場合はローカルのリリース情報を使用します。
 
@@ -343,7 +343,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### 証明書、デジタル署名、ファイル検証
 
-**発行元の署名。**検査したビルドの `Launcher.exe`、`LauncherShell.exe`、`game_cascade.exe` には [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) 署名がありませんでした。<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows で発行元が不明と表示されることがあります。ファイル名、ロゴ、バージョンだけでは出所を確認できません。
+<strong>発行元の署名。</strong>検査したビルドの `Launcher.exe`、`LauncherShell.exe`、`game_cascade.exe` には [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Authenticode](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode) 署名がありませんでした。<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows で発行元が不明と表示されることがあります。ファイル名、ロゴ、バージョンだけでは出所を確認できません。
 
 **今後のリリース。** 今後のリリースに電子署名が付いている場合は、<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows でファイルのプロパティを開き、「デジタル署名」タブで署名者と署名の有効性を確認してください。そのリリースの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値が公開されている場合は、ダウンロードしたファイルのハッシュ値と照合してください。一致しない場合はインストールを中止してください。
 
@@ -351,7 +351,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-**ファイルの選択。**ビルドが公開されたら、[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のリリースページ](https://github.com/VasyanVC/Reclassified/releases)でタグ、リリースノート、配布ファイルを確認してください。[ソースアーカイブ](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)はリポジトリのタグに対応しています。作者が <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版を提供している場合は、別途ダウンロードします。<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub に掲載されているだけでは出所や再配布の権利を確認できません。
+<strong>ファイルの選択。</strong>ビルドが公開されたら、[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のリリースページ](https://github.com/VasyanVC/Reclassified/releases)でタグ、リリースノート、配布ファイルを確認してください。[ソースアーカイブ](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)はリポジトリのタグに対応しています。作者が <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版を提供している場合は、別途ダウンロードします。<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub に掲載されているだけでは出所や再配布の権利を確認できません。
 
 **ダウンロードしたファイルの検証。** ダウンロードしたファイルの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。[<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity) の検証機能に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。
 

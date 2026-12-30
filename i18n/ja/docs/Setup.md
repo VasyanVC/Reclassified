@@ -4,7 +4,7 @@
 
 <sub>[<picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md#はじめに) › [ガイド一覧](README.md) › [🎮 初回起動](README.md#初回起動)</sub>
 
-**<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版が対象です。**ゲームの実行ファイルはまだ公開されていません。ご自身で正規に購入したゲームと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP を使用してください。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。すべてのファイルはご自身の PC に保管してください。
+<strong><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版が対象です。</strong>ゲームの実行ファイルはまだ公開されていません。ご自身で正規に購入したゲームと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP を使用してください。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。すべてのファイルはご自身の PC に保管してください。
 
 [📦 インポート方法](#インポート方法) · [📋 オフライン用チェックリスト](#チェックリストを-1-つにまとめる) · [🛟 セットアップのヘルプ](../SUPPORT.md#セットアップに関する報告)
 

@@ -11,7 +11,7 @@
 | 目的 | 投稿先 |
 | --- | --- |
 | 🎛️ オーバーレイのショートカットを変更する | **操作 → オーバーレイの開閉ボタン → 開く／閉じる** · [割り当てを確認](#ショートカットが動作しなくなった場合) |
-| 📈 フレーム時間を表示する | ランチャーでは**「グラフィック」→「モニタリング」**、オーバーレイでは「画面」→「モニタリング」 · 「フレーム間隔」を選びます。 |
+| 📈 フレーム時間を表示する | ランチャーでは<strong>「グラフィック」→「モニタリング」</strong>、オーバーレイでは「画面」→「モニタリング」 · 「フレーム間隔」を選びます。 |
 | 🖥️ 画質プリセットを 2 つ比較する | **グラフィック** · シーンを選んで境界線をドラッグします。拡大し、左右で同じ箇所の細部を見比べます。 |
 | 🧩 HUD の要素を移動する | [HUDエディタ](#hudエディタ) · レイアウトを変更する前にモードとシーンを選択します。 |
 | ⌨️ ホームメニューを操作する | 上または下でメニュー項目を選びます。プロフィールにポインターを合わせるとアカウントパネルが開きますが、コントローラーの決定ボタンを押すと引き続き選択中のメニュー項目が開きます。パネルを操作するには、パネル内にフォーカスを移してください。 |
@@ -33,7 +33,7 @@
 
 ### ゲーム内オーバーレイ
 
-**オーバーレイを開いてもゲームは一時停止しません。**必要な場合は先に一時停止してください。パネルの右端をドラッグすると幅を 70% から 140% の範囲で変更できます。右端をダブルクリックすると 100% に戻ります。HUD の倍率は変わりません。
+<strong>オーバーレイを開いてもゲームは一時停止しません。</strong>必要な場合は先に一時停止してください。パネルの右端をドラッグすると幅を 70% から 140% の範囲で変更できます。右端をダブルクリックすると 100% に戻ります。HUD の倍率は変わりません。
 
 **操作 → オーバーレイの開閉ボタン → 開く／閉じる**
 
@@ -86,7 +86,7 @@
 | 異方性フィルタリング | カメラの角度をそろえて遠くの床を比較します。フィルタリングは最大 16× で、<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR とは独立して調整できます。 |
 | <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA と <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS | <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR をオフにして細い輪郭で <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA のレベル 1–4 を比較します。輪郭が明るく縁取られる場合は <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;CAS のシャープネスを下げてください。ゼロにするとシャープネスが無効になります。 |
 
-**比較の例。**暗い隅と明るい空が写った保存済みのシーンを選びます。比較用の境界線を動かしながら、ガンマ、シャドウ、ハイライトを調整します。次に <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA で細い輪郭を確認し、必要な分だけシャープネスを上げます。ミッション中は垂直同期（VSync）とフレーム時間の表示を使って動きを確認します。プレビューでは色と構図を、プレイ中のパネルでは実際の処理時間を確認できます。
+<strong>比較の例。</strong>暗い隅と明るい空が写った保存済みのシーンを選びます。比較用の境界線を動かしながら、ガンマ、シャドウ、ハイライトを調整します。次に <picture><img src="../../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SMAA で細い輪郭を確認し、必要な分だけシャープネスを上げます。ミッション中は垂直同期（VSync）とフレーム時間の表示を使って動きを確認します。プレビューでは色と構図を、プレイ中のパネルでは実際の処理時間を確認できます。
 
 ### 色調プリセット
 
@@ -103,7 +103,7 @@
 
 ### AMD FSR
 
-**「グラフィック」→「<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR」**の初期設定はオフです。有効にすると Native AA が選択されます。[<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) と [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/) のどちらかを選んでください。どちらも過去のフレームを使って画像を再構成します。このビルドでは中間フレームを生成しません。
+<strong>「グラフィック」→「<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR」</strong>の初期設定はオフです。有効にすると Native AA が選択されます。[<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;FSR 3.1.6](https://gpuopen.com/fidelityfx-super-resolution-3/) と [FSR 2.3.4](https://gpuopen.com/fidelityfx-superresolution-2/) のどちらかを選んでください。どちらも過去のフレームを使って画像を再構成します。このビルドでは中間フレームを生成しません。
 
 | モード | 再構成前に実際に描画するシーンの画素数の割合（目安） |
 | --- | ---: |

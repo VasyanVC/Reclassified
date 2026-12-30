@@ -63,9 +63,9 @@ flowchart TD
 
 ## プレイ前に
 
-1. **変換対象の選択。**タイトル ID とバージョンで、各テストに使用するゲームの実行ファイルを特定します。
-2. **静的変換。**ツールチェーンが <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM と Thumb のコードをあらかじめ C 言語に変換します。
-3. **ホスト向けのコンパイル。**コンパイラが <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 用のネイティブコードを生成します。パッケージの検証では、生成した結果をテスト用パッケージの実行ファイルと比較します。
+1. <strong>変換対象の選択。</strong>タイトル ID とバージョンで、各テストに使用するゲームの実行ファイルを特定します。
+2. <strong>静的変換。</strong>ツールチェーンが <picture><img src="../../../docs/marks/arm.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;ARM と Thumb のコードをあらかじめ C 言語に変換します。
+3. <strong>ホスト向けのコンパイル。</strong>コンパイラが <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 用のネイティブコードを生成します。パッケージの検証では、生成した結果をテスト用パッケージの実行ファイルと比較します。
 
 ## プレイ中
 

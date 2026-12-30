@@ -30,7 +30,7 @@
 
 **原作ゲーム。**<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita 版 <picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty: Black Ops Declassified © 2012 <picture><img src="../../../docs/marks/activision.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Activision Publishing, Inc. ゲームの内容と商標に関する権利はそれぞれの権利者に帰属します。プロジェクト名は対応するゲームを示します。ゲームを所有しているだけで、その内容を再配布する許可が得られるわけではありません。
 
-**開発元のソフトウェア。**ランチャーでは [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) のライセンスを <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL バージョン 2 以降と記載しています。[権利表記の索引](Notices.md)と[ライセンスの原文](../../../docs/NOTICES.txt)を参照してください。今後、対象のバイナリを配布する際は、対応するソースコードの提供義務、変更点、必要な権利表記を確認する必要があります。
+<strong>開発元のソフトウェア。</strong>ランチャーでは [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) のライセンスを <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU GPL バージョン 2 以降と記載しています。[権利表記の索引](Notices.md)と[ライセンスの原文](../../../docs/NOTICES.txt)を参照してください。今後、対象のバイナリを配布する際は、対応するソースコードの提供義務、変更点、必要な権利表記を確認する必要があります。
 
 ### リポジトリのライセンス
 
@@ -40,14 +40,14 @@
 
 この許諾の対象にガイド本文、データ表、フォームのテンプレート、ロゴ、カバー画像、第三者の素材は含まれません。ゲーム、ファームウェア、ランチャー、移植版の利用を許諾するものでもありません。第三者のコンポーネントやアクションには、それぞれの利用条件が適用されます。[各コンポーネントの権利表記](Notices.md)を参照してください。
 
-**AI を活用した貢献。**出典を記録し、ツールから受けた主な支援を説明してください。生成された提案も出所、正確性、ライセンスの互換性を確認する必要があります。[AI の利用に関する説明](AI.md)を参照してください。
+<strong>AI を活用した貢献。</strong>出典を記録し、ツールから受けた主な支援を説明してください。生成された提案も出所、正確性、ライセンスの互換性を確認する必要があります。[AI の利用に関する説明](AI.md)を参照してください。
 
 ## 共有とクレジット表記
 
-- **プロジェクトへのリンク。**一般公開までは [<picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) のページを案内してください。プレイできるファイルをダウンロードできるかのような宣伝はしないでください。
-- **結果の報告。**タイトル ID、ビルド、ドライバー、再現手順を共有します。アカウント名、個人情報を含むパス、通知は削除してください。所定の[報告形式](Community.md#報告用テンプレート)を使ってください。
-- **リリースのミラー配布。**今後作者が再配布を許可する場合も、その許可は作者が権利を管理し、再配布用と明示して公開したものだけに適用されます。対象となるリリースの条件と、各コンポーネントの個別のライセンスを確認してください。
-- **権利に関する問題の報告。**該当するパス、関連する出典、希望する修正内容を明記してください。公開の Issue に機密の証拠資料や個人に関する記録を添付しないでください。「[サポート](../SUPPORT.md)」と「[セキュリティ](../SECURITY.md)」を参照してください。
+- <strong>プロジェクトへのリンク。</strong>一般公開までは [<picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) のページを案内してください。プレイできるファイルをダウンロードできるかのような宣伝はしないでください。
+- <strong>結果の報告。</strong>タイトル ID、ビルド、ドライバー、再現手順を共有します。アカウント名、個人情報を含むパス、通知は削除してください。所定の[報告形式](Community.md#報告用テンプレート)を使ってください。
+- <strong>リリースのミラー配布。</strong>今後作者が再配布を許可する場合も、その許可は作者が権利を管理し、再配布用と明示して公開したものだけに適用されます。対象となるリリースの条件と、各コンポーネントの個別のライセンスを確認してください。
+- <strong>権利に関する問題の報告。</strong>該当するパス、関連する出典、希望する修正内容を明記してください。公開の Issue に機密の証拠資料や個人に関する記録を添付しないでください。「[サポート](../SUPPORT.md)」と「[セキュリティ](../SECURITY.md)」を参照してください。
 
 ## 関連法令と参考資料
 
