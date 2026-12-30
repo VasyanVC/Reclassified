@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#テスト">📊 テスト</a></sub></p>
 
+**新機能 · 0.0.1** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
+
+最初のプロフィールには画面、グラフィック、サウンド、操作、HUD の初期設定が用意されています。順番に確認することも、すぐにゲームの準備に進むこともできます。ファイルとシェーダーを準備すればオフラインでプレイできます。ランチャーは 8 言語に対応し、初期設定ではプロフィールとセーブデータを Data フォルダーに保存します。
+
+Windows のテスト機で、展開、ファイルの整合性、プロフィール作成、2 通りの初期設定、オフライン起動を確認しました。メモリ 8 GB のクリーンな環境での検証は今後行います。
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
 
@@ -104,4 +110,4 @@
 - **トロフィー** — オフラインプレイ中に獲得したブロンズトロフィーの記録が再起動後も残ることを確認しました。
 - **練習** — スクリプトを使った 14 回のセッションで、検証対象の 8 つの効果のうち 7 つを確認できました。味方を保護する効果は確認できませんでした。
 
-この履歴は内部テスト版の変更を記録したものです。一般公開版はまだありません。
+リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 · [リリース](https://github.com/VasyanVC/Reclassified/releases)

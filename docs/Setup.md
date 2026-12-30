@@ -13,7 +13,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-**Internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.
+<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 · 0.0.1** Use your own legally purchased game and an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.
 
 [📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)
 
@@ -73,7 +73,7 @@ Compare each checksum with the value listed for the same file in the run summary
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -113,7 +113,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. The tester reached Operation 1. The test did not cover the full campaign.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00232 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00232 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -153,7 +153,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -193,7 +193,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSE00097 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSE00097 1.02** update. Use the <picture><img src="marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US update for this edition.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -233,7 +233,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -273,7 +273,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSB00213 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSB00213 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -313,7 +313,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. To run version 1.00, leave the update unselected.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.
@@ -353,7 +353,7 @@ Review your notes before copying them into the issue form.
 
 **Evidence** · Package verified. Launch and return verified. Gameplay for this combination remains unconfirmed.
 
-1. In the internal <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
+1. In the <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher, create or select a local profile and open **Game setup**.
 2. Import your own legally purchased **PCSG00135 1.00** base game. [Choose an import method](#import-methods).
 3. Add the **PCSG00135 1.02** update. Even if two editions share an executable, use the update that matches your title ID.
 4. Use **Download** or select an unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita PUP from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. If you include a PUP, the launcher installs it first. The project targets **3.74 or later**, but this build accepts **3.74 only**.

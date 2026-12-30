@@ -65,7 +65,7 @@ def card(row, source=None, space=""):
             "The tester reached Operation 1. The test did not cover the full campaign." if evidence == "Operation 1 observed"
             else "Gameplay for this combination remains unconfirmed."
         ), "",
-        "1. In the internal Windows launcher, create or select a local profile and open **Game setup**.",
+        "1. In the Windows launcher, create or select a local profile and open **Game setup**.",
         f"2. Import your own legally purchased **{code} 1.00** base game. " + (sources[source] if source else "[Choose an import method](#import-methods)."),
         f"3. Add the **{code} 1.02** update. " + (
             "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
@@ -99,7 +99,7 @@ def kit_files(row, source, space=""):
     import hashlib
     steps = re.sub(r"^\d+\. ", "- [ ] ", card(row, source, space), flags=re.MULTILINE)
     text = (
-        "# Reclassified · First launch\n\nInternal Windows build · Documentation only\n\n"
+        "# Reclassified · First launch\n\nWindows x64 · 0.0.1 · Documentation only\n\n"
         f"Import format · {source}\n\n" + steps +
         "\n## Before changing anything\n\n"
         "- [ ] Keep a private backup of each existing profile.\n"
@@ -213,7 +213,7 @@ def guide():
         '',
         '</details>',
         "",
-        "**Internal Windows build.** The game executable is not publicly available. Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
+        "**Windows x64 · 0.0.1** Use your own legally purchased game and an unmodified Sony PUP. The project targets 3.74 or later, but this build accepts 3.74 only. Keep all files on your PC.", "",
         "[📦 Import methods](#import-methods) · [📋 Offline checklist](#build-a-single-checklist) · [🛟 Setup help](../SUPPORT.md#setup-reports)", "",
         "## Choose your copy", "",
         "Normal play works on 1.00. Offline practice requires the matching 1.02 update. Find your title ID and select the link under your game version to open the corresponding checklist. Select the ID for [game languages](Editions.md#find-a-game-language) and file requirements.", "",
@@ -298,7 +298,7 @@ if __name__ == "__main__":
         except ValueError as exc:
             sys.exit(str(exc))
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
-            output.write("**Internal Windows build.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source, space))
+            output.write("**Windows x64 · 0.0.1.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source, space))
             if sys.argv[1:] == ["--pack"]:
                 output.write(export_kit(row, source, space))
     else:

@@ -14,7 +14,9 @@
 
 </details>
 
-<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の一般公開版はまだありません。このリポジトリではドキュメントとコミュニティ向けのテンプレートを配布しています。
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [リリース](https://github.com/VasyanVC/Reclassified/releases)
+
+リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。
 
 ## 報告に含める情報
 
@@ -22,7 +24,7 @@
 
 📦 [インストール手順](docs/Installation.md) · 🛟 [起動時のトラブル対処](SUPPORT.md)
 
-🔒 リポジトリが非公開の間は、<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHubの脆弱性の非公開報告フォームは利用できません。問題の詳細を明かさずに、非公開の連絡先を問い合わせることができます。
+🔒 脆弱性を見つけた場合は、まず開発者に非公開の連絡方法を問い合わせてください。公開の Issue やディスカッションに機密情報を書き込まないでください。
 
 > 脆弱性の悪用手順、キー、個人情報、ダンプ、ゲームファイル、ファームウェア、ログ全文は Issues や Discussions に投稿しないでください。
 

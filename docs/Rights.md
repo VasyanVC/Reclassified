@@ -32,7 +32,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 | Repository ZIP | Documentation, project branding, notices, templates and documentation checks | Review ownership and terms for each item you plan to reuse. |
 | Original game, updates and <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software | Use your own legally purchased copy and [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only. | Keep these files, keys and personal backups out of public reports and downloads. |
 | Working copies and shader caches | Local preparation and testing | Exclude working directories from contributions. |
-| Internal development build | Private testing of translated code and integrated media | No public executable is available. Review the code, visuals, sound and licenses separately before any release. |
+| Windows x64 · 0.0.1 | [Releases](https://github.com/VasyanVC/Reclassified/releases) | The repository ZIP contains guides and support files only. Check Releases for the portable launcher. |
 | Third-party components | Governed by their own notices | Check the version and license of the component actually used, including modifications. |
 
 ## Code and assets
@@ -55,7 +55,7 @@ This grant excludes guide text, data tables, form templates, logos, cover art an
 
 ## Sharing and attribution
 
-- **Linking to the project.** Until a public release exists, point readers to [<picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC). Do not advertise a playable download.
+- <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> · <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · Use the original release link and credit the author. A software release does not grant permission to redistribute the game or firmware.
 - **Reporting a result.** Share the title ID, build, driver and reproduction steps. Remove account names, private paths and notifications. Use the [report format](Community.md#report-template).
 - **Mirroring a release.** Any future permission from the author applies only to material the author controls and specifically releases for redistribution. Check the terms of that exact release and independent component licenses.
 - **Raising a rights concern.** Identify the affected path, the relevant source and the requested correction. Do not attach confidential proof or personal records to a public issue. See [Support](../SUPPORT.md) and [Security](../SECURITY.md).
@@ -70,19 +70,19 @@ The launcher’s legal notes are collected below for reference. The scope of int
 
 <sub>For an overview, start with [what the archive contains](#what-the-archive-contains). For a specific dependency, look up its [component notice](Notices.md).</sub>
 
-These notes describe the internal build and plans for future releases. References to mirrors concern software the author explicitly makes available for redistribution. They grant no rights to the game or firmware.
+Mirror terms apply only to files the author has explicitly approved for redistribution.
 
 <details open><summary><strong>📝 What you can contribute and how to prepare a report</strong></summary>
 
 #### What the project supplies
 
-<p><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is a non-commercial project for a single game. Use your own legally purchased copy of the game, matching updates, and unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. The internal build includes preview material. The full game, updates, system software and access keys are not included.</p>
+<p><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified is a non-commercial project for a single game. Use your own legally purchased copy of the game, matching updates, and unmodified official <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony.</p>
 
 <p>Working with machine instructions is different from having access to the studio’s source code. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified does not distribute that source code. Translated code, images, sounds and libraries can have different owners. Each requires its own basis for use.</p>
 
 #### Ways to contribute
 
-<p>You can report a bug, suggest a translation fix, share a link to the project or help test it on a different hardware configuration. Participation is voluntary. If you have access to the private repository, search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports first. Include the launcher and game versions, title ID, steps to reproduce the issue, what you expected and what actually happened. Leave out saves, personal details, keys and game files.</p>
+<p>You can report a bug, suggest a translation fix, share a link to the project or help test it on a different hardware configuration. Participation is voluntary. Search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports before opening a new one. Include the launcher and game versions, title ID, steps to reproduce the issue, and the expected and actual results. Keep saves, personal details, keys and game files private.</p>
 
 <p>Donations or material help are voluntary. Contributing does not grant any rights to the game or access to a build. Installation, settings and updates require no payment. Supporting the developer on <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> grants no distribution rights.</p>
 
@@ -163,7 +163,7 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p><strong>Application and game.</strong> Running the game requires files from your copy. <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified provides no links to unauthorized copies. Purchasing a copy does not in itself authorize redistribution of its contents.</p>
 
-<p><strong>Working files.</strong> The private development build includes recompiled code, mission screenshots, interface graphics, the game logo and audio samples. Distribution of those materials requires a separate legal basis. The working library may also contain game assets, system software and personal data.</p>
+<p>Working files. This build includes recompiled code, mission screenshots, interface graphics, the game logo and audio samples. Distribution of those materials requires a separate legal basis. The working library may also contain game assets, system software and personal data.</p>
 
 <p><strong>Third-party packages.</strong> The author of <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified grants no permission to bundle third-party games, system software or saves. The project name or logo does not authenticate a package. Each party’s responsibility depends on its actions and applicable law.</p>
 
@@ -173,7 +173,7 @@ These notes describe the internal build and plans for future releases. Reference
 
 <p><strong>Free access.</strong> Make the listing and download free of charge. Under this permission, access to the file must not require payment, a premium subscription, a mandatory donation, a separate purchase or installation of a paid downloader. Support for the author remains voluntary.</p>
 
-<p><strong>Attribution.</strong> On the download page, name <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified and its author, <picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC, specify the version and link to the original release. Until there is a public release, you may link to the author’s profile. Identify independent mirrors as such and retain copyright and license notices. Hosting does not imply endorsement.</p>
+<p>Attribution. Name <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and its author, <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>. Include the version and a link to the original release. Identify independent mirrors and retain copyright and license notices. Hosting a file does not imply endorsement.</p>
 
 <p><strong>No bundled game.</strong> This permission does not cover the game, its patches, firmware, keys, extracted assets or other players’ saves. Do not bundle them in an archive, installer or companion download. Users supply their own lawfully obtained files. If uncertain about package contents, link to the author’s publication only.</p>
 

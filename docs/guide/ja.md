@@ -146,7 +146,7 @@
 
 ### 対応環境と動作要件
 
-<p>現在の内部テスト版は <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。どの段階でも、パフォーマンスの最適化と安定性の向上に取り組み、ランチャーとそのインターフェースを改善し続けます。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 は <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。各段階でパフォーマンスと安定性の向上に取り組み、ランチャーの操作性を改善していきます。</p>
 
 <p>最初の段階では、<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 版と <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発と並行して MOD を制作する予定です。</p>
 
@@ -154,7 +154,7 @@
 
 <p>マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
 
-<p>プラットフォームごとに専用のビルドが必要です。公開後は <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> リポジトリの <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で、対象 OS、アーキテクチャ、バージョンを確認してください。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の ZIP ファイルが公開されているか確認してください。「Source code」のアーカイブにはリポジトリのファイルだけが含まれます。</p>
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
@@ -1074,7 +1074,7 @@
 
 <p>サードパーティのサービス。 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。</p>
 
-<p>プロフィールメニューでランチャーのバージョンを確認できます。更新元が未設定の場合はインストール済みのバージョンのみ表示されます。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のリンクからプロジェクトのリポジトリを開けます。非公開の場合は閲覧権限のある <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> アカウントでログインしてください。</p>
+<p>プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。</p>
 
 <sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#github-以外での公開">配布</a> · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#プロジェクトのメンテナンスとアップデート">プロジェクトのメンテナンスとアップデート</a></sub>
 
@@ -1088,7 +1088,7 @@
 
 ### 配布内容と別途用意するもの
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は、1本のゲームを対象とした非営利プロジェクトです。内部ビルドにはプレビュー用の素材が含まれます。ゲーム本編、更新データ、システムソフトウェア、アクセスキーは付属しません。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> は 1 本のゲームを対象とした非営利プロジェクトです。ランチャーにはプレビュー用の素材が含まれます。ゲーム本編と <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> 純正の <a href="https://www.playstation.com/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェアはご自身で用意してください。更新データはお持ちのゲームと同じ地域のものをお使いください。</p>
 
 <p>機械語の命令を扱うことと、開発元のソースコードにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
 
@@ -1098,7 +1098,7 @@
 
 <p>協力は任意です。不具合の報告、翻訳の修正案の提出、元のページへのリンクを添えたプロジェクトの紹介、別の環境での動作テストなどで協力できます。</p>
 
-<p>非公開リポジトリへのアクセス権がある場合は、<a href="https://github.com/VasyanVC/Reclassified/issues">GitHub Issues</a> で同様の報告を検索してください。報告にはランチャーとゲームのバージョン、タイトル ID、問題の再現手順、期待した結果、実際の結果を記載してください。セーブデータ、個人情報、キー、ゲームファイルは含めないでください。</p>
+<p>まず <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> で同様の報告を検索してください。新規の報告にはランチャーとゲームのバージョン、タイトル ID、再現手順、期待した結果、実際の結果を記載してください。セーブデータ、個人情報、キー、ゲームファイルは添付しないでください。</p>
 
 <p><a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> で開発者を任意で支援できます。インストール、設定、更新に料金はかかりません。支援によってゲームやその配布に関する権利が付与されることはありません。</p>
 
@@ -1236,7 +1236,7 @@
 
 <p>無料での利用。 紹介ページの閲覧とダウンロードは無料にしてください。この許可の下では、支払い、有料プランへの加入、寄付、別途の購入、有料ダウンローダーのインストールをファイルの入手条件にできません。作者への支援は任意です。</p>
 
-<p>クレジット表記。 ダウンロードページには <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の名称、作者 <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>、バージョン、元のリリースへのリンクを明記してください。一般公開までは作者のプロフィールへのリンクを掲載できます。独立したミラーであることを明示し、著作権表示とライセンス表記を残してください。配布していること自体は作者による推奨を意味しません。</p>
+<p>クレジット表記。 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の名称、作者 <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>、バージョン、元のリリースへのリンクを明記してください。独立したミラーであることを示し、著作権表示とライセンス表記を残してください。ファイルの掲載は作者の推奨を意味しません。</p>
 
 <p>ゲーム本体の同梱禁止。 この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
 

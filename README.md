@@ -48,7 +48,7 @@ I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd6
 ---
 
 > [!IMPORTANT]
-> **First public release • version 0.0.1 • December 30, 2026 (planned)**<br>The <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 build is in internal testing. The repository ZIP contains documentation and project resources only. [What can I download?](SUPPORT.md#faq)
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64**<br>The portable Windows launcher is in testing. No download is available yet. You can set up a profile without the game. Play stays locked until you prepare your own copy, system software and shaders.<br>[Releases](https://github.com/VasyanVC/Reclassified/releases) · [Getting started](docs/Installation.md) · [What’s new](CHANGELOG.md)
 >
 > **Game and firmware not included.** Use [your own legally purchased copy of the game](docs/Installation.md#1-identify-your-copy) and [official, unmodified <picture><img src="docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](docs/Installation.md#4-set-up-system-software). The target is *3.74 or later*. This build accepts **3.74 only**.
 
@@ -121,11 +121,11 @@ The developer reports the following results on the current <picture><img src="do
 
 **At every stage** we’ll keep optimizing performance, improving stability and refining the launcher and its interface.
 
-📅 [**First public release • version 0.0.1 • December 30, 2026 (planned)**](docs/ROADMAP.md#before-release)
+📦 **Reclassified 0.0.1 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 | Platform | Status | Test results and plans |
 | --- | --- | --- |
-| <picture><img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Now</sub> | Internal build | The game ran on each of the PC configurations the developer tested. [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
+| <picture><img src="docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Now</sub> | 0.0.1 | The game ran on each of the PC configurations the developer tested. [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 tests](docs/Performance.md#operation-1) used a PC with 16 GB of RAM. [Testing with 8 GB](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) is still pending. |
 | <picture><img src="docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Phase 1</sub> | Planned | [<picture><img src="docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS with <picture><img src="docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-evaluate-linux-x86-64) will be the first configuration tested. Work on mods is planned in parallel. |
 | <picture><img src="docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Phase 1</sub> | Planned | We plan to develop the Android port alongside <picture><img src="docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and mods. [Device support](docs/ROADMAP.md#11-plan-the-android-port) is unconfirmed. |
 | <picture><img src="docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Phase 2</sub> | Planned | We plan to integrate Vita Sync as we develop the macOS port. We’ll test [<picture><img src="docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon with <picture><img src="docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-evaluate-macos-on-apple-silicon). |
@@ -151,7 +151,7 @@ The developer reports the following results on the current <picture><img src="do
 
 ✅ **Verified** · [<picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows package](docs/ROADMAP.md#1-verify-the-windows-x64-package) · [Editions](docs/ROADMAP.md#2-check-four-editions-at-two-versions) · [Benchmarks](docs/ROADMAP.md#3-compare-operation-1-benchmarks) · [Vibration](docs/ROADMAP.md#5-test-physical-controller-vibration) · [Repeat playthroughs by edition](docs/ROADMAP.md#6-complete-playthroughs-by-region)<br>
 🔎 **To verify** · [8 GB RAM](docs/ROADMAP.md#4-benchmark-a-pc-with-8-gb-ram) · [Release review](docs/ROADMAP.md#10-review-distribution-rights-and-package-contents)<br>
-🛠️ **How to help** · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Contribute](CONTRIBUTING.md) · [Documentation feedback](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+🛠️ **How to help** · [Contribute](CONTRIBUTING.md) · [Documentation feedback](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Choose your edition
 
@@ -188,7 +188,7 @@ Check the game and system software, then prepare shaders. If Play is still unava
 | 🎮 **Set up the game** | [Choose my edition](#compatibility) · [Install and launch](docs/Installation.md) |
 | 🎛️ **Customize play** | [Player guide](docs/PLAYER.md) · [Launcher help](docs/Information.md) · [Find a setting](docs/Settings.csv) · [Move my profile](docs/Profiles.md) |
 | 🛟 **Get help** | [Troubleshoot by symptom](SUPPORT.md#troubleshoot-by-symptom) · [FAQ](SUPPORT.md#faq) · [Ask the community](docs/Community.md) |
-| 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Project board](https://github.com/users/VasyanVC/projects/1/views/2) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
+| 🧭 **Follow development** | [Roadmap](docs/ROADMAP.md) · [Test history](CHANGELOG.md) · [Contribute](CONTRIBUTING.md) |
 
 ## About the project
 

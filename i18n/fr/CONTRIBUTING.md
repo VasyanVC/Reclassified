@@ -23,7 +23,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 Pour signaler une explication manquante, une erreur dans le tableau de compatibilité ou un lien cassé, utilisez « Issues → New issue ». Rédigez votre message en anglais. Recherchez d’abord les signalements existants.
 
 > [!CAUTION]
-> Le formulaire de signalement confidentiel des vulnérabilités de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub est indisponible tant que ce dépôt reste privé. Vous pouvez demander un moyen de contact privé sans dévoiler la faille. [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
+> 🔒 Pour signaler une faille de sécurité, demandez d’abord au développeur un moyen de contact privé. Ne publiez aucun détail sensible dans les tickets ou les discussions. [Sécurité des paiements](SECURITY.md#sécurité-des-paiements)
 
 Ajoutez un lien vers la section concernée, expliquez le problème et proposez une correction. Pour les questions de compatibilité, indiquez uniquement l’identifiant du titre et la version. Ne joignez ni fichiers du jeu, ni clés, ni micrologiciel, ni profils, ni captures d’écran contenant des données personnelles, ni journaux non expurgés.
 
@@ -99,7 +99,7 @@ Si le nom du dépôt ou les identifiants des catégories dans les URL changent, 
 
 [Formats de signalement](docs/Community.md) · [Méthode de mesure des performances](docs/Performance.md)
 
-Utilisez le formulaire de documentation pour proposer des changements de texte ou de liens. Le formulaire de test est réservé aux observations reproductibles de testeurs ayant accès à la version indiquée. Aucun exécutable n’est disponible publiquement. N’incluez aucune donnée personnelle ni donnée du jeu dans vos signalements.
+Recherchez d’abord les signalements similaires dans <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a>. Indiquez les versions du lanceur et du jeu, l’identifiant du titre, les étapes à suivre, le résultat attendu et le résultat obtenu. Ne joignez ni sauvegardes, ni données personnelles, ni clés, ni fichiers du jeu.
 
 ### Soutenir le projet sur Boosty
 

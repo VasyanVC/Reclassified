@@ -14,9 +14,9 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 est la seule plateforme actuellement testée en interne. Aucune date n’a été annoncée pour les autres plateformes. Utilisez le tableau pour trouver une tâche selon son état. Les numéros identifient les tâches et n’indiquent pas l’ordre de sortie.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 fonctionne sous <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. À chaque étape, nous continuerons à améliorer les performances, la stabilité et l’interface du lanceur. D’autres plateformes sont prévues. Aucune date de sortie n’est fixée.
 
-[📋 Tableau par domaine](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Tableau par état](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Plateformes](#ordre-des-portages) · [🌐 Multijoueur](#multijoueur) · [Historique des tests](../CHANGELOG.md#résultats-des-tests)
+[🗺️ Plateformes](#ordre-des-portages) · [🌐 Multijoueur](#multijoueur) · [Historique des tests](../CHANGELOG.md#résultats-des-tests)
 
 | État | Signification | Aller à une tâche |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Ce plan ne garantit pas le rétablissement des serveurs d’origine, de la conne
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Tests internes"] --> P["Linux x86-64 + Android + mods"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + mods"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Nintendo Switch d’origine"]
     S -.-> U["Wii U · À l’étude"]
@@ -83,7 +83,7 @@ Les pointillés indiquent deux périodes possibles pour le lancement du [mode mu
 
 **Vérifié** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-Sur le PC de test, l’installation interne a passé les contrôles des fichiers, du démarrage du lanceur et de l’accès au jeu. Le [dossier de préversion dépend d’autres fichiers](Installation.md#premier-lancement). Une installation sur un système vierge reste à tester lors de la [vérification avant publication](#10-vérifier-les-droits-de-distribution-et-le-contenu-du-paquet).
+Sur le PC de test sous Windows, nous avons vérifié l’extraction, l’intégrité des fichiers, la création du profil, les deux parcours de configuration et le lancement hors ligne. Il reste à tester un PC doté de 8 Go de RAM avec une installation propre. · [Premiers pas](Installation.md)
 
 [Éléments de preuve et contexte](../CHANGELOG.md#résultats-des-tests)
 
@@ -187,7 +187,9 @@ Une fois la phase <picture><img src="../../../docs/nintendoswitch-mini.svg" widt
 
 **À vérifier** · Publication
 
-**Première sortie publique • version 0.0.1 • prévue le 30 décembre 2026**<br>Pour chaque fichier, vérifier la provenance, la licence, les obligations relatives au code source et les conséquences pour la vie privée. Sur un PC doté d’une installation vierge de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, utiliser uniquement le paquet proposé, l’exemplaire du jeu et le logiciel système du joueur. Sans accès aux dossiers de développement, vérifier le premier lancement, la création du profil, la préparation, le démarrage du jeu avec « Jouer » et le retour au lanceur.
+**Reclassified 0.0.1 · Windows x64** · [Versions](https://github.com/VasyanVC/Reclassified/releases)<br>La version de test contient déjà les exécutables compilés à partir du code du jeu et des aperçus. La configuration prépare les données locales de l’édition choisie sans compiler les exécutables. Un paquet distinct est nécessaire pour la distribution.
+
+Pour chaque fichier, vérifier la provenance, la licence, les obligations relatives au code source et les conséquences pour la vie privée. Sur un PC doté d’une installation vierge de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, utiliser uniquement le paquet proposé, l’exemplaire du jeu et le logiciel système du joueur. Sans accès aux dossiers de développement, vérifier le premier lancement, la création du profil, la préparation, le démarrage du jeu avec « Jouer » et le retour au lanceur.
 
 [Éléments de preuve et contexte](Rights.md)
 

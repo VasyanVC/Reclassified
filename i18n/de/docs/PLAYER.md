@@ -14,7 +14,7 @@
 
 </details>
 
-<sub>Diese Einstellungen gelten für die interne <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. [Plattformverfügbarkeit prüfen](Installation.md#plattformen) oder [eine Einstellung nach Schlüsselwort finden](Settings.csv).</sub>
+<sub>Diese Einstellungen gelten für die <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. [Plattformverfügbarkeit prüfen](Installation.md#plattformen) oder [eine Einstellung nach Schlüsselwort finden](Settings.csv).</sub>
 
 [Overlay](#overlay-im-spiel) · [Grafik](#grafik-und-leistung) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#hud-editor) · [Ton](#ton-und-synchronisation) · [Menümusik](#menümusik) · [Steuerung](#steuerung) · [Profile und Trophäen](Profiles.md)
 
@@ -206,7 +206,7 @@ Gib bei einer Rückmeldung an, welche Verbindung du verwendet und welche Reaktio
 
 </details>
 
-Diese Angaben zur Steuerung beziehen sich auf die interne Version und können sich ändern. Der Controller-Test belegt keinen identischen Funktionsumfang.
+Diese Angaben zur Steuerung beziehen sich auf die Version und können sich ändern. Der Controller-Test belegt keinen identischen Funktionsumfang.
 
 ## Profile und Ton
 

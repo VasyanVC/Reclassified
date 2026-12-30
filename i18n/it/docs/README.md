@@ -5,7 +5,7 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Guide</sub></p>
 
 > [!NOTE]
-> **Non è disponibile una build pubblica.** Lo ZIP contiene documentazione e risorse del progetto. Queste istruzioni riguardano la build interna per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. [Download e file ZIP](../SUPPORT.md#domande-frequenti)
+> Il launcher portatile per Windows è in fase di test e non è ancora disponibile per il download. Puoi creare un profilo senza il gioco. Per giocare, prepara la tua copia del gioco, il software di sistema e gli shader. · [Versioni](https://github.com/VasyanVC/Reclassified/releases) · [Primi passi](Installation.md)<br>Lo ZIP del repository contiene solo guide e file di supporto. Controlla la sezione Releases per sapere se il launcher portatile è disponibile.
 
 | Da dove vuoi iniziare? | Passaggio successivo |
 | --- | --- |

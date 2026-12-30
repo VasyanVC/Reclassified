@@ -13,7 +13,7 @@
 
 </details>
 
-**Interne <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version.** Es ist keine ausführbare Spieldatei öffentlich verfügbar. Verwende dein eigenes rechtmäßig erworbenes Spiel und eine unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Angestrebt ist die Unterstützung für 3.74 oder neuer. Dieser Build akzeptiert nur 3.74. Behalte alle Dateien auf deinem PC.
+**Windows x64 · 0.0.1** Verwende dein eigenes rechtmäßig erworbenes Spiel und eine unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Angestrebt ist die Unterstützung für 3.74 oder neuer. Dieser Build akzeptiert nur 3.74. Behalte alle Dateien auf deinem PC.
 
 [📦 Importmethoden](#importmethoden) · [📋 Offline-Checkliste](#einzelne-checkliste-erstellen) · [🛟 Einrichtungshilfe](../SUPPORT.md#probleme-bei-der-einrichtung-melden)
 
@@ -73,7 +73,7 @@ Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -113,7 +113,7 @@ Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Der Test erreichte Operation 1. Die vollständige Kampagne wurde dabei nicht geprüft.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00232 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSB00232 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -153,7 +153,7 @@ Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -193,7 +193,7 @@ Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSE00097 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSE00097 1.02 hinzu. Verwende für diese Edition das <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;US-Update.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -233,7 +233,7 @@ Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -273,7 +273,7 @@ Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSB00213 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSB00213 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -313,7 +313,7 @@ Zum **normalen Spielen** reicht Version 1.00. Das Offline-Training erfordert das
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Wähle für Version 1.00 kein Update aus.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.
@@ -353,7 +353,7 @@ Das **Offline-Training** erfordert dieses passende Update auf 1.02.
 
 **Nachweise** · Paket, Spielstart und Rückkehr zum Launcher wurden geprüft. Das eigentliche Spielen ist für diese Kombination noch nicht bestätigt.
 
-1. Erstelle im internen <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
+1. Erstelle im <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher ein lokales Profil oder wähle eines aus und öffne „Spiel einrichten“.
 2. Importiere dein eigenes rechtmäßig erworbenes Basisspiel PCSG00135 1.00. [Wähle eine Importmethode.](#importmethoden)
 3. Füge das Update PCSG00135 1.02 hinzu. Verwende auch bei zwei Editionen mit derselben ausführbaren Datei das Update für deine Titel-ID.
 4. Nutze „Herunterladen“ oder wähle eine unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für die <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Gibst du eine PUP-Datei an, installiert der Launcher sie zuerst. Das Projekt strebt Unterstützung für 3.74 oder neuer an. Dieser Build akzeptiert nur 3.74.

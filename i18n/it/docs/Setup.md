@@ -13,7 +13,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-**Build interna per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.** Non è disponibile un eseguibile pubblico del gioco. Usa la tua copia del gioco acquistata legalmente e un PUP <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modificato. L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74. Mantieni tutti i file sul tuo PC.
+**Windows x64 · 0.0.1** Usa la tua copia del gioco acquistata legalmente e un PUP <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modificato. L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74. Mantieni tutti i file sul tuo PC.
 
 [📦 Metodi di importazione](#metodi-di-importazione) · [📋 Lista di controllo offline](#crea-ununica-lista-di-controllo) · [🛟 Guida alla configurazione](../SUPPORT.md#segnalazioni-sulla-configurazione)
 
@@ -73,7 +73,7 @@ Puoi giocare normalmente con la versione 1.00. L’allenamento offline richiede 
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSB00232 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Per eseguire la versione 1.00 non selezionare l’aggiornamento.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -113,7 +113,7 @@ Per l’**allenamento offline** serve questo aggiornamento 1.02 specifico per l�
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il test ha raggiunto l’operazione 1. Non è stata verificata l’intera campagna.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSB00232 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Aggiungi l’aggiornamento PCSB00232 1.02. Anche se due edizioni condividono un eseguibile, usa l’aggiornamento corrispondente all’ID del titolo della tua copia.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -153,7 +153,7 @@ Puoi giocare normalmente con la versione 1.00. L’allenamento offline richiede 
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSE00097 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Per eseguire la versione 1.00 non selezionare l’aggiornamento.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -193,7 +193,7 @@ Per l’**allenamento offline** serve questo aggiornamento 1.02 specifico per l�
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSE00097 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Aggiungi l’aggiornamento PCSE00097 1.02. Per questa edizione usa l’aggiornamento <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;statunitense.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -233,7 +233,7 @@ Puoi giocare normalmente con la versione 1.00. L’allenamento offline richiede 
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSB00213 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Per eseguire la versione 1.00 non selezionare l’aggiornamento.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -273,7 +273,7 @@ Per l’**allenamento offline** serve questo aggiornamento 1.02 specifico per l�
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSB00213 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Aggiungi l’aggiornamento PCSB00213 1.02. Anche se due edizioni condividono un eseguibile, usa l’aggiornamento corrispondente all’ID del titolo della tua copia.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -313,7 +313,7 @@ Puoi giocare normalmente con la versione 1.00. L’allenamento offline richiede 
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSG00135 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Per eseguire la versione 1.00 non selezionare l’aggiornamento.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.
@@ -353,7 +353,7 @@ Per l’**allenamento offline** serve questo aggiornamento 1.02 specifico per l�
 
 **Riscontri** · Pacchetto verificato. Avvio e ritorno verificati. Il funzionamento in gioco per questa combinazione resta da confermare.
 
-1. Nel launcher interno per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
+1. Nel launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows crea o seleziona un profilo locale e apri Configura gioco.
 2. Importa la tua copia del gioco base PCSG00135 1.00 acquistata legalmente. [Scegli un metodo di importazione](#metodi-di-importazione).
 3. Aggiungi l’aggiornamento PCSG00135 1.02. Anche se due edizioni condividono un eseguibile, usa l’aggiornamento corrispondente all’ID del titolo della tua copia.
 4. Usa Scarica oppure seleziona un PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita non modificato. Se includi un PUP, il launcher lo installa per primo. Il progetto punta alla versione 3.74 e successive, ma questa build accetta solo la 3.74.

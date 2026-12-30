@@ -16,7 +16,9 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 [Schema di avvio](#schema-di-avvio) · [Glossario](#glossario) · [Gioco originale](#gioco-originale) · [Crediti e progetti correlati](Projects.md#crediti)
 
-<sub>Questa pagina descrive la build interna per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per i porting futuri consulta il [piano di sviluppo per piattaforma](ROADMAP.md#ordine-di-sviluppo-per-piattaforma).</sub>
+<sub>Questa pagina descrive la build per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Per i porting futuri consulta il [piano di sviluppo per piattaforma](ROADMAP.md#ordine-di-sviluppo-per-piattaforma).</sub>
+
+La versione di prova contiene già gli eseguibili compilati dal codice del gioco e le anteprime. La configurazione prepara i dati locali dell’edizione selezionata senza compilare gli eseguibili. Per la distribuzione occorre un pacchetto separato.
 
 ## Schema di avvio
 

@@ -18,6 +18,8 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 <sub>Ta strona opisuje wewnętrzną kompilację dla systemu <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Informacje o kolejnych portach znajdziesz w [planie rozwoju projektu](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy).</sub>
 
+Wersja testowa zawiera już pliki wykonywalne skompilowane z kodu gry oraz materiały podglądowe. Podczas konfiguracji program przygotowuje lokalne dane wybranego wydania, ale nie kompiluje tych plików. Do publikacji potrzebny jest osobny pakiet.
+
 ## Schemat uruchamiania gry
 
 Twórca z wyprzedzeniem przekształca kod gry i kompiluje plik wykonywalny dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Launcher dobiera środowisko wykonawcze do identyfikatora i wersji gry. Docelowo projekt ma obsługiwać [oprogramowanie systemowe w wersji 3.74 lub nowszej](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Każda wersja wymaga zweryfikowanego, oryginalnego pliku od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Ta kompilacja akceptuje tylko niezmodyfikowany plik PUP w wersji 3.74. Potoki graficzne launcher przygotowuje na twoim komputerze.

@@ -23,7 +23,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 Si falta una explicación, hay un error en la tabla de compatibilidad o un enlace no funciona, usa Issues → New issue. Escribe en inglés. Busca primero en los informes existentes.
 
 > [!CAUTION]
-> El formulario de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub para comunicar vulnerabilidades de forma confidencial no está disponible mientras este repositorio sea privado. Puedes pedir un canal privado sin revelar el problema. [Seguridad de los pagos](SECURITY.md#seguridad-de-los-pagos)
+> 🔒 Para informar de una vulnerabilidad, pide primero al desarrollador un canal privado. No publiques detalles confidenciales en incidencias ni debates. [Seguridad de los pagos](SECURITY.md#seguridad-de-los-pagos)
 
 Incluye un enlace a la sección afectada, explica el problema y propone una corrección. Para consultas de compatibilidad, indica solo el ID del título y la versión. No subas archivos del juego, claves, firmware, perfiles, capturas de pantalla con información personal ni registros sin censurar.
 
@@ -99,7 +99,7 @@ Si cambia el nombre del repositorio o algún identificador de categoría en la U
 
 [Formatos de informe](docs/Community.md) · [Metodología de las pruebas de rendimiento](docs/Performance.md)
 
-Usa el formulario de documentación para proponer cambios en textos y enlaces. El formulario de pruebas sirve para comunicar observaciones reproducibles de quienes tienen acceso a la versión indicada. No hay ejecutables públicos. No incluyas datos personales ni del juego en los informes.
+Busca primero informes similares en <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a>. Indica las versiones del lanzador y del juego, el ID del título, los pasos para reproducir el problema y los resultados esperados y reales. No compartas partidas guardadas, datos personales, claves ni archivos del juego.
 
 ### Apoyo en Boosty
 

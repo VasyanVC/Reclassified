@@ -5,7 +5,7 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Руководства</sub></p>
 
 > [!NOTE]
-> **Публичной сборки пока нет.** В ZIP-архиве находятся документация и ресурсы проекта. Инструкции относятся к внутренней сборке для <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. [Загрузки и ZIP-архивы](../SUPPORT.md#частые-вопросы)
+> Портативный лаунчер для Windows проходит проверку. Скачать его пока нельзя. Профиль можно настроить без игры. Кнопка "Играть" станет доступна после подготовки своей копии игры, системного ПО и шейдеров. · [Выпуски](https://github.com/VasyanVC/Reclassified/releases) · [Первый запуск](Installation.md)<br>В ZIP репозитория находятся только руководства и вспомогательные файлы. Наличие портативного лаунчера проверяйте в разделе Releases.
 
 | С чего хотите начать? | Следующий шаг |
 | --- | --- |

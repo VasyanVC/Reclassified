@@ -74,7 +74,7 @@
 | シーン、アイコン、メニューの表示がおかしい | [グラフィックや HUD の不具合](https://github.com/VasyanVC/Reclassified/issues/new?template=graphics.yml) | [表示の確認](#表示の確認)と問題が起きた具体的なシーン |
 | 2 つの構成で性能を測定した | [性能比較](https://github.com/VasyanVC/Reclassified/issues/new?template=comparison.yml) | [同一シーンと測定条件](docs/Comparison.md) |
 | アップデート後に機能が使えなくなった | [アップデート後に発生した不具合](https://github.com/VasyanVC/Reclassified/issues/new?template=regression.yml) | [最後に正常動作したビルドと最初に問題が起きたビルド](docs/Comparison.md#以前のバージョンで動作していた機能に問題が生じた場合) |
-| 所定の形式でテスト結果を共有したい | [非公開版のテスト報告](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml) | 手順と期待する動作 |
+| 所定の形式でテスト結果を共有したい | [ビルドのテスト報告](https://github.com/VasyanVC/Reclassified/issues/new?template=test-report.yml) | 手順と期待する動作 |
 | 必要な操作ができない、または操作しにくい | [機能の要望](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml) | [プレイヤーが必要としていることと検証可能な結果](#機能の要望) |
 
 以前はなかったグラフィックの不具合が発生した場合は、リグレッションとして 1 件だけ報告し、表示の確認結果も添えてください。リポジトリにアクセスできる人は誰でも Issue、コメント、添付ファイルを閲覧できます。対象ビルドのファイルは共有せず、問題を文章で説明してください。機密情報を含む報告は[セキュリティポリシー](SECURITY.md)に従ってください。
@@ -275,7 +275,9 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 [アカウントとプライバシー](#アカウントプライバシーローカルデータ) · [アップデートとファイル検証](#アップデート署名リリースファイル)
 
 **ダウンロードやソースコードからのビルドはできますか？**
-このリポジトリにはドキュメントとプロジェクト用の素材が含まれます。プレイ可能なビルド、インストーラー、完全なソースコードは含まれません。<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は独立した非営利プロジェクトです。 **初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**
+**Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
+
+テスト版には、ゲームのコードからコンパイルした実行ファイルとプレビュー用の素材が含まれています。ゲームの準備では、選択したエディションのデータをローカルで処理します。実行ファイルのコンパイルは行いません。公開には別途配布用のパッケージが必要です。
 
 <details><summary>📦 手元の ZIP ファイルには何が入っていますか？</summary>
 
@@ -290,7 +292,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 </details>
 
 **手持ちの機器で動作しますか？**<br>
-内部テスト版は <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 で動作します。[他のプラットフォームへの移植計画](docs/Installation.md#プラットフォーム)では、まず <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発を Mod と並行して進め、次に <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS 版と Vita Sync、続いて初代 <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版に取り組みます。<picture><img src="../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版は未定です。[開発の順序をご覧ください](docs/ROADMAP.md#プラットフォーム別の開発順序)。お使いの PC をテスト結果と比較するには、まず[ハードウェアと電源モード](docs/Installation.md#お使いの-pc-とテスト環境を比較する)を確認してください。
+バージョン 0.0.1は <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 で動作します。[他のプラットフォームへの移植計画](docs/Installation.md#プラットフォーム)では、まず <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発を Mod と並行して進め、次に <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS 版と Vita Sync、続いて初代 <picture><img src="../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch 版に取り組みます。<picture><img src="../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版は未定です。[開発の順序をご覧ください](docs/ROADMAP.md#プラットフォーム別の開発順序)。お使いの PC をテスト結果と比較するには、まず[ハードウェアと電源モード](docs/Installation.md#お使いの-pc-とテスト環境を比較する)を確認してください。
 
 **<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified で他の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita のゲームも遊べますか？**<br>
 <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified で動作するのは <picture><img src="../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Call of Duty: Black Ops Declassified のみです。このゲームの[対応エディション](docs/Editions.md)をご確認ください。他のタイトルについては [<picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) をご覧ください。
@@ -358,7 +360,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 **サードパーティのサービス。** 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。
 
-プロフィールメニューにはインストール済みのバージョンが表示されます。現行版には更新情報の取得先が設定されていません。[プロジェクトのリポジトリ](https://github.com/VasyanVC/Reclassified)にはドキュメントとサポート資料があります。閲覧には、この非公開リポジトリへのアクセス権を持つ <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub アカウントでサインインしてください。ZIP にはプレイ可能なビルドは含まれません。[<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases](https://github.com/VasyanVC/Reclassified/releases) と連携するビルドでは、バージョンの横の「更新を確認」を選びます。新しいリリースがあれば「新着情報」でリリースノートを表示し、「ダウンロード」で <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub のリリースページを開けます。自動インストールは行いません。
+プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。
 
 ### 証明書、デジタル署名、ファイル検証
 
@@ -370,7 +372,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-<strong>ファイルの選択。</strong>ビルドが公開されたら、[<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のリリースページ](https://github.com/VasyanVC/Reclassified/releases)でタグ、リリースノート、配布ファイルを確認してください。[ソースアーカイブ](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)はリポジトリのタグに対応しています。作者が <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版を提供している場合は、別途ダウンロードします。<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub に掲載されているだけでは出所や再配布の権利を確認できません。
+<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 用の ZIP ファイルが公開されているか確認してください。「Source code」のアーカイブにはリポジトリのファイルだけが含まれます。 · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **ダウンロードしたファイルの検証。** ダウンロードしたファイルの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。[<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity) の検証機能に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。
 

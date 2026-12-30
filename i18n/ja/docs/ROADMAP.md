@@ -14,9 +14,9 @@
 
 </details>
 
-内部テストを行っているのは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版のみです。他のプラットフォームでの公開日はまだ発表されていません。表から進捗状況別にタスクを探せます。番号はタスクを識別するためのもので、リリース順を示すものではありません。
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 は <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 で動作します。各段階でパフォーマンスと安定性の向上に取り組み、ランチャーの操作性を改善していきます。 他のプラットフォームへの移植も計画しています。公開日は未定です。
 
-[📋 分野別の一覧表](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 進捗状況別のボード](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ プラットフォーム](#プラットフォーム別の開発順序) · [🌐 マルチプレイ](#マルチプレイ) · [テスト履歴](../CHANGELOG.md#テスト結果)
+[🗺️ プラットフォーム](#プラットフォーム別の開発順序) · [🌐 マルチプレイ](#マルチプレイ) · [テスト履歴](../CHANGELOG.md#テスト結果)
 
 | 状況 | 意味 | タスクに移動 |
 | --- | --- | --- |
@@ -36,7 +36,7 @@
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · 内部テスト"] --> P["Linux x86-64 + Android + Mod"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + Mod"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["初代 Nintendo Switch"]
     S -.-> U["Wii U · 未定"]
@@ -83,7 +83,7 @@ flowchart TD
 
 **検証済み** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-テスト用 PC にインストールした内部版で、ファイルの検証、ランチャーの起動、ゲームへの移行を確認しました。[プレビュー版のフォルダーだけでは動作せず、他のファイルも必要です](Installation.md#初回起動)。クリーンインストールは[リリース前の確認](#10-配布権とパッケージの内容を確認する)項目として残っています。
+Windows のテスト機で、展開、ファイルの整合性、プロフィール作成、2 通りの初期設定、オフライン起動を確認しました。メモリ 8 GB のクリーンな環境での検証は今後行います。 · [最初の起動](Installation.md)
 
 [根拠と背景](../CHANGELOG.md#テスト結果)
 
@@ -187,7 +187,9 @@ flowchart TD
 
 **要検証** · リリース
 
-**初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br>各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。
+**Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)<br>テスト版には、ゲームのコードからコンパイルした実行ファイルとプレビュー用の素材が含まれています。ゲームの準備では、選択したエディションのデータをローカルで処理します。実行ファイルのコンパイルは行いません。公開には別途配布用のパッケージが必要です。
+
+各ファイルの出所、ライセンス、ソースコードの提供要件、プライバシーへの影響を確認します。<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows を新規インストールした PC で、配布候補のパッケージとプレイヤー自身が用意したゲームとシステムソフトウェアだけを使用します。開発用フォルダーにアクセスできない状態で、初回起動、プロフィールの作成、ゲームの準備、「プレイ」による起動、ランチャーへの復帰を確認します。
 
 [根拠と背景](Rights.md)
 

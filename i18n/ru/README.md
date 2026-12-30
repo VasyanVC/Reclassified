@@ -48,7 +48,7 @@
 ---
 
 > [!IMPORTANT]
-> **Первый публичный релиз • версия 0.0.1 • запланирован на 30 декабря 2026 года**<br>Сборка для <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 проходит внутреннее тестирование. В ZIP-архиве репозитория только документация и ресурсы проекта. [Что можно скачать?](SUPPORT.md#частые-вопросы)
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64**<br>Портативный лаунчер для Windows проходит проверку. Скачать его пока нельзя. Профиль можно настроить без игры. Кнопка "Играть" станет доступна после подготовки своей копии игры, системного ПО и шейдеров.<br>[Выпуски](https://github.com/VasyanVC/Reclassified/releases) · [Первый запуск](docs/Installation.md) · [Что нового](CHANGELOG.md)
 >
 > **Игра и системное ПО в комплект не входят.** Нужны [ваша законно приобретённая копия игры](docs/Installation.md#1-определите-своё-издание) и [официальное системное ПО <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita без изменений](docs/Installation.md#4-подготовьте-системное-по). Планируется поддержка версии 3.74 и новее. Текущая сборка принимает только 3.74.
 
@@ -121,11 +121,11 @@
 
 **На всех этапах** будем оптимизировать производительность, повышать стабильность и совершенствовать лаунчер и его интерфейс.
 
-📅 [**Первый публичный релиз • версия 0.0.1 • запланирован на 30 декабря 2026 года**](docs/ROADMAP.md#перед-релизом)
+📦 **Reclassified 0.0.1 · Windows x64** · [Выпуски](https://github.com/VasyanVC/Reclassified/releases)
 
 | Платформа | Статус | Результаты и планы |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Сейчас</sub> | Внутренняя сборка | Разработчик проверил игру на нескольких конфигурациях ПК. На всех она работала. Для [тестов в <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#операция-1) использовали ПК с 16 ГБ ОЗУ. [Тесты на ПК с 8 ГБ](docs/ROADMAP.md#4-замерить-производительность-на-пк-с-8-гб-озу) ещё впереди. |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Сейчас</sub> | 0.0.1 | Разработчик проверил игру на нескольких конфигурациях ПК. На всех она работала. Для [тестов в <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#операция-1) использовали ПК с 16 ГБ ОЗУ. [Тесты на ПК с 8 ГБ](docs/ROADMAP.md#4-замерить-производительность-на-пк-с-8-гб-озу) ещё впереди. |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Этап 1</sub> | В планах | Сначала проверим [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS с <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-оценить-перенос-на-linux-x86-64). Параллельно планируем добавить модификации. |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Этап 1</sub> | В планах | Эту версию планируем разрабатывать одновременно с портом на <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux и модификациями. [Список поддерживаемых устройств](docs/ROADMAP.md#11-спланировать-перенос-на-android) пока не определён. |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Этап 2</sub> | В планах | После Linux и Android планируем порт на macOS и интеграцию Vita Sync. Начнём с проверки [<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon с <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-оценить-перенос-на-macos-с-apple-silicon). |
@@ -151,7 +151,7 @@
 
 ✅ **Проверено** · [Пакет <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](docs/ROADMAP.md#1-проверить-пакет-windows-x64) · [Издания](docs/ROADMAP.md#2-проверить-две-версии-каждого-из-четырёх-изданий) · [Тесты производительности](docs/ROADMAP.md#3-сравнить-результаты-тестов-операции-1) · [Вибрация](docs/ROADMAP.md#5-проверить-вибрацию-на-физическом-геймпаде) · [Повторные прохождения по изданиям](docs/ROADMAP.md#6-полностью-пройти-каждое-региональное-издание)<br>
 🔎 **Нужно проверить** · [8 ГБ ОЗУ](docs/ROADMAP.md#4-замерить-производительность-на-пк-с-8-гб-озу) · [Проверка перед релизом](docs/ROADMAP.md#10-проверить-права-на-распространение-и-состав-пакета)<br>
-🛠️ **Как помочь** · [Доска проекта](https://github.com/users/VasyanVC/projects/1/views/2) · [Участвовать](CONTRIBUTING.md) · [Обратная связь по документации](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+🛠️ **Как помочь** · [Участвовать](CONTRIBUTING.md) · [Обратная связь по документации](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Выберите издание
 
@@ -188,7 +188,7 @@
 | 🎮 **Подготовить игру** | [Выбрать издание](#совместимость) · [Установить и запустить](docs/Installation.md) |
 | 🎛️ **Настроить игру** | [Руководство игрока](docs/PLAYER.md) · [Справка лаунчера](docs/Information.md) · [Найти настройку](docs/Settings.csv) · [Перенести профиль](docs/Profiles.md) |
 | 🛟 **Получить помощь** | [Найти решение по симптому](SUPPORT.md#найти-решение-по-симптому) · [Частые вопросы](SUPPORT.md#частые-вопросы) · [Спросить сообщество](docs/Community.md) |
-| 🧭 **Следить за разработкой** | [Дорожная карта](docs/ROADMAP.md) · [Доска проекта](https://github.com/users/VasyanVC/projects/1/views/2) · [История проверок](CHANGELOG.md) · [Участвовать](CONTRIBUTING.md) |
+| 🧭 **Следить за разработкой** | [Дорожная карта](docs/ROADMAP.md) · [История проверок](CHANGELOG.md) · [Участвовать](CONTRIBUTING.md) |
 
 ## О проекте
 

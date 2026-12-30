@@ -16,7 +16,9 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 [Diagrama de inicio](#diagrama-de-inicio) · [Glosario](#glosario) · [Juego original](#juego-original) · [Créditos y proyectos relacionados](Projects.md#créditos)
 
-<sub>Esta página describe la versión interna para <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Para conocer las futuras adaptaciones, consulta la [hoja de ruta por plataforma](ROADMAP.md#orden-de-desarrollo-por-plataforma).</sub>
+<sub>Esta página describe la versión para <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Para conocer las futuras adaptaciones, consulta la [hoja de ruta por plataforma](ROADMAP.md#orden-de-desarrollo-por-plataforma).</sub>
+
+La versión de prueba ya incluye ejecutables compilados a partir del código del juego y vistas previas. La configuración prepara los datos locales de la edición elegida sin compilar los ejecutables. Para la publicación hace falta un paquete independiente.
 
 ## Diagrama de inicio
 

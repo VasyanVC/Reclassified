@@ -14,7 +14,9 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified nie ma jeszcze publicznie dostępnej wersji. W tym repozytorium udostępniamy dokumentację i szablony dla społeczności.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Wydania](https://github.com/VasyanVC/Reclassified/releases)
+
+Archiwum ZIP repozytorium zawiera tylko poradniki i pliki pomocnicze. Dostępność przenośnej wersji programu sprawdzisz w sekcji Releases.
 
 ## Co uwzględnić
 
@@ -22,7 +24,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 📦 [Instalacja](docs/Installation.md) · 🛟 [Pomoc przy uruchamianiu](SUPPORT.md)
 
-🔒 Formularz poufnego zgłaszania luk w serwisie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub jest niedostępny, dopóki repozytorium pozostaje prywatne. Możesz poprosić o prywatny kanał kontaktu bez ujawniania szczegółów.
+🔒 Jeśli wykryjesz lukę w zabezpieczeniach, najpierw poproś autora o prywatny kanał kontaktu. Nie ujawniaj poufnych szczegółów w publicznych zgłoszeniach ani dyskusjach.
 
 > W sekcjach Issues i Discussions nie publikuj szczegółów wykorzystania podatności, kluczy, danych osobowych, zrzutów pamięci, plików gry, oprogramowania układowego ani pełnych dzienników.
 

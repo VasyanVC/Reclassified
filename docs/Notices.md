@@ -14,7 +14,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-Select a component to open its notice in the [original file](NOTICES.txt). The file lists all 25 notices in the same order as the internal launcher. The links below group them by component. Some components are used only during development and may be absent from the ZIP. [Check which license applies](Rights.md#repository-license).
+Select a component to open its notice in the [original file](NOTICES.txt). The file lists all 25 notices in the same order as the launcher. The links below group them by component. Some components are used only during development and may be absent from the ZIP. [Check which license applies](Rights.md#repository-license).
 
 **Looking for a license?** [<picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilation) · [Fonts](#fonts) · [Build tools](#compiler-and-build-tools) · [<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows launcher](#windows-launcher) · [Graphics](#platform-and-graphics)
 

@@ -14,9 +14,9 @@
 
 </details>
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 ist die einzige Plattform, die derzeit intern getestet wird. Für andere Plattformen wurden noch keine Veröffentlichungstermine bekannt gegeben. In der Tabelle findest du Aufgaben nach Status. Die Nummern kennzeichnen die Aufgaben und geben keine Reihenfolge der Veröffentlichungen vor.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 läuft unter <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. In jeder Phase verbessern wir die Leistung, die Stabilität und die Oberfläche des Launchers. Weitere Plattformen sind geplant. Termine stehen noch nicht fest.
 
-[📋 Tabelle nach Bereich](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Aufgabenübersicht nach Status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Plattformen](#reihenfolge-der-plattformen) · [🌐 Mehrspielermodus](#mehrspielermodus) · [Testverlauf](../CHANGELOG.md#testergebnisse)
+[🗺️ Plattformen](#reihenfolge-der-plattformen) · [🌐 Mehrspielermodus](#mehrspielermodus) · [Testverlauf](../CHANGELOG.md#testergebnisse)
 
 | Status | Bedeutung | Zu einer Aufgabe springen |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Dieser Plan enthält keine Zusage, die ursprünglichen Server, die <picture><img
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Interne Tests"] --> P["Linux x86-64 + Android + Mods"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + Mods"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Originale Nintendo Switch"]
     S -.-> U["Wii U · Offen"]
@@ -83,7 +83,7 @@ Die gestrichelten Linien zeigen zwei mögliche Zeiträume für den Start des [Me
 
 **Geprüft** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-Bei der internen Installation auf dem Test-PC wurden die Dateien erfolgreich geprüft. Der Launcher startete und das Spiel ließ sich öffnen. Der [Vorschauordner ist auf weitere Dateien angewiesen](Installation.md#erster-start). Eine Neuinstallation bleibt Teil der [Prüfung vor der Veröffentlichung](#10-vertriebsrechte-und-paketinhalt-prüfen).
+Auf dem Windows-Test-PC wurden Entpacken, Dateiintegrität, Profilerstellung, beide Einrichtungswege und der Offline-Start geprüft. Der Test auf einem frisch eingerichteten PC mit 8 GB RAM steht noch aus. · [Erste Schritte](Installation.md)
 
 [Nachweise und Kontext](../CHANGELOG.md#testergebnisse)
 
@@ -187,7 +187,9 @@ Nach Abschluss der Phase für <picture><img src="../../../docs/nintendoswitch-mi
 
 **Noch zu prüfen** · Veröffentlichung
 
-**Erste öffentliche Version 0.0.1 • für den 30. Dezember 2026 geplant**<br>Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellcodes und Auswirkungen auf den Datenschutz prüfen. Auf einem frisch eingerichteten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-PC ausschließlich das vorgesehene Paket, die eigene Spielkopie und die eigene Systemsoftware des Spielers verwenden. Ohne Zugriff auf die Entwicklungsordner den ersten Start, die Profilerstellung, die Vorbereitung, den Start über „Spielen“ und die Rückkehr zum Launcher testen.
+**Reclassified 0.0.1 · Windows x64** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)<br>Die Testversion enthält bereits aus dem Spielcode kompilierte Programme und Vorschauinhalte. Die Spieleinrichtung bereitet lokale Daten für die gewählte Ausgabe vor. Sie erstellt die Programme nicht. Für die Veröffentlichung ist ein separates Paket erforderlich.
+
+Für jede Datei Herkunft, Lizenz, Anforderungen an die Bereitstellung des Quellcodes und Auswirkungen auf den Datenschutz prüfen. Auf einem frisch eingerichteten <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-PC ausschließlich das vorgesehene Paket, die eigene Spielkopie und die eigene Systemsoftware des Spielers verwenden. Ohne Zugriff auf die Entwicklungsordner den ersten Start, die Profilerstellung, die Vorbereitung, den Start über „Spielen“ und die Rückkehr zum Launcher testen.
 
 [Nachweise und Kontext](Rights.md)
 

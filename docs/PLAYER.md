@@ -14,7 +14,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<sub>These settings apply to the internal <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
+<sub>These settings apply to the <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. [Check platform availability](Installation.md#platforms) or [find a setting by keyword](Settings.csv).</sub>
 
 [Overlay](#in-game-overlay) · [Graphics](#graphics-and-performance) · [<picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#hud-editor) · [Sound](#sound-and-timing) · [Menu music](#menu-music) · [Controls](#controls) · [Profiles and trophies](Profiles.md)
 
@@ -206,7 +206,7 @@ For a useful follow-up, include the connection you used and the response you obs
 
 </details>
 
-These controls describe the internal build and may change. The controller result does not establish feature parity.
+These controls describe the build and may change. The controller result does not establish feature parity.
 
 ## Profiles and sound
 

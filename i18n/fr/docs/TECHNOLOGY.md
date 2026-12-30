@@ -16,7 +16,9 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 [Schéma de lancement](#schéma-de-lancement) · [Glossaire](#glossaire) · [Jeu d’origine](#jeu-dorigine) · [Crédits et projets connexes](Projects.md#crédits)
 
-<sub>Cette page décrit la version interne pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Pour les futurs portages, consultez la [feuille de route des plateformes](ROADMAP.md#ordre-des-portages).</sub>
+<sub>Cette page décrit la version pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. Pour les futurs portages, consultez la [feuille de route des plateformes](ROADMAP.md#ordre-des-portages).</sub>
+
+La version de test contient déjà les exécutables compilés à partir du code du jeu et des aperçus. La configuration prépare les données locales de l’édition choisie sans compiler les exécutables. Un paquet distinct est nécessaire pour la distribution.
 
 ## Schéma de lancement
 

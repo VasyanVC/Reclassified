@@ -14,7 +14,9 @@
 
 </details>
 
-Für <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified gibt es noch keine öffentliche Version. Dieses Repository stellt Dokumentation und Vorlagen für die Community bereit.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versionen](https://github.com/VasyanVC/Reclassified/releases)
+
+Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist.
 
 ## Angaben zum Problem
 
@@ -22,7 +24,7 @@ Für <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18
 
 📦 [Installation](docs/Installation.md) · 🛟 [Starthilfe](SUPPORT.md)
 
-🔒 Solange dieses Repository privat ist, steht das Formular für vertrauliche Schwachstellenmeldungen auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nicht zur Verfügung. Du kannst um einen privaten Kontaktweg bitten, ohne Details zu nennen.
+🔒 Bitte den Entwickler bei einem Sicherheitsproblem zuerst um einen vertraulichen Kontaktweg. Veröffentliche keine sensiblen Details in Issues oder Diskussionen.
 
 > Veröffentliche in Issues oder Discussions keine Einzelheiten zur Ausnutzung von Schwachstellen, Schlüssel, personenbezogenen Daten, Speicherabbilder, Spieldateien, Firmware oder vollständigen Protokolle.
 

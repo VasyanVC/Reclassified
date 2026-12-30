@@ -13,7 +13,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-**Version interne pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.** Aucun exécutable du jeu n’est disponible publiquement. Utilisez votre propre exemplaire du jeu acheté légalement et un fichier PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. L’objectif est de prendre en charge la version 3.74 et les suivantes. Cette version du lanceur n’accepte que la 3.74. Conservez tous les fichiers sur votre PC.
+**Windows x64 · 0.0.1** Utilisez votre propre exemplaire du jeu acheté légalement et un fichier PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. L’objectif est de prendre en charge la version 3.74 et les suivantes. Cette version du lanceur n’accepte que la 3.74. Conservez tous les fichiers sur votre PC.
 
 [📦 Méthodes d’importation](#méthodes-dimportation) · [📋 Liste de contrôle hors ligne](#créer-une-liste-de-contrôle-unique) · [🛟 Aide à la configuration](../SUPPORT.md#signaler-un-problème-de-configuration)
 
@@ -73,7 +73,7 @@ Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne néce
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00232 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -113,7 +113,7 @@ L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant �
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le test a atteint l’Opération 1 sans couvrir toute la campagne.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00232 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSB00232 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -153,7 +153,7 @@ Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne néce
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSE00097 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -193,7 +193,7 @@ L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant �
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSE00097 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSE00097 1.02. Pour cette édition, utilisez la mise à jour <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;américaine.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -233,7 +233,7 @@ Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne néce
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00213 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -273,7 +273,7 @@ L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant �
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSB00213 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSB00213 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -313,7 +313,7 @@ Le **jeu normal** fonctionne en version 1.00. L’entraînement hors ligne néce
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSG00135 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Pour lancer la version 1.00, ne sélectionnez pas la mise à jour.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.
@@ -353,7 +353,7 @@ L’**entraînement hors ligne** nécessite la mise à jour 1.02 correspondant �
 
 **Éléments de vérification** · Paquet, lancement et retour au lanceur vérifiés. Le déroulement d’une partie avec cette combinaison reste à confirmer.
 
-1. Dans la version interne du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
+1. Dans la version du lanceur pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, créez ou sélectionnez un profil local et ouvrez « Préparer le jeu ».
 2. Importez votre propre exemplaire du jeu de base PCSG00135 1.00 acheté légalement. [Choisissez une méthode d’importation.](#méthodes-dimportation)
 3. Ajoutez la mise à jour PCSG00135 1.02. Même si deux éditions partagent le même exécutable, utilisez la mise à jour correspondant à votre identifiant de titre.
 4. Choisissez « Télécharger » ou sélectionnez un fichier PUP officiel non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony pour la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita. Si vous incluez un fichier PUP, le lanceur l’installe en premier. Le projet vise la version 3.74 et les suivantes, mais cette version du lanceur n’accepte que la 3.74.

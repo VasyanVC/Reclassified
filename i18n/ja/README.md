@@ -48,7 +48,7 @@
 ---
 
 > [!IMPORTANT]
-> **初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**<br><picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版は現在、内部テスト中です。リポジトリの ZIP ファイルにはドキュメントとプロジェクトの関連資料のみが含まれています。 [ダウンロードできるものは？](SUPPORT.md#よくある質問)
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64**<br>Windows 用ポータブル版ランチャーはテスト中のため、まだダウンロードできません。ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。<br>[リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](docs/Installation.md) · [新機能](CHANGELOG.md)
 >
 > **ゲームとファームウェアは付属しません。** [ご自身で正規に購入したゲームのコピー](docs/Installation.md#1-手持ちのゲームのエディションを確認する)と[未改変の <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)を使用してください。将来は 3.74 以降への対応を目指していますが、現行版で使用できるのは **3.74 のみ**です。
 
@@ -121,11 +121,11 @@
 
 **各段階で**引き続きパフォーマンスと安定性を向上させ、ランチャーとそのインターフェースを改善します。
 
-📅 [**初の一般公開 • バージョン 0.0.1 • 2026年12月30日公開予定**](docs/ROADMAP.md#リリース前)
+📦 **Reclassified 0.0.1 · Windows x64** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
 
 | プラットフォーム | 状況 | テスト結果と計画 |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>現在</sub> | 内部テスト版 | 開発者は構成の異なる複数の PC でゲームの動作を確認しました。 [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 でのテスト](docs/Performance.md#作戦-1)にはメモリ 16 GB の PC を使用しました。[メモリ 8 GB でのテスト](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)はまだ実施していません。 |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>現在</sub> | 0.0.1 | 開発者は構成の異なる複数の PC でゲームの動作を確認しました。 [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11 でのテスト](docs/Performance.md#作戦-1)にはメモリ 16 GB の PC を使用しました。[メモリ 8 GB でのテスト](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する)はまだ実施していません。 |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>第1段階</sub> | 計画中 | まずは [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS と <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan の組み合わせ](docs/ROADMAP.md#7-linux-x86-64-での動作を評価する)でテストする予定です。並行して Mod への対応も進める計画です。 |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>第1段階</sub> | 計画中 | <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版の開発や Mod への対応と並行して進める予定です。[対応端末](docs/ROADMAP.md#11-android-への移植を計画する)はまだ確定していません。 |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>第2段階</sub> | 計画中 | 次の段階では macOS への移植と Vita Sync との連携を進める予定です。[<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon と <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal の組み合わせ](docs/ROADMAP.md#8-apple-silicon-搭載機で-macos-版を評価する)でテストします。 |
@@ -151,7 +151,7 @@
 
 ✅ **検証済み** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版パッケージ](docs/ROADMAP.md#1-windows-x64-版のパッケージを検証する) · [エディション](docs/ROADMAP.md#2-各-2-バージョン全-4-エディションを検証する) · [性能テスト](docs/ROADMAP.md#3-作戦-1-のベンチマーク結果を比較する) · [振動](docs/ROADMAP.md#5-実機のコントローラーで振動をテストする) · [各地域版の再プレイ検証](docs/ROADMAP.md#6-地域版ごとに最後まで通してプレイする)<br>
 🔎 **要検証** · [8 GB RAM](docs/ROADMAP.md#4-メモリ-8-gb-の-pc-で性能を測定する) · [リリース前の確認](docs/ROADMAP.md#10-配布権とパッケージの内容を確認する)<br>
-🛠️ **協力するには** · [プロジェクトボード](https://github.com/users/VasyanVC/projects/1/views/2) · [貢献する](CONTRIBUTING.md) · [ドキュメントへの意見](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+🛠️ **協力するには** · [貢献する](CONTRIBUTING.md) · [ドキュメントへの意見](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### エディションの選択
 
@@ -188,7 +188,7 @@
 | 🎮 **ゲームの準備** | [エディションの選択](#互換性) · [インストールと起動](docs/Installation.md) |
 | 🎛️ **ゲーム設定** | [プレイヤーガイド](docs/PLAYER.md) · [ランチャーのヘルプ](docs/Information.md) · [設定の検索](docs/Settings.csv) · [プロフィールの移行](docs/Profiles.md) |
 | 🛟 **サポート** | [症状別の対処法](SUPPORT.md#症状別の対処法) · [よくある質問](SUPPORT.md#よくある質問) · [コミュニティに質問](docs/Community.md) |
-| 🧭 **開発状況** | [ロードマップ](docs/ROADMAP.md) · [プロジェクトボード](https://github.com/users/VasyanVC/projects/1/views/2) · [テスト履歴](CHANGELOG.md) · [貢献する](CONTRIBUTING.md) |
+| 🧭 **開発状況** | [ロードマップ](docs/ROADMAP.md) · [テスト履歴](CHANGELOG.md) · [貢献する](CONTRIBUTING.md) |
 
 ## プロジェクト概要
 

@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#erste-schritte"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="docs/README.md#tests">📊 Tests</a></sub></p>
 
+**Neuerungen · 0.0.1** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)
+
+Erstelle ein Profil mit Voreinstellungen für Anzeige, Grafik, Ton, Steuerung und HUD. Prüfe sie einzeln oder gehe direkt zur Spieleinrichtung. Bereite die Dateien und Shader vor und spiele offline. Der Launcher unterstützt acht Sprachen und speichert Profile und Spielstände standardmäßig im Ordner Data.
+
+Auf dem Windows-Test-PC wurden Entpacken, Dateiintegrität, Profilerstellung, beide Einrichtungswege und der Offline-Start geprüft. Der Test auf einem frisch eingerichteten PC mit 8 GB RAM steht noch aus.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Passende Themen im Launcher</strong></summary>
 
@@ -104,4 +110,4 @@ Für die 30 Startprüfungen wurden vorbereitete lokale Dateien und separate Test
 - **Trophäen** — eine offline freigeschaltete Bronzetrophäe blieb nach dem Neustart erhalten.
 - **Training** — in 14 skriptgesteuerten Sitzungen gab es Hinweise auf sieben der acht getesteten Effekte. Der Schutz von Verbündeten ließ sich nicht bestätigen.
 
-Dieses Protokoll dokumentiert Änderungen an internen Versionen. Eine öffentliche Version ist noch nicht verfügbar.
+Die ZIP-Datei des Repositorys enthält nur Anleitungen und Hilfsdateien. Unter Releases siehst du, ob der portable Launcher verfügbar ist. · [Versionen](https://github.com/VasyanVC/Reclassified/releases)

@@ -1,10 +1,10 @@
-name: Private build test report
-description: Tell us how far you got in an authorized test, even if everything worked.
+name: Build test report
+description: Tell us how far you got when testing a build, even if everything worked.
 title: '[Test] '
 body:
 - type: markdown
   attributes:
-    value: Anyone with repository access can read this report. Include the action or scene in the title. Give the title ID and game version if known. Share only information you
+    value: This report is public. Include the action or scene in the title. Give the title ID and game version if known. Share only information you
       may disclose. Keep all private data, saves, game files, firmware, keys and logs out of the report.
       [Which test stage should I choose?](https://github.com/VasyanVC/Reclassified/blob/main/docs/Community.md#which-test-stage-should-i-choose)
 - type: input

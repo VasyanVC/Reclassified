@@ -26,7 +26,7 @@ This table covers current limitations, planned features, and gaps in testing. Th
 
 | Area | What is known | What would help |
 | --- | --- | --- |
-| 🖥️ Platform availability | Only <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 is in internal testing. [Planned ports](ROADMAP.md#platform-sequence) have no release dates. <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U is tentative. | For platform suggestions, [describe your use case](#suggest-an-improvement). |
+| 🖥️ Platform availability | <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 0.0.1. [Planned ports](ROADMAP.md#platform-sequence) have no release dates. <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U is tentative. | For platform suggestions, [describe your use case](#suggest-an-improvement). |
 | 📊 Frame rate | The integrated <picture><img src="marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon missed the 60 FPS target in the [Mission 7 retest](Performance.md#mission-7-repeatability) and the [Mission 1 lighting test](Performance.md#mission-1-lighting-test). | Include your GPU, power source, render scale, and scene in a [comparison](Comparison.md). |
 | Game languages | Your edition determines which languages and movies are available. The game language you select also affects dialogue. The launcher language controls its own interface, trophy notifications and the skip prompt. | [Check your title ID](Editions.md). [Report incorrect text](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml) if a supported selection displays the wrong language. |
 | Overlay shortcut | The toggle accepts a keyboard key or controller button. Mouse buttons and stick axes cannot toggle it. | [Report a binding that fails](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) or [request another input type](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml). |
@@ -50,7 +50,7 @@ Each symptom appeared once during internal testing. Neither recurred in follow-u
 
 Already tracking a specific issue? [Compare your result with the original report](Reports.md#check-a-reported-fix).
 
-| Internal change | How to check it | If it differs |
+| Change | How to check it | If it differs |
 | --- | --- | --- |
 | Input hints follow a new overlay binding | Assign a different key in the overlay. Reopen the launcher and check the same profile. | [Input report](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) |
 | New profiles start at full master volume | With playback muted, inspect the slider on a fresh profile. Switch back and verify the saved value on your original profile. | [Audio report](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) |

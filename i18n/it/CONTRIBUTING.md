@@ -23,7 +23,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 Usa Issues → New issue per segnalare una spiegazione mancante, un errore nella tabella di compatibilità o un link non funzionante. Scrivi in inglese. Prima cerca tra le segnalazioni esistenti.
 
 > [!CAUTION]
-> Il modulo di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub per segnalare vulnerabilità in modo riservato non è disponibile finché questo repository rimane privato. Puoi chiedere un contatto privato senza rivelare i dettagli del problema. [Sicurezza dei pagamenti](SECURITY.md#sicurezza-dei-pagamenti)
+> 🔒 Per segnalare una vulnerabilità, chiedi prima allo sviluppatore un canale privato. Non pubblicare dettagli sensibili nelle segnalazioni o nelle discussioni. [Sicurezza dei pagamenti](SECURITY.md#sicurezza-dei-pagamenti)
 
 Inserisci il link alla sezione interessata, spiega il problema e proponi una correzione. Per le domande sulla compatibilità indica solo l’ID del titolo e la versione. Non caricare file di gioco, chiavi, firmware, profili, schermate con dati personali o registri da cui non hai rimosso i dati sensibili.
 
@@ -99,7 +99,7 @@ Se il nome del repository o gli identificativi delle categorie negli URL cambian
 
 [Formati delle segnalazioni](docs/Community.md) · [Metodologia dei benchmark](docs/Performance.md)
 
-Usa il modulo per la documentazione per proporre modifiche ai testi e ai link. Il modulo per i test è riservato alle osservazioni riproducibili di chi ha accesso alla build indicata. Non sono disponibili eseguibili pubblici. Non includere dati personali o di gioco nelle segnalazioni.
+Cerca prima segnalazioni simili in <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a>. Indica le versioni del launcher e del gioco, l’ID del titolo, i passaggi per riprodurre il problema, il risultato previsto e quello effettivo. Non allegare salvataggi, dati personali, chiavi o file del gioco.
 
 ### Sostegno su Boosty
 

@@ -14,7 +14,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-Sélectionnez un composant pour consulter sa notice dans le [fichier original](../../../docs/NOTICES.txt). Le fichier texte reprend les 25 notices dans l’ordre où elles apparaissent dans la version interne du lanceur. Les liens ci-dessous les regroupent par composant. La présence d’un composant dans cette liste indique qu’il a servi au développement. Elle ne signifie pas que l’archive ZIP le contient. [Vérifiez quelle licence s’applique](Rights.md#licence-du-dépôt).
+Sélectionnez un composant pour consulter sa notice dans le [fichier original](../../../docs/NOTICES.txt). Le fichier texte reprend les 25 notices dans l’ordre où elles apparaissent dans la version du lanceur. Les liens ci-dessous les regroupent par composant. La présence d’un composant dans cette liste indique qu’il a servi au développement. Elle ne signifie pas que l’archive ZIP le contient. [Vérifiez quelle licence s’applique](Rights.md#licence-du-dépôt).
 
 **Vous cherchez une licence ?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilation) · [Polices](#polices) · [Outils de compilation](#compilateur-et-outils-de-compilation) · [Lanceur <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#lanceur-windows) · [Graphismes](#plateforme-et-rendu-graphique)
 

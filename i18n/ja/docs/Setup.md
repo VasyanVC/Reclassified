@@ -13,7 +13,7 @@
 
 </details>
 
-<strong><picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版が対象です。</strong>ゲームの実行ファイルはまだ公開されていません。ご自身で正規に購入したゲームと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP を使用してください。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。すべてのファイルはご自身の PC に保管してください。
+**Windows x64 · 0.0.1** ご自身で正規に購入したゲームと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP を使用してください。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。すべてのファイルはご自身の PC に保管してください。
 
 [📦 インポート方法](#インポート方法) · [📋 オフライン用チェックリスト](#チェックリストを-1-つにまとめる) · [🛟 セットアップのヘルプ](../SUPPORT.md#セットアップに関する報告)
 
@@ -73,7 +73,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -113,7 +113,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。テストでは作戦 1 まで進みました。キャンペーン全編の確認はしていません。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSB00232 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -153,7 +153,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -193,7 +193,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSE00097 1.02 を追加します。このエディションには<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版の更新データを使ってください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -233,7 +233,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -273,7 +273,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSB00213 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -313,7 +313,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。
@@ -353,7 +353,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 **根拠** · パッケージの検証と、起動からランチャーへの復帰までを確認しました。この組み合わせでのゲームプレイは未確認です。
 
-1. 内部テスト用の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
+1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSG00135 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
 4. 「ダウンロード」を選ぶか、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式 PUP を指定してください。PUP を含めた場合はランチャーが最初にインストールします。3.74 以降への対応を目指していますが、このビルドで使えるのは 3.74 のみです。

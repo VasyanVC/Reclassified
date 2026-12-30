@@ -16,7 +16,9 @@
 
 [Ablaufdiagramm zum Spielstart](#ablaufdiagramm-zum-spielstart) · [Glossar](#glossar) · [Originalspiel](#originalspiel) · [Mitwirkende und verwandte Projekte](Projects.md#mitwirkende)
 
-<sub>Diese Seite beschreibt die interne <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. Die [Plattform-Roadmap](ROADMAP.md#reihenfolge-der-plattformen) informiert über geplante Portierungen.</sub>
+<sub>Diese Seite beschreibt die <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version. Die [Plattform-Roadmap](ROADMAP.md#reihenfolge-der-plattformen) informiert über geplante Portierungen.</sub>
+
+Die Testversion enthält bereits aus dem Spielcode kompilierte Programme und Vorschauinhalte. Die Spieleinrichtung bereitet lokale Daten für die gewählte Ausgabe vor. Sie erstellt die Programme nicht. Für die Veröffentlichung ist ein separates Paket erforderlich.
 
 ## Ablaufdiagramm zum Spielstart
 

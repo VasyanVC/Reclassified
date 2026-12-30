@@ -14,7 +14,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-Wybierz komponent, aby otworzyć dotyczące go informacje w [oryginalnym pliku](../../../docs/NOTICES.txt). Kolejność 25 informacji licencyjnych w pliku tekstowym odpowiada kolejności w wewnętrznej wersji launchera. Poniżej pogrupowano odnośniki według komponentów. Wpis oznacza, że komponentu używano podczas prac nad projektem. Nie oznacza to, że archiwum ZIP zawiera ten komponent. [Sprawdź, która licencja ma zastosowanie](Rights.md#licencja-repozytorium).
+Wybierz komponent, aby otworzyć dotyczące go informacje w [oryginalnym pliku](../../../docs/NOTICES.txt). Kolejność 25 informacji licencyjnych w pliku tekstowym odpowiada kolejności w launcherze. Poniżej pogrupowano odnośniki według komponentów. Wpis oznacza, że komponentu używano podczas prac nad projektem. Nie oznacza to, że archiwum ZIP zawiera ten komponent. [Sprawdź, która licencja ma zastosowanie](Rights.md#licencja-repozytorium).
 
 **Szukasz licencji?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#rekompilacja) · [Czcionki](#czcionki) · [Narzędzia do budowania projektu](#kompilator-i-narzędzia-do-budowania-projektu) · [Launcher dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#launcher-dla-systemu-windows) · [Grafika](#platforma-i-grafika)
 

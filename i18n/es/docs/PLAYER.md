@@ -14,7 +14,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-<sub>Estos ajustes corresponden a la versión interna para <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Consulta las plataformas disponibles](Installation.md#plataformas) o [busca un ajuste por palabra clave](Settings.csv).</sub>
+<sub>Estos ajustes corresponden a la versión para <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Consulta las plataformas disponibles](Installation.md#plataformas) o [busca un ajuste por palabra clave](Settings.csv).</sub>
 
 [Superposición](#superposición-durante-la-partida) · [Gráficos](#gráficos-y-rendimiento) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#editor-del-hud) · [Sonido](#sonido-y-sincronización) · [Música del menú](#música-del-menú) · [Controles](#controles) · [Perfiles y trofeos](Profiles.md)
 
@@ -206,7 +206,7 @@ Para facilitar el seguimiento, indica la conexión que usaste y la respuesta que
 
 </details>
 
-Estos controles corresponden a la versión interna y pueden cambiar. El resultado de la prueba del mando no demuestra que todas las funciones sean equivalentes.
+Estos controles corresponden a la versión y pueden cambiar. El resultado de la prueba del mando no demuestra que todas las funciones sean equivalentes.
 
 ## Perfiles y audio
 

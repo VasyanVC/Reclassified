@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#premiers-pas"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tous les guides</a> › <a href="docs/README.md#tests">📊 Tests</a></sub></p>
 
+**Nouveautés · 0.0.1** · [Versions](https://github.com/VasyanVC/Reclassified/releases)
+
+Créez un profil avec des préréglages pour l’affichage, les graphismes, le son, les commandes et le HUD. Vérifiez-les un à un ou passez directement à la préparation du jeu. Préparez les fichiers et les shaders, puis jouez hors ligne. Le lanceur propose huit langues et conserve les profils et les sauvegardes dans le dossier Data par défaut.
+
+Sur le PC de test sous Windows, nous avons vérifié l’extraction, l’intégrité des fichiers, la création du profil, les deux parcours de configuration et le lancement hors ligne. Il reste à tester un PC doté de 8 Go de RAM avec une installation propre.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
 
@@ -104,4 +110,4 @@ Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et
 - **Trophées** — un trophée de bronze obtenu hors ligne était toujours présent après redémarrage.
 - **Entraînement** — 14 sessions automatisées ont permis de constater sept des huit effets testés. La protection des alliés n’a pas été confirmée.
 
-Ce journal recense les modifications des versions internes. Aucune version publique n’est encore disponible.
+Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible. · [Versions](https://github.com/VasyanVC/Reclassified/releases)

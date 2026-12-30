@@ -59,7 +59,7 @@ Na [liście kontrolnej wydania](Setup.md#wybierz-swoje-wydanie-gry) wybierz wers
 
 ✅ **Twórca potwierdza, że we wszystkich czterech wydaniach można przejść kampanię zarówno w wersji 1.00, jak i 1.02.** Twórca ukończył wszystkie misje i przeszedł je ponownie. Nie napotkał błędów uniemożliwiających dalszą grę.
 
-Wyniki dotyczą wewnętrznej kompilacji dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Identyfikator gry określa jej wydanie i nie świadczy o obsłudze konkretnej platformy. [Sprawdź status platformy](Installation.md#platformy).
+Wyniki dotyczą kompilacji dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. Identyfikator gry określa jej wydanie i nie świadczy o obsłudze konkretnej platformy. [Sprawdź status platformy](Installation.md#platformy).
 
 [Porównaj wszystkie wydania i wersje](Setup.md#wybierz-swoje-wydanie-gry) · [Znajdź zgłoszenia według etapu testu](Community.md#który-etap-testu-wybrać)
 

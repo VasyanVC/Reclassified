@@ -23,7 +23,7 @@
 Fehlt eine Erklärung, ist ein Kompatibilitätseintrag falsch oder funktioniert ein Link nicht? Suche zuerst nach vorhandenen Meldungen. Nutze dann Issues → New issue und schreibe bitte auf Englisch.
 
 > [!CAUTION]
-> Solange dieses Repository privat ist, steht das Formular für vertrauliche Schwachstellenmeldungen auf <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nicht zur Verfügung. Du kannst um einen privaten Kontaktweg bitten, ohne Details zu nennen. [Sicher bezahlen](SECURITY.md#sicher-bezahlen)
+> 🔒 Bitte den Entwickler bei einem Sicherheitsproblem zuerst um einen vertraulichen Kontaktweg. Veröffentliche keine sensiblen Details in Issues oder Diskussionen. [Sicher bezahlen](SECURITY.md#sicher-bezahlen)
 
 Verlinke den betroffenen Abschnitt, beschreibe das Problem und schlage eine Korrektur vor. Gib bei Kompatibilitätsfragen nur die Titel-ID und die Version an. Lade keine Spieldateien, Schlüssel, Firmware, Profile, Screenshots mit personenbezogenen Daten oder ungeschwärzte Protokolle hoch.
 
@@ -99,7 +99,7 @@ Wenn sich der Name des Repositorys oder die Kategoriekennungen in den URLs ände
 
 [Formate für Meldungen](docs/Community.md) · [Benchmark-Methodik](docs/Performance.md)
 
-Verwende für Änderungen an Texten und Links das Dokumentationsformular. Das Testformular ist für reproduzierbare Beobachtungen von Testern mit Zugang zur genannten Version vorgesehen. Ausführbare Dateien sind nicht öffentlich verfügbar. Lass personenbezogene Daten und Spieldaten aus allen Meldungen heraus.
+Suche zuerst in <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> nach ähnlichen Meldungen. Nenne die Versionen von Launcher und Spiel, die Titel-ID, die Schritte zum Nachstellen sowie das erwartete und das tatsächliche Ergebnis. Teile keine Spielstände, persönlichen Daten, Schlüssel oder Spieldateien.
 
 ### Unterstützung auf Boosty
 

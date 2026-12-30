@@ -14,7 +14,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-<sub>Ces paramètres concernent la version interne pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Vérifiez la disponibilité par plateforme](Installation.md#plateformes) ou [recherchez un paramètre par mot-clé](Settings.csv).</sub>
+<sub>Ces paramètres concernent la version pour <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Vérifiez la disponibilité par plateforme](Installation.md#plateformes) ou [recherchez un paramètre par mot-clé](Settings.csv).</sub>
 
 [Superposition](#superposition-en-jeu) · [Graphismes](#graphismes-et-performances) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#éditeur-hud) · [Son](#son-et-synchronisation) · [Musique du menu](#musique-du-menu) · [Commandes](#commandes) · [Profils et trophées](Profiles.md)
 
@@ -206,7 +206,7 @@ Pour compléter ce test, indiquez le type de connexion utilisé et la réaction 
 
 </details>
 
-Ces commandes correspondent à la version interne et peuvent évoluer. Le résultat obtenu avec la manette ne prouve pas que toutes les fonctions sont équivalentes.
+Ces commandes correspondent à la version et peuvent évoluer. Le résultat obtenu avec la manette ne prouve pas que toutes les fonctions sont équivalentes.
 
 ## Profils et son
 

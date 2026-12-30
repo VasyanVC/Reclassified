@@ -14,9 +14,9 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-Testy wewnętrzne obejmują wyłącznie <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64. Nie ogłoszono jeszcze dat wydania na pozostałe platformy. W tabeli możesz znaleźć zadanie według jego statusu. Numery służą do identyfikacji zadań i nie określają kolejności wydań.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 działa w systemie <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Na każdym etapie będziemy poprawiać wydajność, stabilność i interfejs programu. W planach są inne platformy. Nie ustalono jeszcze dat wydania.
 
-[📋 Tabela według obszarów](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Tablica według statusu](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Platformy](#kolejność-prac-nad-wersjami-na-poszczególne-platformy) · [🌐 Tryb wieloosobowy](#tryb-wieloosobowy) · [Historia testów](../CHANGELOG.md#wyniki-testów)
+[🗺️ Platformy](#kolejność-prac-nad-wersjami-na-poszczególne-platformy) · [🌐 Tryb wieloosobowy](#tryb-wieloosobowy) · [Historia testów](../CHANGELOG.md#wyniki-testów)
 
 | Stan | Znaczenie | Przejdź do zadania |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Plan nie gwarantuje przywrócenia oryginalnych serwerów, logowania do <picture>
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Testy wewnętrzne"] --> P["Linux x86-64 + Android + mody"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + mody"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Oryginalna konsola Nintendo Switch"]
     S -.-> U["Wii U · Do rozważenia"]
@@ -83,7 +83,7 @@ Linie przerywane wskazują dwa etapy, w których może się pojawić [tryb wielo
 
 **Zweryfikowano** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-Na komputerze testowym udało się zweryfikować pliki wewnętrznej instalacji, uruchomić launcher i wejść do gry. [Folder wersji testowej wymaga dodatkowych plików](Installation.md#pierwsze-uruchomienie). Czysta instalacja pozostaje do sprawdzenia w ramach [kontroli przed wydaniem](#10-sprawdź-prawa-do-dystrybucji-i-zawartość-pakietu).
+Na komputerze testowym z systemem Windows sprawdziliśmy rozpakowanie, integralność plików, tworzenie profilu, oba warianty konfiguracji i uruchamianie gry offline. Pozostaje test na komputerze z 8 GB pamięci RAM i świeżą instalacją systemu. · [Pierwsze kroki](Installation.md)
 
 [Materiały potwierdzające i kontekst](../CHANGELOG.md#wyniki-testów)
 
@@ -187,7 +187,9 @@ Po zakończeniu prac nad wersją na <picture><img src="../../../docs/nintendoswi
 
 **Do weryfikacji** · Wydanie
 
-**Pierwsze publiczne wydanie • wersja 0.0.1 • planowana data wydania to 30 grudnia 2026 r.**<br>Sprawdź pochodzenie i licencję każdego pliku, wymagania dotyczące udostępnienia kodu źródłowego oraz wpływ na prywatność. Na komputerze z czystą instalacją systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows użyj wyłącznie pakietu proponowanego do dystrybucji oraz własnej kopii gry i oprogramowania systemowego gracza. Bez dostępu do folderów programistycznych sprawdź pierwsze uruchomienie, utworzenie profilu, przygotowanie gry, działanie przycisku „Graj” i powrót do launchera.
+**Reclassified 0.0.1 · Windows x64** · [Wydania](https://github.com/VasyanVC/Reclassified/releases)<br>Wersja testowa zawiera już pliki wykonywalne skompilowane z kodu gry oraz materiały podglądowe. Podczas konfiguracji program przygotowuje lokalne dane wybranego wydania, ale nie kompiluje tych plików. Do publikacji potrzebny jest osobny pakiet.
+
+Sprawdź pochodzenie i licencję każdego pliku, wymagania dotyczące udostępnienia kodu źródłowego oraz wpływ na prywatność. Na komputerze z czystą instalacją systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows użyj wyłącznie pakietu proponowanego do dystrybucji oraz własnej kopii gry i oprogramowania systemowego gracza. Bez dostępu do folderów programistycznych sprawdź pierwsze uruchomienie, utworzenie profilu, przygotowanie gry, działanie przycisku „Graj” i powrót do launchera.
 
 [Materiały potwierdzające i kontekst](Rights.md)
 

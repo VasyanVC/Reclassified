@@ -5,7 +5,7 @@
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;ガイド</sub></p>
 
 > [!NOTE]
-> <strong>公開ビルドはまだありません。</strong>ZIP に含まれるのはドキュメントとプロジェクトの資料です。ここでは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 の内部テスト版の手順を説明します。[ダウンロードと ZIP ファイル](../SUPPORT.md#よくある質問)
+> Windows 用ポータブル版ランチャーはテスト中のため、まだダウンロードできません。ゲームがなくてもプロフィールは作成できます。プレイするには、お持ちのゲーム、システムソフトウェア、シェーダーの準備が必要です。 · [リリース](https://github.com/VasyanVC/Reclassified/releases) · [最初の起動](Installation.md)<br>リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。
 
 | どこから始めますか？ | 次の手順 |
 | --- | --- |

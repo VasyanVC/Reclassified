@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#testing">📊 Testing</a></sub></p>
 
+**What’s new · 0.0.1** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+Create a profile and use the preset display, graphics, sound, controls and HUD settings. Review them one by one or go straight to game setup. Prepare your files and shaders, then play offline. The launcher includes eight languages and keeps your profiles and saves in Data by default.
+
+Windows tests covered archive extraction, file integrity, profile creation, both setup paths and offline launch on the test PC. A clean PC with 8 GB of RAM still needs testing.
+
 <details>
 <summary><picture><img src="docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>
 
@@ -104,4 +110,4 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **Trophies** — confirmed that a bronze trophy earned during offline play remained after restarting.
 - **Practice** — 14 scripted sessions produced evidence for seven of eight tested effects. The ally protection effect was not confirmed.
 
-This log records changes to internal builds. There is no public build yet.
+The repository ZIP contains guides and support files only. Check Releases for the portable launcher. · [Releases](https://github.com/VasyanVC/Reclassified/releases)

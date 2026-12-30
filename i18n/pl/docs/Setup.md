@@ -13,7 +13,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-**Wewnętrzna kompilacja dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.** Plik wykonywalny gry nie jest publicznie dostępny. Potrzebujesz własnej, legalnie kupionej kopii gry i oryginalnego, niezmodyfikowanego pliku PUP od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą. Ta kompilacja akceptuje tylko wersję 3.74. Zachowaj wszystkie pliki na swoim komputerze.
+**Windows x64 · 0.0.1** Potrzebujesz własnej, legalnie kupionej kopii gry i oryginalnego, niezmodyfikowanego pliku PUP od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą. Ta kompilacja akceptuje tylko wersję 3.74. Zachowaj wszystkie pliki na swoim komputerze.
 
 [📦 Metody importu](#metody-importu) · [📋 Lista kontrolna do użytku offline](#utwórz-listę-kontrolną-dla-swojego-wydania) · [🛟 Pomoc w konfiguracji](../SUPPORT.md#zgłoszenia-dotyczące-konfiguracji)
 
@@ -73,7 +73,7 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00232 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -113,7 +113,7 @@ Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
 **Materiały potwierdzające** · Zweryfikowano pakiet, uruchomienie gry i powrót do launchera. Podczas testu dotarto do Operacji 1. Nie sprawdzono całej kampanii.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00232 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSB00232. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -153,7 +153,7 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSE00097 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -193,7 +193,7 @@ Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSE00097 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSE00097. Do tego wydania użyj aktualizacji dla <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;USA.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -233,7 +233,7 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00213 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -273,7 +273,7 @@ Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSB00213 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSB00213. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -313,7 +313,7 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSG00135 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Aby uruchomić wersję 1.00, nie zaznaczaj aktualizacji.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.
@@ -353,7 +353,7 @@ Do treningu offline potrzebujesz właśnie tej aktualizacji 1.02.
 
 **Materiały potwierdzające** · Sprawdzono pakiet, uruchomienie gry i powrót do launchera. Nie potwierdzono jeszcze, czy w tej wersji danego wydania można rozpocząć rozgrywkę.
 
-1. W wewnętrznej wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
+1. W wersji launchera dla systemu <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows utwórz lub wybierz profil lokalny i otwórz „Przygotowanie gry”.
 2. Zaimportuj własną, legalnie kupioną kopię gry podstawowej PCSG00135 w wersji 1.00. [Wybierz metodę importu](#metody-importu).
 3. Dodaj aktualizację 1.02 dla PCSG00135. Nawet jeśli dwa wydania korzystają z tego samego pliku wykonywalnego, aktualizacja musi pasować do identyfikatora twojej gry.
 4. Wybierz „Pobierz” lub wskaż oficjalny, niezmodyfikowany plik PUP dla <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Jeśli dodasz plik PUP, launcher zainstaluje go w pierwszej kolejności. Docelowo projekt ma obsługiwać wersję 3.74 lub nowszą, ale ta kompilacja akceptuje wyłącznie wersję 3.74.

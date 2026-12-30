@@ -14,7 +14,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-Seleziona un componente per aprire il relativo avviso nel [file originale](../../../docs/NOTICES.txt). Il file di testo segue l’ordine dei 25 avvisi del launcher interno. I link seguenti li raggruppano per componente. L’elenco indica quali componenti sono stati usati nello sviluppo. Non implica che lo ZIP li contenga. [Verifica quale licenza si applica](Rights.md#licenza-del-repository).
+Seleziona un componente per aprire il relativo avviso nel [file originale](../../../docs/NOTICES.txt). Il file di testo segue l’ordine dei 25 avvisi del launcher. I link seguenti li raggruppano per componente. L’elenco indica quali componenti sono stati usati nello sviluppo. Non implica che lo ZIP li contenga. [Verifica quale licenza si applica](Rights.md#licenza-del-repository).
 
 **Cerchi una licenza?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#ricompilazione) · [Caratteri tipografici](#caratteri-tipografici) · [Strumenti di compilazione](#compilatore-e-strumenti-di-compilazione) · [Launcher per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#launcher-per-windows) · [Grafica](#piattaforma-e-grafica)
 

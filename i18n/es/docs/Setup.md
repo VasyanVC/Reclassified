@@ -13,7 +13,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-**Versión interna para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows.** No hay ningún ejecutable público del juego. Usa tu propia copia del juego adquirida legalmente y un PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la 3.74. Conserva todos los archivos en tu PC.
+**Windows x64 · 0.0.1** Usa tu propia copia del juego adquirida legalmente y un PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la 3.74. Conserva todos los archivos en tu PC.
 
 [📦 Métodos de importación](#métodos-de-importación) · [📋 Lista de comprobación sin conexión](#crear-una-única-lista-de-comprobación) · [🛟 Ayuda para la configuración](../SUPPORT.md#informes-sobre-la-configuración)
 
@@ -73,7 +73,7 @@ Compara cada valor con el del mismo nombre de archivo en el resumen de la ejecuc
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSB00232 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Para ejecutar la versión 1.00, deja la actualización sin seleccionar.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -113,7 +113,7 @@ Para practicar sin conexión necesitas la actualización 1.02 de esta edición.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. La prueba llegó a la Operación 1. No se verificó la campaña completa.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSB00232 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Añade la actualización PCSB00232 1.02. Aunque dos ediciones compartan un ejecutable, usa la actualización que corresponda a tu ID del título.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -153,7 +153,7 @@ Revisa tus notas antes de copiarlas en el formulario de incidencias.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSE00097 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Para ejecutar la versión 1.00, deja la actualización sin seleccionar.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -193,7 +193,7 @@ Para practicar sin conexión necesitas la actualización 1.02 de esta edición.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSE00097 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Añade la actualización PCSE00097 1.02. Para esta edición, usa la actualización <picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;estadounidense.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -233,7 +233,7 @@ Revisa tus notas antes de copiarlas en el formulario de incidencias.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSB00213 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Para ejecutar la versión 1.00, deja la actualización sin seleccionar.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -273,7 +273,7 @@ Para practicar sin conexión necesitas la actualización 1.02 de esta edición.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSB00213 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Añade la actualización PCSB00213 1.02. Aunque dos ediciones compartan un ejecutable, usa la actualización que corresponda a tu ID del título.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -313,7 +313,7 @@ Revisa tus notas antes de copiarlas en el formulario de incidencias.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSG00135 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Para ejecutar la versión 1.00, deja la actualización sin seleccionar.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.
@@ -353,7 +353,7 @@ Para practicar sin conexión necesitas la actualización 1.02 de esta edición.
 
 **Pruebas** · Se verificaron el paquete, el inicio y el regreso al lanzador. Aún no se ha confirmado que se pueda jugar con esta combinación.
 
-1. En el lanzador interno para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
+1. En el lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, crea o elige un perfil local y abre Preparar juego.
 2. Importa tu propia copia del juego base PCSG00135 1.00 adquirida legalmente. [Elige un método de importación.](#métodos-de-importación)
 3. Añade la actualización PCSG00135 1.02. Aunque dos ediciones compartan un ejecutable, usa la actualización que corresponda a tu ID del título.
 4. Pulsa Descargar o elige un PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony para <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita sin modificar. Si incluyes un PUP, el lanzador lo instala primero. El objetivo del proyecto es admitir la versión 3.74 o posterior, pero esta compilación solo acepta la 3.74.

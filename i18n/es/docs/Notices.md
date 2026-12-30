@@ -14,7 +14,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-Selecciona un componente para abrir su aviso en el [archivo original](../../../docs/NOTICES.txt). El archivo de texto sigue el orden de los 25 avisos del lanzador interno. Los enlaces siguientes los agrupan por componente. Que un componente figure en la lista indica que se usó durante el desarrollo. No significa que esté incluido en el ZIP. [Comprueba qué licencia se aplica](Rights.md#licencia-del-repositorio).
+Selecciona un componente para abrir su aviso en el [archivo original](../../../docs/NOTICES.txt). El archivo de texto sigue el orden de los 25 avisos del lanzador. Los enlaces siguientes los agrupan por componente. Que un componente figure en la lista indica que se usó durante el desarrollo. No significa que esté incluido en el ZIP. [Comprueba qué licencia se aplica](Rights.md#licencia-del-repositorio).
 
 **¿Buscas una licencia?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#recompilación) · [Fuentes](#fuentes) · [Herramientas de compilación](#compilador-y-herramientas-de-compilación) · [Lanzador para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows](#lanzador-para-windows) · [Gráficos](#plataforma-y-gráficos)
 

@@ -6,7 +6,7 @@
 
 📚 [Vollständiges Handbuch](../../../docs/guide/de.md)
 
-Öffne auf dem Startbildschirm „Informationen“. Die zehn Abschnitte unten stehen in derselben Reihenfolge wie im Launcher. Wähle ein Thema, um die zugehörige Anleitung für die interne Version zu öffnen. Der Launcher bietet dieselben Themen auf Englisch, Französisch, Deutsch, Italienisch, Japanisch, Polnisch, Russisch und Spanisch an.
+Öffne auf dem Startbildschirm „Informationen“. Die zehn Abschnitte unten stehen in derselben Reihenfolge wie im Launcher. Wähle ein Thema, um die zugehörige Anleitung für die Version zu öffnen. Der Launcher bietet dieselben Themen auf Englisch, Französisch, Deutsch, Italienisch, Japanisch, Polnisch, Russisch und Spanisch an.
 
 **Offline suchen** · Gib einige Wörter in den Launcher ein. Mit <kbd>Enter</kbd> springst du zum nächsten Treffer, mit <kbd>Shift</kbd> + <kbd>Enter</kbd> zum vorherigen. Für externe Seiten brauchst du eine Internetverbindung.
 
@@ -46,7 +46,7 @@
 
 ## Einrichtung und Start
 
-<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L338)</sub>
+<sub>📦 <a href="../../../docs/guide/de.md#03-einrichtung-und-start">03 Einrichtung und Start</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L337)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -68,7 +68,7 @@
 
 ## Spieleinstellungen auf dem PC
 
-<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L728)</sub>
+<sub>🎮 <a href="../../../docs/guide/de.md#04-spieleinstellungen-auf-dem-pc">04 Spieleinstellungen auf dem PC</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L727)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ## Overlay und Einstellungen im Spiel
 
-<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1032)</sub>
+<sub>🎛️ <a href="../../../docs/guide/de.md#05-overlay-und-einstellungen-im-spiel">05 Overlay und Einstellungen im Spiel</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1031)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -98,7 +98,7 @@
 
 ## Profil und Spielfortschritt
 
-<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1155)</sub>
+<sub>👤 <a href="../../../docs/guide/de.md#06-profil-und-spielfortschritt">06 Profil und Spielfortschritt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1154)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -114,7 +114,7 @@
 
 ## Meine Arbeit am Projekt
 
-<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1368)</sub>
+<sub>🛠️ <a href="../../../docs/guide/de.md#07-meine-arbeit-am-projekt">07 Meine Arbeit am Projekt</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1367)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -122,7 +122,7 @@
 
 ## Technologie und Daten
 
-<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1467)</sub>
+<sub>⚙️ <a href="../../../docs/guide/de.md#08-technologie-und-daten">08 Technologie und Daten</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1466)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ## Rechte und Bedingungen
 
-<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1762)</sub>
+<sub>⚖️ <a href="../../../docs/guide/de.md#09-rechte-und-bedingungen">09 Rechte und Bedingungen</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L1760)</sub>
 
 | Unter „Informationen“ | Möglichkeiten |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ## Lizenztexte und Hinweise
 
-<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2376)</sub>
+<sub>📜 <a href="../../../docs/guide/de.md#10-lizenztexte-und-hinweise">10 Lizenztexte und Hinweise</a> · [Diesen Abschnitt als reinen Text lesen](Information.txt#L2371)</sub>
 
 [Hinweise zu den 25 Komponenten durchsuchen](Notices.md) oder [die Originaltexte öffnen](../../../docs/NOTICES.txt). Diese Liste umfasst das Projekt und die verwendeten Build-Werkzeuge. Je nach Version können andere Komponenten enthalten sein.
 

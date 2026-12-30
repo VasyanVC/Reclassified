@@ -16,7 +16,9 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 [Launch diagram](#launch-diagram) · [Glossary](#glossary) · [Original game](#original-game) · [Credits and related projects](Projects.md#credits)
 
-<sub>This guide covers the internal <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
+<sub>This guide covers the <picture><img src="windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows build. For future ports, see the [platform roadmap](ROADMAP.md#platform-sequence).</sub>
+
+The test build already contains native executables compiled from game code and media previews. Game setup prepares local data for the selected edition. It does not build these executables. A separate distribution package is required before publication.
 
 ## Launch diagram
 

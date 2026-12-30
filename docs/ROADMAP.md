@@ -14,9 +14,9 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Windows x64 is the only platform in internal testing.** Dates for other platforms have not been announced. Use the table to find a task by status. Task numbers are for reference only. They don’t indicate release order.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 runs on <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. We’ll keep improving performance, stability and the launcher interface at every stage. Other platforms are planned. No release dates have been set.
 
-[📋 Table by area](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Board by status](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
+[🗺️ Platforms](#platform-sequence) · [🌐 Multiplayer](#multiplayer) · [Test history](../CHANGELOG.md#test-results)
 
 | Status | What it means | Jump to a task |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ There are no guarantees that the project will restore the original servers, <pic
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Internal testing"] --> P["Linux x86-64 + Android + mods"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + mods"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Original Nintendo Switch"]
     S -.-> U["Wii U · Tentative"]
@@ -83,7 +83,7 @@ The dashed lines show two possible [multiplayer](#multiplayer) launch windows an
 
 **Verified** · <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-The internal installation passed file verification, launcher startup and entry into the game on the test PC. The [preview folder depends on other files](Installation.md#first-launch). A clean installation is still part of the [release review](#10-review-distribution-rights-and-package-contents).
+Windows tests covered archive extraction, file integrity, profile creation, both setup paths and offline launch on the test PC. A clean PC with 8 GB of RAM still needs testing. · [Getting started](Installation.md)
 
 [Evidence and context](../CHANGELOG.md#test-results)
 
@@ -187,7 +187,9 @@ We may consider a <picture><img src="wiiu-mini.svg" width="18" height="18" align
 
 **To verify** · Release
 
-**First public release • version 0.0.1 • December 30, 2026 (planned)**<br>Check each file’s origin, license, source requirements and privacy implications. On a clean <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders.
+**Reclassified 0.0.1 · Windows x64** · [Releases](https://github.com/VasyanVC/Reclassified/releases)<br>The test build already contains native executables compiled from game code and media previews. Game setup prepares local data for the selected edition. It does not build these executables. A separate distribution package is required before publication.
+
+Check each file’s origin, license, source requirements and privacy implications. On a clean <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows PC, use only the proposed distribution and the player’s own game and system software. Verify first launch, profile creation, preparation, Play and return without access to the development folders.
 
 [Evidence and context](Rights.md)
 

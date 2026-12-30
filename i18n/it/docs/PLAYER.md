@@ -14,7 +14,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-<sub>Queste impostazioni si applicano alla build interna per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Controlla la disponibilità per piattaforma](Installation.md#piattaforme) o [cerca un’impostazione per parola chiave](Settings.csv).</sub>
+<sub>Queste impostazioni si applicano alla build per <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Controlla la disponibilità per piattaforma](Installation.md#piattaforme) o [cerca un’impostazione per parola chiave](Settings.csv).</sub>
 
 [Overlay](#overlay-in-gioco) · [Grafica](#grafica-e-prestazioni) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#editor-dellhud) · [Audio](#audio-e-sincronizzazione) · [Musica del menu](#musica-del-menu) · [Comandi](#comandi) · [Profili e trofei](Profiles.md)
 
@@ -206,7 +206,7 @@ Per un aggiornamento utile indica la connessione usata e la risposta osservata. 
 
 </details>
 
-Questi comandi si riferiscono alla build interna e potrebbero cambiare. Il risultato della prova con il controller non dimostra l’equivalenza di tutte le funzioni.
+Questi comandi si riferiscono alla build e potrebbero cambiare. Il risultato della prova con il controller non dimostra l’equivalenza di tutte le funzioni.
 
 ## Profili e audio
 

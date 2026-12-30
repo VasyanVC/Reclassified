@@ -23,7 +23,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 Jeśli brakuje wyjaśnienia, wpis o zgodności zawiera błąd lub link nie działa, wybierz „Issues → New issue”. Pisz po angielsku. Najpierw przeszukaj istniejące zgłoszenia.
 
 > [!CAUTION]
-> Formularz poufnego zgłaszania luk w serwisie <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub jest niedostępny, dopóki repozytorium pozostaje prywatne. Możesz poprosić o prywatny kanał kontaktu bez ujawniania szczegółów. [Bezpieczeństwo płatności](SECURITY.md#bezpieczeństwo-płatności)
+> 🔒 Jeśli wykryjesz lukę w zabezpieczeniach, najpierw poproś autora o prywatny kanał kontaktu. Nie ujawniaj poufnych szczegółów w publicznych zgłoszeniach ani dyskusjach. [Bezpieczeństwo płatności](SECURITY.md#bezpieczeństwo-płatności)
 
 Podaj link do odpowiedniej sekcji, wyjaśnij problem i zaproponuj poprawkę. Przy pytaniach o zgodność podaj tylko identyfikator gry i wersję. Nie przesyłaj plików gry, kluczy, oprogramowania systemowego, profili, zrzutów ekranu z danymi osobowymi ani logów bez usunięcia poufnych informacji.
 
@@ -99,7 +99,7 @@ Po zmianie nazwy repozytorium lub identyfikatorów kategorii w adresach zaktuali
 
 [Formaty zgłoszeń](docs/Community.md) · [Metodyka testów wydajności](docs/Performance.md)
 
-Zmiany w tekście i linkach zgłaszaj przez formularz dokumentacji. Formularz testowy służy do opisywania powtarzalnych wyników przez osoby mające dostęp do wskazanej wersji. Pliki wykonywalne nie są publicznie dostępne. W zgłoszeniach pomiń wszystkie dane osobowe i dane gry.
+Najpierw poszukaj podobnych zgłoszeń w <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a>. Podaj wersje programu i gry, identyfikator tytułu, kroki pozwalające odtworzyć problem oraz oczekiwany i rzeczywisty wynik. Nie dołączaj zapisów gry, danych osobowych, kluczy ani plików gry.
 
 ### Wsparcie w serwisie Boosty
 

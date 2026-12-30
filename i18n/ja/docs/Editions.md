@@ -59,7 +59,7 @@
 
 ✅ **開発者は全 4 エディションのバージョン 1.00 と 1.02 の両方でキャンペーンをクリアできることを確認しています。** 開発者は全ミッションをクリアし、再プレイでも進行を妨げる問題がないことを確認しました。
 
-この検証の対象は <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版です。タイトル ID が示すのはゲームのエディションです。対応プラットフォームについては、[プラットフォーム別の状況を確認](Installation.md#プラットフォーム)してください。
+この検証の対象は <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows のバージョン 0.0.1です。タイトル ID が示すのはゲームのエディションです。対応プラットフォームについては、[プラットフォーム別の状況を確認](Installation.md#プラットフォーム)してください。
 
 [すべてのエディションとバージョンを比較する](Setup.md#手持ちのエディションを選ぶ) · [テスト段階別に報告を検索](Community.md#どのテスト段階を選べばよいですか)
 

@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#primeros-pasos"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Todas las guías</a> › <a href="docs/README.md#pruebas">📊 Pruebas</a></sub></p>
 
+**Novedades · 0.0.1** · [Versiones](https://github.com/VasyanVC/Reclassified/releases)
+
+Crea un perfil con ajustes predeterminados de pantalla, gráficos, sonido, controles e interfaz. Revísalos uno a uno o pasa directamente a la preparación del juego. Prepara los archivos y los sombreadores y juega sin conexión. El lanzador admite ocho idiomas y guarda los perfiles y las partidas en la carpeta Data de forma predeterminada.
+
+En el equipo de prueba con Windows se verificaron la extracción, la integridad de los archivos, la creación de perfiles, las dos rutas de configuración y el inicio sin conexión. Falta probar un equipo con 8 GB de RAM y una instalación limpia.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Temas relacionados del lanzador</strong></summary>
 
@@ -104,4 +110,4 @@ Las 30 pruebas de inicio usaron archivos locales preparados y perfiles de prueba
 - **Trofeos** — se confirmó que un trofeo de bronce obtenido sin conexión se conservaba tras reiniciar.
 - **Práctica** — en 14 sesiones automatizadas se observaron siete de los ocho efectos probados. No se pudo confirmar la protección de los aliados.
 
-Este registro recoge los cambios en las versiones internas. Aún no hay ninguna versión pública.
+El ZIP del repositorio solo contiene guías y archivos de ayuda. Consulta la sección Releases para comprobar si el lanzador portátil está disponible. · [Versiones](https://github.com/VasyanVC/Reclassified/releases)

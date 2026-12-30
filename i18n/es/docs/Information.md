@@ -6,7 +6,7 @@
 
 📚 [Guía completa](../../../docs/guide/es.md)
 
-Abre Información en la pantalla de inicio. Las diez secciones siguientes aparecen en el mismo orden que en el lanzador. Elige un tema para abrir la guía correspondiente a la versión interna. El lanzador ofrece los mismos temas en inglés, francés, alemán, italiano, japonés, polaco, ruso y español.
+Abre Información en la pantalla de inicio. Las diez secciones siguientes aparecen en el mismo orden que en el lanzador. Elige un tema para abrir la guía correspondiente a la versión. El lanzador ofrece los mismos temas en inglés, francés, alemán, italiano, japonés, polaco, ruso y español.
 
 **Búsqueda sin conexión** · Escribe unas palabras en el lanzador. Pulsa <kbd>Enter</kbd> para ir a la siguiente coincidencia o <kbd>Shift</kbd> + <kbd>Enter</kbd> para volver a la anterior. Para abrir las páginas externas necesitas conexión.
 
@@ -143,7 +143,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Derechos y condiciones
 
-<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1761)</sub>
+<sub>⚖️ <a href="../../../docs/guide/es.md#09-derechos-y-condiciones">09 Derechos y condiciones</a> · [Leer esta sección en texto sin formato](Information.txt#L1760)</sub>
 
 | En Información | Qué puedes hacer |
 | --- | --- |
@@ -173,7 +173,7 @@ Abre Información en la pantalla de inicio. Las diez secciones siguientes aparec
 
 ## Textos y avisos de licencia
 
-<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2382)</sub>
+<sub>📜 <a href="../../../docs/guide/es.md#10-textos-y-avisos-de-licencia">10 Textos y avisos de licencia</a> · [Leer esta sección en texto sin formato](Information.txt#L2378)</sub>
 
 [Consulta los 25 avisos sobre los componentes](Notices.md) o [abre los textos originales](../../../docs/NOTICES.txt). Este inventario incluye el proyecto y sus herramientas de compilación. Los componentes incluidos pueden variar de una versión a otra.
 

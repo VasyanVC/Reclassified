@@ -32,7 +32,7 @@
 | リポジトリの ZIP | ドキュメント、プロジェクトのブランド素材、権利表記、テンプレート、ドキュメントの検証ツール | 再利用する項目ごとに権利者と利用条件を確認します。 |
 | 原作ゲーム、更新データ、<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のシステムソフトウェア | ご自身で正規に購入したゲームと、[改変されていない <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita の公式システムソフトウェア](Installation.md#4-システムソフトウェアを設定する)を使用してください。3.74 以降への対応を目指していますが、このビルドで使用できるのは 3.74 のみです。 | これらのファイル、キー、個人用バックアップを公開の報告やダウンロード用の配布物に含めないでください。 |
 | 作業コピーとシェーダーキャッシュ | 手元での準備とテスト | 変更を提出するときは作業用フォルダーを含めないでください。 |
-| 内部開発ビルド | 変換したコードと組み込んだメディアの非公開テスト | 実行ファイルはまだ公開されていません。リリースの前にコード、画像、音声、ライセンスを個別に確認してください。 |
+| Windows x64 · 0.0.1 | [リリース](https://github.com/VasyanVC/Reclassified/releases) | リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 |
 | サードパーティのコンポーネント | 各コンポーネントの権利表記に従います | 変更箇所も含め、実際に使用したコンポーネントのバージョンとライセンスを確認してください。 |
 
 ## コードと素材
@@ -55,7 +55,7 @@
 
 ## 共有とクレジット表記
 
-- <strong>プロジェクトへのリンク。</strong>一般公開までは [<picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC](https://github.com/VasyanVC) のページを案内してください。プレイできるファイルをダウンロードできるかのような宣伝はしないでください。
+- <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> · <a href="https://github.com/VasyanVC"><picture><img src="../../../docs/author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> · 元のリリースへのリンクと作者名を明記してください。ソフトウェアの公開は、ゲームやファームウェアの再配布を許可するものではありません。
 - <strong>結果の報告。</strong>タイトル ID、ビルド、ドライバー、再現手順を共有します。アカウント名、個人情報を含むパス、通知は削除してください。所定の[報告形式](Community.md#報告用テンプレート)を使ってください。
 - <strong>リリースのミラー配布。</strong>今後作者が再配布を許可する場合も、その許可は作者が権利を管理し、再配布用と明示して公開したものだけに適用されます。対象となるリリースの条件と、各コンポーネントの個別のライセンスを確認してください。
 - <strong>権利に関する問題の報告。</strong>該当するパス、関連する出典、希望する修正内容を明記してください。公開の Issue に機密の証拠資料や個人に関する記録を添付しないでください。「[サポート](../SUPPORT.md)」と「[セキュリティ](../SECURITY.md)」を参照してください。
@@ -70,19 +70,19 @@
 
 <sub>概要は「[アーカイブの内容](#アーカイブの内容)」をご覧ください。特定の依存関係については、該当する[コンポーネントの権利表記](Notices.md)を確認してください。</sub>
 
-以下の説明は内部ビルドと今後のリリース計画についてのものです。ミラー配布に関する記述は、作者が再配布用と明示して公開するソフトウェアのみを対象とします。ゲームやファームウェアに関する権利を付与するものではありません。
+ミラーに関する条件は、作者が再配布を明示的に許可したファイルにのみ適用されます。
 
 <details open><summary><strong>📝 協力できることと報告の準備</strong></summary>
 
 #### 配布内容と別途用意するもの
 
-<p><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は 1 本のゲームを対象とした非営利プロジェクトです。ご自身で正規に購入したゲーム、それに対応する更新データ、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェアを使ってください。内部ビルドにはプレビュー用の素材が含まれます。ゲーム本編、更新データ、システムソフトウェア、アクセスキーは含まれません。</p>
+<p><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は 1 本のゲームを対象とした非営利プロジェクトです。ご自身で正規に購入したゲーム、それに対応する更新データ、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita 公式システムソフトウェアを使ってください。</p>
 
 <p>機械語の命令を扱うことと、開発元のソースコードにアクセスすることは別です。ゲーム開発者のソースコードは配布していません。変換後のコード、画像、音声、外部ライブラリの権利者はそれぞれ異なる場合があります。素材ごとに利用の法的根拠を確認する必要があります。</p>
 
 #### 費用をかけずに協力する方法と金銭的な支援
 
-<p>不具合の報告、翻訳の修正提案、プロジェクトへのリンクの共有、異なる機器構成でのテストにご協力いただけます。参加は任意です。非公開リポジトリへのアクセス権がある場合は、まず <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> で同様の報告を検索してください。ランチャーとゲームのバージョン、タイトル ID、再現手順、期待した結果、実際の結果を記載してください。セーブデータ、個人情報、キー、ゲームファイルは含めないでください。</p>
+<p>不具合の報告、翻訳の修正提案、プロジェクトへのリンクの共有、異なる機器構成でのテストにご協力いただけます。参加は任意です。まず <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> で同様の報告を検索してください。新規の報告にはランチャーとゲームのバージョン、タイトル ID、再現手順、期待した結果、実際の結果を記載してください。セーブデータ、個人情報、キー、ゲームファイルは添付しないでください。</p>
 
 <p>寄付や物品による支援は任意です。支援によってゲームに関する権利やビルドへのアクセス権は得られません。インストール、設定、更新に支払いは不要です。<a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> で作者を支援しても配布権は付与されません。</p>
 
@@ -163,7 +163,7 @@
 
 <p><strong>アプリケーションとゲーム。</strong> ゲームの起動にはお手持ちのゲームから取得したファイルが必要です。<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は無許可のコピーへのリンクを提供しません。ゲームを購入しただけで、その内容を再配布する権利が得られるわけではありません。</p>
 
-<p><strong>作業ファイル。</strong> 非公開の開発ビルドには再コンパイルしたコード、ミッションのスクリーンショット、画面用の画像、ゲームのロゴ、音声サンプルが含まれます。これらの配布には別途法的根拠が必要です。作業用ライブラリにはゲーム素材、システムソフトウェア、個人データも含まれる場合があります。</p>
+<p>作業ファイル。 このビルドには再コンパイルしたコード、ミッションのスクリーンショット、画面用の画像、ゲームのロゴ、音声サンプルが含まれます。これらの配布には別途法的根拠が必要です。作業用ライブラリにはゲーム素材、システムソフトウェア、個人データが含まれる場合もあります。</p>
 
 <p><strong>サードパーティ製パッケージ。</strong> <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の作者は第三者のゲーム、システムソフトウェア、セーブデータの同梱を許可していません。プロジェクト名やロゴだけではパッケージの真正性を確認できません。各当事者の責任はその行為と適用法によって異なります。</p>
 
@@ -173,7 +173,7 @@
 
 <p><strong>無料での利用。</strong> 紹介ページの閲覧とダウンロードは無料にしてください。この許可の下では、支払い、有料プランへの加入、寄付、別途の購入、有料ダウンローダーのインストールをファイルの入手条件にできません。作者への支援は任意です。</p>
 
-<p><strong>クレジット表記。</strong> ダウンロードページには <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified の名称、作者 <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC、バージョン、元のリリースへのリンクを明記してください。一般公開までは作者のプロフィールへのリンクを掲載できます。独立したミラーであることを明示し、著作権表示とライセンス表記を残してください。配布していること自体は作者による推奨を意味しません。</p>
+<p>クレジット表記。 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> の名称、作者 <a href="https://github.com/VasyanVC"><picture><img src="../../../docs/author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>、バージョン、元のリリースへのリンクを明記してください。独立したミラーであることを示し、著作権表示とライセンス表記を残してください。ファイルの掲載は作者の推奨を意味しません。</p>
 
 <p><strong>ゲーム本体の同梱禁止。</strong> この許可は、ゲーム本体、パッチ、ファームウェア、キー、抽出した素材、他のプレイヤーのセーブデータには適用されません。アーカイブやインストーラー、追加ダウンロードに含めないでください。各利用者が適法に入手したファイルを用意します。パッケージの内容が不明な場合は、作者の公開ページへのリンクだけを掲載してください。</p>
 

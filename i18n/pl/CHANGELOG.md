@@ -4,6 +4,12 @@
 
 <p align="center"><sub><a href="README.md#pierwsze-kroki"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="docs/README.md#testy">📊 Testy</a></sub></p>
 
+**Co nowego · 0.0.1** · [Wydania](https://github.com/VasyanVC/Reclassified/releases)
+
+Utwórz profil z gotowymi ustawieniami ekranu, grafiki, dźwięku, sterowania i interfejsu HUD. Przejrzyj je po kolei lub przejdź od razu do przygotowania gry. Przygotuj pliki i shadery, a następnie graj offline. Launcher obsługuje osiem języków i domyślnie przechowuje profile oraz zapisy gry w folderze Data.
+
+Na komputerze testowym z systemem Windows sprawdziliśmy rozpakowanie, integralność plików, tworzenie profilu, oba warianty konfiguracji i uruchamianie gry offline. Pozostaje test na komputerze z 8 GB pamięci RAM i świeżą instalacją systemu.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
 
@@ -104,4 +110,4 @@ W 30 próbach uruchomienia użyto przygotowanych plików lokalnych i osobnych pr
 - **Trofea** — potwierdzono, że brązowe trofeum zdobyte podczas gry offline pozostało zapisane po ponownym uruchomieniu.
 - **Tryb treningowy** — w 14 sesjach ze skryptami potwierdzono działanie siedmiu z ośmiu testowanych efektów. Nie potwierdzono ochrony sojuszników.
 
-Ten dziennik opisuje zmiany w wewnętrznych wersjach projektu. Nie ma jeszcze wersji publicznej.
+Archiwum ZIP repozytorium zawiera tylko poradniki i pliki pomocnicze. Dostępność przenośnej wersji programu sprawdzisz w sekcji Releases. · [Wydania](https://github.com/VasyanVC/Reclassified/releases)

@@ -14,7 +14,7 @@
 
 </details>
 
-Wähle eine Komponente aus, um den zugehörigen Hinweis in der [Originaldatei](../../../docs/NOTICES.txt) zu öffnen. Die Textdatei enthält die 25 Hinweise in derselben Reihenfolge wie der interne Launcher. Die folgenden Links sind nach Komponenten gruppiert. Ein Eintrag bedeutet, dass die Komponente bei der Entwicklung verwendet wurde. Sie muss deshalb nicht im ZIP-Archiv enthalten sein. [Prüfe, welche Lizenz gilt](Rights.md#repository-lizenz).
+Wähle eine Komponente aus, um den zugehörigen Hinweis in der [Originaldatei](../../../docs/NOTICES.txt) zu öffnen. Die Textdatei enthält die 25 Hinweise in derselben Reihenfolge wie der Launcher. Die folgenden Links sind nach Komponenten gruppiert. Ein Eintrag bedeutet, dass die Komponente bei der Entwicklung verwendet wurde. Sie muss deshalb nicht im ZIP-Archiv enthalten sein. [Prüfe, welche Lizenz gilt](Rights.md#repository-lizenz).
 
 **Suchst du eine Lizenz?** [<picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](#rekompilation) · [Schriftarten](#schriftarten) · [Build-Werkzeuge](#compiler-und-build-werkzeuge) · [<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Launcher](#windows-launcher) · [Grafik](#plattform-und-grafik)
 

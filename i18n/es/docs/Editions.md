@@ -59,7 +59,7 @@ Selecciona una versión en la [lista de comprobación de la edición](Setup.md#e
 
 ✅ **El desarrollador confirma que se puede completar la campaña en las cuatro ediciones, tanto en la versión 1.00 como en la 1.02.** El desarrollador completó todas las misiones y volvió a jugarlas sin encontrar errores que impidieran avanzar.
 
-Estas comprobaciones se refieren a la versión interna para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. El ID del título identifica una edición del juego, no una plataforma compatible. [Consulta el estado de las plataformas](Installation.md#plataformas).
+Estas comprobaciones se refieren a la versión para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. El ID del título identifica una edición del juego, no una plataforma compatible. [Consulta el estado de las plataformas](Installation.md#plataformas).
 
 [Comparar todas las ediciones y versiones](Setup.md#elige-tu-copia) · [Encontrar informes por etapa de prueba](Community.md#qué-etapa-de-prueba-debería-elegir)
 

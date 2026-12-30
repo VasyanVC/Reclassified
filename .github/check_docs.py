@@ -123,7 +123,7 @@ if not tasks or sorted(listed) != sorted((slug(title), status) for title, status
 
 # Cross-check the visible platform table, installation guide, and roadmap.
 platforms = {
-    'Windows x64': ('Internal build', 'Current development build', None),
+    'Windows x64': ('0.0.1', '0.0.1', None),
     'Linux x86-64': ('Planned', 'Planned', '7'),
     'Android': ('Planned', 'Planned alongside Linux and mods', '11'),
     'macOS': ('Planned', 'Planned with Vita Sync', '8'),

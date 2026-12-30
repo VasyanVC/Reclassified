@@ -14,7 +14,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 </details>
 
-<sub>Te ustawienia dotyczą wewnętrznej kompilacji dla systemu <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Sprawdź dostępność na poszczególnych platformach](Installation.md#platformy) lub [znajdź ustawienie według słowa kluczowego](Settings.csv).</sub>
+<sub>Te ustawienia dotyczą kompilacji dla systemu <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows. [Sprawdź dostępność na poszczególnych platformach](Installation.md#platformy) lub [znajdź ustawienie według słowa kluczowego](Settings.csv).</sub>
 
 [Nakładka](#nakładka-w-grze) · [Grafika](#grafika-i-wydajność) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#edytor-hud) · [Dźwięk](#dźwięk-i-synchronizacja) · [Muzyka w menu](#muzyka-w-menu) · [Sterowanie](#sterowanie) · [Profile i trofea](Profiles.md)
 
@@ -206,7 +206,7 @@ Aby ułatwić dalsze testy, podaj sposób połączenia i opisz zaobserwowaną re
 
 </details>
 
-Opis sterowania dotyczy wewnętrznej kompilacji i może się zmienić. Wynik testu kontrolera nie potwierdza pełnej zgodności funkcji.
+Opis sterowania dotyczy kompilacji i może się zmienić. Wynik testu kontrolera nie potwierdza pełnej zgodności funkcji.
 
 ## Profile i dźwięk
 

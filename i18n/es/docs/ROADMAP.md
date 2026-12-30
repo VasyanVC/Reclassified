@@ -14,9 +14,9 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 </details>
 
-<picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 es la única plataforma en pruebas internas. Aún no se han anunciado fechas de lanzamiento para otras plataformas. Usa la tabla para buscar una tarea por su estado. Los números identifican las tareas y no indican el orden de lanzamiento.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 funciona en <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. En cada etapa seguiremos mejorando el rendimiento, la estabilidad y la interfaz del lanzador. Está previsto llegar a otras plataformas. Aún no hay fechas de lanzamiento.
 
-[📋 Tabla por área](https://github.com/users/VasyanVC/projects/1/views/1) · [📌 Tablero por estado](https://github.com/users/VasyanVC/projects/1/views/2) · [🗺️ Plataformas](#orden-de-desarrollo-por-plataforma) · [🌐 Multijugador](#multijugador) · [Historial de pruebas](../CHANGELOG.md#resultados-de-las-pruebas)
+[🗺️ Plataformas](#orden-de-desarrollo-por-plataforma) · [🌐 Multijugador](#multijugador) · [Historial de pruebas](../CHANGELOG.md#resultados-de-las-pruebas)
 
 | Estado | Qué significa | Ir a una tarea |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Este plan no promete restablecer los servidores originales, el inicio de sesión
 
 ```mermaid
 flowchart TD
-    W["Windows x64 · Pruebas internas"] --> P["Linux x86-64 + Android + mods"]
+    W["Windows x64 · 0.0.1"] --> P["Linux x86-64 + Android + mods"]
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Nintendo Switch original"]
     S -.-> U["Wii U · Sin confirmar"]
@@ -83,7 +83,7 @@ Las líneas de puntos indican las dos fases en las que podría llegar el [modo m
 
 **Verificado** · <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows
 
-En el PC de prueba se verificaron los archivos de la instalación interna, se inició el lanzador y se accedió al juego. La [carpeta de la versión preliminar depende de otros archivos](Installation.md#primer-inicio). La [revisión previa a la publicación](#10-revisar-los-derechos-de-distribución-y-el-contenido-del-paquete) aún incluye una instalación limpia.
+En el equipo de prueba con Windows se verificaron la extracción, la integridad de los archivos, la creación de perfiles, las dos rutas de configuración y el inicio sin conexión. Falta probar un equipo con 8 GB de RAM y una instalación limpia. · [Primeros pasos](Installation.md)
 
 [Pruebas y contexto](../CHANGELOG.md#resultados-de-las-pruebas)
 
@@ -187,7 +187,9 @@ Podríamos estudiar una adaptación a <picture><img src="../../../docs/wiiu-mini
 
 **Por verificar** · Publicación
 
-**Primer lanzamiento público • versión 0.0.1 • previsto para el 30 de diciembre de 2026**<br>Comprueba la procedencia de cada archivo, su licencia, los requisitos relativos al código fuente y las implicaciones para la privacidad. En un PC con una instalación limpia de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, usa solo la distribución propuesta, el juego del propio jugador y su software del sistema. Sin acceso a las carpetas de desarrollo, comprueba el primer inicio, la creación del perfil, la preparación, el botón Jugar y el regreso al lanzador.
+**Reclassified 0.0.1 · Windows x64** · [Versiones](https://github.com/VasyanVC/Reclassified/releases)<br>La versión de prueba ya incluye ejecutables compilados a partir del código del juego y vistas previas. La configuración prepara los datos locales de la edición elegida sin compilar los ejecutables. Para la publicación hace falta un paquete independiente.
+
+Comprueba la procedencia de cada archivo, su licencia, los requisitos relativos al código fuente y las implicaciones para la privacidad. En un PC con una instalación limpia de <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows, usa solo la distribución propuesta, el juego del propio jugador y su software del sistema. Sin acceso a las carpetas de desarrollo, comprueba el primer inicio, la creación del perfil, la preparación, el botón Jugar y el regreso al lanzador.
 
 [Pruebas y contexto](Rights.md)
 

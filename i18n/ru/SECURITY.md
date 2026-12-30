@@ -14,7 +14,9 @@
 
 </details>
 
-Публичных сборок <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified пока нет. В репозитории размещены документация и шаблоны для сообщества.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Выпуски](https://github.com/VasyanVC/Reclassified/releases)
+
+В ZIP репозитория находятся только руководства и вспомогательные файлы. Наличие портативного лаунчера проверяйте в разделе Releases.
 
 ## Данные для проверки
 
@@ -22,7 +24,7 @@
 
 📦 [Порядок установки](docs/Installation.md) · 🛟 [Помощь при запуске](SUPPORT.md)
 
-🔒 В закрытом репозитории <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub форма для конфиденциальных сообщений об уязвимостях недоступна. Можно запросить приватный канал связи, не раскрывая подробностей проблемы.
+🔒 Если вы обнаружили уязвимость, сначала запросите у разработчика закрытый канал связи. Не публикуйте подробности в открытых отчётах и обсуждениях.
 
 > Не публикуйте в Issues и Discussions сведения об эксплуатации уязвимости, ключи, персональные данные, дампы, файлы игры, прошивку или полные журналы.
 

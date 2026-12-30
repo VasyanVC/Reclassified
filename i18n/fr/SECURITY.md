@@ -14,7 +14,9 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 </details>
 
-Aucune version publique de <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified n’est encore disponible. Ce dépôt fournit la documentation et des modèles destinés à la communauté.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versions](https://github.com/VasyanVC/Reclassified/releases)
+
+Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible.
 
 ## Informations à fournir
 
@@ -22,7 +24,7 @@ Aucune version publique de <picture><img src="../../docs/marks/reclassified.svg"
 
 📦 [Installation](docs/Installation.md) · 🛟 [Aide au démarrage](SUPPORT.md)
 
-🔒 Le formulaire de signalement confidentiel des vulnérabilités de <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub est indisponible tant que ce dépôt reste privé. Vous pouvez demander un moyen de contact privé sans dévoiler la faille.
+🔒 Pour signaler une faille de sécurité, demandez d’abord au développeur un moyen de contact privé. Ne publiez aucun détail sensible dans les tickets ou les discussions.
 
 > Ne publiez dans Issues ou Discussions ni détails sur l’exploitation d’une vulnérabilité, ni clés, ni données personnelles, ni fichiers d’image mémoire, ni fichiers du jeu, ni micrologiciel, ni journaux complets.
 

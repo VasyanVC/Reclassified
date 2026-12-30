@@ -14,7 +14,7 @@
 
 </details>
 
-<sub>ここで説明する設定は <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows の内部テスト版が対象です。[各プラットフォームの対応状況を確認](Installation.md#プラットフォーム)するか、[キーワードで設定を検索](Settings.csv)してください。</sub>
+<sub>ここで説明する設定は <picture><img src="../../../docs/windows-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Windows のバージョン 0.0.1が対象です。[各プラットフォームの対応状況を確認](Installation.md#プラットフォーム)するか、[キーワードで設定を検索](Settings.csv)してください。</sub>
 
 [オーバーレイ](#ゲーム内オーバーレイ) · [グラフィック](#グラフィックとパフォーマンス) · [<picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;AMD FSR](#amd-fsr) · [HUD](#hudエディタ) · [サウンド](#サウンドと同期) · [メニューの音楽](#メニューの音楽) · [操作](#操作) · [プロフィールとトロフィー](Profiles.md)
 
@@ -206,7 +206,7 @@
 
 </details>
 
-ここで説明する操作は内部ビルドのもので、今後変わる場合があります。今回の結果だけでは、コントローラーの全機能が同等に動作するとは判断できません。
+ここで説明する操作はバージョン 0.0.1のもので、今後変わる場合があります。今回の結果だけでは、コントローラーの全機能が同等に動作するとは判断できません。
 
 ## プロフィールとサウンド
 

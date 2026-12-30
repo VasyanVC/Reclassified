@@ -1,5 +1,5 @@
 RECLASSIFIED  /  LAUNCHER INFORMATION
-English edition  ·  Internal build
+English edition · Reclassified 0.0.1 · Windows x64
 
 This searchable edition follows Information in the launcher. See Information.md for the
 illustrated guides and ROADMAP.md for development plans. For the original component licenses,
@@ -193,8 +193,8 @@ SYSTEM REQUIREMENTS
 
 05  Platforms and system requirements
 
-The current internal build runs on Windows x64. Improving performance, stability, the launcher
-and its interface will remain priorities at every stage.
+Reclassified 0.0.1 runs on Windows x64. We’ll keep improving performance, stability and the
+launcher interface at every stage.
 
 We plan to develop mods alongside the Linux x86‑64 and Android ports in the first phase.
 
@@ -204,8 +204,8 @@ to the original Nintendo Switch. A Wii U port is a possibility after that.
 Multiplayer is currently unavailable. It may launch during work on the Linux and Android ports
 and mods, or during the macOS phase. No date has been set.
 
-Each platform needs its own build. When a build is available, check the operating system,
-architecture and version on the Reclassified page in GitHub Releases.
+Use GitHub Releases to check whether a ZIP for Windows x64 is available under Assets. The
+Source code archives contain repository files only.
 
 Future configurations are test targets. Minimum specs, frame rates and release dates remain
 unconfirmed. Avoid buying hardware on these estimates alone.
@@ -1575,9 +1575,8 @@ Third-party services. External guides and project pages open in the browser at t
 request. The site can receive the network address and technical request headers. Its policies
 apply to that traffic. These details are separate from local combat statistics.
 
-Check the launcher version in the profile menu. Without an update source, only the installed
-version appears. The Reclassified link opens the project repository. If it is private, sign in
-with a GitHub account that has access.
+The profile menu shows your installed version of Reclassified. Check GitHub Releases for newer
+versions. Updates are installed manually.
 
 See also · Certificates, digital signatures and file verification / Distribution / Voluntary
 support for the author / Project maintenance and updates
@@ -1588,8 +1587,8 @@ PRACTICAL QUESTIONS
 
 66  What the project supplies
 
-Reclassified is a non-commercial project for one game. The internal build includes preview
-material. The full game, updates, system software and access keys are not included.
+Reclassified is a non-commercial project for one game. The launcher includes previews. You
+supply the game, any matching update and the original PS Vita system software from Sony.
 
 Working with machine instructions is different from having access to the studio’s source code.
 Reclassified does not distribute that source code. Translated code, images, sounds and
@@ -1603,9 +1602,9 @@ sound and HUD materials / Static recompilation step by step
 You can report a bug, suggest a translation fix, share a link to the project or help test it
 on a different hardware configuration. Participation is voluntary.
 
-If you have access to the private repository, search GitHub Issues for similar reports.
-Include the launcher and game versions, title ID, steps to reproduce the issue, what you
-expected and what actually happened. Leave out saves, personal details, keys and game files.
+Search GitHub Issues for similar reports before opening a new one. Include the launcher and
+game versions, title ID, steps to reproduce the issue, and the expected and actual results.
+Keep saves, personal details, keys and game files private.
 
 You can support the developer on Boosty. Installation, settings and updates require no
 payment. Supporting the project grants no rights to the game or its distribution.
@@ -1850,10 +1849,9 @@ Free access. Make the listing and download free of charge. Under this permission
 the file must not require payment, a premium subscription, a mandatory donation, a separate
 purchase or installation of a paid downloader. Support for the author remains voluntary.
 
-Attribution. On the download page, name Reclassified and its author, VasyanVC, specify the
-version and link to the original release. Until there is a public release, you may link to the
-author’s profile. Identify independent mirrors as such and retain copyright and license
-notices. Hosting does not imply endorsement.
+Attribution. Name Reclassified and its author, VasyanVC. Include the version and a link to the
+original release. Identify independent mirrors and retain copyright and license notices.
+Hosting a file does not imply endorsement.
 
 No bundled game. This permission does not cover the game, its patches, firmware, keys,
 extracted assets or other players’ saves. Do not bundle them in an archive, installer or

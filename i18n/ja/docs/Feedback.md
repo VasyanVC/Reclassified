@@ -26,7 +26,7 @@
 
 | 項目 | 分かっていること | 役立つ情報 |
 | --- | --- | --- |
-| 🖥️ 対応プラットフォーム | 内部テスト中なのは <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 版だけです。[他のプラットフォームへの移植計画](ROADMAP.md#プラットフォーム別の開発順序)にリリース日は設定されていません。<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版は未定です。 | 移植先の提案には、[その機器での使い方を具体的に記載](#改善を提案)してください。 |
+| 🖥️ 対応プラットフォーム | <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · 0.0.1。[他のプラットフォームへの移植計画](ROADMAP.md#プラットフォーム別の開発順序)にリリース日は設定されていません。<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版は未定です。 | 移植先の提案には、[その機器での使い方を具体的に記載](#改善を提案)してください。 |
 | 📊 フレームレート | 内蔵 <picture><img src="../../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon は[ミッション 7 の再テスト](Performance.md#ミッション-7-の測定結果の再現性)でも[ミッション 1 のライティングテスト](Performance.md#ミッション-1-のライティングテスト)でも、目標の 60 FPS に届きませんでした。 | [比較結果](Comparison.md)には GPU、電源の種類、描画倍率、シーンを記載してください。 |
 | ゲームの言語 | 利用できる言語とムービーはエディションによって決まります。選択したゲーム言語はセリフにも反映されます。ランチャーの言語は、ランチャーの表示、トロフィー通知、スキップの案内に適用されます。 | [タイトル ID を確認](Editions.md)してください。対応言語を選んでも別の言語が表示される場合は、[誤ったテキストを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=language.yml)してください。 |
 | オーバーレイのショートカット | オーバーレイの開閉にはキーまたはコントローラーのボタンを割り当てられます。マウスボタンやスティックの軸は使えません。 | [機能しないボタン割り当てを報告](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml)するか、[他の入力方法への対応を要望](https://github.com/VasyanVC/Reclassified/issues/new?template=feature.yml)してください。 |
@@ -50,7 +50,7 @@
 
 すでに特定の不具合を追跡していますか？ [自分の結果を元の報告と比較](Reports.md#報告された修正を検証する)してください。
 
-| 内部版の変更点 | 確認方法 | 結果が異なる場合 |
+| 変更点 | 確認方法 | 結果が異なる場合 |
 | --- | --- | --- |
 | オーバーレイの新しい割り当てが操作ガイドに反映される | オーバーレイで別のキーを割り当てます。ランチャーを開き直して同じプロフィールを確認します。 | [入力に関する報告](https://github.com/VasyanVC/Reclassified/issues/new?template=controls.yml) |
 | 新規プロフィールではマスター音量が最大に設定される | 再生音をミュートして、新しいプロフィールのスライダーを確認します。元のプロフィールに戻り、保存済みの値を確認します。 | [音声に関する報告](https://github.com/VasyanVC/Reclassified/issues/new?template=audio.yml) |

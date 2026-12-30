@@ -6,7 +6,7 @@
 
 📚 [Full guide](guide/en.md)
 
-Open **Information** on the home screen. The ten sections below appear in the same order as in the launcher. Choose a topic to open its guide for the internal build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
+Open **Information** on the home screen. The ten sections below appear in the same order as in the launcher. Choose a topic to open its guide for the build. The launcher offers the same topics in English, French, German, Italian, Japanese, Polish, Russian and Spanish.
 
 **Search offline** · Type a few words in the launcher. Press <kbd>Enter</kbd> for the next match or <kbd>Shift</kbd> + <kbd>Enter</kbd> for the previous one. You’ll need an internet connection to open external links.
 
@@ -143,7 +143,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## Rights and terms
 
-<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1585)</sub>
+<sub>⚖️ <a href="guide/en.md#09-rights-and-terms">09 Rights and terms</a> · [Read this section in plain text](Information.txt#L1584)</sub>
 
 | In Information | What you can do |
 | --- | --- |
@@ -173,7 +173,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 
 ## License texts and notices
 
-<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2123)</sub>
+<sub>📜 <a href="guide/en.md#10-license-texts-and-notices">10 License texts and notices</a> · [Read this section in plain text](Information.txt#L2121)</sub>
 
 [Browse the 25 component notices](Notices.md) or [open the original texts](NOTICES.txt). This inventory covers the project and its build tools. A particular release may include a different set of components.
 

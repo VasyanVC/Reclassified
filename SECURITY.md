@@ -14,7 +14,9 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 </details>
 
-<picture><img src="docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified has no public builds yet. This repository distributes documentation and community templates.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+The repository ZIP contains guides and support files only. Check Releases for the portable launcher.
 
 ## What to include
 
@@ -22,7 +24,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 📦 [Installation steps](docs/Installation.md) · 🛟 [Startup help](SUPPORT.md)
 
-🔒 <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub’s private vulnerability reporting form is unavailable while this repository is private. You can ask for a private contact channel without disclosing the issue.
+🔒 For a security issue, ask the maintainer for a private channel first. Keep sensitive details out of public issues and discussions.
 
 > Do not post exploit details, keys, personal information, dumps, game files, firmware or complete logs in Issues or Discussions.
 

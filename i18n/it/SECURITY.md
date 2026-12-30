@@ -14,7 +14,9 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 </details>
 
-Non sono ancora disponibili versioni pubbliche di <picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified. Questo repository distribuisce documentazione e modelli per la comunità.
+<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versioni](https://github.com/VasyanVC/Reclassified/releases)
+
+Lo ZIP del repository contiene solo guide e file di supporto. Controlla la sezione Releases per sapere se il launcher portatile è disponibile.
 
 ## Informazioni da fornire
 
@@ -22,7 +24,7 @@ Non sono ancora disponibili versioni pubbliche di <picture><img src="../../docs/
 
 📦 [Installazione](docs/Installation.md) · 🛟 [Aiuto per l’avvio](SUPPORT.md)
 
-🔒 Il modulo di <picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub per segnalare vulnerabilità in modo riservato non è disponibile finché questo repository rimane privato. Puoi chiedere un contatto privato senza rivelare i dettagli del problema.
+🔒 Per segnalare una vulnerabilità, chiedi prima allo sviluppatore un canale privato. Non pubblicare dettagli sensibili nelle segnalazioni o nelle discussioni.
 
 > Non pubblicare in Issues o Discussions dettagli su come sfruttare una vulnerabilità, chiavi, dati personali, dump di memoria, file di gioco, firmware o registri completi.
 

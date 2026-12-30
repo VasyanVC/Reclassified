@@ -59,7 +59,7 @@ Choisissez une version dans la [liste de contrôle de votre édition](Setup.md#c
 
 ✅ **Le développeur confirme qu’il est possible de terminer la campagne dans les quatre éditions, en version 1.00 comme en version 1.02.** Le développeur a terminé toutes les missions et les a rejouées sans rencontrer de problème bloquant.
 
-Ces vérifications concernent la version interne pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. L’identifiant du titre désigne une édition du jeu, pas une plateforme hôte compatible. [Consultez l’état des plateformes](Installation.md#plateformes).
+Ces vérifications concernent la version pour <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows. L’identifiant du titre désigne une édition du jeu, pas une plateforme hôte compatible. [Consultez l’état des plateformes](Installation.md#plateformes).
 
 [Comparer toutes les éditions et versions](Setup.md#choisir-votre-exemplaire-du-jeu) · [Trouver les signalements par étape de test](Community.md#quelle-étape-de-test-choisir-)
 

@@ -48,7 +48,7 @@ Ich aktualisiere die [öffentliche Unterstützerliste](https://gist.github.com/V
 ---
 
 > [!IMPORTANT]
-> **Erste öffentliche Version 0.0.1 • für den 30. Dezember 2026 geplant**<br>Die Version für <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 wird intern getestet. Das ZIP-Archiv des Repositorys enthält nur Dokumentation und Projektmaterialien. [Was kann ich herunterladen?](SUPPORT.md#häufige-fragen)
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64**<br>Der portable Windows-Launcher wird getestet und steht noch nicht zum Download bereit. Ein Profil kannst du ohne das Spiel einrichten. Spielen ist erst möglich, wenn dein eigenes Spiel, die Systemsoftware und die Shader vorbereitet sind.<br>[Versionen](https://github.com/VasyanVC/Reclassified/releases) · [Erste Schritte](docs/Installation.md) · [Neuerungen](CHANGELOG.md)
 >
 > **Spiel und Firmware sind nicht enthalten.** Verwende [deine eigene, legal erworbene Kopie des Spiels](docs/Installation.md#1-eigene-spielkopie-identifizieren) und [die offizielle, unveränderte Systemsoftware für <picture><img src="../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](docs/Installation.md#4-systemsoftware-einrichten). Geplant ist die Unterstützung ab Version 3.74. Diese Version von Reclassified akzeptiert **nur 3.74**.
 
@@ -121,11 +121,11 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 
 **In jeder Phase** optimieren wir weiter die Leistung, verbessern die Stabilität und überarbeiten den Launcher und seine Benutzeroberfläche.
 
-📅 [**Erste öffentliche Version 0.0.1 • für den 30. Dezember 2026 geplant**](docs/ROADMAP.md#vor-der-veröffentlichung)
+📦 **Reclassified 0.0.1 · Windows x64** · [Versionen](https://github.com/VasyanVC/Reclassified/releases)
 
 | Plattform | Status | Testergebnisse und Pläne |
 | --- | --- | --- |
-| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Aktuell</sub> | Interner Build | Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Die [Tests unter <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operation-1) liefen auf einem PC mit 16 GB RAM. [Tests mit 8 GB](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) stehen noch aus. |
+| <picture><img src="../../docs/windows-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Windows x64**<br><sub>Aktuell</sub> | 0.0.1 | Das Spiel lief auf allen vom Entwickler getesteten PC-Konfigurationen. Die [Tests unter <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 11](docs/Performance.md#operation-1) liefen auf einem PC mit 16 GB RAM. [Tests mit 8 GB](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) stehen noch aus. |
 | <picture><img src="../../docs/linux-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Linux x86-64**<br><sub>Phase 1</sub> | Geplant | Als erstes Testsystem ist [<picture><img src="../../docs/marks/ubuntu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Ubuntu 24.04 LTS mit <picture><img src="../../docs/marks/vulkan.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vulkan](docs/ROADMAP.md#7-linux-x86-64-evaluieren) vorgesehen. Parallel dazu ist die Unterstützung für Mods geplant. |
 | <picture><img src="../../docs/android-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **Android**<br><sub>Phase 1</sub> | Geplant | Die Portierung ist parallel zur <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux-Version und zur Entwicklung von Mods geplant. Welche [Geräte unterstützt werden](docs/ROADMAP.md#11-portierung-auf-android-planen), steht noch nicht fest. |
 | <picture><img src="../../docs/macos-mini.svg" width="20" height="20" align="absmiddle" alt=""/></picture> **macOS**<br><sub>Phase 2</sub> | Geplant | Die nächste Phase umfasst auch Vita Sync. Wir werden [<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Apple Silicon mit <picture><img src="../../docs/marks/gpu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Metal](docs/ROADMAP.md#8-macos-auf-apple-silicon-evaluieren) testen. |
@@ -151,7 +151,7 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 
 ✅ **Geprüft** · [<picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Paket](docs/ROADMAP.md#1-paket-für-windows-x64-überprüfen) · [Editionen](docs/ROADMAP.md#2-vier-editionen-in-je-zwei-versionen-prüfen) · [Leistungstests](docs/ROADMAP.md#3-benchmarks-für-operation-1-vergleichen) · [Vibration](docs/ROADMAP.md#5-vibration-an-einem-echten-controller-testen) · [Erneute Spieldurchläufe je Edition](docs/ROADMAP.md#6-spiel-für-jede-region-vollständig-durchspielen)<br>
 🔎 **Noch zu prüfen** · [8 GB RAM](docs/ROADMAP.md#4-leistung-eines-pcs-mit-8-gb-ram-messen) · [Prüfung vor der Veröffentlichung](docs/ROADMAP.md#10-vertriebsrechte-und-paketinhalt-prüfen)<br>
-🛠️ **So kannst du helfen** · [Projektboard](https://github.com/users/VasyanVC/projects/1/views/2) · [Mitwirken](CONTRIBUTING.md) · [Feedback zur Dokumentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
+🛠️ **So kannst du helfen** · [Mitwirken](CONTRIBUTING.md) · [Feedback zur Dokumentation](https://github.com/VasyanVC/Reclassified/issues/new?template=documentation.yml)
 
 ### Edition auswählen
 
@@ -188,7 +188,7 @@ Vergleiche die Titel-ID oder [suche nach deiner Sprache](docs/Editions.md#eine-s
 | 🎮 **Spiel einrichten** | [Edition wählen](#kompatibilität) · [Installieren und starten](docs/Installation.md) |
 | 🎛️ **Spiel anpassen** | [Spielhandbuch](docs/PLAYER.md) · [Launcher-Hilfe](docs/Information.md) · [Einstellung suchen](docs/Settings.csv) · [Profil übertragen](docs/Profiles.md) |
 | 🛟 **Hilfe erhalten** | [Fehler nach Symptom suchen](SUPPORT.md#fehler-nach-symptom-suchen) · [Häufige Fragen](SUPPORT.md#häufige-fragen) · [Community fragen](docs/Community.md) |
-| 🧭 **Entwicklung verfolgen** | [Entwicklungsplan](docs/ROADMAP.md) · [Projektboard](https://github.com/users/VasyanVC/projects/1/views/2) · [Testverlauf](CHANGELOG.md) · [Mitwirken](CONTRIBUTING.md) |
+| 🧭 **Entwicklung verfolgen** | [Entwicklungsplan](docs/ROADMAP.md) · [Testverlauf](CHANGELOG.md) · [Mitwirken](CONTRIBUTING.md) |
 
 ## Über das Projekt
 

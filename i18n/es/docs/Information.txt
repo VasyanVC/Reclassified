@@ -1,5 +1,5 @@
 RECLASSIFIED  /  Información del lanzador
-Edición en español · Versión interna
+Edición en español · Reclassified 0.0.1 · Windows x64
 
 Todas las guías · Information.md
 Hoja de ruta · ROADMAP.md
@@ -210,8 +210,8 @@ REQUISITOS
 
 05  Plataformas y requisitos
 
-La versión interna actual funciona en Windows x64. En todas las fases seguiremos mejorando el
-rendimiento, la estabilidad, el lanzador y su interfaz.
+Reclassified 0.0.1 funciona en Windows x64. En cada etapa seguiremos mejorando el rendimiento,
+la estabilidad y la interfaz del lanzador.
 
 En la primera fase prevemos desarrollar mods en paralelo con las versiones para Linux x86‑64 y
 Android.
@@ -223,8 +223,8 @@ considerar una versión para Wii U.
 El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los
 mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay fecha.
 
-Cada plataforma necesita su propia compilación. Cuando esté disponible, comprueba el sistema
-operativo, la arquitectura y la versión en GitHub Releases del repositorio de Reclassified.
+Comprueba en GitHub Releases si hay un ZIP para Windows x64 en la sección Assets. Los archivos
+Source code solo contienen los archivos del repositorio.
 
 Las configuraciones de las futuras versiones son propuestas para las pruebas. Aún no se han
 confirmado los requisitos mínimos, los FPS ni las fechas de lanzamiento. Evita comprar
@@ -1751,9 +1751,8 @@ cuando lo solicitas. El sitio puede recibir tu dirección de red y las cabeceras
 solicitud. Sus políticas se aplican a ese tráfico. Estos datos son independientes de las
 estadísticas locales de combate.
 
-El menú del perfil muestra la versión del lanzador. Sin una fuente de actualizaciones solo
-aparece la versión instalada. El enlace Reclassified abre el repositorio del proyecto. Si es
-privado, inicia sesión con una cuenta de GitHub autorizada.
+El menú del perfil muestra la versión instalada de Reclassified. Consulta GitHub Releases para
+ver si hay una versión más reciente. Las actualizaciones se instalan de forma manual.
 
 Véase también · Certificados, firmas digitales y verificación de archivos / Distribución /
 Apoyo voluntario al autor / Mantenimiento y actualizaciones del proyecto
@@ -1764,9 +1763,9 @@ PREGUNTAS PRÁCTICAS
 
 66  Contenido del proyecto
 
-Reclassified es un proyecto no comercial dedicado a un solo juego. La compilación interna
-incluye material de vista previa. No incluye el juego completo, sus actualizaciones, el
-software del sistema ni las claves de acceso.
+Reclassified es un proyecto no comercial para un solo juego. El lanzador incluye vistas
+previas. Necesitas tu copia del juego y el software del sistema original de PS Vita de Sony.
+Las actualizaciones del juego deben coincidir con tu edición.
 
 Trabajar con instrucciones de máquina no equivale a acceder al proyecto original del estudio.
 No distribuimos el código fuente de los desarrolladores del juego. El código traducido, las
@@ -1782,10 +1781,9 @@ paso
 Puedes colaborar de forma voluntaria informando de errores, corrigiendo traducciones,
 compartiendo el enlace del proyecto o probando el juego en distintos equipos.
 
-Si tienes acceso al repositorio privado, busca informes similares en GitHub Issues. Indica las
-versiones del lanzador y del juego, el ID del título, los pasos para reproducir el problema,
-el resultado esperado y el resultado real. No incluyas partidas guardadas, datos personales,
-claves ni archivos del juego.
+Busca primero informes similares en GitHub Issues. Indica las versiones del lanzador y del
+juego, el ID del título, los pasos para reproducir el problema y los resultados esperados y
+reales. No compartas partidas guardadas, datos personales, claves ni archivos del juego.
 
 Puedes apoyar al desarrollador en Boosty. La instalación, los ajustes y las actualizaciones
 son gratuitos. Apoyar el proyecto no te otorga derechos sobre el juego ni te autoriza a
@@ -2058,11 +2056,9 @@ permiso, para acceder al archivo no se puede exigir un pago, una suscripción pr
 donación obligatoria, una compra adicional ni la instalación de un gestor de descargas de
 pago. El apoyo al autor sigue siendo voluntario.
 
-Atribución. Indica en la página de descarga el nombre Reclassified, su autor VasyanVC, la
-versión y el enlace a la publicación original. Hasta que haya una versión pública, puedes
-enlazar al perfil del autor. Identifica los sitios de descarga independientes como tales y
-conserva los avisos de derechos de autor y de licencia. Alojar los archivos no implica el aval
-del autor.
+Atribución. Indica el nombre Reclassified, el autor VasyanVC y la versión. Enlaza la
+publicación original. Identifica los servidores de descarga independientes y conserva los
+avisos de derechos de autor y las licencias. Alojar un archivo no implica el aval del autor.
 
 El juego no está incluido. Este permiso no abarca el juego, sus parches, el firmware, las
 claves, los recursos extraídos ni las partidas guardadas de otros jugadores. No los incluyas

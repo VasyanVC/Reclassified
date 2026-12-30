@@ -23,7 +23,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 Use **Issues → New issue** for a missing explanation, incorrect compatibility entry or broken link. Please write in English. Search existing reports first.
 
 > [!CAUTION]
-> <picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub’s private vulnerability reporting form is unavailable while this repository is private. You can ask for a private contact channel without disclosing the issue. [Payment safety](SECURITY.md#payment-safety)
+> 🔒 For a security issue, ask the maintainer for a private channel first. Keep sensitive details out of public issues and discussions. [Payment safety](SECURITY.md#payment-safety)
 
 Link to the affected section, explain the problem, and suggest a correction. For compatibility questions, the title ID and game version are the only details we need to identify your edition. Do not upload game files, keys, firmware, profiles, screenshots containing personal information or unredacted logs.
 
@@ -99,7 +99,7 @@ If the repository name or category slugs change, update the links and the issue 
 
 [Report formats](docs/Community.md) · [Benchmark methodology](docs/Performance.md)
 
-Use the documentation form for text and link changes. The test form is for reproducible observations by testers with access to the named build. Public binaries are unavailable. Keep all personal and game data out of reports.
+Search <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a> for similar reports before opening a new one. Include the launcher and game versions, title ID, steps to reproduce the issue, and the expected and actual results. Keep saves, personal details, keys and game files private.
 
 ### Support on Boosty
 

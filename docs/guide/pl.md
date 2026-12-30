@@ -146,7 +146,7 @@
 
 ### Platformy i wymagania
 
-<p>Obecna wersja wewnętrzna działa w systemie <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Na każdym etapie będziemy poprawiać wydajność i stabilność oraz udoskonalać program uruchamiający i jego interfejs.</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 działa w systemie <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Na każdym etapie będziemy poprawiać wydajność, stabilność i interfejs programu.</p>
 
 <p>W pierwszym etapie planujemy tworzyć modyfikacje równolegle z wersjami na systemy <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux x86‑64 i <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android.</p>
 
@@ -154,7 +154,7 @@
 
 <p>Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony.</p>
 
-<p>Każda platforma wymaga osobnej wersji programu. Gdy pojawi się wydanie na daną platformę, sprawdź system operacyjny, architekturę i numer wersji w sekcji <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> repozytorium <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>.</p>
+<p>Na stronie <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> sprawdź, czy w sekcji Assets jest dostępny plik ZIP dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64. Archiwa Source code zawierają tylko pliki repozytorium.</p>
 
 <p>Te konfiguracje są przeznaczone do testów. Minimalne wymagania, liczba klatek na sekundę i daty wydania nie są jeszcze potwierdzone. Nie kupuj sprzętu wyłącznie na podstawie tych szacunków.</p>
 
@@ -1074,7 +1074,7 @@
 
 <p>Usługi innych firm. Zewnętrzne poradniki i strony projektu otwierają się w przeglądarce na Twoje żądanie. Witryna może otrzymać adres sieciowy i nagłówki techniczne żądania. Do tego połączenia mają zastosowanie zasady danej witryny. Te dane są niezależne od lokalnych statystyk walki.</p>
 
-<p>W menu profilu sprawdzisz wersję launchera. Bez źródła aktualizacji widoczna jest tylko zainstalowana wersja. Odnośnik <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> otwiera repozytorium projektu. Jeśli jest prywatne, zaloguj się na konto <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>, które ma do niego dostęp.</p>
+<p>W menu profilu zobaczysz zainstalowaną wersję <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Na stronie <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> sprawdzisz, czy dostępna jest nowsza wersja. Aktualizacje instaluje się ręcznie.</p>
 
 <sub>Powiązane tematy · <a href="#certyfikaty-podpisy-cyfrowe-i-weryfikacja-plików">Certyfikaty, podpisy cyfrowe i weryfikacja plików</a> · <a href="#publikowanie-poza-serwisem-github">Publikacja</a> · <a href="#dobrowolne-wsparcie-autora">Dobrowolne wsparcie autora</a> · <a href="#utrzymanie-projektu-i-jego-aktualizacje">Utrzymanie projektu i jego aktualizacje</a></sub>
 
@@ -1088,7 +1088,7 @@
 
 ### Zawartość projektu
 
-<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> to niekomercyjny projekt poświęcony jednej grze. Wewnętrzna wersja zawiera materiały do podglądu. Nie zawiera pełnej gry, aktualizacji, oprogramowania systemowego ani kluczy dostępu.</p>
+<p><a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> to niekomercyjny projekt poświęcony jednej grze. Program zawiera materiały poglądowe. Potrzebujesz własnej kopii gry i oryginalnego oprogramowania systemowego <a href="https://www.playstation.com/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> od <a href="https://www.sony.com/en/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>. Aktualizacja gry musi odpowiadać twojemu wydaniu.</p>
 
 <p>Praca z instrukcjami maszynowymi nie oznacza dostępu do oryginalnego kodu źródłowego studia. Nie rozpowszechniamy oryginalnego kodu źródłowego twórców gry. Prawa do przetłumaczonego kodu, obrazów, nagrań dźwiękowych i bibliotek zewnętrznych mogą należeć do różnych podmiotów. Każdy materiał wymaga osobnej podstawy prawnej do jego wykorzystania.</p>
 
@@ -1098,7 +1098,7 @@
 
 <p>Udział w projekcie jest dobrowolny. Możesz zgłosić błąd, zaproponować poprawkę tłumaczenia, udostępnić link do projektu lub pomóc w testach na innej konfiguracji sprzętowej.</p>
 
-<p>Jeśli masz dostęp do prywatnego repozytorium, poszukaj podobnych zgłoszeń w <a href="https://github.com/VasyanVC/Reclassified/issues">GitHub Issues</a>. Podaj wersje launchera i gry oraz identyfikator wydania. Opisz, jak odtworzyć błąd, jakiego wyniku oczekujesz i co się faktycznie dzieje. Nie dołączaj zapisów gry, danych osobowych, kluczy ani plików gry.</p>
+<p>Najpierw poszukaj podobnych zgłoszeń w <a href="https://github.com/VasyanVC/Reclassified/issues"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Issues</a>. Podaj wersje programu i gry, identyfikator tytułu, kroki pozwalające odtworzyć problem oraz oczekiwany i rzeczywisty wynik. Nie dołączaj zapisów gry, danych osobowych, kluczy ani plików gry.</p>
 
 <p>Możesz wesprzeć autora na <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Instalacja, ustawienia i aktualizacje są bezpłatne. Wsparcie nie daje praw do gry ani jej rozpowszechniania.</p>
 
@@ -1236,7 +1236,7 @@
 
 <p>Darmowy dostęp. Zapewnij bezpłatny dostęp do opisu i pliku do pobrania. Zgodnie z tym zezwoleniem nie wolno uzależniać dostępu do pliku od opłaty, subskrypcji premium, obowiązkowej darowizny, osobnego zakupu ani instalacji płatnego programu do pobierania. Wsparcie autora jest dobrowolne.</p>
 
-<p>Wskazanie autorstwa. Na stronie pobierania podaj nazwę <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>, autora <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, numer wersji i link do oryginalnego wydania. Do czasu publicznej premiery możesz podać link do profilu autora. Wyraźnie zaznacz, że prowadzisz niezależny serwer lustrzany, i zachowaj informacje o prawach autorskich oraz licencjach. Samo udostępnianie plików nie oznacza poparcia autora.</p>
+<p>Wskazanie autorstwa. Podaj nazwę <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>, autora <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> i wersję. Dodaj link do oryginalnego wydania. Oznacz niezależne serwery lustrzane i zachowaj informacje o prawach autorskich oraz licencjach. Samo udostępnienie pliku nie oznacza poparcia ze strony autora.</p>
 
 <p>Zakaz dołączania gry. Zezwolenie nie obejmuje gry, jej aktualizacji, oprogramowania systemowego, kluczy, wyodrębnionych zasobów ani zapisów gry innych osób. Nie dołączaj ich do archiwum, instalatora ani dodatkowego pliku do pobrania. Każdy użytkownik dostarcza własne, legalnie pozyskane pliki. Jeśli nie masz pewności co do zawartości pakietu, podaj tylko link do publikacji autora.</p>
 
