@@ -4,6 +4,24 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Список файлов и сборка</summary>
+
+В версии 0.0.2 можно добавить распакованную папку Reclassified в [RecompLauncher](https://recomplauncher.com/sdk) через Developer tools → Add a build. Выберите папку игры и при необходимости обновление 1.02 того же региона и официальное ПО PS Vita 3.74. В разделе «Подготовка игры» нажмите RecompLauncher и подтвердите выбор. Подготовьте шейдеры и нажмите «Играть».
+
+Для игры нужно официальное системное ПО. Если вы пропустили его выбор, добавьте его в Reclassified до запуска игры.
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
+Проверка в каталоге [RecompLauncher](https://recomplauncher.com/sdk) пока не подтверждена.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Связанные темы в справке лаунчера</strong></summary>
 

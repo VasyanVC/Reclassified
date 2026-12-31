@@ -1,0 +1,136 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Reclassified",
+  "repo": "VasyanVC/Reclassified",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Black Ops Declassified · PS Vita game folder",
+      "help": "Choose the decrypted base game folder containing eboot.bin and sce_sys. In Reclassified, open Game setup, choose RecompLauncher and confirm the files.",
+      "formats": [
+        {
+          "type": "folder"
+        }
+      ],
+      "check": {
+        "file": "eboot.bin",
+        "ids": [
+          "PCSB00232",
+          "PCSB00213",
+          "PCSE00097",
+          "PCSG00135"
+        ]
+      }
+    },
+    {
+      "id": "update",
+      "role": "update",
+      "optional": true,
+      "label": "Matching 1.02 update folder",
+      "help": "Use the same region as the base game. Leave this empty for version 1.00.",
+      "formats": [
+        {
+          "type": "folder"
+        }
+      ],
+      "check": {
+        "file": "sce_sys/param.sfo",
+        "ids": [
+          "PCSB00232",
+          "PCSB00213",
+          "PCSE00097",
+          "PCSG00135"
+        ]
+      }
+    },
+    {
+      "id": "system",
+      "role": "other",
+      "optional": true,
+      "label": "Official PS Vita system software 3.74",
+      "help": "Select an unmodified Sony PUP or a verified system folder. You can also set this up in Reclassified.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "pup"
+          ]
+        },
+        {
+          "type": "folder"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "Reclassified.exe"
+    ],
+    "opens": "launcher",
+    "args": [
+      "--rl-game={input:game}",
+      "--rl-update={input:update}",
+      "--rl-system={input:system}"
+    ]
+  },
+  "settings": [
+    {
+      "id": "menu_audio",
+      "label": "Launcher audio",
+      "help": "Mute the launcher for this session without changing in-game volume or the saved profile.",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Use profile settings",
+          "args": []
+        },
+        {
+          "label": "Mute launcher",
+          "args": [
+            "--rl-quiet-menu"
+          ]
+        }
+      ]
+    }
+  ],
+  "saves": [
+    "{data}/player",
+    "{data}/profiles"
+  ],
+  "folders": {
+    "default_player": [
+      {
+        "path": "{data}/player"
+      }
+    ],
+    "named_players": [
+      {
+        "path": "{data}/profiles"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "open_player",
+      "label": "Open default profile",
+      "open": "default_player"
+    },
+    {
+      "id": "open_profiles",
+      "label": "Open additional profiles",
+      "open": "named_players"
+    }
+  ],
+  "system": {
+    "windows": {
+      "version": "10",
+      "minimum": {
+        "ram": "8 GB",
+        "gpu": "Vulkan-capable graphics card"
+      }
+    },
+    "notes": "Windows x64. Tested with 16 GB of RAM. Use your own copy of the game and official PS Vita system software. For packaged game files, skip Easy Setup and use Game setup in Reclassified."
+  }
+}

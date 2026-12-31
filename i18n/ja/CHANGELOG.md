@@ -4,6 +4,23 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#テスト">📊 テスト</a></sub></p>
 
+**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
+🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+## 0.0.2 · RecompLauncher · ファイルとビルド手順
+
+SDK の引数を使ったローカルテストで、全 4 地域の選択、不正な入力の処理、プロフィールの分離、更新データ 1.02 を適用した PCSB00232 の起動を確認しました。カタログからのインストールは未検証です。
+
+バージョン 0.0.2 では、[RecompLauncher](https://recomplauncher.com/sdk) の Developer tools → Add a build から展開済みの Reclassified フォルダーを追加します。ゲームのフォルダーを選び、必要に応じて同じ地域のアップデート 1.02 と PS Vita の公式システムソフトウェア 3.74 を指定します。ゲームのセットアップで RecompLauncher を選択して確定し、シェーダーを準備してからプレイを選択します。
+
+プレイには公式システムソフトウェアが必要です。ここで指定しない場合は、ゲームの起動前に Reclassified で追加してください。
+
+直接起動すると `Data` に、[RecompLauncher](https://recomplauncher.com/sdk) から起動すると `recompdata` にデータが保存されます。プロフィールは自動的に移行されません。
+
+[RecompLauncher](https://recomplauncher.com/sdk) のカタログへの掲載は未確認です。
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
 ## 2026-12-31
 
 **新機能 · 0.0.1** · [リリース](https://github.com/VasyanVC/Reclassified/releases)
@@ -61,7 +78,7 @@ Windows のテスト機で、展開、ファイルの整合性、プロフィー
 | [バージョンの確認](docs/Installation.md#更新) | 応答が届かない状況を再現した後、次のリクエストは完了し、ランチャーにローカル版の状態が表示されました。サーバーからの応答は模擬したものです。このビルドには更新情報の取得先が設定されていません。 | 実際のリリースを対象にした更新確認の一連の動作 |
 | [リソース](docs/Performance.md#ランチャーのリソース使用量) | 同じ PC で CPU 使用率とプライベートメモリ使用量を比較し、最小化と復元のテストを繰り返しました。 | メモリ 8 GB の PC と長時間のセッションでの検証 |
 
-30 回の起動テストには、準備済みのローカルファイルと個別のテスト用プロフィールを使いました。インポートの検証には日本版の別のコピーと検証済みのシステムコンポーネントを使いました。ZIP と <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 ではファイルを圧縮せずに格納し、<picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z では圧縮しました。このリポジトリにはドキュメントとプロジェクト用の素材だけが含まれます。
+30 回の起動テストには、準備済みのローカルファイルと個別のテスト用プロフィールを使いました。インポートの検証には日本版の別のコピーと検証済みのシステムコンポーネントを使いました。ZIP と <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 ではファイルを圧縮せずに格納し、<picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z では圧縮しました。
 
 - **ファームウェアの確認** · ランチャーはインストール前に選択したファイルを再確認します。[システムソフトウェアの検証](docs/Installation.md#4-システムソフトウェアを設定する)には、<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP ファイルが必要です。対応目標は 3.74 以降ですが、現行版で使用できるのは 3.74 のみです。
 - <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon での性能 · [AC 電源接続時の再テスト](docs/Performance.md#ac-電源接続時の再テスト)では、結果にばらつきがありました。[別のミッション 7 のテスト](docs/Performance.md#ミッション-7-の測定結果の再現性)では、最後の 2 回を合わせた平均が 15.53 FPS でした。どちらも 60 FPS を維持できませんでした。
@@ -123,4 +140,4 @@ Windows のテスト機で、展開、ファイルの整合性、プロフィー
 - **トロフィー** — オフラインプレイ中に獲得したブロンズトロフィーの記録が再起動後も残ることを確認しました。
 - **練習** — スクリプトを使った 14 回のセッションで、検証対象の 8 つの効果のうち 7 つを確認できました。味方を保護する効果は確認できませんでした。
 
-リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 · [リリース](https://github.com/VasyanVC/Reclassified/releases)
+リポジトリのアーカイブにはソースコードとドキュメントが含まれます。実行可能なランチャーは [Releases](https://github.com/VasyanVC/Reclassified/releases) からダウンロードしてください。 · [リリース](https://github.com/VasyanVC/Reclassified/releases)

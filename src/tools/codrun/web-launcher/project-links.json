@@ -1,145 +1,569 @@
 {
-  "https://support.apple.com/en-us/111883": ["MacBook Air (M1, 2020)"],
-  "https://support.apple.com/en-sg/120282": ["macOS Sequoia 15"],
-  "https://developer.apple.com/metal/": ["Metal"],
-  "https://developer.apple.com/support/terms/": ["Apple Developer"],
-  "https://ubuntu.com/about/release-cycle": ["Ubuntu 24.04 LTS"],
-  "https://docs.mesa3d.org/": ["Mesa"],
-  "https://developer.nintendo.com/the-process": ["Nintendo Developer Portal"],
-  "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2": ["Windows 10 x64"],
-  "https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/": ["Статья 1270 ГК РФ","Article 1270 of the Russian Civil Code", "Art. 1270", "art. 1270", "ロシア民法第1270条"],
-  "https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/": ["статья 1280 ГК РФ","Статья 1280 ГК РФ","Article 1280", "Art. 1280", "art. 1280", "article 1280", "ロシア民法第1280条", "ロシア民法1280条", "第1280条"],
-  "https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/": ["Статья 1299 ГК РФ","Article 1299", "Art. 1299", "art. 1299", "article 1299", "ロシア民法第1299条", "1299条"],
-  "https://wiki.libsdl.org/SDL3/SDL_GamepadType": ["Gaming Station Controller","Play Box Controller","Portable Console Controller"],
-  "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_287-accessible1.pdf": ["Бернская конвенция", "Berne Convention", "Berner Übereinkunft", "Convention de Berne", "Convenio de Berna", "Convenzione di Berna", "Konwencja berneńska", "ベルヌ条約"],
-  "https://www.wipo.int/edocs/mdocs/diplconf/en/crnr_dc/crnr_dc_94.html": ["Договор ВОИС по авторскому праву", "WIPO Copyright Treaty", "WIPO-Urheberrechtsvertrag", "Traité de l'OMPI sur le droit d'auteur", "Tratado de la OMPI sobre Derecho de Autor", "trattato dell’OMPI sul diritto d’autore", "Traktat WIPO o prawie autorskim", "WIPO 著作権条約"],
-  "https://www.wto.org/ENGLISH/docs_e/legal_e/31bis_trips_04_e.htm": ["Соглашение ТРИПС", "TRIPS", "Accord sur les ADPIC"],
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024": ["Директивы 2009/24/EC", "Directive 2009/24/EC", "Richtlinie 2009/24/EG", "directive 2009/24/CE", "Directiva 2009/24/CE", "direttiva 2009/24/CE", "dyrektywy 2009/24/WE", "指令 2009/24/EC"],
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406": ["SAS Institute v. World Programming"],
-  "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A62012CJ0355": ["Nintendo v. PC Box"],
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159": ["Sony Computer Entertainment Europe v. Datel", "C‑159/23"],
-  "https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/": ["Sega v. Accolade"],
-  "https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/": ["Sony v. Connectix"],
-  "https://www.supremecourt.gov/opinions/20pdf/18-956_new_o7jp.pdf#page=5": ["Google v. Oracle America"],
-  "https://www.law.cornell.edu/uscode/text/17/1201": ["17 USC § 1201"],
-  "https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/": ["Lewis Galoob Toys v. Nintendo", "Game Genie"],
-  "https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/": ["Micro Star v. FormGen"],
-  "https://law.justia.com/cases/federal/appellate-courts/F2/975/832/163650/": ["Atari Games v. Nintendo"],
-  "https://law.justia.com/cases/federal/appellate-courts/F3/422/630/569453/": ["Davidson & Associates v. Jung"],
-  "https://curia.europa.eu/site/upload/docs/application/pdf/2012-07/cp120094en.pdf#page=1": ["UsedSoft v. Oracle"],
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62020CJ0013#page=13": ["Top System v. Belgian State"],
-  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393": ["BSA v. Ministerstvo kultury"],
-  "https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html": ["Jacobsen v. Katzer"],
-  "https://law.justia.com/cases/federal/appellate-courts/ca9/09-15932/09-15932-2011-02-25.html": ["MDY Industries v. Blizzard Entertainment"],
-  "https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2009cv06115/235418/61/": ["Tetris Holding v. Xio Interactive"],
-  "https://supreme.justia.com/cases/federal/us/510/569/case.pdf#page=1": ["Campbell v. Acuff-Rose Music"],
-  "https://www.supremecourt.gov/opinions/22pdf/21-869_87ad.pdf?os=vb_#page=7": ["Andy Warhol Foundation v. Goldsmith"],
-  "https://github.com/TheLostPantheon/nativ": ["Project Nativ"],
-  "https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md": ["THIRD_PARTY.md"],
-  "https://github.com/TheLostPantheon": ["TheLostPantheon"],
-  "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution": ["Microsoft Edge WebView2 Runtime", "WebView2 Runtime"],
-  "https://github.com/Zelda64Recomp/Zelda64Recomp": ["Zelda64Recomp"],
-  "https://github.com/N64Recomp/N64Recomp": ["N64Recomp"],
-  "https://github.com/Hedge-dev/UnleashedRecomp": ["UnleashedRecomp"],
-  "https://github.com/HarbourMasters/Shipwright": ["Ship of Harkinian"],
-  "https://github.com/OpenMW/openmw": ["OpenMW"],
-  "https://github.com/scummvm/scummvm": ["ScummVM"],
-  "https://github.com/hedge-dev/XenonRecomp": ["XenonRecomp"],
-  "https://github.com/hedge-dev/XenosRecomp": ["XenosRecomp"],
-  "https://github.com/RexGlue/rexglue-sdk": ["ReXGlue SDK", "ReXGlue"],
-  "https://github.com/andrewrk/jamulator": ["jamulator"],
-  "https://github.com/xenia-project/xenia": ["Xenia"],
-  "https://github.com/Vita3K/Vita3K": ["Vita3K"],
-  "https://github.com/VasyanVC/Reclassified/issues": ["GitHub Issues"],
-  "https://github.com/VasyanVC/Reclassified": ["Reclassified", "VasyanVC/Reclassified"],
-  "https://boosty.to/vasyanvc": ["Boosty", "ежемесячную подписку", "monthly subscription", "Monatsabo", "abonnement mensuel", "suscribirte cada mes", "abbonamento mensile", "miesięczną subskrypcję", "月額支援"],
-  "https://boosty.to/vasyanvc/donate": ["one-time donation", "one-time donations", "разовый донат", "разовых донатов", "разовые донаты", "einmalig spenden", "einmaligen Spenden", "einmalige Spenden", "don ponctuel", "dons ponctuels", "donación puntual", "donaciones puntuales", "donazione una tantum", "donazioni una tantum", "donazioni singole", "jednorazowej wpłaty", "jednorazowych wpłatach", "jednorazowe wpłaty", "1 回限りの寄付", "単発の寄付"],
-  "https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae": ["GitHub Gist"],
-  "https://zcode.z.ai/en": ["ZCode"],
-  "https://opencode.ai/docs/": ["OpenCode"],
-  "https://gpuopen.com/fidelityfx-super-resolution-3/": ["AMD FSR", "FSR 3.1.6", "3.1.6"],
-  "https://gpuopen.com/fidelityfx-superresolution-2/": ["FSR 2.3.4", "2.3.4"],
-  "https://www.playstation.com/en-us/support/hardware/psvita/system-software/": ["PSVUPDAT.PUP"],
-  "https://github.com/VasyanVC": ["VasyanVC"],
-  "https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified": ["Call of Duty®: Black Ops Declassified", "Call of Duty®", "Black Ops Declassified", "Call of Duty Black Ops", "Call of Duty"],
-  "https://investor.activision.com/news-releases/news-release-details/future-blacktm": ["Nihilistic Software"],
-  "https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies": ["Stratege", "stratege.ru"],
-  "https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/": ["PlayStationTrophies", "www.playstationtrophies.org"],
-  "https://openfontlicense.org/open-font-license-official-text/": ["SIL Open Font License 1.1", "SIL Open Font License"],
-  "https://www.7-zip.org/license.txt": ["unRAR", "Igor Pavlov", "License.txt"],
-  "https://github.com/sp00nznet/vitarecomp": ["VitaRecomp", "vitarecomp", "sp00nznet/vitarecomp"],
-  "https://github.com/zonehammer/conan-recomp": ["Conan Recompiled"],
-  "https://github.com/Outfitio/Outfit-Fonts": ["Outfit"],
-  "https://github.com/googlefonts/roboto-3-classic": ["Roboto Condensed"],
-  "https://github.com/libsdl-org/SDL": ["SDL3", "SDL"],
-  "https://github.com/iryoku/smaa": ["SMAA"],
-  "https://github.com/mstorsjo/llvm-mingw": ["llvm-mingw"],
-  "https://github.com/Thealexbarney/LibAtrac9": ["LibAtrac9"],
-  "https://github.com/vgmstream/vgmstream": ["vgmstream", "HE-VAG", "HE‑VAG"],
-  "https://github.com/FFmpeg/FFmpeg": ["FFmpeg"],
-  "https://docs.z.ai/guides/overview/overview": ["GLM"],
-  "https://z.ai/": ["Z.ai"],
-  "https://www.deepseek.com/": ["DeepSeek"],
-  "https://chatgpt.com/": ["ChatGPT"],
-  "https://openai.com/codex/": ["Codex"],
-  "https://openai.com/": ["OpenAI"],
-  "https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/": ["Sony Computer Entertainment Inc.", "DUALSHOCK", "PlayStation®", "PlayStation"],
-  "https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/": ["PlayStation® Vita", "PlayStation Vita", "PS Vita"],
-  "https://www.7-zip.org/": ["7-Zip", "7z.exe"],
-  "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025": ["Windows 10"],
-  "https://learn.microsoft.com/en-us/dotnet/core/install/windows": ["Microsoft .NET", ".NET 8", ".NET"],
-  "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode": ["Authenticode"],
-  "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/": ["DualSense"],
-  "https://sonyinteractive.com/en/": ["Sony Interactive Entertainment Inc.", "Sony Interactive Entertainment"],
-  "https://www.sony.com/en/": ["Sony Group Corporation", "Sony"],
-  "https://www.microsoft.com/": ["Microsoft"],
-  "https://www.microsoft.com/windows/": ["Windows®", "Windows"],
-  "https://www.microsoft.com/windows/windows-11": ["Windows 11"],
-  "https://www.microsoft.com/microsoft-365": ["Microsoft 365"],
-  "https://www.microsoft.com/edge": ["Microsoft Edge"],
-  "https://developer.microsoft.com/microsoft-edge/webview2/": ["Microsoft Edge WebView2", "WebView2"],
-  "https://www.xbox.com/": ["Xbox", "Xbox 360"],
-  "https://www.nintendo.com/": ["Nintendo"],
-  "https://www.nintendo.com/us/gaming-systems/switch/": ["Nintendo Switch", "Joy-Con"],
-  "https://www.activision.com/": ["Activision Publishing, Inc.", "Activision Publishing", "Activision"],
-  "https://www.blizzard.com/": ["Blizzard"],
-  "https://www.vivendi.com/": ["Vivendi"],
-  "https://github.com/": ["GitHub", "GitHub, Inc."],
-  "https://docs.github.com/en/rest": ["api.github.com"],
-  "https://www.vulkan.org/": ["Vulkan®", "Vulkan"],
-  "https://www.khronos.org/": ["The Khronos Group Inc.", "The Khronos Group"],
-  "https://www.khronos.org/spirv/": ["SPIR-V"],
-  "https://gpuopen.com/fidelityfx-cas/": ["AMD FidelityFX", "CAS"],
-  "https://www.arm.com/": ["ARM", "Arm"],
-  "https://www.python.org/": ["Python", "Python 3.14"],
-  "https://learn.microsoft.com/powershell/": ["PowerShell"],
-  "https://llvm.org/": ["LLVM"],
-  "https://clang.llvm.org/": ["Clang"],
-  "https://learn.microsoft.com/en-us/dotnet/csharp/": ["C#"],
-  "https://learn.microsoft.com/dotnet/desktop/winforms/": ["Windows Forms"],
-  "https://developer.mozilla.org/en-US/docs/Web/HTML": ["HTML"],
-  "https://developer.mozilla.org/en-US/docs/Web/CSS": ["CSS"],
-  "https://developer.mozilla.org/en-US/docs/Web/JavaScript": ["JavaScript"],
-  "https://vitasdk.org/": ["VitaSDK"],
-  "https://www.zlib.net/": ["zlib"],
-  "https://fonts.google.com/specimen/Onest": ["Onest"],
-  "https://learn.microsoft.com/en-us/typography/font-list/consolas": ["Consolas"],
-  "https://learn.microsoft.com/en-us/typography/font-list/segoe-ui": ["Segoe UI"],
-  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html": ["GNU LGPL"],
-  "https://opensource.org/license/mit": ["MIT"],
-  "https://opensource.org/license/isc": ["ISC"],
-  "https://opensource.org/license/bsd-3-clause": ["BSD 3-Clause"],
-  "https://www.apache.org/licenses/LICENSE-2.0": ["Apache 2.0"],
-  "https://github.com/nothings/stb": ["stb_image", "stb_image_write"],
-  "https://github.com/libffi/libffi": ["libffi"],
-  "https://www.rarlab.com/": ["RAR"],
-  "https://www.7-zip.org/7z.html": ["7z"],
-  "https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5": ["ZIP"],
-  "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS": ["HTTPS"],
-  "https://csrc.nist.gov/pubs/fips/180-4/upd1/final": ["SHA-256"],
-  "https://choosealicense.com/licenses/gpl-2.0/": ["GNU GPL v2", "GNU GPL версии 2", "GNU GPL version 2", "GNU GPL"],
-  "https://github.com/VasyanVC/Reclassified/releases": ["GitHub Releases"],
-  "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository": ["лицензирование репозитория", "repository licensing", "Lizenz des Repositorys", "licence du dépôt", "licencia del repositorio", "licenza del repository", "licencję repozytorium", "リポジトリのライセンス"],
-  "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity": ["проверка целостности GitHub", "GitHub release verification", "GitHubs Versionsprüfung", "vérification des versions de GitHub", "verificación de versiones de GitHub", "verifica dei rilasci di GitHub", "weryfikację w serwisie GitHub", "GitHub の検証機能"],
-  "https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/": ["Lexmark International v. Static Control Components"]
+  "https://support.apple.com/en-us/111883": [
+    "MacBook Air (M1, 2020)"
+  ],
+  "https://support.apple.com/en-sg/120282": [
+    "macOS Sequoia 15"
+  ],
+  "https://developer.apple.com/metal/": [
+    "Metal"
+  ],
+  "https://developer.apple.com/support/terms/": [
+    "Apple Developer"
+  ],
+  "https://ubuntu.com/about/release-cycle": [
+    "Ubuntu 24.04 LTS"
+  ],
+  "https://docs.mesa3d.org/": [
+    "Mesa"
+  ],
+  "https://developer.nintendo.com/the-process": [
+    "Nintendo Developer Portal"
+  ],
+  "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22H2": [
+    "Windows 10 x64"
+  ],
+  "https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/": [
+    "Статья 1270 ГК РФ",
+    "Article 1270 of the Russian Civil Code",
+    "Art. 1270",
+    "art. 1270",
+    "ロシア民法第1270条"
+  ],
+  "https://www.consultant.ru/document/cons_doc_LAW_64629/3cbc9e0590122df6ade6baf1d39f9ee34411c24a/": [
+    "статья 1280 ГК РФ",
+    "Статья 1280 ГК РФ",
+    "Article 1280",
+    "Art. 1280",
+    "art. 1280",
+    "article 1280",
+    "ロシア民法第1280条",
+    "ロシア民法1280条",
+    "第1280条"
+  ],
+  "https://www.consultant.ru/document/cons_doc_LAW_64629/b308f637fbec133fdf6e9aa889f9f06620285695/": [
+    "Статья 1299 ГК РФ",
+    "Article 1299",
+    "Art. 1299",
+    "art. 1299",
+    "article 1299",
+    "ロシア民法第1299条",
+    "1299条"
+  ],
+  "https://wiki.libsdl.org/SDL3/SDL_GamepadType": [
+    "Gaming Station Controller",
+    "Play Box Controller",
+    "Portable Console Controller"
+  ],
+  "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_287-accessible1.pdf": [
+    "Бернская конвенция",
+    "Berne Convention",
+    "Berner Übereinkunft",
+    "Convention de Berne",
+    "Convenio de Berna",
+    "Convenzione di Berna",
+    "Konwencja berneńska",
+    "ベルヌ条約"
+  ],
+  "https://www.wipo.int/edocs/mdocs/diplconf/en/crnr_dc/crnr_dc_94.html": [
+    "Договор ВОИС по авторскому праву",
+    "WIPO Copyright Treaty",
+    "WIPO-Urheberrechtsvertrag",
+    "Traité de l'OMPI sur le droit d'auteur",
+    "Tratado de la OMPI sobre Derecho de Autor",
+    "trattato dell’OMPI sul diritto d’autore",
+    "Traktat WIPO o prawie autorskim",
+    "WIPO 著作権条約"
+  ],
+  "https://www.wto.org/ENGLISH/docs_e/legal_e/31bis_trips_04_e.htm": [
+    "Соглашение ТРИПС",
+    "TRIPS",
+    "Accord sur les ADPIC"
+  ],
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0024": [
+    "Директивы 2009/24/EC",
+    "Directive 2009/24/EC",
+    "Richtlinie 2009/24/EG",
+    "directive 2009/24/CE",
+    "Directiva 2009/24/CE",
+    "direttiva 2009/24/CE",
+    "dyrektywy 2009/24/WE",
+    "指令 2009/24/EC"
+  ],
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62010CJ0406": [
+    "SAS Institute v. World Programming"
+  ],
+  "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A62012CJ0355": [
+    "Nintendo v. PC Box"
+  ],
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0159": [
+    "Sony Computer Entertainment Europe v. Datel",
+    "C‑159/23"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F2/977/1510/305345/": [
+    "Sega v. Accolade"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F3/203/596/474793/": [
+    "Sony v. Connectix"
+  ],
+  "https://www.supremecourt.gov/opinions/20pdf/18-956_new_o7jp.pdf#page=5": [
+    "Google v. Oracle America"
+  ],
+  "https://www.law.cornell.edu/uscode/text/17/1201": [
+    "17 USC § 1201"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F2/964/965/341457/": [
+    "Lewis Galoob Toys v. Nintendo",
+    "Game Genie"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F3/154/1107/625110/": [
+    "Micro Star v. FormGen"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F2/975/832/163650/": [
+    "Atari Games v. Nintendo"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F3/422/630/569453/": [
+    "Davidson & Associates v. Jung"
+  ],
+  "https://curia.europa.eu/site/upload/docs/application/pdf/2012-07/cp120094en.pdf#page=1": [
+    "UsedSoft v. Oracle"
+  ],
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62020CJ0013#page=13": [
+    "Top System v. Belgian State"
+  ],
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62009CJ0393": [
+    "BSA v. Ministerstvo kultury"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/cafc/08-1001/08-1001-2011-03-27.html": [
+    "Jacobsen v. Katzer"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/ca9/09-15932/09-15932-2011-02-25.html": [
+    "MDY Industries v. Blizzard Entertainment"
+  ],
+  "https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/3%3A2009cv06115/235418/61/": [
+    "Tetris Holding v. Xio Interactive"
+  ],
+  "https://supreme.justia.com/cases/federal/us/510/569/case.pdf#page=1": [
+    "Campbell v. Acuff-Rose Music"
+  ],
+  "https://www.supremecourt.gov/opinions/22pdf/21-869_87ad.pdf?os=vb_#page=7": [
+    "Andy Warhol Foundation v. Goldsmith"
+  ],
+  "https://github.com/TheLostPantheon/nativ": [
+    "Project Nativ"
+  ],
+  "https://github.com/TheLostPantheon/nativ/blob/main/THIRD_PARTY.md": [
+    "THIRD_PARTY.md"
+  ],
+  "https://github.com/TheLostPantheon": [
+    "TheLostPantheon"
+  ],
+  "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution": [
+    "Microsoft Edge WebView2 Runtime",
+    "WebView2 Runtime"
+  ],
+  "https://github.com/Zelda64Recomp/Zelda64Recomp": [
+    "Zelda64Recomp"
+  ],
+  "https://github.com/N64Recomp/N64Recomp": [
+    "N64Recomp"
+  ],
+  "https://github.com/Hedge-dev/UnleashedRecomp": [
+    "UnleashedRecomp"
+  ],
+  "https://github.com/HarbourMasters/Shipwright": [
+    "Ship of Harkinian"
+  ],
+  "https://github.com/OpenMW/openmw": [
+    "OpenMW"
+  ],
+  "https://github.com/scummvm/scummvm": [
+    "ScummVM"
+  ],
+  "https://github.com/hedge-dev/XenonRecomp": [
+    "XenonRecomp"
+  ],
+  "https://github.com/hedge-dev/XenosRecomp": [
+    "XenosRecomp"
+  ],
+  "https://github.com/RexGlue/rexglue-sdk": [
+    "ReXGlue SDK",
+    "ReXGlue"
+  ],
+  "https://github.com/andrewrk/jamulator": [
+    "jamulator"
+  ],
+  "https://github.com/xenia-project/xenia": [
+    "Xenia"
+  ],
+  "https://github.com/Vita3K/Vita3K": [
+    "Vita3K"
+  ],
+  "https://github.com/VasyanVC/Reclassified/issues": [
+    "GitHub Issues"
+  ],
+  "https://github.com/VasyanVC/Reclassified": [
+    "Reclassified",
+    "VasyanVC/Reclassified"
+  ],
+  "https://boosty.to/vasyanvc": [
+    "Boosty",
+    "ежемесячную подписку",
+    "monthly subscription",
+    "Monatsabo",
+    "abonnement mensuel",
+    "suscribirte cada mes",
+    "abbonamento mensile",
+    "miesięczną subskrypcję",
+    "月額支援"
+  ],
+  "https://boosty.to/vasyanvc/donate": [
+    "one-time donation",
+    "one-time donations",
+    "разовый донат",
+    "разовых донатов",
+    "разовые донаты",
+    "einmalig spenden",
+    "einmaligen Spenden",
+    "einmalige Spenden",
+    "don ponctuel",
+    "dons ponctuels",
+    "donación puntual",
+    "donaciones puntuales",
+    "donazione una tantum",
+    "donazioni una tantum",
+    "donazioni singole",
+    "jednorazowej wpłaty",
+    "jednorazowych wpłatach",
+    "jednorazowe wpłaty",
+    "1 回限りの寄付",
+    "単発の寄付"
+  ],
+  "https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae": [
+    "GitHub Gist"
+  ],
+  "https://zcode.z.ai/en": [
+    "ZCode"
+  ],
+  "https://opencode.ai/docs/": [
+    "OpenCode"
+  ],
+  "https://gpuopen.com/fidelityfx-super-resolution-3/": [
+    "AMD FSR",
+    "FSR 3.1.6",
+    "3.1.6"
+  ],
+  "https://gpuopen.com/fidelityfx-superresolution-2/": [
+    "FSR 2.3.4",
+    "2.3.4"
+  ],
+  "https://www.playstation.com/en-us/support/hardware/psvita/system-software/": [
+    "PSVUPDAT.PUP"
+  ],
+  "https://github.com/VasyanVC": [
+    "VasyanVC"
+  ],
+  "https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified": [
+    "Call of Duty®: Black Ops Declassified",
+    "Call of Duty®",
+    "Black Ops Declassified",
+    "Call of Duty Black Ops",
+    "Call of Duty"
+  ],
+  "https://investor.activision.com/news-releases/news-release-details/future-blacktm": [
+    "Nihilistic Software"
+  ],
+  "https://stratege.ru/vita/games/call_of_duty_black_ops_declassified/trophies": [
+    "Stratege",
+    "stratege.ru"
+  ],
+  "https://www.playstationtrophies.org/game/call-of-duty-black-ops-declassified/guide/": [
+    "PlayStationTrophies",
+    "www.playstationtrophies.org"
+  ],
+  "https://openfontlicense.org/open-font-license-official-text/": [
+    "SIL Open Font License 1.1",
+    "SIL Open Font License"
+  ],
+  "https://www.7-zip.org/license.txt": [
+    "unRAR",
+    "Igor Pavlov",
+    "License.txt"
+  ],
+  "https://github.com/sp00nznet/vitarecomp": [
+    "VitaRecomp",
+    "vitarecomp",
+    "sp00nznet/vitarecomp"
+  ],
+  "https://github.com/zonehammer/conan-recomp": [
+    "Conan Recompiled"
+  ],
+  "https://github.com/Outfitio/Outfit-Fonts": [
+    "Outfit"
+  ],
+  "https://github.com/googlefonts/roboto-3-classic": [
+    "Roboto Condensed"
+  ],
+  "https://github.com/libsdl-org/SDL": [
+    "SDL3",
+    "SDL"
+  ],
+  "https://github.com/iryoku/smaa": [
+    "SMAA"
+  ],
+  "https://github.com/mstorsjo/llvm-mingw": [
+    "llvm-mingw"
+  ],
+  "https://github.com/Thealexbarney/LibAtrac9": [
+    "LibAtrac9"
+  ],
+  "https://github.com/vgmstream/vgmstream": [
+    "vgmstream",
+    "HE-VAG",
+    "HE‑VAG"
+  ],
+  "https://github.com/FFmpeg/FFmpeg": [
+    "FFmpeg"
+  ],
+  "https://docs.z.ai/guides/overview/overview": [
+    "GLM"
+  ],
+  "https://z.ai/": [
+    "Z.ai"
+  ],
+  "https://www.deepseek.com/": [
+    "DeepSeek"
+  ],
+  "https://chatgpt.com/": [
+    "ChatGPT"
+  ],
+  "https://openai.com/codex/": [
+    "Codex"
+  ],
+  "https://openai.com/": [
+    "OpenAI"
+  ],
+  "https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/": [
+    "Sony Computer Entertainment Inc.",
+    "DUALSHOCK",
+    "PlayStation®",
+    "PlayStation"
+  ],
+  "https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/": [
+    "PlayStation® Vita",
+    "PlayStation Vita",
+    "PS Vita"
+  ],
+  "https://www.7-zip.org/": [
+    "7-Zip",
+    "7z.exe"
+  ],
+  "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025": [
+    "Windows 10"
+  ],
+  "https://learn.microsoft.com/en-us/dotnet/core/install/windows": [
+    "Microsoft .NET",
+    ".NET 8",
+    ".NET"
+  ],
+  "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/authenticode": [
+    "Authenticode"
+  ],
+  "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/": [
+    "DualSense"
+  ],
+  "https://sonyinteractive.com/en/": [
+    "Sony Interactive Entertainment Inc.",
+    "Sony Interactive Entertainment"
+  ],
+  "https://www.sony.com/en/": [
+    "Sony Group Corporation",
+    "Sony"
+  ],
+  "https://www.microsoft.com/": [
+    "Microsoft"
+  ],
+  "https://www.microsoft.com/windows/": [
+    "Windows®",
+    "Windows"
+  ],
+  "https://www.microsoft.com/windows/windows-11": [
+    "Windows 11"
+  ],
+  "https://www.microsoft.com/microsoft-365": [
+    "Microsoft 365"
+  ],
+  "https://www.microsoft.com/edge": [
+    "Microsoft Edge"
+  ],
+  "https://developer.microsoft.com/microsoft-edge/webview2/": [
+    "Microsoft Edge WebView2",
+    "WebView2"
+  ],
+  "https://www.xbox.com/": [
+    "Xbox",
+    "Xbox 360"
+  ],
+  "https://www.nintendo.com/": [
+    "Nintendo"
+  ],
+  "https://www.nintendo.com/us/gaming-systems/switch/": [
+    "Nintendo Switch",
+    "Joy-Con"
+  ],
+  "https://www.activision.com/": [
+    "Activision Publishing, Inc.",
+    "Activision Publishing",
+    "Activision"
+  ],
+  "https://www.blizzard.com/": [
+    "Blizzard"
+  ],
+  "https://www.vivendi.com/": [
+    "Vivendi"
+  ],
+  "https://github.com/": [
+    "GitHub",
+    "GitHub, Inc."
+  ],
+  "https://docs.github.com/en/rest": [
+    "api.github.com"
+  ],
+  "https://www.vulkan.org/": [
+    "Vulkan®",
+    "Vulkan"
+  ],
+  "https://www.khronos.org/": [
+    "The Khronos Group Inc.",
+    "The Khronos Group"
+  ],
+  "https://www.khronos.org/spirv/": [
+    "SPIR-V"
+  ],
+  "https://gpuopen.com/fidelityfx-cas/": [
+    "AMD FidelityFX",
+    "CAS"
+  ],
+  "https://www.arm.com/": [
+    "ARM",
+    "Arm"
+  ],
+  "https://www.python.org/": [
+    "Python",
+    "Python 3.14"
+  ],
+  "https://learn.microsoft.com/powershell/": [
+    "PowerShell"
+  ],
+  "https://llvm.org/": [
+    "LLVM"
+  ],
+  "https://clang.llvm.org/": [
+    "Clang"
+  ],
+  "https://learn.microsoft.com/en-us/dotnet/csharp/": [
+    "C#"
+  ],
+  "https://learn.microsoft.com/dotnet/desktop/winforms/": [
+    "Windows Forms"
+  ],
+  "https://developer.mozilla.org/en-US/docs/Web/HTML": [
+    "HTML"
+  ],
+  "https://developer.mozilla.org/en-US/docs/Web/CSS": [
+    "CSS"
+  ],
+  "https://developer.mozilla.org/en-US/docs/Web/JavaScript": [
+    "JavaScript"
+  ],
+  "https://vitasdk.org/": [
+    "VitaSDK"
+  ],
+  "https://www.zlib.net/": [
+    "zlib"
+  ],
+  "https://fonts.google.com/specimen/Onest": [
+    "Onest"
+  ],
+  "https://learn.microsoft.com/en-us/typography/font-list/consolas": [
+    "Consolas"
+  ],
+  "https://learn.microsoft.com/en-us/typography/font-list/segoe-ui": [
+    "Segoe UI"
+  ],
+  "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html": [
+    "GNU LGPL"
+  ],
+  "https://opensource.org/license/mit": [
+    "MIT"
+  ],
+  "https://opensource.org/license/isc": [
+    "ISC"
+  ],
+  "https://opensource.org/license/bsd-3-clause": [
+    "BSD 3-Clause"
+  ],
+  "https://www.apache.org/licenses/LICENSE-2.0": [
+    "Apache 2.0"
+  ],
+  "https://github.com/nothings/stb": [
+    "stb_image",
+    "stb_image_write"
+  ],
+  "https://github.com/libffi/libffi": [
+    "libffi"
+  ],
+  "https://www.rarlab.com/": [
+    "RAR"
+  ],
+  "https://www.7-zip.org/7z.html": [
+    "7z"
+  ],
+  "https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5": [
+    "ZIP"
+  ],
+  "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS": [
+    "HTTPS"
+  ],
+  "https://csrc.nist.gov/pubs/fips/180-4/upd1/final": [
+    "SHA-256"
+  ],
+  "https://choosealicense.com/licenses/gpl-2.0/": [
+    "GNU GPL v2",
+    "GNU GPL версии 2",
+    "GNU GPL version 2",
+    "GNU GPL"
+  ],
+  "https://github.com/VasyanVC/Reclassified/releases": [
+    "GitHub Releases"
+  ],
+  "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository": [
+    "лицензирование репозитория",
+    "repository licensing",
+    "Lizenz des Repositorys",
+    "licence du dépôt",
+    "licencia del repositorio",
+    "licenza del repository",
+    "licencję repozytorium",
+    "リポジトリのライセンス"
+  ],
+  "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity": [
+    "проверка целостности GitHub",
+    "GitHub release verification",
+    "GitHubs Versionsprüfung",
+    "vérification des versions de GitHub",
+    "verificación de versiones de GitHub",
+    "verifica dei rilasci di GitHub",
+    "weryfikację w serwisie GitHub",
+    "GitHub の検証機能"
+  ],
+  "https://law.justia.com/cases/federal/appellate-courts/F3/387/522/532493/": [
+    "Lexmark International v. Static Control Components"
+  ],
+  "https://github.com/VasyanVC/Reclassified/tree/main/src": [
+    "Reclassified source"
+  ],
+  "https://recomplauncher.com/sdk": [
+    "RecompLauncher"
+  ]
 }

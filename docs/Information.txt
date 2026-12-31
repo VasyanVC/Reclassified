@@ -1,5 +1,5 @@
 RECLASSIFIED  /  LAUNCHER INFORMATION
-English edition · Reclassified 0.0.1 · Windows x64
+English edition · Reclassified 0.0.1 · Windows x64  |  Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.
 
 This searchable edition follows Information in the launcher. See Information.md for the
 illustrated guides and ROADMAP.md for development plans. For the original component licenses,
@@ -2593,3 +2593,17 @@ https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-71
 
 zlib
 https://www.zlib.net/
+
+0.0.2  /  RecompLauncher  /  Source and build instructions
+
+The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
+To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
+
+In 0.0.2, add the extracted Reclassified folder to RecompLauncher under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+Direct launches use Data. RecompLauncher uses recompdata. Profiles do not transfer automatically between them.
+A RecompLauncher catalog listing has yet to be confirmed.
+
+Original Reclassified code and documentation automation are licensed under GPL-3.0-only. Third-party components retain their own licenses. This grants no rights to the game, firmware, artwork or trademarks.
+https://github.com/VasyanVC/Reclassified/blob/main/src/BUILD.txt
+https://recomplauncher.com/sdk

@@ -4,6 +4,23 @@
 
 <p align="center"><sub><a href="README.md#primi-passi"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tutte le guide</a> › <a href="docs/README.md#test">📊 Test</a></sub></p>
 
+**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
+🛠️ [Codice sorgente e compilazione](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+## 0.0.2 · RecompLauncher · File e istruzioni di compilazione
+
+I test locali con i parametri dell’SDK hanno riguardato la scelta di tutte e quattro le regioni, i dati non validi, la separazione dei profili e l’avvio di PCSB00232 con l’aggiornamento 1.02. L’installazione dal catalogo non è stata verificata.
+
+Nella versione 0.0.2 aggiungi la cartella Reclassified estratta a [RecompLauncher](https://recomplauncher.com/sdk) tramite Developer tools → Add a build. Scegli la cartella del gioco e, se necessario, l’aggiornamento 1.02 della stessa regione e il software di sistema ufficiale 3.74 per PS Vita. Nella configurazione del gioco seleziona RecompLauncher e conferma. Prepara gli shader e seleziona Gioca.
+
+Per giocare serve il software di sistema ufficiale. Se salti questo passaggio, aggiungilo in Reclassified prima di avviare il gioco.
+
+L’avvio diretto usa `Data`, mentre [RecompLauncher](https://recomplauncher.com/sdk) usa `recompdata`. I profili non vengono trasferiti automaticamente.
+
+L’inserimento nel catalogo di [RecompLauncher](https://recomplauncher.com/sdk) è ancora da confermare.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
 ## 2026-12-31
 
 **Novità · 0.0.1** · [Versioni](https://github.com/VasyanVC/Reclassified/releases)
@@ -61,7 +78,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 | [Verifica della versione](docs/Installation.md#aggiornamenti) | Dopo la perdita simulata di una risposta, la richiesta successiva è andata a buon fine e il launcher ha mostrato lo stato della versione locale. Le risposte del server erano simulate. Questa build non ha una fonte di aggiornamenti. | Verifica dell’intera procedura di aggiornamento con una versione realmente pubblicata |
 | [Risorse](docs/Performance.md#uso-delle-risorse-del-launcher) | Sono stati confrontati l’uso della CPU e la memoria privata sullo stesso PC ed è stata ripetuta la prova di riduzione a icona e ripristino della finestra. | Un PC con 8 GB di RAM e sessioni più lunghe |
 
-Le 30 prove di avvio hanno usato file locali già preparati e profili di prova separati. Per le prove di importazione sono stati usati una copia separata dell’edizione giapponese e componenti di sistema già verificati. Gli archivi ZIP e <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 contenevano file non compressi, quelli <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z file compressi. Il repository contiene solo documentazione e risorse del progetto.
+Le 30 prove di avvio hanno usato file locali già preparati e profili di prova separati. Per le prove di importazione sono stati usati una copia separata dell’edizione giapponese e componenti di sistema già verificati. Gli archivi ZIP e <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 contenevano file non compressi, quelli <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z file compressi.
 
 - **Verifiche del firmware** · Il launcher [ricontrolla il file selezionato](docs/Installation.md#4-configura-il-software-di-sistema) prima dell’installazione. Per verificare il software di sistema serve un file PUP ufficiale di <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modificato. L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74.
 - Prestazioni su <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · Le [nuove prove con alimentazione da rete](docs/Performance.md#nuovi-test-con-alimentazione-da-rete) hanno dato risultati contrastanti. In un [test separato della missione 7](docs/Performance.md#ripetibilità-dei-risultati-della-missione-7) la media delle due prove finali è stata di 15,53 FPS. Nessuna delle due ha mantenuto i 60 FPS.
@@ -123,4 +140,4 @@ Le 30 prove di avvio hanno usato file locali già preparati e profili di prova s
 - **Trofei** — è stata confermata la presenza dopo il riavvio di un trofeo di bronzo ottenuto giocando offline.
 - **Allenamento** — in 14 sessioni automatizzate sono stati riscontrati sette degli otto effetti provati. La protezione degli alleati non è stata confermata.
 
-Lo ZIP del repository contiene solo guide e file di supporto. Controlla la sezione Releases per sapere se il launcher portatile è disponibile. · [Versioni](https://github.com/VasyanVC/Reclassified/releases)
+L’archivio del repository contiene il codice sorgente e la documentazione. Scarica il launcher pronto all’uso da [Releases](https://github.com/VasyanVC/Reclassified/releases). · [Versioni](https://github.com/VasyanVC/Reclassified/releases)

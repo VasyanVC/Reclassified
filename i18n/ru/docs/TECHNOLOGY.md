@@ -4,6 +4,32 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Список файлов и сборка</summary>
+
+В локальных тестах проверены выбор всех четырёх регионов, обработка ошибок, разделение профилей и запуск PCSB00232 с обновлением 1.02. Использовались параметры SDK. Установка через каталог не проверялась.
+
+Исходники лаунчера, рекомпилятора и среды выполнения доступны в src. Для полной сборки нужны отдельные зависимости и локальные файлы. Игра, прошивка и ключи в репозиторий не входят.
+
+Для локальной сборки предварительной версии 0.0.2 нужен и исходный ZIP версии 0.0.1 для Windows. Из него берутся ресурсы и готовые исполняемые модули.
+
+В версии 0.0.2 можно добавить распакованную папку Reclassified в [RecompLauncher](https://recomplauncher.com/sdk) через Developer tools → Add a build. Выберите папку игры и при необходимости обновление 1.02 того же региона и официальное ПО PS Vita 3.74. В разделе «Подготовка игры» нажмите RecompLauncher и подтвердите выбор. Подготовьте шейдеры и нажмите «Играть».
+
+Для игры нужно официальное системное ПО. Если вы пропустили его выбор, добавьте его в Reclassified до запуска игры.
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
+Проверка в каталоге [RecompLauncher](https://recomplauncher.com/sdk) пока не подтверждена.
+
+Собственный код Reclassified и средства автоматизации документации распространяются под [GPL-3.0-only](../../../LICENSE). У сторонних компонентов свои лицензии. Права на игру, прошивку, иллюстрации и товарные знаки не передаются.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Связанные темы в справке лаунчера</strong></summary>
 
@@ -33,7 +59,7 @@
 | <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Сценарии сборки и проверки для разработчика. |
 | Markdown · YAML | Текст руководств, настройки <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, формы обращений и шаблоны обсуждений. |
 
-> ℹ️ Раздел [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) показывает состав файлов основной ветки. В этом репозитории опубликованы документация, скрипты и настройки <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Код внутри ZIP из раздела Releases в эту статистику не входит.
+> ℹ️ Раздел [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) показывает состав файлов основной ветки. Исходники лаунчера, рекомпилятора и среды выполнения доступны в src. Для полной сборки нужны отдельные зависимости и локальные файлы. Игра, прошивка и ключи в репозиторий не входят. Код внутри ZIP из раздела Releases в эту статистику не входит.
 
 ## Схема запуска
 
@@ -83,7 +109,7 @@ flowchart TD
 | --- | --- |
 | Что такое статический рекомпилятор? | Это [инструмент <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ), который преобразует инструкции процессора PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita в код на C. |
 | Что такое <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно. |
-| Можно ли скомпилировать игру из этого репозитория? | В репозитории есть только документация и материалы проекта. Исполняемого файла и комплекта для сборки из исходного кода здесь нет. |
+| Можно ли скомпилировать игру из этого репозитория? | Для локальной сборки предварительной версии 0.0.2 нужен и исходный ZIP версии 0.0.1 для Windows. Из него берутся ресурсы и готовые исполняемые модули. |
 
 <details><summary>🔎 Пример · Что меняется при установке обновления игры?</summary>
 

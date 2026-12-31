@@ -1,8 +1,33 @@
-# Feedback zur Dokumentation
+# An Reclassified mitwirken
 
 <table align="center"><thead><tr><th colspan="8" align="center">🌐 Sprache auswählen</th></tr></thead><tbody><tr><td align="center" valign="top" width="77"><a href="../ru/CONTRIBUTING.md"><img src="../../docs/marks/ru.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Русский&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../../CONTRIBUTING.md"><img src="../../docs/marks/gb.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;English&nbsp;</a></td><td align="center" valign="top" width="77"><a href="CONTRIBUTING.md"><img src="../../docs/marks/de.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;✅<br>&nbsp;Deutsch&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../fr/CONTRIBUTING.md"><img src="../../docs/marks/fr.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Français&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../es/CONTRIBUTING.md"><img src="../../docs/marks/es.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Español&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../it/CONTRIBUTING.md"><img src="../../docs/marks/it.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Italiano&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../pl/CONTRIBUTING.md"><img src="../../docs/marks/pl.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;Polski&nbsp;</a></td><td align="center" valign="top" width="77"><a href="../ja/CONTRIBUTING.md"><img src="../../docs/marks/jp.svg" width="21" height="14" align="absmiddle" alt=""/>&nbsp;⬜<br>&nbsp;日&#8288;本&#8288;語&nbsp;</a></td></tr></tbody></table>
 
 <p align="center"><sub><a href="README.md#erste-schritte"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="docs/README.md#projektreferenz">🛠️ Mitwirken</a></sub></p>
+
+**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
+🛠️ [Quellcode und Build-Anleitung](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+## 0.0.2 · RecompLauncher · Dateien und Build-Schritte
+
+Lokal wurden mit SDK-Parametern die Auswahl aller vier Regionen, ungültige Eingaben, getrennte Profile und der Start von PCSB00232 mit Update 1.02 getestet. Die Installation über den Katalog wurde noch nicht getestet.
+
+Beschreibe die Änderung, die betroffene Version, die Schritte zum Reproduzieren und die Testergebnisse. Lass generierte Dateien, Profile, Zugangsdaten und Spieldaten aus dem Patch heraus.
+
+Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src. Ein vollständiger Build benötigt weitere Abhängigkeiten und lokale Dateien. Spiel, Firmware und Schlüssel sind nicht enthalten.
+
+Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
+
+Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+
+Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+
+Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+
+Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
+
+Der eigene Code von Reclassified und die Automatisierung der Dokumentation stehen unter [GPL-3.0-only](../../LICENSE). Für Fremdkomponenten gelten eigene Lizenzen. Rechte am Spiel, an Firmware, Grafiken oder Marken werden nicht eingeräumt.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
 
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Passende Themen im Launcher</strong></summary>

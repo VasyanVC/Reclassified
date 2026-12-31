@@ -404,7 +404,8 @@ internal sealed partial class Shell : Form
             UpdateContentScale();
             var ownerView = web;
             var view = ownerView.CoreWebView2;
-            if (test || Environment.GetEnvironmentVariable("RECOMP_VOLUME") == "0")
+            if (test || Environment.GetEnvironmentVariable("RECOMP_VOLUME") == "0" ||
+                (ManagedByRL && Environment.GetEnvironmentVariable("ATIV_RL_QUIET_MENU") == "1"))
                 view.IsMuted = true;
             view.Settings.AreDevToolsEnabled = test;
             view.Settings.AreDefaultContextMenusEnabled = false;
@@ -676,7 +677,7 @@ internal sealed partial class Shell : Form
             case "setup-pick": return await ChooseSource(value, uiLocale);
             case "setup-discard": DiscardSources(); return null;
             case "setup-download-firmware": return await DownloadFirmware();
-            case "setup-commit": return await InstallSources(value, expectedProfile);
+            case "setup-commit": return await ReportBuildProgress(()=>InstallSources(value, expectedProfile));
             case "close": return null;
             case "hud-presets-save":
                 await SaveProfileHudPresets(value);

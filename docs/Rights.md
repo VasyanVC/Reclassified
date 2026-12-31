@@ -4,6 +4,9 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#project-reference">🧩 Project reference</a></sub></p>
 
+**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
+🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
 <details>
 <summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>
 
@@ -20,7 +23,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 | Material | Where to check the terms |
 | --- | --- |
-| ⚙️ Documentation tools | [Repository license](#repository-license) · <picture><img src="marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
+| ⚙️ [src](../src/BUILD.txt) · Documentation tools | [Repository license](#repository-license) · <picture><img src="marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
 | 🧩 <picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ | [Upstream licensing statement](https://github.com/TheLostPantheon/nativ#readme) · <picture><img src="marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL version 2 or later for covered code. Check [third-party notices](Notices.md) separately. |
 | 🎮 Game, updates, and firmware | The repository grants no rights to these materials. [Check what you need for setup](Installation.md#requirements). |
 | 🖼️ Artwork, branding, and guide text | The automation license does not cover these materials. Check the rights and permissions for each item before reuse. |
@@ -29,10 +32,10 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 | Material | Where it belongs | Before sharing |
 | --- | --- | --- |
-| Repository ZIP | Documentation, project branding, notices, templates and documentation checks | Review ownership and terms for each item you plan to reuse. |
+| Repository ZIP | The repository archive contains source and documentation. Download the ready-to-run launcher from [Releases](https://github.com/VasyanVC/Reclassified/releases). | Review ownership and terms for each item you plan to reuse. |
 | Original game, updates and <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software | Use your own legally purchased copy and [official, unmodified <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software](Installation.md#4-set-up-system-software). The target is 3.74 or later. This build accepts 3.74 only. | Keep these files, keys and personal backups out of public reports and downloads. |
 | Working copies and shader caches | Local preparation and testing | Exclude working directories from contributions. |
-| Windows x64 · 0.0.1 · December 31, 2026 | [Releases](https://github.com/VasyanVC/Reclassified/releases) | The repository ZIP contains guides and support files only. Check Releases for the portable launcher. |
+| Windows x64 · 0.0.1 · December 31, 2026 | [Releases](https://github.com/VasyanVC/Reclassified/releases) | The repository archive contains source and documentation. Download the ready-to-run launcher from [Releases](https://github.com/VasyanVC/Reclassified/releases). |
 | Third-party components | Governed by their own notices | Check the version and license of the component actually used, including modifications. |
 
 ## Code and assets
@@ -43,11 +46,11 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ### Repository license
 
-The [<picture><img src="marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU General Public License, version 3 only](../LICENSE) (<picture><img src="marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPDX `GPL-3.0-only`) applies to <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified’s original documentation automation in `.github/*.py` and `.github/workflows/*.yml`. This includes the documentation checks, setup checklist generator, benchmark comparison and label tools. <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub’s language statistics do not determine license coverage.
+Original Reclassified code and documentation automation are licensed under [GPL-3.0-only](../LICENSE). Third-party components retain their own licenses. This grants no rights to the game, firmware, artwork or trademarks. [src/NOTICE.txt](../src/NOTICE.txt)
 
 You may run and modify these tools privately. When distributing covered copies, retain the notices and license, identify modifications and follow <picture><img src="marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPLv3’s corresponding source requirements. The license permits commercial use.
 
-This grant excludes guide text, data tables, form templates, logos, cover art and third-party material. It does not license the game, firmware, launcher or port. Third-party components and actions retain their own terms. See the [component notices](Notices.md).
+This grant excludes guide text, data tables, form templates, logos, cover art and third-party material. Third-party components and actions retain their own terms. See the [component notices](Notices.md).
 
 🔐 **Who updates the list** · Permission to use the code does not grant write access to the official supporter list. [<picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Official list · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
 

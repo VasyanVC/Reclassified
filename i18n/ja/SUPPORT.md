@@ -4,6 +4,24 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#トラブルシューティング">🛟 トラブルシューティング</a></sub></p>
 
+**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
+🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · ファイルとビルド手順</summary>
+
+バージョン 0.0.2 では、[RecompLauncher](https://recomplauncher.com/sdk) の Developer tools → Add a build から展開済みの Reclassified フォルダーを追加します。ゲームのフォルダーを選び、必要に応じて同じ地域のアップデート 1.02 と PS Vita の公式システムソフトウェア 3.74 を指定します。ゲームのセットアップで RecompLauncher を選択して確定し、シェーダーを準備してからプレイを選択します。
+
+プレイには公式システムソフトウェアが必要です。ここで指定しない場合は、ゲームの起動前に Reclassified で追加してください。
+
+直接起動すると `Data` に、[RecompLauncher](https://recomplauncher.com/sdk) から起動すると `recompdata` にデータが保存されます。プロフィールは自動的に移行されません。
+
+[RecompLauncher](https://recomplauncher.com/sdk) のカタログへの掲載は未確認です。
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
 

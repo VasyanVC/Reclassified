@@ -4,6 +4,32 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
+**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
+🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Pliki i etapy kompilacji</summary>
+
+W testach lokalnych z parametrami SDK sprawdzono wybór wszystkich czterech regionów, obsługę błędnych danych, rozdzielenie profili i uruchomienie PCSB00232 z aktualizacją 1.02. Nie sprawdzono instalacji z katalogu.
+
+W folderze src znajduje się kod programu uruchamiającego, rekompilatora i środowiska wykonawczego. Pełna kompilacja wymaga dodatkowych zależności i plików lokalnych. Repozytorium nie zawiera gry, oprogramowania systemowego ani kluczy.
+
+Do zbudowania wersji testowej 0.0.2 potrzebne jest także oryginalne archiwum ZIP wersji 0.0.1 dla Windows. Zawiera ono zasoby i skompilowane pliki wykonywalne.
+
+W wersji 0.0.2 dodaj rozpakowany folder Reclassified do programu [RecompLauncher](https://recomplauncher.com/sdk) za pomocą opcji Developer tools → Add a build. Wybierz folder gry oraz opcjonalnie aktualizację 1.02 z tego samego regionu i oficjalne oprogramowanie systemu PS Vita 3.74. W ustawieniach instalacji gry wybierz RecompLauncher i potwierdź wybór. Przygotuj shadery i wybierz opcję Graj.
+
+Do gry jest wymagane oficjalne oprogramowanie systemowe. Jeśli pominiesz ten krok, dodaj je w Reclassified przed uruchomieniem gry.
+
+Przy bezpośrednim uruchomieniu dane trafiają do folderu `Data`, a w [RecompLauncher](https://recomplauncher.com/sdk) do `recompdata`. Profile nie są przenoszone automatycznie.
+
+Obecność w katalogu [RecompLauncher](https://recomplauncher.com/sdk) nie została jeszcze potwierdzona.
+
+Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją są udostępniane na licencji [GPL-3.0-only](../../../LICENSE). Składniki innych autorów zachowują własne licencje. Nie są przyznawane prawa do gry, oprogramowania systemowego, ilustracji ani znaków towarowych.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
 
@@ -33,7 +59,7 @@ Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatyczni
 | <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Skrypty do kompilacji i testów używane podczas prac nad projektem. |
 | Markdown · YAML | Poradniki, przepływy pracy <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, formularze zgłoszeń i szablony dyskusji. |
 
-> ℹ️ Sekcja [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) uwzględnia pliki z gałęzi domyślnej. W tym repozytorium znajdują się dokumentacja, skrypty i konfiguracja <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Kod z archiwum ZIP dołączonego do wydania nie wlicza się do tych statystyk.
+> ℹ️ Sekcja [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) uwzględnia pliki z gałęzi domyślnej. W folderze src znajduje się kod programu uruchamiającego, rekompilatora i środowiska wykonawczego. Pełna kompilacja wymaga dodatkowych zależności i plików lokalnych. Repozytorium nie zawiera gry, oprogramowania systemowego ani kluczy. Kod z archiwum ZIP dołączonego do wydania nie wlicza się do tych statystyk.
 
 ## Schemat uruchamiania gry
 
@@ -83,7 +109,7 @@ Po wymianie karty graficznej lub aktualizacji sterownika sprawdź, czy shadery s
 | --- | --- |
 | Czym jest rekompilator statyczny? | To [narzędzie <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ), które przekształca instrukcje procesora PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita w kod w języku C. |
 | Czym jest <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified? | Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatycznie wybiera odpowiedni, gotowy plik wykonywalny dla systemu <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Nie musisz kompilować kodu gry na swoim komputerze. |
-| Czy mogę skompilować grę z plików w tym repozytorium? | Repozytorium zawiera wyłącznie dokumentację i materiały projektu. Nie ma w nim pliku wykonywalnego ani zestawu plików potrzebnych do samodzielnej kompilacji gry. |
+| Czy mogę skompilować grę z plików w tym repozytorium? | Do zbudowania wersji testowej 0.0.2 potrzebne jest także oryginalne archiwum ZIP wersji 0.0.1 dla Windows. Zawiera ono zasoby i skompilowane pliki wykonywalne. |
 
 <details><summary>🔎 Przykład · Co się zmienia po zainstalowaniu aktualizacji gry?</summary>
 

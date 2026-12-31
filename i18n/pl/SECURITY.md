@@ -4,6 +4,11 @@
 
 <p align="center"><sub><a href="README.md#pierwsze-kroki"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="docs/README.md#materiały-o-projekcie">🔒 Bezpieczeństwo</a></sub></p>
 
+**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
+🛠️ [Kod źródłowy i kompilacja](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+Przy bezpośrednim uruchomieniu dane trafiają do folderu `Data`, a w [RecompLauncher](https://recomplauncher.com/sdk) do `recompdata`. Profile nie są przenoszone automatycznie.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
 
@@ -16,7 +21,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · 31 grudnia 2026 r. · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Wydania](https://github.com/VasyanVC/Reclassified/releases)
 
-Archiwum ZIP repozytorium zawiera tylko poradniki i pliki pomocnicze. Dostępność przenośnej wersji programu sprawdzisz w sekcji Releases.
+Archiwum repozytorium zawiera kod źródłowy i dokumentację. Gotowy program uruchamiający pobierzesz z sekcji [Releases](https://github.com/VasyanVC/Reclassified/releases).
 
 ## Co uwzględnić
 

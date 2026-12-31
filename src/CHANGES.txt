@@ -1,5 +1,5 @@
-Reclassified 0.0.1 reference • VasyanVC • 2026-12-31
-Original desktop, package tools and UI files live outside
+Reclassified 0.0.2 • VasyanVC • 2026-12-31
+Original desktop, SDK integration, package tools and UI files live outside
 port/nativ. The list below covers the exported Nativ fork relative to
 b18dd32b0e3f6b136826acf3520ce40f4d414f7b. Unchanged upstream files are omitted.
 * modified file (including notice conversions and placeholder artwork)

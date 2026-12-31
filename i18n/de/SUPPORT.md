@@ -4,6 +4,24 @@
 
 <p align="center"><sub><a href="README.md#erste-schritte"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="docs/README.md#fehlerbehebung">🛟 Fehlerbehebung</a></sub></p>
 
+**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
+🛠️ [Quellcode und Build-Anleitung](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Dateien und Build-Schritte</summary>
+
+Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+
+Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+
+Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+
+Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Passende Themen im Launcher</strong></summary>
 

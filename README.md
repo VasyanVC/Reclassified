@@ -8,6 +8,28 @@
 
 <p align="center"><sub><a href="#support-on-boosty">Support on <picture><img src="docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> · <a href="#what-changes-on-pc">🛠️&nbsp;What changes on PC</a> · <a href="#what-works-now">✅&nbsp;What works now</a> · <a href="#compatibility">🖥️&nbsp;Compatibility</a><br><a href="#development-roadmap">🗺️&nbsp;Development roadmap</a> · <a href="#start-here">🚀&nbsp;Start here</a> · <a href="#about-the-project">ℹ️&nbsp;About the project</a></sub></p>
 
+**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
+🛠️ [Source and build instructions](src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Files and build steps</summary>
+
+The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
+
+To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
+
+In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+
+The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+
+Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+
+A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
+
+📄 [recomplauncher.json](src/recomplauncher.json) · [src/NOTICE.txt](src/NOTICE.txt)
+
+</details>
+
 ## Support on Boosty
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/support-card-mobile.svg"><img src="docs/support-card.svg" width="100%" alt="Support Reclassified · Subscribe monthly or make a one-time donation · Your nickname on the launcher’s supporter board · boosty.to/vasyanvc"></picture></a></p>

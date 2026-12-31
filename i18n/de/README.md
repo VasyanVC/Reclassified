@@ -8,6 +8,28 @@
 
 <p align="center"><sub><a href="#unterstützung-auf-boosty">Unterstützung auf <picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> · <a href="#neuerungen-auf-dem-pc">🛠️&nbsp;Neuerungen auf dem PC</a> · <a href="#was-bereits-funktioniert">✅&nbsp;Was bereits funktioniert</a> · <a href="#kompatibilität">🖥️&nbsp;Kompatibilität</a><br><a href="#entwicklungsplan">🗺️&nbsp;Entwicklungsplan</a> · <a href="#erste-schritte">🚀&nbsp;Erste Schritte</a> · <a href="#über-das-projekt">ℹ️&nbsp;Über das Projekt</a></sub></p>
 
+**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
+🛠️ [Quellcode und Build-Anleitung](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Dateien und Build-Schritte</summary>
+
+Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src. Ein vollständiger Build benötigt weitere Abhängigkeiten und lokale Dateien. Spiel, Firmware und Schlüssel sind nicht enthalten.
+
+Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
+
+Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+
+Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+
+Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+
+Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 ## Unterstützung auf Boosty
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/support-card-mobile.svg"><img src="docs/support-card.svg" width="100%" alt="Reclassified unterstützen · Monatsabo oder einmalige Spende · Dein Spitzname auf der Ehrentafel im Launcher · boosty.to/vasyanvc"></picture></a></p>

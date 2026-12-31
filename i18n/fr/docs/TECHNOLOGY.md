@@ -4,6 +4,32 @@
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#documentation-de-référence">🧩 Documentation de référence</a></sub></p>
 
+**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
+🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Fichiers et étapes de compilation</summary>
+
+Les tests locaux avec les paramètres du SDK ont couvert les quatre régions, les entrées incorrectes, la séparation des profils et le lancement de PCSB00232 avec la mise à jour 1.02. L’installation depuis le catalogue reste à tester.
+
+Le dossier src contient les sources du lanceur, du recompilateur et de l’environnement d’exécution. Une compilation complète nécessite d’autres dépendances et des fichiers locaux. Le jeu, le micrologiciel et les clés sont exclus du dépôt.
+
+Pour compiler la préversion 0.0.2, il faut aussi le ZIP Windows d’origine de la version 0.0.1. Il fournit les ressources et les exécutables précompilés.
+
+Dans la version 0.0.2, ajoutez le dossier Reclassified décompressé à [RecompLauncher](https://recomplauncher.com/sdk) via Developer tools → Add a build. Sélectionnez le dossier du jeu et, si nécessaire, la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita. Dans la configuration du jeu, choisissez RecompLauncher et confirmez. Préparez les shaders et sélectionnez Jouer.
+
+Le logiciel système officiel est indispensable pour jouer. Si vous ignorez cette étape, ajoutez-le dans Reclassified avant de lancer le jeu.
+
+Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+
+L’ajout au catalogue de [RecompLauncher](https://recomplauncher.com/sdk) reste à confirmer.
+
+Le code original de Reclassified et les outils d’automatisation de la documentation sont sous licence [GPL-3.0-only](../../../LICENSE). Les composants tiers conservent leurs licences. Aucun droit n’est accordé sur le jeu, le micrologiciel, les illustrations ou les marques.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
 
@@ -33,7 +59,7 @@ Le lanceur détecte la région et la version de votre exemplaire du jeu et séle
 | <picture><img src="../../../docs/marks/powershell.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PowerShell | Scripts de compilation et de test destinés au développement. |
 | Markdown · YAML | Guides, workflows <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Actions, formulaires de signalement et modèles de discussion. |
 
-> ℹ️ La rubrique [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) tient compte des fichiers de la branche par défaut. Ce dépôt contient la documentation, les scripts et la configuration de <picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Le code inclus dans le ZIP joint à la version publiée est exclu de ces statistiques.
+> ℹ️ La rubrique [Languages](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-repository-languages) tient compte des fichiers de la branche par défaut. Le dossier src contient les sources du lanceur, du recompilateur et de l’environnement d’exécution. Une compilation complète nécessite d’autres dépendances et des fichiers locaux. Le jeu, le micrologiciel et les clés sont exclus du dépôt. Le code inclus dans le ZIP joint à la version publiée est exclu de ces statistiques.
 
 ## Schéma de lancement
 
@@ -83,7 +109,7 @@ Après avoir changé de carte graphique ou mis à jour son pilote, vérifiez que
 | --- | --- |
 | Qu’est-ce que le recompilateur statique ? | C’est l’[outil de <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ](https://github.com/TheLostPantheon/nativ) qui traduit en C les instructions du processeur de la <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita. |
 | Qu’est-ce que <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified ? | Le lanceur détecte la région et la version de votre exemplaire du jeu et sélectionne automatiquement l’exécutable <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> correspondant, déjà compilé. Votre PC n’a pas à compiler le code du jeu. |
-| Puis-je compiler le jeu à partir de ce dépôt ? | Le dépôt contient uniquement la documentation et les ressources du projet. Il ne comprend ni l’exécutable ni les outils et sources nécessaires pour compiler le jeu. |
+| Puis-je compiler le jeu à partir de ce dépôt ? | Pour compiler la préversion 0.0.2, il faut aussi le ZIP Windows d’origine de la version 0.0.1. Il fournit les ressources et les exécutables précompilés. |
 
 <details><summary>🔎 Exemple concret · Que change l’installation d’une mise à jour du jeu ?</summary>
 

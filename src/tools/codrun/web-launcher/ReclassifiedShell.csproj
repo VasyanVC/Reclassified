@@ -8,7 +8,7 @@
     <ApplicationIcon>../../../port/nativ/assets/brand/reclassified-app.ico</ApplicationIcon>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <AssemblyName>LauncherShell</AssemblyName>
-    <Version>0.0.1</Version>
+    <Version>0.0.2</Version>
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="../../../port/nativ/assets/brand/png/reclassified-titlebar.png" LogicalName="Reclassified.TitlebarLogo" />

@@ -4,6 +4,30 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › ℹ️&nbsp;Информация</sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Список файлов и сборка</summary>
+
+Исходники лаунчера, рекомпилятора и среды выполнения доступны в src. Для полной сборки нужны отдельные зависимости и локальные файлы. Игра, прошивка и ключи в репозиторий не входят.
+
+Для локальной сборки предварительной версии 0.0.2 нужен и исходный ZIP версии 0.0.1 для Windows. Из него берутся ресурсы и готовые исполняемые модули.
+
+В версии 0.0.2 можно добавить распакованную папку Reclassified в [RecompLauncher](https://recomplauncher.com/sdk) через Developer tools → Add a build. Выберите папку игры и при необходимости обновление 1.02 того же региона и официальное ПО PS Vita 3.74. В разделе «Подготовка игры» нажмите RecompLauncher и подтвердите выбор. Подготовьте шейдеры и нажмите «Играть».
+
+Для игры нужно официальное системное ПО. Если вы пропустили его выбор, добавьте его в Reclassified до запуска игры.
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
+Проверка в каталоге [RecompLauncher](https://recomplauncher.com/sdk) пока не подтверждена.
+
+Собственный код Reclassified и средства автоматизации документации распространяются под [GPL-3.0-only](../../../LICENSE). У сторонних компонентов свои лицензии. Права на игру, прошивку, иллюстрации и товарные знаки не передаются.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 📚 [Полное руководство](../../../docs/guide/ru.md)
 
 **Версия 0.0.1** · [Что нового на ПК](../../../docs/guide/ru.md#чем-версия-для-пк-отличается-от-оригинала-на-ps-vita) · [Какой ZIP скачать](../../../docs/guide/ru.md#выпуски-исходный-код-и-сторонние-лаунчеры) · [Проверка SHA-256](../../../docs/guide/ru.md#сертификаты-цифровая-подпись-и-проверка-файлов)

@@ -4,6 +4,28 @@
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#premier-lancement">🎮 Premier lancement</a></sub></p>
 
+**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
+🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Fichiers et étapes de compilation</summary>
+
+Le dossier src contient les sources du lanceur, du recompilateur et de l’environnement d’exécution. Une compilation complète nécessite d’autres dépendances et des fichiers locaux. Le jeu, le micrologiciel et les clés sont exclus du dépôt.
+
+Pour compiler la préversion 0.0.2, il faut aussi le ZIP Windows d’origine de la version 0.0.1. Il fournit les ressources et les exécutables précompilés.
+
+Dans la version 0.0.2, ajoutez le dossier Reclassified décompressé à [RecompLauncher](https://recomplauncher.com/sdk) via Developer tools → Add a build. Sélectionnez le dossier du jeu et, si nécessaire, la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita. Dans la configuration du jeu, choisissez RecompLauncher et confirmez. Préparez les shaders et sélectionnez Jouer.
+
+Le logiciel système officiel est indispensable pour jouer. Si vous ignorez cette étape, ajoutez-le dans Reclassified avant de lancer le jeu.
+
+Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+
+L’ajout au catalogue de [RecompLauncher](https://recomplauncher.com/sdk) reste à confirmer.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
 
@@ -354,7 +376,7 @@ Première différence constatée
 
 <p><a href="PLAYER.md#musique-du-menu">Musique du menu</a>. Sur l’écran d’accueil, sélectionnez le disque pour mettre la lecture en pause ou la reprendre. Si le morceau ne se charge pas, sélectionnez à nouveau le disque pour réessayer. Pour changer de position, faites glisser la souris ou le doigt sur la forme d’onde. Au clavier, une fois le bouton du disque sélectionné, appuyez sur <kbd>Tab</kbd> pour atteindre la barre de lecture. Utilisez les flèches gauche et droite pour reculer ou avancer d’une seconde à la fois. À la manette, sélectionnez la barre de lecture, appuyez sur « Confirmer », puis sur la gauche ou la droite de la croix directionnelle. Appuyez sur « Confirmer » ou « Retour » pour terminer.</p>
 
-<p><strong>Liens et disponibilité.</strong> En bas de l’écran d’accueil, le code QR de gauche ouvre <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Le mur des soutiens renvoie à <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. En haut de la rubrique « Informations », les trois codes QR ouvrent le <a href="https://github.com/VasyanVC">profil <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub de <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> et <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. L’archive ZIP du dépôt contient la documentation et les ressources d’assistance. Elle ne contient aucune version jouable. Les modifications et Native Sync ne sont pas encore disponibles. Le menu affiche actuellement le nom « Native Sync ». La <a href="ROADMAP.md#ordre-des-portages">feuille de route</a> prévoit l’intégration de Vita Sync.</p>
+<p><strong>Liens et disponibilité.</strong> En bas de l’écran d’accueil, le code QR de gauche ouvre <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Le mur des soutiens renvoie à <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. En haut de la rubrique « Informations », les trois codes QR ouvrent le <a href="https://github.com/VasyanVC">profil <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub de <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> et <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. L’archive du dépôt contient le code source et la documentation. Téléchargez le lanceur prêt à l’emploi dans Releases. Les modifications et Native Sync ne sont pas encore disponibles. Le menu affiche actuellement le nom « Native Sync ». La <a href="ROADMAP.md#ordre-des-portages">feuille de route</a> prévoit l’intégration de Vita Sync.</p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Abonnement mensuel ↗](https://boosty.to/vasyanvc) · [₽ Don ponctuel ↗](https://boosty.to/vasyanvc/donate) · [Comment soutenir le projet](Projects.md#comment-soutenir-le-projet)
 </details>

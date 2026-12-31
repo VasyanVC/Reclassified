@@ -4,6 +4,9 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#プロジェクト資料">🧩 プロジェクト資料</a></sub></p>
 
+**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
+🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
 
@@ -20,7 +23,7 @@
 
 | 対象 | 利用条件の確認先 |
 | --- | --- |
-| ⚙️ ドキュメント用ツール | [リポジトリのライセンス](#リポジトリのライセンス) · <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
+| ⚙️ [src](../../../src/BUILD.txt) · ドキュメント用ツール | [リポジトリのライセンス](#リポジトリのライセンス) · <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
 | 🧩 <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ | [開発元のライセンス表記](https://github.com/TheLostPantheon/nativ#readme) · 対象コードには <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL バージョン 2 以降が適用されます。[第三者の権利表記](Notices.md)は別途確認してください。 |
 | 🎮 ゲーム、更新データ、ファームウェア | このリポジトリはこれらに関する権利を付与しません。[セットアップに必要なものを確認](Installation.md#動作環境)してください。 |
 | 🖼️ 画像素材、ブランド素材、ガイド本文 | 自動化ツールのライセンスはこれらの素材には適用されません。再利用する前に、項目ごとの権利と許諾範囲を確認してください。 |
@@ -29,10 +32,10 @@
 
 | 対象 | 用途・保管先 | 共有する前に |
 | --- | --- | --- |
-| リポジトリの ZIP | ドキュメント、プロジェクトのブランド素材、権利表記、テンプレート、ドキュメントの検証ツール | 再利用する項目ごとに権利者と利用条件を確認します。 |
+| リポジトリの ZIP | リポジトリのアーカイブにはソースコードとドキュメントが含まれます。実行可能なランチャーは [Releases](https://github.com/VasyanVC/Reclassified/releases) からダウンロードしてください。 | 再利用する項目ごとに権利者と利用条件を確認します。 |
 | 原作ゲーム、更新データ、<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のシステムソフトウェア | ご自身で正規に購入したゲームと、[改変されていない <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita の公式システムソフトウェア](Installation.md#4-システムソフトウェアを設定する)を使用してください。3.74 以降への対応を目指していますが、このビルドで使用できるのは 3.74 のみです。 | これらのファイル、キー、個人用バックアップを公開の報告やダウンロード用の配布物に含めないでください。 |
 | 作業コピーとシェーダーキャッシュ | 手元での準備とテスト | 変更を提出するときは作業用フォルダーを含めないでください。 |
-| Windows x64 · 0.0.1 · 2026年12月31日 | [リリース](https://github.com/VasyanVC/Reclassified/releases) | リポジトリの ZIP に含まれるのはガイドと補助ファイルのみです。ポータブル版ランチャーの配布状況は「Releases」で確認してください。 |
+| Windows x64 · 0.0.1 · 2026年12月31日 | [リリース](https://github.com/VasyanVC/Reclassified/releases) | リポジトリのアーカイブにはソースコードとドキュメントが含まれます。実行可能なランチャーは [Releases](https://github.com/VasyanVC/Reclassified/releases) からダウンロードしてください。 |
 | サードパーティのコンポーネント | 各コンポーネントの権利表記に従います | 変更箇所も含め、実際に使用したコンポーネントのバージョンとライセンスを確認してください。 |
 
 ## コードと素材
@@ -43,11 +46,11 @@
 
 ### リポジトリのライセンス
 
-[<picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU General Public License バージョン 3 のみ](../../../LICENSE)（<picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPDX `GPL-3.0-only`）が、<picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified 独自のドキュメント自動化ツール（`.github/*.py` および `.github/workflows/*.yml`）に適用されます。対象にはドキュメントの検証、セットアップ用チェックリストの生成、ベンチマークの比較、ラベル管理の各ツールが含まれます。<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の言語別統計でライセンスの適用範囲が決まるわけではありません。
+Reclassified 独自のコードとドキュメントの自動化ツールには [GPL-3.0-only](../../../LICENSE) が適用されます。第三者のコンポーネントにはそれぞれのライセンスが適用されます。ゲーム、システムソフトウェア、画像、商標に関する権利は付与されません。 [src/NOTICE.txt](../../../src/NOTICE.txt)
 
 これらのツールは私的に実行・改変できます。対象物の複製を配布するときは、権利表記とライセンスを維持し、変更点を明記して、対応するソースコードに関する <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPLv3 の要件に従ってください。このライセンスは商用利用を認めています。
 
-この許諾の対象にガイド本文、データ表、フォームのテンプレート、ロゴ、カバー画像、第三者の素材は含まれません。ゲーム、ファームウェア、ランチャー、移植版の利用を許諾するものでもありません。第三者のコンポーネントやアクションには、それぞれの利用条件が適用されます。[各コンポーネントの権利表記](Notices.md)を参照してください。
+この許諾の対象にガイド本文、データ表、フォームのテンプレート、ロゴ、カバー画像、第三者の素材は含まれません。第三者のコンポーネントやアクションには、それぞれの利用条件が適用されます。[各コンポーネントの権利表記](Notices.md)を参照してください。
 
 🔐 **一覧の更新権限** · コードの使用許可には、公式の支援者一覧を編集する権限は含まれません。 [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;公式の一覧 · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
 

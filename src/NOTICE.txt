@@ -1,4 +1,4 @@
-Reclassified 0.0.1 desktop source reference, 31 December 2026
+Reclassified 0.0.2 development source, 31 December 2026
 Copyright (C) 2026 VasyanVC for original contributions.
 SPDX-License-Identifier: GPL-3.0-only
 

@@ -16,6 +16,12 @@ internal sealed partial class Shell
 
     private async Task<object?> ReleaseAction(string action)
     {
+        if (ManagedByRL)
+        {
+            if (action == "release-open") throw new InvalidOperationException("RecompLauncher");
+            return new { installed = typeof(Shell).Assembly.GetName().Version!.ToString(3), available = (string?)null, notes = "", installedNotes = "",
+                status = "managed", hasInputs = !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ATIV_RL_GAME")) };
+        }
         if (action == "release-open")
         {
             if (availableReleasePage is null || availableReleasePage.Scheme != "https" || availableReleasePage.Host != "github.com")

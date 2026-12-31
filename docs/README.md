@@ -4,8 +4,30 @@
 
 <p align="center"><sub><a href="../README.md"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Guides</sub></p>
 
+**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
+🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Files and build steps</summary>
+
+The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
+
+To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
+
+In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+
+The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+
+Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+
+A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
+
+📄 [recomplauncher.json](../src/recomplauncher.json) · [src/NOTICE.txt](../src/NOTICE.txt)
+
+</details>
+
 > [!NOTE]
-> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026.** You can set up a profile without the game. Play stays locked until you prepare your own copy, system software and shaders. · [Releases](https://github.com/VasyanVC/Reclassified/releases) · [Getting started](Installation.md)<br>The repository ZIP contains guides and support files only. Check Releases for the portable launcher.
+> **<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1, the first release for <a href="https://www.microsoft.com/windows/"><picture><img src="windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64, came out on December 31, 2026.** You can set up a profile without the game. Play stays locked until you prepare your own copy, system software and shaders. · [Releases](https://github.com/VasyanVC/Reclassified/releases) · [Getting started](Installation.md)<br>The repository archive contains source and documentation. Download the ready-to-run launcher from [Releases](https://github.com/VasyanVC/Reclassified/releases).
 
 | Where are you starting? | Next step |
 | --- | --- |

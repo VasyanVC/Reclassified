@@ -4,8 +4,30 @@
 
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Руководства</sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Список файлов и сборка</summary>
+
+Исходники лаунчера, рекомпилятора и среды выполнения доступны в src. Для полной сборки нужны отдельные зависимости и локальные файлы. Игра, прошивка и ключи в репозиторий не входят.
+
+Для локальной сборки предварительной версии 0.0.2 нужен и исходный ZIP версии 0.0.1 для Windows. Из него берутся ресурсы и готовые исполняемые модули.
+
+В версии 0.0.2 можно добавить распакованную папку Reclassified в [RecompLauncher](https://recomplauncher.com/sdk) через Developer tools → Add a build. Выберите папку игры и при необходимости обновление 1.02 того же региона и официальное ПО PS Vita 3.74. В разделе «Подготовка игры» нажмите RecompLauncher и подтвердите выбор. Подготовьте шейдеры и нажмите «Играть».
+
+Для игры нужно официальное системное ПО. Если вы пропустили его выбор, добавьте его в Reclassified до запуска игры.
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
+Проверка в каталоге [RecompLauncher](https://recomplauncher.com/sdk) пока не подтверждена.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 > [!NOTE]
-> **31 декабря 2026 года вышла первая версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 — 0.0.1.** Профиль можно настроить без игры. Кнопка "Играть" станет доступна после подготовки своей копии игры, системного ПО и шейдеров. · [Выпуски](https://github.com/VasyanVC/Reclassified/releases) · [Первый запуск](Installation.md)<br>В ZIP репозитория находятся только руководства и вспомогательные файлы. Наличие портативного лаунчера проверяйте в разделе Releases.
+> **31 декабря 2026 года вышла первая версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> для <a href="https://www.microsoft.com/windows/"><picture><img src="../../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 — 0.0.1.** Профиль можно настроить без игры. Кнопка "Играть" станет доступна после подготовки своей копии игры, системного ПО и шейдеров. · [Выпуски](https://github.com/VasyanVC/Reclassified/releases) · [Первый запуск](Installation.md)<br>В архиве репозитория находятся исходники и документация. Готовый лаунчер скачивайте в разделе [Releases](https://github.com/VasyanVC/Reclassified/releases).
 
 | С чего хотите начать? | Следующий шаг |
 | --- | --- |

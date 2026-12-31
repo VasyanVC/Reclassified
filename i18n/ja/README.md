@@ -8,6 +8,28 @@
 
 <p align="center"><sub><a href="#boostyでの支援"><picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#現在利用できる機能">✅&nbsp;現在利用できる機能</a> · <a href="#互換性">🖥️&nbsp;互換性</a><br><a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
+**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
+🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · ファイルとビルド手順</summary>
+
+src にはランチャー、再コンパイラー、ランタイムのソースがあります。完全なビルドには別途依存関係とローカルファイルが必要です。ゲーム、システムソフトウェア、鍵は含まれません。
+
+開発版 0.0.2 のビルドには、リソースとコンパイル済みの実行ファイルを含む Windows 版 0.0.1 のオリジナル ZIP も必要です。
+
+バージョン 0.0.2 では、[RecompLauncher](https://recomplauncher.com/sdk) の Developer tools → Add a build から展開済みの Reclassified フォルダーを追加します。ゲームのフォルダーを選び、必要に応じて同じ地域のアップデート 1.02 と PS Vita の公式システムソフトウェア 3.74 を指定します。ゲームのセットアップで RecompLauncher を選択して確定し、シェーダーを準備してからプレイを選択します。
+
+プレイには公式システムソフトウェアが必要です。ここで指定しない場合は、ゲームの起動前に Reclassified で追加してください。
+
+直接起動すると `Data` に、[RecompLauncher](https://recomplauncher.com/sdk) から起動すると `recompdata` にデータが保存されます。プロフィールは自動的に移行されません。
+
+[RecompLauncher](https://recomplauncher.com/sdk) のカタログへの掲載は未確認です。
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 ## Boostyでの支援
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/support-card-mobile.svg"><img src="docs/support-card.svg" width="100%" alt="Reclassified を支援する · 月額支援または 1 回限りの寄付 · ランチャーの支援者一覧にニックネームを掲載 · boosty.to/vasyanvc"></picture></a></p>

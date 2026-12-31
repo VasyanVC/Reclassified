@@ -4,6 +4,11 @@
 
 <p align="center"><sub><a href="README.md#premiers-pas"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tous les guides</a> › <a href="docs/README.md#documentation-de-référence">🔒 Sécurité</a></sub></p>
 
+**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
+🛠️ [Code source et compilation](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
 
@@ -16,7 +21,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · 31 décembre 2026 · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Versions](https://github.com/VasyanVC/Reclassified/releases)
 
-Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible.
+L’archive du dépôt contient le code source et la documentation. Téléchargez le lanceur prêt à l’emploi dans [Releases](https://github.com/VasyanVC/Reclassified/releases).
 
 ## Informations à fournir
 

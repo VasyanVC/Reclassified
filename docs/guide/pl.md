@@ -4,6 +4,30 @@
 
 <p align="center"><sub><a href="../../i18n/pl/README.md">🏠&nbsp;Projekt</a> · <a href="#spis-treści">📑&nbsp;Spis treści</a> · <a href="../../i18n/pl/docs/ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy">🗺️&nbsp;Plan rozwoju</a> · <a href="../../i18n/pl/docs/README.md">🧭&nbsp;Wszystkie poradniki</a></sub></p>
 
+**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
+🛠️ [Kod źródłowy i kompilacja](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Pliki i etapy kompilacji</summary>
+
+W folderze src znajduje się kod programu uruchamiającego, rekompilatora i środowiska wykonawczego. Pełna kompilacja wymaga dodatkowych zależności i plików lokalnych. Repozytorium nie zawiera gry, oprogramowania systemowego ani kluczy.
+
+Do zbudowania wersji testowej 0.0.2 potrzebne jest także oryginalne archiwum ZIP wersji 0.0.1 dla Windows. Zawiera ono zasoby i skompilowane pliki wykonywalne.
+
+W wersji 0.0.2 dodaj rozpakowany folder Reclassified do programu [RecompLauncher](https://recomplauncher.com/sdk) za pomocą opcji Developer tools → Add a build. Wybierz folder gry oraz opcjonalnie aktualizację 1.02 z tego samego regionu i oficjalne oprogramowanie systemu PS Vita 3.74. W ustawieniach instalacji gry wybierz RecompLauncher i potwierdź wybór. Przygotuj shadery i wybierz opcję Graj.
+
+Do gry jest wymagane oficjalne oprogramowanie systemowe. Jeśli pominiesz ten krok, dodaj je w Reclassified przed uruchomieniem gry.
+
+Przy bezpośrednim uruchomieniu dane trafiają do folderu `Data`, a w [RecompLauncher](https://recomplauncher.com/sdk) do `recompdata`. Profile nie są przenoszone automatycznie.
+
+Obecność w katalogu [RecompLauncher](https://recomplauncher.com/sdk) nie została jeszcze potwierdzona.
+
+Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją są udostępniane na licencji [GPL-3.0-only](../../LICENSE). Składniki innych autorów zachowują własne licencje. Nie są przyznawane prawa do gry, oprogramowania systemowego, ilustracji ani znaków towarowych.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary>📚 Otwórz rozdział w innym języku</summary>
 

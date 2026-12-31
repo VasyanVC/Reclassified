@@ -1,5 +1,5 @@
 RECLASSIFIED  /  Informacje w launcherze
-Wydanie polskie · Reclassified 0.0.1 · Windows x64
+Wydanie polskie · Reclassified 0.0.1 · Windows x64  |  Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.
 
 Wszystkie poradniki · Information.md
 Plan rozwoju · ROADMAP.md
@@ -2756,3 +2756,17 @@ https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-71
 
 zlib
 https://www.zlib.net/
+
+0.0.2  /  RecompLauncher  /  Kod źródłowy i kompilacja
+
+W folderze src znajduje się kod programu uruchamiającego, rekompilatora i środowiska wykonawczego. Pełna kompilacja wymaga dodatkowych zależności i plików lokalnych. Repozytorium nie zawiera gry, oprogramowania systemowego ani kluczy.
+Do zbudowania wersji testowej 0.0.2 potrzebne jest także oryginalne archiwum ZIP wersji 0.0.1 dla Windows. Zawiera ono zasoby i skompilowane pliki wykonywalne.
+
+W wersji 0.0.2 dodaj rozpakowany folder Reclassified do programu RecompLauncher za pomocą opcji Developer tools → Add a build. Wybierz folder gry oraz opcjonalnie aktualizację 1.02 z tego samego regionu i oficjalne oprogramowanie systemu PS Vita 3.74. W ustawieniach instalacji gry wybierz RecompLauncher i potwierdź wybór. Przygotuj shadery i wybierz opcję Graj.
+Do gry jest wymagane oficjalne oprogramowanie systemowe. Jeśli pominiesz ten krok, dodaj je w Reclassified przed uruchomieniem gry.
+Przy bezpośrednim uruchomieniu dane trafiają do folderu Data, a w RecompLauncher do recompdata. Profile nie są przenoszone automatycznie.
+Obecność w katalogu RecompLauncher nie została jeszcze potwierdzona.
+
+Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją są udostępniane na licencji GPL-3.0-only. Składniki innych autorów zachowują własne licencje. Nie są przyznawane prawa do gry, oprogramowania systemowego, ilustracji ani znaków towarowych.
+https://github.com/VasyanVC/Reclassified/blob/main/src/BUILD.txt
+https://recomplauncher.com/sdk

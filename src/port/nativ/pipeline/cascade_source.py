@@ -202,7 +202,7 @@ def prepare_region(dest, title):
         (tmp / "cascade.entry").replace(out / "cascade.entry")
 
 
-RUNTIME_PINS = {'game_cascade.exe': '9502f2f1b3f218980197c1533fc7c60fb3b3c298f841a282ebfba9c735732bdc', 'game_cascade_us.exe': '2f3f3ef2ba6f5393246c44c67aa3ac3400d81a446547ade9913476af84e19a9c', 'game_cascade_PCSB00232_100.exe': 'f76a7465f5237b72f0cae87005f89053ec125c715e0bdb3c71af095baf9c1bff', 'game_cascade_PCSB00213_100.exe': '13ed820f5f12effa8fab7cfe64fee6c9965e9b45b2c4b4434ac2ac8d0de41ee3', 'game_cascade_PCSE00097_100.exe': '830bf95d85927bde7af301ec8fa9761606fdaf66328d044efb10928bcaae0906', 'game_cascade_PCSG00135_100.exe': 'b6c39fbc05120daad0227b9a003113e097b9ca1334d514b27369affbba268eae'}
+RUNTIME_PINS = {'game_cascade.exe': 'fef31a09445415d8fbd4105166f85abc66adc608c11bae1b5c4ca1b1b32e8ea1', 'game_cascade_us.exe': '83fefe76e61f7cdd6ee2248d1ce60cd76a38d9c82baa5a7046555ebea640de82', 'game_cascade_PCSB00232_100.exe': 'f3a9032bf530b11e77836406daff00f8884a17a13be25be651b8f7a35558cd6f', 'game_cascade_PCSB00213_100.exe': '4be79d3c2d84941e8e6fb7caf15342d2887ff98057ded04aaabf23f64bc7fe54', 'game_cascade_PCSE00097_100.exe': '892f0687f59f16a65462d64415bd5e01a8b19c9ebdd8adc266ded74ecb13fada', 'game_cascade_PCSG00135_100.exe': '07239d8d116e7550d54cf8d50248dabb23bdbbe0fcda0e522947f20ee0a86942'}
 
 def verify_runtime(title, updated):
     suffix = ("_us" if title == "PCSE00097" else "") if updated else f"_{title}_100"

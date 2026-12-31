@@ -1,5 +1,5 @@
 RECLASSIFIED  /  Información del lanzador
-Edición en español · Reclassified 0.0.1 · Windows x64
+Edición en español · Reclassified 0.0.1 · Windows x64  |  La versión 0.0.2 está en desarrollo. La última versión disponible para Windows x64 es la 0.0.1.
 
 Todas las guías · Information.md
 Hoja de ruta · ROADMAP.md
@@ -2846,3 +2846,17 @@ https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-71
 
 zlib
 https://www.zlib.net/
+
+0.0.2  /  RecompLauncher  /  Código fuente y compilación
+
+El código fuente del lanzador, el recompilador y el entorno de ejecución está en src. La compilación completa requiere otras dependencias y archivos locales. El repositorio no incluye el juego, el firmware ni las claves.
+Para compilar la versión preliminar 0.0.2 también necesitas el ZIP original de Windows de la versión 0.0.1. Contiene los recursos y los ejecutables precompilados.
+
+En la versión 0.0.2, añade la carpeta Reclassified descomprimida a RecompLauncher desde Developer tools → Add a build. Elige la carpeta del juego y, si lo deseas, la actualización 1.02 de la misma región y el software del sistema oficial 3.74 de PS Vita. En la configuración del juego, elige RecompLauncher y confirma la selección. Prepara los sombreadores y pulsa Jugar.
+El software del sistema oficial es necesario para jugar. Si omites este paso, añádelo en Reclassified antes de iniciar el juego.
+El inicio directo usa Data y RecompLauncher usa recompdata. Los perfiles no se transfieren automáticamente.
+La inclusión en el catálogo de RecompLauncher está pendiente de confirmación.
+
+El código original de Reclassified y las herramientas de automatización de la documentación se distribuyen bajo GPL-3.0-only. Los componentes de terceros conservan sus licencias. No se otorgan derechos sobre el juego, el firmware, las ilustraciones ni las marcas.
+https://github.com/VasyanVC/Reclassified/blob/main/src/BUILD.txt
+https://recomplauncher.com/sdk

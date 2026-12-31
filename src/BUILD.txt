@@ -1,23 +1,99 @@
-Reclassified 0.0.1 • Desktop source reference
+Reclassified 0.0.2 • Windows x64 development source
+===================================================
 
-This retrospective snapshot records the portable desktop sources for the first
-Windows x64 release. It does not change the v0.0.1 tag or the release files.
-The common Nativ fork is the source available at the time of this export.
-This is not a claim of binary reproducibility for the player executables.
-
-Use Windows x64, Python 3.11+, .NET 8 SDK and LLVM-MinGW. For the shell,
-wrapper and web page, run the following command from src/. The output and
-the sibling -objects directory must be new.
-
-    python -I -B build.py --llvm C:\tools\llvm-mingw\bin --out C:\Builds\Components --base-zip C:\Downloads\Reclassified-0.0.1-Windows-x64.zip
-
-The SHA-256 pin in build.py identifies the published archive at
+The latest packaged release is 0.0.1. Download it from
 https://github.com/VasyanVC/Reclassified/releases/tag/v0.0.1
-The template restores dictionaries, trophy strings and media using that
-local package. Skip --base-zip to compile the wrapper and shell alone.
+Choose Reclassified-0.0.1-Windows-x64.zip. The automatically generated source
+archives describe the repository at their respective tags. They contain no
+ready-to-run build. The current development source lives on main under src/.
 
-These components require the remaining runtime and data from the package.
-The repository omits game data, keys, firmware, personal files and compiled
-players. Upstream decrypt/ and recompiler/guestfix.py are external inputs
-for the full native pipeline. Three native art headers use empty placeholders.
-See NOTICE.txt and port/nativ/THIRD_PARTY.txt for attribution and scope.
+The first desktop version is available for source comparison at
+https://github.com/VasyanVC/Reclassified/tree/20b1c263025db4f196551db49103c66bca90de6e/src
+The reference is retrospective. The original release tag remains unchanged.
+The read-only Windows source workflow tests profile handling and compiles
+the bootstrap and shell. It does not create a release or publish binaries.
+
+A local development build
+-------------------------
+Use Windows x64, Python 3.11 or later, the .NET 8 SDK with the Windows x64
+runtime packs, and LLVM-MinGW with windres. Allow NuGet restore or supply
+--packages with a local NuGet feed. Run the following in PowerShell from src/.
+Choose an unused directory outside the checkout. The build also creates a
+sibling directory with the suffix -objects.
+
+    python -I -B dev_build.py --llvm C:\tools\llvm-mingw\bin --base-zip C:\Downloads\Reclassified-0.0.1-Windows-x64.zip --out C:\Builds\Reclassified
+
+The original 0.0.1 ZIP must have SHA-256
+eb103fd4f99133c4b29de535daef209ed24b2bf9360f41d11829624bc3a0685b
+Keep that ZIP unchanged. Run Reclassified.exe in the new output directory.
+Use a fresh folder if a build fails. Keep generated files out of commits.
+
+What this command builds
+------------------------
+* build.py compiles portable/portable.c and the .NET shell in
+  tools/codrun/web-launcher. It also installs recomplauncher.json and renders
+  web/index.html.in using content-addressed resource slots. For a component
+  build, use build.py instead of dev_build.py. Without --base-zip it builds
+  only the wrapper and shell, with no playable runtime or web page.
+* dev_build.py adds local dependencies from the pinned release. These include
+  the browser, runtime libraries, local preparation tools, six precompiled
+  Windows players, launcher art and localized resource dictionaries. The
+  players cover four base editions and two shared update variants. The script
+  changes only their version strings and manifest metadata. It checks all six
+  player hashes against the current router and updates the package manifest.
+* This is an incremental desktop build. It does not recompile the six players
+  or produce a standalone distribution entirely from source. Changes to
+  player code require separate runtime builds and matching manifest pins.
+  The editable web entry point for this build is web/index.html.in. The
+  auxiliary web generators use additional local inputs.
+
+RecompLauncher (development)
+----------------------------
+Use Developer tools → Add a build with the output folder containing
+Reclassified.exe and recomplauncher.json. See https://recomplauncher.com/sdk
+Select your own extracted game folder. Optionally select the matching 1.02
+update and unmodified official PS Vita system software 3.74. The system
+software is required before play and can also be supplied in Reclassified.
+Confirm the staged selection in Game setup → RecompLauncher. Prepare shaders,
+then choose Play. Skip Easy Setup to select packaged files in Reclassified.
+The launcher rejects region mismatches. Direct starts use Data. Managed
+starts use recompdata. Keep backups before switching between them.
+A local SDK build does not imply a listing in the RecompLauncher catalog.
+
+Source map and independent checks
+---------------------------------
+Original code and changes are listed in NOTICE.txt and CHANGES.txt. See
+../LICENSE, port/nativ/LICENSE and port/nativ/THIRD_PARTY.txt for terms.
+port/nativ contains the recompiler, runtime, pipeline, native helper, tests
+and title packs. The tree is based on
+https://github.com/TheLostPantheon/nativ/tree/b18dd32b0e3f6b136826acf3520ce40f4d414f7b
+
+The source checkout excludes game data, compiled players, keys, firmware,
+personal profiles, game artwork and trophy data. Three native art headers
+contain empty placeholders. External upstream dependencies include decrypt/
+and recompiler/guestfix.py at the revision above. Tests below use synthetic
+inputs. The local development build needs no checkout of those dependencies.
+
+From src/, install the developer dependencies in a dedicated environment
+using port/nativ/requirements.txt. Install unicorn and pyelftools for instruction reference
+tests. For native test compilation, put clang on PATH and set $env:CC="clang".
+
+    python -I -B port/nativ/dev/tests/analyze_test.py
+    python -I -B port/nativ/dev/tests/cascade_storage_test.py
+    python -I -B port/nativ/dev/tests/codbod_profiles_test.py
+    python -I -B port/nativ/dev/tests/recomp_synth_test.py
+    python -I -B port/nativ/dev/tests/recomp_exec_test.py
+
+For the optional native helper, set ATIV_WIN_TOOLCHAIN to a directory with
+llvm-mingw/bin and SDL3/x86_64-w64-mingw32/{bin,include,lib}, then run
+
+    python -I -B tools/codrun/build_launcher.py --out x/native/Launcher.exe
+
+For documentation changes, run the following from the repository root.
+
+    python -I -B .github/check_docs.py
+    python -I -B .github/catalogs.py
+    python -I -B .github/setup_cards.py --check
+
+When submitting patches, describe the platform and tests you ran. Exclude
+compiled files, personal paths, local data and all game or firmware inputs.

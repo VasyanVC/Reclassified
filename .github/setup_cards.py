@@ -205,6 +205,11 @@ def guide():
         "# First launch by edition", "",
         language_buttons(), "",
         '<p align="center"><sub><a href="../README.md#start-here">Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>', "",
+        '**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>',
+        '🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)',
+        '',
+        'Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.',
+        '',
         # Direct links to the same five topics in the launcher's Information panel.
         '<details>',
         '<summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>',

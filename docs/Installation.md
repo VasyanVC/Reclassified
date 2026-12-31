@@ -4,6 +4,28 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>
 
+**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
+🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Files and build steps</summary>
+
+The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
+
+To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
+
+In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+
+The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+
+Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+
+A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
+
+📄 [recomplauncher.json](../src/recomplauncher.json) · [src/NOTICE.txt](../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>
 
@@ -354,7 +376,7 @@ First difference noticed
 
 <p><strong><a href="PLAYER.md#menu-music">Menu music.</a></strong> On the home screen, select the record to pause or resume playback. If the track fails to load, select the record again to retry. Drag across the waveform with your mouse or finger to seek. With the record button focused, press <kbd>Tab</kbd> to reach the timeline. Press the left or right arrow key to move one second at a time. On a controller, focus the timeline, press Confirm, then press left or right on the D-pad. Press Confirm or Back to finish.</p>
 
-<p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC’s <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. The repository ZIP contains documentation and support resources. It does not include a playable build. Modifications and Native Sync are not yet available. Native Sync is the current menu label. The <a href="ROADMAP.md#platform-sequence">roadmap</a> lists Vita Sync integration as planned work.</p>
+<p><strong>Links and availability.</strong> At the bottom of the home screen, the left QR code opens <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. The supporter board links to <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. At the top of <strong>Information</strong>, the three QR codes open <a href="https://github.com/VasyanVC"><picture><img src="author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC’s <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub profile</a>, <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> and <a href="https://boosty.to/vasyanvc"><picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. The repository archive contains source and documentation. Download the ready-to-run launcher from Releases. Modifications and Native Sync are not yet available. Native Sync is the current menu label. The <a href="ROADMAP.md#platform-sequence">roadmap</a> lists Vita Sync integration as planned work.</p>
 
 [<picture><img src="marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) · [Choosing how to support the project](Projects.md#choosing-how-to-support-the-project)
 </details>

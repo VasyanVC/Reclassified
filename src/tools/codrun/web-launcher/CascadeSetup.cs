@@ -288,6 +288,7 @@ internal sealed partial class Shell
 
     private async Task<object?> ChooseSource(string kind, string? uiLocale)
     {
+        if (kind == "rl") return await StageRecompInputs();
         if (kind == "folder")
         {
             using var picker = new FolderBrowserDialog { Description = DialogCopy(DialogLabel.Folder, uiLocale), UseDescriptionForTitle = true };

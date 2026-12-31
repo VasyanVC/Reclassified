@@ -8,6 +8,28 @@
 
 <p align="center"><sub><a href="#поддержка-на-boosty">Поддержка на <picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> · <a href="#что-изменилось-на-пк">🛠️&nbsp;Что изменилось на ПК</a> · <a href="#сейчас-работает">✅&nbsp;Сейчас работает</a> · <a href="#совместимость">🖥️&nbsp;Совместимость</a><br><a href="#дорожная-карта">🗺️&nbsp;Дорожная карта</a> · <a href="#с-чего-начать">🚀&nbsp;С чего начать</a> · <a href="#о-проекте">ℹ️&nbsp;О проекте</a></sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Список файлов и сборка</summary>
+
+Исходники лаунчера, рекомпилятора и среды выполнения доступны в src. Для полной сборки нужны отдельные зависимости и локальные файлы. Игра, прошивка и ключи в репозиторий не входят.
+
+Для локальной сборки предварительной версии 0.0.2 нужен и исходный ZIP версии 0.0.1 для Windows. Из него берутся ресурсы и готовые исполняемые модули.
+
+В версии 0.0.2 можно добавить распакованную папку Reclassified в [RecompLauncher](https://recomplauncher.com/sdk) через Developer tools → Add a build. Выберите папку игры и при необходимости обновление 1.02 того же региона и официальное ПО PS Vita 3.74. В разделе «Подготовка игры» нажмите RecompLauncher и подтвердите выбор. Подготовьте шейдеры и нажмите «Играть».
+
+Для игры нужно официальное системное ПО. Если вы пропустили его выбор, добавьте его в Reclassified до запуска игры.
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
+Проверка в каталоге [RecompLauncher](https://recomplauncher.com/sdk) пока не подтверждена.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
+</details>
+
 ## Поддержка на Boosty
 
 <p align="center"><a href="https://boosty.to/vasyanvc"><picture><source media="(max-width: 700px)" srcset="docs/support-card-mobile.svg"><img src="docs/support-card.svg" width="100%" alt="Поддержать Reclassified · Подписка на месяц или разовый донат · Ваш ник на доске благодарностей в лаунчере · boosty.to/vasyanvc"></picture></a></p>

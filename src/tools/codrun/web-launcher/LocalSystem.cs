@@ -85,7 +85,7 @@ internal sealed partial class Shell
 
     private async Task<object> ReportBuildProgress(Func<Task<System.Text.Json.JsonElement>> action)
     {
-        var filename=Path.Combine(AppContext.BaseDirectory,"..","..","Data","Build","progress.txt");
+        var filename=Path.Combine(AppContext.BaseDirectory,"..","..",ManagedByRL ? "recompdata" : "Data","Build","progress.txt");
         string last="";
         using var timer = new System.Windows.Forms.Timer { Interval=900 };
         timer.Tick+=(_,_)=>{

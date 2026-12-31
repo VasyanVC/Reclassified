@@ -4,6 +4,23 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#testing">📊 Testing</a></sub></p>
 
+**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
+🛠️ [Source and build instructions](src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+## 0.0.2 · RecompLauncher · Files and build steps
+
+Local tests covered all four regional selections, invalid inputs, profile separation and a launch of PCSB00232 with update 1.02. These tests used SDK arguments. Catalog installation has not been tested.
+
+In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+
+The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+
+Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+
+A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
+
+📄 [recomplauncher.json](src/recomplauncher.json) · [src/NOTICE.txt](src/NOTICE.txt)
+
 ## 2026-12-31
 
 **What’s new · 0.0.1** · [Releases](https://github.com/VasyanVC/Reclassified/releases)
@@ -61,7 +78,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 | [Version check](docs/Installation.md#updates) | After one simulated response was lost, the next request succeeded and the launcher showed the local version status. The test used simulated server responses because this build has no update source. | End-to-end update check against a real release |
 | [Resources](docs/Performance.md#launcher-resource-use) | Compared CPU and private memory on the same PC and repeated the minimize and restore test. | An 8 GB PC and longer sessions |
 
-The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 stored the files without compression. The <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z archives used compression. The repository contains documentation and project resources only.
+The 30 startup checks used prepared local files and separate test profiles. The import checks used a separate copy of the Japanese edition and previously verified system components. ZIP and <picture><img src="docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 stored the files without compression. The <picture><img src="docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z archives used compression.
 
 - **Firmware checks** · The launcher rechecks a selected file before installation. [System software verification](docs/Installation.md#4-set-up-system-software) requires an unmodified official <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
 - <picture><img src="docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;**Radeon performance** · [Plugged-in retests](docs/Performance.md#plugged-in-retests) showed mixed results. A [separate Mission 7 test](docs/Performance.md#mission-7-repeatability) averaged 15.53 FPS across the two final runs. Neither run sustained 60 FPS.
@@ -123,4 +140,4 @@ The 30 startup checks used prepared local files and separate test profiles. The 
 - **Trophies** — confirmed that a bronze trophy earned during offline play remained after restarting.
 - **Practice** — 14 scripted sessions produced evidence for seven of eight tested effects. The ally protection effect was not confirmed.
 
-The repository ZIP contains guides and support files only. Check Releases for the portable launcher. · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+The repository archive contains source and documentation. Download the ready-to-run launcher from [Releases](https://github.com/VasyanVC/Reclassified/releases). · [Releases](https://github.com/VasyanVC/Reclassified/releases)

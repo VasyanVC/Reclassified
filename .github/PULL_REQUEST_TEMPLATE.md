@@ -1,6 +1,6 @@
-## Documentation change
+## Code or documentation change
 
-Which page did you change? What should readers understand after reading it?
+What changed, and why? For code changes, list the affected components and the development version. Refer to the [build instructions](../src/BUILD.txt) for local checks.
 
 ## Related report
 
@@ -12,6 +12,8 @@ For a fix or improvement, describe the previous behavior, the new result and one
 
 ## Checks
 
+- [ ] I described the build or documentation checks I ran and any tests I skipped.
+- [ ] I left out game and firmware content, private keys, player profiles, generated data and compiled programs.
 - [ ] I checked relative links and any affected navigation.
 - [ ] I reviewed the [rendered pages](../CONTRIBUTING.md#check-a-documentation-change) or identified which views still need review.
 - [ ] I kept dates, editions and test scope consistent across the README and all linked guides.

@@ -4,6 +4,23 @@
 
 <p align="center"><sub><a href="README.md#premiers-pas"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tous les guides</a> › <a href="docs/README.md#tests">📊 Tests</a></sub></p>
 
+**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
+🛠️ [Code source et compilation](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+## 0.0.2 · RecompLauncher · Fichiers et étapes de compilation
+
+Les tests locaux avec les paramètres du SDK ont couvert les quatre régions, les entrées incorrectes, la séparation des profils et le lancement de PCSB00232 avec la mise à jour 1.02. L’installation depuis le catalogue reste à tester.
+
+Dans la version 0.0.2, ajoutez le dossier Reclassified décompressé à [RecompLauncher](https://recomplauncher.com/sdk) via Developer tools → Add a build. Sélectionnez le dossier du jeu et, si nécessaire, la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita. Dans la configuration du jeu, choisissez RecompLauncher et confirmez. Préparez les shaders et sélectionnez Jouer.
+
+Le logiciel système officiel est indispensable pour jouer. Si vous ignorez cette étape, ajoutez-le dans Reclassified avant de lancer le jeu.
+
+Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+
+L’ajout au catalogue de [RecompLauncher](https://recomplauncher.com/sdk) reste à confirmer.
+
+📄 [recomplauncher.json](../../src/recomplauncher.json) · [src/NOTICE.txt](../../src/NOTICE.txt)
+
 ## 2026-12-31
 
 **Nouveautés · 0.0.1** · [Versions](https://github.com/VasyanVC/Reclassified/releases)
@@ -61,7 +78,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 | [Vérification de la version](docs/Installation.md#mises-à-jour) | Après simulation de la perte d’une réponse, la requête suivante a abouti et le lanceur a indiqué l’état de la version locale. Les réponses du serveur étaient simulées. Aucune source de mise à jour n’est configurée dans cette version. | Vérification complète du processus de mise à jour avec une version réellement publiée |
 | [Ressources](docs/Performance.md#ressources-utilisées-par-le-lanceur) | Nous avons comparé la charge du processeur et la mémoire privée sur le même PC, puis répété le test de réduction et de restauration de la fenêtre. | PC avec 8 Go de RAM et sessions plus longues |
 
-Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et des profils de test distincts. Les essais d’importation ont porté sur une copie séparée de l’édition japonaise et des composants système déjà vérifiés. Les archives ZIP et <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 contenaient des fichiers non compressés, les archives <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z des fichiers compressés. Le dépôt contient uniquement la documentation et les ressources du projet.
+Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et des profils de test distincts. Les essais d’importation ont porté sur une copie séparée de l’édition japonaise et des composants système déjà vérifiés. Les archives ZIP et <picture><img src="../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 contenaient des fichiers non compressés, les archives <picture><img src="../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z des fichiers compressés.
 
 - **Vérification du micrologiciel** · Le lanceur vérifie à nouveau le fichier sélectionné avant l’installation. La [vérification du logiciel système](docs/Installation.md#4-configurer-le-logiciel-système) exige un fichier PUP officiel de <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. Le projet vise la version 3.74 ou ultérieure. Cette version du lanceur n’accepte que la 3.74.
 - Performances <picture><img src="../../docs/marks/amd.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Radeon · Les [nouveaux tests sur secteur](docs/Performance.md#nouveaux-tests-sur-secteur) ont donné des résultats mitigés. Lors d’un [essai distinct de la mission 7](docs/Performance.md#reproductibilité-des-tests-de-la-mission-7), les deux derniers passages ont atteint une moyenne de 15,53 FPS. Aucun n’a maintenu 60 FPS.
@@ -123,4 +140,4 @@ Les 30 tests de démarrage ont utilisé des fichiers locaux déjà préparés et
 - **Trophées** — un trophée de bronze obtenu hors ligne était toujours présent après redémarrage.
 - **Entraînement** — 14 sessions automatisées ont permis de constater sept des huit effets testés. La protection des alliés n’a pas été confirmée.
 
-Le ZIP du dépôt contient uniquement les guides et les fichiers d’aide. Consultez la section Releases pour vérifier si le lanceur portable est disponible. · [Versions](https://github.com/VasyanVC/Reclassified/releases)
+L’archive du dépôt contient le code source et la documentation. Téléchargez le lanceur prêt à l’emploi dans [Releases](https://github.com/VasyanVC/Reclassified/releases). · [Versions](https://github.com/VasyanVC/Reclassified/releases)

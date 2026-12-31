@@ -1,0 +1,47 @@
+name: Windows source checks
+'on':
+  push:
+    paths:
+      - 'src/**'
+      - '.github/workflows/source.yml'
+  pull_request:
+    paths:
+      - 'src/**'
+      - '.github/workflows/source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: src
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check portable storage
+        run: python -I -B port/nativ/dev/tests/cascade_storage_test.py
+      - name: Check player profiles
+        run: python -I -B port/nativ/dev/tests/codbod_profiles_test.py
+      - name: Check SDK inputs
+        run: |
+          $spec = Get-Content -Raw recomplauncher.json | ConvertFrom-Json
+          if ($spec.format -ne 1 -or $spec.start.program[0] -ne 'Reclassified.exe') { throw 'Unexpected entry point' }
+          if (($spec.inputs.id -join ',') -ne 'game,update,system') { throw 'Unexpected input list' }
+          if ($spec.inputs[0].check.ids.Count -ne 4) { throw 'Check the title IDs' }
+      - name: Compile the Windows bootstrap
+        run: gcc -Wall -O2 -municode -mwindows -DRECLASSIFIED_SDK portable/portable.c -o "$env:RUNNER_TEMP/Reclassified.exe"
+      - name: Build the desktop shell
+        run: |
+          $version = (Get-Content -Raw VERSION).Trim()
+          if ($version -notmatch '^\d+\.\d+\.\d+$') { throw 'Invalid version' }
+          dotnet publish tools/codrun/web-launcher/ReclassifiedShell.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true "-p:Version=$version" -o "$env:RUNNER_TEMP/shell"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          foreach ($item in 'LauncherShell.exe','WebView2Loader.dll') {
+            if (!(Test-Path -LiteralPath "$env:RUNNER_TEMP/shell/$item")) { throw "Missing $item" }
+          }

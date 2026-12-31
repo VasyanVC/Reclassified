@@ -4,6 +4,28 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#初回起動">🎮 初回起動</a></sub></p>
 
+**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
+🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · ファイルとビルド手順</summary>
+
+src にはランチャー、再コンパイラー、ランタイムのソースがあります。完全なビルドには別途依存関係とローカルファイルが必要です。ゲーム、システムソフトウェア、鍵は含まれません。
+
+開発版 0.0.2 のビルドには、リソースとコンパイル済みの実行ファイルを含む Windows 版 0.0.1 のオリジナル ZIP も必要です。
+
+バージョン 0.0.2 では、[RecompLauncher](https://recomplauncher.com/sdk) の Developer tools → Add a build から展開済みの Reclassified フォルダーを追加します。ゲームのフォルダーを選び、必要に応じて同じ地域のアップデート 1.02 と PS Vita の公式システムソフトウェア 3.74 を指定します。ゲームのセットアップで RecompLauncher を選択して確定し、シェーダーを準備してからプレイを選択します。
+
+プレイには公式システムソフトウェアが必要です。ここで指定しない場合は、ゲームの起動前に Reclassified で追加してください。
+
+直接起動すると `Data` に、[RecompLauncher](https://recomplauncher.com/sdk) から起動すると `recompdata` にデータが保存されます。プロフィールは自動的に移行されません。
+
+[RecompLauncher](https://recomplauncher.com/sdk) のカタログへの掲載は未確認です。
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
 
@@ -354,7 +376,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p><a href="PLAYER.md#メニューの音楽">メニューの音楽</a>。ホーム画面でレコードを選ぶと、音楽の一時停止と再生を切り替えられます。曲を読み込めなかった場合は、もう一度レコードを選んでください。波形をマウスや指でドラッグすると、再生位置を変更できます。レコードのボタンにフォーカスがある状態で <kbd>Tab</kbd> キーを押すと、再生バーに移動します。左右の矢印キーを押すと、1 秒ずつ前後に移動します。コントローラーでは、再生バーを選んで決定ボタンを押し、方向キーの左右で再生位置を調整します。調整を終えるには、決定ボタンか戻るボタンを押してください。</p>
 
-<p><strong>リンクと機能の提供状況。</strong> ホーム画面下部の左側の QR コードから <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を開けます。支援者一覧のリンク先は <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> です。「情報」の上部にある 3 つの QR コードからは、<a href="https://github.com/VasyanVC"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC の <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub プロフィール</a>、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>、<a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開けます。リポジトリの ZIP に含まれるのはドキュメントとサポート用の資料です。プレイできるビルドは含まれません。Mod と Native Sync はまだ利用できません。現在のメニューでは「Native Sync」と表示されます。<a href="ROADMAP.md#プラットフォーム別の開発順序">ロードマップ</a>には今後の予定として Vita Sync との連携を記載しています。</p>
+<p><strong>リンクと機能の提供状況。</strong> ホーム画面下部の左側の QR コードから <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a> を開けます。支援者一覧のリンク先は <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> です。「情報」の上部にある 3 つの QR コードからは、<a href="https://github.com/VasyanVC"><picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC の <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub プロフィール</a>、<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>、<a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> を開けます。リポジトリのアーカイブにはソースコードとドキュメントが含まれます。実行可能なランチャーは Releases からダウンロードしてください。Mod と Native Sync はまだ利用できません。現在のメニューでは「Native Sync」と表示されます。<a href="ROADMAP.md#プラットフォーム別の開発順序">ロードマップ</a>には今後の予定として Vita Sync との連携を記載しています。</p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) · [支援方法の選び方](Projects.md#支援方法の選び方)
 </details>

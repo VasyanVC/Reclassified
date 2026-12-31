@@ -4,6 +4,9 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
+**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
+🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
 
@@ -20,7 +23,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 | Materiał | Gdzie sprawdzić warunki |
 | --- | --- |
-| ⚙️ Narzędzia do pracy z dokumentacją | [Licencja repozytorium](#licencja-repozytorium) · <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
+| ⚙️ [src](../../../src/BUILD.txt) · Narzędzia do pracy z dokumentacją | [Licencja repozytorium](#licencja-repozytorium) · <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL-3.0-only |
 | 🧩 <picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ | [Informacja o licencji projektu źródłowego](https://github.com/TheLostPantheon/nativ#readme) · Kod objęty licencją <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPL w wersji 2 lub nowszej. Sprawdź osobno [informacje prawne podmiotów trzecich](Notices.md). |
 | 🎮 Gra, aktualizacje i oprogramowanie systemowe | Repozytorium nie przyznaje praw do tych materiałów. [Sprawdź, co jest potrzebne do konfiguracji](Installation.md#wymagania). |
 | 🖼️ Grafika, identyfikacja wizualna i tekst poradnika | Licencja na narzędzia automatyzacji nie obejmuje tych materiałów. Przed ponownym użyciem sprawdź prawa i zezwolenia dotyczące każdego elementu. |
@@ -29,10 +32,10 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 | Materiał | Przeznaczenie | Przed udostępnieniem |
 | --- | --- | --- |
-| Archiwum ZIP repozytorium | Dokumentacja, identyfikacja wizualna projektu, informacje prawne, szablony i narzędzia do sprawdzania dokumentacji | Sprawdź właściciela praw i warunki użycia każdego elementu, który zamierzasz wykorzystać. |
+| Archiwum ZIP repozytorium | Archiwum repozytorium zawiera kod źródłowy i dokumentację. Gotowy program uruchamiający pobierzesz z sekcji [Releases](https://github.com/VasyanVC/Reclassified/releases). | Sprawdź właściciela praw i warunki użycia każdego elementu, który zamierzasz wykorzystać. |
 | Oryginalna gra, aktualizacje i oprogramowanie systemowe konsoli <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita | Użyj własnej, legalnie kupionej kopii gry i [oficjalnego, niezmodyfikowanego oprogramowania systemowego <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Docelowo obsługiwane będą wersje 3.74 i nowsze. Ta kompilacja akceptuje tylko wersję 3.74. | Nie dołączaj tych plików, kluczy ani prywatnych kopii zapasowych do publicznych zgłoszeń ani materiałów do pobrania. |
 | Kopie robocze i pamięć podręczna shaderów | Lokalne przygotowanie i testy | Nie dołączaj katalogów roboczych do proponowanych zmian. |
-| Windows x64 · 0.0.1 · 31 grudnia 2026 r. | [Wydania](https://github.com/VasyanVC/Reclassified/releases) | Archiwum ZIP repozytorium zawiera tylko poradniki i pliki pomocnicze. Dostępność przenośnej wersji programu sprawdzisz w sekcji Releases. |
+| Windows x64 · 0.0.1 · 31 grudnia 2026 r. | [Wydania](https://github.com/VasyanVC/Reclassified/releases) | Archiwum repozytorium zawiera kod źródłowy i dokumentację. Gotowy program uruchamiający pobierzesz z sekcji [Releases](https://github.com/VasyanVC/Reclassified/releases). |
 | Komponenty podmiotów trzecich | Podlegają własnym warunkom opisanym w informacjach prawnych | Sprawdź wersję i licencję faktycznie użytego komponentu, uwzględniając modyfikacje. |
 
 ## Kod i zasoby
@@ -43,11 +46,11 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ### Licencja repozytorium
 
-Licencja [<picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GNU General Public License, wyłącznie w wersji 3](../../../LICENSE) (<picture><img src="../../../docs/marks/document.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SPDX `GPL-3.0-only`), obejmuje oryginalne narzędzia automatyzacji dokumentacji <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified w plikach `.github/*.py` i `.github/workflows/*.yml`. Należą do nich narzędzia do sprawdzania dokumentacji, generator list kontrolnych konfiguracji, porównywarka wyników testów i narzędzia do obsługi etykiet. Statystyki języków w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nie określają zakresu licencji.
+Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją są udostępniane na licencji [GPL-3.0-only](../../../LICENSE). Składniki innych autorów zachowują własne licencje. Nie są przyznawane prawa do gry, oprogramowania systemowego, ilustracji ani znaków towarowych. [src/NOTICE.txt](../../../src/NOTICE.txt)
 
 Możesz prywatnie uruchamiać i modyfikować te narzędzia. Rozpowszechniając kopie objęte licencją, zachowaj informacje prawne i licencję, wskaż wprowadzone zmiany i spełnij wymagania <picture><img src="../../../docs/marks/gnu.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GPLv3 dotyczące odpowiadającego im kodu źródłowego. Licencja zezwala na użytek komercyjny.
 
-To zezwolenie nie obejmuje tekstu poradnika, tabel danych, szablonów formularzy, logo, grafiki okładkowej ani materiałów podmiotów trzecich. Nie udziela licencji na grę, oprogramowanie systemowe, launcher ani adaptację gry na inną platformę. Komponenty i akcje podmiotów trzecich zachowują własne warunki. Sprawdź [informacje prawne o komponentach](Notices.md).
+To zezwolenie nie obejmuje tekstu poradnika, tabel danych, szablonów formularzy, logo, grafiki okładkowej ani materiałów podmiotów trzecich. Komponenty i akcje podmiotów trzecich zachowują własne warunki. Sprawdź [informacje prawne o komponentach](Notices.md).
 
 🔐 **Kto aktualizuje listę** · Zezwolenie na korzystanie z kodu nie daje dostępu do edycji oficjalnej listy wspierających. [<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Oficjalna lista · GitHub Gist](https://gist.github.com/VasyanVC/275efb0fd693638622f4875708f8f3ae)
 

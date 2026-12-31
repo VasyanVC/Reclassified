@@ -4,6 +4,28 @@
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="README.md#erster-start">🎮 Erster Start</a></sub></p>
 
+**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
+🛠️ [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+<details>
+<summary>🔧 0.0.2 · RecompLauncher · Dateien und Build-Schritte</summary>
+
+Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src. Ein vollständiger Build benötigt weitere Abhängigkeiten und lokale Dateien. Spiel, Firmware und Schlüssel sind nicht enthalten.
+
+Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
+
+Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+
+Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+
+Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+
+Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
+
+📄 [recomplauncher.json](../../../src/recomplauncher.json) · [src/NOTICE.txt](../../../src/NOTICE.txt)
+
+</details>
+
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Passende Themen im Launcher</strong></summary>
 
@@ -354,7 +376,7 @@ Erster festgestellter Unterschied
 
 <p><a href="PLAYER.md#menümusik">Menümusik</a>. Wähle auf dem Startbildschirm die Schallplatte, um die Wiedergabe zu pausieren oder fortzusetzen. Scheitert das Laden, wähle die Schallplatte für einen neuen Versuch erneut aus. Ziehe mit der Maus oder einem Finger über die Wellenform, um zu spulen. Hat die Schallplatte den Fokus, gelangst du mit <kbd>Tab</kbd> zur Zeitleiste. Mit der linken oder rechten Pfeiltaste springst du jeweils eine Sekunde vor oder zurück. Wähle am Controller die Zeitleiste an, drücke „Bestätigen“ und dann auf dem Steuerkreuz nach links oder rechts. Schließe mit „Bestätigen“ oder „Zurück“ ab.</p>
 
-<p><strong>Links und Verfügbarkeit.</strong> Unten auf dem Startbildschirm führt der linke QR-Code zu <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Die Ehrentafel verlinkt auf <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Oben unter „Informationen“ führen die drei QR-Codes zum <a href="https://github.com/VasyanVC"><picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub-Profil von <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, zu <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> und zu <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Das ZIP-Archiv des Repositorys enthält Dokumentation und Hilfsmaterial, aber keinen spielbaren Build. Mods und Native Sync sind noch nicht verfügbar. Native Sync ist die aktuelle Bezeichnung im Menü. Der <a href="ROADMAP.md#reihenfolge-der-plattformen">Entwicklungsplan</a> sieht die Integration von Vita Sync vor.</p>
+<p><strong>Links und Verfügbarkeit.</strong> Unten auf dem Startbildschirm führt der linke QR-Code zu <a href="https://github.com/TheLostPantheon/nativ"><picture><img src="../../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ</a>. Die Ehrentafel verlinkt auf <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Oben unter „Informationen“ führen die drei QR-Codes zum <a href="https://github.com/VasyanVC"><picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub-Profil von <picture><img src="../../../docs/author-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a>, zu <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> und zu <a href="https://boosty.to/vasyanvc"><picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>. Das Repository-Archiv enthält Quellcode und Dokumentation. Den fertigen Launcher findest du unter Releases. Mods und Native Sync sind noch nicht verfügbar. Native Sync ist die aktuelle Bezeichnung im Menü. Der <a href="ROADMAP.md#reihenfolge-der-plattformen">Entwicklungsplan</a> sieht die Integration von Vita Sync vor.</p>
 
 [<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monatsabo ↗](https://boosty.to/vasyanvc) · [₽ Einmalige Spende ↗](https://boosty.to/vasyanvc/donate) · [So kannst du das Projekt unterstützen](Projects.md#so-kannst-du-das-projekt-unterstützen)
 </details>

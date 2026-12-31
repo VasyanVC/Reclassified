@@ -75,7 +75,7 @@ def build(out, llvm, base=None, packages=None):
     (obj/'version.rc').write_text(data.replace('@TUPLE@',VERSION.replace('.',',')).replace('@VERSION@',VERSION),'utf8')
     subprocess.run([llvm/'x86_64-w64-mingw32-windres.exe','version.rc','-O','coff','-o','icon.o'],cwd=obj,check=True)
     subprocess.run([llvm/'x86_64-w64-mingw32-gcc.exe','-Wall','-O2','-static','-s','-municode','-mwindows',
-        PORTABLE/'portable.c','icon.o','-o',out/'Reclassified.exe'],cwd=obj,check=True)
+        '-DRECLASSIFIED_SDK',PORTABLE/'portable.c','icon.o','-o',out/'Reclassified.exe'],cwd=obj,check=True)
     project=SHELL/'ReclassifiedShell.csproj'
     subprocess.run(['dotnet','publish',project,'-c','Release','-r','win-x64','--self-contained','true',
         '--artifacts-path',obj/'artifacts','-o',obj/'publish','-p:PublishSingleFile=true',
@@ -85,6 +85,7 @@ def build(out, llvm, base=None, packages=None):
         env=dict(os.environ,MSBUILDDISABLENODEREUSE='1'),check=True)
     for name in ('LauncherShell.exe','WebView2Loader.dll'):
         shutil.copyfile(obj/'publish'/name,native/name)
+    shutil.copyfile(ROOT/'recomplauncher.json',out/'recomplauncher.json')
     if base:
         (native/'LauncherWeb').mkdir()
         (native/'LauncherWeb/index.html').write_bytes(render(base).encode('utf8'))

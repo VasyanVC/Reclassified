@@ -1,15 +1,26 @@
-/* Reclassified 0.0.1. No registry changes or elevated install. */
+/* Reclassified 0.0.2. No registry changes or elevated install. */
 #define UNICODE 1
 #define _UNICODE 1
 #include <windows.h>
 #include <wchar.h>
+#ifdef RECLASSIFIED_SDK
+#include <shellapi.h>
+static int managed;
+#endif
 #include <strsafe.h>
 static wchar_t base[1024], path[1200], app[1200], cmd[1250], envPath[4096];
 static void fail(const wchar_t *reason) {
-    MessageBoxW(NULL,reason,L"Reclassified 0.0.1",MB_ICONERROR|MB_OK);
+    MessageBoxW(NULL,reason,L"Reclassified 0.0.2",MB_ICONERROR|MB_OK);
     ExitProcess(72);
 }
 static const wchar_t *local(const wchar_t *rel) {
+#ifdef RECLASSIFIED_SDK
+    // Route all generated paths together. App files stay in the installation.
+    if (managed && !wcsncmp(rel,L"Data",4) && (rel[4]==0 || rel[4]==L'\\')) {
+        if (FAILED(StringCchPrintfW(path,1200,L"%ls\\recompdata%ls",base,rel+4))) fail(L"Path too long.");
+        return path;
+    }
+#endif
     if (FAILED(StringCchPrintfW(path,1200,L"%ls\\%ls",base,rel))) fail(L"Path too long.");
     return path;
 }
@@ -33,6 +44,25 @@ int WINAPI wWinMain(HINSTANCE current,HINSTANCE prev,LPWSTR args,int show) {
     DWORD n=GetModuleFileNameW(NULL,base,1024);
     if (!n || n>=1024 || !wcsrchr(base,L'\\')) fail(L"Cannot resolve the application folder.");
     *wcsrchr(base,L'\\')=0;
+#ifdef RECLASSIFIED_SDK
+    wchar_t host[4]={0};
+    managed=GetEnvironmentVariableW(L"RECOMPLAUNCHER",host,4)==1 && host[0]==L'1';
+    if (managed) {
+        // Reject foreign roots rather than writing to the wrong installation.
+        wchar_t data[1200],full[1200];
+        DWORD len=GetEnvironmentVariableW(L"RECOMPLAUNCHER_DATA",data,1200);
+        if (len) {
+            if (len>=1200) return 73;
+            DWORD count=GetFullPathNameW(data,1200,full,NULL);
+            if (!count || count>=1200) return 73;
+            while (count && full[count-1]==L'\\') full[--count]=0;
+            const wchar_t *canonical=wcsncmp(full,L"\\\\?\\",4)==0 ? full+4 : full;
+            const wchar_t *expected=local(L"Data");
+            if (!wcsncmp(expected,L"\\\\?\\",4)) expected+=4;
+            if (_wcsicmp(canonical,expected)) return 73;
+        }
+    }
+#endif
     file(L"App\\Bin\\LauncherShell.exe"); file(L"App\\Bin\\Launcher.exe");
     file(L"App\\Bin\\LauncherWeb\\index.html"); file(L"App\\Nativ\\python\\python.exe");
     file(L"App\\WebView2\\msedgewebview2.exe"); file(L"App\\Nativ\\7zip\\7z.exe");
@@ -67,6 +97,22 @@ int WINAPI wWinMain(HINSTANCE current,HINSTANCE prev,LPWSTR args,int show) {
         L"%ls;%ls;%ls",local(L"App\\Nativ\\python"),system,win))) fail(L"Cannot locate Windows.");
     env(L"PATH",envPath);
     #include "settings.h"
+#ifdef RECLASSIFIED_SDK
+    if (managed) {
+        int count=0;
+        LPWSTR *argv=CommandLineToArgvW(GetCommandLineW(),&count);
+        if (!argv) return 74;
+        // Only these literal input paths reach the native picker. Never run a command from a path.
+        for(int i=1;i<count;i++) {
+            const wchar_t *arg=argv[i];
+            if (prefix(arg,L"--rl-game=")) env(L"ATIV_RL_GAME",arg+10);
+            else if (prefix(arg,L"--rl-update=")) env(L"ATIV_RL_UPDATE",arg+12);
+            else if (prefix(arg,L"--rl-system=")) env(L"ATIV_RL_SYSTEM",arg+12);
+            else if (!wcscmp(arg,L"--rl-quiet-menu")) env(L"ATIV_RL_QUIET_MENU",L"1");
+        }
+        LocalFree(argv);
+    }
+#endif
     if(qa) {
         env(L"ATIV_SESSION_LOG_DIR",local(L"Data\\telemetry"));
         env(L"SDL_AUDIODRIVER",L"dummy");

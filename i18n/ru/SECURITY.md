@@ -4,6 +4,11 @@
 
 <p align="center"><sub><a href="README.md#с-чего-начать"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Все руководства</a> › <a href="docs/README.md#о-проекте">🔒 Безопасность</a></sub></p>
 
+**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
+🛠️ [Исходный код и сборка](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+
+При прямом запуске данные хранятся в `Data`, через [RecompLauncher](https://recomplauncher.com/sdk) — в `recompdata`. Профили между ними автоматически не переносятся.
+
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Связанные темы в справке лаунчера</strong></summary>
 
@@ -16,7 +21,7 @@
 
 <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> 0.0.1 · 31 декабря 2026 года · <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> x64 · [Выпуски](https://github.com/VasyanVC/Reclassified/releases)
 
-В ZIP репозитория находятся только руководства и вспомогательные файлы. Наличие портативного лаунчера проверяйте в разделе Releases.
+В архиве репозитория находятся исходники и документация. Готовый лаунчер скачивайте в разделе [Releases](https://github.com/VasyanVC/Reclassified/releases).
 
 ## Данные для проверки
 
