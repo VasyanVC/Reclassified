@@ -1,3 +1,9 @@
-# Count the published documentation tools and GitHub configuration.
+# Project sources, documentation tools and GitHub configuration.
 .github/*.py -linguist-vendored linguist-detectable
 .github/**/*.yml -linguist-vendored linguist-detectable
+src/** text=auto eol=lf
+src/**/*.ico binary
+src/**/*.png binary
+src/**/*.ttf binary
+src/port/nativ/third_party/** linguist-vendored
+src/web/index.html.in linguist-language=HTML linguist-detectable

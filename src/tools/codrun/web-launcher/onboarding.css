@@ -1,0 +1,174 @@
+/* New profile only. The settings editor stays mounted in its original container. */
+#nick-dialog .intro-languages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:12px}
+#nick-dialog .intro-languages>span{grid-column:1/-1;color:#ccc;margin-bottom:3px}
+#nick-dialog .intro-languages svg{width:22px;height:16px;flex:none}
+#nick-dialog .intro-languages button,
+#nick-dialog .intro-languages button span,
+#nick-dialog .live-choice-head>span,
+#nick-dialog .nick-rule-head>span:first-child{min-width:0;overflow-wrap:anywhere}
+
+#nick-dialog .live-editor:has(.intro-languages) [data-draft-name],
+#nick-dialog [data-live-cancel][hidden]{display:none!important}
+.intro-nav button,#nick-dialog .intro-languages button{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;border-radius:8px;
+  padding:6px 10px;font:inherit;font-size:14px;color:#eeedeb;background:#292a2e;border:1px solid #ffffff27;cursor:pointer}
+.intro-nav button:hover,#nick-dialog .intro-languages button:is(:hover,[aria-pressed=true]){
+  border-color:#fa7c1c;color:#f89a5c}
+body[data-intro] :is(#footer-quick,.left-column){visibility:hidden!important}
+body[data-intro] #launcher-shade{pointer-events:none}
+body[data-intro]:not([data-intro="0"],[data-intro="10"]) #launcher #content{
+ position:fixed!important;inset:0!important;margin:auto!important;display:grid!important;grid-template-rows:auto minmax(0,1fr) auto!important;gap:0!important;
+ width:min(1480px,96vw)!important;max-width:none!important;height:94dvh!important;max-height:94dvh!important;
+ padding:0!important;overflow:hidden!important;background:#1b1c1f!important}
+.intro-nav{border-top:1px solid #ffffff19;background:#1f2024}
+.intro-nav button{min-width:100px;padding:8px 16px}
+.intro-nav button.intro-next{background:#ff7200;color:#141414;font-weight:550}
+.intro-nav button.intro-next:hover{background:#ff892c;color:#141414}
+.intro-progress{display:flex;flex:1;max-width:230px;gap:4px;margin-right:auto}
+.intro-progress i{height:4px;background:#414247;border-radius:4px;flex:1}
+.intro-progress .reached{background:#f98932}
+#game-setup footer .intro-nav{grid-column:1/-1;padding:0;border:none}
+@media(max-width:680px){
+ #nick-dialog .intro-languages{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#nick-dialog:has(.intro-languages){width:min(640px,92vw)!important}
+#nick-dialog:has(.intro-languages) .nick-editor-actions{position:sticky;bottom:0;background:#232427;z-index:3;padding:10px 0}
+@media(max-width:600px){
+ body[data-intro="10"] #game-setup footer{gap:4px;padding:8px}
+ body[data-intro="10"] #game-setup footer button{min-width:0;padding:7px;min-height:36px}
+}
+/* Same layout as the normal pages. The footer owns navigation throughout setup. */
+body[data-intro] #launcher #content .profile-page-top .profile-back{display:none!important}
+body[data-intro] #launcher #content .profile-page-top{grid-template-columns:minmax(0,1fr) auto!important}
+@media(max-width:600px){
+ body[data-intro] #launcher #content .profile-page-top:has(.settings-page-actions){grid-template-columns:minmax(0,1fr)!important}
+ body[data-intro] #content .settings-page-actions{grid-column:1;justify-self:start;flex-wrap:wrap}
+}
+body[data-intro] #launcher #content .profile-page-top :is(h1,h2){grid-column:1!important;justify-self:start}
+body[data-intro] #launcher #content>.profile-scroll-frame{grid-row:2!important}
+body[data-intro] #launcher #content>.shell-page{min-height:0}
+body[data-intro] #launcher #content .settings-body{max-width:854px;margin-inline:auto}
+/* The wizard has a wider frame and less vertical space than regular Display.
+   Keep the preview in flow so its thumbnails cannot cover calibration inputs. */
+body[data-intro] #content .calibration-workbench > .calibration-preview{position:static;z-index:auto}
+body[data-intro] #content .calibration-settings input{scroll-margin-block-start:8px}
+body[data-intro="9"] #launcher #content .settings-body{max-width:none}
+body[data-intro="12"] #launcher #content .shell-page{grid-row:1/3;max-height:100%;max-width:960px;width:100%;margin-inline:auto}
+.intro-nav,#nick-dialog:has(.intro-languages) .nick-editor-actions{
+ display:flex!important;align-items:center;gap:9px;justify-content:flex-end}
+.intro-nav{padding:12px 16px}
+.intro-progress{min-width:55px}
+body[data-intro="10"] #game-setup footer{position:sticky;bottom:0;z-index:3}
+body[data-intro="10"] #game-setup footer .intro-nav{display:contents!important}
+body[data-intro="10"] #game-setup footer{grid-template-columns:minmax(55px,230px) auto minmax(0,1fr) auto auto}
+body[data-intro="10"] #game-setup footer .intro-stop{order:-1;width:100%;grid-column:1;grid-row:1}
+body[data-intro="10"] #game-setup footer #game-setup-finish{
+ grid-column:2;grid-row:1;min-height:39px;padding:7px 12px}
+body[data-intro="10"] #game-setup footer .intro-back{grid-column:4;grid-row:1}
+body[data-intro="10"] #game-setup footer .intro-next{grid-column:5;grid-row:1}
+#content .intro-feedback{
+ min-width:0;max-width:48%;overflow-wrap:anywhere;line-height:1.35;
+ color:#f2f1f0;font-size:13px;font-weight:550;padding:5px 10px;
+ background:var(--graphite);border-radius:8px;pointer-events:none}
+#content .intro-feedback:empty{display:none}
+@media(max-width:680px){
+ #content .intro-nav:has(.intro-feedback:not(:empty)){
+   display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;
+   grid-template-areas:"progress back next" "notice back next";row-gap:4px}
+ #content .intro-nav .intro-stop{grid-area:progress;width:100%;min-width:0}
+ #content .intro-feedback{grid-area:notice;max-width:100%;justify-self:start;padding:2px 6px;font-size:12px}
+ #content .intro-back{grid-area:back}
+ #content .intro-next{grid-area:next}
+}
+body[data-intro="10"] #game-setup-status{grid-column:1/-1;grid-row:2}
+body[data-intro="10"] #game-setup-status:empty,body[data-intro="10"] [data-game-setup-cancel]{display:none!important}
+@media(max-width:680px){
+ .intro-nav{padding:8px;gap:6px}
+ .intro-nav button{min-width:0;padding:7px 10px}
+ .intro-progress{gap:2px}
+ body[data-intro="10"] #game-setup footer{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ body[data-intro="10"] #game-setup footer .intro-stop{max-width:none}
+ body[data-intro="10"] #game-setup-status{grid-row:3}
+ body[data-intro="10"] #game-setup footer .intro-back{grid-column:1;grid-row:2}
+ body[data-intro="10"] #game-setup footer .intro-next{grid-column:2;grid-row:2}
+}
+
+/* One motion owner while crossing between wizard steps and native dialogs. */
+body[data-intro-motion] #launcher #content,
+body[data-intro-motion] :is(#game-setup,#nick-dialog){
+ transition:none!important;pointer-events:none!important
+}
+body[data-intro-motion] :is(#game-setup,#nick-dialog)::backdrop{pointer-events:none}
+body[data-intro-motion] #game-setup :is(.prep-grid,.prep-state,.game-source){animation:none}
+
+/* Size the original HUD frame from the space between the wizard header and footer.
+   The scene keeps its 960:544 ratio. Never shrink the editor's text or controls. */
+body[data-intro="9"] #launcher #content .settings-scroll{container-type:size}
+body[data-intro="9"] #launcher #content .settings-body{
+ width:100%;box-sizing:border-box;padding-block:6px;max-width:clamp(835px,calc(161cqh + 155px),100%)}
+body[data-intro="9"] #content .intro-nav{padding-block:8px}
+body:is([data-intro="1"],[data-intro="4"],[data-intro="11"]) #launcher #content .settings-body{
+ width:100%;box-sizing:border-box;max-width:1400px;align-items:start}
+@container (min-width:920px){
+ body[data-intro="1"] #content .display-layout{
+   grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ body[data-intro="1"] #content .display-color{grid-column:2;grid-row:1/4}
+ body[data-intro="1"] #content .display-layout{grid-template-rows:auto auto 1fr}
+
+}
+@container (min-width:760px){
+ body[data-intro="11"] #launcher #content .settings-body{
+   grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+ body[data-intro="11"] #launcher #content .settings-body{padding-block:7px}
+ body[data-intro="11"] #content .group:first-child{grid-row:span 2}
+ body[data-intro="11"] #content .group{min-width:0}
+ body[data-intro="11"] #content .row{padding:4px 9px;line-height:1.28}
+ body[data-intro="11"] #content .row-label small{margin-top:2px;line-height:1.3}
+ body[data-intro="11"] #content .row .setting{flex:none}
+}
+@container (min-width:1120px){
+ body[data-intro="11"] #launcher #content .settings-body{
+   grid-template-columns:repeat(3,minmax(0,1fr))}
+ body[data-intro="11"] #content .group:nth-child(3){grid-column:2;grid-row:2}
+}
+
+/* The shared graphics renderer owns its breakpoints. Keep the device picker
+   and comparison panel in one column of the scrolling wizard body. */
+body:is([data-intro="4"],[data-intro="7"]) #launcher #content .settings-body{
+ grid-template-columns:minmax(0,1fr);min-width:0}
+body:is([data-intro="4"],[data-intro="7"]) #content .output-card{
+ min-width:0;width:100%;box-sizing:border-box}
+body[data-intro="4"] #content .graphics-page.mosaic{min-width:0;width:100%}
+body:is([data-intro="4"],[data-intro="7"],[data-intro="11"]) #launcher #content[data-settings-panel]{
+ height:fit-content!important;max-height:94dvh!important}
+body[data-intro="7"] #launcher #content[data-settings-panel]{width:min(870px,96vw)!important}
+body[data-intro="4"] #launcher #content[data-settings-panel]{min-height:min(94dvh,540px)}
+
+:is(#nick-dialog,.intro-nav) .intro-stop{
+ display:grid;flex:1;max-width:230px;min-width:0;margin-right:auto;gap:12px;grid-template-columns:minmax(0,1fr)}
+.intro-stop .intro-progress{width:100%;min-width:0;max-width:none}
+:is(#nick-dialog,#game-setup,#content) .intro-stop button{
+ justify-self:start;border:1px solid var(--reset-edge);color:var(--reset-text);
+ background:var(--reset-bg);--hover-edge:var(--reset-text);min-width:0;max-width:100%;
+ padding:6px 12px;min-height:32px;overflow-wrap:anywhere;border-radius:8px}
+:is(#nick-dialog,#game-setup,#content) .intro-stop button:enabled:is(:hover,:focus-visible){border-color:var(--reset-text)}
+:is(#nick-dialog,#game-setup,#content) .intro-stop button:disabled{opacity:.6;cursor:not-allowed}
+#nick-dialog .nick-editor-actions:has(.intro-stop){align-items:end}
+
+/* Keep the wizard footer outside the scrollable name and language area. */
+#nick-dialog:has(.intro-languages) .live-editor{
+ box-sizing:border-box;max-height:calc(100dvh - 34px);grid-template-rows:auto minmax(0,1fr) auto;
+}
+#nick-dialog:has(.intro-languages) .live-editor-content{
+ min-height:0;overflow:auto;scrollbar-width:thin;padding:3px;
+}
+#nick-dialog:has(.intro-languages) .nick-editor-actions{position:static}
+#nick-dialog .intro-starter{
+ display:flex;align-items:flex-start;gap:11px;margin-top:12px;padding:11px 12px;
+ border:1px solid #ffffff27;border-radius:10px;background:#25262a;cursor:pointer}
+#nick-dialog .intro-starter:is(:hover,:focus-within,:has(:checked)){border-color:#fa7c1c}
+#nick-dialog .intro-starter input{flex:none;width:17px;height:17px;margin:2px 0;accent-color:#ff7200;cursor:pointer}
+#nick-dialog .intro-starter span{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#nick-dialog .intro-starter strong{display:block;color:#f2f1f0;font-size:15px;line-height:1.35;font-weight:600}
+#nick-dialog .intro-starter small{display:block;color:#c7c7cb;font-size:13px;line-height:1.4;margin-top:3px}
+

@@ -1,0 +1,9 @@
+.graphics-osd[data-profile] {
+  --monitor-accent:#64efc9;
+  background:#070c13c9;
+  color:#f5f8fd;
+  white-space:pre;
+  border-inline-start:calc(2px * var(--osd-scale)) solid var(--monitor-accent);
+}
+.graphics-osd[data-profile] > :first-child { color:var(--monitor-accent); }
+.graphics-osd[data-profile="3"] svg { display:block; width:0; min-width:100%; height:3em; color:var(--monitor-accent); }

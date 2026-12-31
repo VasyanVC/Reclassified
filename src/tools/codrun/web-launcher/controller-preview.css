@@ -1,0 +1,38 @@
+/* Only the controls page uses the selected layout accent. */
+.vita-page:has([data-pad-theme="playstation"]),
+.vita-page [data-vita-layout="playstation"] {--pad-color:#72bcff}
+.vita-page:has([data-pad-theme="xbox"]),
+.vita-page [data-vita-layout="xbox"] {--pad-color:#78da88}
+.vita-page:has([data-pad-theme="nintendo"]),
+.vita-page [data-vita-layout="nintendo"] {--pad-color:#ff7979}
+.vita-page .vita-toolbar :is([data-vita-layout][aria-pressed=true],.vita-detected-layout),
+.vita-page .vita-capability:is([data-state=wired],[data-state=wireless],[data-state=available]) {
+  color:var(--pad-color);
+  background:color-mix(in srgb,var(--pad-color) 13%,#1d1e22);
+  border-color:color-mix(in srgb,var(--pad-color) 80%,transparent);
+}
+.vita-page .vita-layouts {gap:4px}
+.vita-page .vita-layouts button {padding-inline:7px;white-space:nowrap}
+.vita-page [data-gamepad-name] {font-size:13px;font-weight:600;line-height:1.4}
+.vita-page .vita-bind[data-pad-live] {
+  border-color:var(--pad-color);
+  background:color-mix(in srgb,var(--pad-color) 15%,#202124);
+}
+.vita-page .vita-bind[data-pad-live] [data-vita-chip=assigned] {border-color:var(--pad-color)}
+.vita-page .vita-hotspot[data-pad-live]>:is(path,rect) {fill:var(--pad-color);stroke:#fff;stroke-width:1}
+.vita-page .vita-hotspot[data-pad-live]:is([data-vita-part=front],[data-vita-part=rear])>rect {
+  fill:color-mix(in srgb,var(--pad-color) 32%,#25272b);stroke:var(--pad-color);
+}
+.vita-page .vita-hotspot:is([data-vita-part=leftstick],[data-vita-part=rightstick])>path+path {
+  transform:var(--stick-offset,none);
+}
+.vita-page .vita-hotspot[data-pad-live]:is([data-vita-part=leftstick],[data-vita-part=rightstick])>path+path {
+  fill:#202124;stroke:#fff;
+}
+
+.vita-page .vita-toolbar [data-vita-layout]:enabled:is(:hover,:focus-visible) {
+  color:var(--pad-color);
+}
+
+/* The badge carries the layout color independently of its pictogram. */
+.vita-page .vita-capability > .icon { color:#fff }

@@ -1,0 +1,56 @@
+// Plain text only. Keep the effect close to the corresponding control.
+const settingHints = {
+  volume:['Меняет громкость всех звуков игры.','Adjusts all game audio.'],
+  effectsVolume:['Звуки окружения, движения и боя.','Controls ambient, movement and combat sounds.'],
+  voiceVolume:['Громкость речи и команд персонажей.','Adjusts dialogue and character callouts.'],
+  musicVolume:['Меняет громкость музыки отдельно от голосов.','Adjusts background music.'],
+  latency:['Помогает совместить звук с изображением.','Helps synchronize sound with the picture.'],
+  fullscreen:['Игра занимает весь экран без рамки окна.','Fills the screen and hides the window frame.'],
+  vsync:['Уменьшает разрывы кадра. Может увеличить задержку ввода.','Reduces screen tearing. May increase input lag.'],
+  fov:['Чем шире обзор, тем больше видно по бокам и тем мельче объекты в центре.','A wider view shows more on the sides and makes objects in the center look smaller.'],
+  color:['Сравните изображение до и после настройки на нескольких сценах.','Compare the original and adjusted image across several scenes.'],
+  bright:['Делает весь кадр светлее или темнее.','Lightens or darkens the whole image.'],
+  contrast:['Меняет разницу между светлыми и тёмными участками.','Changes the difference between light and dark areas.'],
+  gamma:['Регулирует яркость средних тонов.','Adjusts midtone brightness.'],
+  sharp:['При 0 % резкость отключена. Высокие значения усиливают шум.','0% disables sharpening. High values can amplify noise.'],
+  stats:['Выберите показатели и перетащите их на удобное место в кадре.','Choose the metrics and drag the overlay into position.'],
+  sensitivity:['Как быстро поворачивается камера при движении мыши.','Controls how fast the camera turns with the mouse.'],
+  deadzone:['Увеличьте, если стик движется сам.','Increase to reduce stick drift.'],
+  gamepadLookX:['Скорость поворота влево и вправо.','Sets horizontal turn speed.'],
+  gamepadLookY:['Скорость взгляда вверх и вниз.','Sets vertical look speed.'],
+  padTouchSpeed:['Скорость перемещения указателя.','Adjusts pointer speed.'],
+  gyro:['Наведение наклоном геймпада.','Aim by tilting the controller.'],
+  gyroSpeed:['Отклик камеры на наклон.','Controls how far the camera turns when tilted.'],
+  padRumble:['Отклик геймпада на события игры.','Feel game events through the controller.'],
+  padRumbleStrength:['Мощность вибрации геймпада.','Controls vibration intensity.'],
+  health:['Защищает игрока от любого урона.','Protects the player from all damage.'],
+  onehit:['Противник погибает от первого попадания.','A single hit defeats an enemy.'],
+  ammo:['Пополняет боезапас оружия и подствольных модулей.','Replenishes ammunition for weapons and attachments.'],
+  grenades:['После броска запас восстанавливается.','Restores lethal grenades after each throw.'],
+  tactical:['После использования запас восстанавливается.','Restores supplies after each use.'],
+  quiet_enemies:['Противники перестают стрелять.','Stops enemies from firing.'],
+  allies:["Защита союзников ещё не проверена в бою.","Ally protection still needs testing in combat."],
+  skip_intros:["Пропускает 10 роликов операций.","Skips the 10 Operations videos."],
+  account:['Меняет уровень только в выбранном профиле.','Changes the level only in the selected profile.'],
+  unlock:['Позволяет выбирать миссии в любом порядке.','Lets you select missions in any order.'],
+  trophies:['Отмечает все награды как полученные в профиле.','Marks all trophies as earned in the profile.'],
+  tutorial:['Возвращает предложение пройти обучение.','Restores the training prompt.'],
+  stars:['Присваивает по три звезды за каждое задание.','Awards three stars for every challenge in this mode.'],
+  score:['Записывает максимальный результат в таблицу рекордов профиля.','Sets the highest score in the local record table.'],
+  time:['Записывает лучшее время в таблицу рекордов профиля.','Records the best time in the profile leaderboards.'],
+  progress:['Обновляет рекорд выживания на каждой арене.','Updates the survival record for each arena.'],
+  precision:['При стрельбе от бедра и в прицеле пули летят в одну точку.','Shots stay on target when firing from the hip or aiming down sights.'],
+  saves:['Прогресс выбранного профиля. Перед заменой файлов создайте резервную копию.','Progress for the selected profile. Back up these files before replacing them.'],
+  application:['Папка с программой запуска и её компонентами.','The launcher and its components.'],
+  gameSource:['Исходные файлы, выбранные при подготовке игры.','Original files selected during setup.'],
+  game:['Рабочая копия, из которой запускается игра.','The working copy used to run the game.'],
+  softwareSource:['Пакет обновления, из которого установлено системное ПО.','The update package used to install the system software.'],
+  software:['Системные файлы, необходимые для запуска игры.','System files needed to run the game.'],
+};
+function settingHint(id) {
+  const key = ({customDeadzone:'deadzone',customTouchSpeed:'padTouchSpeed'})[id] || id.split('-').pop();
+  return settingHints[key]?.[homeLanguage==='en'?1:0] || '';
+}
+function panelHint(id) {
+  return '<small class="panel-hint">'+settingHint(id)+'</small>';
+}

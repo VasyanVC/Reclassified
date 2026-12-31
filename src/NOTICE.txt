@@ -1,0 +1,20 @@
+Reclassified 0.0.1 desktop source reference, 31 December 2026
+Copyright (C) 2026 VasyanVC for original contributions.
+SPDX-License-Identifier: GPL-3.0-only
+
+The root LICENSE applies to original program code, build scripts and documentation
+automation. No extra non-commercial restriction applies to that grant. Artwork,
+brand names, fonts, game materials and third-party components have separate terms.
+
+This tree adapts Project Nativ (GPL-2.0-or-later) for the Windows launcher and the
+four listed Vita title IDs. Original source and authorship are preserved in
+port/nativ/LICENSE, CONTRIBUTORS.txt and THIRD_PARTY.txt. Reclassified's changes
+to this fork include the preparation pipeline, profiles and trophy tracking,
+game hooks, input, overlays, rendering, Windows presentation and packaging.
+See CHANGES.txt for the per-file list of local changes and generated substitutes.
+Nativ baseline https://github.com/TheLostPantheon/nativ/tree/b18dd32b0e3f6b136826acf3520ce40f4d414f7b
+Upstream license grants and third-party notices remain in effect.
+
+Onest font license in tools/codrun/web-launcher/Onest-OFL.txt.
+Additional notices in tools/codrun/web-launcher/notices and port/nativ/third_party.
+This license does not convey rights to the game, its updates or Sony system software.

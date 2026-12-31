@@ -1,0 +1,56 @@
+#footer-quick {--release-green:#91dbb6}
+#footer-quick #corner-menu {background:none;border:none;padding:0;box-shadow:none;backdrop-filter:none;border-radius:12px}
+#corner-menu .account-surface,#release-banner {background:#232427f5;border:1px solid #ffffff33;border-radius:12px;padding:8px;backdrop-filter:blur(16px)}
+#release-banner {margin-top:7px;padding:9px 12px;container-type:inline-size}
+#corner-menu #corner-version-row {grid-template-columns:32px minmax(0,1fr);padding:5px 4px 1px;gap:5px}
+#corner-version-row button,.release-actions button {display:flex;justify-content:center;align-items:center;gap:5px;min-width:0;min-height:30px;padding:0 6px;font:inherit;font-size:11px;color:inherit;background:#ffffff05;border:1px solid #ffffff26;border-radius:6px}
+#corner-version-row #corner-journal {background:none;border-color:transparent;justify-content:start;padding:0 5px}
+#corner-version-row strong {font:inherit;font-variant-numeric:tabular-nums}
+#release-label {justify-self:start}
+#corner-installed {color:var(--orange-text)}
+#corner-version-row #corner-update-target {align-items:center;gap:6px;color:var(--release-green)}
+#footer-quick[data-release=update] #corner-journal {display:grid;grid-template-columns:1fr auto auto 1fr;gap:6px}
+#primary-menu .home-shaders .home-child-status[data-spin] {animation:none}
+#primary-menu .home-shaders .home-child-status .shader-refresh {color:var(--save-text);display:block}
+#primary-menu .home-shaders .shader-refresh,
+#footer-quick :is(#release-indicator,#corner-version-row,.release-actions) svg {width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#footer-quick #release-indicator,#release-offline {display:flex;align-items:center}
+#release-indicator,.release-actions>svg {color:var(--release-green)}
+[data-release=offline] #release-indicator,#release-offline {color:#f6afa3}
+#release-offline,.release-chevron {margin-left:auto}
+#release-offline:not([hidden])+.release-chevron {margin-left:0}
+#footer-quick .release-chevron {color:var(--orange-text);transition:transform .2s}
+#footer-quick [aria-expanded=true]>.release-chevron {transform:rotate(180deg)}
+#release-progress {margin:5px 4px 0;background:#f89a5c35;overflow:hidden;border-radius:2px}
+#release-progress:after {content:"";display:block;width:45%;height:2px;background:var(--orange);animation:release-pass 1s infinite ease-in-out}
+#primary-menu .home-child [data-spin] .shader-refresh,
+[data-release=checking] :is(#release-indicator,#release-refresh) svg {color:var(--save-text);animation:release-spin 1s linear infinite}
+@keyframes release-spin {to{transform:rotate(360deg)}}
+@keyframes release-pass {from{transform:translateX(-100%)}to{transform:translateX(225%)}}
+.release-actions {display:grid;grid-template-columns:28px max-content minmax(max-content,1fr) minmax(max-content,1.35fr);align-items:center;gap:5px}
+.release-actions>svg {justify-self:center}
+#release-heading {padding-inline:6px 2px;font:400 11px Onest,sans-serif}
+.release-actions #corner-install {grid-column:auto;color:var(--release-green);border-color:#91dbb673;background:#91dbb610}
+.release-actions #release-more {color:var(--orange-text);gap:3px;padding-inline:4px}
+#release-more .release-chevron {margin:0}
+#footer-quick #corner-menu :is(.release-actions button,#corner-journal):is(:hover,:focus-visible) {border-color:var(--orange);background:#ffffff09}
+.release-details {padding:9px 5px 2px;margin-top:7px;border-top:1px solid #ffffff22;font-size:11px;overflow-wrap:anywhere}
+.release-details strong {color:var(--orange-text)}
+#available-details strong {color:var(--release-green)}
+.release-details p {margin:5px 0;white-space:pre-wrap;line-height:1.5;color:#d4d4d6;user-select:text}
+#footer-quick :is(#release-indicator,#release-banner,#release-progress,#corner-update-target,#release-offline,.release-details)[hidden] {display:none!important}
+@media(prefers-reduced-motion:no-preference){
+  #release-banner,.release-details {animation:release-enter .22s ease-out}
+  @keyframes release-enter {from{opacity:0;transform:translateY(-4px)}}
+}
+@media(prefers-reduced-motion:reduce){
+  #footer-quick #release-progress:after{animation:none;width:100%}
+  #primary-menu .home-child [data-spin] .shader-refresh,
+  #footer-quick :is(#release-indicator,#release-refresh) svg {animation:none}
+}
+@container(max-width:275px){
+  .release-actions {grid-template-columns:22px 1fr 1fr 22px}
+  #release-heading {grid-column:2/-1}
+  .release-actions #corner-install {grid-column:1/3}
+  .release-actions #release-more {grid-column:3/-1}
+}

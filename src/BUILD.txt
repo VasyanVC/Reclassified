@@ -1,0 +1,23 @@
+Reclassified 0.0.1 • Desktop source reference
+
+This retrospective snapshot records the portable desktop sources for the first
+Windows x64 release. It does not change the v0.0.1 tag or the release files.
+The common Nativ fork is the source available at the time of this export.
+This is not a claim of binary reproducibility for the player executables.
+
+Use Windows x64, Python 3.11+, .NET 8 SDK and LLVM-MinGW. For the shell,
+wrapper and web page, run the following command from src/. The output and
+the sibling -objects directory must be new.
+
+    python -I -B build.py --llvm C:\tools\llvm-mingw\bin --out C:\Builds\Components --base-zip C:\Downloads\Reclassified-0.0.1-Windows-x64.zip
+
+The SHA-256 pin in build.py identifies the published archive at
+https://github.com/VasyanVC/Reclassified/releases/tag/v0.0.1
+The template restores dictionaries, trophy strings and media using that
+local package. Skip --base-zip to compile the wrapper and shell alone.
+
+These components require the remaining runtime and data from the package.
+The repository omits game data, keys, firmware, personal files and compiled
+players. Upstream decrypt/ and recompiler/guestfix.py are external inputs
+for the full native pipeline. Three native art headers use empty placeholders.
+See NOTICE.txt and port/nativ/THIRD_PARTY.txt for attribution and scope.

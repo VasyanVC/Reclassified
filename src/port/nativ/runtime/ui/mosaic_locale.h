@@ -1,0 +1,408 @@
+// Included by mosaic.h inside namespace mosaic. Keep keys sorted by UTF-8 bytes.
+// Russian uses the original call-site strings. English and unknown locales use the key.
+#pragma once
+
+static const char *mosaic_translate(const char *english) {
+    static const char *const languages[] = {"de", "fr", "es", "it", "pl", "ja"};
+    static const int language = [] {
+        char code[16];
+        const char *selected = settings_str("launcher_language", "ru", code, sizeof code);
+        for (int i = 0; i < IM_ARRAYSIZE(languages); ++i)
+            if (!strcmp(selected, languages[i]))
+                return i;
+        return -1;
+    }();
+    if (language < 0 || !english)
+        return english;
+
+    static const struct {
+        const char *key;
+        const char *text[IM_ARRAYSIZE(languages)];
+    } strings[] = {
+        {"%.0f ms", {"%.0f ms", "%.0f ms", "%.0f ms", "%.0f ms", "%.0f ms", "%.0f ミリ秒"}},
+        {"(empty)", {"(leer)", "(vide)", "(vacío)", "(vuoto)", "(puste)", "（空き）"}},
+        {"Activate killstreak", {"Abschussserie aktivieren", "Activer la série d’éliminations", "Activar racha de bajas", "Attiva serie di uccisioni", "Aktywuj serię zabójstw", "キルストリークを発動"}},
+        {"Adjusts all game audio.", {"Regelt die gesamte Spiellautstärke.", "Règle le volume général du jeu.", "Ajusta el volumen general del juego.", "Regola il volume generale del gioco.", "Reguluje głośność całej gry.", "ゲーム全体の音量を調整します。"}},
+        {"Adjusts background music.", {"Passt die Hintergrundmusik an.", "Ajuste la musique de fond.", "Ajuste la música de fondo.", "Regola la musica di sfondo.", "Dostosowuje muzykę w tle.", "背景音楽を調整します。"}},
+        {"Adjusts dark areas.", {"Passt dunkle Bereiche an.", "Règle les zones sombres.", "Ajusta las zonas oscuras.", "Regola le aree scure.", "Dostosowuje ciemne obszary.", "暗い部分を調整します。"}},
+        {"Adjusts dialogue and character callouts.", {"Regelt die Lautstärke von Dialogen und Zurufen.", "Règle le volume des dialogues et des ordres.", "Ajusta el volumen de los diálogos y las órdenes.", "Regola il volume dei dialoghi e degli ordini.", "Reguluje głośność dialogów i komend.", "会話やキャラクターの掛け声の音量を調整します。"}},
+        {"Adjusts light areas.", {"Passt helle Bereiche an.", "Règle les zones claires.", "Ajusta las zonas claras.", "Regola le aree chiare.", "Dostosowuje jasne obszary.", "明るい部分を調整します。"}},
+        {"Adjusts midtones. 1.00 is original.", {"Passt die Mitteltöne an. Standardwert 1,00.", "Règle les tons moyens. Valeur initiale 1,00.", "Ajusta los tonos medios. Valor original 1,00.", "Regola i mezzitoni. Valore originale 1,00.", "Reguluje tony średnie. Wartość początkowa 1,00.", "中間調を調整します。初期値は1.00です。"}},
+        {"Aim", {"Zielen", "Viser", "Apuntar", "Mira", "Celowanie", "照準"}},
+        {"Aim and fire", {"Zielen und Schießen", "Viser et tirer", "Apuntar y disparar", "Mira e fuoco", "Celowanie i strzelanie", "照準と射撃"}},
+        {"All trophies", {"Alle Trophäen", "Tous les trophées", "Todos los trofeos", "Tutti i trofei", "Wszystkie trofea", "すべてのトロフィー"}},
+        {"An error occurred.", {"Ein Fehler ist aufgetreten.", "Une erreur est survenue.", "Se ha producido un error.", "Si è verificato un errore.", "Wystąpił błąd.", "エラーが発生しました。"}},
+        {"Audio", {"Audio", "Audio", "Audio", "Audio", "Dźwięk", "音声"}},
+        {"Audio delay", {"Audioverzögerung", "Décalage audio", "Retardo de audio", "Ritardo audio", "Opóźnienie dźwięku", "音声の遅延"}},
+        {"Audio output", {"Audioausgabe", "Sortie audio", "Salida de audio", "Uscita audio", "Wyjście audio", "音声出力"}},
+        {"Audio preview unavailable", {"Hörprobe nicht verfügbar", "Aperçu audio indisponible", "Muestra de audio no disponible", "Anteprima audio non disponibile", "Próbka dźwięku niedostępna", "音声を試聴できません"}},
+        {"Auto", {"Auto", "Automatique", "Auto", "Auto", "Auto", "自動"}},
+        {"Auto (Default)", {"Auto (Standard)", "Automatique (Par défaut)", "Auto (Predeterminado)", "Auto (Predefinito)", "Auto (Domyślnie)", "自動（既定）"}},
+        {"Auto (launcher display)", {"Auto (Launcher-Bildschirm)", "Auto (écran du lanceur)", "Auto (pantalla del lanzador)", "Auto (schermo del launcher)", "Auto (ekran programu)", "自動（ランチャーの画面）"}},
+        {"Automatic detection", {"Automatische Erkennung", "Détection automatique", "Detección automática", "Rilevamento automatico", "Automatyczne wykrywanie", "自動検出"}},
+        {"Back", {"Zurück", "Retour", "Volver", "Indietro", "Wstecz", "戻る"}},
+        {"Balances green and magenta.", {"Verschiebt den Farbton zwischen Grün und Magenta.", "Équilibre le vert et le magenta.", "Equilibra el verde y el magenta.", "Bilancia il verde e il magenta.", "Reguluje balans zieleni i magenty.", "緑とマゼンタのバランスを調整します。"}},
+        {"Balances warm and cool tones.", {"Gleicht warme und kühle Farbtöne aus.", "Équilibre les tons chauds et froids.", "Equilibra los tonos cálidos y fríos.", "Bilancia i toni caldi e freddi.", "Reguluje balans ciepłych i chłodnych barw.", "暖色と寒色のバランスを調整します。"}},
+        {"Blocks supported hostile attacks and keeps enemies present for mission objectives.", {"Blockiert unterstützte Angriffe. Gegner bleiben für Missionsziele im Spiel.", "Bloque les attaques prises en charge. Les ennemis restent présents pour les objectifs de mission.", "Bloquea los ataques compatibles. Los enemigos siguen presentes para cumplir los objetivos.", "Blocca gli attacchi supportati. I nemici restano in gioco per gli obiettivi della missione.", "Blokuje obsługiwane ataki. Wrogowie pozostają na mapie, aby można było wykonać cele misji.", "対応する敵の攻撃を無効にします。任務の達成に必要な敵はマップに残ります。"}},
+        {"Brightness", {"Helligkeit", "Luminosité", "Brillo", "Luminosità", "Jasność", "明るさ"}},
+        {"Bronze", {"Bronze", "Bronze", "Bronce", "Bronzo", "Brąz", "ブロンズ"}},
+        {"Building this area's graphics for the first time", {"Grafik für diesen Bereich wird vorbereitet", "Préparation des graphismes de la zone", "Preparando los gráficos de esta zona", "Preparazione grafica dell’area", "Przygotowywanie grafiki obszaru", "エリアの描画を準備中"}},
+        {"Buttons", {"Tasten", "Touches", "Botones", "Pulsanti", "Przyciski", "ボタン"}},
+        {"Camera", {"Kamera", "Caméra", "Cámara", "Visuale", "Kamera", "カメラ"}},
+        {"Cancel", {"Abbrechen", "Annuler", "Cancelar", "Annulla", "Anuluj", "キャンセル"}},
+        {"Cannot continue the application. No memory card is inserted.", {"Ohne Speicherkarte kann das Spiel nicht fortgesetzt werden.", "Impossible de continuer sans carte mémoire.", "No puedes continuar sin tarjeta de memoria.", "Impossibile continuare senza scheda di memoria.", "Bez karty pamięci nie można kontynuować.", "メモリーカードがないため続行できません。"}},
+        {"Cannot perform this operation. No memory card is inserted.", {"Dieser Vorgang erfordert eine Speicherkarte.", "Cette opération nécessite une carte mémoire.", "Esta operación requiere una tarjeta de memoria.", "L’operazione richiede una scheda di memoria.", "Ta operacja wymaga karty pamięci.", "この操作にはメモリーカードが必要です。"}},
+        {"Change stance", {"Haltung wechseln", "Changer de posture", "Cambiar postura", "Cambia postura", "Zmień postawę", "姿勢変更"}},
+        {"Changes colour intensity.", {"Regelt die Farbintensität.", "Règle l’intensité des couleurs.", "Ajusta la intensidad del color.", "Regola l’intensità dei colori.", "Reguluje intensywność kolorów.", "色の鮮やかさを調整します。"}},
+        {"Changes separation between light and dark tones.", {"Ändert den Unterschied zwischen hellen und dunklen Tönen.", "Modifie l’écart entre les tons clairs et foncés.", "Ajusta la diferencia entre tonos claros y oscuros.", "Regola la differenza tra toni chiari e scuri.", "Zmienia różnicę między jasnymi i ciemnymi tonami.", "明暗の差を調整します。"}},
+        {"Changes the brightness of the finished image.", {"Regelt die Helligkeit des gesamten Bildes.", "Règle la luminosité de toute l’image.", "Ajusta el brillo de toda la imagen.", "Regola la luminosità dell’intera immagine.", "Reguluje jasność całego obrazu.", "画面全体の明るさを調整します。"}},
+        {"Cheats", {"Cheats", "Codes de triche", "Trucos", "Trucchi", "Kody", "チート"}},
+        {"Circle / Enter: choose", {"○ / Enter wählen", "○ / Entrée choisir", "○ / Intro elegir", "○ / Invio scegli", "○ / Enter wybór", "○ / Enter 決定"}},
+        {"Circle / Enter: choose    Cross / Esc: back", {"○ / Enter wählen    × / Esc zurück", "○ / Entrée choisir    × / Échap retour", "○ / Intro elegir    × / Esc volver", "○ / Invio scegli    × / Esc indietro", "○ / Enter wybór    × / Esc wstecz", "○ / Enter 決定    × / Esc 戻る"}},
+        {"Color", {"Farbe", "Couleur", "Color", "Colore", "Kolor", "色"}},
+        {"Compact", {"Kompakt", "Compact", "Compacto", "Compatto", "Kompaktowy", "コンパクト"}},
+        {"Compiling shaders", {"Shader-Kompilierung", "Compilation des shaders", "Compilación de sombreadores", "Compilazione shader", "Kompilacja shaderów", "シェーダーのコンパイル"}},
+        {"Continue?", {"Fortfahren?", "Continuer ?", "¿Continuar?", "Continuare?", "Kontynuować?", "続けますか？"}},
+        {"Contrast", {"Kontrast", "Contraste", "Contraste", "Contrasto", "Kontrast", "コントラスト"}},
+        {"Controller", {"Controller", "Manette", "Mando", "Controller", "Kontroler", "コントローラー"}},
+        {"Controller layout", {"Controllerbelegung", "Disposition de la manette", "Distribución del mando", "Schema del controller", "Układ kontrolera", "コントローラーの配置"}},
+        {"Controls", {"Steuerung", "Commandes", "Controles", "Comandi", "Sterowanie", "操作"}},
+        {"Controls ambient, movement and combat sounds.", {"Steuert Umgebungs-, Bewegungs- und Kampfgeräusche.", "Contrôle les bruits ambiants, de mouvement et de combat.", "Controla sonidos ambiente, movimiento y combate.", "Controlla i suoni ambientali, di movimento e di combattimento.", "Steruje dźwiękami otoczenia, ruchu i walki.", "環境音、移動音、戦闘音を調整します。"}},
+        {"Could not switch audio output", {"Audioausgabe konnte nicht gewechselt werden", "Impossible de changer la sortie audio", "No se pudo cambiar la salida de audio", "Impossibile cambiare uscita audio", "Nie udało się zmienić wyjścia audio", "音声出力を切り替えられませんでした"}},
+        {"Could not switch monitor", {"Monitorwechsel fehlgeschlagen", "Impossible de changer de moniteur", "No se pudo cambiar de monitor", "Impossibile cambiare monitor", "Nie udało się zmienić monitora", "モニターを切り替えられませんでした"}},
+        {"Cross / Enter    Circle / Esc: back", {"× / Enter    ○ / Esc zurück", "× / Entrée    ○ / Échap retour", "× / Intro    ○ / Esc volver", "× / Invio    ○ / Esc indietro", "× / Enter    ○ / Esc wstecz", "× / Enter    ○ / Esc 戻る"}},
+        {"Cross / Enter: choose", {"× / Enter wählen", "× / Entrée choisir", "× / Intro elegir", "× / Invio scegli", "× / Enter wybór", "× / Enter 決定"}},
+        {"Cross / Enter: choose    Circle / Esc: back", {"× / Enter wählen    ○ / Esc zurück", "× / Entrée choisir    ○ / Échap retour", "× / Intro elegir    ○ / Esc volver", "× / Invio scegli    ○ / Esc indietro", "× / Enter wybór    ○ / Esc wstecz", "× / Enter 決定    ○ / Esc 戻る"}},
+        {"Custom device", {"Benutzerdefiniertes Gerät", "Périphérique personnalisé", "Dispositivo personalizado", "Dispositivo personalizzato", "Urządzenie niestandardowe", "カスタム機器"}},
+        {"D-pad", {"Steuerkreuz", "Croix directionnelle", "Cruceta", "Croce direzionale", "Krzyżak", "方向キー"}},
+        {"Defeats enemies with one hit in single-player.", {"Im Einzelspielermodus genügt ein Treffer pro Gegner.", "En solo, un coup suffit à éliminer un ennemi.", "En solitario, basta un impacto para eliminar a un enemigo.", "In giocatore singolo basta un colpo per eliminare un nemico.", "W grze jednoosobowej jedno trafienie eliminuje wroga.", "シングルプレイで敵を一撃で倒せます。"}},
+        {"Deletion complete.", {"Spielstand gelöscht.", "Sauvegarde supprimée.", "Partida eliminada.", "Salvataggio eliminato.", "Usunięto zapis.", "削除しました。"}},
+        {"Detailed", {"Detailliert", "Détaillé", "Detallado", "Dettagliato", "Szczegółowy", "詳細"}},
+        {"Device unavailable. Using Auto.", {"Gerät nicht verfügbar. Auto ist aktiv.", "Périphérique indisponible. Mode automatique activé.", "Dispositivo no disponible. Se usa el modo automático.", "Dispositivo non disponibile. Modalità automatica attiva.", "Urządzenie niedostępne. Włączono tryb automatyczny.", "機器が使用できないため、自動に切り替えました。"}},
+        {"Direct: the game turns as far as the mouse moves [F8]", {"Direkte Maussteuerung [F8]", "Contrôle direct à la souris [F8]", "Control directo con el ratón [F8]", "Controllo diretto con il mouse [F8]", "Bezpośrednie sterowanie myszą [F8]", "マウスで直接操作 [F8]"}},
+        {"Display", {"Anzeige", "Affichage", "Pantalla", "Schermo", "Ekran", "画面"}},
+        {"Do you want to cancel deleting?", {"Löschen abbrechen?", "Annuler la suppression ?", "¿Cancelar la eliminación?", "Annullare l’eliminazione?", "Anulować usuwanie?", "削除を中止しますか？"}},
+        {"Do you want to cancel loading?", {"Laden abbrechen?", "Annuler le chargement ?", "¿Cancelar la carga?", "Annullare il caricamento?", "Anulować wczytywanie?", "ロードを中止しますか？"}},
+        {"Do you want to cancel saving?", {"Speichern abbrechen?", "Annuler la sauvegarde ?", "¿Cancelar el guardado?", "Annullare il salvataggio?", "Anulować zapisywanie?", "セーブを中止しますか？"}},
+        {"Do you want to delete this saved data?", {"Spielstand löschen?", "Supprimer cette sauvegarde ?", "¿Borrar esta partida?", "Eliminare questo salvataggio?", "Usunąć ten zapis?", "このセーブデータを削除しますか？"}},
+        {"Do you want to load this saved data?", {"Spielstand laden?", "Charger cette sauvegarde ?", "¿Cargar esta partida?", "Caricare questo salvataggio?", "Wczytać ten zapis?", "このセーブデータを読み込みますか？"}},
+        {"Do you want to overwrite this saved data?", {"Spielstand überschreiben?", "Écraser cette sauvegarde ?", "¿Sobrescribir esta partida?", "Sovrascrivere questo salvataggio?", "Nadpisać ten zapis?", "このセーブデータを上書きしますか？"}},
+        {"Do you want to save?", {"Spiel speichern?", "Sauvegarder la partie ?", "¿Guardar la partida?", "Salvare la partita?", "Zapisać grę?", "セーブしますか？"}},
+        {"Down", {"Unten", "Bas", "Abajo", "Giù", "W dół", "下"}},
+        {"Effects", {"Effekte", "Effets", "Efectos", "Effetti", "Efekty", "効果音"}},
+        {"Enter or Circle: %s    Esc or Cross: cancel", {"Enter / ○ %s    Esc / × abbrechen", "Entrée / ○ %s    Échap / × annuler", "Intro / ○ %s    Esc / × cancelar", "Invio / ○ %s    Esc / × annulla", "Enter / ○ %s    Esc / × anuluj", "Enter / ○ %s    Esc / × キャンセル"}},
+        {"Enter or Cross: %s    Esc or Circle: cancel", {"Enter / × %s    Esc / ○ abbrechen", "Entrée / × %s    Échap / ○ annuler", "Intro / × %s    Esc / ○ cancelar", "Invio / × %s    Esc / ○ annulla", "Enter / × %s    Esc / ○ anuluj", "Enter / × %s    Esc / ○ キャンセル"}},
+        {"Exit", {"Beenden", "Quitter", "Salir", "Esci", "Wyjdź", "終了"}},
+        {"Exit game", {"Spiel beenden", "Quitter le jeu", "Salir del juego", "Esci dal gioco", "Wyjdź z gry", "ゲームを終了"}},
+        {"Exit game?", {"Spiel beenden?", "Quitter le jeu ?", "¿Salir del juego?", "Uscire dal gioco?", "Wyjść z gry?", "ゲームを終了しますか？"}},
+        {"FSR 3.1 anti-aliasing off", {"FSR 3.1 Kantenglättung aus", "Anticrénelage FSR 3.1 désactivé", "Suavizado FSR 3.1 desactivado", "Antialiasing FSR 3.1 disattivato", "Wygładzanie FSR 3.1 wyłączone", "FSR 3.1 アンチエイリアス オフ"}},
+        {"FSR 3.1 anti-aliasing on", {"FSR 3.1 Kantenglättung ein", "Anticrénelage FSR 3.1 activé", "Suavizado FSR 3.1 activado", "Antialiasing FSR 3.1 attivo", "Wygładzanie FSR 3.1 włączone", "FSR 3.1 アンチエイリアス オン"}},
+        {"Field of view", {"Sichtfeld", "Champ de vision", "Campo de visión", "Campo visivo", "Pole widzenia", "視野角"}},
+        {"Fire", {"Schießen", "Tirer", "Disparar", "Spara", "Strzał", "射撃"}},
+        {"Frame pacing", {"Bildabstände", "Cadence des images", "Ritmo de fotogramas", "Cadenza dei fotogrammi", "Odstępy między klatkami", "フレーム間隔"}},
+        {"Front view", {"Vorderansicht", "Vue avant", "Vista frontal", "Vista frontale", "Widok z przodu", "フロントビュー"}},
+        {"Full screen", {"Vollbild", "Plein écran", "Pantalla completa", "Schermo intero", "Pełny ekran", "全画面"}},
+        {"Gamepad", {"Gamepad", "Manette", "Mando", "Controller", "Pad", "ゲームパッド"}},
+        {"Gamma", {"Gamma", "Gamma", "Gamma", "Gamma", "Gamma", "ガンマ"}},
+        {"Go", {"Los", "Aller", "Ir", "Vai", "Idź", "移動"}},
+        {"Go prone / stand up", {"Hinlegen / Aufstehen", "Se coucher / Se lever", "Tumbarse / Levantarse", "Sdraiati / Alzati", "Połóż się / Wstań", "伏せる / 立つ"}},
+        {"Gold", {"Gold", "Or", "Oro", "Oro", "Złoto", "ゴールド"}},
+        {"Guides", {"Leitfäden", "Guides", "Guías", "Guide", "Przewodniki", "ガイド"}},
+        {"Gyro sensitivity", {"Gyro-Empfindlichkeit", "Sensibilité du gyroscope", "Sensibilidad del giroscopio", "Sensibilità giroscopio", "Czułość żyroskopu", "ジャイロ感度"}},
+        {"Gyroscope", {"Gyroskop", "Gyroscope", "Giroscopio", "Giroscopio", "Żyroskop", "ジャイロ"}},
+        {"Headphones", {"Kopfhörer", "Casque", "Auriculares", "Cuffie", "Słuchawki", "ヘッドホン"}},
+        {"Helps synchronize sound with the picture.", {"Hilft, den Ton mit dem Bild zu synchronisieren.", "Aide à synchroniser le son et l’image.", "Ayuda a sincronizar el sonido con la imagen.", "Aiuta a sincronizzare il suono con l’immagine.", "Pomaga zsynchronizować dźwięk z obrazem.", "音声と映像のずれを調整します。"}},
+        {"Highlights", {"Lichter", "Hautes lumières", "Altas luces", "Alte luci", "Światła", "ハイライト"}},
+        {"Hold breath (hold while scoped)", {"Atem anhalten (beim Zielen halten)", "Retenir son souffle (maintenir en visant)", "Contener la respiración (mantener al apuntar)", "Trattieni il respiro (tieni premuto mentre miri)", "Wstrzymaj oddech (przytrzymaj podczas celowania)", "息を止める（照準中に長押し）"}},
+        {"Hold breath (press while scoped)", {"Atem anhalten (beim Zielen drücken)", "Retenir son souffle (appuyer en visant)", "Contener la respiración (pulsar al apuntar)", "Trattieni il respiro (premi mentre miri)", "Wstrzymaj oddech (naciśnij podczas celowania)", "息を止める（照準中に押す）"}},
+        {"Hold the left button and drag down / up", {"Linke Maustaste halten und nach unten oder oben ziehen", "Maintenez le bouton gauche et glissez vers le bas ou le haut", "Mantén el botón izquierdo y arrastra hacia abajo o arriba", "Tieni premuto il tasto sinistro e trascina in basso o in alto", "Przytrzymaj lewy przycisk i przeciągnij w dół lub w górę", "左ボタンを押しながら上下にドラッグ"}},
+        {"Horizontal look", {"Horizontale Sicht", "Vue horizontale", "Vista horizontal", "Visuale orizzontale", "Rozglądanie w poziomie", "視点の横感度"}},
+        {"Horizontal position", {"Horizontale Position", "Position horizontale", "Posición horizontal", "Posizione orizzontale", "Pozycja pozioma", "横位置"}},
+        {"Hz", {"Hz", "Hz", "Hz", "Hz", "Hz", "Hz"}},
+        {"Image calibration", {"Bildkalibrierung", "Calibrage de l’image", "Calibración de imagen", "Calibrazione immagine", "Kalibracja obrazu", "映像調整"}},
+        {"Infinite ammo for weapons and attachments", {"Unbegrenzte Munition für Waffen und Aufsätze", "Munitions illimitées pour les armes et accessoires", "Munición infinita para armas y accesorios", "Munizioni infinite per armi e accessori", "Nieskończona amunicja do broni i dodatków", "武器とアタッチメントの弾薬無限"}},
+        {"Infinite frag grenades", {"Unbegrenzte Splittergranaten", "Grenades à fragmentation illimitées", "Granadas de fragmentación infinitas", "Granate a frammentazione infinite", "Nieskończone granaty odłamkowe", "フラググレネード無限"}},
+        {"Infinite tactical equipment", {"Unbegrenzte taktische Ausrüstung", "Équipement tactique illimité", "Equipo táctico infinito", "Equipaggiamento tattico infinito", "Nieskończony sprzęt taktyczny", "戦術装備無限"}},
+        {"Input device", {"Eingabegerät", "Périphérique d’entrée", "Dispositivo de entrada", "Dispositivo di input", "Urządzenie wejściowe", "入力機器"}},
+        {"Interact (hold)", {"Interagieren (halten)", "Interagir (maintenir)", "Interactuar (mantener)", "Interagisci (tieni premuto)", "Interakcja (przytrzymaj)", "操作（長押し）"}},
+        {"Invert mouse", {"Maus umkehren", "Inverser la souris", "Invertir ratón", "Inverti mouse", "Odwróć ruch myszy", "マウス反転"}},
+        {"Invulnerability", {"Unverwundbarkeit", "Invulnérabilité", "Invulnerabilidad", "Invulnerabilità", "Nietykalność", "無敵"}},
+        {"Invulnerable allies", {"Unverwundbare Verbündete", "Alliés invulnérables", "Aliados invulnerables", "Alleati invulnerabili", "Nietykalni sojusznicy", "味方を無敵にする"}},
+        {"Jump", {"Springen", "Sauter", "Saltar", "Salta", "Skok", "ジャンプ"}},
+        {"Keeps your stock of frag grenades when thrown.", {"Geworfene Splittergranaten werden nicht verbraucht.", "Les grenades à fragmentation lancées ne sont pas décomptées.", "Lanzar granadas de fragmentación no reduce la cantidad disponible.", "Le granate a frammentazione lanciate non si consumano.", "Rzucanie nie zmniejsza liczby granatów odłamkowych.", "フラググレネードを投げても所持数が減りません。"}},
+        {"Keeps your stock of tactical grenades when thrown.", {"Geworfene Taktikgranaten werden nicht verbraucht.", "Les grenades tactiques lancées ne sont pas décomptées.", "Lanzar granadas tácticas no reduce la cantidad disponible.", "Le granate tattiche lanciate non si consumano.", "Rzucanie nie zmniejsza liczby granatów taktycznych.", "戦術グレネードを投げても所持数が減りません。"}},
+        {"Keyboard & mouse", {"Tastatur & Maus", "Clavier + souris", "Teclado y ratón", "Tastiera e mouse", "Klawiatura i mysz", "キーボード＋マウス"}},
+        {"Keyboard and mouse", {"Tastatur und Maus", "Clavier et souris", "Teclado y ratón", "Tastiera e mouse", "Klawiatura i mysz", "キーボードとマウス"}},
+        {"Knife attack", {"Messerangriff", "Coup de couteau", "Ataque con cuchillo", "Attacco col coltello", "Atak nożem", "ナイフ攻撃"}},
+        {"L2", {"L2", "L2", "L2", "L2", "L2", "L2"}},
+        {"L3", {"L3", "L3", "L3", "L3", "L3", "L3"}},
+        {"Left", {"Links", "Gauche", "Izquierda", "Sinistra", "W lewo", "左"}},
+        {"Light", {"Licht", "Lumière", "Luz", "Luce", "Światło", "明暗"}},
+        {"Listen", {"Anhören", "Écouter", "Escuchar", "Ascolta", "Odsłuchaj", "試聴"}},
+        {"Loading complete.", {"Spiel geladen.", "Chargement terminé.", "Carga completada.", "Caricamento completato.", "Wczytano grę.", "ロードしました。"}},
+        {"Loading...", {"Laden…", "Chargement…", "Cargando…", "Caricamento…", "Wczytywanie…", "ロード中…"}},
+        {"Locked", {"Gesperrt", "Verrouillés", "Bloqueados", "Bloccati", "Zablokowane", "未獲得"}},
+        {"Look down", {"Nach unten sehen", "Regarder en bas", "Mirar abajo", "Guarda in basso", "Spójrz w dół", "下を見る"}},
+        {"Look left", {"Nach links sehen", "Regarder à gauche", "Mirar a la izquierda", "Guarda a sinistra", "Spójrz w lewo", "左を見る"}},
+        {"Look right", {"Nach rechts sehen", "Regarder à droite", "Mirar a la derecha", "Guarda a destra", "Spójrz w prawo", "右を見る"}},
+        {"Look up", {"Nach oben sehen", "Regarder en haut", "Mirar arriba", "Guarda in alto", "Spójrz w górę", "上を見る"}},
+        {"Mark %d at frame %llu", {"Marke %d, Frame %llu", "Repère %d, image %llu", "Marca %d, fotograma %llu", "Segno %d, fotogramma %llu", "Znacznik %d, klatka %llu", "マーク %d、フレーム %llu"}},
+        {"Marked in the log", {"Logmarkierung", "Repère dans le journal", "Marca en el registro", "Segno nel registro", "Znacznik w dzienniku", "ログに記録"}},
+        {"Master volume", {"Gesamtlautstärke", "Volume général", "Volumen general", "Volume principale", "Głośność ogólna", "マスター音量"}},
+        {"Menu", {"Menü", "Menu", "Menú", "Menu", "Menu", "メニュー"}},
+        {"Monitor", {"Monitor", "Moniteur", "Monitor", "Monitor", "Monitor", "モニター"}},
+        {"Monitoring", {"Überwachung", "Surveillance", "Supervisión", "Monitoraggio", "Monitorowanie", "モニタリング"}},
+        {"Mouse", {"Maus", "Souris", "Ratón", "Mouse", "Mysz", "マウス"}},
+        {"Mouse aim", {"Zielen mit Maus", "Visée à la souris", "Apuntar con el ratón", "Mira con il mouse", "Celowanie myszą", "マウス照準"}},
+        {"Mouse sensitivity", {"Mausempfindlichkeit", "Sensibilité de la souris", "Sensibilidad del ratón", "Sensibilità del mouse", "Czułość myszy", "マウス感度"}},
+        {"Move away from the source of interference, or adjust the compass by moving your system.", {"Entferne dich von der Störquelle oder bewege das Gerät zur Kompasskalibrierung.", "Éloignez-vous des interférences ou déplacez l’appareil pour étalonner la boussole.", "Aléjate de las interferencias o mueve el dispositivo para calibrar la brújula.", "Allontanati dalle interferenze o muovi il dispositivo per calibrare la bussola.", "Oddal się od zakłóceń lub porusz urządzeniem, aby skalibrować kompas.", "干渉源から離れるか、本体を動かしてコンパスを調整してください。"}},
+        {"Move backward", {"Rückwärts", "Reculer", "Retroceder", "Indietreggia", "Ruch do tyłu", "後退"}},
+        {"Move forward", {"Vorwärts", "Avancer", "Avanzar", "Avanza", "Ruch do przodu", "前進"}},
+        {"Move left", {"Nach links", "Aller à gauche", "Moverse a la izquierda", "Spostati a sinistra", "Ruch w lewo", "左に移動"}},
+        {"Move right", {"Nach rechts", "Aller à droite", "Moverse a la derecha", "Spostati a destra", "Ruch w prawo", "右に移動"}},
+        {"Movement", {"Bewegung", "Déplacement", "Movimiento", "Movimento", "Ruch", "移動"}},
+        {"Music", {"Musik", "Musique", "Música", "Musica", "Muzyka", "音楽"}},
+        {"No", {"Nein", "Non", "No", "No", "Nie", "いいえ"}},
+        {"No active devices", {"Keine aktiven Geräte", "Aucun périphérique actif", "No hay dispositivos activos", "Nessun dispositivo attivo", "Brak aktywnych urządzeń", "有効な機器がありません"}},
+        {"No content is available yet.", {"Noch keine Inhalte verfügbar.", "Aucun contenu disponible pour le moment.", "Aún no hay contenido disponible.", "Nessun contenuto ancora disponibile.", "Brak dostępnej zawartości.", "利用できるコンテンツはまだありません。"}},
+        {"No controller connected", {"Kein Controller verbunden", "Aucune manette connectée", "No hay ningún mando conectado", "Nessun controller collegato", "Nie podłączono kontrolera", "コントローラー未接続"}},
+        {"No gyroscope", {"Kein Gyroskop", "Pas de gyroscope", "Sin giroscopio", "Nessun giroscopio", "Brak żyroskopu", "ジャイロスコープなし"}},
+        {"No recoil or spread", {"Kein Rückstoß, keine Streuung", "Sans recul ni dispersion", "Sin retroceso ni dispersión", "Nessun rinculo o dispersione", "Bez odrzutu i rozrzutu", "反動・拡散なし"}},
+        {"No vibration", {"Keine Vibration", "Pas de vibrations", "No hay vibración", "Nessuna vibrazione", "Brak drgań", "振動なし"}},
+        {"Off", {"Aus", "Désactivé", "Desactivado", "Disattivato", "Wył.", "オフ"}},
+        {"One-hit kills", {"Ein Treffer genügt", "Élimination en un coup", "Bajas de un golpe", "Eliminazioni in un colpo", "Jeden trafiony strzał", "一撃必殺"}},
+        {"Open / close", {"Öffnen / schließen", "Ouvrir / fermer", "Abrir / cerrar", "Apri / chiudi", "Otwórz / zamknij", "開く／閉じる"}},
+        {"Overlay", {"Overlay", "Interface en jeu", "Superposición", "Overlay", "Nakładka", "オーバーレイ"}},
+        {"Overlay toggle button", {"Overlay-Taste", "Touche de l’interface en jeu", "Botón de superposición", "Tasto dell’overlay", "Przycisk nakładki", "オーバーレイ切替ボタン"}},
+        {"Pause", {"Pause", "Pause", "Pausa", "Pausa", "Pauza", "ポーズ"}},
+        {"Platinum", {"Platin", "Platine", "Platino", "Platino", "Platyna", "プラチナ"}},
+        {"Player", {"Spieler", "Joueur", "Jugador", "Giocatore", "Gracz", "プレイヤー"}},
+        {"Please wait.", {"Bitte warten…", "Veuillez patienter…", "Espera…", "Attendi…", "Proszę czekać…", "お待ちください…"}},
+        {"Please wait...", {"Bitte warten…", "Veuillez patienter…", "Espera…", "Attendi…", "Proszę czekać…", "お待ちください…"}},
+        {"Practice requires game update 1.02.", {"Für das Training ist Spielupdate 1.02 erforderlich.", "L’entraînement nécessite la mise à jour 1.02 du jeu.", "El entrenamiento requiere la actualización 1.02 del juego.", "Per l’allenamento è richiesto l’aggiornamento 1.02 del gioco.", "Trening wymaga aktualizacji gry do wersji 1.02.", "トレーニングにはゲームの更新データ1.02が必要です。"}},
+        {"Press a button…", {"Taste drücken…", "Appuyez sur une touche…", "Pulsa un botón…", "Premi un pulsante…", "Naciśnij przycisk…", "ボタンを押してください…"}},
+        {"Prevents shots from consuming ammo.", {"Schüsse verbrauchen keine Munition.", "Les tirs ne consomment pas de munitions.", "Disparar no consume munición.", "Sparare non consuma munizioni.", "Strzelanie nie zużywa amunicji.", "発砲しても弾薬が減りません。"}},
+        {"Protects friendly actors in Operations.", {"Schützt Verbündete in Operationen.", "Protège les alliés dans les opérations.", "Protege a los aliados en operaciones.", "Protegge gli alleati nelle operazioni.", "Chroni sojuszników w operacjach.", "作戦中に味方を保護します。"}},
+        {"Protects the player from damage in single-player.", {"Schützt im Einzelspielermodus vor Schaden.", "Protège le joueur des dégâts en solo.", "Protege al jugador de daños en solitario.", "Protegge il giocatore dai danni in modalità singola.", "Chroni gracza przed obrażeniami w grze jednoosobowej.", "シングルプレイでダメージを受けなくなります。"}},
+        {"Push both sticks out and roll them", {"Beide Sticks nach außen drücken und drehen", "Écartez les deux sticks et faites-les tourner", "Empuja ambos sticks hacia fuera y gíralos", "Spingi le levette verso l’esterno e ruotale", "Odchyl oba drążki na zewnątrz i obracaj nimi", "両スティックを外に倒して回す"}},
+        {"R2", {"R2", "R2", "R2", "R2", "R2", "R2"}},
+        {"R3", {"R3", "R3", "R3", "R3", "R3", "R3"}},
+        {"Rear view", {"Rückansicht", "Vue arrière", "Vista trasera", "Vista posteriore", "Widok z tyłu", "リアビュー"}},
+        {"Refresh devices", {"Geräteliste aktualisieren", "Actualiser les périphériques", "Actualizar dispositivos", "Aggiorna dispositivi", "Odśwież urządzenia", "機器一覧を更新"}},
+        {"Reload (tap)", {"Nachladen (antippen)", "Recharger (appui bref)", "Recargar (pulsar)", "Ricarica (premi)", "Przeładuj (naciśnij)", "リロード（短押し）"}},
+        {"Reset", {"Zurücksetzen", "Réinitialiser", "Restablecer", "Ripristina", "Resetuj", "リセット"}},
+        {"Reset binding", {"Belegung zurücksetzen", "Réinitialiser l’affectation", "Restablecer asignación", "Ripristina assegnazione", "Resetuj przypisanie", "割り当てをリセット"}},
+        {"Retry", {"Wiederholen", "Réessayer", "Reintentar", "Riprova", "Ponów", "再試行"}},
+        {"Right", {"Rechts", "Droite", "Derecha", "Destra", "W prawo", "右"}},
+        {"Right-click to reset binding", {"Rechtsklick zum Zurücksetzen der Belegung", "Clic droit pour réinitialiser l’affectation", "Clic derecho para restablecer la asignación", "Clic destro per ripristinare l’assegnazione", "Kliknij prawym przyciskiem, aby zresetować przypisanie", "右クリックで割り当てをリセット"}},
+        {"Rumble strength", {"Vibrationsstärke", "Intensité des vibrations", "Intensidad de vibración", "Intensità vibrazione", "Siła wibracji", "振動の強さ"}},
+        {"Saturation", {"Sättigung", "Saturation", "Saturación", "Saturazione", "Nasycenie", "彩度"}},
+        {"Saved data", {"Speicherdaten", "Données sauvegardées", "Datos guardados", "Dati salvati", "Zapisane dane", "セーブデータ"}},
+        {"Saves", {"Spielstände", "Sauvegardes", "Partidas", "Salvataggi", "Zapisy", "セーブ"}},
+        {"Saving complete.", {"Spiel gespeichert.", "Partie sauvegardée.", "Partida guardada.", "Partita salvata.", "Zapisano grę.", "セーブしました。"}},
+        {"Saving...", {"Speichern…", "Sauvegarde…", "Guardando…", "Salvataggio…", "Zapisywanie…", "セーブ中…"}},
+        {"Saving... Do not power off the system.", {"Speichern… System nicht ausschalten.", "Sauvegarde en cours. N’éteignez pas le système.", "Guardando… No apagues el sistema.", "Salvataggio in corso. Non spegnere il sistema.", "Zapisywanie… Nie wyłączaj systemu.", "セーブ中です。電源を切らないでください。"}},
+        {"Scale %d%% · double-click to reset", {"Skalierung %d%% · Doppelklick zum Zurücksetzen", "Échelle %d%% · double-clic pour réinitialiser", "Escala %d%% · doble clic para restablecer", "Scala %d%% · doppio clic per ripristinare", "Skala %d%% · kliknij dwukrotnie, aby zresetować", "倍率 %d%% · ダブルクリックでリセット"}},
+        {"Screen actions", {"Bildschirmaktionen", "Actions à l’écran", "Acciones en pantalla", "Azioni su schermo", "Akcje na ekranie", "画面上の操作"}},
+        {"Search", {"Suchen", "Chercher", "Buscar", "Cerca", "Szukaj", "検索"}},
+        {"Select", {"Wählen", "Sélectionner", "Seleccione", "Seleziona", "Wybierz", "選択する"}},
+        {"Send", {"Senden", "Envoyer", "Enviar", "Invia", "Wyślij", "送信"}},
+        {"Shadows", {"Schatten", "Ombres", "Sombras", "Ombre", "Cienie", "シャドー"}},
+        {"Shots stay on target from the hip and down sights.", {"Schüsse aus der Hüfte und mit Visier treffen den Zielpunkt.", "Les tirs restent précis au jugé et en visant.", "Los disparos mantienen la precisión desde la cadera y al apuntar.", "I colpi restano precisi sia dal fianco sia mirando.", "Strzały z biodra i przez celownik trafiają w punkt.", "腰だめでも照準時でも弾が狙った位置に飛びます。"}},
+        {"Silver", {"Silber", "Argent", "Plata", "Argento", "Srebro", "シルバー"}},
+        {"Size", {"Größe", "Taille", "Tamaño", "Dimensione", "Rozmiar", "サイズ"}},
+        {"Speakers", {"Lautsprecher", "Haut-parleurs", "Altavoces", "Altoparlanti", "Głośniki", "スピーカー"}},
+        {"Sprint", {"Sprint", "Sprint", "Sprint", "Sprint", "Sprint", "スプリント"}},
+        {"Start practice from Cheats in the launcher. Practice uses separate saves and trophies.", {"Starte das Training unter „Cheats“ im Launcher. Spielstände und Trophäen werden separat gespeichert.", "Lancez l’entraînement depuis « Codes de triche » dans le lanceur. Les sauvegardes et trophées sont séparés.", "Inicia el entrenamiento desde «Trucos» en el lanzador. Las partidas y los trofeos se guardan por separado.", "Avvia l’allenamento da «Trucchi» nel launcher. Salvataggi e trofei sono separati.", "Uruchom trening w sekcji „Kody” w programie uruchamiającym. Zapisy i trofea treningowe są oddzielne.", "ランチャーの「チート」からトレーニングを開始してください。進行状況とトロフィーは別に保存されます。"}},
+        {"Stick deadzone", {"Stick-Totzone", "Zone morte du stick", "Zona muerta del stick", "Zona morta levetta", "Martwa strefa drążka", "スティックのデッドゾーン"}},
+        {"Stick: the mouse drives the right stick [F8]", {"Maus steuert rechten Stick [F8]", "La souris contrôle le stick droit [F8]", "El ratón controla el stick derecho [F8]", "Il mouse controlla la levetta destra [F8]", "Mysz steruje prawym drążkiem [F8]", "マウスで右スティック操作 [F8]"}},
+        {"Sticks", {"Sticks", "Sticks", "Sticks", "Levette", "Drążki", "スティック"}},
+        {"Stop", {"Stopp", "Arrêter", "Detener", "Ferma", "Zatrzymaj", "停止"}},
+        {"Suppress enemy fire", {"Feindfeuer unterbinden", "Bloquer les tirs ennemis", "Suprimir el fuego enemigo", "Blocca il fuoco nemico", "Zablokuj ostrzał wroga", "敵の射撃を無効化"}},
+        {"Switch weapon", {"Waffe wechseln", "Changer d’arme", "Cambiar de arma", "Cambia arma", "Zmień broń", "武器切替"}},
+        {"System", {"System", "Système", "Sistema", "Sistema", "System", "システム"}},
+        {"Temperature", {"Farbtemperatur", "Température", "Temperatura", "Temperatura", "Temperatura", "色温度"}},
+        {"Test vibration", {"Vibration testen", "Tester les vibrations", "Probar vibración", "Prova vibrazione", "Test wibracji", "振動テスト"}},
+        {"The mouse looks and aims -- hold [Alt] for the cursor\nControls: [F10]", {"Maus zum Umsehen und Zielen. Für den Cursor [Alt] halten\nSteuerung [F10]", "Regardez et visez à la souris. Maintenez [Alt] pour le curseur\nCommandes [F10]", "Mira y apunta con el ratón. Mantén [Alt] para el cursor\nControles [F10]", "Guarda e mira con il mouse. Tieni premuto [Alt] per il cursore\nComandi [F10]", "Rozglądaj się i celuj myszą. Przytrzymaj [Alt] dla kursora\nSterowanie [F10]", "マウスで視点移動と照準\nカーソルは [Alt] 長押し\n操作設定 [F10]"}},
+        {"The saved data is corrupted.", {"Spielstand beschädigt.", "Sauvegarde endommagée.", "La partida está dañada.", "Salvataggio danneggiato.", "Zapis jest uszkodzony.", "セーブデータが破損しています。"}},
+        {"There is no saved data that can be used with this application.", {"Keine passenden Spielstände für dieses Spiel.", "Aucune sauvegarde compatible avec ce jeu.", "No hay partidas compatibles con este juego.", "Nessun salvataggio compatibile con il gioco.", "Brak zgodnych zapisów tej gry.", "このゲームで使えるセーブデータがありません。"}},
+        {"There is no saved data.", {"Keine Speicherdaten vorhanden.", "Aucune donnée sauvegardée.", "No hay datos guardados.", "Nessun dato salvato.", "Brak zapisanych danych.", "セーブデータがありません。"}},
+        {"There is not enough free space on the memory card.", {"Nicht genug Platz auf der Speicherkarte.", "Espace insuffisant sur la carte mémoire.", "No hay espacio suficiente en la tarjeta de memoria.", "Spazio insufficiente sulla scheda di memoria.", "Za mało miejsca na karcie pamięci.", "メモリーカードの空き容量が不足しています。"}},
+        {"There is not enough free space to save.", {"Nicht genug Platz zum Speichern.", "Espace insuffisant pour sauvegarder.", "Espacio insuficiente para guardar.", "Spazio insufficiente per salvare.", "Za mało miejsca na zapis.", "空き容量が不足しています。"}},
+        {"Throw frag grenade", {"Splittergranate werfen", "Lancer une grenade à fragmentation", "Lanzar granada de fragmentación", "Lancia granata a frammentazione", "Rzuć granat odłamkowy", "フラググレネードを投げる"}},
+        {"Throw grenade back when prompted", {"Granate auf Hinweis zurückwerfen", "Renvoyer la grenade au signal", "Devolver la granada al recibir el aviso", "Rilancia la granata al segnale", "Odrzuć granat po wyświetleniu podpowiedzi", "表示に従ってグレネードを投げ返す"}},
+        {"Throw tactical grenade", {"Taktikgranate werfen", "Lancer une grenade tactique", "Lanzar granada táctica", "Lancia granata tattica", "Rzuć granat taktyczny", "戦術グレネードを投げる"}},
+        {"Tint", {"Farbton", "Teinte", "Matiz", "Tonalità", "Odcień", "色合い"}},
+        {"Touch cursor speed", {"Touch-Cursorgeschwindigkeit", "Vitesse du curseur tactile", "Velocidad del cursor táctil", "Velocità cursore touch", "Szybkość kursora dotykowego", "タッチカーソル速度"}},
+        {"Trophies", {"Trophäen", "Trophées", "Trofeos", "Trofei", "Trofea", "トロフィー"}},
+        {"Trophy earned", {"Trophäe erhalten", "Trophée obtenu", "Trofeo conseguido", "Trofeo ottenuto", "Zdobyto trofeum", "トロフィーを獲得しました"}},
+        {"Two-finger turn", {"Drehung mit zwei Fingern", "Rotation à deux doigts", "Giro con dos dedos", "Rotazione a due dita", "Obrót dwoma palcami", "2本指で回転"}},
+        {"Unknown connection", {"Verbindung unbekannt", "Connexion inconnue", "Conexión desconocida", "Connessione sconosciuta", "Nieznane połączenie", "接続方式不明"}},
+        {"Unlocked", {"Freigeschaltet", "Débloqués", "Desbloqueados", "Sbloccati", "Odblokowane", "獲得済み"}},
+        {"Unsaved progress will be lost.", {"Ungespeicherter Fortschritt geht verloren.", "La progression non sauvegardée sera perdue.", "Se perderá el progreso sin guardar.", "I progressi non salvati andranno persi.", "Niezapisane postępy zostaną utracone.", "保存していない進行状況は失われます。"}},
+        {"Up", {"Oben", "Haut", "Arriba", "Su", "W górę", "上"}},
+        {"Vertical look", {"Vertikale Sicht", "Vue verticale", "Vista vertical", "Visuale verticale", "Rozglądanie w pionie", "視点の縦感度"}},
+        {"Vertical position", {"Vertikale Position", "Position verticale", "Posición vertical", "Posizione verticale", "Pozycja pionowa", "縦位置"}},
+        {"Vibration", {"Vibration", "Vibrations", "Vibración", "Vibrazione", "Wibracje", "振動"}},
+        {"Voices", {"Stimmen", "Voix", "Voces", "Voci", "Głosy", "ボイス"}},
+        {"Waiting for the game trophy context.", {"Trophäen erscheinen nach dem Laden des Spielprofils.", "Les trophées s’afficheront après le chargement du profil.", "Los trofeos aparecerán cuando se cargue el perfil.", "I trofei appariranno dopo il caricamento del profilo.", "Trofea pojawią się po wczytaniu profilu.", "プロフィールの読み込み後にトロフィーが表示されます。"}},
+        {"Windowed", {"Fenstermodus", "Mode fenêtré", "En ventana", "In finestra", "W oknie", "ウィンドウ"}},
+        {"Wired", {"Kabelgebunden", "Filaire", "Por cable", "Via cavo", "Przewodowe", "有線"}},
+        {"Wireless", {"Kabellos", "Sans fil", "Inalámbrico", "Wireless", "Bezprzewodowe", "無線"}},
+        {"Yes", {"Ja", "Oui", "Sí", "Sì", "Tak", "はい"}},
+        {"You must enable the microphone.", {"Mikrofon aktivieren.", "Activez le microphone.", "Activa el micrófono.", "Attiva il microfono.", "Włącz mikrofon.", "マイクをオンにしてください。"}},
+        {"You must use Wi-Fi to do this.", {"Hierfür ist WLAN erforderlich.", "Le Wi-Fi est nécessaire.", "Se necesita wifi.", "È necessario il Wi-Fi.", "Wymagane jest połączenie Wi-Fi.", "Wi-Fi 接続が必要です。"}},
+        {"You must use Wi-Fi to use this application.", {"Diese Anwendung erfordert WLAN.", "Cette application nécessite le Wi-Fi.", "Esta aplicación requiere wifi.", "L’applicazione richiede il Wi-Fi.", "Ta aplikacja wymaga połączenia Wi-Fi.", "このアプリには Wi-Fi 接続が必要です。"}},
+    };
+    int begin = 0, end = IM_ARRAYSIZE(strings);
+    while (begin < end) {
+        const int mid = begin + (end - begin) / 2;
+        const int order = strcmp(english, strings[mid].key);
+        if (!order)
+            return strings[mid].text[language];
+        if (order < 0)
+            end = mid;
+        else
+            begin = mid + 1;
+    }
+    return english;
+}
+
+// Labels follow cascade_actions. The binding IDs themselves are never translated.
+static const char *mosaic_action_label(int index, bool gamepad = true) {
+    static const char *const labels[] = {
+        "Jump",
+        "Change stance",
+        "Reload (tap)",
+        "Switch weapon",
+        "Aim",
+        "Fire",
+        "Pause",
+        "Select",
+        "Up",
+        "Down",
+        "Left",
+        "Right",
+        "L2",
+        "R2",
+        "L3",
+        "R3",
+        "Throw tactical grenade",
+        "Throw frag grenade",
+        "Knife attack",
+        "Activate killstreak",
+        "Throw grenade back when prompted",
+        "Move left",
+        "Move right",
+        "Move forward",
+        "Move backward",
+        "Look left",
+        "Look right",
+        "Look up",
+        "Look down",
+        "Sprint",
+        "Interact (hold)",
+        "Hold breath (press while scoped)",
+        "Go prone / stand up"
+    };
+    static_assert(IM_ARRAYSIZE(labels) == CAS_COUNT, "Missing action label");
+    if (index < 0 || index >= CAS_COUNT)
+        return "";
+    if (!gamepad && index == 31)
+        return mosaic_translate("Hold breath (hold while scoped)");
+    return mosaic_translate(labels[index]);
+}
+
+// System messages enter the renderer in English. Preserve arbitrary game text,
+// including save titles, player names and formatted error codes.
+static const char *runtime_label(const char *text) {
+    if (!enabled() || !text || !*text) return text;
+    if (!ru()) return mosaic_translate(text);
+    static const struct { const char *key, *ru; } entries[] = {
+        {"(empty)", "(пусто)"},
+        {"An error occurred.", "Произошла ошибка."},
+        {"Back", "Назад"},
+        {"Building this area's graphics for the first time", "Подготовка графики для новой области"},
+        {"Cancel", "Отмена"},
+        {"Cannot continue the application. No memory card is inserted.", "Невозможно продолжить без карты памяти."},
+        {"Cannot perform this operation. No memory card is inserted.", "Для этой операции нужна карта памяти."},
+        {"Circle / Enter: choose", "○ / Enter — выбрать"},
+        {"Circle / Enter: choose    Cross / Esc: back", "○ / Enter — выбрать    × / Esc — назад"},
+        {"Compiling shaders", "Компиляция шейдеров"},
+        {"Continue?", "Продолжить?"},
+        {"Cross / Enter    Circle / Esc: back", "× / Enter    ○ / Esc — назад"},
+        {"Cross / Enter: choose", "× / Enter — выбрать"},
+        {"Cross / Enter: choose    Circle / Esc: back", "× / Enter — выбрать    ○ / Esc — назад"},
+        {"Deletion complete.", "Сохранение удалено."},
+        {"Direct: the game turns as far as the mouse moves [F8]", "Прямое управление мышью [F8]"},
+        {"Do you want to cancel deleting?", "Отменить удаление?"},
+        {"Do you want to cancel loading?", "Отменить загрузку?"},
+        {"Do you want to cancel saving?", "Отменить сохранение?"},
+        {"Do you want to delete this saved data?", "Удалить сохранение?"},
+        {"Do you want to load this saved data?", "Загрузить сохранение?"},
+        {"Do you want to overwrite this saved data?", "Перезаписать сохранение?"},
+        {"Do you want to save?", "Сохранить игру?"},
+        {"Enter or Circle: %s    Esc or Cross: cancel", "Enter / ○ — %s    Esc / × — отмена"},
+        {"Enter or Cross: %s    Esc or Circle: cancel", "Enter / × — %s    Esc / ○ — отмена"},
+        {"FSR 3.1 anti-aliasing off", "Сглаживание FSR 3.1 выключено"},
+        {"FSR 3.1 anti-aliasing on", "Сглаживание FSR 3.1 включено"},
+        {"Go", "Перейти"},
+        {"Hold the left button and drag down / up", "Зажмите левую кнопку мыши и ведите вниз или вверх"},
+        {"Keyboard & mouse", "Клавиатура и мышь"},
+        {"Loading complete.", "Загрузка завершена."},
+        {"Loading...", "Загрузка…"},
+        {"Mark %d at frame %llu", "Метка %d, кадр %llu"},
+        {"Marked in the log", "Отметка в журнале"},
+        {"Mouse aim", "Прицеливание мышью"},
+        {"Move away from the source of interference, or adjust the compass by moving your system.", "Отойдите от источника помех или переместите устройство для калибровки компаса."},
+        {"No", "Нет"},
+        {"No content is available yet.", "Пока нет доступных материалов."},
+        {"Please wait.", "Подождите…"},
+        {"Please wait...", "Подождите…"},
+        {"Push both sticks out and roll them", "Отклоните оба стика наружу и вращайте их"},
+        {"Retry", "Повторить"},
+        {"Saved data", "Сохранённые данные"},
+        {"Saves", "Сохранения"},
+        {"Saving complete.", "Игра сохранена."},
+        {"Saving...", "Сохранение…"},
+        {"Saving... Do not power off the system.", "Идёт сохранение. Не выключайте систему."},
+        {"Search", "Поиск"},
+        {"Send", "Отправить"},
+        {"Stick: the mouse drives the right stick [F8]", "Мышь управляет правым стиком [F8]"},
+        {"The mouse looks and aims -- hold [Alt] for the cursor\nControls: [F10]", "Мышь управляет обзором и прицелом. Курсор — удерживайте [Alt]\nУправление [F10]"},
+        {"The saved data is corrupted.", "Сохранение повреждено."},
+        {"There is no saved data that can be used with this application.", "Нет подходящих сохранений для этой игры."},
+        {"There is no saved data.", "Нет сохранённых данных."},
+        {"There is not enough free space on the memory card.", "Недостаточно места на карте памяти."},
+        {"There is not enough free space to save.", "Недостаточно места для сохранения."},
+        {"Two-finger turn", "Поворот двумя пальцами"},
+        {"Yes", "Да"},
+        {"You must enable the microphone.", "Включите микрофон."},
+        {"You must use Wi-Fi to do this.", "Для этого нужен Wi-Fi."},
+        {"You must use Wi-Fi to use this application.", "Для работы приложения нужен Wi-Fi."},
+    };
+    for (const auto &entry : entries)
+        if (!strcmp(text, entry.key)) return entry.ru;
+    return text;
+}
+
+static const char *runtime_message(const char *text, char (&buf)[128]) {
+    if (!enabled()) return text;
+    const char prefix[] = "An error occurred.";
+    if (!strncmp(text, prefix, sizeof(prefix)-1)) {
+        const char *suffix = text + sizeof(prefix)-1;
+        if (strlen(suffix)==11 && suffix[0]==' ' && suffix[1]=='(' && suffix[10]==')'
+            && strspn(suffix+2, "0123456789ABCDEFabcdef")==8) {
+            snprintf(buf, sizeof buf, "%s%s", runtime_label(prefix), suffix);
+            return buf;
+        }
+    }
+    int number, used = 0;
+    unsigned long long frame;
+    if (!strncmp(text, "Mark ", 5) && sscanf(text, "Mark %d at frame %llu%n", &number, &frame, &used)==2
+        && used && !text[used]) {
+        snprintf(buf, sizeof buf, runtime_label("Mark %d at frame %llu"), number, frame);
+        return buf;
+    }
+    return runtime_label(text);
+}

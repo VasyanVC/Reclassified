@@ -1,0 +1,95 @@
+#menu-music {
+  /* Match motion.css grade panels, switches and rank hints. */
+  --panel-in:.255s cubic-bezier(.2,.8,.24,1);
+  --panel-out:.235s cubic-bezier(.36,.04,.48,1);
+  --switch-motion:.21s cubic-bezier(.2,.8,.25,1);
+  position:fixed; z-index:3; display:flex; align-items:center; gap:10px;
+  box-sizing:border-box; padding:8px 12px; border:1px solid #ffffff24;
+  border-radius:11px; color:#f5f4f2; background:rgba(30,31,34,.86);
+  box-shadow:0 5px 16px #0002; font-family:Onest,sans-serif;
+}
+@keyframes menu-music-enter {from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference) {
+  #menu-music {animation:menu-music-enter var(--panel-in)}
+}
+#menu-music[hidden], body[data-boot] #menu-music, body[data-intro] #menu-music,
+body:has(#launcher[data-launching]) #menu-music {display:none}
+#menu-music button {display:grid;place-items:center;cursor:pointer;padding:0;border:0;background:transparent;min-width:0}
+#menu-music .transport {flex:none;width:36px;height:36px;border-radius:9px}
+#menu-music .transport {
+  color:#ff902f;background:rgba(255,128,28,.12);border:1px solid #e48232;
+  transition:background-color .18s ease,border-color .17s ease,color .16s ease,box-shadow .19s ease;
+}
+#menu-music .transport:is(:hover,:focus-visible) {background:rgba(255,128,28,.24);border-color:#ff9b48;color:#ffab60}
+#menu-music .transport:active {background:rgba(255,128,28,.32)}
+#menu-music .transport>* {grid-area:1/1;pointer-events:none;transition:opacity .17s ease,transform var(--switch-motion)}
+#menu-music .record {display:grid;width:80%}
+#menu-music .record svg {width:100%}
+#menu-music .action {width:58%;opacity:0;transform:scale(.8);fill:currentColor}
+#menu-music .transport:is(:hover,:focus-visible) .record {opacity:0;transform:scale(.82)}
+#menu-music .transport:is(:hover,:focus-visible) .action {opacity:1;transform:scale(1)}
+#menu-music.paused .pause,#menu-music:not(.paused) .play {opacity:0}
+#menu-music .action path {transition:opacity .17s ease}
+@media (prefers-reduced-motion:reduce){#menu-music .record svg{animation:none}#menu-music .transport>*{transition:none}}
+#menu-music .music-info {flex:1;min-width:0}
+#menu-music .music-title {font:700 12px/17px Onest,sans-serif;white-space:nowrap}
+#menu-music .music-title span {font-weight:400;color:#ceced1;font-size:11px}
+#menu-music .wave {position:relative;height:18px;margin-top:1px;display:grid;align-items:center}
+#menu-music .wave svg {width:100%;height:17px}
+/* Keep the animated timeline in a small layer while the player is visible. */
+@media (prefers-reduced-motion:no-preference) {
+  #menu-music[data-duration]:not([hidden],.paused,[data-error]) .wave {will-change:transform}
+}
+#menu-music .timeline {position:absolute;inset:-2px 0;width:100%;height:calc(100% + 4px);cursor:pointer;opacity:0;margin:0;touch-action:none}
+#menu-music .cue {position:absolute;top:0;bottom:0;width:1px;background:#ffe2cc;pointer-events:none;opacity:0;transition:opacity .17s ease}
+#menu-music .cue span {position:absolute;top:calc(100% + 13px);border:1px solid #ffffff36;background:#202124;color:#fff;box-shadow:0 2px 6px #0006;border-radius:6px;min-width:40px;text-align:center;padding:2px 4px;font:600 11px/14px Onest,sans-serif;font-variant-numeric:tabular-nums;transform:translate(-50%,-3px);transition:transform .2s ease}
+#menu-music .wave:is(:hover,.scrubbing) .cue {opacity:1}
+#menu-music[data-error] .wave:hover .cue {opacity:0}
+#menu-music .wave:is(:hover,.scrubbing) .cue span {transform:translate(-50%,0)}
+#menu-music .wave:focus-within,#menu-music .transport:focus-visible {outline:2px solid #ffa460;outline-offset:1px}
+#menu-music .volume {position:relative;display:grid;justify-items:center;grid-template-columns:37px;align-items:center;padding-left:7px}
+#menu-music .volume:before {content:"";position:absolute;left:0;top:5px;bottom:5px;width:1px;background:#ffffff30}
+#menu-music .music-mute {grid-row:1;width:32px;height:20px;color:#ff902f;transition:color .16s ease,transform var(--switch-motion),opacity .17s ease}
+#menu-music .music-mute:is(:hover,:focus-visible) {color:#ffb16b;transform:scale(1.08);outline:none}
+#menu-music .music-mute:focus-visible svg {filter:drop-shadow(0 0 3px #ff801c)}
+#menu-music .music-mute svg {width:17px;height:17px}
+#menu-music output {position:relative;pointer-events:none;z-index:2;transition:transform var(--panel-out),color .16s ease;grid-row:2;margin-top:4px;text-align:center;font:600 10.5px/12px Onest,sans-serif;font-variant-numeric:tabular-nums}
+#menu-music button[aria-pressed=true] .waves,#menu-music button[aria-pressed=false] .cross {display:none}
+#menu-music .volume-pop {position:absolute;top:-3px;left:calc(50% + 3.5px);width:38px;height:154px;visibility:hidden;opacity:0;pointer-events:none;transform:translateX(-50%);clip-path:inset(0 0 116px round 12px);transition:opacity .205s ease,clip-path var(--panel-out),visibility 0s .235s;background:#202124;border-radius:12px;box-shadow:inset 0 0 0 1px #ffffff36}
+#menu-music .volume:is(.revealed,:focus-within) .volume-pop {visibility:visible;opacity:1;pointer-events:auto;clip-path:inset(0 0 0px round 12px);transition:opacity .21s ease,clip-path var(--panel-in)}
+#menu-music .volume:is(.revealed,:focus-within) .music-mute {position:relative;z-index:3;opacity:0;transform:none}
+#menu-music .volume:is(.revealed,:focus-within) output {transform:translateY(-20px);color:#ff994b;transition:transform var(--panel-in),color .16s ease}
+#menu-music .volume:has(.music-mute[aria-pressed=true]):is(.revealed,:focus-within) output {text-decoration:line-through;color:#ccc}
+#menu-music .volume:has(.music-mute:active) output {transform:translateY(-20px) scale(.9)}
+#menu-music .volume:has(.music-mute:focus-visible) .volume-pop {box-shadow:inset 0 0 0 1px #ff994b}
+#menu-music .volume-pop input {position:absolute;top:77px;left:-40px;width:118px;height:16px;margin:0;transform:rotate(-90deg);cursor:pointer}
+#menu-music.mini {gap:8px;padding:7px 11px}
+#menu-music.mini .music-title {font-size:11px;line-height:12px}
+#menu-music.mini .music-title span {display:block}
+#menu-music.mini .transport {width:33px;height:33px}
+#menu-music.mini .wave {height:13px}
+#menu-music.mini .wave svg {height:13px}
+#menu-music.tiny {gap:3px;padding-inline:8px}
+#menu-music.tiny .transport {width:28px;height:32px}
+#menu-music.tiny .volume {grid-template-columns:32px;padding-left:2px}
+#menu-music.tiny .music-title,#menu-music.tiny .music-title span {font-size:10px}
+#menu-music.micro {gap:2px;padding-inline:5px}
+
+#menu-music.tiny .volume-pop {left:calc(50% + 1px)}
+#menu-music.inline-volume .volume-pop {
+  left:auto;right:-3px;top:-3px;transform:none;
+  width:calc(var(--music-width) - 70px);height:43px;
+  clip-path:inset(0 0 0 100% round 9px);border-radius:9px;
+}
+#menu-music.inline-volume.tiny .volume-pop {width:calc(var(--music-width) - 48px)}
+#menu-music.inline-volume .volume-pop input {
+  left:7px;top:13px;width:calc(100% - 51px);transform:none;
+}
+#menu-music.inline-volume .volume:is(.revealed,:focus-within) .volume-pop {clip-path:inset(0 round 9px)}
+#menu-music.inline-volume:has(.volume:is(.revealed,:focus-within)) .music-info:not(:focus-within) {opacity:0}
+#menu-music.inline-volume .volume:is(.revealed,:focus-within) .music-mute {opacity:1}
+#menu-music.inline-volume .volume:is(.revealed,:focus-within) output {transform:none}
+@media (prefers-reduced-motion:reduce) {
+  #menu-music .volume:is(.revealed,:focus-within) :is(.volume-pop,output),#menu-music .volume .music-mute,#menu-music .transport,#menu-music .transport>*,#menu-music .cue,#menu-music .cue span,#menu-music output,#menu-music .volume-pop,#menu-music button,#menu-music .action path {transition:none}
+}
+

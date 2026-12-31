@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>../../../port/nativ/assets/brand/reclassified-app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LauncherShell</AssemblyName>
+    <Version>0.0.1</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../../port/nativ/assets/brand/png/reclassified-titlebar.png" LogicalName="Reclassified.TitlebarLogo" />
+    <EmbeddedResource Include="project-links.json" LogicalName="Reclassified.ProjectLinks" />
+    <EmbeddedResource Include="Onest-Regular.ttf" LogicalName="Reclassified.Onest" />
+    <EmbeddedResource Include="first-profile.ini" LogicalName="Reclassified.FirstProfile" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" GeneratePathProperty="true" />
+  </ItemGroup>
+  <Target Name="RemoveUnusedWpfHost" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+  <Target Name="PublishBrowserLoader" AfterTargets="Publish">
+    <Copy SourceFiles="$(PkgMicrosoft_Web_WebView2)/runtimes/win-x64/native/WebView2Loader.dll" DestinationFolder="$(PublishDir)" />
+  </Target>
+</Project>

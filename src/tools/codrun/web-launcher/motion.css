@@ -1,0 +1,90 @@
+
+@media (prefers-reduced-motion:no-preference) {
+  :where(#launcher,dialog) :is(button,summary,.entry,.dir-row,.row,.game-source,.guide-links button) {
+    transition:background-color .18s ease,border-color .17s ease,color .16s ease,box-shadow .19s ease;
+  }
+  #content .switch::before,#content .switch::after {
+    transition:transform .21s cubic-bezier(.2,.8,.25,1),left .21s ease,background-color .18s;
+  }
+  #content :is(.settings-body,.project-info) summary .icon:last-child {transition:transform .22s ease,color .16s}
+  #content .settings-body .row:focus-within {background-color:#ffffff06}
+  #content .tg .entry .trophy-picture {transition:scale .21s ease}
+  #content .tg .entry:hover .trophy-picture {scale:1.04}
+  #launcher[data-home-design=lower][data-page=trophies] #content {transition:none;transform-origin:top right}
+  #content .tg .items > * {animation:none}
+  #game-setup[open] .prep-grid,#account-dialog .timed-confirm {animation:none}
+  :is(#dialog,#game-setup,#account-dialog,#nick-dialog):not([open]){
+    transform:translate(-2px,6px) scale(.978);
+    transition:opacity .235s cubic-bezier(.36,.04,.48,1),transform .235s cubic-bezier(.36,.04,.48,1),
+      display .235s allow-discrete,overlay .235s allow-discrete
+  }
+  :is(#dialog,#game-setup,#account-dialog,#nick-dialog)[open]{
+    transition:opacity .255s cubic-bezier(.2,.8,.24,1),transform .255s cubic-bezier(.2,.8,.24,1),
+      display .255s allow-discrete,overlay .255s allow-discrete
+  }
+  @starting-style {
+    :is(#dialog,#game-setup,#account-dialog,#nick-dialog)[open]{opacity:0;transform:translate(-2px,6px) scale(.978)}
+  }
+  #launcher[data-launching]::after {
+    content:"";position:absolute;inset:0;pointer-events:none;z-index:1000;
+    background:#05060988;animation:launch-dim .42s ease-out both;
+  }
+  #launcher[data-launching] .home-launch{position:relative}
+  #launcher[data-launching] .home-launch::after{
+    content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    box-shadow:0 0 24px #ff780259;animation:launch-pulse 1.35s ease-in-out infinite alternate
+  }
+  @keyframes launch-dim {from{opacity:0}}
+  @keyframes launch-pulse {from{opacity:0}to{opacity:1}}
+}
+
+/* Keep the outgoing layer in place until its own fade completes. */
+#launcher[data-leaving] #content {pointer-events:none;transition:none}
+@media (prefers-reduced-motion:no-preference) {
+  :is(#nick-dialog,#account-dialog):not([open]),:is(#nick-dialog,#account-dialog):not([open])::backdrop {opacity:0;pointer-events:none}
+  #launcher-shade {transition:opacity .25s ease,background-color .24s ease,backdrop-filter .24s ease}
+  #content .project-info summary {transition:margin-bottom .23s ease,border-radius .21s ease,background-color .18s ease}
+  #content .project-info summary svg {transition:transform .23s ease}
+  #content .grade-picker[data-folding] {z-index:3}
+  #content .grade-picker .grade-panel {
+    transform:translateY(-5px) scale(.99,.95);
+    transition:opacity .205s ease,transform .235s cubic-bezier(.36,.04,.48,1),visibility 0s .235s
+  }
+  #content .grade-picker[data-open=true] .grade-panel {
+    transform:none;transition:opacity .21s ease,transform .255s cubic-bezier(.2,.8,.24,1)
+  }
+  #content .tg .trophy-rank-options {
+    animation:none;transition:opacity .17s ease,translate .2s ease,display .2s allow-discrete;
+    opacity:0;translate:0 -5px;pointer-events:none
+  }
+  #content .tg :is(.trophy-rank-toggle[open]+.trophy-rank-options,.trophy-rank-options:focus-within,
+    .trophy-rank-menu:hover .trophy-rank-options) {opacity:1;translate:0 0;pointer-events:auto}
+  @starting-style {
+    #content .tg .trophy-rank-menu .trophy-rank-options:not([hidden]) {opacity:0;translate:0 -5px}
+  }
+  @supports (interpolate-size:allow-keywords) {
+    #content :is(.project-info details,details.display-section)::details-content {
+      interpolate-size:allow-keywords;block-size:0;overflow:clip;opacity:0;
+      transition:block-size .235s cubic-bezier(.36,.04,.48,1),opacity .2s ease,content-visibility .235s allow-discrete
+    }
+    #content :is(.project-info details,details.display-section)[open]::details-content {
+      block-size:auto;opacity:1;transition-duration:.255s;transition-timing-function:cubic-bezier(.2,.8,.24,1)
+    }
+    #content details.display-section[open]:has(.grade-picker:is([data-open=true],[data-folding]))::details-content {overflow:visible}
+    #footer-quick .release-details,#content .vita-diagnostics {
+      animation:none;interpolate-size:allow-keywords;overflow:clip;block-size:auto;
+      transition:block-size .21s ease,opacity .17s ease,display .21s allow-discrete,margin-block .21s ease,padding-block .21s ease
+    }
+    #footer-quick .release-details[hidden],#content .vita-diagnostics[hidden] {
+      pointer-events:none;block-size:0;opacity:0;margin-block:0;padding-block:0
+    }
+    @starting-style {
+      #footer-quick .release-details,#content .vita-diagnostics {block-size:0;opacity:0;margin-block:0;padding-block:0}
+    }
+  }
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  #boot-state > svg {animation:boot-logo-in .24s cubic-bezier(.16,.76,.26,1) both}
+  @keyframes boot-logo-in {from {opacity:.25;transform:scale(.91)} to {opacity:1;transform:none}}
+}

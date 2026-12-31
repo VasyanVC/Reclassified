@@ -1,0 +1,838 @@
+{
+  "7zip": {
+    "links": [
+      "7-Zip",
+      "7z"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/7zip.svg",
+    "image": ""
+  },
+  "FFmpeg": {
+    "links": [
+      "FFmpeg"
+    ],
+    "words": [],
+    "source": "https://github.com/FFmpeg.png?size=64",
+    "image": ""
+  },
+  "HarbourMasters": {
+    "links": [
+      "Ship of Harkinian"
+    ],
+    "words": [],
+    "source": "https://github.com/HarbourMasters.png?size=64",
+    "image": ""
+  },
+  "N64Recomp": {
+    "links": [
+      "N64Recomp"
+    ],
+    "words": [],
+    "source": "https://github.com/N64Recomp.png?size=64",
+    "image": ""
+  },
+  "OpenMW": {
+    "links": [
+      "OpenMW"
+    ],
+    "words": [],
+    "source": "https://github.com/OpenMW.png?size=64",
+    "image": ""
+  },
+  "RexGlue": {
+    "links": [
+      "ReXGlue SDK"
+    ],
+    "words": [],
+    "source": "https://github.com/RexGlue.png?size=64",
+    "image": ""
+  },
+  "Vita3K": {
+    "links": [
+      "Vita3K"
+    ],
+    "words": [],
+    "source": "https://github.com/Vita3K.png?size=64",
+    "image": ""
+  },
+  "Zelda64Recomp": {
+    "links": [
+      "Zelda64Recomp"
+    ],
+    "words": [],
+    "source": "https://github.com/Zelda64Recomp.png?size=64",
+    "image": ""
+  },
+  "activision": {
+    "links": [
+      "Activision Publishing, Inc."
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/activision.svg",
+    "image": ""
+  },
+  "amd": {
+    "links": [
+      "AMD FSR",
+      "FSR 2.3.4",
+      "AMD FidelityFX"
+    ],
+    "words": [
+      "AMD Ryzen 5 7535HS",
+      "Ryzen 5 7535HS",
+      "FSR"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/amd.svg",
+    "image": ""
+  },
+  "android": {
+    "links": [],
+    "words": [
+      "Android"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/android.svg",
+    "image": ""
+  },
+  "archive": {
+    "links": [
+      "ZIP"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "author": {
+    "links": [
+      "VasyanVC"
+    ],
+    "words": [],
+    "local": "authorAvatar"
+  },
+  "boosty": {
+    "links": [
+      "Boosty",
+      "one-time donation"
+    ],
+    "words": [],
+    "source": "https://static.boosty.to/static/brand_mark_svg.zip#SVG/Color.svg",
+    "image": ""
+  },
+  "chip": {
+    "links": [
+      "ARM"
+    ],
+    "words": [
+      "ARM64",
+      "PowerPC"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "code": {
+    "links": [],
+    "words": [
+      "Java"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "codex": {
+    "links": [
+      "Codex"
+    ],
+    "words": [],
+    "source": "https://avatars.githubusercontent.com/u/267193182?s=80",
+    "image": ""
+  },
+  "company": {
+    "links": [
+      "Nihilistic Software",
+      "Blizzard"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "controller": {
+    "links": [
+      "Gaming Station Controller"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "cplusplus": {
+    "links": [],
+    "words": [
+      "C++"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/cplusplus.svg",
+    "image": ""
+  },
+  "csharp": {
+    "links": [
+      "C#"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/csharp.svg",
+    "image": ""
+  },
+  "css3": {
+    "links": [
+      "CSS"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/css3.svg",
+    "image": ""
+  },
+  "deepseek": {
+    "links": [
+      "DeepSeek"
+    ],
+    "words": [],
+    "source": "https://avatars.githubusercontent.com/u/148330874?s=80",
+    "image": ""
+  },
+  "document": {
+    "links": [
+      "THIRD_PARTY.md",
+      "SIL Open Font License 1.1",
+      "GNU LGPL",
+      "MIT",
+      "ISC",
+      "BSD 3-Clause",
+      "Apache 2.0",
+      "лицензирование репозитория"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "dotnet": {
+    "links": [
+      "Microsoft .NET",
+      "Windows Forms"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/dotnet.svg",
+    "image": ""
+  },
+  "eu": {
+    "links": [],
+    "words": [
+      "Европа",
+      "Europe",
+      "Europa",
+      "欧州",
+      "European Union",
+      "Европейский союз",
+      "EU",
+      "ЕС",
+      "UE"
+    ],
+    "source": "European flag, twelve stars",
+    "image": ""
+  },
+  "font": {
+    "links": [
+      "Outfit",
+      "Roboto Condensed",
+      "Onest",
+      "Consolas",
+      "Segoe UI"
+    ],
+    "words": [
+      "Roboto",
+      "Helvetica Medium Condensed"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "game": {
+    "links": [
+      "Call of Duty®: Black Ops Declassified"
+    ],
+    "words": [],
+    "source": "https://www.callofduty.com/favicon.ico",
+    "image": ""
+  },
+  "github": {
+    "links": [
+      "GitHub Issues",
+      "GitHub Gist",
+      "GitHub",
+      "api.github.com",
+      "GitHub Releases",
+      "проверка целостности GitHub"
+    ],
+    "words": [
+      "GitHubie"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/github.svg",
+    "image": ""
+  },
+  "glm": {
+    "links": [
+      "GLM",
+      "Z.ai"
+    ],
+    "words": [],
+    "source": "https://avatars.githubusercontent.com/u/223098841?s=80",
+    "image": ""
+  },
+  "gnu": {
+    "links": [
+      "GNU GPL v2"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/gnu.svg",
+    "image": ""
+  },
+  "google": {
+    "links": [],
+    "words": [
+      "Google"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/google.svg",
+    "image": ""
+  },
+  "gpu": {
+    "links": [
+      "Metal",
+      "Mesa",
+      "SMAA",
+      "SPIR-V"
+    ],
+    "words": [
+      "SwiftShader",
+      "GXM"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "hedge-dev": {
+    "links": [
+      "UnleashedRecomp",
+      "XenonRecomp",
+      "XenosRecomp"
+    ],
+    "words": [],
+    "source": "https://github.com/hedge-dev.png?size=64",
+    "image": ""
+  },
+  "html5": {
+    "links": [
+      "HTML"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/html5.svg",
+    "image": ""
+  },
+  "intel": {
+    "links": [],
+    "words": [
+      "Intel",
+      "Intelem"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/intel.svg",
+    "image": ""
+  },
+  "javascript": {
+    "links": [
+      "JavaScript"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/javascript.svg",
+    "image": ""
+  },
+  "jp": {
+    "links": [],
+    "words": [
+      "Япония",
+      "Japan",
+      "Japon",
+      "Japón",
+      "Giappone",
+      "Japonia",
+      "日本"
+    ],
+    "flag": "ja"
+  },
+  "khronos": {
+    "links": [
+      "The Khronos Group Inc."
+    ],
+    "words": [],
+    "source": "https://www.khronos.org/favicon-32x32.png",
+    "image": ""
+  },
+  "law": {
+    "links": [
+      "Статья 1270 ГК РФ",
+      "статья 1280 ГК РФ",
+      "Статья 1299 ГК РФ",
+      "Бернская конвенция",
+      "Договор ВОИС по авторскому праву",
+      "Соглашение ТРИПС",
+      "Директивы 2009/24/EC",
+      "SAS Institute v. World Programming",
+      "Nintendo v. PC Box",
+      "Sony Computer Entertainment Europe v. Datel",
+      "Sega v. Accolade",
+      "Sony v. Connectix",
+      "Google v. Oracle America",
+      "17 USC § 1201",
+      "Lewis Galoob Toys v. Nintendo",
+      "Micro Star v. FormGen",
+      "Atari Games v. Nintendo",
+      "Davidson & Associates v. Jung",
+      "UsedSoft v. Oracle",
+      "Top System v. Belgian State",
+      "BSA v. Ministerstvo kultury",
+      "Jacobsen v. Katzer",
+      "MDY Industries v. Blizzard Entertainment",
+      "Tetris Holding v. Xio Interactive",
+      "Campbell v. Acuff-Rose Music",
+      "Andy Warhol Foundation v. Goldsmith",
+      "Lexmark International v. Static Control Components"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "library": {
+    "links": [
+      "jamulator",
+      "VitaRecomp",
+      "Conan Recompiled",
+      "LibAtrac9",
+      "zlib",
+      "stb_image",
+      "libffi"
+    ],
+    "words": [
+      "Wine",
+      "GXP"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "libsdl-org": {
+    "links": [
+      "SDL3"
+    ],
+    "words": [],
+    "source": "https://github.com/libsdl-org.png?size=64",
+    "image": ""
+  },
+  "linux": {
+    "links": [],
+    "words": [
+      "Linux"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/linux.svg",
+    "image": ""
+  },
+  "llvm": {
+    "links": [
+      "llvm-mingw",
+      "LLVM",
+      "Clang"
+    ],
+    "words": [],
+    "source": "https://github.com/llvm.png?size=64",
+    "image": ""
+  },
+  "location": {
+    "links": [],
+    "words": [
+      "Нью-Джерси",
+      "New Jersey",
+      "ニュージャージー"
+    ],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "macos": {
+    "links": [
+      "MacBook Air (M1, 2020)",
+      "macOS Sequoia 15",
+      "Apple Developer"
+    ],
+    "words": [
+      "Mac",
+      "Macs",
+      "macOS",
+      "Apple Silicon",
+      "Apple"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/apple.svg",
+    "image": ""
+  },
+  "microsoft": {
+    "links": [
+      "Microsoft",
+      "Microsoft 365"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/microsoft.svg",
+    "image": ""
+  },
+  "microsoftedge": {
+    "links": [
+      "Microsoft Edge WebView2 Runtime",
+      "Microsoft Edge",
+      "Microsoft Edge WebView2"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/microsoftedge.svg",
+    "image": ""
+  },
+  "nativ": {
+    "links": [
+      "Project Nativ",
+      "TheLostPantheon"
+    ],
+    "words": [],
+    "source": "https://avatars.githubusercontent.com/u/23112860?s=80",
+    "image": ""
+  },
+  "nintendo": {
+    "links": [
+      "Nintendo Developer Portal",
+      "Nintendo"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/nintendo.svg",
+    "image": ""
+  },
+  "nintendoswitch": {
+    "links": [
+      "Nintendo Switch"
+    ],
+    "words": [
+      "Switch Pro",
+      "Pro Controller",
+      "Switch"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/nintendoswitch.svg",
+    "image": ""
+  },
+  "nvidia": {
+    "links": [],
+    "words": [
+      "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "RTX 4060 Laptop GPU",
+      "NVIDIA",
+      "GeForce"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/nvidia.svg",
+    "image": ""
+  },
+  "openai": {
+    "links": [
+      "OpenAI"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/openai.svg",
+    "image": ""
+  },
+  "opencode": {
+    "links": [
+      "OpenCode"
+    ],
+    "words": [],
+    "source": "https://raw.githubusercontent.com/anomalyco/opencode/6501e2e1294a048913635ab151d6557abf4742df/packages/desktop/apps/desktop/assets/icon-prod/linux/64.png",
+    "image": ""
+  },
+  "pl": {
+    "links": [],
+    "words": [
+      "Польша",
+      "Poland",
+      "Polen",
+      "Pologne",
+      "Polonia",
+      "Polska",
+      "ポーランド"
+    ],
+    "flag": "pl"
+  },
+  "playstation": {
+    "links": [
+      "Sony Computer Entertainment Inc.",
+      "DualSense",
+      "Sony Interactive Entertainment Inc."
+    ],
+    "words": [
+      "DualShock 3",
+      "DualShock 4",
+      "DualShock"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/playstation.svg",
+    "image": ""
+  },
+  "playstationvita": {
+    "links": [
+      "PSVUPDAT.PUP",
+      "PlayStation® Vita"
+    ],
+    "words": [
+      "Vita"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/playstationvita.svg",
+    "image": ""
+  },
+  "powershell": {
+    "links": [
+      "PowerShell"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/powershell.svg",
+    "image": ""
+  },
+  "python": {
+    "links": [
+      "Python"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/python.svg",
+    "image": ""
+  },
+  "reclassified": {
+    "links": [
+      "Reclassified"
+    ],
+    "words": [],
+    "source": "port/nativ/assets/brand/reclassified-app-icon.svg",
+    "image": ""
+  },
+  "ru": {
+    "links": [],
+    "words": [
+      "Россия",
+      "Russia",
+      "Russland",
+      "Russie",
+      "Rusia",
+      "Rosja",
+      "ロシア"
+    ],
+    "flag": "ru"
+  },
+  "scummvm": {
+    "links": [
+      "ScummVM"
+    ],
+    "words": [],
+    "source": "https://github.com/scummvm.png?size=64",
+    "image": ""
+  },
+  "secure": {
+    "links": [
+      "Authenticode",
+      "HTTPS",
+      "SHA-256"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "sony": {
+    "links": [
+      "Sony Group Corporation"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/sony.svg",
+    "image": ""
+  },
+  "steam": {
+    "links": [],
+    "words": [
+      "Proton"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/steam.svg",
+    "image": ""
+  },
+  "stratege": {
+    "links": [
+      "Stratege"
+    ],
+    "words": [],
+    "source": "https://www.stratege.ru/favicon-32x32.png",
+    "image": ""
+  },
+  "trophy": {
+    "links": [
+      "PlayStationTrophies"
+    ],
+    "words": [],
+    "source": "Launcher topic symbol",
+    "image": ""
+  },
+  "ubuntu": {
+    "links": [
+      "Ubuntu 24.04 LTS"
+    ],
+    "words": [
+      "Ubuntu"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/ubuntu.svg",
+    "image": ""
+  },
+  "us": {
+    "links": [],
+    "words": [
+      "США",
+      "US",
+      "USA",
+      "EE. UU.",
+      "Stati Uniti",
+      "米国"
+    ],
+    "flag": "us"
+  },
+  "vgmstream": {
+    "links": [
+      "vgmstream"
+    ],
+    "words": [],
+    "source": "https://github.com/vgmstream.png?size=64",
+    "image": ""
+  },
+  "vitasdk": {
+    "links": [
+      "VitaSDK"
+    ],
+    "words": [],
+    "source": "https://github.com/vitasdk.png?size=64",
+    "image": ""
+  },
+  "vivendi": {
+    "links": [
+      "Vivendi"
+    ],
+    "words": [],
+    "source": "https://www.vivendi.com/favicon.ico",
+    "image": ""
+  },
+  "vulkan": {
+    "links": [
+      "Vulkan®"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/vulkan.svg",
+    "image": ""
+  },
+  "wiiu": {
+    "links": [],
+    "words": [
+      "Wii U",
+      "Wii U Pro Controller"
+    ],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/wiiu.svg",
+    "image": ""
+  },
+  "windows": {
+    "links": [
+      "Windows®"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/windows10.svg",
+    "image": ""
+  },
+  "windows10": {
+    "links": [
+      "Windows 10 x64",
+      "Windows 10"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/windows10.svg",
+    "image": ""
+  },
+  "windows11": {
+    "links": [
+      "Windows 11"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/windows11.svg",
+    "image": ""
+  },
+  "winrar": {
+    "links": [
+      "unRAR",
+      "RAR"
+    ],
+    "words": [],
+    "source": "https://www.win-rar.com/fileadmin/images/apple-touch-icon.png",
+    "image": ""
+  },
+  "xbox": {
+    "links": [
+      "Xbox"
+    ],
+    "words": [],
+    "mono": true,
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/xbox.svg",
+    "image": ""
+  },
+  "xenia-project": {
+    "links": [
+      "Xenia"
+    ],
+    "words": [],
+    "source": "https://github.com/xenia-project.png?size=64",
+    "image": ""
+  },
+  "zcode": {
+    "links": [
+      "ZCode"
+    ],
+    "words": [],
+    "source": "https://zcode.z.ai/favicon-32x32.png?v=20260707-transparent",
+    "image": ""
+  },
+  "chatgpt": {
+    "links": [
+      "ChatGPT"
+    ],
+    "words": [],
+    "source": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-48x48.7d42b2e65f.png",
+    "image": ""
+  }
+}

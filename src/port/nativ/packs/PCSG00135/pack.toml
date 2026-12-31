@@ -1,0 +1,26 @@
+# Japanese 1.02. Shared runtime feature ID, independent game data.
+TITLE_ID = "PCSB00232"
+NAME = "Call of Duty: Black Ops: Declassified"
+TIER = "experimental"
+MODULES = "libc libgxm_es4 libgpu_es4 libfios2"
+IHOOKS = "0x8137f7a0:codbod_bound_text 0x81029048:codbod_offer_tutorial 0x81441d96:codbod_intro_frame_owner 0x81441daa:codbod_intro_frame_end 0x81072140:codbod_skip_aim_snap 0x81072916:codbod_skip_aim_snap 0x8107295a:codbod_skip_aim_tracking 0x81072a88:codbod_skip_aim_target_reuse 0x81072ac8:codbod_skip_aim_blend 0x811d3718:codbod_plain_mouse_look 0x81072d5c:codbod_look_gain 0x81072f14:codbod_precision_recoil 0x811ba274:codbod_precision_spread 0x811d5f3a:codbod_look_horizontal_step 0x811d5f5e:codbod_look_vertical_step 0x811d5f6a:codbod_look_result 0x811ce0e6:codbod_look_getter 0x811cfbee:codbod_watch_look_channel 0x811cf2aa:codbod_watch_game_input 0x812de952:codbod_mouse_minor_axis 0x81152d44:codbod_writer_81152d44 0x81152e5c:codbod_writer_81152e5c 0x811531e6:codbod_writer_811531e6 0x81154050:codbod_pose_source 0x8115433e:codbod_pose_copy 0x81194b6e:codbod_pose_final 0x8105ae34:codbod_vector_before 0x8105ae36:codbod_mouse_no_aim_assist 0x8105ae46:codbod_vector_after 0x8105ba98:codbod_mouse_no_aim_assist 0x8106434e:codbod_mouse_no_aim_assist 0x8123dddc:codbod_user_effects_gain 0x8123ddf2:codbod_user_music_gain 0x8123de08:codbod_user_voice_gain 0x8106203e:codbod_sprint_mode 0x810621ec:codbod_sprint_mode 0x8106225c:codbod_sprint_mode 0x810626f0:codbod_sprint_mode 0x81062926:codbod_sprint_mode 0x810ac138:codbod_sprint_mode 0x81062102:codbod_sprint_turn_stick 0x810621c0:codbod_sprint_turn_dpad 0x8106222e:codbod_sprint_turn_keep 0x81062236:codbod_sprint_continue 0x810628ea:codbod_sprint_start 0x81214f8e:codbod_model_lod 0x811509b2:codbod_aspect 0x81188970:codbod_world_fov 0x8113ed8a:codbod_viewmodel_fov 0x811a2cdc:codbod_confirmed_kill 0x8108064a:codbod_local_step 0x81055090:codbod_ai_stun 0x810d1fe0:codbod_destroyed_object 0x811b305a:codbod_cheat_quiet_enemy_fire 0x810b02f8:codbod_cheat_quiet_ai_gun 0x811b2968:codbod_cheat_quiet_ballistic 0x811a235e:codbod_cheat_player_damage 0x811a2b3a:codbod_cheat_player_death 0x811a2bc6:codbod_rumble_player_death 0x81038e60:codbod_rumble_mission_defeat 0x810a1d6a:codbod_rumble_sentry_placed 0x810a1c82:codbod_rumble_accessory_activated 0x811b2fca:codbod_cheat_infinite_ammo 0x811b3256:codbod_rumble_shot 0x811b3ed6:codbod_rumble_reload 0x811a6f1e:codbod_cheat_one_hit 0x8109fce2:codbod_cheat_infinite_equipment 0x810a09e2:codbod_cheat_infinite_equipment_alt 0x816a5150:codbod_texture_lod 0x8122d65c:codbod_player_tracer"
+RUN_ENV = "RECOMP_TITLE=PCSB00232 RECOMP_CODBOD_BLOOM=0 RECOMP_FRAME_GEN=0 RECOMP_FSR=0"
+
+TEST_INPUT = "300-306:8,700-712:4000,1200-1212:4000,1500-1512:4000,1900-1912:4000"
+TEST_FRAMES = 4000
+TEST_ENV = "RECOMP_CLOCK=fixed"
+TEST_TOLERANCE = 2
+
+[versions."1.02"]
+sha256 = "2f7b229b9f4baacf440486c671b758e5bd9662621c7622c95fe129a99db4dfbb"
+status = "supported"
+LANGUAGES = "japanese"
+RUN_ENV = "RECOMP_TITLE=PCSB00232 RECOMP_CODBOD_BLOOM=0 RECOMP_FRAME_GEN=0 RECOMP_FSR=0 RECOMP_GAME_OPTIONS=codbod_frame_rate"
+
+# Base retail build. Never inherit instructions tied to 1.02.
+[versions."1.00"]
+sha256 = "5c193e368c340f63a70167603ba4968455b101b50f81739a482adb4aa95ba818"
+status = "supported"
+IHOOKS = ""
+LANGUAGES = "japanese"
+RUN_ENV = "RECOMP_TITLE=PCSB00232 RECOMP_CODBOD_BLOOM=0 RECOMP_FRAME_GEN=0 RECOMP_FSR=0 RECOMP_GAME_OPTIONS=codbod_frame_rate"

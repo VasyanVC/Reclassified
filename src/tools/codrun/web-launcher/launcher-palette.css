@@ -1,0 +1,720 @@
+/* Preserve each control's original role. Solid orange indicates primary
+   actions and progress. Amber belongs to Save, coral to Reset. */
+:root {
+  --brand-re:#fb6f01;
+  --orange:#f89a5c;
+  --orange-text:var(--orange);
+  --slider-accent:#fa7c1c; /* 70% brand RE, 30% menu orange */
+  --success:#a6e18f;
+  --neutral-text:#eae5e2;
+  --neutral-edge:#ffffff29;
+  --neutral-bg:#292a2f;
+  --save-text:#ffd099;
+  --save-edge:#e0a15d;
+  --save-bg:#4c3526;
+  --action:var(--orange);
+  --action-hover:#ffa970;
+  --action-ink:#21140d;
+  --accent:var(--orange);
+  --selection-color:var(--orange-text);
+  --selection-border:var(--orange);
+  --accent-tint:var(--neutral-bg);
+  --accent-tint-hover:#303135;
+  --reset-text:#f6afa3;
+  --reset-edge:#b7726466;
+  --reset-bg:#38292b;
+}
+
+/* Let the native disabled and hover rules continue to control Play. */
+#launcher[data-home-design] #primary-menu {
+  --home-fill:var(--neutral-bg);
+  --home-accent:var(--action);
+  --home-accent-hover:var(--action-hover);
+}
+/* Match the RE lettering without changing the setup action or locked state. */
+#primary-menu .home-launch {
+  --home-accent:var(--brand-re);
+  --home-accent-hover:#ff8426;
+}
+.nativ-credit a, .nativ-credit a:is(:hover,:focus-visible) { color:var(--brand-re); text-decoration-color:currentColor }
+#primary-menu .home-child[data-status=next] {
+  background-color:var(--neutral-bg);
+  border-color:color-mix(in srgb,var(--orange) 48%,transparent);
+}
+#primary-menu .home-child[data-status=next]:hover {
+  background-color:var(--accent-tint-hover);
+  border-color:var(--selection-border);
+}
+input[type=checkbox], .tg progress { accent-color:var(--action) }
+/* Keep the native track and thumb consistent across the shell and HUD. */
+input[type=range] { accent-color:var(--slider-accent) !important }
+.switch[aria-checked=true] { background-color:var(--brand-re) }
+@media (forced-colors:none) {
+  input[type=range] {
+    appearance:none;
+    /* Shadow the combined track and thumb after clipping the progress fill. */
+    filter:drop-shadow(0 1px 1.5px rgb(0 0 0 / 45%));
+    height:16px;
+    background:transparent;
+    border:0;
+    border-radius:8px;
+    padding:0;
+    overflow:hidden;
+  }
+  input[type=range]::-webkit-slider-runnable-track {
+    height:8px;
+    border:none;
+    border-radius:4px;
+    background:#454649;
+  }
+  /* Clip the solid fill to the rail. The native thumb still tracks the
+     current value, including keyboard edits and programmatic resets. */
+  input[type=range]::-webkit-slider-thumb {
+    appearance:none;
+    width:16px;
+    height:16px;
+    margin-top:-4px;
+    border:none;
+    border-radius:50%;
+    background:var(--slider-accent);
+    box-shadow:calc(-100vmax - 8px) 0 0 100vmax var(--slider-accent);
+    /* Join the 8px track to the circular 16px thumb at the two intersections. */
+    clip-path:path("M -10000 4 H 1.072 A 8 8 0 1 1 1.072 12 H -10000 Z");
+  }
+  input[type=range]:disabled { opacity:.55 }
+}
+
+#game-setup #prep-options button:is(:hover,[aria-selected=true]),
+#hud-editor-top .hud-mode-picker button[aria-pressed=true],
+#tools button[aria-pressed=true], #bar button[aria-pressed=true],
+#float button[aria-pressed=true] {
+  color:var(--selection-color);
+  border-color:var(--selection-border);
+  background-color:var(--accent-tint);
+}
+#bar button[aria-pressed=true]:hover { background-color:var(--accent-tint-hover) }
+
+.settings-page-actions [data-page-settings=reset],
+#content .grade-reset, #float button.reset {
+  color:var(--reset-text);
+  border-color:var(--reset-edge);
+  background-color:var(--reset-bg);
+}
+#content .grade-reset:not(:disabled):hover, #float button.reset:hover {
+  background-color:#4d2e2f;
+  border-color:#c77d62;
+}
+
+html[data-hud-desktop] .shell { --accent:var(--selection-color) }
+#workspace .item[data-active] {
+  border-color:var(--selection-border);
+  background-color:#1d1e21;
+}
+#workspace .item>button.fav[aria-pressed=true] {
+  color:var(--action-ink);
+  background-color:var(--action);
+  border-color:var(--selection-color);
+}
+#workspace .item>button.fav[aria-pressed=true]:hover {
+  background-color:var(--action-hover);
+  filter:none;
+}
+#bar button:nth-child(2) svg { color:var(--action); fill:currentColor }
+#bar button:nth-child(2)[aria-pressed=false] svg { fill:none }
+#rail button:is(:hover,[aria-pressed=true]),
+.preview-rail button:is(:hover,[aria-pressed=true]) {
+  outline-color:var(--selection-border);
+  border-color:var(--selection-border);
+}
+
+
+/* Preserve the original fills and borders on the two standalone pages. */
+#launcher:is([data-page=trophies],[data-page=cheats]) #content {
+  --action:#f18845;
+  --action-hover:#ff9b59;
+  --selection-border:#d78650;
+}
+
+#primary-menu .home-child[data-status=complete] .home-child-status .icon:not(.pending-ring),
+#game-setup .prep-signal.yes { color:var(--success) }
+#corner-menu .update-corner:not([data-state=current],[data-state=offline],[data-state=checking]) {
+  --update-accent:var(--success);
+}
+#corner-menu .update-corner[data-state=current] { --update-accent:var(--orange) }
+#corner-menu .create-profile { --account-accent:var(--orange) }
+#game-setup :is(.prep-language,#setup-editions-label) .icon,
+#game-setup .prep-signal:not(.yes,.no),
+#game-setup [data-setup-icon] .icon,
+#game-setup-storage section h3, #game-setup-storage .dir-row>svg,
+#game-setup-storage nav button:is(:hover,:focus-visible) .icon,
+#hints summary, #bar b, #float .line .mini,
+#workspace .item>button[data-visible][aria-pressed=false] { color:var(--orange) }
+#game-setup .prep-signal.no { color:var(--reset-text); background:var(--reset-bg) }
+#game-setup .prep-language>button[aria-expanded=true],
+#game-setup button:enabled:hover,
+#workspace button:enabled:hover,
+#workspace .item>button:is(.fav,[data-visible]):hover {
+  border-color:var(--orange);
+  filter:none;
+}
+#corner-menu .account-form button.account-accent,
+:is(.profile-edit-actions,.nick-editor-actions) button.account-accent:enabled {
+  background-color:var(--brand-re);
+  color:#1b120d;
+  border-color:var(--brand-re);
+}
+
+/* Match the action rail without changing sizing or disabled opacity. */
+.settings-page-actions [data-page-settings=save], #float button.save {
+  color:var(--save-text);
+  border-color:var(--save-edge);
+  background-color:var(--save-bg);
+}
+.settings-page-actions [data-page-settings=undo],
+#primary-menu .home-menu-link:not(:hover,[aria-current=page]),
+#corner-menu button.account-secondary,
+:is(.profile-edit-actions,.nick-editor-actions) button.account-secondary,
+#game-setup :is(.game-setup-tool,.game-source-pick,.prep-language>button,.dir-row button):not(:hover,[aria-expanded=true]),
+#launcher:not([data-page=trophies],[data-page=cheats]) #content :is(.profile-back,.row .secondary,.grade-trigger,.vita-test-trigger):not(:hover,[aria-pressed=true],[aria-expanded=true]),
+#hud-preset-toggle, #hud-editor-top [data-hud-mode][aria-pressed=false],
+#tools button:not([aria-pressed=true]), #bar button[aria-pressed=false],
+#float button:not(.reset,.save,.mini,[aria-pressed=true]),
+#workspace .item>button.fav[aria-pressed=false],
+#workspace .item>button[data-visible] {
+  color:var(--neutral-text);
+  border-color:var(--neutral-edge);
+  background-color:var(--neutral-bg);
+}
+#workspace .item>button[data-visible][aria-pressed=false] { color:var(--orange) }
+
+/* Only animate the first localized paint. Keep the draggable panel and the
+   preview coordinate system stationary during pointer interaction. */
+reclassified-hud-editor[data-enter] iframe:not(.hud-ready) { opacity:0 }
+@media (prefers-reduced-motion:no-preference) {
+  reclassified-hud-editor[data-enter] iframe.hud-ready { transition:opacity 180ms ease-out }
+
+}
+
+/* Match the selected edition and its code. Do not recolour surfaces, medal
+   grades, status indicators, artwork or the amber Save action. */
+#game-setup .game-edition-list>button[aria-current=true] code,
+.game-setup-status,
+#content .sound-preview-button[aria-pressed=true],
+#content .vita-test-response-axis[data-level=fast] strong,
+#content .frame-divider span,
+#workspace .catalog-group h3:not(:has(svg)),
+#content .tg .trophy-guides,
+#content .tg .filters [aria-pressed=true],
+#content .tg .stats strong, #content .tg .trophy-overview small,
+.project-info :is(summary,summary:hover),
+.project-info a.project-reference,
+.project-credits .credit-row a,
+.author-header a:not(strong a), .project-bio a,
+#profile-panel[data-portrait-layout] .dashboard-summaries .summary-label h3,
+.profile-manager .player-label, .dashboard-summaries h3,
+.profile-avatar-choice input:checked + span,
+.trophy-percent,
+.section-body .profile-tabs button[aria-current=true],
+.metric-group :is(h4,summary), .time-days,
+.stats-detail .detail-title :is(h3,span),
+.stats-detail [data-metric=combatSeconds] dd,
+[data-metric-style=features] :is([data-metric=kills],[data-metric=accuracy]) dd,
+#profile-panel .time-metric [data-playtime],
+.profile-activity [data-metric=killsTracked] dd,
+.profile-activity .session-metrics dd,
+.nick-variant[aria-pressed=true], .nick-variant[aria-pressed=true] .nick-variant-index,
+.nick-rule-total, .nick-editor-tabs [aria-selected=true],
+.live-editor[data-live-style=focus] .live-preview-label,
+.nickname:hover, .layout-field output,
+.footer-surface .footer-tabs button[aria-pressed=true],
+#footer-surface [data-home-language][aria-pressed=true] {
+  color:var(--orange-text);
+}
+
+#game-setup #game-setup-finish {
+  background:var(--save-bg);
+  border-color:var(--save-edge);
+  color:var(--save-text);
+  --hover-edge:var(--save-text);
+}
+#game-setup #game-setup-finish:hover:enabled {
+  background:color-mix(in srgb,var(--save-bg) 88%,var(--save-edge));
+}
+#game-setup #game-setup-finish [data-setup-icon] .icon { color:inherit }
+
+/* One warm edge across the shell and embedded HUD. Keep focus rings and
+   disabled states independent, and never add width to a control on hover. */
+@media (forced-colors:none) {
+  :root { --hover-edge:var(--brand-re) }
+  :is(a.home-menu-link,a.home-child,button:enabled,select:enabled,input:enabled:not([type=range],[type=checkbox],[type=radio]),
+      [role=button]:not([aria-disabled=true]),summary,.trophy-guides,.tg .entry,
+      .dir-row,.profile-avatar-choice,.glass-avatar-edit .glass-avatar,
+      #workspace .item):hover:not([aria-disabled=true]) {
+    border-color:var(--hover-edge) !important;
+    outline-color:var(--hover-edge);
+  }
+  /* Inset edges also cover borderless controls and rows with shared dividers. */
+  :is(#primary-menu a,#primary-menu button:enabled,.dir-row,.tg .entry,summary,
+      .switch:enabled,.segmented button:enabled,.account-action:enabled,.profile-avatar-choice,
+      #locale-pair button:enabled):hover:not(:focus-visible) {
+    outline:1px solid var(--hover-edge);
+    outline-offset:-1px;
+  }
+}
+
+/* Style the glyph itself so neutral back buttons retain their own surface. */
+:is(.profile-back,.game-setup-back,#journal-back) svg,
+#footer-trigger .corner-chevron,
+#corner-journal > svg,
+#corner-menu #locale-expand > svg,
+#profile-panel :is(.detail-toggle,.live-edit-trigger,[data-glass=import],[data-glass=export]) > svg,
+#content .grade-trigger > svg:last-child,
+#content .display-caret,
+#hud-preset-toggle::after,
+#float .heading button.mini > svg {
+  color:var(--orange-text);
+}
+#content .display-fps .segmented button[aria-pressed=true] {
+  background:var(--accent-tint-hover);
+  color:var(--neutral-text);
+  box-shadow:inset 0 0 0 1px var(--brand-re);
+}
+#content .display-fps .segmented button[aria-pressed=true]:hover:not(:focus-visible) {
+  outline:none;
+}
+
+/* Selection and hover use the edge, never a second amber surface. */
+#game-setup :is(.game-source-pick,.dir-row button,.prep-language>button,.game-setup-tool:not(#game-setup-finish)):is(:enabled:hover,[aria-expanded=true]),
+#game-setup #prep-options button:hover,
+#content .tg .trophy-guides:is(:hover,:focus-visible),
+#content .vita-bind:hover,
+#content .grade-actions .grade-save:enabled:hover,
+#content .grade-panel .grade-submit:enabled:hover {
+  background:var(--accent-tint-hover);
+  border-color:var(--brand-re);
+}
+#game-setup #prep-options button[aria-selected=true],
+#content .tg :is(.filters,.trophy-rank-options) button[aria-pressed=true],
+#content .sound-preview-button[aria-pressed=true],
+#content :is(.grade-actions .grade-save,.grade-panel .grade-submit:enabled,.hud-preset-actions .grade-save,
+  .vita-toolbar button[aria-pressed=true],.vita-picker[open]>summary,
+  .vita-bind[data-active=true],.vita-bind[data-capturing=true],.vita-bind[data-active=true] .vita-touch-icon,
+  .vita-bind[data-capturing=true] .vita-chip[data-vita-chip=assigned]),
+#profile-panel :is(.profile-tabs button[aria-current=true],.nick-variant[aria-pressed=true],
+  .nick-option:has(input:checked) .nick-option-inner,.nick-editor-tabs [aria-selected=true],
+  .live-option input:checked + .live-option-inner),
+#hud-preset-panel button[aria-pressed=true],
+.game-modes input:checked+span {
+  background:var(--neutral-bg);
+  border-color:var(--brand-re);
+}
+#game-setup .prep-language>button[aria-expanded=true],
+#hud-editor-top .hud-mode-picker button[aria-pressed=true],
+#tools button[aria-pressed=true], #bar button[aria-pressed=true],
+#workspace .item[data-active] { border-color:var(--brand-re) }
+
+#content .tg .trophy-rank-options button > :is(span,strong) { color:#fff }
+#content .tg .trophy-rank-options button[data-grade] > svg { color:var(--grade-color) }
+
+#launcher[data-page=about] #content { --hover-edge:var(--orange-text) }
+#content .project-info :is(summary,.info-search,a):focus-visible { outline-color:var(--orange-text) }
+#content .project-info :is(a.project-reference,.project-bio a,.credit-row a) {
+  color:var(--orange-text);
+  text-decoration-color:currentColor;
+}
+#content .author-header > div > a { color:var(--brand-re) }
+
+#profile-panel[data-design] .profile-action:is([data-glass=reset],[data-glass=delete]),
+#account-dialog .timed-confirm button.profile-delete-confirm {
+  background:var(--reset-bg);
+  border:1px solid var(--reset-edge);
+  color:var(--reset-text);
+}
+#account-dialog:has(.timed-confirm) {
+  --confirm-edge:var(--reset-text);
+  width:min(320px,calc(100vw - 28px));
+  max-height:calc(100dvh - 28px);
+  padding:0;
+  background:#212226;
+  border:1px solid color-mix(in srgb,var(--confirm-edge) 72%,transparent);
+  border-radius:14px;
+  box-shadow:0 16px 42px #0008,0 2px 6px #0005;
+  overflow:auto;
+  scrollbar-width:none;
+  overscroll-behavior:contain;
+}
+#account-dialog:has(.page-decision) {
+  --confirm-edge:var(--save-edge);
+  --confirm-text:var(--save-text);
+  --confirm-bg:var(--save-bg);
+}
+#account-dialog:has(.activation-confirm) {
+  --confirm-edge:var(--success);
+  --confirm-text:var(--success);
+  --confirm-bg:#29372c;
+}
+#account-dialog:has(.timed-confirm)::-webkit-scrollbar { display:none }
+#account-dialog .timed-confirm { padding:0; margin:0; display:block }
+.timed-confirm .confirm-message {
+  display:flex; align-items:center; gap:12px; padding:9px 10px 7px; overflow-wrap:anywhere;
+}
+#timed-confirm-title { font:600 18px/1.2 Onest,sans-serif; letter-spacing:-.035em; margin:0; color:#f5f4f2 }
+#timed-confirm-body { margin:3px 0 0; color:#ceced3; font:400 13px/1.28 Onest,sans-serif }
+.timed-confirm .confirm-ring {
+  flex:none; position:relative; width:52px; aspect-ratio:1; border-radius:20%;
+  display:grid; place-items:center; color:var(--reset-text); background:#34282b;
+}
+.confirm-ring :is(.confirm-symbol,.icon) { width:25px; height:25px; color:inherit }
+.confirm-ring .dial { position:absolute; inset:0; width:100%; height:100%; fill:none; stroke:color-mix(in srgb,currentColor 20%,transparent); stroke-width:3 }
+.confirm-ring .dial [pathLength] { stroke:currentColor; stroke-dasharray:100; stroke-linecap:round }
+#account-dialog .timed-confirm .account-form-actions {
+  display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:8px;
+  margin:0 9px; padding:6px 0 7px; border-top:1px solid #ffffff20;
+}
+#account-dialog .timed-confirm button {
+  min-width:0; min-height:33px; padding:5px 6px; border-radius:8px; font:550 13px/1.3 Onest,sans-serif;
+  white-space:normal; overflow-wrap:anywhere;
+}
+#account-dialog .timed-confirm button:focus-visible { outline:2px solid currentColor; outline-offset:1px }
+#account-dialog .timed-confirm button[type=submit]:disabled { background:#292a2e; border-color:color-mix(in srgb,var(--confirm-edge) 68%,transparent); color:#98999f; opacity:1 }
+#account-dialog .timed-confirm button.profile-delete-confirm:enabled { border-color:var(--reset-text) }
+#account-dialog .timed-confirm button.profile-delete-confirm:enabled:hover { background:#503236; --hover-edge:#f29988 }
+#account-dialog .timed-confirm:has(button[type=submit]:not(.profile-delete-confirm)) .confirm-ring {
+  color:var(--confirm-text);
+  background:var(--confirm-bg);
+}
+#account-dialog .timed-confirm button[type=submit]:enabled:not(.profile-delete-confirm) {
+  color:var(--confirm-text);
+  background:var(--confirm-bg);
+  border:1px solid var(--confirm-edge);
+  --hover-edge:var(--confirm-text);
+}
+#account-dialog .timed-confirm button[type=submit]:enabled:not(.profile-delete-confirm):hover {
+  background:color-mix(in srgb,var(--confirm-bg) 88%,var(--confirm-edge));
+}
+@media(max-width:390px) {
+  .timed-confirm .confirm-message { gap:10px; padding:8px }
+  .timed-confirm .confirm-ring { width:50px }
+}
+#content .tg .earned-count { color:var(--grade-color,#fff); white-space:nowrap; font-variant-numeric:tabular-nums }
+#content .tg .trophy-track .earned-count { color:#fff }
+#content .sound-preview-button.glass-icon {
+  box-sizing:border-box;
+  flex:none;
+  border:1px solid var(--neutral-edge);
+  border-radius:var(--ui-corner);
+  background:var(--neutral-bg);
+}
+#content .sound-preview-button.glass-icon:is(:enabled:hover,:focus-visible,[aria-pressed=true]) {
+  border-color:var(--brand-re);
+  background:var(--accent-tint-hover);
+}
+#content .sound-preview-button svg { color:var(--orange-text) }
+#content .tg .earned-count em { color:inherit; font-style:normal }
+#content .tg .earned-count > span { color:#adaeb4 }
+#content .tg :is(.trophy-all,[data-trophy-rank=all],.trophy-track) .earned-count em:last-child,
+#content .tg :is(.trophy-all,[data-trophy-rank=all],.trophy-track) .earned-count[data-complete=true] em { color:var(--orange-text) }
+
+/* Only headings with a leading pictogram use the two-tone treatment.
+   A trailing disclosure chevron by itself is not a pictogram. */
+#game-setup #game-setup-storage :is(h3,nav button),
+#game-setup .game-source-pick,
+#content .display-section-title:has(>svg:first-child:not(.display-caret)),
+#profile-panel[data-portrait-layout] .dashboard-summaries .summary-label h3:has(svg),
+#workspace .catalog-group h3:has(svg), #hints summary:has(svg),
+#primary-menu :is(.home-menu-link,.home-child):not(:disabled),
+#corner-menu .create-profile {
+  color:#fff;
+}
+#game-setup #game-setup-storage :is(h3,nav button) svg,
+#game-setup .game-source-pick svg,
+#content .display-section-title > svg,
+#profile-panel .summary-label h3 > svg,
+#workspace .catalog-group h3 svg, #hints summary svg,
+#primary-menu :is(.home-menu-link,.home-child):not(:disabled) > .icon,
+#corner-menu .create-profile .icon { color:var(--orange-text) }
+#content .calibration-group .display-section-title:not(:has(>svg:first-child:not(.display-caret))) {
+  color:var(--orange-text);
+}
+#content .preview-rail button[aria-pressed=true],
+#workspace #rail button[aria-pressed=true] {
+  outline-color:var(--orange);
+  border-color:var(--orange);
+}
+@media (forced-colors:none) {
+  /* Draw inside the clipping edge of each card, including the HUD iframe. */
+  #content .vita-page details.vita-group { padding:0 }
+  #content details.display-section { --inner-corner:10px }
+  #content details:is(.vita-group,.calibration-group) { --inner-corner:7px }
+  #content .project-info details { --inner-corner:11px }
+  #workspace #hints { --inner-corner:5px }
+  #content .vita-page details.vita-group > summary { padding:10px }
+  #content .vita-page details.vita-group > .vita-bindings { padding:0 4px 4px }
+  :is(#content details.display-section,#content .project-info details,#workspace #hints) > summary {
+    border-radius:var(--inner-corner);
+  }
+  :is(#content details.display-section,#content .project-info details,#workspace #hints)[open] > summary {
+    border-bottom-left-radius:0;
+    border-bottom-right-radius:0;
+  }
+  :is(#content details.display-section,#content .project-info details,#workspace #hints) > summary:is(:hover,:focus-visible),
+  #workspace .catalog-group h3:is(:hover,:focus-visible) {
+    outline:none;
+    box-shadow:inset 0 0 0 1px var(--hover-edge);
+  }
+  #workspace .catalog-group h3 { border-radius:7px; padding-inline:7px }
+  #workspace .catalog-group h3::after, #hints summary::after { color:var(--orange-text) }
+  #content .preview-rail, #workspace #rail { --hover-edge:var(--orange-text) }
+}
+
+/* The shader action is disabled after compilation, but its leading symbol
+   still identifies the action. Its separate completion tick stays green. */
+#primary-menu .home-child.home-shaders > .icon:first-child { color:var(--orange-text) }
+:is(.profile-page-top, .game-setup-title-group, .nick-editor-head, .journal-head) > :is(h1,h2,h3):has(> .page-symbol),
+#journal-title {
+  display:flex;
+  align-items:center;
+  gap:.42em;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+:is(.profile-page-top,#game-setup,#journal-title,#nick-editor-title) .page-symbol,
+#game-setup .page-symbol > svg.icon {
+  display:block;
+  order:1;
+  flex:none;
+  width:1em;
+  height:1em;
+  font-size:inherit;
+  color:var(--orange-text);
+}
+
+#profile-panel .profile-activity :is(.detail-title h3,.detail-title h4,.detail-title span,.combat-block h5) {
+  display:flex;
+  align-items:center;
+  gap:.42em;
+  min-width:0;
+  color:#fff;
+}
+#profile-panel .profile-activity .stat-symbol {
+  width:1.12em;
+  height:1.12em;
+  flex:none;
+  color:var(--orange-text);
+}
+
+#profile-panel [data-trophy-count] { color:#fff }
+#profile-panel [data-trophy-count] small span,
+#profile-panel [data-trophy-count][data-complete=true] { color:var(--orange-text) }
+#profile-panel .to-trophies {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-height:34px;
+  padding:6px 10px;
+  margin-top:10px;
+  background:var(--neutral-bg);
+  border:1px solid var(--neutral-edge);
+  border-radius:8px;
+  color:#fff;
+  text-decoration:none;
+  font:550 13px/1.3 Onest,sans-serif;
+  transition:border-color .16s ease,background-color .16s ease;
+}
+#profile-panel .to-trophies .icon { width:16px; height:16px; flex:none; rotate:none; color:var(--orange-text) }
+#profile-panel .to-trophies .trophy-forward { margin-left:auto; width:14px; height:14px; rotate:-90deg }
+#profile-panel .to-trophies:is(:hover,:focus-visible) {
+  background:#303135;
+  border-color:var(--hover-edge);
+  outline-offset:2px;
+}
+@media (min-width:366px) and (max-width:475px) {
+  #launcher[data-page=controls] #settings-page-title {
+    padding-inline-start:0;
+    font-size:15px;
+    gap:4px;
+  }
+}
+
+#corner-menu .corner-profile-settings .icon { color:var(--orange-text) }
+#content .tg .filters [data-status-choice=locked] { --status-ink:var(--reset-text); --status-bg:#542e32 }
+#content .tg .filters [data-status-choice=earned] { --status-ink:var(--success); --status-bg:#294532 }
+#content .tg .filters button[data-status-choice],
+#content .tg .filters button[data-status-choice] .status-lock { color:var(--status-ink) }
+#content .tg .filters button[data-status-choice][aria-pressed=true] {
+  background:var(--status-bg);
+  border-color:var(--status-ink);
+}
+#content .tg .filters [data-status-choice] { display:inline-flex; align-items:center; gap:6px }
+#content .tg .filters .status-lock { width:14px; height:14px; flex:none }
+.nick-rule-total[data-full=false] span:first-child, .nick-count span:first-child { color:#fff }
+.nick-count span:last-child, .nick-count[data-full=true] span:first-child { color:var(--orange-text) }
+#content .fps-value { color:var(--orange-text) }
+#content .fps-value { white-space:nowrap }
+#profile-panel[data-portrait-layout] .live-player .profile-section-label {
+  display:flex; align-items:center; gap:8px; color:#fff;
+}
+#profile-panel .live-player .profile-section-label .icon {
+  width:1em; height:1em; color:var(--orange-text);
+}
+
+#primary-menu .home-child .home-child-status {
+  display:grid;place-items:center;box-sizing:border-box;flex:none;width:16px;height:16px;
+  border:1px solid var(--save-edge);background:var(--save-bg);border-radius:4px;animation:none;
+}
+#primary-menu .home-child .home-child-status .pending-ring {
+  width:12px;height:12px;color:var(--save-text);stroke-width:2;
+}
+#primary-menu .home-child .home-child-status.is-ready {
+  width:14px;height:14px;margin-inline-end:1px;border-radius:50%;border-color:#88b798;background:#23352b;
+}
+#primary-menu .home-child .home-child-status.is-ready .icon:not(.pending-ring) {
+  width:10px;height:10px;color:var(--nick-passed,#a0cfad);
+}
+
+/* Keep avatar editing discoverable before pointer or keyboard interaction. */
+.live-editor .live-photo-edit { opacity:1; transform:none; }
+.live-editor .live-preview-label { display:none; }
+.live-editor .live-choice-head [data-close-portraits] .icon { color:var(--orange); }
+
+/* HUD navigation uses the outline for selection, independently of label color. */
+#hud-editor-top .hud-mode-picker button[data-hud-mode] {
+  display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;
+  white-space:normal;overflow-wrap:anywhere;line-height:1.25
+}
+:is(#hud-editor-top .hud-mode-picker,#workspace #tools,#workspace #bar) button,
+#workspace #bar button :is(span,b) {color:#fff}
+:is(#hud-editor-top .hud-mode-picker,#workspace #tools,#workspace #bar) button svg {
+  color:var(--orange-text);flex:none;width:14px;height:14px
+}
+
+/* Keep input source labels independent of the controller layout theme. */
+#content .vita-picker .vita-device-option-name,
+#content .vita-picker .vita-device-option-name span {color:#fff}
+#content .vita-picker :is([data-vita-input],[data-vita-picker]) svg {color:var(--orange-text)}
+
+#account-dialog .page-decision .confirm-ring { box-shadow:inset 0 0 0 1px var(--save-edge) }
+#account-dialog .page-decision .confirm-ring .icon { width:25px; height:25px; color:var(--save-text) }
+#account-dialog .timed-confirm button.account-secondary {
+  color:var(--neutral-text); background:var(--neutral-bg); border:1px solid var(--neutral-edge);
+  --hover-edge:#97989d;
+}
+#account-dialog .timed-confirm button.account-secondary:focus-visible { outline-color:#97989d }
+#account-dialog .timed-confirm button.account-secondary:hover { background:#343539; border-color:#ffffff55 }
+#account-dialog .timed-confirm .account-form-actions button{display:flex;align-items:center;justify-content:center;gap:6px}
+#account-dialog .timed-confirm .account-form-actions .icon{color:inherit;width:15px;height:15px;flex:none}
+
+/* Keep the same edge gap for narrow mouse buttons, wide keys and pad glyphs. */
+.vita-page .vita-bind:has(.vita-glyph-pair [data-vita-chip=original]) {
+  flex-wrap:nowrap;
+}
+.vita-page .vita-bind:has(.vita-glyph-pair [data-vita-chip=original]) .vita-action {
+  min-width:0;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.vita-page .vita-glyph-pair:has([data-vita-chip=original]) {
+  display:flex;
+  align-items:center;
+  gap:4px;
+  margin-inline-start:auto;
+}
+.vita-page .vita-glyph-pair [data-vita-chip=original] {padding-inline:0;min-width:0}
+.vita-page .vita-glyph-pair [data-vita-chip=assigned] {box-sizing:border-box;max-width:76px}
+.vita-page .vita-glyph-pair [data-vita-chip=assigned] .vita-glyph:has(+.vita-axis-direction) {max-width:calc(100% - 15px)}
+
+/* Inline glyphs follow the label size. Standalone controls keep their hit area. */
+#launcher :is(button:has(> svg.icon:not(:only-child)),summary,h2,h3,.display-section-title,.quality-title,.mosaic-heading,.row-label) > svg.icon {
+  max-width:1em;
+  max-height:1em;
+  align-self:center;
+}
+.live-choice-grid {
+  max-height:min(42vh, 336px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  padding:3px;
+  scrollbar-gutter:stable;
+}
+.live-option {scroll-margin-block:4px}
+
+#content .output-card {
+  display:grid;grid-template-columns:auto minmax(0,1fr) 32px;align-items:start;
+  gap:8px;margin-bottom:8px;padding:9px 11px;background:#242629;
+  border:1px solid #ffffff1a;border-radius:14px;min-width:0;
+}
+#content .output-card [data-vendor=nvidia],#content .output-card[data-vendor=nvidia]{--device-ink:var(--success)}
+#content .output-card [data-vendor=amd],#content .output-card[data-vendor=amd]{--device-ink:var(--reset-text)}
+#content .output-card [data-vendor=intel],#content .output-card[data-vendor=intel]{--device-ink:#79c7ff}
+#content .output-card .output-title {display:flex;align-items:center;gap:6px;margin-inline-end:16px;min-height:32px;font-size:14px;color:var(--device-ink,#f3f3f4)}
+#content .output-card svg {display:block;width:1em;height:1em;flex:none;color:var(--device-ink,var(--orange-text))}
+#content .output-card .output-picker {position:relative;min-width:0;justify-self:end;width:min(100%,440px)}
+#content .output-card button,
+#corner-version-row #release-refresh {
+  display:flex;gap:7px;align-items:center;box-sizing:border-box;
+  width:100%;min-height:32px;min-width:0;border:1px solid var(--neutral-edge);
+  border-radius:var(--ui-corner);background:var(--neutral-bg);color:var(--device-ink,var(--neutral-text));
+  font:inherit;font-size:13px;line-height:1.28;text-align:left;cursor:pointer;padding:6px 9px;
+  transition:border-color .15s,background-color .15s;
+}
+#content .output-card button span {flex:1;min-width:0;overflow-wrap:anywhere}
+#content .output-card .output-list {
+  position:absolute;inset:100% 0 auto;z-index:20;box-shadow:0 10px 24px #0007;box-sizing:border-box;
+  margin-top:5px;border:1px solid var(--neutral-edge);border-radius:11px;padding:5px;
+  background:#1b1c20;max-height:min(230px,44vh);overflow-y:auto;overscroll-behavior:contain;
+}
+#content .output-card .output-list button {background:transparent;border-color:transparent}
+#content .output-card .output-list button[data-vendor=""] {--device-ink:var(--neutral-text)}
+#content .output-card .output-list button[data-vendor=""] svg {color:var(--orange-text)}
+#content .output-card .output-list button:focus-visible {outline-offset:-2px;outline-color:var(--brand-re)}
+#content .output-card .output-list button[aria-pressed=true],
+#content .output-card button:is(:hover,:focus-visible,[aria-expanded=true]) {
+  border-color:var(--brand-re);background:var(--accent-tint-hover)
+}
+#content .output-card button[data-output-refresh],
+#corner-version-row #release-refresh {
+  --device-ink:var(--save-text);justify-content:center;padding:0;height:32px;font-size:15px;
+  color:var(--save-text);border-color:var(--save-edge);background:var(--save-bg)
+}
+#content .output-card button[data-output-refresh]:is(:hover,:focus-visible),
+#corner-version-row #release-refresh:is(:hover,:focus-visible){border-color:var(--save-text);background:#60432c}
+#footer-quick #release-refresh svg {display:block;width:1em;height:1em;stroke-width:1.65}
+#content .output-card small {grid-column:1/-1;color:#c5c6cb;font-size:12px}
+@media(prefers-reduced-motion:no-preference){
+ #content .output-card .output-list:not([hidden]){animation:mosaic-arrive .16s ease-out}
+ #content .output-trigger svg:last-child{transition:transform .16s}
+ #content .output-trigger[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+}
+@media(max-width:680px){
+ #content .output-card {grid-template-columns:minmax(0,1fr) 32px}
+ #content .output-card .output-title {grid-column:1/-1;min-height:0;margin:0 0 6px}
+ #content .output-card .output-picker {width:100%}
+}
+
+/* Wrap the action group as a unit when the translated heading needs the space. */
+body:not([data-intro]) #launcher #content[data-settings-panel] .profile-page-top:has(.settings-page-actions){
+ display:flex;flex-wrap:wrap;align-items:center;
+}
+body:not([data-intro]) #launcher #content .profile-page-top:has(.settings-page-actions) .profile-back{flex:0 0 34px}
+body:not([data-intro]) #launcher #content .profile-page-top:has(.settings-page-actions) #settings-page-title{
+ flex:1 0 max-content;max-width:calc(100% - 48px);
+}
+body:not([data-intro]) #launcher #content .settings-page-actions{
+ margin-inline-start:auto;max-width:100%;flex-wrap:wrap;
+}
+
+
+/* Keep calibration menus inside their field and let translated input labels wrap. */
+#content .grade-bar .grade-picker:not(.vita-picker) .grade-panel { width:100%; box-sizing:border-box; }
+#content :is(.grade-bar,.vita-picker) .grade-choice span {
+  white-space:normal; overflow-wrap:anywhere; text-overflow:clip; line-height:1.25;
+}
+#content .vita-picker .grade-choice { height:auto; min-height:32px; }
+
+/* Preserve a scrollable trophy list when Windows scaling leaves a short viewport. */
+@media (max-width:620px) and (max-height:540px) {
+  #content .tg .trophy-overview { grid-template-columns:minmax(0,1fr) max-content; gap:4px 8px; }
+  #content .tg .trophy-wordmark { grid-row:1 / span 2; }
+  #content .tg .trophy-overview > :is(strong,.grades) { grid-column:2; }
+  #content .tg .filters { row-gap:4px; }
+}
