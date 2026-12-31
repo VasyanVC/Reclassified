@@ -31,7 +31,8 @@ class ProfileCLI(unittest.TestCase):
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
-        self.directory = Path(temporary.name)
+        # app0.link records the resolved path, including the expanded Windows user directory.
+        self.directory = Path(temporary.name).resolve(strict=True)
         self.store = self.directory / 'profiles'
         self.baseline = self.directory / 'baseline'
         self.game = self.directory / 'game data'
