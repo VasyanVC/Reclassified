@@ -17,7 +17,9 @@ class StorageMigration(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.root = Path(temp.name)
+        # migrate() resolves its source before invoking the link operation.
+        # Windows runners may expose the temp directory under its 8.3 alias.
+        self.root = Path(temp.name).resolve(strict=True)
         self.library = self.root / "library"
         self.app = self.library / "decrypted/PCSB00232/app0_patched"
         self.app.mkdir(parents=True)
