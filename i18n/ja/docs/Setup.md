@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#初回起動">🎮 初回起動</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 Reclassified のインストールフォルダーはデータを含めて丸ごと保管してください。直接起動では `Data`、[RecompLauncher](https://recomplauncher.com/sdk) 経由では `recompdata` にデータが保存されます。プロフィールは自動で移行されません。
 
@@ -80,8 +79,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Checklist.md, .\Bug-report.txt, .\
 
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
-3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+3. 1.00 で遊ぶには、新しいインストール先に本編のみを取り込んでください。同じライブラリに再度取り込むと、適用済みの 1.02 が維持されます。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSB00232 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -123,7 +122,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00232 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSB00232 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSB00232 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -164,8 +163,8 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
-3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+3. 1.00 で遊ぶには、新しいインストール先に本編のみを取り込んでください。同じライブラリに再度取り込むと、適用済みの 1.02 が維持されます。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSE00097 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -207,7 +206,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSE00097 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSE00097 1.02 を追加します。このエディションには<picture><img src="../../../docs/marks/us.svg" width="21" height="14" align="absmiddle" alt=""/></picture>&nbsp;米国版の更新データを使ってください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSE00097 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -248,8 +247,8 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
-3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+3. 1.00 で遊ぶには、新しいインストール先に本編のみを取り込んでください。同じライブラリに再度取り込むと、適用済みの 1.02 が維持されます。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSB00213 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -291,7 +290,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSB00213 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSB00213 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSB00213 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -332,8 +331,8 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
-3. バージョン 1.00 を起動する場合は、アップデートを選択しないでください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+3. 1.00 で遊ぶには、新しいインストール先に本編のみを取り込んでください。同じライブラリに再度取り込むと、適用済みの 1.02 が維持されます。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSG00135 1.00 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。
@@ -375,7 +374,7 @@ Windows のバージョン、機器、ドライバー（関係がある場合）
 1.  <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ランチャーでローカルプロフィールを作成または選択し、「ゲームの準備」を開きます。
 2. ご自身で正規に購入したゲーム本編 PCSG00135 1.00 をインポートします。[インポート方法を選んでください。](#インポート方法)
 3. 更新データ PCSG00135 1.02 を追加します。2 つのエディションで実行ファイルが共通でも、お持ちのタイトル ID と一致する更新データを使ってください。
-4. 「ダウンロード」を選ぶと、<picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の公式サイトから <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェアをダウンロードして自動でインストールします。手元にある未改変の PUP ファイルか、準備済みの 3.74 のフォルダーも指定できます。PUP を選んだ場合は先にインストールされます。このビルドで使用できるのは 3.74 のみです。
+4. 「ダウンロード」で <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony の <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita システムソフトウェア 3.74 を入手するか、未変更の PUP ファイルを選択します。ゲームより先に本体のソフトウェアがインストールされます。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 5. 検出結果が PCSG00135 1.02 であることを確認します。ゲームの言語を選んで「確認して適用」を押します。初期設定中は「次へ」でも変更を適用できます。変更がなければ「確認」を選びます。
 6. ランチャーはタイトル ID とゲームのバージョンに合わせて、ビルド済みの <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 用実行ファイルを自動で選択します。プレイにはご自身で購入したゲームのファイルが必要です。
 7. 指示が表示されたら、別途シェーダーを準備します。「プレイ」の下に残りの手順がないか確認してください。

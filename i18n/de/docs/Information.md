@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › ℹ️&nbsp;Informationen</sub></p>
 
-**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
-🛠️ [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Dateien und Build-Schritte</summary>
@@ -90,7 +89,7 @@ Der eigene Code von Reclassified und die Automatisierung der Dokumentation stehe
 | [Spieleinrichtung und Versionsprüfung](Installation.md#spieleinrichtung-und-versionsprüfung) | Eine Edition auswählen, importieren oder wechseln, ohne Dateien verschiedener Regionen zu vermischen. |
 | [ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR und PKG importieren](Installation.md#zip-7z-rar-und-pkg-importieren) | Einen Ordner oder ein Paket auswählen und mit verschachtelten Archiven umgehen. |
 | [Importgrenzen und temporäre Dateien](Installation.md#importgrenzen-und-temporäre-dateien) | Die Höchstzahl der Archiveinträge, den Platz für temporäre Dateien und das Zeitlimit zum Entpacken prüfen. |
-| [Herunterladen und Installieren von Systemsoftware](Installation.md#herunterladen-und-installieren-von-systemsoftware) | „Herunterladen“ wählen oder eine lokale PUP-Datei offline prüfen. Diese Version akzeptiert nur 3.74. |
+| [Herunterladen und Installieren von Systemsoftware](Installation.md#herunterladen-und-installieren-von-systemsoftware) | Lade bei der ersten Einrichtung die PS Vita-Systemsoftware 3.74 von Sony herunter oder wähle die unveränderte PUP-Datei. Nutze "Ordner 3.74" in 0.0.2 nur für bereits entpackte Systemsoftware aus einer früheren Installation. |
 | [Launcher-Sprache, Spielsprache und Region](Installation.md#launcher-sprache-spielsprache-und-region) | Die Menüsprache unabhängig von den verfügbaren Dialogsprachen ändern. |
 | [Speicherplatz, Arbeitsdateien und Sicherungen](Installation.md#speicherplatz-arbeitsdateien-und-sicherungen) | Die Dateien vor dem Verschieben oder Sichern unter „Datenbank“ suchen. |
 | [Shader, Cache und Startbereitschaft](TECHNOLOGY.md#shader-cache-und-startbereitschaft) | Nach der Spielvorbereitung die Anzeige zur Startbereitschaft prüfen. |

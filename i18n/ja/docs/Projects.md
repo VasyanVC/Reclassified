@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#プロジェクト資料">🧩 プロジェクト資料</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
@@ -212,7 +211,7 @@
 
 ## 支援者一覧
 
-ホーム画面には一覧のプレビューが表示されます。名前が登録されていれば、一覧を展開してニックネームを検索したり、グループに移動したりできます。ウィンドウが小さい場合は「支援者一覧」を開いてください。<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty の QR コードは拡大できます。保留中の更新を表示するには、拡大したコードと展開中の一覧を閉じます。
+ホーム画面には一覧のプレビューが表示されます。名前が登録されていれば、一覧を展開してニックネームを検索したり、グループに移動したりできます。ウィンドウが小さい場合は「支援者一覧」を開いてください。<picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty の QR コードは拡大できます。保留中の更新を表示するには、拡大したコードと展開中の一覧を閉じます。支援者一覧の下部にあるリンクと QR コードは作者の Boosty プロフィールを開きます。単発の寄付用リンクは「情報」にあります。
 
 ### Boostyでの支援
 

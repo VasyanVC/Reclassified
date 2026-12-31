@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › ℹ️&nbsp;Informazioni</sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · File e istruzioni di compilazione</summary>
@@ -90,7 +89,7 @@ Apri Informazioni nella schermata iniziale. Le dieci sezioni seguenti rispettano
 | [Preparazione del gioco e verifica delle versioni](Installation.md#preparazione-del-gioco-e-verifica-delle-versioni) | Scegli, importa o cambia edizione senza mescolare le regioni. |
 | [Importazione di ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR e PKG](Installation.md#importazione-di-zip-7z-rar-e-pkg) | Scegli una cartella o un pacchetto e gestisci gli archivi annidati. |
 | [Limiti di importazione e file temporanei](Installation.md#limiti-di-importazione-e-file-temporanei) | Controlla il numero massimo di voci, lo spazio temporaneo necessario e il tempo limite per l’estrazione. |
-| [Download e installazione del software di sistema](Installation.md#download-e-installazione-del-software-di-sistema) | Premi Scarica o verifica un file PUP locale offline. Questa build accetta solo la versione 3.74. |
+| [Download e installazione del software di sistema](Installation.md#download-e-installazione-del-software-di-sistema) | Alla prima installazione, scarica il software di sistema PS Vita 3.74 dal sito di Sony o seleziona il file PUP originale. Nella versione 0.0.2, usa "Cartella 3.74" solo per riutilizzare i file già estratti da una precedente installazione. |
 | [Lingua del launcher, lingua del gioco e regione](Installation.md#lingua-del-launcher-lingua-del-gioco-e-regione) | Cambia la lingua dei menu indipendentemente dalle lingue disponibili per i dialoghi. |
 | [Archiviazione, file di lavoro e backup](Installation.md#archiviazione-file-di-lavoro-e-backup) | Individua i file nel database prima di spostarli o di farne un backup. |
 | [Shader, cache e preparazione all’avvio](TECHNOLOGY.md#shader-cache-e-preparazione-allavvio) | Controlla l’indicatore di stato dopo aver preparato il gioco. |

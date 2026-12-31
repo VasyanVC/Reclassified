@@ -1,5 +1,5 @@
 RECLASSIFIED  /  Informations du lanceur
-Édition française · Reclassified 0.0.1 · Windows x64  |  La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.
+Édition française · Reclassified 0.0.1 · Windows x64  |  src · 0.0.2
 
 Tous les guides · Information.md
 Feuille de route · ROADMAP.md
@@ -229,8 +229,8 @@ Le mode multijoueur est
 indisponible pour le moment. Son
 lancement est prévu pour 2027.
 
-Dans GitHub Releases, choisissez Reclassified-0.0.1-Windows-x64.zip sous Assets. Les archives
-Source code ne contiennent pas le lanceur.
+Dans GitHub Releases, choisissez Reclassified-0.0.1-Windows-x64.zip sous Assets. Les archives Source code ne contiennent
+pas le lanceur prêt à l’emploi.
 
 Les configurations envisagées serviront aux essais. Les exigences minimales, les fréquences
 d’images et les dates de sortie restent à confirmer. N’achetez pas de matériel sur la seule
@@ -354,13 +354,13 @@ PREMIERS PAS
 11  Premier lancement et personnalisation
 
 Version portable 0.0.1 Extrayez toute l’archive dans un dossier où vous pouvez écrire. Lancez
-Reclassified.exe à côté du dossier App. Le fichier ZIP du code source disponible sur GitHub ne
-contient pas le lanceur.
+Reclassified.exe à côté du dossier App. Le fichier ZIP du code source disponible sur
+GitHub ne contient pas le lanceur prêt à l’emploi.
 
-Par défaut, le dossier Data contient les profils, les sauvegardes, les paramètres, la
-bibliothèque et le cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez
-le dossier Reclassified en entier et conservez l’original jusqu’à ce que vous ayez vérifié
-votre progression au nouvel emplacement.
+Par défaut, le dossier Data contient les profils, les sauvegardes, les paramètres, la bibliothèque et le
+cache des shaders. Fermez le jeu et le lanceur avant le transfert. Copiez le dossier Reclassified en entier
+et conservez l’original jusqu’à ce que vous ayez vérifié votre progression au nouvel emplacement. Au lancement
+via RecompLauncher, les données se trouvent dans recompdata et RecompLauncher gère les mises à jour.
 
 1 · Créer un profil Au premier démarrage du lanceur ou à la création d’un profil, choisissez
 un avatar et la langue des menus. Cliquez sur l’icône du crayon pour changer d’avatar. Votre
@@ -443,11 +443,11 @@ Sergent — 500 ₽ · 6,50 USD · 6,10 EUR
 
 Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 
-Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux
-d’abonnement du plus élevé au plus bas. Développez le mur pour rechercher un pseudo ou accéder
-à un niveau. VasyanVC met la liste à jour manuellement. Un paiement n’ajoute pas
-automatiquement votre pseudo. Tout le monde peut consulter et télécharger la liste. Seul le
-titulaire du compte du développeur peut modifier l’original.
+Le mur des soutiens affiche d’abord les dons ponctuels en roubles, puis les niveaux d’abonnement du plus élevé au
+plus bas. Développez le mur pour rechercher un pseudo ou accéder à un niveau. VasyanVC met la liste à jour
+manuellement. Un paiement n’ajoute pas automatiquement votre pseudo. Tout le monde peut consulter et télécharger
+la liste. Seul le titulaire du compte du développeur peut modifier l’original. Le lien et le code QR au bas du
+tableau de soutien ouvrent le profil Boosty de l’auteur. Le lien pour un don ponctuel se trouve dans "Informations".
 Abonnement mensuel  ·  https://boosty.to/vasyanvc
 Don ponctuel  ·  https://boosty.to/vasyanvc/donate
 
@@ -606,10 +606,10 @@ Dans « Préparer le jeu », choisissez l’option d’importation d’un paquet
 inclut 7-Zip pour les archives ZIP, 7z et RAR. Vous pouvez sélectionner directement un fichier
 PKG.
 
-Importez le jeu de base, sa mise à jour ou les deux pour une
-même région. Le lanceur recherche les fichiers PKG et les dossiers contenant sce_sys/param.sfo. Les
-archives ZIP, 7z et RAR peuvent être imbriquées sur deux niveaux. Chaque import est
-limité à 16 archives, 50 000 entrées et 8 Gio de données décompressées au total.
+Importez le jeu de base, sa mise à jour ou les deux pour une même région. Le lanceur recherche les fichiers
+PKG et les dossiers contenant sce_sys/param.sfo. 0.0.1 · Extrayez séparément les archives imbriquées. Un
+fichier PKG seul s’importe directement. 0.0.2 · Les archives ZIP, 7z et RAR peuvent être imbriquées sur deux
+niveaux. Chaque import est limité à 16 archives, 50 000 entrées et 8 Gio de données décompressées au total.
 
 Extraction manuelle. Ouvrez votre archive dans 7-Zip, choisissez « Extraire » et sélectionnez
 un dossier vide distinct. Conservez l’arborescence. Si vous obtenez un fichier PKG,
@@ -638,11 +638,11 @@ Voir aussi · Base de données / Préparer le jeu / Importer des fichiers ZIP, 7
 
 21  Téléchargement et installation du logiciel système
 
-Pour la PS Vita, choisissez le téléchargement depuis le site de Sony pour installer
-automatiquement la version 3.74, sélectionnez un fichier PUP d’origine ou indiquez un dossier
-système 3.74 déjà préparé. Le lanceur vérifie la taille et l’empreinte SHA-256 du PUP ou les
-trois fichiers requis dans le dossier. Les autres versions ne sont pas encore prises en
-charge.
+À la première installation, téléchargez le logiciel système PS Vita 3.74 depuis
+le site de Sony ou sélectionnez le fichier PUP d’origine. Dans la version
+0.0.2, utilisez "Dossier 3.74" uniquement pour reprendre les fichiers
+décompressés d’une installation précédente. Le lanceur vérifie la taille et
+l’empreinte SHA-256 du PUP ou le fichier de version et deux modules du dossier.
 
 Fonctionnement du téléchargement. Le lanceur consulte la page du fournisseur pour y repérer la
 mise à jour système. Sa disponibilité dépend du fournisseur. Les adresses, la disponibilité
@@ -1801,8 +1801,8 @@ votre demande. Le site peut recevoir votre adresse réseau et les en-têtes tech
 requête. Ses règles s’appliquent à ces échanges. Ces données sont distinctes de vos
 statistiques de combat locales.
 
-Le menu du profil indique la version installée de Reclassified. Consultez GitHub Releases pour
-vérifier si une mise à jour est disponible. L’installation est manuelle.
+Lancement direct · Le menu du profil indique la version installée de Reclassified. Consultez GitHub Releases pour vérifier si une mise à jour est
+disponible. L’installation est manuelle. Au lancement via RecompLauncher, les données se trouvent dans recompdata et RecompLauncher gère les mises à jour.
 
 Voir aussi · Certificats, signatures numériques et vérification des fichiers / Diffusion /
 Soutien volontaire à l’auteur / Maintenance et mises à jour du projet
@@ -2132,7 +2132,7 @@ Voir aussi · Droits sur les extensions / Versions publiées, code source et lan
 79  Versions publiées, code source et lanceurs tiers
 
 Sélection d’un fichier. Dans GitHub Releases, choisissez Reclassified-0.0.1-Windows-x64.zip
-sous Assets. Les archives Source code ne contiennent pas le lanceur. Une publication sur
+sous Assets. Les archives Source code ne contiennent pas le lanceur prêt à l’emploi. Une publication sur
 GitHub ne prouve à elle seule ni la provenance des fichiers ni le droit de les redistribuer.
 
 Vérifier un téléchargement. Comparez l’empreinte SHA-256 du fichier téléchargé à une référence

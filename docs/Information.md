@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › ℹ️&nbsp;Information</sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../src/BUILD.txt) · [GPL-3.0-only](../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
@@ -90,7 +89,7 @@ Open **Information** on the home screen. The ten sections below appear in the sa
 | [Game setup and version checks](Installation.md#game-setup-and-version-checks) | Select, import or switch editions without mixing regions. |
 | [Importing ZIP, <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR and PKG](Installation.md#importing-zip-7z-rar-and-pkg) | Choose a folder or package and handle nested archives. |
 | [Import limits and temporary files](Installation.md#import-limits-and-temporary-files) | Check the entry limit, temporary space and extraction timeout. |
-| [Downloading and installing system software](Installation.md#downloading-and-installing-system-software) | Use Download or verify a local PUP offline. This build accepts **3.74 only**. |
+| [Downloading and installing system software](Installation.md#downloading-and-installing-system-software) | For a first installation, download PS Vita system software 3.74 from Sony or select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system software from a previous installation. |
 | [Launcher language, game language and region](Installation.md#launcher-language-game-language-and-region) | Change the menus independently of the available dialogue. |
 | [Storage, working files and backups](Installation.md#storage-working-files-and-backups) | Locate files in Database before moving or backing them up. |
 | [Shaders, cache and launch readiness](TECHNOLOGY.md#shaders-cache-and-launch-readiness) | Read the readiness indicator after preparing the game. |

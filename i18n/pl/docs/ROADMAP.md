@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
-**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
-🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Pliki i etapy kompilacji</summary>
@@ -97,7 +96,7 @@ flowchart TD
 
 ## Obecna wersja
 
-**Wersja przenośna 0.0.1** · Rozpakuj całe archiwum do folderu, w którym możesz zapisywać pliki. Uruchom plik <code>Reclassified.exe</code> znajdujący się obok folderu <code>App</code>. Archiwum ZIP z kodem źródłowym na <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>ie nie zawiera launchera.
+**Wersja przenośna 0.0.1** · Rozpakuj całe archiwum do folderu, w którym możesz zapisywać pliki. Uruchom plik <code>Reclassified.exe</code> znajdujący się obok folderu <code>App</code>. Archiwum ZIP z kodem źródłowym na <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>ie nie zawiera gotowego do uruchomienia launchera.
 
 📦 [Instalacja](Installation.md) · 👤 [Przenoszenie profilu](Profiles.md) · 🛟 [Pomoc przy uruchamianiu](../SUPPORT.md)
 

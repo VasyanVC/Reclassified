@@ -70,8 +70,8 @@ def card(row, source=None, space=""):
         f"3. Add the **{code} 1.02** update. " + (
             "Even if two editions share an executable, use the update that matches your title ID." if group == "Shared update"
             else "Use the US update for this edition."
-        ) if updated else "3. To run version 1.00, leave the update unselected.",
-        "4. Use **Download** to install official PS Vita system software from Sony automatically, select an unmodified local PUP, or choose a prepared 3.74 folder. If you select a PUP, the launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only.",
+        ) if updated else "3. For 1.00, import just the base game into a fresh installation. Importing it again in the same library keeps an existing 1.02 update.",
+        "4. Use **Download** to install official PS Vita system software from Sony or select an unmodified local PUP. The launcher installs it first. Support for 3.74 or later is planned. This build accepts 3.74 only. In 0.0.2, use \"3.74 folder\" only for system files extracted by a previous installation.",
         f"5. Check that the launcher detected **{code} {version}**. Choose a game language and select **Check and apply**. During initial setup, **Next** also applies changes. If nothing has changed, select **Check**.",
         "6. The launcher automatically selects the prebuilt Windows executable for your title ID and game version. Your game files are still required.",
         "7. Prepare shaders separately if prompted. Check for any remaining steps below **Play**.",
@@ -101,7 +101,7 @@ def kit_files(row, source, space=""):
     import hashlib
     steps = re.sub(r"^\d+\. ", "- [ ] ", card(row, source, space), flags=re.MULTILINE)
     text = (
-        "# Reclassified · First launch\n\nWindows x64 · 0.0.1 · Documentation only\n\n"
+        "# Reclassified · First launch\n\nWindows x64 · Release 0.0.1 · Source 0.0.2 · Documentation only\n\n"
         f"Import format · {source}\n\n" + steps +
         "\n## Before changing anything\n\n"
         "- [ ] Keep a private backup of each existing profile.\n"
@@ -205,8 +205,7 @@ def guide():
         "# First launch by edition", "",
         language_buttons(), "",
         '<p align="center"><sub><a href="../README.md#start-here">Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>', "",
-        '**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>',
-        '🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)',
+        '📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../src/BUILD.txt) · [GPL-3.0-only](../LICENSE)',
         '',
         'Keep the entire Reclassified installation, including `Data` for direct launches and `recompdata` for launches through [RecompLauncher](https://recomplauncher.com/sdk). Profiles do not transfer automatically between these folders.',
         '',
@@ -274,7 +273,7 @@ def check_offline_guides():
                 raise ValueError("Incorrect offline manifest")
             text = files["Checklist.md"].decode("utf8")
             required = [source, " ".join(row[:2]), row[5], row[6], "legally purchased", "unmodified", "3.74 or later", "3.74 only",
-                        "matching 1.02 update", "installs it first", "**Next**", "prepared 3.74 folder",
+                        "matching 1.02 update", "installs it first", "**Next**", '"3.74 folder"', "previous installation", "0.0.2",
                         "automatically selects the prebuilt Windows executable", "Your game files are still required.", "Prepare shaders separately", "Earlier build tests"]
             if source == "PKG":
                 required.append("in either order")
@@ -306,7 +305,7 @@ if __name__ == "__main__":
         except ValueError as exc:
             sys.exit(str(exc))
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
-            output.write("**Windows x64 · 0.0.1.** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source, space))
+            output.write("**Windows x64 · Release 0.0.1 · Source 0.0.2** No player files were checked or uploaded. Keep your game and firmware private.\n\n" + card(row, source, space))
             if sys.argv[1:] == ["--pack"]:
                 output.write(export_kit(row, source, space))
     else:

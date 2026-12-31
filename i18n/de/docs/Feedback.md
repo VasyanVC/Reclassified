@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="README.md#fehlerbehebung">🛟 Fehlerbehebung</a></sub></p>
 
-**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
-🛠️ [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Passende Themen im Launcher</strong></summary>
@@ -23,7 +22,7 @@
 
 ## Bekannte Einschränkungen und Testlücken
 
-[Kompatibilität der Systemsoftware](Installation.md#4-systemsoftware-einrichten) · Verwende die unveränderte offizielle PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Geplant ist die Unterstützung ab 3.74. Diese Version akzeptiert nur 3.74.
+[Kompatibilität der Systemsoftware](Installation.md#4-systemsoftware-einrichten) · Lade die Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony herunter oder wähle eine unveränderte PUP-Datei. Geplant ist 3.74 oder neuer. Derzeit wird nur 3.74 unterstützt. Verwende "Ordner 3.74" in 0.0.2 nur für bereits entpackte Dateien einer früheren Installation.
 
 Die Tabelle zeigt aktuelle Einschränkungen, geplante Funktionen und Testlücken. Der [Testverlauf](../CHANGELOG.md#testergebnisse) trennt die Spieltests vom 15. Dezember von den Launcher-Prüfungen am 29. Dezember. Nicht zu jedem Eintrag gibt es ein Issue. Meldungen findest du im [Issue-Tracker](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue).
 

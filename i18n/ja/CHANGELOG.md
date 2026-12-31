@@ -4,12 +4,12 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#テスト">📊 テスト</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 ## 0.0.2 · RecompLauncher · ファイルとビルド手順
 
 - 📂 バージョン 0.0.2 ではゲームのセットアップで「フォルダー」を選び、1 つの地域版が入っている親フォルダーを指定します。ランチャーはサブフォルダー内の `sce_sys/param.sfo` を読み取り、本編、更新データ、地域、バージョンを判別します。1.00 では本編だけでプレイできます。
+- 0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 - 📦 ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。
 - 🌐 マルチプレイは現在利用できません。2027 年に提供を開始する予定です。
 
@@ -40,7 +40,7 @@ Reclassified のインストールフォルダーはデータを含めて丸ご�
 🛠️ **クイックスタート**
 
 - ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。
-- <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
+- 初回は <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。
 - ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。
 - インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
 

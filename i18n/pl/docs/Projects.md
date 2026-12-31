@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
-**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
-🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
@@ -212,7 +211,7 @@ Pierwsze trzy linki prowadzą do historii dokumentacji w tym repozytorium. Zmian
 
 ## Tablica podziękowań
 
-Na ekranie głównym widać podgląd. Gdy pojawią się pseudonimy, rozwiń listę, aby wyszukać pseudonim lub przejść do grupy. W małym oknie otwórz „Tablicę podziękowań”. Kod QR prowadzący do <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty możesz powiększyć. Aby zobaczyć oczekującą aktualizację, zamknij powiększony kod i rozwiniętą tablicę.
+Na ekranie głównym widać podgląd. Gdy pojawią się pseudonimy, rozwiń listę, aby wyszukać pseudonim lub przejść do grupy. W małym oknie otwórz „Tablicę podziękowań”. Kod QR prowadzący do <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty możesz powiększyć. Aby zobaczyć oczekującą aktualizację, zamknij powiększony kod i rozwiniętą tablicę. Link i kod QR na dole tablicy wspierających prowadzą do profilu twórcy w serwisie Boosty. Osobny link do jednorazowej wpłaty znajdziesz w sekcji "Informacje".
 
 ### Wsparcie w serwisie Boosty
 

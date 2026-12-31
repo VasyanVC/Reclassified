@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#documentazione-di-riferimento-del-progetto">🧩 Documentazione di riferimento del progetto</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Argomenti correlati nel launcher</strong></summary>
@@ -212,7 +211,7 @@ I primi tre link documentano le modifiche alla documentazione di questo reposito
 
 ## Bacheca dei sostenitori
 
-La schermata iniziale mostra un’anteprima. Quando sono disponibili dei nomi, espandi l’elenco per cercare un soprannome o passare a un gruppo. In una finestra compatta apri Bacheca dei sostenitori. Puoi ingrandire il codice QR di <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Per vedere un aggiornamento in sospeso, chiudi il codice ingrandito e la bacheca espansa.
+La schermata iniziale mostra un’anteprima. Quando sono disponibili dei nomi, espandi l’elenco per cercare un soprannome o passare a un gruppo. In una finestra compatta apri Bacheca dei sostenitori. Puoi ingrandire il codice QR di <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Per vedere un aggiornamento in sospeso, chiudi il codice ingrandito e la bacheca espansa. Il link e il codice QR in fondo alla bacheca dei sostenitori aprono il profilo Boosty dell’autore. Il link per una donazione singola si trova in "Informazioni".
 
 ### Sostegno su Boosty
 

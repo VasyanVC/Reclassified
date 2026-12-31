@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#troubleshooting">🛟 Troubleshooting</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](src/BUILD.txt) · [GPL-3.0-only](LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
@@ -123,7 +122,7 @@ The lock clears when the launcher recognizes both the game and system software a
 | --- | --- | --- |
 | Game setup is incomplete | Check the [base game and optional patch](docs/Installation.md#3-import-the-game) and [system software](docs/Installation.md#4-set-up-system-software) separately. After adding files or choosing a language, select **Check and apply**. If you haven’t changed anything, use **Check**. | Name the failed indicator. For imports, include the format, title IDs and free space on the temporary and library drives. |
 | The launcher cannot confirm the result | Wait for the status to refresh. Check the [active profile and saved selection](docs/Profiles.md#resume-profile-setup) before repeating the action. | If the same step blocks you again, report the last action and the message you saw. |
-| The system software folder exists but setup still asks for a PUP | [Reinstall from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported. |
+| The system software folder exists but setup still asks for a PUP | [Reinstall from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select the original 3.74 PUP](docs/Installation.md#4-set-up-system-software). The launcher checks three required files inside the installation. | For a first installation, download <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software 3.74 from <picture><img src="docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony or select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system software from a previous installation. |
 | Setup is complete and shader preparation is available | Start shader preparation. A [driver or edition change](docs/Installation.md#updates) can require another pass. | Note the GPU, driver and last visible progress. |
 | Shader preparation is running and its button is disabled | Let the current pass finish. The button stays disabled while work is in progress. | If progress stops, include how long the display stayed unchanged and whether the launcher responded. |
 | <picture><img src="docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows reports error 183 during preparation | Check whether a recently moved library or an external drive is available. Preserve existing files and folder links. A missing target for an optional capture folder should no longer block **Play**. | [Report the setup problem](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml) under **Shader preparation**. Include the error code and the last step that worked. Redact personal paths. |
@@ -268,7 +267,7 @@ Revisit the same view in a test profile. Keep the camera still and change one se
 
 ## Supporter board
 
-Open **Supporter board** on the home screen. In a larger window, the board is already visible. You can play without a <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty account or a contribution.
+Open **Supporter board** on the home screen. In a larger window, the board is already visible. You can play without a <picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty account or a contribution. The Boosty link and QR code at the bottom of the supporter board open the creator’s profile. The separate one-time donation link is in Information.
 
 [<picture><img src="docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Monthly subscription ↗](https://boosty.to/vasyanvc) · [₽ One-time donation ↗](https://boosty.to/vasyanvc/donate) · [Choosing how to support the project](docs/Projects.md#choosing-how-to-support-the-project)
 
@@ -393,7 +392,7 @@ Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psv
 
 **Third-party services.** External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.
 
-The profile menu shows your installed version of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Check <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> for newer versions. Updates are installed manually.
+Direct launch · The profile menu shows your installed version of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Check <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> for newer versions. Updates are installed manually. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates.
 
 ### Certificates, digital signatures and file verification
 
@@ -413,7 +412,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zi
 
 ### Releases, source code and third-party launchers
 
-In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include a ready-to-run launcher. · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **Verifying a download.** Compare the downloaded file’s [<picture><img src="docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) digest with a trusted reference independent of the mirror, such as the author’s release notes. For immutable releases that support [<picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub release verification](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity), follow the linked procedure. Matching digests establish file identity, not safety or legal status.
 

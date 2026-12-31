@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#materiały-o-projekcie">🧩 Materiały o projekcie</a></sub></p>
 
-**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
-🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Pliki i etapy kompilacji</summary>
@@ -67,7 +66,7 @@ Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatyczni
 
 ## Schemat uruchamiania gry
 
-Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry. Docelowo projekt ma obsługiwać [oprogramowanie systemowe w wersji 3.74 lub nowszej](Installation.md#4-skonfiguruj-oprogramowanie-systemowe). Każda wersja wymaga zweryfikowanego, oryginalnego pliku od <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Ta kompilacja akceptuje tylko niezmodyfikowany plik PUP w wersji 3.74. Potoki graficzne launcher przygotowuje na twoim komputerze.
+Launcher automatycznie wybiera gotowy plik wykonywalny na podstawie identyfikatora tytułu i wersji gry. [PS Vita 3.74](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · Pobierz oprogramowanie systemowe ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony lub wskaż oryginalny plik PUP. Docelowo program ma obsługiwać wersję 3.74 i nowsze. Obecnie obsługuje tylko 3.74. W wersji 0.0.2 wybierz "Folder 3.74" tylko dla rozpakowanych plików z poprzedniej instalacji. Potoki graficzne launcher przygotowuje na twoim komputerze.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ Każdy test odpowiada na inne pytanie. Udana kompilacja potwierdza, że narzędz
 | Gra offline | Ustawienia, zapisy gry i statystyki aktywnego profilu są przechowywane na komputerze. |
 | [Odświeżanie tablicy podziękowań](Projects.md#tablica-podziękowań) | Launcher pobiera publiczny plik JSON z <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub bez logowania. Na komputerze zachowuje ostatnią prawidłową listę. |
 | Pobieranie oprogramowania systemowego | Pobranie pliku ze strony <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> wymaga dostępu do internetu. Oryginalny plik PUP lub przygotowany folder 3.74 możesz sprawdzić offline. |
-| Sprawdź aktualizacje | W tej kompilacji launcher odczytuje numer zainstalowanej wersji lokalnie. Jeśli skonfigurowano repozytorium aktualizacji, może sprawdzić najnowsze publiczne wydanie w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Przycisk pobierania otwiera stronę wydania w przeglądarce. |
+| Sprawdź aktualizacje | W tej kompilacji launcher odczytuje numer zainstalowanej wersji lokalnie. Jeśli skonfigurowano repozytorium aktualizacji, może sprawdzić najnowsze publiczne wydanie w serwisie <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Przycisk pobierania otwiera stronę wydania w przeglądarce. Przy uruchamianiu przez RecompLauncher dane trafiają do folderu recompdata, a aktualizacjami zarządza RecompLauncher. |
 | Otwarcie zewnętrznego poradnika | Domyślna przeglądarka systemu łączy się z wybraną witryną. |
 | Eksport profilu | Launcher zapisuje niezaszyfrowane archiwum ZIP we wskazanym miejscu. |
 

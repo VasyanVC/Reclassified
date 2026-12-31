@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › 🧭&nbsp;Leitfäden</sub></p>
 
-**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
-🛠️ [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Dateien und Build-Schritte</summary>
@@ -63,7 +62,7 @@ Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist 
 
 ## Erster Start
 
-**Portable Version 0.0.1** · Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den Launcher nicht.
+**Portable Version 0.0.1** · Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte <code>Reclassified.exe</code> neben dem Ordner <code>App</code>. Die ZIP-Datei mit dem Quellcode auf <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> enthält den startbereiten Launcher nicht.
 
 📦 [Installation](Installation.md) · 👤 [Profil übertragen](Profiles.md) · 🛟 [Starthilfe](../SUPPORT.md) · [Anforderungen](Installation.md#anforderungen) · [Spielen gesperrt?](../SUPPORT.md#warum-ist-die-schaltfläche-spielen-gesperrt)
 

@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#решение-проблем">🛟 Решение проблем</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Связанные темы в справке лаунчера</strong></summary>
@@ -23,7 +22,7 @@
 
 ## Известные ограничения и непроверенные функции
 
-[Совместимость системного ПО](Installation.md#4-подготовьте-системное-по) · Используйте оригинальный файл PUP с сайта <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony без изменений. Планируется поддержка версии 3.74 и новее. Текущая сборка принимает только 3.74.
+[Совместимость системного ПО](Installation.md#4-подготовьте-системное-по) · Скачайте системное ПО с сайта <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony или укажите оригинальный PUP. Целевая версия 3.74 или новее. Сейчас поддерживается только 3.74. В 0.0.2 выбирайте "Папка 3.74" только для распакованного ПО из прежней установки.
 
 В таблице перечислены текущие ограничения, планы и непроверенные функции. В [истории проверок](../CHANGELOG.md#результаты-тестов) результаты игровых тестов 15 декабря отделены от проверок лаунчера 29 декабря. Для некоторых пунктов обращений пока нет. Все поступившие отчёты есть в [списке обращений](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue).
 

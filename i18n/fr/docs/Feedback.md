@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#dépannage">🛟 Dépannage</a></sub></p>
 
-**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
-🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Code source et compilation](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
@@ -23,7 +22,7 @@ Ouvrez les informations du lanceur et choisissez une rubrique ou consultez le m�
 
 ## Limites connues et points restant à tester
 
-[Compatibilité du logiciel système](Installation.md#4-configurer-le-logiciel-système) · Utilisez le fichier PUP officiel de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony non modifié. Le projet vise la version 3.74 ou ultérieure. Cette version du lanceur n’accepte que la 3.74.
+[Compatibilité du logiciel système](Installation.md#4-configurer-le-logiciel-système) · Téléchargez le logiciel système de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony ou sélectionnez le fichier PUP d’origine. La prise en charge vise la version 3.74 et les suivantes. Seule la version 3.74 est acceptée actuellement. Dans la version 0.0.2, utilisez "Dossier 3.74" uniquement pour les fichiers extraits d’une installation précédente.
 
 Ce tableau présente les limites actuelles, les fonctionnalités prévues et les points restant à tester. L’[historique des tests](../CHANGELOG.md#résultats-des-tests) distingue les essais en jeu du 15 décembre des vérifications du lanceur du 29 décembre. Certaines entrées n’ont pas de ticket associé. Consultez le [suivi des tickets](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) pour lire les signalements.
 

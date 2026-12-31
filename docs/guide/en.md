@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../../README.md">🏠&nbsp;Project</a> · <a href="#contents">📑&nbsp;Contents</a> · <a href="../ROADMAP.md#platform-sequence">🗺️&nbsp;Roadmap</a> · <a href="../README.md">🧭&nbsp;All guides</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
@@ -182,7 +181,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>Multiplayer is currently unavailable. Launch is planned for 2027.</p>
 
-<p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher.</p>
+<p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include a ready-to-run launcher.</p>
 
 <p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p>
 
@@ -272,9 +271,9 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 ### First launch and personalization
 
-<p><strong>Portable build 0.0.1</strong> Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include the launcher.</p>
+<p><strong>Portable build 0.0.1</strong> Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include a ready-to-run launcher.</p>
 
-<p>By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.</p>
+<p>By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates.</p>
 
 <p><strong>1 · Create profile</strong> When you first start the launcher or create a profile, choose an avatar and a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24 characters with no spaces. Use only letters (A–Z, a–z), digits (0–9) and these symbols (! ? . _ -). Include at least one uppercase letter, one digit and one of these symbols. Choose an unused nickname. The launcher ignores capitalization when checking whether a nickname is available.</p>
 
@@ -322,7 +321,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p><strong>Private</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>The supporter board lists <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically. Anyone can view and download the list. Only the owner of the developer account can edit the original.</p>
+<p>The supporter board lists <a href="https://boosty.to/vasyanvc/donate">one-time donations</a> in rubles first, followed by subscription tiers from highest to lowest. Expand the board to search for a nickname or jump to a tier. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> updates the list manually. Payments do not add names automatically. Anyone can view and download the list. Only the owner of the developer account can edit the original. The Boosty link and QR code at the bottom of the supporter board open the creator’s profile. The separate one-time donation link is in Information.</p>
 
 <p>The list is public. Choose a nickname you’re comfortable sharing. Keep receipts and payment details private. Check <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a> for current prices.</p>
 
@@ -400,7 +399,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>In Game setup, choose the package option. The portable build includes <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> for ZIP, 7z and RAR archives. You can select a PKG file directly.</p>
 
-<p>Import the base game, its matching update or both for a single region. The launcher finds PKG files and folders containing sce_sys/param.sfo. ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.</p>
+<p>Import the base game, its matching update or both for a single region. The launcher finds PKG files and folders containing sce_sys/param.sfo. 0.0.1 · Extract nested archives separately. A standalone PKG needs no archive wrapper. 0.0.2 · ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.</p>
 
 <p>Manual extraction. Open your own archive in <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
@@ -418,7 +417,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 ### Downloading and installing system software
 
-<p>For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.</p>
+<p>For a first installation, download <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software 3.74 from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> or select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system software from a previous installation. The launcher checks the PUP size and SHA-256 hash or verifies the version file and two modules in the folder.</p>
 
 <p>What Download does. The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier.</p>
 
@@ -1102,7 +1101,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>Third-party services. External guides and project pages open in the browser at the user’s request. The site can receive the network address and technical request headers. Its policies apply to that traffic. These details are separate from local combat statistics.</p>
 
-<p>The profile menu shows your installed version of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Check <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> for newer versions. Updates are installed manually.</p>
+<p>Direct launch · The profile menu shows your installed version of <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Check <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> for newer versions. Updates are installed manually. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates.</p>
 
 <sub>Related topics · <a href="#certificates-digital-signatures-and-file-verification">Certificates, digital signatures and file verification</a> · <a href="#publishing-outside-github">Distribution</a> · <a href="#voluntary-support-for-the-author">Voluntary support for the author</a> · <a href="#project-maintenance-and-updates">Project maintenance and updates</a></sub>
 
@@ -1274,7 +1273,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 ### Releases, source code and third-party launchers
 
-<p><strong>Choosing a file.</strong> In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher. A <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> listing alone does not establish provenance or redistribution rights.</p>
+<p><strong>Choosing a file.</strong> In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include a ready-to-run launcher. A <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> listing alone does not establish provenance or redistribution rights.</p>
 
 <p>Verifying a download. Compare the downloaded file’s <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> digest with a trusted reference independent of the mirror, such as the author’s release notes. For immutable releases that support <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">GitHub release verification</a>, follow the linked procedure. Matching digests establish file identity, not safety or legal status.</p>
 

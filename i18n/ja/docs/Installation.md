@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#初回起動">🎮 初回起動</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -104,7 +103,7 @@ Reclassified のインストールフォルダーはデータを含めて丸ご�
 
 [開発の各段階](ROADMAP.md#プラットフォーム別の開発順序) · [マルチプレイ](ROADMAP.md#マルチプレイ)
 
-<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。
+<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブには実行可能なランチャーが含まれていません。
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
@@ -178,7 +177,7 @@ ZIP には <picture><img src="../../../docs/marks/dotnet.svg" width="17" height=
 
 ### 📦 ポータブル版 0.0.1
 
-書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
+書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルには実行可能なランチャーは含まれていません。
 
 既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。
 
@@ -217,7 +216,7 @@ ZIP には <picture><img src="../../../docs/marks/dotnet.svg" width="17" height=
 
 <details><summary>ゲームはあるが <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のシステムソフトウェアがない場合</summary>
 
-<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
+初回は <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内のバージョンファイルと 2 個のモジュールを確認します。
 
 </details>
 
@@ -275,7 +274,7 @@ Update/PCSE00097/
 | ファイル | 結果 |
 | --- | --- |
 | <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の 3.74 PUP | ヘッダー、サイズ、<picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 が一致すれば使用できます。ランチャーはインストール前に手元のファイルを再検証します。 |
-| 📂 準備済みの 3.74 のフォルダー | 「ゲームの準備」でフォルダーを指定します。ランチャーがバージョンファイルと必須モジュール 2 個を確認します。 |
+| 📂 **3.74 フォルダー** · 0.0.2 | 以前のインストールで展開した 3.74 フォルダーを指定します。PUP ファイルだけがある場合は、ファイルを直接選択してください。 `Data/Library/firmware/3.74` · `recompdata/Library/firmware/3.74` |
 | <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony がその後に公開したバージョン | そのバージョンへの対応が明記されたランチャーの公開をお待ちください。バージョン番号が大きいだけでは互換性を判断できません。 |
 | 古い PUP、改変済みの PUP、不完全な PUP、出所不明の PUP | 使用できません。元のファイルを <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から直接入手してください。ファイル名を変えても中身は変わりません。 |
 
@@ -324,7 +323,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 | 変更内容 | 確認項目 |
 | --- | --- |
-| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のビルド | プロフィールメニューでバージョン番号を選ぶと、インストール済みのビルドの変更履歴があれば読めます。このビルドでは「更新を確認」の更新元が設定されていません。ビルドを切り替える前に、[各プレイヤーのプロフィールをエクスポート](Profiles.md#移行元の-pc-での作業)してください。リポジトリの ZIP ではランチャーを更新できません。 |
+| <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified のビルド | 直接起動 · プロフィールメニューでバージョン番号を選ぶと、インストール済みのビルドの変更履歴があれば読めます。このビルドでは「更新を確認」の更新元が設定されていません。ビルドを切り替える前に、[各プレイヤーのプロフィールをエクスポート](Profiles.md#移行元の-pc-での作業)してください。リポジトリの ZIP ではランチャーを更新できません。RecompLauncher 経由で起動するとデータは recompdata に保存され、更新は RecompLauncher が管理します。 |
 | ゲーム本編 · 1.00 | [タイトル ID を確認](Setup.md#手持ちのエディションを選ぶ)してください。更新データしかない場合は、先にゲーム本編をインポートします。1.00 のパッケージは更新データなしでも使えます。[プレイを確認した範囲](Editions.md#結果の読み方)は別に記録しています。 |
 | ゲームの公式更新データ · 1.02 | 本編 1.00 はそのまま残してください。本編と更新データのタイトル ID が一致することを確認し、[更新データをインポート](#3-ゲームをインポートする)します。システムソフトウェアをダウンロードしても、この更新データは入手できません。 |
 | <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita のシステムソフトウェア · このビルドでは 3.74 のみ | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。 |
@@ -417,7 +416,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p>「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。</p>
 
-<p><strong>同じアーカイブにまとめられるもの。</strong> 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。ゲームがアーカイブ内の ZIP に入っている場合は、先にその ZIP を別途展開してください。</p>
+<p><strong>同じアーカイブにまとめられるもの。</strong> 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。0.0.1 · アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。 0.0.2 · ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。</p>
 
 <p><strong>手動での展開。</strong> お手持ちのアーカイブを <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip で開き、「展開」を選んで別の空のフォルダーを指定します。フォルダー構成は維持してください。展開したファイルが PKG の場合はランチャーでそのファイルを選びます。展開済みのゲームの場合は、直下に sce_sys があるフォルダーを選びます。異なるエディションのフォルダーは統合しないでください。</p>
 
@@ -434,7 +433,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### システムソフトウェアのダウンロードとインストール
 
-<p><a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。</p>
+<p>初回は <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内のバージョンファイルと 2 個のモジュールを確認します。</p>
 
 <p><strong>ダウンロードボタンの動作。</strong> ランチャーはメーカーのページにアクセスし、システムアップデートを探します。提供状況はメーカーによって決まり、アドレス、対象地域、利用条件が変わる場合があります。ダウンロードに失敗した場合は、以前に正規の方法で入手した対応ファイルを選択できます。PSVUPDAT.PUP のリンクから <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のシステムソフトウェアの案内ページを開けます。ファイルが見つからないと引き続き表示される場合は、フォルダーを残したまま、「ダウンロード」または元の 3.74 PUP を使って<a href="#4-システムソフトウェアを設定する">システムソフトウェアを再インストール</a>してください。ランチャーはバージョンの記録と 2 つの必須モジュールを確認します。</p>
 

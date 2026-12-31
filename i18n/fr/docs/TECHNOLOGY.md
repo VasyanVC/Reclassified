@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#documentation-de-référence">🧩 Documentation de référence</a></sub></p>
 
-**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
-🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Code source et compilation](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Fichiers et étapes de compilation</summary>
@@ -67,7 +66,7 @@ Le lanceur détecte la région et la version de votre exemplaire du jeu et séle
 
 ## Schéma de lancement
 
-Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu. Pour le [logiciel système](Installation.md#4-configurer-le-logiciel-système), l’objectif est de prendre en charge la version 3.74 et les suivantes. Chaque version nécessite un fichier d’origine de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony vérifié. Cette version du lanceur n’accepte que le fichier PUP 3.74 non modifié de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Le lanceur prépare les pipelines graphiques sur votre PC.
+Le lanceur choisit automatiquement l’exécutable déjà compilé correspondant à l’identifiant du titre et à la version du jeu. [PS Vita 3.74](Installation.md#4-configurer-le-logiciel-système) · Téléchargez le logiciel système de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony ou sélectionnez le fichier PUP d’origine. La prise en charge vise la version 3.74 et les suivantes. Seule la version 3.74 est acceptée actuellement. Dans la version 0.0.2, utilisez "Dossier 3.74" uniquement pour les fichiers extraits d’une installation précédente. Le lanceur prépare les pipelines graphiques sur votre PC.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ Une compilation réussie met à l’épreuve la traduction et la chaîne d’out
 | Jouer hors ligne | Le profil actif conserve les paramètres, les sauvegardes et les résultats locaux sur le PC. |
 | Actualiser le [mur des soutiens](Projects.md#mur-des-soutiens) | Le lanceur lit un fichier JSON public sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub sans s’authentifier. Il conserve localement la dernière liste valide. |
 | Télécharger le logiciel système | Le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> nécessite une connexion Internet. La vérification d’un PUP d’origine ou d’un dossier 3.74 déjà préparé fonctionne hors ligne. |
-| Rechercher des mises à jour | Dans cette version, le lanceur lit localement le numéro de version installé. Si un dépôt de mises à jour est configuré, le lanceur peut rechercher la dernière version publique sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Le bouton de téléchargement ouvre la page de cette version dans votre navigateur. |
+| Rechercher des mises à jour | Dans cette version, le lanceur lit localement le numéro de version installé. Si un dépôt de mises à jour est configuré, le lanceur peut rechercher la dernière version publique sur <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Le bouton de téléchargement ouvre la page de cette version dans votre navigateur. Au lancement via RecompLauncher, les données se trouvent dans recompdata et RecompLauncher gère les mises à jour. |
 | Ouvrir un guide externe | Le navigateur du système se connecte au site sélectionné. |
 | Exporter un profil | Le lanceur crée une archive ZIP non chiffrée à l’emplacement choisi. |
 

@@ -1,5 +1,5 @@
 RECLASSIFIED  /  LAUNCHER INFORMATION
-English edition · Reclassified 0.0.1 · Windows x64  |  Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.
+English edition · Reclassified 0.0.1 · Windows x64  |  src · 0.0.2
 
 This searchable edition follows Information in the launcher. See Information.md for the
 illustrated guides and ROADMAP.md for development plans. For the original component licenses,
@@ -209,8 +209,8 @@ to the original Nintendo Switch. A Wii U port is a possibility after that.
 Multiplayer is currently unavailable.
 Launch is planned for 2027.
 
-In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets. The Source code
-archives do not include the launcher.
+In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets. The Source code archives do not
+include a ready-to-run launcher.
 
 Future configurations are test targets. Minimum specs, frame rates and release dates remain
 unconfirmed. Avoid buying hardware on these estimates alone.
@@ -331,11 +331,11 @@ GETTING STARTED
 11  First launch and personalization
 
 Portable build 0.0.1 Extract the entire archive to a writable folder. Open Reclassified.exe
-next to the App folder. The source code ZIP on GitHub does not include the launcher.
+next to the App folder. The source code ZIP on GitHub does not include a ready-to-run launcher.
 
-By default, Data holds your profiles, saves, settings, game library and shader cache. Close
-the game and launcher before moving them. Copy the entire Reclassified folder and keep the
-original until you’ve checked your progress in the new location.
+By default, Data holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before
+moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new
+location. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates.
 
 1 · Create profile When you first start the launcher or create a profile, choose an avatar and
 a menu language. Use the pencil icon to change the avatar. Your nickname must contain 10–24
@@ -413,10 +413,10 @@ Sergeant — 500 ₽ · 6.50 USD · 6.10 EUR
 
 Private — 250 ₽ · 3.30 USD · 3.10 EUR
 
-The supporter board lists one-time donations in rubles first, followed by subscription tiers
-from highest to lowest. Expand the board to search for a nickname or jump to a tier. VasyanVC
-updates the list manually. Payments do not add names automatically. Anyone can view and
-download the list. Only the owner of the developer account can edit the original.
+The supporter board lists one-time donations in rubles first, followed by subscription tiers from highest to lowest. Expand the
+board to search for a nickname or jump to a tier. VasyanVC updates the list manually. Payments do not add names automatically.
+Anyone can view and download the list. Only the owner of the developer account can edit the original. The Boosty link and QR
+code at the bottom of the supporter board open the creator’s profile. The separate one-time donation link is in Information.
 Monthly subscription  ·  https://boosty.to/vasyanvc
 One-time donation  ·  https://boosty.to/vasyanvc/donate
 
@@ -556,9 +556,9 @@ Downloading and installing system software / Shaders
 In Game setup, choose the package option. The portable build includes 7-Zip for ZIP, 7z and
 RAR archives. You can select a PKG file directly.
 
-Import the base game, its matching update or both for a single region. The launcher finds
-PKG files and folders containing sce_sys/param.sfo. ZIP, 7z and RAR archives can be nested two levels
-deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.
+Import the base game, its matching update or both for a single region. The launcher finds PKG files and folders containing
+sce_sys/param.sfo. 0.0.1 · Extract nested archives separately. A standalone PKG needs no archive wrapper. 0.0.2 · ZIP, 7z and RAR
+archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.
 
 Manual extraction. Open your own archive in 7-Zip, choose Extract and select a separate empty
 directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an
@@ -585,10 +585,10 @@ See also · Database / Game setup / Importing ZIP, 7z, RAR and PKG
 
 21  Downloading and installing system software
 
-For PS Vita 3.74, choose Download to install the system software automatically from Sony,
-select an original PUP file or choose an existing 3.74 system folder. The launcher checks the
-PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are
-not yet supported.
+For a first installation, download PS Vita system software 3.74 from Sony or
+select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system
+software from a previous installation. The launcher checks the PUP size and
+SHA-256 hash or verifies the version file and two modules in the folder.
 
 What Download does. The launcher requests the vendor page and locates the system update.
 Availability depends on the vendor. Addresses, regional availability and terms may change. If
@@ -1587,8 +1587,8 @@ Third-party services. External guides and project pages open in the browser at t
 request. The site can receive the network address and technical request headers. Its policies
 apply to that traffic. These details are separate from local combat statistics.
 
-The profile menu shows your installed version of Reclassified. Check GitHub Releases for newer
-versions. Updates are installed manually.
+Direct launch · The profile menu shows your installed version of Reclassified. Check GitHub Releases for newer versions. Updates
+are installed manually. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates.
 
 See also · Certificates, digital signatures and file verification / Distribution / Voluntary
 support for the author / Project maintenance and updates
@@ -1880,7 +1880,7 @@ See also · Add-on rights / Releases, source code and third-party launchers
 79  Releases, source code and third-party launchers
 
 Choosing a file. In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets.
-The Source code archives do not include the launcher. A GitHub listing alone does not
+The Source code archives do not include a ready-to-run launcher. A GitHub listing alone does not
 establish provenance or redistribution rights.
 
 Verifying a download. Compare the downloaded file’s SHA-256 digest with a trusted reference

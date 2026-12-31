@@ -4,12 +4,12 @@
 
 <p align="center"><sub><a href="README.md#primi-passi"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Tutte le guide</a> › <a href="docs/README.md#test">📊 Test</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 ## 0.0.2 · RecompLauncher · File e istruzioni di compilazione
 
 - 📂 Nella versione 0.0.2 scegli Cartella nella configurazione del gioco e seleziona la cartella che contiene una sola edizione. Il launcher legge i file `sce_sys/param.sfo` nelle sottocartelle per identificare il gioco, l’aggiornamento, la regione e le versioni. Per la versione 1.00 basta il gioco base.
+- Nella versione 0.0.2, usa "Cartella 3.74" solo per i file già estratti da una precedente installazione.
 - 📦 Gli archivi ZIP, 7z e RAR possono essere annidati fino a due livelli. Ogni importazione è limitata a 16 archivi, 50.000 voci e 8 GiB di dati estratti in totale.
 - 🌐 Il multigiocatore non è ancora disponibile. Il lancio è previsto per il 2027.
 
@@ -40,7 +40,7 @@ L’inserimento nel catalogo di [RecompLauncher](https://recomplauncher.com/sdk)
 🛠️ **Avvio rapido**
 
 - Il launcher rileva la regione e la versione della tua copia e seleziona automaticamente l’eseguibile di <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> già compilato per quell’edizione. Non occorre compilare il codice del gioco sul PC.
-- Per installare automaticamente il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, scegli l’opzione di download. Puoi anche selezionare un file PUP originale o una cartella di sistema 3.74 già preparata. Il launcher verifica le dimensioni e l’hash SHA-256 del PUP oppure i tre file richiesti nella cartella. Le altre versioni non sono ancora supportate.
+- Alla prima installazione, scarica il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o seleziona il file PUP originale.
 - Per importare insieme il gioco e l’aggiornamento, seleziona la cartella che contiene <code>app0</code> e <code>patch0</code>. Entrambi devono avere lo stesso ID del titolo. Per la versione 1.00 basta <code>app0</code>. Per l’allenamento serve l’aggiornamento 1.02.
 - Attendi la fine dell’importazione. Se richiesto, prepara gli shader per la tua scheda grafica, quindi seleziona «Gioca».
 

@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#documentazione-di-riferimento-del-progetto">🧩 Documentazione di riferimento del progetto</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · File e istruzioni di compilazione</summary>
@@ -67,7 +66,7 @@ Il launcher rileva la regione e la versione della tua copia e seleziona automati
 
 ## Schema di avvio
 
-Il launcher determina la build necessaria in base all’ID e alla versione del gioco. L’[obiettivo per il software di sistema](Installation.md#4-configura-il-software-di-sistema) è la versione 3.74 o successive. Ogni versione richiede un file originale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony verificato. Questa build accetta solo il PUP non modificato di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony per la versione 3.74. Il launcher prepara le pipeline grafiche sul tuo PC.
+Il launcher determina la build necessaria in base all’ID e alla versione del gioco. [PS Vita 3.74](Installation.md#4-configura-il-software-di-sistema) · Scarica il software di sistema dal sito di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o seleziona il PUP originale. L’obiettivo è supportare la versione 3.74 e successive. Al momento è accettata solo la 3.74. Nella versione 0.0.2, usa "Cartella 3.74" solo per i file già estratti da una precedente installazione. Il launcher prepara le pipeline grafiche sul tuo PC.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ Una compilazione riuscita mette alla prova la traduzione e la toolchain. La veri
 | Gioca offline | Il profilo attivo memorizza sul PC impostazioni, salvataggi e risultati locali. |
 | Aggiorna la [bacheca dei sostenitori](Projects.md#bacheca-dei-sostenitori) | Il launcher legge un file JSON pubblico da <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub senza autenticarsi. Conserva sul PC l’ultimo elenco valido. |
 | Scarica il software di sistema | Per scaricare dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> serve una connessione a Internet. Puoi verificare un PUP originale o una cartella 3.74 già preparata anche offline. |
-| Cerca aggiornamenti | Questa build legge in locale la versione installata. Se è configurato un repository per gli aggiornamenti, il launcher può cercare l’ultima versione pubblica su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Il pulsante di download apre nel browser la pagina della versione. |
+| Cerca aggiornamenti | Questa build legge in locale la versione installata. Se è configurato un repository per gli aggiornamenti, il launcher può cercare l’ultima versione pubblica su <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Il pulsante di download apre nel browser la pagina della versione. Con l’avvio tramite RecompLauncher i dati sono in recompdata e gli aggiornamenti sono gestiti da RecompLauncher. |
 | Apri una guida esterna | Il browser di sistema si collega al sito selezionato. |
 | Esporta un profilo | Il launcher scrive uno ZIP non cifrato nella destinazione scelta. |
 

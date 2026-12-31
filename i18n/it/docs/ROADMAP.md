@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#documentazione-di-riferimento-del-progetto">🧩 Documentazione di riferimento del progetto</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · File e istruzioni di compilazione</summary>
@@ -97,7 +96,7 @@ flowchart TD
 
 ## Build attuale
 
-**Versione portatile 0.0.1** · Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher.
+**Versione portatile 0.0.1** · Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher pronto all’uso.
 
 📦 [Installazione](Installation.md) · 👤 [Trasferire un profilo](Profiles.md) · 🛟 [Aiuto per l’avvio](../SUPPORT.md)
 

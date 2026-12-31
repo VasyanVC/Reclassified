@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#premiers-pas"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tous les guides</a> › <a href="README.md#documentation-de-référence">🧩 Documentation de référence</a></sub></p>
 
-**La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
-🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Code source et compilation](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>
@@ -212,7 +211,7 @@ Les trois premiers liens permettent de suivre l’évolution de la documentation
 
 ## Mur des soutiens
 
-L’écran d’accueil affiche un aperçu. Lorsque des noms sont disponibles, développez la liste pour rechercher un pseudo ou accéder à un groupe. Dans une fenêtre compacte, ouvrez le « Mur des soutiens ». Vous pouvez agrandir le code QR de <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Si une mise à jour est en attente, fermez le code agrandi et le mur déployé pour la voir.
+L’écran d’accueil affiche un aperçu. Lorsque des noms sont disponibles, développez la liste pour rechercher un pseudo ou accéder à un groupe. Dans une fenêtre compacte, ouvrez le « Mur des soutiens ». Vous pouvez agrandir le code QR de <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Si une mise à jour est en attente, fermez le code agrandi et le mur déployé pour la voir. Le lien et le code QR au bas du tableau de soutien ouvrent le profil Boosty de l’auteur. Le lien pour un don ponctuel se trouve dans "Informations".
 
 ### Soutenir le projet sur Boosty
 

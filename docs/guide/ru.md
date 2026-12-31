@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../../i18n/ru/README.md">🏠&nbsp;Проект</a> · <a href="#содержание">📑&nbsp;Содержание</a> · <a href="../../i18n/ru/docs/ROADMAP.md#порядок-переноса-на-платформы">🗺️&nbsp;Дорожная карта</a> · <a href="../../i18n/ru/docs/README.md">🧭&nbsp;Все руководства</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Список файлов и сборка</summary>
@@ -182,7 +181,7 @@
 
 <p>Мультиплеер пока недоступен. Релиз запланирован на 2027 год.</p>
 
-<p>В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет.</p>
+<p>В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code нет готового к запуску лаунчера.</p>
 
 <p>Конфигурации для будущих версий — ориентиры для испытаний. Минимальные требования, частота кадров и даты выпуска пока не подтверждены. Не покупайте оборудование только на основании этих оценок.</p>
 
@@ -272,9 +271,9 @@
 
 ### Первый запуск и персонализация
 
-<p><strong>Переносимая сборка 0.0.1</strong> Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит лаунчер.</p>
+<p><strong>Переносимая сборка 0.0.1</strong> Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит готовый к запуску лаунчер.</p>
 
-<p>Профили, сохранения, настройки, библиотека и кэш шейдеров по умолчанию находятся в папке <code>Data</code>. Перед переносом закройте игру и лаунчер. Скопируйте всю папку Reclassified и сохраните исходную копию, пока не проверите прогресс на новом месте.</p>
+<p>Профили, сохранения, настройки, библиотека и кэш шейдеров по умолчанию находятся в папке <code>Data</code>. Перед переносом закройте игру и лаунчер. Скопируйте всю папку Reclassified и сохраните исходную копию, пока не проверите прогресс на новом месте. При запуске через RecompLauncher данные хранятся в recompdata, обновлениями управляет RecompLauncher.</p>
 
 <p><strong>1 · Создание профиля</strong> При первом запуске или создании профиля выберите аватар и язык меню. Нажмите на карандаш, чтобы сменить аватар. Для ника используйте от 10 до 24 символов без пробелов. Допустимы латинские буквы (A–Z, a–z), цифры (0–9) и знаки (! ? . _ -). Нужны хотя бы одна заглавная буква, одна цифра и один из этих знаков. Выберите свободный ник. При проверке занятости ника регистр букв не учитывается.</p>
 
@@ -322,7 +321,7 @@
 
 <p><strong>Рядовой</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
-<p>На доске благодарностей сначала идут <a href="https://boosty.to/vasyanvc/donate">разовые донаты</a> с суммами в рублях, затем уровни подписки от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически. Список можно просматривать и скачивать. Менять оригинал может только владелец аккаунта автора.</p>
+<p>На доске благодарностей сначала идут <a href="https://boosty.to/vasyanvc/donate">разовые донаты</a> с суммами в рублях, затем уровни подписки от старшего звания к младшему. Разверните доску, чтобы найти ник или перейти к уровню. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> обновляет список вручную. Платёж не добавляет ник в лаунчер автоматически. Список можно просматривать и скачивать. Менять оригинал может только владелец аккаунта автора. Внизу доски благодарностей ссылка и QR-код Boosty ведут в профиль автора. Отдельная ссылка для разового доната есть в разделе "Информация".</p>
 
 <p>Список общедоступен. Выберите ник, который готовы показать другим. Не публикуйте чеки и платёжные данные. Актуальные цены смотрите на <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>.</p>
 
@@ -400,7 +399,7 @@
 
 <p>В разделе «Подготовка игры» нажмите «Пакет». Для архивов ZIP, 7z и RAR в переносимую сборку включён <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Файл PKG можно выбрать напрямую.</p>
 
-<p>В одном архиве могут быть базовая игра и обновление одного региона или один из этих компонентов. Лаунчер ищет пакеты PKG и папки с файлом sce_sys/param.sfo. Поддерживаются два уровня вложенных архивов ZIP, 7z и RAR. Общие ограничения на весь импорт — 16 архивов, 50 000 записей и 8 ГиБ после распаковки.</p>
+<p>В одном архиве могут быть базовая игра и обновление одного региона или один из этих компонентов. Лаунчер ищет пакеты PKG и папки с файлом sce_sys/param.sfo. 0.0.1 · Вложенные архивы распакуйте отдельно. Самостоятельный файл PKG упаковывать не нужно. 0.0.2 · Поддерживаются два уровня вложенных архивов ZIP, 7z и RAR. Общие ограничения на весь импорт — 16 архивов, 50 000 записей и 8 ГиБ после распаковки.</p>
 
 <p>Если удобнее распаковать вручную. Откройте собственный архив в <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, выберите «Извлечь» и укажите отдельную пустую папку. Сохраните структуру подкаталогов. Если получили PKG, выберите этот файл в лаунчере. Для распакованной игры укажите папку, непосредственно содержащую sce_sys. Не объединяйте вручную каталоги разных изданий.</p>
 
@@ -418,7 +417,7 @@
 
 ### Загрузка и установка системного ПО
 
-<p>Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.</p>
+<p>При первой установке скачайте системное ПО <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> или выберите оригинальный файл PUP. В 0.0.2 кнопка "Папка 3.74" нужна, только если у вас уже есть распакованное ПО из прежней установки. Лаунчер проверяет размер и SHA-256 файла PUP или файл версии и два модуля в папке.</p>
 
 <p>Как работает загрузка. Лаунчер запрашивает страницу поставщика и получает адрес системного обновления. Поставщик управляет доступностью файла. Адрес, регион и условия доступа могут измениться. Если загрузить файл не удалось, выберите совместимый файл, который вы ранее получили законным способом.</p>
 
@@ -1102,7 +1101,7 @@
 
 <p>Сторонние сервисы. По команде пользователя внешние руководства и страницы проектов открываются в браузере. Владелец сайта может получить сетевой адрес и технические заголовки запроса. Для таких обращений действуют правила соответствующего сайта. Эти сведения не являются частью локальной статистики боя.</p>
 
-<p>В меню профиля указана установленная версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Проверить, есть ли новая версия, можно на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Обновления устанавливаются вручную.</p>
+<p>Прямой запуск · В меню профиля указана установленная версия <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Проверить, есть ли новая версия, можно на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>. Обновления устанавливаются вручную. При запуске через RecompLauncher данные хранятся в recompdata, обновлениями управляет RecompLauncher.</p>
 
 <sub>См. также · <a href="#сертификаты-цифровая-подпись-и-проверка-файлов">Сертификаты, цифровая подпись и проверка файлов</a> · <a href="#публикация-за-пределами-github">Публикация</a> · <a href="#добровольная-поддержка-автора">Добровольная поддержка автора</a> · <a href="#кто-развивает-проект-и-выпускает-обновления">Кто развивает проект и выпускает обновления</a></sub>
 
@@ -1274,7 +1273,7 @@
 
 ### Выпуски, исходный код и сторонние лаунчеры
 
-<p><strong>Как выбрать файл.</strong> В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет. Само наличие страницы на <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не подтверждает происхождение программы или право распространять содержимое.</p>
+<p><strong>Как выбрать файл.</strong> В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code нет готового к запуску лаунчера. Само наличие страницы на <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не подтверждает происхождение программы или право распространять содержимое.</p>
 
 <p>Проверка загрузки. Сравните <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> скачанного файла со значением из независимого доверенного источника, например авторского описания выпуска. Если для неизменяемого выпуска доступна <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">проверка целостности GitHub</a>, следуйте инструкции по ссылке. Если контрольные суммы совпадают, файлы идентичны. Это само по себе не подтверждает их безопасность или правовой статус.</p>
 

@@ -4,12 +4,12 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#testing">📊 Testing</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](src/BUILD.txt) · [GPL-3.0-only](LICENSE)
 
 ## 0.0.2 · RecompLauncher · Files and build steps
 
 - 📂 In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required.
+- In 0.0.2, use "3.74 folder" only for system files extracted by a previous installation.
 - 📦 ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.
 - 🌐 Multiplayer is currently unavailable. Launch is planned for 2027.
 
@@ -40,7 +40,7 @@ A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be
 🛠️ **Quick start**
 
 - The launcher checks the region and version of your copy and automatically selects the matching prebuilt <a href="https://www.microsoft.com/windows/"><picture><img src="docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> executable. Your PC does not need to compile the game code.
-- For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.
+- For a first installation, download <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software 3.74 from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> or select an original PUP file.
 - To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. For 1.00, <code>app0</code> alone is enough. Practice requires update 1.02.
 - Wait for the import to finish. If prompted, prepare shaders for your GPU, then select Play.
 

@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="README.md#はじめに"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;ガイド一覧</a> › <a href="docs/README.md#トラブルシューティング">🛟 トラブルシューティング</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -123,7 +122,7 @@ Reclassified のインストールフォルダーはデータを含めて丸ご�
 | --- | --- | --- |
 | ゲームの準備が完了していない | [ゲーム本編と任意のパッチ](docs/Installation.md#3-ゲームをインポートする)、[システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する)をそれぞれ確認します。ファイルの追加や言語の選択後は「確認して適用」を選びます。未適用の変更がなければ「確認」を使います。 | どの項目でエラーが出たかを記載してください。インポートの場合は、形式、各タイトル ID、一時ファイル用とライブラリ用の各ドライブの空き容量も記載します。 |
 | ランチャーで結果を確認できない | 状態の表示が更新されるまで待ちます。操作をやり直す前に、[使用中のプロフィールと保存済みの選択内容](docs/Profiles.md#プロフィールの設定を再開する)を確認してください。 | 同じ手順で再び進めなくなった場合は、最後に行った操作と表示されたメッセージを報告してください。 |
-| システムソフトウェアのフォルダーがあるのに PUP の指定を求められる | [<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から再インストールするか、未改変の 3.74 PUP を選びます](docs/Installation.md#4-システムソフトウェアを設定する)。ランチャーはインストール先で必須ファイル 3 点を確認します。 | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。 |
+| システムソフトウェアのフォルダーがあるのに PUP の指定を求められる | [<picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から再インストールするか、未改変の 3.74 PUP を選びます](docs/Installation.md#4-システムソフトウェアを設定する)。ランチャーはインストール先で必須ファイル 3 点を確認します。 | 初回は <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。 |
 | セットアップが完了し、シェーダーの準備を開始できる | シェーダーの準備を開始します。[ドライバーまたはエディションの変更](docs/Installation.md#更新)後は、再度準備が必要になる場合があります。 | GPU、ドライバー、最後に表示された進行状況を記録してください。 |
 | シェーダーを準備中でボタンを押せない | 現在の処理が終わるまで待ってください。処理中はボタンを押せません。 | 進行が止まった場合は、表示が変わらなかった時間と、ランチャーが操作に反応したかどうかを記載してください。 |
 | 準備中に <picture><img src="../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows エラー 183 が表示される | 最近移動したライブラリや外付けドライブにアクセスできるか確認します。既存のファイルやフォルダーへのリンクは残してください。任意のキャプチャ用フォルダーのリンク先がなくても、「プレイ」は選べるようになったはずです。 | [セットアップの問題を報告する](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)際は「Shader preparation」を選び、エラーコードと最後に成功した手順を記載してください。個人情報を含むパスは伏せてください。 |
@@ -268,7 +267,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 ## 支援者一覧
 
-ホーム画面で支援者一覧を開きます。ウィンドウが大きい場合は、すでに一覧が表示されています。<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty のアカウントがなくても、支援をしていなくてもプレイできます。
+ホーム画面で支援者一覧を開きます。ウィンドウが大きい場合は、すでに一覧が表示されています。<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty のアカウントがなくても、支援をしていなくてもプレイできます。支援者一覧の下部にあるリンクと QR コードは作者の Boosty プロフィールを開きます。単発の寄付用リンクは「情報」にあります。
 
 [<picture><img src="../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;月額支援 ↗](https://boosty.to/vasyanvc) · [₽ 1 回限りの寄付 ↗](https://boosty.to/vasyanvc/donate) · [支援方法の選び方](docs/Projects.md#支援方法の選び方)
 
@@ -393,7 +392,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 **サードパーティのサービス。** 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。
 
-プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。
+直接起動 · プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。RecompLauncher 経由で起動するとデータは recompdata に保存され、更新は RecompLauncher が管理します。
 
 ### 証明書、デジタル署名、ファイル検証
 
@@ -413,7 +412,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath './Reclassified-0.0.1-Windows-x64.zi
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。 · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+<a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブには実行可能なランチャーが含まれていません。 · [Source code](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
 
 **ダウンロードしたファイルの検証。** ダウンロードしたファイルの [<picture><img src="../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。[<picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity) の検証機能に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。
 

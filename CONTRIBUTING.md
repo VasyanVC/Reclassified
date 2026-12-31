@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="README.md#start-here"><picture><img src="docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;All guides</a> › <a href="docs/README.md#project-reference">🛠️ Contributing</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](src/BUILD.txt) · [GPL-3.0-only](LICENSE)
 
 ## 0.0.2 · RecompLauncher · Files and build steps
 

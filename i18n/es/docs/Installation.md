@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › <a href="README.md#primer-inicio">🎮 Primer inicio</a></sub></p>
 
-**La versión 0.0.2 está en desarrollo. La última versión disponible para Windows x64 es la 0.0.1.**<br>
-🛠️ [Código fuente y compilación](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Código fuente y compilación](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Archivos y pasos de compilación</summary>
@@ -104,7 +103,7 @@ El portátil de prueba usa <picture><img src="../../../docs/windows-mini.svg" wi
 
 [Fases de desarrollo](ROADMAP.md#orden-de-desarrollo-por-plataforma) · [Multijugador](ROADMAP.md#multijugador)
 
-En <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, elige <code>Reclassified-0.0.1-Windows-x64.zip</code> en la sección Assets. Los archivos de Source code no incluyen el lanzador.
+En <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, elige <code>Reclassified-0.0.1-Windows-x64.zip</code> en la sección Assets. Los archivos de Source code no incluyen el lanzador listo para usar.
 
 <p>Las configuraciones de las futuras versiones son propuestas para las pruebas. Aún no se han confirmado los requisitos mínimos, los FPS ni las fechas de lanzamiento. Evita comprar hardware basándote solo en estas estimaciones.</p>
 
@@ -178,7 +177,7 @@ El ZIP incluye <picture><img src="../../../docs/marks/dotnet.svg" width="17" hei
 
 ### 📦 Versión portátil 0.0.1
 
-Extrae todo el archivo en una carpeta con permisos de escritura. Abre <code>Reclassified.exe</code> junto a la carpeta <code>App</code>. El ZIP del código fuente de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> no incluye el lanzador.
+Extrae todo el archivo en una carpeta con permisos de escritura. Abre <code>Reclassified.exe</code> junto a la carpeta <code>App</code>. El ZIP del código fuente de <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> no incluye el lanzador listo para usar.
 
 De forma predeterminada, los perfiles, las partidas guardadas, los ajustes, la biblioteca y la caché de sombreadores se guardan en la carpeta <code>Data</code>. Cierra el juego y el lanzador antes del traslado. Copia la carpeta Reclassified completa y conserva la original hasta comprobar tu progreso en la nueva ubicación.
 
@@ -217,7 +216,7 @@ Conserva una copia de seguridad de Content Manager para poder recuperar los dato
 
 <details><summary>Tengo el juego, pero aún necesito el software del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita</summary>
 
-Para instalar el software de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 automáticamente desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, elige la opción de descarga. También puedes seleccionar un archivo PUP original o una carpeta del sistema 3.74 ya preparada. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o los tres archivos necesarios de la carpeta. Aún no se admiten otras versiones.
+La primera vez, descarga el software del sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o selecciona el archivo PUP original. En la versión 0.0.2, usa "Carpeta 3.74" solo para reutilizar los archivos extraídos de una instalación anterior. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o el archivo de versión y dos módulos de la carpeta.
 
 </details>
 
@@ -275,7 +274,7 @@ Usa un archivo PUP oficial de <picture><img src="../../../docs/marks/sony.svg" w
 | Archivo | Resultado |
 | --- | --- |
 | PUP original de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 3.74 | Se acepta si coinciden la cabecera, el tamaño y el valor <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. El lanzador vuelve a comprobar el archivo local antes de instalarlo. |
-| 📂 Carpeta preparada con la versión 3.74 | Selecciona la carpeta en «Preparar juego». El lanzador comprueba el archivo de versión y dos módulos necesarios. |
+| 📂 **Carpeta 3.74** · 0.0.2 | Elige la carpeta 3.74 extraída en una instalación anterior. Si solo tienes el PUP, selecciona el archivo directamente. `Data/Library/firmware/3.74` · `recompdata/Library/firmware/3.74` |
 | Una versión posterior de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony | Espera a que haya una versión del lanzador que la admita expresamente. Un número de versión más alto no garantiza la compatibilidad. |
 | PUP antiguo, modificado, incompleto o desconocido | Se rechaza. Obtén el archivo original directamente de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Cambiar el nombre de un archivo no modifica su contenido. |
 
@@ -324,7 +323,7 @@ Elige el perfil por nombre y avatar. Comprueba la edición en Preparar juego y p
 
 | ¿Qué cambió? | Qué comprobar |
 | --- | --- |
-| Versión de <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified | En el menú del perfil, selecciona el número de versión para leer las notas de la compilación instalada, si están disponibles. En esta compilación, Buscar actualizaciones no tiene una fuente configurada. [Exporta el perfil de cada jugador](Profiles.md#en-el-pc-original) antes de cambiar de versión. El ZIP del repositorio no permite actualizar el lanzador. |
+| Versión de <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified | Inicio directo · En el menú del perfil, selecciona el número de versión para leer las notas de la compilación instalada, si están disponibles. En esta compilación, Buscar actualizaciones no tiene una fuente configurada. [Exporta el perfil de cada jugador](Profiles.md#en-el-pc-original) antes de cambiar de versión. El ZIP del repositorio no permite actualizar el lanzador. Si inicias el juego desde RecompLauncher, los datos se guardan en recompdata y RecompLauncher gestiona las actualizaciones. |
 | Juego base · 1.00 | [Comprueba el ID del título](Setup.md#elige-tu-copia). Si solo tienes la actualización, importa primero el juego original. El paquete 1.00 no requiere parche. Las [pruebas de juego](Editions.md#cómo-leer-los-resultados) se registran por separado. |
 | Parche oficial del juego · 1.02 | Conserva el juego base 1.00. Comprueba que coincida el ID del título en ambas copias e [importa la actualización](#3-importa-el-juego). La descarga del software del sistema no incluye este parche. |
 | Software del sistema <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita · Esta compilación solo admite la versión 3.74 | La descarga desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requiere conexión a Internet. Puedes comprobar un PUP original o una carpeta 3.74 ya preparada sin conexión. |
@@ -417,7 +416,7 @@ Primera diferencia observada
 
 <p>En «Preparar juego», elige la opción de paquete. La versión portátil incluye <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> para los archivos ZIP, 7z y RAR. Puedes seleccionar un archivo PKG directamente.</p>
 
-<p><strong>Qué se puede importar a la vez.</strong> Incluye una sola edición por archivo comprimido. Puedes incluir el juego base con una actualización, solo el juego base o solo la actualización. El importador busca archivos PKG y carpetas que contengan sce_sys/param.sfo. Si el juego está dentro de otro ZIP, extrae primero ese ZIP por separado.</p>
+<p><strong>Qué se puede importar a la vez.</strong> Incluye una sola edición por archivo comprimido. Puedes incluir el juego base con una actualización, solo el juego base o solo la actualización. El importador busca archivos PKG y carpetas que contengan sce_sys/param.sfo. 0.0.1 · Extrae por separado los archivos comprimidos anidados. No hace falta comprimir un PKG independiente. 0.0.2 · Los archivos ZIP, 7z y RAR admiten dos niveles de anidamiento. Cada importación admite hasta 16 archivos comprimidos, 50 000 entradas y 8 GiB de datos descomprimidos en total.</p>
 
 <p><strong>Extracción manual.</strong> Abre tu archivo en <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, elige «Extraer» y selecciona otra carpeta vacía. Conserva la estructura de carpetas. Si obtienes un archivo PKG, selecciónalo en el lanzador. Si ya has extraído el juego, elige la carpeta que contiene directamente sce_sys. Evita combinar carpetas de ediciones distintas.</p>
 
@@ -434,7 +433,7 @@ Primera diferencia observada
 
 #### Descarga e instalación del software del sistema
 
-<p>Para instalar el software de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 automáticamente desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, elige la opción de descarga. También puedes seleccionar un archivo PUP original o una carpeta del sistema 3.74 ya preparada. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o los tres archivos necesarios de la carpeta. Aún no se admiten otras versiones.</p>
+<p>La primera vez, descarga el software del sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o selecciona el archivo PUP original. En la versión 0.0.2, usa "Carpeta 3.74" solo para reutilizar los archivos extraídos de una instalación anterior. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o el archivo de versión y dos módulos de la carpeta.</p>
 
 <p>Cómo funciona Descargar. El lanzador solicita la página del proveedor y localiza la actualización del sistema. La disponibilidad depende del proveedor. Las direcciones, la disponibilidad regional y las condiciones pueden cambiar. Si falla la descarga, puedes seleccionar un archivo compatible que hayas obtenido legalmente antes. El enlace PSVUPDAT.PUP abre la página del software del sistema de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Si el lanzador sigue indicando que faltan archivos, deja la carpeta en su sitio. <a href="#4-configura-el-software-del-sistema">Vuelve a instalar el software del sistema</a> con Descargar o con el PUP original 3.74. El lanzador comprueba el registro de versión y dos módulos necesarios.</p>
 

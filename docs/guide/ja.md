@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../../i18n/ja/README.md">🏠&nbsp;プロジェクト</a> · <a href="#目次">📑&nbsp;目次</a> · <a href="../../i18n/ja/docs/ROADMAP.md#プラットフォーム別の開発順序">🗺️&nbsp;ロードマップ</a> · <a href="../../i18n/ja/docs/README.md">🧭&nbsp;ガイド一覧</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -182,7 +181,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>マルチプレイは現在利用できません。2027 年に提供を開始する予定です。</p>
 
-<p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。</p>
+<p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブには実行可能なランチャーが含まれていません。</p>
 
 <p>今後のバージョン向けに示した構成はテストの目安です。最低要件、フレームレート、公開日は未確定です。この目安だけで機器を購入しないでください。</p>
 
@@ -272,9 +271,9 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 ### 初回設定とカスタマイズ
 
-<p><strong>ポータブル版 0.0.1</strong> 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。</p>
+<p><strong>ポータブル版 0.0.1</strong> 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルには実行可能なランチャーは含まれていません。</p>
 
-<p>既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。</p>
+<p>既定では、プロフィール、セーブデータ、設定、ゲームライブラリ、シェーダーキャッシュは <code>Data</code> フォルダーに保存されます。移動する前にゲームとランチャーを終了し、Reclassified フォルダーを丸ごとコピーしてください。移動先で進行状況を確認するまで、元のフォルダーは残しておいてください。RecompLauncher 経由で起動するとデータは recompdata に保存され、更新は RecompLauncher が管理します。</p>
 
 <p><strong>1 · プロフィール作成</strong> 初回起動時やプロフィールの作成時に、アバターとメニューの言語を選んでください。鉛筆のアイコンからアバターを変更できます。ニックネームはスペースを入れずに 10～24 文字で入力します。使えるのは半角の英字（A–Z、a–z）、数字（0–9）、記号（! ? . _ -）のみです。英大文字、数字、記号をそれぞれ 1 文字以上含めてください。まだ使われていないニックネームを選んでください。重複の確認では英字の大文字と小文字を区別しません。</p>
 
@@ -322,7 +321,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p><strong>二等兵</strong> — 250 ₽ · 3.30 USD · 3.10 EUR</p>
 
-<p>支援者一覧には、<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>と金額（ルーブル）、続いて<a href="https://boosty.to/vasyanvc">月額支援</a>の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。</p>
+<p>支援者一覧には、<a href="https://boosty.to/vasyanvc/donate">単発の寄付</a>と金額（ルーブル）、続いて<a href="https://boosty.to/vasyanvc">月額支援</a>の上位ランクから順にニックネームが表示されます。パネルを広げると名前の検索やランクへの移動ができます。一覧は <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> が手動で更新します。支払い後に名前が自動で追加されることはありません。一覧は誰でも閲覧、ダウンロードできます。元のファイルを編集できるのは開発者アカウントの所有者だけです。支援者一覧の下部にあるリンクと QR コードは作者の Boosty プロフィールを開きます。単発の寄付用リンクは「情報」にあります。</p>
 
 <p>一覧は一般に公開されます。公開してもよいニックネームを選んでください。領収書や決済情報は公開しないでください。最新の料金は<a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>でご確認ください。</p>
 
@@ -400,7 +399,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。</p>
 
-<p>同じ地域版のゲーム本編と更新データは、まとめて、または個別に取り込めます。ランチャーは PKG ファイルと sce_sys/param.sfo を含むフォルダーを検索します。ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。</p>
+<p>同じ地域版のゲーム本編と更新データは、まとめて、または個別に取り込めます。ランチャーは PKG ファイルと sce_sys/param.sfo を含むフォルダーを検索します。0.0.1 · アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。 0.0.2 · ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。</p>
 
 <p>手動での展開。 お手持ちのアーカイブを <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> で開き、「展開」を選んで別の空のフォルダーを指定します。フォルダー構成は維持してください。展開したファイルが PKG の場合はランチャーでそのファイルを選びます。展開済みのゲームの場合は、直下に sce_sys があるフォルダーを選びます。異なるエディションのフォルダーは統合しないでください。</p>
 
@@ -418,7 +417,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 ### システムソフトウェアのダウンロードとインストール
 
-<p><a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。</p>
+<p>初回は <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内のバージョンファイルと 2 個のモジュールを確認します。</p>
 
 <p>ダウンロードボタンの動作。 ランチャーはメーカーのページにアクセスし、システムアップデートを探します。提供状況はメーカーによって決まり、アドレス、対象地域、利用条件が変わる場合があります。ダウンロードに失敗した場合は、以前に正規の方法で入手した対応ファイルを選択できます。</p>
 
@@ -1102,7 +1101,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>サードパーティのサービス。 外部の攻略ガイドやプロジェクトのページは、選択するとブラウザーで開きます。接続先にはネットワークアドレスやリクエストヘッダーの技術情報が伝わることがあります。この通信には接続先のポリシーが適用されます。これらの情報は PC 上の戦闘統計とは別です。</p>
 
-<p>プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。</p>
+<p>直接起動 · プロフィールメニューにインストール済みの <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> のバージョンが表示されます。新しいバージョンがあるかどうかは <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> で確認してください。更新は手動で行います。RecompLauncher 経由で起動するとデータは recompdata に保存され、更新は RecompLauncher が管理します。</p>
 
 <sub>関連項目 · <a href="#証明書デジタル署名ファイル検証">証明書、デジタル署名、ファイル検証</a> · <a href="#github-以外での公開">配布</a> · <a href="#作者への任意の支援">作者への任意の支援</a> · <a href="#プロジェクトのメンテナンスとアップデート">プロジェクトのメンテナンスとアップデート</a></sub>
 
@@ -1274,7 +1273,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 ### リリース、ソースコードおよびサードパーティのランチャー
 
-<p><strong>ファイルの選択。</strong> <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。<a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> に掲載されているだけでは、出所や再配布の権限は確認できません。</p>
+<p><strong>ファイルの選択。</strong> <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブには実行可能なランチャーが含まれていません。<a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> に掲載されているだけでは、出所や再配布の権限は確認できません。</p>
 
 <p>ダウンロードしたファイルの検証。 ダウンロードしたファイルの <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> ハッシュ値を、作者のリリースノートなど、ミラーとは独立した信頼できる情報源の値と照合してください。<a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">GitHub の検証機能</a>に対応した変更不可のリリースでは、リンク先の手順に従ってください。ハッシュ値の一致で確認できるのはファイルの同一性だけで、安全性や適法性は保証されません。</p>
 

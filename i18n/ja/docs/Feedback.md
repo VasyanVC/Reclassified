@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#トラブルシューティング">🛟 トラブルシューティング</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>ランチャーの関連項目</strong></summary>
@@ -23,7 +22,7 @@
 
 ## 既知の制限と未検証の項目
 
-[システムソフトウェアの互換性](Installation.md#4-システムソフトウェアを設定する) · <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の未改変の PUP ファイルを使用してください。対応目標は 3.74 以降ですが、現行版で使用できるのは 3.74 のみです。
+[システムソフトウェアの互換性](Installation.md#4-システムソフトウェアを設定する) · <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のサイトからシステムソフトウェアをダウンロードするか、未変更の PUP ファイルを選択してください。対応目標は 3.74 以降ですが、現在使用できるのは 3.74 のみです。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。
 
 この表には現在の制限、予定している機能、未検証の項目をまとめています。[テスト履歴](../CHANGELOG.md#テスト結果)では、12 月 15 日のプレイ結果と 12 月 29 日のランチャーの検証を区別しています。対応する Issue がない項目もあります。報告は[課題管理システム](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue)をご覧ください。
 

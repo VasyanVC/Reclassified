@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › <a href="README.md#プロジェクト資料">🧩 プロジェクト資料</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -67,7 +66,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 ## 起動の流れ
 
-ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。 [システムソフトウェアの対応目標](Installation.md#4-システムソフトウェアを設定する)は 3.74 以降です。バージョンごとに <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 公式の元ファイルを検証する必要があります。このビルドでは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony が提供する未改変の 3.74 用 PUP のみ使用できます。ランチャーはお使いの PC でグラフィックスパイプラインを準備します。
+ランチャーはタイトル ID とゲームのバージョンから必要なビルドを特定します。[PS Vita 3.74](Installation.md#4-システムソフトウェアを設定する) · <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony のサイトからシステムソフトウェアをダウンロードするか、未変更の PUP ファイルを選択してください。対応目標は 3.74 以降ですが、現在使用できるのは 3.74 のみです。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのファイルを再利用する場合にのみ使います。ランチャーはお使いの PC でグラフィックスパイプラインを準備します。
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ GPU の交換やドライバーの更新後は、シェーダーの準備状況�
 | オフラインでプレイする | 設定、セーブデータ、ローカルの記録は使用中のプロフィールごとに PC に保存されます。 |
 | [支援者一覧](Projects.md#支援者一覧)を更新する | ランチャーはサインインせずに <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub から公開 JSON ファイルを読み込み、最後に正常に取得した一覧を PC に保管します。 |
 | システムソフトウェアをダウンロード | <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトからダウンロードするにはインターネット接続が必要です。未変更の PUP または準備済みの 3.74 のフォルダーはオフラインでも検証できます。 |
-| 更新を確認 | このビルドはインストール済みのバージョンを PC 上で読み取ります。更新用リポジトリが設定されている場合は、ランチャーから <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の最新公開リリースを確認できます。ダウンロードボタンでリリースページがブラウザーに開きます。 |
+| 更新を確認 | このビルドはインストール済みのバージョンを PC 上で読み取ります。更新用リポジトリが設定されている場合は、ランチャーから <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub の最新公開リリースを確認できます。ダウンロードボタンでリリースページがブラウザーに開きます。RecompLauncher 経由で起動するとデータは recompdata に保存され、更新は RecompLauncher が管理します。 |
 | 外部ガイドを開く | 既定のブラウザーが選択したサイトに接続します。 |
 | プロフィールをエクスポートする | ランチャーは指定した保存先に暗号化されていない ZIP を作成します。 |
 

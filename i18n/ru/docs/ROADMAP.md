@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Список файлов и сборка</summary>
@@ -97,7 +96,7 @@ flowchart TD
 
 ## Текущая сборка
 
-**Переносимая сборка 0.0.1** · Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит лаунчер.
+**Переносимая сборка 0.0.1** · Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит готовый к запуску лаунчер.
 
 📦 [Порядок установки](Installation.md) · 👤 [Перенос профиля](Profiles.md) · 🛟 [Помощь при запуске](../SUPPORT.md)
 

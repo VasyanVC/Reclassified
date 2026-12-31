@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#о-проекте">🧩 О проекте</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Список файлов и сборка</summary>
@@ -67,7 +66,7 @@
 
 ## Схема запуска
 
-Лаунчер определяет нужную сборку по идентификатору и версии игры. Проект рассчитан на [системное ПО версии 3.74 или новее](Installation.md#4-подготовьте-системное-по). Для каждой версии нужен проверенный оригинальный файл от <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Эта сборка принимает только неизменённый PUP версии 3.74. Графические конвейеры лаунчер подготавливает на вашем ПК.
+Лаунчер определяет нужную сборку по идентификатору и версии игры. [PS Vita 3.74](Installation.md#4-подготовьте-системное-по) · Скачайте системное ПО с сайта <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony или укажите оригинальный PUP. Целевая версия 3.74 или новее. Сейчас поддерживается только 3.74. В 0.0.2 выбирайте "Папка 3.74" только для распакованного ПО из прежней установки. Графические конвейеры лаунчер подготавливает на вашем ПК.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ flowchart TD
 | Игра без подключения к сети | Настройки, сохранения и записи активного профиля хранятся на ПК. |
 | [Обновление доски благодарностей](Projects.md#доска-благодарностей) | Лаунчер загружает открытый файл JSON с <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub без входа в аккаунт и сохраняет на ПК последний корректный список. |
 | Загрузка системного ПО | Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети. |
-| Проверить обновления | Установленную версию лаунчер определяет на этом ПК. Если указан репозиторий обновлений, лаунчер может найти последний общедоступный выпуск на <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Кнопка загрузки открывает страницу выпуска в браузере. |
+| Проверить обновления | Установленную версию лаунчер определяет на этом ПК. Если указан репозиторий обновлений, лаунчер может найти последний общедоступный выпуск на <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub. Кнопка загрузки открывает страницу выпуска в браузере. При запуске через RecompLauncher данные хранятся в recompdata, обновлениями управляет RecompLauncher. |
 | Переход к внешнему руководству | Системный браузер открывает выбранный сайт. |
 | Экспорт профиля | Лаунчер сохраняет незашифрованный ZIP-архив в указанном месте. |
 

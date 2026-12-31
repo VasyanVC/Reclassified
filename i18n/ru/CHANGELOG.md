@@ -4,12 +4,12 @@
 
 <p align="center"><sub><a href="README.md#с-чего-начать"><picture><img src="../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="docs/README.md">🧭&nbsp;Все руководства</a> › <a href="docs/README.md#тестирование">📊 Тестирование</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 ## 0.0.2 · RecompLauncher · Список файлов и сборка
 
 - 📂 В версии 0.0.2 нажмите «Папка» в разделе «Подготовка игры». Выберите общую папку одного издания. Лаунчер определит игру, обновление, регион и версии по файлам `sce_sys/param.sfo` во вложенных папках. Для версии 1.00 достаточно базовой игры.
+- В 0.0.2 выбирайте "Папка 3.74" только для распакованного ПО из прежней установки.
 - 📦 Поддерживаются два уровня вложенных архивов ZIP, 7z и RAR. Общие ограничения на весь импорт — 16 архивов, 50 000 записей и 8 ГиБ после распаковки.
 - 🌐 Мультиплеер пока недоступен. Релиз запланирован на 2027 год.
 
@@ -40,7 +40,7 @@
 🛠️ **Быстрый запуск**
 
 - Лаунчер определяет регион и версию вашей копии и автоматически выбирает готовый исполняемый файл для <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a>. Компилировать код игры на вашем ПК не нужно.
-- Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.
+- При первой установке скачайте системное ПО <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> или выберите оригинальный файл PUP.
 - Чтобы импортировать игру и обновление вместе, выберите папку с <code>app0</code> и <code>patch0</code>. Идентификаторы игры (Title ID) должны совпадать. Для версии 1.00 достаточно <code>app0</code>. Для тренировки нужно обновление 1.02.
 - Дождитесь окончания импорта. Если лаунчер попросит подготовить шейдеры для вашей видеокарты, сделайте это и нажмите «Играть».
 

@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › ℹ️&nbsp;Информация</sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Список файлов и сборка</summary>
@@ -90,7 +89,7 @@
 | [Подготовка игры и проверка версии](Installation.md#подготовка-игры-и-проверка-версии) | Выберите, импортируйте или смените издание, не смешивая файлы разных регионов. |
 | [Импорт ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR и PKG](Installation.md#импорт-zip-7z-rar-и-pkg) | Выберите папку или пакет и узнайте, как поступить с вложенными архивами. |
 | [Ограничения импорта и временные файлы](Installation.md#ограничения-импорта-и-временные-файлы) | Проверьте лимит записей, место для временных файлов и время на распаковку. |
-| [Загрузка и установка системного ПО](Installation.md#загрузка-и-установка-системного-по) | Нажмите «Скачать» или проверьте локальный PUP без интернета. Эта сборка принимает только 3.74. |
+| [Загрузка и установка системного ПО](Installation.md#загрузка-и-установка-системного-по) | При первой установке скачайте системное ПО PS Vita 3.74 с сайта Sony или выберите оригинальный файл PUP. В 0.0.2 кнопка "Папка 3.74" нужна, только если у вас уже есть распакованное ПО из прежней установки. |
 | [Язык лаунчера, язык игры и регион](Installation.md#язык-лаунчера-язык-игры-и-регион) | Измените язык меню независимо от доступных языков озвучки. |
 | [База данных, рабочие файлы и резервные копии](Installation.md#база-данных-рабочие-файлы-и-резервные-копии) | Перед переносом или копированием найдите файлы в разделе «База данных». |
 | [Шейдеры, кэш и готовность к запуску](TECHNOLOGY.md#шейдеры-кэш-и-готовность-к-запуску) | Проверьте индикатор готовности после подготовки игры. |

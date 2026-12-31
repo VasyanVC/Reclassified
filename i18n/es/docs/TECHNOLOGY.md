@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › <a href="README.md#documentación-de-referencia-del-proyecto">🧩 Documentación de referencia del proyecto</a></sub></p>
 
-**La versión 0.0.2 está en desarrollo. La última versión disponible para Windows x64 es la 0.0.1.**<br>
-🛠️ [Código fuente y compilación](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Código fuente y compilación](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Archivos y pasos de compilación</summary>
@@ -67,7 +66,7 @@ El lanzador detecta la región y la versión de tu copia y selecciona automátic
 
 ## Diagrama de inicio
 
-El lanzador selecciona automáticamente el ejecutable ya compilado que corresponde al ID del título y a la versión del juego. El [objetivo para el software del sistema](Installation.md#4-configura-el-software-del-sistema) es admitir la versión 3.74 o posterior. Cada versión requiere verificar el archivo original de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Esta compilación solo acepta el PUP de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony sin modificar de la versión 3.74. El lanzador prepara las canalizaciones gráficas en tu PC.
+El lanzador selecciona automáticamente el ejecutable ya compilado que corresponde al ID del título y a la versión del juego. [PS Vita 3.74](Installation.md#4-configura-el-software-del-sistema) · Descarga el software del sistema de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o selecciona el PUP original. El objetivo es admitir 3.74 y versiones posteriores. Por ahora solo se admite la versión 3.74. En la versión 0.0.2, usa "Carpeta 3.74" solo para los archivos extraídos de una instalación anterior. El lanzador prepara las canalizaciones gráficas en tu PC.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ Una compilación correcta pone a prueba la traducción y la cadena de herramient
 | Jugar sin conexión | El perfil activo almacena los ajustes, las partidas guardadas y los registros locales en el PC. |
 | Actualizar el [panel de colaboradores](Projects.md#panel-de-colaboradores) | El lanzador lee un archivo JSON público de <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub sin iniciar sesión. Conserva la última lista válida en el equipo. |
 | Descargar software del sistema | La descarga desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requiere conexión a Internet. Puedes comprobar un PUP original o una carpeta 3.74 ya preparada sin conexión. |
-| Buscar actualizaciones | Esta compilación lee la versión instalada en el equipo. Si hay un repositorio de actualizaciones configurado, el lanzador puede consultar en <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub la última versión pública. El botón de descarga abre la página de la versión en el navegador. |
+| Buscar actualizaciones | Esta compilación lee la versión instalada en el equipo. Si hay un repositorio de actualizaciones configurado, el lanzador puede consultar en <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub la última versión pública. El botón de descarga abre la página de la versión en el navegador. Si inicias el juego desde RecompLauncher, los datos se guardan en recompdata y RecompLauncher gestiona las actualizaciones. |
 | Abrir una guía externa | El navegador del sistema se conecta al sitio seleccionado. |
 | Exportar un perfil | El lanzador guarda un ZIP sin cifrar en el destino elegido. |
 

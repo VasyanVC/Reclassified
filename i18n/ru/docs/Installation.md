@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#с-чего-начать"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Все руководства</a> › <a href="README.md#первый-запуск">🎮 Первый запуск</a></sub></p>
 
-**Версия 0.0.2 находится в разработке. Последняя доступная сборка для Windows x64 — 0.0.1.**<br>
-🛠️ [Исходный код и сборка](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Исходный код и сборка](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Список файлов и сборка</summary>
@@ -104,7 +103,7 @@
 
 [Этапы разработки](ROADMAP.md#порядок-переноса-на-платформы) · [Мультиплеер](ROADMAP.md#мультиплеер)
 
-В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет.
+В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code нет готового к запуску лаунчера.
 
 <p>Конфигурации для будущих версий — ориентиры для испытаний. Минимальные требования, частота кадров и даты выпуска пока не подтверждены. Не покупайте оборудование только на основании этих оценок.</p>
 
@@ -178,7 +177,7 @@
 
 ### 📦 Переносимая сборка 0.0.1
 
-Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит лаунчер.
+Распакуйте архив целиком в папку, доступную для записи. Откройте <code>Reclassified.exe</code> рядом с папкой <code>App</code>. ZIP с исходным кодом на <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> не содержит готовый к запуску лаунчер.
 
 Профили, сохранения, настройки, библиотека и кэш шейдеров по умолчанию находятся в папке <code>Data</code>. Перед переносом закройте игру и лаунчер. Скопируйте всю папку Reclassified и сохраните исходную копию, пока не проверите прогресс на новом месте.
 
@@ -217,7 +216,7 @@
 
 <details><summary>Игра у меня есть, но нужно системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita</summary>
 
-Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.
+При первой установке скачайте системное ПО <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> или выберите оригинальный файл PUP. В 0.0.2 кнопка "Папка 3.74" нужна, только если у вас уже есть распакованное ПО из прежней установки. Лаунчер проверяет размер и SHA-256 файла PUP или файл версии и два модуля в папке.
 
 </details>
 
@@ -275,7 +274,7 @@ Update/PCSE00097/
 | Файл | Результат |
 | --- | --- |
 | Оригинальный файл PUP версии 3.74 от <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony | Принимается при совпадении заголовка, размера и контрольной суммы <picture><img src="../../../docs/marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256. Перед установкой лаунчер ещё раз проверяет локальный файл. |
-| 📂 Подготовленная папка 3.74 | Укажите папку в разделе «Подготовка игры». Лаунчер проверит файл версии и два обязательных модуля. |
+| 📂 **Папка 3.74** · 0.0.2 | Укажите папку 3.74 с распакованным ПО из прежней установки. Если у вас только PUP, выберите сам файл. `Data/Library/firmware/3.74` · `recompdata/Library/firmware/3.74` |
 | Более поздний выпуск <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony | Дождитесь сборки лаунчера с явно указанной поддержкой этой версии. Более высокий номер сам по себе не подтверждает совместимость. |
 | Старый, модифицированный, неполный или неизвестный PUP | Файл отклоняется. Загрузите оригинал непосредственно с сайта <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Переименование не изменит содержимое файла. |
 
@@ -324,7 +323,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 | Что изменилось | Что проверить |
 | --- | --- |
-| Сборка <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified | Нажмите номер версии в меню профиля, чтобы прочитать примечания к установленной сборке, если они есть. В этой сборке источник для функции «Проверить обновления» не настроен. Перед сменой сборки [экспортируйте каждый профиль игрока](Profiles.md#на-исходном-пк). Через ZIP-архив репозитория обновить лаунчер нельзя. |
+| Сборка <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified | Прямой запуск · Нажмите номер версии в меню профиля, чтобы прочитать примечания к установленной сборке, если они есть. В этой сборке источник для функции «Проверить обновления» не настроен. Перед сменой сборки [экспортируйте каждый профиль игрока](Profiles.md#на-исходном-пк). Через ZIP-архив репозитория обновить лаунчер нельзя. При запуске через RecompLauncher данные хранятся в recompdata, обновлениями управляет RecompLauncher. |
 | Базовая игра · 1.00 | [Проверьте код игры](Setup.md#выберите-издание). Если у вас только обновление, сначала импортируйте оригинальную игру. Версия 1.00 не требует обновления. [Проверки игрового процесса](Editions.md#как-читать-результаты) учитываются отдельно. |
 | Официальный игровой патч · 1.02 | Сохраните базовую версию 1.00. Сверьте коды игры у обоих пакетов и [импортируйте обновление](#3-импортируйте-игру). Загрузка системного ПО не заменяет обновление игры. |
 | Системное ПО <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita · В этой сборке только 3.74 | Для загрузки с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> нужен интернет. Оригинальный PUP или подготовленную папку 3.74 можно проверить без сети. |
@@ -417,7 +416,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 <p>В разделе «Подготовка игры» нажмите «Пакет». Для архивов ZIP, 7z и RAR в переносимую сборку включён <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Файл PKG можно выбрать напрямую.</p>
 
-<p><strong>Что можно объединять.</strong> Подготовьте архив одного издания. Внутри допускается одна основная игра и одно обновление либо один из этих компонентов. Лаунчер ищет пакеты PKG и каталоги со служебным файлом sce_sys/param.sfo. Если игра находится во вложенном ZIP-архиве, сначала распакуйте его отдельно.</p>
+<p><strong>Что можно объединять.</strong> Подготовьте архив одного издания. Внутри допускается одна основная игра и одно обновление либо один из этих компонентов. Лаунчер ищет пакеты PKG и каталоги со служебным файлом sce_sys/param.sfo. 0.0.1 · Вложенные архивы распакуйте отдельно. Самостоятельный файл PKG упаковывать не нужно. 0.0.2 · Поддерживаются два уровня вложенных архивов ZIP, 7z и RAR. Общие ограничения на весь импорт — 16 архивов, 50 000 записей и 8 ГиБ после распаковки.</p>
 
 <p><strong>Если удобнее распаковать вручную.</strong> Откройте собственный архив в <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, выберите «Извлечь» и укажите отдельную пустую папку. Сохраните структуру подкаталогов. Если получили PKG, выберите этот файл в лаунчере. Для распакованной игры укажите папку, непосредственно содержащую sce_sys. Не объединяйте вручную каталоги разных изданий.</p>
 
@@ -434,7 +433,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PSVUPDAT.PUP
 
 #### Загрузка и установка системного ПО
 
-<p>Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.</p>
+<p>При первой установке скачайте системное ПО <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> или выберите оригинальный файл PUP. В 0.0.2 кнопка "Папка 3.74" нужна, только если у вас уже есть распакованное ПО из прежней установки. Лаунчер проверяет размер и SHA-256 файла PUP или файл версии и два модуля в папке.</p>
 
 <p><strong>Как работает загрузка.</strong> Лаунчер обращается к странице производителя и находит обновление системы. Доступность зависит от производителя. Адреса, региональные ограничения и условия могут меняться. Если загрузить файл не удалось, выберите совместимый файл, ранее полученный законным способом. Ссылка PSVUPDAT.PUP открывает страницу системного ПО <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Если лаунчер по-прежнему сообщает о нехватке файлов, не трогайте папку. <a href="#4-подготовьте-системное-по">Переустановите системное ПО</a> через «Скачать» или из оригинального PUP версии 3.74. Лаунчер проверит запись о версии и два обязательных модуля.</p>
 

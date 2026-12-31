@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#erste-schritte"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Alle Anleitungen</a> › <a href="README.md#projektreferenz">🧩 Projektreferenz</a></sub></p>
 
-**Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.**<br>
-🛠️ [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Quellcode und Build-Anleitung](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Dateien und Build-Schritte</summary>
@@ -67,7 +66,7 @@ Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisc
 
 ## Ablaufdiagramm zum Spielstart
 
-Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build. Für die [Systemsoftware](Installation.md#4-systemsoftware-einrichten) wird Version 3.74 oder neuer angestrebt. Jede Version benötigt eine geprüfte Originaldatei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Dieser Build akzeptiert ausschließlich die unveränderte PUP-Datei von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony für Version 3.74. Der Launcher bereitet die Grafikpipelines auf deinem PC vor.
+Der Launcher ermittelt anhand der Titel-ID und Spielversion den benötigten Build. [PS Vita 3.74](Installation.md#4-systemsoftware-einrichten) · Lade die Systemsoftware von <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony herunter oder wähle eine unveränderte PUP-Datei. Geplant ist 3.74 oder neuer. Derzeit wird nur 3.74 unterstützt. Verwende "Ordner 3.74" in 0.0.2 nur für bereits entpackte Dateien einer früheren Installation. Der Launcher bereitet die Grafikpipelines auf deinem PC vor.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ Eine erfolgreiche Kompilierung prüft die Übersetzung und die Toolchain. Eine P
 | Offline spielen | Das aktive Profil speichert Einstellungen, Spielstände und lokale Ergebnisse auf dem PC. |
 | [Ehrentafel](Projects.md#ehrentafel) aktualisieren | Der Launcher liest ohne Anmeldung eine öffentliche JSON-Datei von <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub und speichert die letzte gültige Liste lokal. |
 | Systemsoftware herunterladen | Der Download von <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> erfordert eine Internetverbindung. Eine Original-PUP-Datei oder einen vorbereiteten Ordner für 3.74 kannst du offline prüfen. |
-| Nach Updates suchen | Dieser Build ermittelt die installierte Version lokal. Ist ein Update-Repository eingerichtet, kann der Launcher auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nach der neuesten öffentlich verfügbaren Version suchen. Die Download-Schaltfläche öffnet die Veröffentlichung im Browser. |
+| Nach Updates suchen | Dieser Build ermittelt die installierte Version lokal. Ist ein Update-Repository eingerichtet, kann der Launcher auf <picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub nach der neuesten öffentlich verfügbaren Version suchen. Die Download-Schaltfläche öffnet die Veröffentlichung im Browser. Beim Start über RecompLauncher liegen die Daten in recompdata. RecompLauncher verwaltet die Updates. |
 | Externe Anleitung öffnen | Der Standardbrowser verbindet sich mit der gewählten Website. |
 | Profil exportieren | Der Launcher speichert am gewählten Ziel ein unverschlüsseltes ZIP-Archiv. |
 

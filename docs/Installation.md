@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#first-launch">🎮 First launch</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../src/BUILD.txt) · [GPL-3.0-only](../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
@@ -104,7 +103,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 [Development phases](ROADMAP.md#platform-sequence) · [Multiplayer](ROADMAP.md#multiplayer)
 
-In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher.
+In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include a ready-to-run launcher.
 
 <p>Future configurations are test targets. Minimum specs, frame rates and release dates remain unconfirmed. Avoid buying hardware on these estimates alone.</p>
 
@@ -178,7 +177,7 @@ The ZIP includes <picture><img src="marks/dotnet.svg" width="17" height="17" ali
 
 ### 📦 Portable build 0.0.1
 
-Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include the launcher.
+Extract the entire archive to a writable folder. Open <code>Reclassified.exe</code> next to the <code>App</code> folder. The source code ZIP on <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> does not include a ready-to-run launcher.
 
 By default, <code>Data</code> holds your profiles, saves, settings, game library and shader cache. Close the game and launcher before moving them. Copy the entire Reclassified folder and keep the original until you’ve checked your progress in the new location.
 
@@ -217,7 +216,7 @@ Keep a Content Manager backup for recovery. The launcher cannot import it direct
 
 <details><summary>I have the game but still need <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita system software</summary>
 
-For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.
+For a first installation, download <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software 3.74 from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> or select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system software from a previous installation. The launcher checks the PUP size and SHA-256 hash or verifies the version file and two modules in the folder.
 
 </details>
 
@@ -275,7 +274,7 @@ Use an **unmodified official PUP from <picture><img src="marks/sony.svg" width="
 | File | Result |
 | --- | --- |
 | Original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony 3.74 PUP | Accepted when the header, size and <picture><img src="marks/secure.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;SHA-256 match. The launcher checks the local file again before installation. |
-| 📂 Prepared 3.74 folder | Select the folder in Game setup. The launcher checks the version file and two required modules. |
+| 📂 **3.74 folder** · 0.0.2 | Choose the expanded 3.74 folder from a previous installation. For a single PUP, select the file directly. `Data/Library/firmware/3.74` · `recompdata/Library/firmware/3.74` |
 | A later <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony release | Wait for a launcher build that explicitly supports it. A higher version number alone cannot confirm compatibility. |
 | Older, modified, incomplete or unknown PUP | Rejected. Obtain the original file directly from <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Renaming a file cannot change its contents. |
 
@@ -324,7 +323,7 @@ Select the profile by name and avatar. Check the edition under Game setup and us
 
 | What changed | What to check |
 | --- | --- |
-| <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified build | In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. |
+| <picture><img src="marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified build | Direct launch · In the profile menu, select the version number to read the installed build notes, if available. **Check for updates** has no update source in this build. [Export each player profile](Profiles.md#on-the-original-pc) before switching builds. The repository ZIP cannot update the launcher. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates. |
 | Base game · 1.00 | [Check your title ID](Setup.md#choose-your-copy). If you only have the update, import the original game first. The 1.00 package does not require a patch. [Gameplay coverage](Editions.md#how-to-read-the-results) is tracked separately. |
 | Official game patch · 1.02 | Keep the 1.00 base. Match the title ID on both copies and [import the update](#3-import-the-game). The system software download cannot supply this patch. |
 | <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PS Vita system software · 3.74 only in this build | Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline. |
@@ -417,7 +416,7 @@ First difference noticed
 
 <p>In Game setup, choose the package option. The portable build includes <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> for ZIP, 7z and RAR archives. You can select a PKG file directly.</p>
 
-<p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. If the game is in a nested ZIP file, extract that ZIP separately first.</p>
+<p><strong>What can go together.</strong> Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. 0.0.1 · Extract nested archives separately. A standalone PKG needs no archive wrapper. 0.0.2 · ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.</p>
 
 <p><strong>Manual extraction.</strong> Open your own archive in <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
@@ -434,7 +433,7 @@ First difference noticed
 
 #### Downloading and installing system software
 
-<p>For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.</p>
+<p>For a first installation, download <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> system software 3.74 from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> or select an original PUP file. In 0.0.2, use "3.74 folder" only to reuse system software from a previous installation. The launcher checks the PUP size and SHA-256 hash or verifies the version file and two modules in the folder.</p>
 
 <p><strong>What Download does.</strong> The launcher requests the vendor page and locates the system update. Availability depends on the vendor. Addresses, regional availability and terms may change. If the download fails, you can select a compatible file you lawfully obtained earlier. The <strong>PSVUPDAT.PUP</strong> link opens <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s system software page. If the launcher still reports missing files, leave the folder in place. <a href="#4-set-up-system-software">Reinstall the system software</a> using <strong>Download</strong> or the original 3.74 PUP. The launcher checks the version record and two required modules.</p>
 

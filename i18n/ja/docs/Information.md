@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#はじめに"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;ガイド一覧</a> › ℹ️&nbsp;情報</sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -90,7 +89,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 | [ゲームの準備とバージョンの確認](Installation.md#ゲームの準備とバージョンの確認) | 地域の異なるファイルを混在させずに、エディションの選択、インポート、切り替えを行います。 |
 | [ZIP、<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z、<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR、PKG のインポート](Installation.md#zip7zrarpkg-のインポート) | フォルダーまたはパッケージを選び、アーカイブ内に別のアーカイブがある場合の扱いを確認します。 |
 | [インポートの制限と一時ファイル](Installation.md#インポートの制限と一時ファイル) | アーカイブの項目数の上限、一時ファイル用の空き容量、展開の制限時間を確認します。 |
-| [システムソフトウェアのダウンロードとインストール](Installation.md#システムソフトウェアのダウンロードとインストール) | 「ダウンロード」を選ぶか、手元の PUP ファイルをオフラインで検証します。現行版で使用できるのは 3.74 のみです。 |
+| [システムソフトウェアのダウンロードとインストール](Installation.md#システムソフトウェアのダウンロードとインストール) | 初回は Sony のサイトから PS Vita システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。 |
 | [ランチャー言語、ゲーム言語、地域](Installation.md#ランチャー言語ゲーム言語地域) | 利用できる音声言語とは別にメニューの言語を変更します。 |
 | [データベース、作業ファイル、バックアップ](Installation.md#データベース作業ファイルバックアップ) | ファイルを移動またはバックアップする前に、「データベース」で保存先を確認します。 |
 | [シェーダー、キャッシュ、起動準備](TECHNOLOGY.md#シェーダーキャッシュ起動準備) | ゲームの準備を終えたら、起動準備の状態を示す表示を確認します。 |

@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › <a href="README.md#rozwiązywanie-problemów">🛟 Rozwiązywanie problemów</a></sub></p>
 
-**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
-🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
@@ -23,7 +22,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Znane ograniczenia i obszary wymagające testów
 
-[Zgodność oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · Użyj niezmodyfikowanego, oficjalnego pliku PUP firmy <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony. Docelowo obsługiwane będą wersje 3.74 i nowsze. Ta kompilacja akceptuje tylko wersję 3.74.
+[Zgodność oprogramowania systemowego](Installation.md#4-skonfiguruj-oprogramowanie-systemowe) · Pobierz oprogramowanie systemowe ze strony <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony lub wskaż oryginalny plik PUP. Docelowo program ma obsługiwać wersję 3.74 i nowsze. Obecnie obsługuje tylko 3.74. W wersji 0.0.2 wybierz "Folder 3.74" tylko dla rozpakowanych plików z poprzedniej instalacji.
 
 W tabeli opisano obecne ograniczenia, planowane funkcje i luki w testach. [Historia testów](../CHANGELOG.md#wyniki-testów) rozróżnia wyniki rozgrywki z 15 grudnia i wyniki testów launchera z 29 grudnia. Nie każda pozycja ma osobne zgłoszenie. Listę raportów zawiera [system śledzenia zgłoszeń](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue).
 

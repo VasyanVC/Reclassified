@@ -8,8 +8,7 @@
 
 <p align="center"><sub><a href="#boostyでの支援"><picture><img src="../../docs/marks/boosty.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;Boostyでの支援</a> · <a href="#pc-版の変更点">🛠️&nbsp;PC 版の変更点</a> · <a href="#現在利用できる機能">✅&nbsp;現在利用できる機能</a> · <a href="#互換性">🖥️&nbsp;互換性</a><br><a href="#開発ロードマップ">🗺️&nbsp;開発ロードマップ</a> · <a href="#はじめに">🚀&nbsp;はじめに</a> · <a href="#プロジェクト概要">ℹ️&nbsp;プロジェクト概要</a></sub></p>
 
-**バージョン 0.0.2 は開発中です。現在ダウンロードできる Windows x64 版の最新版は 0.0.1 です。**<br>
-🛠️ [ソースコードとビルド手順](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [ソースコードとビルド手順](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · ファイルとビルド手順</summary>
@@ -196,14 +195,14 @@ Reclassified のインストールフォルダーはデータを含めて丸ご�
 
 ## はじめに
 
-📦 **[ポータブル版 0.0.1](docs/Installation.md#初回起動)** · 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルにはランチャーは含まれていません。
+📦 **[ポータブル版 0.0.1](docs/Installation.md#初回起動)** · 書き込み可能なフォルダーにアーカイブをすべて展開し、<code>App</code> フォルダーと同じ階層にある <code>Reclassified.exe</code> を起動します。<a href="https://github.com/VasyanVC/Reclassified"><picture><img src="docs/../../../docs/marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> のソースコードの ZIP ファイルには実行可能なランチャーは含まれていません。
 
 🛠️ **クイックスタート** · [動作環境](docs/Installation.md#動作環境) · [ゲームファイル](docs/Installation.md#3-ゲームをインポートする) · [システムソフトウェア](docs/Installation.md#4-システムソフトウェアを設定する) · [シェーダーと起動](docs/Installation.md#5-ファイルを確認してプレイする) · [「プレイ」を選べない場合](SUPPORT.md#プレイを選べないのはなぜですか)
 
 ZIP には <picture><img src="../../docs/marks/dotnet.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;.NET、<picture><img src="../../docs/marks/microsoftedge.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;WebView2、<picture><img src="../../docs/marks/python.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Python、<picture><img src="../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip が同梱されており、個別のインストールは不要です。<picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows x64 と <picture><img src="../../docs/marks/vulkan.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vulkan 対応のドライバーが必要です。動作確認は一部の構成で行っています。
 ランチャーがお手持ちのゲームの地域とバージョンを判別し、対応するコンパイル済みの <a href="https://www.microsoft.com/windows/"><picture><img src="../../docs/windows-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Windows</a> 用実行ファイルを自動で選択します。お使いの PC でゲームのコードをコンパイルする必要はありません。 インポートが完了するまでお待ちください。案内が表示されたら、GPU 用のシェーダーを準備してからプレイを開始してください。
 
-<a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
+初回は <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> システムソフトウェア 3.74 をダウンロードするか、未変更の PUP ファイルを選択してください。0.0.2 の「3.74 フォルダー」は以前のインストールで展開済みのシステムソフトウェアを再利用する場合にのみ使います。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内のバージョンファイルと 2 個のモジュールを確認します。
 
 ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。 **0.0.2** · 親フォルダーの名前は自由です。サブフォルダーから `sce_sys/param.sfo` を探し、地域とバージョンを確認します。インポートの完了を確認したら、ゲームはライブラリに保存されています。起動に元のコピーは不要です。インストール先の外にある元のゲームファイルやゲームイメージは削除できます。再インストール用のバックアップは保管してください。直接起動では Data、RecompLauncher 経由では recompdata を含め、インストールフォルダー全体を保管してください。
 
@@ -227,7 +226,7 @@ ZIP には <picture><img src="../../docs/marks/dotnet.svg" width="17" height="17
 
 ## プロジェクト概要
 
-[<picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ はゲームのコードを実行前に変換します](docs/TECHNOLOGY.md#起動の流れ)。ランチャーはタイトル ID とゲームのバージョンに基づいてランタイムを選びます。メインブランチにはガイドと関連ツールを収録しています。リリースに添付した ZIP にはランチャーとコンパイル済みのゲームコードが含まれます。プレイには、お持ちのゲームのファイルと公式システムソフトウェアが必要です。<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は <picture><img src="../../docs/marks/activision.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Activision および <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から独立したプロジェクトです。
+[<picture><img src="../../docs/nativ-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Project Nativ はゲームのコードを実行前に変換します](docs/TECHNOLOGY.md#起動の流れ)。ランチャーはタイトル ID とゲームのバージョンに基づいてランタイムを選びます。メインブランチにはプロジェクトのソースコード、ガイド、ツールを収録しています。リリースに添付した ZIP にはランチャーとコンパイル済みのゲームコードが含まれます。プレイには、お持ちのゲームのファイルと公式システムソフトウェアが必要です。<picture><img src="../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified は <picture><img src="../../docs/marks/activision.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Activision および <picture><img src="../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony から独立したプロジェクトです。
 
 [仕組み](docs/TECHNOLOGY.md) · [クレジットとプロフィール](docs/Projects.md#クレジット) · [AI の使用](docs/AI.md) · [権利とライセンス](docs/Rights.md) · [自動化ツールのライセンス](docs/Rights.md#リポジトリのライセンス) · [セキュリティ](SECURITY.md)
 

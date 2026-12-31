@@ -1,5 +1,5 @@
 RECLASSIFIED  /  Informationen im Launcher
-Deutsche Ausgabe · Reclassified 0.0.1 · Windows x64  |  Version 0.0.2 ist in Entwicklung. Die neueste verfügbare Version für Windows x64 ist 0.0.1.
+Deutsche Ausgabe · Reclassified 0.0.1 · Windows x64  |  src · 0.0.2
 
 Alle Anleitungen · Information.md
 Entwicklungsplan · ROADMAP.md
@@ -223,8 +223,8 @@ Der Mehrspielermodus ist noch
 nicht verfügbar. Der Start
 ist für 2027 geplant.
 
-Wähle unter Assets auf GitHub Releases die Datei Reclassified-0.0.1-Windows-x64.zip. Die
-Archive unter Source code enthalten den Launcher nicht.
+Wähle unter Assets auf GitHub Releases die Datei Reclassified-0.0.1-Windows-x64.zip. Die Archive unter Source code enthalten
+den startbereiten Launcher nicht.
 
 Die geplanten Konfigurationen sind Testziele. Mindestanforderungen, Bildraten und
 Veröffentlichungstermine stehen noch nicht fest. Kaufe keine Hardware allein aufgrund dieser
@@ -346,12 +346,12 @@ EINSTIEG
 11  Erster Start und Anpassung
 
 Portable Version 0.0.1 Entpacke das gesamte Archiv in einen Ordner mit Schreibzugriff. Starte
-Reclassified.exe neben dem Ordner App. Die ZIP-Datei mit dem Quellcode auf GitHub enthält den
-Launcher nicht.
+Reclassified.exe neben dem Ordner App. Die ZIP-Datei mit dem Quellcode auf GitHub
+enthält den startbereiten Launcher nicht.
 
-Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen standardmäßig im
-Ordner Data. Schließe vor dem Umzug das Spiel und den Launcher. Kopiere den gesamten Ordner
-Reclassified und behalte das Original, bis du deinen Spielstand am neuen Ort überprüft hast.
+Profile, Spielstände, Einstellungen, Spielbibliothek und Shader-Cache liegen standardmäßig im Ordner Data. Schließe vor dem Umzug
+das Spiel und den Launcher. Kopiere den gesamten Ordner Reclassified und behalte das Original, bis du deinen Spielstand am
+neuen Ort überprüft hast. Beim Start über RecompLauncher liegen die Daten in recompdata. RecompLauncher verwaltet die Updates.
 
 1 · Profil erstellen Wähle beim ersten Start des Launchers oder beim Erstellen eines Profils
 einen Avatar und eine Menüsprache. Über das Stiftsymbol kannst du den Avatar ändern. Dein
@@ -433,11 +433,11 @@ Feldwebel — 500 ₽ · 6,50 USD · 6,10 EUR
 
 Soldat — 250 ₽ · 3,30 USD · 3,10 EUR
 
-Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis
-zum niedrigsten Rang. Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu
-springen. VasyanVC pflegt die Liste von Hand. Eine Zahlung führt nicht automatisch zu einem
-Eintrag. Alle können die Liste ansehen und herunterladen. Nur der Inhaber des Entwicklerkontos
-kann das Original bearbeiten.
+Die Ehrentafel zeigt zuerst einmalige Spenden in Rubel, dann die Abostufen vom höchsten bis zum niedrigsten Rang.
+Öffne die Tafel, um nach einem Namen zu suchen oder zu einer Stufe zu springen. VasyanVC pflegt die Liste von
+Hand. Eine Zahlung führt nicht automatisch zu einem Eintrag. Alle können die Liste ansehen und herunterladen.
+Nur der Inhaber des Entwicklerkontos kann das Original bearbeiten. Link und QR-Code unten auf der Unterstützertafel
+führen zum Boosty-Profil des Autors. Den Link für eine einmalige Spende findest du unter "Informationen".
 Monatsabo  ·  https://boosty.to/vasyanvc
 Einmalige Spende  ·  https://boosty.to/vasyanvc/donate
 
@@ -593,10 +593,10 @@ Herunterladen und Installieren von Systemsoftware / Shader
 Wähle unter „Spiel einrichten“ die Paketoption. Für ZIP-, 7z- und RAR-Archive enthält die
 portable Version 7-Zip. Eine PKG-Datei kannst du direkt auswählen.
 
-Importiere das Hauptspiel, das passende Update oder beides für dieselbe Region.
-Der Launcher findet PKG-Dateien und Ordner mit sce_sys/param.sfo. ZIP-, 7z- und RAR-Archive
-können bis zu zwei Ebenen ineinander verschachtelt sein. Pro Import gelten
-insgesamt 16 Archive, 50.000 Einträge und 8 GiB entpackte Daten als Obergrenzen.
+Importiere das Hauptspiel, das passende Update oder beides für dieselbe Region. Der Launcher findet PKG-Dateien
+und Ordner mit sce_sys/param.sfo. 0.0.1 · Entpacke verschachtelte Archive separat. Eine einzelne PKG-Datei muss
+nicht in ein Archiv gepackt werden. 0.0.2 · ZIP-, 7z- und RAR-Archive können bis zu zwei Ebenen ineinander
+verschachtelt sein. Pro Import gelten insgesamt 16 Archive, 50.000 Einträge und 8 GiB entpackte Daten als Obergrenzen.
 
 Manuelles Entpacken. Öffne dein eigenes Archiv in 7-Zip, wähle „Entpacken“ und gib einen
 separaten leeren Ordner an. Behalte die Ordnerstruktur bei. Wähle eine entpackte PKG-Datei im
@@ -624,10 +624,10 @@ Siehe auch · Datenbank / Spiel einrichten / ZIP, 7z, RAR und PKG importieren
 
 21  Herunterladen und Installieren von Systemsoftware
 
-Wähle für PS Vita 3.74 den Download zur automatischen Installation von Sony, eine unveränderte
-PUP-Datei oder einen vorbereiteten Systemordner für 3.74. Der Launcher prüft Größe und
-SHA-256-Prüfsumme der PUP-Datei oder drei erforderliche Dateien im Ordner. Andere Versionen
-werden noch nicht unterstützt.
+Lade bei der ersten Einrichtung die PS Vita-Systemsoftware 3.74 von Sony herunter
+oder wähle die unveränderte PUP-Datei. Nutze "Ordner 3.74" in 0.0.2 nur für bereits
+entpackte Systemsoftware aus einer früheren Installation. Der Launcher prüft
+Größe und SHA-256 der PUP-Datei oder die Versionsdatei und zwei Module im Ordner.
 
 So funktioniert der Download. Der Launcher ruft die Website des Anbieters auf und sucht dort
 nach dem Systemupdate. Die Verfügbarkeit hängt vom Anbieter ab. Adressen, regionale
@@ -1763,8 +1763,8 @@ im Browser. Die Website kann deine Netzwerkadresse und technische Kopfzeilen der
 empfangen. Für diesen Datenverkehr gelten die Richtlinien der Website. Diese Daten sind von
 der lokalen Kampfstatistik getrennt.
 
-Im Profilmenü siehst du die installierte Version von Reclassified. Unter GitHub Releases
-kannst du nach neuen Versionen suchen. Updates installierst du manuell.
+Direkter Start · Im Profilmenü siehst du die installierte Version von Reclassified. Unter GitHub Releases kannst du nach neuen Versionen
+suchen. Updates installierst du manuell. Beim Start über RecompLauncher liegen die Daten in recompdata. RecompLauncher verwaltet die Updates.
 
 Siehe auch · Zertifikate, digitale Signaturen und Dateiprüfung / Veröffentlichung /
 Freiwillige Unterstützung des Autors / Projektpflege und Updates
@@ -2087,8 +2087,8 @@ Drittanbietern
 79  Veröffentlichungen, Quellcode und Launcher von Drittanbietern
 
 Datei auswählen. Wähle unter Assets auf GitHub Releases die Datei
-Reclassified-0.0.1-Windows-x64.zip. Die Archive unter Source code enthalten den Launcher
-nicht. Ein Eintrag auf GitHub allein belegt weder die Herkunft noch das Recht zur Weitergabe.
+Reclassified-0.0.1-Windows-x64.zip. Die Archive unter Source code enthalten
+den startbereiten Launcher nicht. Ein Eintrag auf GitHub allein belegt weder die Herkunft noch das Recht zur Weitergabe.
 
 Überprüfen eines Downloads. Vergleiche den SHA-256-Prüfwert der heruntergeladenen Datei mit
 dem Wert aus einer vertrauenswürdigen, vom Spiegelserver unabhängigen Quelle, etwa den

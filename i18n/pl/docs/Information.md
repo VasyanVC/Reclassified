@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#pierwsze-kroki"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Wszystkie poradniki</a> › ℹ️&nbsp;Informacje</sub></p>
 
-**Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
-🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Pliki i etapy kompilacji</summary>
@@ -90,7 +89,7 @@ Na ekranie głównym otwórz „Informacje”. Poniższe dziesięć sekcji ma t�
 | [Przygotowanie gry i sprawdzanie wersji](Installation.md#przygotowanie-gry-i-sprawdzanie-wersji) | Wybieraj, importuj i zmieniaj wydania gry bez łączenia plików z różnych regionów. |
 | [Import plików ZIP, <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7z, <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR i PKG](Installation.md#import-plików-zip-7z-rar-i-pkg) | Wybierz folder lub pakiet i sprawdź, jak postępować z zagnieżdżonymi archiwami. |
 | [Ograniczenia importu i pliki tymczasowe](Installation.md#ograniczenia-importu-i-pliki-tymczasowe) | Sprawdź limit liczby wpisów w archiwum, miejsce na pliki tymczasowe i limit czasu rozpakowywania. |
-| [Pobieranie i instalowanie oprogramowania systemowego](Installation.md#pobieranie-i-instalowanie-oprogramowania-systemowego) | Wybierz „Pobierz” lub sprawdź lokalny plik PUP w trybie offline. Ta wersja obsługuje tylko 3.74. |
+| [Pobieranie i instalowanie oprogramowania systemowego](Installation.md#pobieranie-i-instalowanie-oprogramowania-systemowego) | Przy pierwszej instalacji pobierz oprogramowanie systemowe PS Vita 3.74 ze strony Sony lub wybierz oryginalny plik PUP. W wersji 0.0.2 użyj opcji "Folder 3.74" tylko wtedy, gdy masz rozpakowane pliki z poprzedniej instalacji. |
 | [Język launchera, język gry i region](Installation.md#język-launchera-język-gry-i-region) | Zmień język menu niezależnie od dostępnych języków dialogów. |
 | [Miejsce na dysku, pliki robocze i kopie zapasowe](Installation.md#miejsce-na-dysku-pliki-robocze-i-kopie-zapasowe) | Przed przeniesieniem plików lub utworzeniem kopii zapasowej znajdź je w sekcji „Baza danych”. |
 | [Shadery, pamięć podręczna i gotowość do uruchomienia gry](TECHNOLOGY.md#shadery-pamięć-podręczna-i-gotowość-do-uruchomienia-gry) | Po przygotowaniu gry sprawdź wskaźnik gotowości do uruchomienia. |

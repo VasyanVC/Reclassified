@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../../i18n/it/README.md">🏠&nbsp;Progetto</a> · <a href="#indice">📑&nbsp;Indice</a> · <a href="../../i18n/it/docs/ROADMAP.md#ordine-di-sviluppo-per-piattaforma">🗺️&nbsp;Piano di sviluppo</a> · <a href="../../i18n/it/docs/README.md">🧭&nbsp;Tutte le guide</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../src/BUILD.txt) · [GPL-3.0-only](../../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · File e istruzioni di compilazione</summary>
@@ -182,7 +181,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 <p>Il multigiocatore non è ancora disponibile. Il lancio è previsto per il 2027.</p>
 
-<p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher.</p>
+<p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher pronto all’uso.</p>
 
 <p>Le configurazioni indicate per le versioni future sono proposte per i test. I requisiti minimi, gli FPS e le date di uscita restano da confermare. Evita di acquistare hardware basandoti solo su queste stime.</p>
 
@@ -272,9 +271,9 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 ### Primo avvio e personalizzazione
 
-<p><strong>Versione portatile 0.0.1</strong> Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher.</p>
+<p><strong>Versione portatile 0.0.1</strong> Estrai l’intero archivio in una cartella con permessi di scrittura. Avvia <code>Reclassified.exe</code> accanto alla cartella <code>App</code>. Il file ZIP del codice sorgente su <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non contiene il launcher pronto all’uso.</p>
 
-<p>Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione.</p>
+<p>Per impostazione predefinita, la cartella <code>Data</code> contiene profili, salvataggi, impostazioni, libreria e cache degli shader. Chiudi il gioco e il launcher prima del trasferimento. Copia l’intera cartella Reclassified e conserva l’originale finché non hai verificato i progressi nella nuova posizione. Con l’avvio tramite RecompLauncher i dati sono in recompdata e gli aggiornamenti sono gestiti da RecompLauncher.</p>
 
 <p><strong>1 · Crea profilo</strong> Al primo avvio del launcher o quando crei un profilo, scegli un avatar e la lingua del menu. Seleziona l’icona della matita per cambiare avatar. Il nome giocatore deve contenere da 10 a 24 caratteri senza spazi. Includi almeno una lettera maiuscola, una cifra e un simbolo. Sono ammessi solo lettere (A–Z, a–z), cifre (0–9) e questi simboli (! ? . _ -). Scegli un nome giocatore disponibile. Quando verifica la disponibilità del nome, il launcher non distingue tra maiuscole e minuscole.</p>
 
@@ -322,7 +321,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 <p><strong>Soldato</strong> — 250 ₽ · 3,30 USD · 3,10 EUR</p>
 
-<p>La bacheca dei sostenitori mostra prima le <a href="https://boosty.to/vasyanvc/donate">donazioni singole</a> in rubli, poi i livelli di abbonamento in ordine decrescente. Espandi la bacheca per cercare un nome o passare a un livello. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> aggiorna l’elenco manualmente. Il pagamento non aggiunge il tuo nome in automatico. Chiunque può consultare e scaricare l’elenco. Solo il titolare dell’account dello sviluppatore può modificare l’originale.</p>
+<p>La bacheca dei sostenitori mostra prima le <a href="https://boosty.to/vasyanvc/donate">donazioni singole</a> in rubli, poi i livelli di abbonamento in ordine decrescente. Espandi la bacheca per cercare un nome o passare a un livello. <a href="https://github.com/VasyanVC"><picture><img src="../author-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;VasyanVC</a> aggiorna l’elenco manualmente. Il pagamento non aggiunge il tuo nome in automatico. Chiunque può consultare e scaricare l’elenco. Solo il titolare dell’account dello sviluppatore può modificare l’originale. Il link e il codice QR in fondo alla bacheca dei sostenitori aprono il profilo Boosty dell’autore. Il link per una donazione singola si trova in "Informazioni".</p>
 
 <p>L’elenco è pubblico. Scegli un nickname che vuoi condividere. Non pubblicare ricevute o dati di pagamento. Consulta i prezzi aggiornati su <a href="https://boosty.to/vasyanvc"><picture><img src="../marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty</a>.</p>
 
@@ -400,7 +399,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 <p>In «Configura gioco» scegli l’opzione per i pacchetti. La versione portatile include <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> per gli archivi ZIP, 7z e RAR. Puoi selezionare direttamente un file PKG.</p>
 
-<p>Importa il gioco base, il relativo aggiornamento o entrambi per la stessa regione. Il launcher cerca i file PKG e le cartelle che contengono sce_sys/param.sfo. Gli archivi ZIP, 7z e RAR possono essere annidati fino a due livelli. Ogni importazione è limitata a 16 archivi, 50.000 voci e 8 GiB di dati estratti in totale.</p>
+<p>Importa il gioco base, il relativo aggiornamento o entrambi per la stessa regione. Il launcher cerca i file PKG e le cartelle che contengono sce_sys/param.sfo. 0.0.1 · Estrai separatamente gli archivi annidati. Un PKG singolo non richiede un archivio. 0.0.2 · Gli archivi ZIP, 7z e RAR possono essere annidati fino a due livelli. Ogni importazione è limitata a 16 archivi, 50.000 voci e 8 GiB di dati estratti in totale.</p>
 
 <p>Estrazione manuale. Apri il tuo archivio in <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, scegli «Estrai» e seleziona una cartella vuota separata. Mantieni la struttura delle cartelle. Se ottieni un file PKG, selezionalo nel launcher. Se il gioco è già estratto, scegli la cartella che contiene direttamente sce_sys. Evita di unire cartelle di edizioni diverse.</p>
 
@@ -418,7 +417,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 ### Download e installazione del software di sistema
 
-<p>Per installare automaticamente il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, scegli l’opzione di download. Puoi anche selezionare un file PUP originale o una cartella di sistema 3.74 già preparata. Il launcher verifica le dimensioni e l’hash SHA-256 del PUP oppure i tre file richiesti nella cartella. Le altre versioni non sono ancora supportate.</p>
+<p>Alla prima installazione, scarica il software di sistema <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 dal sito di <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> o seleziona il file PUP originale. Nella versione 0.0.2, usa "Cartella 3.74" solo per riutilizzare i file già estratti da una precedente installazione. Il launcher verifica le dimensioni e l’hash SHA-256 del PUP oppure il file della versione e due moduli nella cartella.</p>
 
 <p>Come funziona il pulsante «Scarica». Il launcher consulta la pagina del fornitore per individuare l’aggiornamento di sistema. La disponibilità dipende dal fornitore. Gli indirizzi, la disponibilità nelle singole regioni e le condizioni possono cambiare. Se il download non riesce, puoi selezionare un file compatibile che hai già ottenuto legalmente.</p>
 
@@ -1102,7 +1101,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 <p>Servizi di terze parti. Le guide esterne e le pagine del progetto si aprono nel browser su tua richiesta. Il sito può ricevere il tuo indirizzo di rete e le intestazioni tecniche della richiesta. A questo traffico si applicano le regole del sito. Questi dati sono distinti dalle statistiche di combattimento locali.</p>
 
-<p>Il menu del profilo mostra la versione installata di <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Controlla su <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> se è disponibile una nuova versione. Gli aggiornamenti si installano manualmente.</p>
+<p>Avvio diretto · Il menu del profilo mostra la versione installata di <a href="https://github.com/VasyanVC/Reclassified"><picture><img src="../marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a>. Controlla su <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> se è disponibile una nuova versione. Gli aggiornamenti si installano manualmente. Con l’avvio tramite RecompLauncher i dati sono in recompdata e gli aggiornamenti sono gestiti da RecompLauncher.</p>
 
 <sub>Argomenti correlati · <a href="#certificati-firme-digitali-e-verifica-dei-file">Certificati, firme digitali e verifica dei file</a> · <a href="#pubblicazione-al-di-fuori-di-github">Distribuzione</a> · <a href="#sostegno-volontario-allautore">Sostegno volontario all’autore</a> · <a href="#manutenzione-e-aggiornamenti-del-progetto">Manutenzione e aggiornamenti del progetto</a></sub>
 
@@ -1274,7 +1273,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 ### Versioni pubblicate, codice sorgente e launcher di terze parti
 
-<p><strong>Scegliere un file.</strong> In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher. La presenza su <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non dimostra di per sé la provenienza né il diritto di ridistribuzione.</p>
+<p><strong>Scegliere un file.</strong> In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, scegli <code>Reclassified-0.0.1-Windows-x64.zip</code> nella sezione Assets. Gli archivi Source code non contengono il launcher pronto all’uso. La presenza su <a href="https://github.com/"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> non dimostra di per sé la provenienza né il diritto di ridistribuzione.</p>
 
 <p>Verifica di un download. Confronta l’hash <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final">SHA-256</a> del file scaricato con un riferimento attendibile indipendente dal sito mirror, come le note di rilascio dell’autore. Se la versione è immutabile e supporta la <a href="https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/verify-release-integrity">verifica dei rilasci di GitHub</a>, segui la procedura indicata nel link. La corrispondenza degli hash conferma l’identità del file, ma non la sua sicurezza o il suo stato giuridico.</p>
 

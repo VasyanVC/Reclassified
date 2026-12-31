@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primi-passi"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Tutte le guide</a> › <a href="README.md#risoluzione-dei-problemi">🛟 Risoluzione dei problemi</a></sub></p>
 
-**La versione 0.0.2 è in fase di sviluppo. L’ultima versione disponibile per Windows x64 è la 0.0.1.**<br>
-🛠️ [Codice sorgente e compilazione](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Codice sorgente e compilazione](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Argomenti correlati nel launcher</strong></summary>
@@ -23,7 +22,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 ## Limiti noti e test mancanti
 
-[Compatibilità del software di sistema](Installation.md#4-configura-il-software-di-sistema) · Usa il PUP ufficiale di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony senza modifiche. L’obiettivo è supportare la versione 3.74 e successive. Questa build accetta solo la 3.74.
+[Compatibilità del software di sistema](Installation.md#4-configura-il-software-di-sistema) · Scarica il software di sistema dal sito di <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o seleziona il PUP originale. L’obiettivo è supportare la versione 3.74 e successive. Al momento è accettata solo la 3.74. Nella versione 0.0.2, usa "Cartella 3.74" solo per i file già estratti da una precedente installazione.
 
 Questa tabella raccoglie i limiti attuali, le funzioni previste e le prove ancora da effettuare. La [cronologia dei test](../CHANGELOG.md#risultati-dei-test) distingue i risultati in gioco del 15 dicembre dalle verifiche del launcher del 29 dicembre. Alcune voci non hanno una segnalazione corrispondente. Consulta l’[elenco delle segnalazioni](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue).
 

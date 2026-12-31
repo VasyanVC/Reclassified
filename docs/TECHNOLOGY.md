@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#project-reference">🧩 Project reference</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../src/BUILD.txt) · [GPL-3.0-only](../LICENSE)
 
 <details>
 <summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
@@ -67,7 +66,7 @@ The launcher checks the region and version of your copy and automatically select
 
 ## Launch diagram
 
-The launcher identifies the build it needs from the title ID and game version. The [system software target](Installation.md#4-set-up-system-software) is 3.74 or later. Each release needs a verified original <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony file. This build accepts <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony’s unmodified PUP for version 3.74 only. The launcher prepares the graphics pipelines on your PC.
+The launcher identifies the build it needs from the title ID and game version. [PS Vita 3.74](Installation.md#4-set-up-system-software) · Use an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP or download the system software from Sony. The target is 3.74 or later. This build accepts 3.74 only. In 0.0.2, use "3.74 folder" only for system files extracted by a previous installation. The launcher prepares the graphics pipelines on your PC.
 
 ```mermaid
 flowchart TD
@@ -159,7 +158,7 @@ A successful build shows that the toolchain can translate and compile the code. 
 | Play offline | The active profile stores settings, saves and local records on the PC. |
 | Refresh the [supporter board](Projects.md#supporter-board) | The launcher reads a public JSON file from <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub without signing in. It keeps the last valid list locally. |
 | Download system software | Downloading from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> requires internet access. You can verify an original PUP or a prepared 3.74 folder offline. |
-| Check for updates | This build reads the installed version locally. With an update repository configured, the launcher can check <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub for the latest public release. The download button opens the release in your browser. |
+| Check for updates | This build reads the installed version locally. With an update repository configured, the launcher can check <picture><img src="marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub for the latest public release. The download button opens the release in your browser. When launched through RecompLauncher, the launcher uses recompdata and RecompLauncher manages updates. |
 | Open an external guide | The system browser connects to the selected site. |
 | Export a profile | The launcher writes an unencrypted ZIP to the chosen destination. |
 

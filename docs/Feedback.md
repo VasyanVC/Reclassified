@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#start-here"><picture><img src="marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;All guides</a> › <a href="README.md#troubleshooting">🛟 Troubleshooting</a></sub></p>
 
-**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
-🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Source and build instructions](../src/BUILD.txt) · [GPL-3.0-only](../LICENSE)
 
 <details>
 <summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>
@@ -23,7 +22,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## Known limits and test gaps
 
-[System software compatibility](Installation.md#4-set-up-system-software) · Use the unmodified official <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP. The target is 3.74 or later. This build accepts 3.74 only.
+[System software compatibility](Installation.md#4-set-up-system-software) · Use an unmodified <picture><img src="marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony PUP or download the system software from Sony. The target is 3.74 or later. This build accepts 3.74 only. In 0.0.2, use "3.74 folder" only for system files extracted by a previous installation.
 
 This table covers current limitations, planned features, and gaps in testing. The [test history](../CHANGELOG.md#test-results) distinguishes the December 15 gameplay results from the December 29 launcher checks. Some entries have no corresponding issue. See the [issue tracker](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue) for reports.
 

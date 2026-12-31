@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › <a href="README.md#solución-de-problemas">🛟 Solución de problemas</a></sub></p>
 
-**La versión 0.0.2 está en desarrollo. La última versión disponible para Windows x64 es la 0.0.1.**<br>
-🛠️ [Código fuente y compilación](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Código fuente y compilación](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Temas relacionados del lanzador</strong></summary>
@@ -23,7 +22,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Límites conocidos y pruebas pendientes
 
-[Compatibilidad con el software del sistema](Installation.md#4-configura-el-software-del-sistema) · Usa el archivo PUP oficial de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony sin modificar. El objetivo es admitir la versión 3.74 o posterior. Esta compilación solo acepta la 3.74.
+[Compatibilidad con el software del sistema](Installation.md#4-configura-el-software-del-sistema) · Descarga el software del sistema de <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony o selecciona el PUP original. El objetivo es admitir 3.74 y versiones posteriores. Por ahora solo se admite la versión 3.74. En la versión 0.0.2, usa "Carpeta 3.74" solo para los archivos extraídos de una instalación anterior.
 
 Esta tabla recoge las limitaciones actuales, las funciones previstas y las pruebas pendientes. El [historial de pruebas](../CHANGELOG.md#resultados-de-las-pruebas) distingue los resultados de las partidas del 15 de diciembre de las comprobaciones del lanzador del 29 de diciembre. Algunas entradas no tienen una incidencia asociada. Consulta los informes en el [registro de incidencias](https://github.com/VasyanVC/Reclassified/issues?q=is%3Aissue).
 

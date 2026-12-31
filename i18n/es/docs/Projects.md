@@ -4,8 +4,7 @@
 
 <p align="center"><sub><a href="../README.md#primeros-pasos"><picture><img src="../../../docs/marks/reclassified.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Reclassified</a> › <a href="README.md">🧭&nbsp;Todas las guías</a> › <a href="README.md#documentación-de-referencia-del-proyecto">🧩 Documentación de referencia del proyecto</a></sub></p>
 
-**La versión 0.0.2 está en desarrollo. La última versión disponible para Windows x64 es la 0.0.1.**<br>
-🛠️ [Código fuente y compilación](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
+📦 [Windows x64 · 0.0.1](https://github.com/VasyanVC/Reclassified/releases) · [src · 0.0.2](https://github.com/VasyanVC/Reclassified/tree/main/src) · [Código fuente y compilación](../../../src/BUILD.txt) · [GPL-3.0-only](../../../LICENSE)
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Temas relacionados del lanzador</strong></summary>
@@ -212,7 +211,7 @@ Los tres primeros enlaces muestran los cambios de la documentación de este repo
 
 ## Panel de colaboradores
 
-La pantalla de inicio muestra una vista previa. Cuando haya nombres, amplía la lista para buscar un apodo o ir a un grupo. Si la ventana es compacta, abre el panel de colaboradores. Puedes ampliar el código QR de <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Si hay una actualización pendiente, cierra el código ampliado y el panel desplegado para verla.
+La pantalla de inicio muestra una vista previa. Cuando haya nombres, amplía la lista para buscar un apodo o ir a un grupo. Si la ventana es compacta, abre el panel de colaboradores. Puedes ampliar el código QR de <picture><img src="../../../docs/marks/boosty.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Boosty. Si hay una actualización pendiente, cierra el código ampliado y el panel desplegado para verla. El enlace y el código QR al pie del panel de colaboradores llevan al perfil del autor en Boosty. El enlace para una donación puntual está en "Información".
 
 ### Apoyo en Boosty
 
