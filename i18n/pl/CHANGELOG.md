@@ -9,6 +9,10 @@
 
 ## 0.0.2 · RecompLauncher · Pliki i etapy kompilacji
 
+- 📂 W wersji 0.0.2 w ustawieniach gry wybierz opcję Folder i wskaż folder nadrzędny jednego wydania. Program odczyta pliki `sce_sys/param.sfo` z podfolderów, aby rozpoznać grę, aktualizację, region i wersje. Do uruchomienia wersji 1.00 wystarczy gra podstawowa.
+- 📦 Archiwa ZIP, 7z i RAR mogą być zagnieżdżone na dwóch poziomach. Jeden import obejmuje maksymalnie 16 archiwów, 50 000 wpisów i łącznie 8 GiB danych po rozpakowaniu. Po pomyślnej weryfikacji gra uruchamia się z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
+- 🌐 Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.
+
 W testach lokalnych z parametrami SDK sprawdzono wybór wszystkich czterech regionów, obsługę błędnych danych, rozdzielenie profili i uruchomienie PCSB00232 z aktualizacją 1.02. Nie sprawdzono instalacji z katalogu.
 
 W wersji 0.0.2 dodaj rozpakowany folder Reclassified do programu [RecompLauncher](https://recomplauncher.com/sdk) za pomocą opcji Developer tools → Add a build. Wybierz folder gry oraz opcjonalnie aktualizację 1.02 z tego samego regionu i oficjalne oprogramowanie systemu PS Vita 3.74. W ustawieniach instalacji gry wybierz RecompLauncher i potwierdź wybór. Przygotuj shadery i wybierz opcję Graj.

@@ -46,7 +46,7 @@ Am 31. Dezember 2026 erschien mit <a href="https://github.com/VasyanVC/Reclassif
 
 ## Mehrspielermodus
 
-🌐 Der Mehrspielermodus ist derzeit nicht verfügbar. Er könnte während der Arbeiten an <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android und Mods oder in der Phase für <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. Die <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version unterstützt derzeit lokales Spielen. Online-Modi und Dienste zur Spielersuche sind noch nicht bestätigt.
+🌐 **Der Mehrspielermodus ist noch nicht verfügbar. Der Start ist für 2027 geplant.** Die <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows-Version unterstützt derzeit lokales Spielen. Online-Modi und Dienste zur Spielersuche sind noch nicht bestätigt.
 
 Dieser Plan enthält keine Zusage, die ursprünglichen Server, die <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Anmeldung oder die Trophäensynchronisierung wiederherzustellen. [Aktueller Netzwerkzugriff](TECHNOLOGY.md#lokale-daten-und-netzwerkzugriff) · [Offline-Training](Profiles.md#offline-training-und-lokale-ergebnisse)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Originale Nintendo Switch"]
     S -.-> U["Wii U · Offen"]
-    P -.-> MP["Möglicher Start des Mehrspielermodus · kein Termin"]
-    M -.-> MP
+    W -.-> MP["Der Mehrspielermodus ist für 2027 geplant."]
+
 ```
 
 **In jeder Phase** optimieren wir weiter die Leistung, verbessern die Stabilität und überarbeiten den Launcher und seine Benutzeroberfläche.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | Originale <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Speicher, Grafik und Steuerung auf der Konsole prüfen. |
 | Mögliche spätere Portierung | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Arbeiten daran sind nicht eingeplant. |
 
-Die gestrichelten Linien zeigen zwei mögliche Zeiträume für den Start des [Mehrspielermodus](#mehrspielermodus) und die noch offene Konsolenportierung. Sie geben keine Veröffentlichungstermine an.
+🌐 [Der Mehrspielermodus ist für 2027 geplant.](#mehrspielermodus)
 
 ### Was wir in jeder Phase testen
 

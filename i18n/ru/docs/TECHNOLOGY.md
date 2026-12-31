@@ -215,7 +215,7 @@ flowchart TD
 
 #### Что изменилось по сравнению с PlayStation Vita
 
-<p><strong>Оригинал.</strong> На <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер на ПК запланирован и пока недоступен.</p>
+<p><strong>Оригинал.</strong> На <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер пока недоступен. Релиз запланирован на 2027 год.</p>
 
 <p><strong>Лаунчер.</strong> Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник. Выберите один из 27 аватаров и следите за временем в игре. Профиль вместе с настройками и прогрессом можно перенести в ZIP-архиве. Для первого профиля уже настроены экран, графика, звук, управление и HUD.</p>
 
@@ -258,7 +258,7 @@ flowchart TD
 
 [<picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) вышла на <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita в 2012 году. Короткие миссии рассчитаны на игру в портативном режиме. В разделе **«Операции»** десять миссий, в разделе **«Испытания на время»** — пять заданий на скорость, а в режиме **«Противники»** нужно как можно дольше сдерживать волны врагов. В оригинале был и мультиплеер.
 
-Текущая сборка поддерживает локальную игру. Запуск [мультиплеера](ROADMAP.md#мультиплеер) возможен на одном из двух этапов разработки. Дата пока не определена. Сейчас проект не подключается к официальным серверам игры, не входит в сетевую учётную запись и не синхронизирует трофеи <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. Подробнее о [режимах оригинальной игры](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) и [списке трофеев PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
+Текущая сборка поддерживает локальную игру. [Релиз мультиплеера запланирован на 2027 год.](ROADMAP.md#мультиплеер) Сейчас проект не подключается к официальным серверам игры, не входит в сетевую учётную запись и не синхронизирует трофеи <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. Подробнее о [режимах оригинальной игры](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) и [списке трофеев PS <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
 
 ## Справка лаунчера
 

@@ -76,7 +76,7 @@ Je mets à jour manuellement la [liste publique des soutiens](https://gist.githu
 
 ## Nouveautés sur PC
 
-Sur [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified), vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le multijoueur est prévu, mais reste indisponible sur PC.
+Sur [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified), vous utilisez les deux sticks, l’écran tactile et le pavé tactile arrière. Le portage sur PC conserve les missions et les conditions d’obtention des trophées d’origine. Le mode multijoueur est indisponible pour le moment. Son lancement est prévu pour 2027.
 
 ### Lanceur et préparation du jeu
 
@@ -129,7 +129,7 @@ Le développeur indique avoir obtenu les résultats suivants avec la version act
 | ✅ **[Entraînement et codes de triche](../../docs/guide/fr.md#codes-de-triche-entraînement-et-modification-de-la-progression)** | La version 1.02 propose huit modificateurs de combat. Des tests distincts ont confirmé [sept des huit effets](docs/Feedback.md#limites-connues-et-points-restant-à-tester). La protection des alliés reste à vérifier en combat. |
 | ✅ **[Profils et trophées](docs/Profiles.md#trophées-locaux)** | Chaque profil conserve ses propres sauvegardes et réglages ainsi que l’historique local des trophées obtenus. |
 
-🌐 Le [mode multijoueur](docs/ROADMAP.md#multijoueur) pourrait devenir disponible pendant la phase commune à <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android ou pendant celle consacrée à <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aucune date n’est fixée. La synchronisation des trophées <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation et les services en ligne officiels sont indisponibles.
+🌐 [Le mode multijoueur est prévu pour 2027.](docs/ROADMAP.md#multijoueur) La synchronisation des trophées <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation et les services en ligne officiels sont indisponibles.
 
 <strong>Signaler un problème.</strong> Choisissez le formulaire adapté sur <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Indiquez la version du lanceur, l’identifiant du titre, la version du jeu et les étapes pour reproduire le problème. Si le formulaire autorise les extraits de journal, ne joignez que les lignes pertinentes, sans données personnelles.
 
@@ -203,7 +203,7 @@ Le lanceur détecte la région et la version de votre exemplaire du jeu et séle
 
 Pour la <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a>, choisissez le téléchargement depuis le site de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> pour installer automatiquement la version 3.74, sélectionnez un fichier PUP d’origine ou indiquez un dossier système 3.74 déjà préparé. Le lanceur vérifie la taille et l’empreinte SHA-256 du PUP ou les trois fichiers requis dans le dossier. Les autres versions ne sont pas encore prises en charge.
 
-Pour importer le jeu et sa mise à jour ensemble, sélectionnez le dossier contenant <code>app0</code> et <code>patch0</code>. Les deux doivent avoir le même identifiant de jeu (Title ID). Pour la version 1.00, <code>app0</code> suffit. L’entraînement nécessite la mise à jour 1.02.
+Pour importer le jeu et sa mise à jour ensemble, sélectionnez le dossier contenant <code>app0</code> et <code>patch0</code>. Les deux doivent avoir le même identifiant de jeu (Title ID). Pour la version 1.00, <code>app0</code> suffit. L’entraînement nécessite la mise à jour 1.02. **0.0.2** · Les dossiers parents peuvent porter n’importe quel nom. Le lanceur recherche `sce_sys/param.sfo` dans les sous-dossiers et vérifie la région et la version. Une fois la vérification terminée avec succès, le jeu démarre depuis la bibliothèque locale. Vous pouvez supprimer le doublon externe du dossier ou de l’archive d’origine. Conservez tout le dossier Reclassified et une sauvegarde pour la réinstallation.
 
 ### Configuration initiale en neuf étapes
 

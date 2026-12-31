@@ -156,7 +156,7 @@ if [title.split()[0] for title, status in tasks if status == 'Planned'] != plann
 diagram = roadmap.partition('## Platform sequence')[2].partition('```mermaid')[2].partition('```')[0]
 edges = re.findall(r'^    (\w+)(?:\[.*?\])? (-->|-\.->) (\w+)', diagram, re.M)
 if edges != [('W', '-->', 'P'), ('P', '-->', 'M'), ('M', '-->', 'S'),
-             ('S', '-.->', 'U'), ('P', '-.->', 'MP'), ('M', '-.->', 'MP')]:
+             ('S', '-.->', 'U'), ('W', '-.->', 'MP')]:
     errors.append(('Platform order', 'check the roadmap diagram and tentative branch'))
 for platform, (status, phrase, task) in platforms.items():
     row = overview.get(platform, [])
@@ -171,13 +171,13 @@ if '**Tentative** · Wii U' not in roadmap.partition('## Possible Wii U port')[2
 
 # Keep the current build, planned work and possible launch windows distinct.
 for page, terms in {
-    'README.md': ['alongside Linux and mods', 'Vita Sync', 'Linux and Android phase or the macOS phase'],
+    'README.md': ['alongside Linux and mods', 'Vita Sync', 'Multiplayer is planned for 2027.'],
     'docs/Installation.md': ['alongside Android and mods', 'integration', 'Vita Sync', 'Native Sync'],
     'docs/Profiles.md': ['new campaign modes', 'improved cutscenes', 'alongside the Linux and Android ports'],
     'docs/ROADMAP.md': ['Linux x86-64 + Android + mods', 'Apple Silicon + Vita Sync',
                         'At every stage', 'improving stability', 'launcher and its interface',
-                        'during work on Linux, Android and mods, or during the macOS phase'],
-    'SUPPORT.md': ['Linux and Android ports and mods, or during the macOS phase'],
+                        'Launch is planned for 2027.'],
+    'SUPPORT.md': ['Launch is planned for 2027.'],
 }.items():
     content = without_marks(docs[root / page])
     for term in terms:
@@ -187,8 +187,11 @@ for path, text in docs.items():
     plain = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', without_marks(text))
     if re.search(r'Android (?:is )?(?:planned )?after (?:the )?Linux|Linux(?: first)?, followed by Android', plain, re.I):
         errors.append((path.name, 'Linux and Android share a phase'))
-    if re.search(r'multiplayer[^\n]{0,180}\b2027\b|\b2027\b[^\n]{0,100}multiplayer', plain, re.I):
-        errors.append((path.name, 'review superseded multiplayer date'))
+    if re.search(r'multiplayer[^\n]{0,180}(?:macOS phase|two development phases)', plain, re.I):
+        errors.append((path.name, 'remove the obsolete phase-based multiplayer plan'))
+    if path.name == 'ROADMAP.md' and (re.search(r'(?m)^ +[PM] -\.-> MP', text) or
+                                      not re.search(r'(?m)^ +W -\.-> MP.*2027', text)):
+        errors.append((path.name, 'check the separate multiplayer milestone'))
 
 # Keep the guide index reachable in both directions, including generated checklists.
 index = root / 'docs/README.md'
@@ -252,12 +255,12 @@ if [' '.join(t.split()) for t in topics] != headings:
     errors.append(('Information.txt', 'check the topic order against Information.md'))
 plain_reader = ' '.join(reader.split())
 for phrase in ['Linux x86‑64 and Android ports', 'We plan to integrate Vita Sync while developing the macOS port.',
-               'new campaign modes and improved cutscenes', 'or during the macOS phase',
+               'new campaign modes and improved cutscenes', 'Launch is planned for 2027.',
                'Multiplayer is currently unavailable', 'A Wii U port is a possibility']:
     if phrase not in plain_reader:
         errors.append(('Information.txt', 'review the plan', phrase))
-if re.search(r'\b2027\b', plain_reader):
-    errors.append(('Information.txt', 'review the superseded release window'))
+if 'app/PCSB00232' not in plain_reader or 'patch/PCSB00232' not in plain_reader:
+    errors.append(('Information.txt', 'check the folder import example'))
 
 # The guide index links each chapter to all eight translations.
 languages = ('ru', 'en', 'de', 'fr', 'es', 'it', 'pl', 'ja')
@@ -355,8 +358,8 @@ for article in articles:
             localized_links = sorted(re.findall(r'(?:\]\(|href=")(https://[^")]+)', text))
             if not set(original_links) <= set(localized_links):
                 errors.append((code, str(article), 'different external links'))
-            if re.search(r'(?<!\d)2027(?!\d)', text):
-                errors.append((code, str(article), 'review the superseded release window'))
+            if text.count('2027') != original.count('2027'):
+                errors.append((code, str(article), 'review the multiplayer plan'))
             for pattern in [r'PCS[BGE]\d{5}', r'(?<![\d.])(?:1\.00|1\.02|3\.74)(?!\d)']:
                 if not set(re.findall(pattern, original)) <= set(re.findall(pattern, text)):
                     errors.append((code, str(article), 'check editions and versions'))
@@ -460,8 +463,8 @@ for code in languages:
                 expected_refs.append((lang.upper(), lang + '.md#' + slug(titles[i])))
     if len(chapter_refs) != 80 or chapter_refs != expected_refs:
         errors.append((page.name, 'check all ten chapters in all eight languages'))
-    if re.search(r'\b2027\b', text):
-        errors.append((page.name, 'check for a superseded date'))
+    if len(re.findall(r'(?<!\d)2027(?!\d)', text)) < 3 or 'app/PCSB00232' not in text or 'patch/PCSB00232' not in text:
+        errors.append((page.name, 'review the multiplayer plan and game folder examples'))
     if code == 'en':
         for paragraph in re.findall(r'^<p>(.*?)</p>$', text, re.M):
             if paragraph.startswith('<strong>'):  # Search hints and shortcut menus

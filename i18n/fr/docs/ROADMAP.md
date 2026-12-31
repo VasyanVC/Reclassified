@@ -46,7 +46,7 @@ La première version de <a href="https://github.com/VasyanVC/Reclassified"><pict
 
 ## Multijoueur
 
-🌐 Le mode multijoueur est actuellement indisponible. Il pourrait être lancé pendant les travaux sur <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android et les mods ou durant la phase <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aucune date n’est fixée. La version <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows permet actuellement de jouer en local. Les modes en ligne et les services de mise en relation des joueurs restent à confirmer.
+🌐 **Le mode multijoueur est indisponible pour le moment. Son lancement est prévu pour 2027.** La version <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows permet actuellement de jouer en local. Les modes en ligne et les services de mise en relation des joueurs restent à confirmer.
 
 Ce plan ne garantit pas le rétablissement des serveurs d’origine, de la connexion à <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ou de la synchronisation des trophées. [Accès actuel au réseau](TECHNOLOGY.md#données-locales-et-accès-au-réseau) · [Entraînement hors ligne](Profiles.md#entraînement-hors-ligne-et-résultats-locaux)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Nintendo Switch d’origine"]
     S -.-> U["Wii U · À l’étude"]
-    P -.-> MP["Lancement possible du multijoueur · sans date"]
-    M -.-> MP
+    W -.-> MP["Le mode multijoueur est prévu pour 2027."]
+
 ```
 
 **À chaque étape**, nous continuerons d’optimiser les performances, d’améliorer la stabilité et de perfectionner le lanceur et son interface.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch d’origine | Vérifier la mémoire, les graphismes et les commandes sur la console. |
 | Éventuel portage ultérieur | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Aucun travail n’est programmé. |
 
-Les pointillés indiquent deux périodes possibles pour le lancement du [mode multijoueur](#multijoueur) ainsi que le portage sur console encore à l’étude. Ils n’indiquent aucune date de sortie.
+🌐 [Le mode multijoueur est prévu pour 2027.](#multijoueur)
 
 ### Tests prévus à chaque phase
 

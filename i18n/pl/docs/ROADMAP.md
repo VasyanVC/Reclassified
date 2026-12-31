@@ -46,7 +46,7 @@ Otwórz informacje w launcherze i wybierz sekcję lub skorzystaj z poniższych l
 
 ## Tryb wieloosobowy
 
-🌐 Tryb wieloosobowy jest obecnie niedostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Wersja na <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows umożliwia obecnie grę lokalną. Nie potwierdzono jeszcze obsługi trybów sieciowych ani usług dobierania graczy.
+🌐 **Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.** Wersja na <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows umożliwia obecnie grę lokalną. Nie potwierdzono jeszcze obsługi trybów sieciowych ani usług dobierania graczy.
 
 Plan nie gwarantuje przywrócenia oryginalnych serwerów, logowania do <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ani synchronizacji trofeów. [Obecny dostęp do sieci](TECHNOLOGY.md#dane-lokalne-i-dostęp-do-sieci) · [Trening offline](Profiles.md#trening-offline-i-lokalne-wyniki)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Oryginalna konsola Nintendo Switch"]
     S -.-> U["Wii U · Do rozważenia"]
-    P -.-> MP["Możliwe uruchomienie trybu wieloosobowego · bez daty"]
-    M -.-> MP
+    W -.-> MP["Premiera trybu wieloosobowego jest planowana na 2027 rok."]
+
 ```
 
 **Na każdym etapie** będziemy nadal poprawiać wydajność i stabilność oraz udoskonalać launcher i jego interfejs.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | Oryginalna konsola <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Sprawdzimy wykorzystanie pamięci, grafikę i sterowanie na konsoli. |
 | Możliwość późniejszego przeniesienia gry | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Nie zaplanowano jeszcze żadnych prac. |
 
-Linie przerywane wskazują dwa etapy, w których może się pojawić [tryb wieloosobowy](#tryb-wieloosobowy), oraz rozważaną wersję na konsolę. Nie oznaczają dat premier.
+🌐 [Premiera trybu wieloosobowego jest planowana na 2027 rok.](#tryb-wieloosobowy)
 
 ### Co sprawdzimy na każdym etapie
 

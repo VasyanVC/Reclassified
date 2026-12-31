@@ -9,6 +9,10 @@
 
 ## 0.0.2 · RecompLauncher · Dateien und Build-Schritte
 
+- 📂 Wähle in Version 0.0.2 bei der Spieleinrichtung die Option „Ordner“ und gib den übergeordneten Ordner einer Ausgabe an. Der Launcher erkennt Spiel, Update, Region und Versionen anhand von `sce_sys/param.sfo` in den Unterordnern. Für 1.00 reicht das Hauptspiel.
+- 📦 ZIP-, 7z- und RAR-Archive können bis zu zwei Ebenen ineinander verschachtelt sein. Pro Import gelten insgesamt 16 Archive, 50.000 Einträge und 8 GiB entpackte Daten als Obergrenzen. Nach erfolgreicher Prüfung startet das Spiel aus der lokalen Bibliothek. Du kannst ein separates Duplikat des Quellordners oder Archivs löschen. Behalte den gesamten Ordner Reclassified und eine Sicherungskopie für die Neuinstallation.
+- 🌐 Der Mehrspielermodus ist noch nicht verfügbar. Der Start ist für 2027 geplant.
+
 Lokal wurden mit SDK-Parametern die Auswahl aller vier Regionen, ungültige Eingaben, getrennte Profile und der Start von PCSB00232 mit Update 1.02 getestet. Die Installation über den Katalog wurde noch nicht getestet.
 
 Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.

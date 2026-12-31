@@ -56,8 +56,22 @@ update and unmodified official PS Vita system software 3.74. The system
 software is required before play and can also be supplied in Reclassified.
 Confirm the staged selection in Game setup → RecompLauncher. Prepare shaders,
 then choose Play. Skip Easy Setup to select packaged files in Reclassified.
+The launcher's manual Folder picker also accepts a shared parent with
+app/<title ID> and patch/<title ID>, or app0 and patch0. You can select
+a single base folder for 1.00. These paths are examples. The manual picker
+searches nested folders for sce_sys/param.sfo and reads the title, category
+and version. It skips directory links and stops after 4,096 directories.
+If there is more than one base or update, select a more specific folder.
+Package accepts PKG, ZIP, 7z and RAR. An archive may contain two more
+levels of archives. All levels share one budget of 16 archives, 50,000
+entries and 8 GiB unpacked. Large or deeper sets can be extracted manually.
+Use the separate game and update folders in SDK Easy Setup.
+Choose one edition at a time.
 The launcher rejects region mismatches. Direct starts use Data. Managed
 starts use recompdata. Keep backups before switching between them.
+Wait for confirmation of a local copy. Playback then uses the installed
+library. Only remove redundant external copies. Keep the whole install and
+an independent backup in case you need to import the game again.
 A local SDK build does not imply a listing in the RecompLauncher catalog.
 
 Source map and independent checks
@@ -81,8 +95,14 @@ tests. For native test compilation, put clang on PATH and set $env:CC="clang".
     python -I -B port/nativ/dev/tests/analyze_test.py
     python -I -B port/nativ/dev/tests/cascade_storage_test.py
     python -I -B port/nativ/dev/tests/codbod_profiles_test.py
+    python -I -B port/nativ/dev/tests/cascade_archive_test.py
+    dotnet run --project tests/Folders
     python -I -B port/nativ/dev/tests/recomp_synth_test.py
     python -I -B port/nativ/dev/tests/recomp_exec_test.py
+
+The archive test uses Python 3.13 or later and 7-Zip on Windows. The folder
+test targets .NET 8. Both tests use synthetic files. The portable launcher
+already bundles its own tools for importing archives.
 
 For the optional native helper, set ATIV_WIN_TOOLCHAIN to a directory with
 llvm-mingw/bin and SDL3/x86_64-w64-mingw32/{bin,include,lib}, then run

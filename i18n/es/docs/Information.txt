@@ -67,9 +67,9 @@ se abre la superposición / Tirones / Informar de un error
 
 01  Diferencias entre la versión para PC y la original de PS Vita
 
-El juego original. En PlayStation Vita juegas con dos palancas, la pantalla táctil y el panel
-táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos
-originales. El modo multijugador está previsto, pero aún no está disponible.
+El juego original. En PlayStation Vita juegas con dos palancas, la pantalla táctil y
+el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de
+los trofeos originales. El multijugador aún no está disponible. Su lanzamiento está previsto para 2027.
 
 Lanzador. Crea perfiles con partidas guardadas y ajustes independientes. Busca en la guía,
 controla la música de fondo y consulta el muro de agradecimientos. El lanzador puede buscar
@@ -223,8 +223,8 @@ En la siguiente fase tenemos previsto desarrollar la versión para macOS e integ
 Después prevemos adaptar el juego a la Nintendo Switch original. Más adelante podríamos
 considerar una versión para Wii U.
 
-El modo multijugador aún no está disponible. Podría estrenarse durante el desarrollo de los
-mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay fecha.
+El multijugador aún no está disponible.
+Su lanzamiento está previsto para 2027.
 
 En GitHub Releases, elige Reclassified-0.0.1-Windows-x64.zip en la sección Assets. Los
 archivos de Source code no incluyen el lanzador.
@@ -579,12 +579,12 @@ progreso antes de volver a importar. No mezcles archivos de distintas instalacio
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Puedes elegir los archivos en cualquier orden. Si incluyes un PUP, el lanzador instala primero
-el software del sistema. Para importar el juego y la actualización a la vez, selecciona la
-carpeta que contiene app0 y patch0. Ambos deben tener el mismo ID de título. Al volver a
-importar app0 se conserva la actualización 1.02 ya instalada para ese ID de título. Para
-ejecutar la versión 1.00 por separado, extrae el ZIP en una carpeta nueva y vacía e importa
-allí solo app0.
+Puedes elegir los archivos en cualquier orden. Si incluyes un PUP, el lanzador instala primero el software del sistema. Para importar el juego y
+la actualización a la vez, selecciona la carpeta que contiene app0 y patch0. Las carpetas superiores pueden tener cualquier nombre. El lanzador busca sce_sys/param.sfo
+en las subcarpetas y comprueba la región y la versión (app/PCSB00232 + patch/PCSB00232). Ambos deben tener el mismo ID de título. Al volver a importar
+app0 se conserva la actualización 1.02 ya instalada para ese ID de título. Para ejecutar la versión 1.00 por separado, extrae el ZIP en
+una carpeta nueva y vacía e importa allí solo app0. Tras la verificación, el juego se inicia desde la biblioteca local. Puedes borrar el
+duplicado externo de la carpeta o del archivo original. Conserva toda la carpeta Reclassified y una copia de seguridad para volver a instalar el juego.
 
 Véase también · Idioma del lanzador, idioma del juego y región / Importar archivos ZIP, 7z,
 RAR y PKG / Descarga e instalación del software del sistema / Shaders
@@ -594,10 +594,10 @@ RAR y PKG / Descarga e instalación del software del sistema / Shaders
 En «Preparar juego», elige la opción de paquete. La versión portátil incluye 7-Zip para los
 archivos ZIP, 7z y RAR. Puedes seleccionar un archivo PKG directamente.
 
-Qué se puede importar a la vez. Incluye una sola edición por archivo comprimido. Puedes
-incluir el juego base con una actualización, solo el juego base o solo la actualización. El
-importador busca archivos PKG y carpetas que contengan sce_sys/param.sfo. Si el juego está
-dentro de otro ZIP, extrae primero ese ZIP por separado.
+Importa el juego base, su actualización o ambos para una misma región.
+El lanzador busca archivos PKG y carpetas que contengan sce_sys/param.sfo. Los archivos ZIP,
+7z y RAR admiten dos niveles de anidamiento. Cada importación admite hasta 16
+archivos comprimidos, 50 000 entradas y 8 GiB de datos descomprimidos en total.
 
 Extracción manual. Abre tu archivo en 7-Zip, elige «Extraer» y selecciona otra carpeta vacía.
 Conserva la estructura de carpetas. Si obtienes un archivo PKG, selecciónalo en el lanzador.
@@ -1705,9 +1705,9 @@ Transferencias de datos. El lanzador no envía al autor estadísticas de juego, 
 guardadas ni archivos de perfil. Para jugar en local no necesitas subir el juego a un servidor
 del proyecto. La sección de red enumera las solicitudes externas.
 
-Servicios del juego. El modo multijugador aún no está disponible. Podría estrenarse durante el
-desarrollo de los mods y las versiones para Linux y Android o en la fase de macOS. Aún no hay
-fecha. La versión actual no se conecta a los servidores oficiales del juego, no inicia sesión
+Servicios del juego. El multijugador aún no está disponible. Su
+lanzamiento está previsto para 2027. La versión actual no se
+conecta a los servidores oficiales del juego, no inicia sesión
 en ninguna cuenta en línea ni sincroniza trofeos con PlayStation.
 
 Antes de compartir una grabación, revisa la cabecera de la superposición y las notificaciones.

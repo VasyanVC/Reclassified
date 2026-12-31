@@ -92,7 +92,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 ### PC 版とオリジナルの PS Vita 版の違い
 
-<p><strong>オリジナル版。</strong> <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。</p>
+<p><strong>オリジナル版。</strong> <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは現在利用できません。2027 年に提供を開始する予定です。</p>
 
 <p><strong>ランチャー。</strong> プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。最初のプロフィールでは、画面、グラフィック、サウンド、操作、HUD があらかじめ設定されています。</p>
 
@@ -178,7 +178,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>次の段階では、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植と <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync との連携を進める予定です。続いて初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を計画しています。その後、<picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版を開発する可能性もありますが、まだ未定です。</p>
 
-<p>マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
+<p>マルチプレイは現在利用できません。2027 年に提供を開始する予定です。</p>
 
 <p><a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> の「Assets」で <code>Reclassified-0.0.1-Windows-x64.zip</code> を選んでください。「Source code」のアーカイブにはランチャーが含まれていません。</p>
 
@@ -390,7 +390,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>ファイルを選ぶ順序は自由です。PUP を選ぶと、まずシステムソフトウェアがインストールされます。ゲーム本編と更新データをまとめて取り込むには、タイトル ID が一致する app0 と patch0 が入った親フォルダーを選んでください。app0 を再度取り込んでも、同じタイトル ID の更新データ 1.02 は残ります。1.00 を別に起動するには、新しい空のフォルダーに ZIP を展開し、そちらで app0 だけを取り込んでください。</p>
+<p>ファイルを選ぶ順序は自由です。PUP を選ぶと、まずシステムソフトウェアがインストールされます。ゲーム本編と更新データをまとめて取り込むには、タイトル ID が一致する app0 と patch0 が入った親フォルダーを選んでください。親フォルダーの名前は自由です。サブフォルダーから sce_sys/param.sfo を探し、地域とバージョンを確認します (app/PCSB00232 + patch/PCSB00232)。app0 を再度取り込んでも、同じタイトル ID の更新データ 1.02 は残ります。1.00 を別に起動するには、新しい空のフォルダーに ZIP を展開し、そちらで app0 だけを取り込んでください。確認が完了すると、ローカルライブラリからゲームを起動できます。削除できるのは元のフォルダーやアーカイブの外部にある重複コピーだけです。Reclassified フォルダー全体と再インストール用のバックアップは残してください。</p>
 
 <sub>関連項目 · <a href="#ランチャー言語ゲーム言語地域">ランチャー言語、ゲーム言語、地域</a> · <a href="#zip7zrarpkg-のインポート">ZIP、7z、RAR、PKG のインポート</a> · <a href="#システムソフトウェアのダウンロードとインストール">システムソフトウェアのダウンロードとインストール</a> · <a href="#シェーダーキャッシュ起動準備">シェーダー</a></sub>
 
@@ -398,7 +398,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>「ゲームの準備」で「パッケージ」を選択します。ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。PKG ファイルはそのまま選択できます。</p>
 
-<p>同じアーカイブにまとめられるもの。 1 つのアーカイブには同じエディションのファイルだけを入れます。ゲーム本体 1 つと更新データ 1 つをまとめても、どちらか一方だけでも構いません。インポート時に PKG ファイルと sce_sys/param.sfo を含むフォルダーを探します。ゲームがアーカイブ内の <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> に入っている場合は、先にその <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> を別途展開してください。</p>
+<p>同じ地域版のゲーム本編と更新データは、まとめて、または個別に取り込めます。ランチャーは PKG ファイルと sce_sys/param.sfo を含むフォルダーを検索します。ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。</p>
 
 <p>手動での展開。 お手持ちのアーカイブを <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> で開き、「展開」を選んで別の空のフォルダーを指定します。フォルダー構成は維持してください。展開したファイルが PKG の場合はランチャーでそのファイルを選びます。展開済みのゲームの場合は、直下に sce_sys があるフォルダーを選びます。異なるエディションのフォルダーは統合しないでください。</p>
 
@@ -1074,7 +1074,7 @@ Reclassified 独自のコードとドキュメントの自動化ツールには 
 
 <p>データ転送。 ランチャーはゲーム統計、セーブデータ、プロフィールのアーカイブを作者に送信しません。ローカルで遊ぶためにゲームをプロジェクトのサーバーにアップロードする必要はありません。外部へのリクエストはネットワーク通信の項目に記載しています。</p>
 
-<p>ゲームのオンラインサービス。 マルチプレイはまだ利用できません。<picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android 版、MOD の開発中か、<picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。現行版は公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a> とのトロフィー同期に対応していません。</p>
+<p>ゲームのオンラインサービス。 マルチプレイは現在利用できません。2027 年に提供を開始する予定です。現行版は公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a> とのトロフィー同期に対応していません。</p>
 
 <p>録画を公開する前に、オーバーレイのヘッダーや通知にニックネーム、アバター、獲得したトロフィーが映っていないか確認してください。不具合を報告するときは、関係する部分だけを切り取ってください。</p>
 

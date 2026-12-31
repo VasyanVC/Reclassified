@@ -9,6 +9,10 @@
 
 ## 0.0.2 · RecompLauncher · Archivos y pasos de compilación
 
+- 📂 En la versión 0.0.2, elige Carpeta en la configuración del juego y selecciona la carpeta que contiene una sola edición. El lanzador lee los archivos `sce_sys/param.sfo` de las subcarpetas para identificar el juego, la actualización, la región y las versiones. Para la versión 1.00 basta con el juego base.
+- 📦 Los archivos ZIP, 7z y RAR admiten dos niveles de anidamiento. Cada importación admite hasta 16 archivos comprimidos, 50 000 entradas y 8 GiB de datos descomprimidos en total. Tras la verificación, el juego se inicia desde la biblioteca local. Puedes borrar el duplicado externo de la carpeta o del archivo original. Conserva toda la carpeta Reclassified y una copia de seguridad para volver a instalar el juego.
+- 🌐 El multijugador aún no está disponible. Su lanzamiento está previsto para 2027.
+
 Las pruebas locales con los parámetros del SDK cubrieron las cuatro regiones, las entradas no válidas, la separación de perfiles y el inicio de PCSB00232 con la actualización 1.02. La instalación desde el catálogo aún no se ha probado.
 
 En la versión 0.0.2, añade la carpeta Reclassified descomprimida a [RecompLauncher](https://recomplauncher.com/sdk) desde Developer tools → Add a build. Elige la carpeta del juego y, si lo deseas, la actualización 1.02 de la misma región y el software del sistema oficial 3.74 de PS Vita. En la configuración del juego, elige RecompLauncher y confirma la selección. Prepara los sombreadores y pulsa Jugar.

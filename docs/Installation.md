@@ -96,7 +96,7 @@ The test laptop runs <picture><img src="windows-mini.svg" width="18" height="18"
 
 <p>We plan to integrate Vita Sync while developing the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS port. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
 
-<p>Multiplayer is currently unavailable. It may launch during work on the <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set.</p>
+<p>Multiplayer is currently unavailable. Launch is planned for 2027.</p>
 
 [Development phases](ROADMAP.md#platform-sequence) · [Multiplayer](ROADMAP.md#multiplayer)
 
@@ -199,6 +199,10 @@ If the edition is already installed, [switch without importing it again](#5-veri
 
 To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. Importing <code>app0</code> again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only <code>app0</code> there. Before changing versions, close the game and back up your working [<picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) folder.
 
+> In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.
+>
+> `app/PCSB00232` + `patch/PCSB00232`
+
 </details>
 
 <details><summary>I have a backup or only an update</summary>
@@ -244,7 +248,7 @@ Update/PCSE00097/
 
 Create a local profile. Open Game setup and choose Folder or Package. If the base and update are separate, you can select either one first. In a combined archive, keep the two directories separate. Changing the title ID clears the previous source selection. The launcher reads the local metadata and checks the title ID and version before accepting a selection. Use **1.00** for the base game and **1.02** for its optional update. Passing this check does not guarantee that the executable or every resource will match.
 
-The portable build includes <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> for ZIP, 7z and RAR archives. Include at most one base game and one matching update. An unsupported version or a second game in the same archive causes the launcher to reject the whole selection. The importer rejects duplicate paths and encrypted entries. Extract nested archives separately. A standalone PKG needs no archive wrapper.
+The portable build includes <a href="https://www.7-zip.org/"><picture><img src="marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> for ZIP, 7z and RAR archives. Include at most one base game and one matching update. An unsupported version or a second game in the same archive causes the launcher to reject the whole selection. The importer rejects duplicate paths and encrypted entries. **0.0.1** · Extract nested archives separately. A standalone PKG needs no archive wrapper. **0.0.2** · ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.
 
 **If a <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR archive fails to open**, test your own archive in <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip and check the title ID and version of each item. The launcher now recognizes ordinary <picture><img src="marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 entries with empty link fields. If the archive passes the test but the launcher still refuses it, [report the setup issue](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). Include the <picture><img src="marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip version and the unpacked size. Keep filenames, paths and game data private.
 

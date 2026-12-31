@@ -46,7 +46,7 @@
 
 ## マルチプレイ
 
-🌐 マルチプレイは現在利用できません。<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。現在の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ではローカルプレイが可能です。オンラインモードやマッチメイキングサービスへの対応は未確定です。
+🌐 **マルチプレイは現在利用できません。2027 年に提供を開始する予定です。**現在の <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows 版ではローカルプレイが可能です。オンラインモードやマッチメイキングサービスへの対応は未確定です。
 
 この計画は、オリジナル版のサーバー、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation へのサインイン、トロフィー同期の復旧を約束するものではありません。[現行版のネットワークアクセス](TECHNOLOGY.md#ローカルデータとネットワークアクセス) · [オフライン練習](Profiles.md#オフライン練習とローカル記録)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["初代 Nintendo Switch"]
     S -.-> U["Wii U · 未定"]
-    P -.-> MP["マルチプレイ提供の可能性 · 日程未定"]
-    M -.-> MP
+    W -.-> MP["マルチプレイは 2027 年に提供開始予定です。"]
+
 ```
 
 **各段階で**引き続きパフォーマンスと安定性を向上させ、ランチャーとそのインターフェースを改善します。
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | 初代 <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | 実機でメモリ使用量、グラフィック、操作を確認します。 |
 | その後に移植を検討する可能性あり | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | 現時点で作業予定はありません。 |
 
-点線は、[マルチプレイ](#マルチプレイ)の提供を開始する可能性がある 2 つの段階と、検討中の家庭用ゲーム機への移植を示します。リリース日を示すものではありません。
+🌐 [マルチプレイは 2027 年に提供開始予定です。](#マルチプレイ)
 
 ### 各段階で確認すること
 

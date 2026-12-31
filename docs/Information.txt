@@ -63,9 +63,9 @@ Stuttering / Reporting a bug
 
 01  How the PC version differs from the PS Vita original
 
-The original. On PlayStation Vita, you use two sticks, the touchscreen and the rear touch pad.
-The PC port keeps the original missions and trophy goals. Multiplayer is planned but
-unavailable.
+The original. On PlayStation Vita, you use two sticks, the touchscreen
+and the rear touch pad. The PC port keeps the original missions
+and trophy goals. Multiplayer is currently unavailable. Launch is planned for 2027.
 
 Launcher. Create profiles with separate saves and settings. Search the guide, control
 background music and view the supporter board. Update checks require a configured source.
@@ -206,8 +206,8 @@ We plan to develop mods alongside the Linux x86‑64 and Android ports in the fi
 We plan to integrate Vita Sync while developing the macOS port. We then plan to port the game
 to the original Nintendo Switch. A Wii U port is a possibility after that.
 
-Multiplayer is currently unavailable. It may launch during work on the Linux and Android ports
-and mods, or during the macOS phase. No date has been set.
+Multiplayer is currently unavailable.
+Launch is planned for 2027.
 
 In GitHub Releases, choose Reclassified-0.0.1-Windows-x64.zip under Assets. The Source code
 archives do not include the launcher.
@@ -542,11 +542,11 @@ files from someone else’s installation.
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Select files in any order. If you include a PUP, the launcher installs system software first.
-To import the game and update together, select the folder containing app0 and patch0. Both
-must have the same title ID. Importing app0 again keeps an installed 1.02 update for that
-title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only
-app0 there.
+Select files in any order. If you include a PUP, the launcher installs system software first. To import the game and update together,
+select the folder containing app0 and patch0. Outer folder names can vary. The launcher finds sce_sys/param.sfo in subfolders and checks the region and version
+(app/PCSB00232 + patch/PCSB00232). Both must have the same title ID. Importing app0 again keeps an installed 1.02 update for that title ID. To
+run 1.00 separately, extract the ZIP into a new, empty folder and import only app0 there. Once verification succeeds, the game runs from the
+local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.
 
 See also · Launcher language, game language and region / Importing ZIP, 7z, RAR and PKG /
 Downloading and installing system software / Shaders
@@ -556,9 +556,9 @@ Downloading and installing system software / Shaders
 In Game setup, choose the package option. The portable build includes 7-Zip for ZIP, 7z and
 RAR archives. You can select a PKG file directly.
 
-What can go together. Use one edition per archive. Include one base game and one update, or
-just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo.
-If the game is in a nested ZIP file, extract that ZIP separately first.
+Import the base game, its matching update or both for a single region. The launcher finds
+PKG files and folders containing sce_sys/param.sfo. ZIP, 7z and RAR archives can be nested two levels
+deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.
 
 Manual extraction. Open your own archive in 7-Zip, choose Extract and select a separate empty
 directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an
@@ -1539,10 +1539,10 @@ Data transfers. The launcher does not send game statistics, saves or profile arc
 author. Local play requires no upload of the game to a project server. The networking section
 lists external requests.
 
-Game services. Multiplayer is currently unavailable. It may launch during work on the Linux
-and Android ports and mods, or during the macOS phase. No date has been set. The current build
-does not connect to official game servers, sign in to an online account or sync trophies with
-PlayStation.
+Game services. Multiplayer is currently unavailable. Launch is
+planned for 2027. The current build does not
+connect to official game servers, sign in to
+an online account or sync trophies with PlayStation.
 
 Check the overlay header and notifications before sharing a recording. Your nickname, avatar
 and trophies may be visible. Crop bug reports to the relevant area.

@@ -46,7 +46,7 @@ Apri le informazioni nel launcher e scegli una sezione oppure usa i link qui sot
 
 ## Multigiocatore
 
-🌐 La modalità multigiocatore non è ancora disponibile. Potrebbe arrivare durante i lavori su <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android e le mod oppure nella fase dedicata a <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata alcuna data. La versione per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows consente di giocare in locale. Le modalità online e i servizi di matchmaking non sono stati confermati.
+🌐 **Il multigiocatore non è ancora disponibile. Il lancio è previsto per il 2027.** La versione per <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows consente di giocare in locale. Le modalità online e i servizi di matchmaking non sono stati confermati.
 
 Il piano non garantisce il ripristino dei server originali, dell’accesso a <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation o della sincronizzazione dei trofei. [Accesso attuale alla rete](TECHNOLOGY.md#dati-locali-e-accesso-alla-rete) · [Allenamento offline](Profiles.md#esercitazioni-offline-e-registri-locali)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Nintendo Switch originale"]
     S -.-> U["Wii U · Da valutare"]
-    P -.-> MP["Possibile avvio del multigiocatore · senza data"]
-    M -.-> MP
+    W -.-> MP["Il multigiocatore è previsto per il 2027."]
+
 ```
 
 **In ogni fase** continueremo a ottimizzare le prestazioni, migliorare la stabilità e perfezionare il launcher e la sua interfaccia.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch originale | Verificare l’uso della memoria, la grafica e i comandi sulla console. |
 | Possibile porting successivo | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Non è stato programmato alcun intervento. |
 
-Le linee tratteggiate indicano le due fasi in cui potrebbe uscire la [modalità multigiocatore](#multigiocatore) e il possibile porting per console. Non indicano date di uscita.
+🌐 [Il multigiocatore è previsto per il 2027.](#multigiocatore)
 
 ### Cosa testeremo in ogni fase
 

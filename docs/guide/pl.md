@@ -92,7 +92,7 @@ Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją 
 
 ### Czym wersja na PC różni się od oryginału na PS Vita
 
-<p><strong>Oryginał.</strong> Na <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy jest w planach i na razie nie jest dostępny.</p>
+<p><strong>Oryginał.</strong> Na <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.</p>
 
 <p><strong>Launcher.</strong> Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga skonfigurowania ich źródła. Wybierz jeden z 27 awatarów i śledź czas gry. Profil wraz z ustawieniami i postępami możesz przenieść w pliku ZIP. Ekran, grafika, dźwięk, sterowanie i HUD są już skonfigurowane w pierwszym profilu.</p>
 
@@ -178,7 +178,7 @@ Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją 
 
 <p>W kolejnym etapie planujemy prace nad wersją na <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS i integracją z <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync. Następnie zamierzamy przenieść grę na pierwszą konsolę <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. Później być może powstanie wersja na <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony.</p>
+<p>Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.</p>
 
 <p>Na stronie <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> w sekcji Assets wybierz <code>Reclassified-0.0.1-Windows-x64.zip</code>. Archiwa Source code nie zawierają launchera.</p>
 
@@ -390,7 +390,7 @@ Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją 
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Pliki można wybrać w dowolnej kolejności. Jeśli wybierzesz PUP, launcher najpierw zainstaluje oprogramowanie systemowe. Aby razem zaimportować grę i aktualizację, wskaż folder zawierający app0 i patch0. Identyfikatory gry muszą być takie same. Ponowny import folderu app0 zachowuje aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0.</p>
+<p>Pliki można wybrać w dowolnej kolejności. Jeśli wybierzesz PUP, launcher najpierw zainstaluje oprogramowanie systemowe. Aby razem zaimportować grę i aktualizację, wskaż folder zawierający app0 i patch0. Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki sce_sys/param.sfo i sprawdza region oraz wersję (app/PCSB00232 + patch/PCSB00232). Identyfikatory gry muszą być takie same. Ponowny import folderu app0 zachowuje aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0. Po pomyślnej weryfikacji gra uruchamia się z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.</p>
 
 <sub>Powiązane tematy · <a href="#język-launchera-język-gry-i-region">Język launchera, język gry i region</a> · <a href="#import-plików-zip-7z-rar-i-pkg">Import plików ZIP, 7z, RAR i PKG</a> · <a href="#pobieranie-i-instalowanie-oprogramowania-systemowego">Pobieranie i instalowanie oprogramowania systemowego</a> · <a href="#shadery-pamięć-podręczna-i-gotowość-do-uruchomienia-gry">Shadery</a></sub>
 
@@ -398,7 +398,7 @@ Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją 
 
 <p>W sekcji „Przygotowanie gry” wybierz „Pakiet”. Wersja przenośna zawiera program <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> do obsługi archiwów ZIP, 7z i RAR. Plik PKG możesz wybrać bezpośrednio.</p>
 
-<p>Co można umieścić w jednym archiwum. W jednym archiwum umieść pliki tylko jednego wydania. Może ono zawierać grę podstawową i jedną aktualizację albo tylko jeden z tych elementów. Program szuka plików PKG i folderów zawierających sce_sys/param.sfo. Jeśli gra znajduje się w zagnieżdżonym archiwum <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>, najpierw rozpakuj je osobno.</p>
+<p>Zaimportuj grę podstawową, jej aktualizację lub oba składniki dla tego samego regionu. Program wyszukuje pliki PKG i foldery zawierające sce_sys/param.sfo. Archiwa ZIP, 7z i RAR mogą być zagnieżdżone na dwóch poziomach. Jeden import obejmuje maksymalnie 16 archiwów, 50 000 wpisów i łącznie 8 GiB danych po rozpakowaniu.</p>
 
 <p>Ręczne rozpakowanie. Otwórz własne archiwum w programie <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, wybierz „Wypakuj” i wskaż osobny, pusty folder. Zachowaj strukturę folderów. Jeśli po rozpakowaniu otrzymasz plik PKG, wskaż go w launcherze. W przypadku rozpakowanej gry wybierz folder, w którym bezpośrednio znajduje się katalog sce_sys. Nie łącz folderów z różnych wydań.</p>
 
@@ -1074,7 +1074,7 @@ Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją 
 
 <p>Przekazywanie danych. Launcher nie przesyła autorowi statystyk, zapisów gry ani archiwów profili. Aby grać lokalnie, nie musisz wysyłać plików gry na serwer projektu. Listę żądań kierowanych do usług zewnętrznych znajdziesz w sekcji poświęconej sieci.</p>
 
-<p>Usługi sieciowe gry. Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Obecna wersja nie obsługuje gry wieloosobowej, połączeń z oficjalnymi serwerami gry, logowania do konta online ani synchronizacji trofeów z <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
+<p>Usługi sieciowe gry. Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok. Obecna wersja nie obsługuje gry wieloosobowej, połączeń z oficjalnymi serwerami gry, logowania do konta online ani synchronizacji trofeów z <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
 
 <p>Przed udostępnieniem nagrania sprawdź nagłówek nakładki i powiadomienia. Mogą być w nich widoczne Twój pseudonim, awatar i trofea. Materiały do zgłoszenia błędu przytnij tak, aby pokazywały tylko obszar, którego dotyczy problem.</p>
 

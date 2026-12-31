@@ -361,7 +361,7 @@ En la versión 1.02, la [práctica sin conexión](docs/Profiles.md#práctica-sin
 
 Transferencia de datos. El lanzador no envía al autor estadísticas del juego, partidas guardadas ni archivos de perfil. Para jugar en local no tienes que subir el juego a ningún servidor del proyecto. Consulta [Actualizaciones, descargas y sitios externos](#actualizaciones-descargas-y-sitios-externos) para saber qué solicitudes se envían a otros sitios.
 
-**Servicios del juego.** El modo multijugador aún no está disponible. Podría llegar durante el desarrollo de las versiones para <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android y de los mods, o durante la fase de <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. [Plan para el modo multijugador](docs/ROADMAP.md#multijugador)
+**Servicios del juego.** El multijugador aún no está disponible. Su lanzamiento está previsto para 2027. [🗺️ Hoja de ruta del desarrollo](docs/ROADMAP.md#multijugador)
 
 La versión actual no se conecta a los servidores oficiales del juego, no inicia sesión en ninguna cuenta en línea ni sincroniza trofeos de <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. Los trofeos y resultados del perfil reflejan las partidas locales.
 

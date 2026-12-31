@@ -76,7 +76,7 @@
 
 ## Что изменилось на ПК
 
-На [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер на ПК запланирован и пока недоступен.
+На [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер пока недоступен. Релиз запланирован на 2027 год.
 
 ### Лаунчер и подготовка игры
 
@@ -129,7 +129,7 @@
 | ✅ **[Тренировка и читы](../../docs/guide/ru.md#читы-обучение-и-изменение-прогресса)** | В версии 1.02 доступны восемь боевых модификаторов. В отдельных тестах подтверждены [семь эффектов из восьми](docs/Feedback.md#известные-ограничения-и-непроверенные-функции). Действие защиты союзников в бою ещё предстоит проверить. |
 | ✅ **[Профили и трофеи](docs/Profiles.md#локальные-трофеи)** | У каждого профиля свои сохранения, настройки и локальные трофеи. |
 
-🌐 [Мультиплеер](docs/ROADMAP.md#мультиплеер) может появиться на этапе <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android или при переносе на <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. Синхронизация трофеев <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation и официальные сетевые сервисы недоступны.
+🌐 [Релиз мультиплеера запланирован на 2027 год.](docs/ROADMAP.md#мультиплеер) Синхронизация трофеев <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation и официальные сетевые сервисы недоступны.
 
 <strong>Как сообщить об ошибке.</strong> На <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> выберите форму по теме. Укажите версию лаунчера, код издания, версию игры и шаги для повторения ошибки. Если форма допускает выдержку из журнала, оставьте только нужные строки без личных данных.
 
@@ -203,7 +203,7 @@
 
 Для <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 выберите «Скачать», чтобы автоматически установить ПО с сайта <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, укажите оригинальный файл PUP или выберите папку с уже подготовленным ПО 3.74. Для PUP проверяются размер и SHA-256, для папки — три обязательных файла. Другие версии пока не поддерживаются.
 
-Чтобы импортировать игру и обновление вместе, выберите папку с <code>app0</code> и <code>patch0</code>. Идентификаторы игры (Title ID) должны совпадать. Для версии 1.00 достаточно <code>app0</code>. Для тренировки нужно обновление 1.02.
+Чтобы импортировать игру и обновление вместе, выберите папку с <code>app0</code> и <code>patch0</code>. Идентификаторы игры (Title ID) должны совпадать. Для версии 1.00 достаточно <code>app0</code>. Для тренировки нужно обновление 1.02. **0.0.2** · Названия внешних папок могут быть любыми. Лаунчер ищет `sce_sys/param.sfo` во вложенных папках и сверяет регион и версию. После успешной проверки игра запускается из локальной библиотеки. Удалять можно только отдельный дубликат исходной папки или архива. Сохраните папку Reclassified целиком и резервную копию для переустановки.
 
 ### Первоначальная настройка за девять шагов
 

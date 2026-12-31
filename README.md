@@ -76,7 +76,7 @@ I update the [public supporter list](https://gist.github.com/VasyanVC/275efb0fd6
 
 ## What changes on PC
 
-On [<picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified), you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.
+On [<picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified), you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is currently unavailable. Launch is planned for 2027.
 
 ### Launcher and game setup
 
@@ -129,7 +129,7 @@ The developer reports the following results on the current <picture><img src="do
 | ✅ **[Practice and cheats](docs/guide/en.md#cheats-training-and-progress-changes)** | Version 1.02 offers eight combat modifiers. Separate tests confirmed [seven of the eight effects](docs/Feedback.md#known-limits-and-test-gaps). Ally protection still needs verification in combat. |
 | ✅ **[Profiles and trophies](docs/Profiles.md#local-trophies)** | Each profile keeps its own saves, settings and local trophy records. |
 
-🌐 [Multiplayer](docs/ROADMAP.md#multiplayer) may launch during the <picture><img src="docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android phase or the <picture><img src="docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date is set. <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.
+🌐 [Multiplayer is planned for 2027.](docs/ROADMAP.md#multiplayer) <picture><img src="docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophy sync and official online services are unavailable.
 
 <strong>Report a problem.</strong> Choose the relevant form on <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Include the launcher version, title ID, game version and steps to reproduce the issue. If the form allows log excerpts, include only relevant lines and remove personal information.
 
@@ -203,7 +203,7 @@ The launcher checks the region and version of your copy and automatically select
 
 For <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74, choose Download to install the system software automatically from <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, select an original PUP file or choose an existing 3.74 system folder. The launcher checks the PUP size and SHA-256 hash or verifies three required files in the folder. Other versions are not yet supported.
 
-To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. For 1.00, <code>app0</code> alone is enough. Practice requires update 1.02.
+To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. For 1.00, <code>app0</code> alone is enough. Practice requires update 1.02. **0.0.2** · Outer folder names can vary. The launcher finds `sce_sys/param.sfo` in subfolders and checks the region and version. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.
 
 ### Initial setup in nine steps
 

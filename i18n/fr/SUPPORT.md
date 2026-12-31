@@ -361,7 +361,7 @@ En version 1.02, l’[entraînement hors ligne](docs/Profiles.md#entraînement-h
 
 **Transferts de données.** Le lanceur n’envoie à l’auteur ni statistiques de jeu, ni sauvegardes, ni archives de profil. Pour jouer en local, vous n’avez pas à envoyer le jeu sur un serveur du projet. Pour connaître les requêtes externes, consultez « [Mises à jour, téléchargements et sites externes](#mises-à-jour-téléchargements-et-sites-externes) ».
 
-**Services du jeu.** Le multijoueur est actuellement indisponible. Il pourrait être lancé pendant le développement des portages <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux et <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android et des mods, ou pendant la phase consacrée à <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Aucune date n’est fixée. [Projets pour le multijoueur](docs/ROADMAP.md#multijoueur)
+**Services du jeu.** Le mode multijoueur est indisponible pour le moment. Son lancement est prévu pour 2027. [🗺️ Feuille de route du développement](docs/ROADMAP.md#multijoueur)
 
 La version actuelle ne se connecte ni aux serveurs officiels du jeu ni à un compte en ligne et ne synchronise pas les trophées <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. Les trophées et résultats du profil reflètent le jeu en local.
 

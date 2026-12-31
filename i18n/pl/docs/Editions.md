@@ -20,6 +20,8 @@ Znajdź identyfikator gry na karcie z grą lub w metadanych aplikacji. Zacznij o
 
 > 💡 **Masz już wersję 1.02?** Ponowny import folderu `app0` zachowuje aktualizację dla danego identyfikatora gry. Aby osobno sprawdzić wersję 1.00, rozpakuj archiwum ZIP do nowego, pustego folderu i zaimportuj tam tylko `app0`. Nie zmieniaj zawartości dotychczasowej biblioteki.
 
+> 📂 W wersji 0.0.2 w ustawieniach gry wybierz opcję Folder i wskaż folder nadrzędny jednego wydania. Program odczyta pliki `sce_sys/param.sfo` z podfolderów, aby rozpoznać grę, aktualizację, region i wersje. Do uruchomienia wersji 1.00 wystarczy gra podstawowa.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Zacznij od listy kontrolnej dla swojej wersji](Setup.md) · [Dlaczego zmienia się środowisko wykonawcze](TECHNOLOGY.md#schemat-uruchamiania-gry)

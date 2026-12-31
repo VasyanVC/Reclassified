@@ -92,7 +92,7 @@
 
 ### Чем версия для ПК отличается от оригинала на PS Vita
 
-<p><strong>Оригинал.</strong> На <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер на ПК запланирован и пока недоступен.</p>
+<p><strong>Оригинал.</strong> На <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a> для управления нужны два стика, сенсорный экран и задняя сенсорная панель. В версии для ПК сохранены исходные миссии и условия получения трофеев. Мультиплеер пока недоступен. Релиз запланирован на 2027 год.</p>
 
 <p><strong>Лаунчер.</strong> Создайте отдельный профиль для каждого игрока со своими сохранениями и настройками. В лаунчере есть поиск по справке, фоновая музыка и доска благодарностей. Проверка обновлений доступна, если настроен их источник. Выберите один из 27 аватаров и следите за временем в игре. Профиль вместе с настройками и прогрессом можно перенести в ZIP-архиве. Для первого профиля уже настроены экран, графика, звук, управление и HUD.</p>
 
@@ -178,7 +178,7 @@
 
 <p>На следующем этапе планируем перенести игру на <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS и добавить интеграцию с <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync. Затем планируем перенести игру на <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> первого поколения. После этого, возможно, появится версия для <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>Мультиплеер пока недоступен. Его запуск возможен во время разработки модификаций и версий для <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android или на этапе переноса на <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена.</p>
+<p>Мультиплеер пока недоступен. Релиз запланирован на 2027 год.</p>
 
 <p>В разделе Assets на странице <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a> выберите <code>Reclassified-0.0.1-Windows-x64.zip</code>. В архивах Source code лаунчера нет.</p>
 
@@ -390,7 +390,7 @@
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Файлы можно выбирать в любом порядке. Если выбран PUP, лаунчер сначала установит системное ПО. Чтобы импортировать игру и обновление вместе, выберите общую папку app0 и patch0. Идентификаторы издания должны совпадать. Если для этого издания уже установлено обновление 1.02, повторный импорт app0 его сохранит. Чтобы отдельно запустить 1.00, распакуйте ZIP в новую пустую папку и импортируйте туда только app0.</p>
+<p>Файлы можно выбирать в любом порядке. Если выбран PUP, лаунчер сначала установит системное ПО. Чтобы импортировать игру и обновление вместе, выберите общую папку app0 и patch0. Названия внешних папок могут быть любыми. Лаунчер ищет sce_sys/param.sfo во вложенных папках и сверяет регион и версию (app/PCSB00232 + patch/PCSB00232). Идентификаторы издания должны совпадать. Если для этого издания уже установлено обновление 1.02, повторный импорт app0 его сохранит. Чтобы отдельно запустить 1.00, распакуйте ZIP в новую пустую папку и импортируйте туда только app0. После успешной проверки игра запускается из локальной библиотеки. Удалять можно только отдельный дубликат исходной папки или архива. Сохраните папку Reclassified целиком и резервную копию для переустановки.</p>
 
 <sub>См. также · <a href="#язык-лаунчера-язык-игры-и-регион">Язык лаунчера, язык игры и регион</a> · <a href="#импорт-zip-7z-rar-и-pkg">Импорт ZIP, 7z, RAR и PKG</a> · <a href="#загрузка-и-установка-системного-по">Загрузка и установка системного ПО</a> · <a href="#шейдеры-кэш-и-готовность-к-запуску">Шейдеры</a></sub>
 
@@ -398,7 +398,7 @@
 
 <p>В разделе «Подготовка игры» нажмите «Пакет». Для архивов ZIP, 7z и RAR в переносимую сборку включён <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>. Файл PKG можно выбрать напрямую.</p>
 
-<p>Что можно объединять. Подготовьте архив одного издания. Внутри допускается одна основная игра и одно обновление либо один из этих компонентов. Лаунчер ищет пакеты PKG и каталоги со служебным файлом sce_sys/param.sfo. Если игра находится во вложенном <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a>-архиве, сначала распакуйте его отдельно.</p>
+<p>В одном архиве могут быть базовая игра и обновление одного региона или один из этих компонентов. Лаунчер ищет пакеты PKG и папки с файлом sce_sys/param.sfo. Поддерживаются два уровня вложенных архивов ZIP, 7z и RAR. Общие ограничения на весь импорт — 16 архивов, 50 000 записей и 8 ГиБ после распаковки.</p>
 
 <p>Если удобнее распаковать вручную. Откройте собственный архив в <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, выберите «Извлечь» и укажите отдельную пустую папку. Сохраните структуру подкаталогов. Если получили PKG, выберите этот файл в лаунчере. Для распакованной игры укажите папку, непосредственно содержащую sce_sys. Не объединяйте вручную каталоги разных изданий.</p>
 
@@ -1074,7 +1074,7 @@
 
 <p>Передача данных. Лаунчер не отправляет автору игровую статистику, сохранения и архивы профилей. Для локальной игры не требуется загружать копию игры на сервер проекта. Сетевые запросы перечислены отдельно в разделе о подключениях.</p>
 
-<p>Игровые службы. Мультиплеер пока недоступен. Его запуск возможен во время разработки модификаций и версий для <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android или на этапе переноса на <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. В текущей сборке нет подключения к официальным игровым серверам, входа в сетевую учётную запись и синхронизации трофеев с <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
+<p>Игровые службы. Мультиплеер пока недоступен. Релиз запланирован на 2027 год. В текущей сборке нет подключения к официальным игровым серверам, входа в сетевую учётную запись и синхронизации трофеев с <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
 
 <p>Перед публикацией записи проверьте верхнюю строку оверлея и всплывающие уведомления. В кадре могут быть видны никнейм, аватар и полученные трофеи. Для отчёта об ошибке достаточно показать нужную область окна.</p>
 

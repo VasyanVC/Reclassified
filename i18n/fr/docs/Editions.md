@@ -20,6 +20,8 @@ Relevez l’identifiant du titre sur votre carte de jeu ou dans les métadonnée
 
 > 💡 **La version 1.02 est déjà installée ?** Si vous importez à nouveau `app0`, la mise à jour associée à cet identifiant de titre reste installée. Pour essayer la version 1.00 séparément, décompressez l’archive ZIP dans un nouveau dossier vide et importez-y uniquement `app0`. Conservez votre bibliothèque d’origine intacte.
 
+> 📂 Dans la version 0.0.2, choisissez Dossier dans la configuration du jeu et sélectionnez le dossier parent d’une seule édition. Le lanceur lit les fichiers `sce_sys/param.sfo` des sous-dossiers pour identifier le jeu, la mise à jour, la région et les versions. Pour la version 1.00, le jeu de base suffit.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Commencer par la liste de contrôle de la version exacte](Setup.md) · [Pourquoi l’environnement d’exécution change](TECHNOLOGY.md#schéma-de-lancement)

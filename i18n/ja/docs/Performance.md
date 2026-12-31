@@ -262,7 +262,7 @@
 
 ## ネットワーク接続とテストの再現性
 
-準備済みのゲームは <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified 専用サーバーがなくてもお使いの PC でローカルプレイできます。ランチャーは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony からシステムソフトウェアを、<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist から[支援者一覧](TECHNOLOGY.md#ローカルデータとネットワークアクセス)を取得できます。このビルドでは更新用リポジトリが設定されていません。外部ガイドはブラウザーで開きます。[マルチプレイ](ROADMAP.md#マルチプレイ)は計画中で、開始日は未定です。サーバーのリソース使用量の計測結果はありません。
+準備済みのゲームは <picture><img src="../../../docs/marks/reclassified.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Reclassified 専用サーバーがなくてもお使いの PC でローカルプレイできます。ランチャーは <picture><img src="../../../docs/marks/sony.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Sony からシステムソフトウェアを、<picture><img src="../../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub Gist から[支援者一覧](TECHNOLOGY.md#ローカルデータとネットワークアクセス)を取得できます。このビルドでは更新用リポジトリが設定されていません。外部ガイドはブラウザーで開きます。[マルチプレイは 2027 年に提供開始予定です。](ROADMAP.md#マルチプレイ)サーバーのリソース使用量の計測結果はありません。
 
 タイトル ID、更新データ、ビルド、ドライバー、解像度、フレームレートの上限、垂直同期（VSync）、電源モードを記録します。シェーダーを準備し、同じ区間を 2 回プレイしてください。1 フレームに使える時間は 30 FPS で 33.3 ms、60 FPS で約 16.7 ms です。比較のたびに変更する設定は 1 つに絞ります。コミュニティガイドの報告フォームを使ってください。
 

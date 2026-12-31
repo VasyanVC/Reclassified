@@ -96,7 +96,7 @@ Laptop testowy z systemem <picture><img src="../../../docs/windows-mini.svg" wid
 
 <p>W kolejnym etapie planujemy prace nad wersją na <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS i integracją z Vita Sync. Następnie zamierzamy przenieść grę na pierwszą konsolę <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. Później być może powstanie wersja na <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U.</p>
 
-<p>Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony.</p>
+<p>Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.</p>
 
 [Etapy rozwoju](ROADMAP.md#kolejność-prac-nad-wersjami-na-poszczególne-platformy) · [Tryb wieloosobowy](ROADMAP.md#tryb-wieloosobowy)
 
@@ -199,6 +199,10 @@ Jeśli wydanie jest już zainstalowane, [przełącz się na nie bez ponownego im
 
 Aby zaimportować grę i aktualizację razem, wybierz folder zawierający <code>app0</code> i <code>patch0</code>. Oba muszą mieć ten sam identyfikator gry (Title ID). Ponowny import folderu <code>app0</code> zachowuje aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko <code>app0</code>. Przed zmianą wersji zamknij grę i utwórz kopię zapasową folderu [<picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md).
 
+> W wersji 0.0.2 w ustawieniach gry wybierz opcję Folder i wskaż folder nadrzędny jednego wydania. Program odczyta pliki `sce_sys/param.sfo` z podfolderów, aby rozpoznać grę, aktualizację, region i wersje. Do uruchomienia wersji 1.00 wystarczy gra podstawowa. Po pomyślnej weryfikacji gra uruchamia się z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
+>
+> `app/PCSB00232` + `patch/PCSB00232`
+
 </details>
 
 <details><summary>Mam kopię zapasową lub samą aktualizację</summary>
@@ -244,7 +248,7 @@ Update/PCSE00097/
 
 Utwórz profil lokalny. Otwórz sekcję „Przygotowanie gry” i wybierz „Folder” lub „Pakiet”. Jeśli podstawowa wersja gry i aktualizacja są osobno, możesz je wybrać w dowolnej kolejności. We wspólnym archiwum przechowuj je w oddzielnych katalogach. Zmiana identyfikatora gry kasuje poprzedni wybór źródła. Przed zaakceptowaniem wyboru launcher odczytuje lokalne metadane i sprawdza identyfikator oraz wersję gry. Użyj podstawowej wersji 1.00 i opcjonalnie aktualizacji 1.02. Pomyślna weryfikacja na tym etapie nie gwarantuje zgodności pliku wykonywalnego ani wszystkich zasobów.
 
-Wersja przenośna zawiera program <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> do obsługi archiwów ZIP, 7z i RAR. Umieść w archiwum najwyżej jedną podstawową wersję gry i jedną zgodną aktualizację. Jeśli archiwum zawiera nieobsługiwaną wersję lub drugą grę, launcher odrzuci cały wybór. Importer odrzuca zduplikowane ścieżki i zaszyfrowane wpisy. Zagnieżdżone archiwa rozpakuj osobno. Samodzielnego pliku PKG nie trzeba pakować do archiwum.
+Wersja przenośna zawiera program <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> do obsługi archiwów ZIP, 7z i RAR. Umieść w archiwum najwyżej jedną podstawową wersję gry i jedną zgodną aktualizację. Jeśli archiwum zawiera nieobsługiwaną wersję lub drugą grę, launcher odrzuci cały wybór. Importer odrzuca zduplikowane ścieżki i zaszyfrowane wpisy. **0.0.1** · Zagnieżdżone archiwa rozpakuj osobno. Samodzielnego pliku PKG nie trzeba pakować do archiwum. **0.0.2** · Archiwa ZIP, 7z i RAR mogą być zagnieżdżone na dwóch poziomach. Jeden import obejmuje maksymalnie 16 archiwów, 50 000 wpisów i łącznie 8 GiB danych po rozpakowaniu.
 
 **Jeśli nie można otworzyć archiwum <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR**, przetestuj je w programie <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip i sprawdź identyfikator oraz wersję każdej pozycji. Launcher rozpoznaje już zwykłe wpisy <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 z pustymi polami odsyłaczy. Jeśli archiwum przejdzie test, a launcher nadal je odrzuca, [zgłoś problem z konfiguracją](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml). Podaj wersję programu <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip oraz rozmiar danych po rozpakowaniu. Nie udostępniaj nazw plików, ścieżek ani danych gry.
 

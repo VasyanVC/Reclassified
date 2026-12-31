@@ -46,7 +46,7 @@ Open Information in the launcher and choose a section, or follow a link below to
 
 ## Multiplayer
 
-🌐 **Multiplayer is currently unavailable.** It may launch during work on <picture><img src="linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux, <picture><img src="android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android and mods, or during the <picture><img src="macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set. The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. Online modes and matchmaking services have not been confirmed.
+🌐 **Multiplayer is currently unavailable. Launch is planned for 2027.** The <picture><img src="windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows build currently supports local play. Online modes and matchmaking services have not been confirmed.
 
 There are no guarantees that the project will restore the original servers, <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation sign-in or trophy synchronization. [Network access today](TECHNOLOGY.md#local-data-and-network-access) · [Offline practice](Profiles.md#offline-practice-and-local-records)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Original Nintendo Switch"]
     S -.-> U["Wii U · Tentative"]
-    P -.-> MP["Possible multiplayer launch · no date"]
-    M -.-> MP
+    W -.-> MP["Multiplayer is planned for 2027."]
+
 ```
 
 **At every stage** we’ll keep optimizing performance, improving stability and refining the launcher and its interface.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | Original <picture><img src="nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Check memory, graphics and controls on the console. |
 | Possible later port | <picture><img src="wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No work is scheduled. |
 
-The dashed lines show two possible [multiplayer](#multiplayer) launch windows and the tentative console port. They do not indicate release dates.
+🌐 [Multiplayer is planned for 2027.](#multiplayer)
 
 ### What we’ll test in each phase
 

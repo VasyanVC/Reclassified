@@ -11,9 +11,9 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
     rows = list(csv.reader(stream))[1:]
 
 sources = {
-    "Folder": "Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID.",
+    "Folder": "Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID. **0.0.2** · Outer folder names can vary. The launcher finds `sce_sys/param.sfo` in subfolders and checks the region and version. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.",
     "PKG": "Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.",
-    "Archive": "The portable build includes 7-Zip for ZIP, 7z and RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. Extract nested archives separately before importing. Extraction times out after five minutes.",
+    "Archive": "The portable build includes 7-Zip for ZIP, 7z and RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. **0.0.1** · Extract nested archives separately before importing. Extraction times out after five minutes. **0.0.2** · ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.",
 }
 
 

@@ -76,7 +76,7 @@ Ich aktualisiere die [öffentliche Unterstützerliste](https://gist.github.com/V
 
 ## Neuerungen auf dem PC
 
-Auf der [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.
+Auf der [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) spielst du mit zwei Sticks, dem Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele bei. Der Mehrspielermodus ist noch nicht verfügbar. Der Start ist für 2027 geplant.
 
 ### Launcher und Spieleinrichtung
 
@@ -129,7 +129,7 @@ Der Entwickler meldet folgende Ergebnisse mit der aktuellen Version für <pictur
 | ✅ **[Training und Cheats](../../docs/guide/de.md#cheats-training-und-änderungen-am-spielfortschritt)** | Version 1.02 bietet acht Kampfmodifikatoren. Separate Tests bestätigten [sieben der acht Effekte](docs/Feedback.md#bekannte-einschränkungen-und-testlücken). Der Schutz von Verbündeten muss im Kampf noch überprüft werden. |
 | ✅ **[Profile und Trophäen](docs/Profiles.md#lokale-trophäen)** | Jedes Profil hat eigene Spielstände, Einstellungen und lokal gespeicherte Trophäen. |
 
-🌐 Der [Mehrspielermodus](docs/ROADMAP.md#mehrspielermodus) könnte während der gemeinsamen Phase für <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux und <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android oder während der Phase für <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. Die Synchronisierung von <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Trophäen und die offiziellen Online-Dienste sind nicht verfügbar.
+🌐 [Der Mehrspielermodus ist für 2027 geplant.](docs/ROADMAP.md#mehrspielermodus) Die Synchronisierung von <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Trophäen und die offiziellen Online-Dienste sind nicht verfügbar.
 
 <strong>Fehler melden.</strong> Wähle auf <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> das passende Formular. Gib die Launcher-Version, die Titel-ID, die Spielversion und die Schritte zum Reproduzieren des Fehlers an. Falls das Formular Protokollauszüge erlaubt, teile nur die relevanten Zeilen ohne persönliche Daten.
 
@@ -203,7 +203,7 @@ Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisc
 
 Wähle für <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 den Download zur automatischen Installation von <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, eine unveränderte PUP-Datei oder einen vorbereiteten Systemordner für 3.74. Der Launcher prüft Größe und SHA-256-Prüfsumme der PUP-Datei oder drei erforderliche Dateien im Ordner. Andere Versionen werden noch nicht unterstützt.
 
-Wähle für den gemeinsamen Import von Spiel und Update den Ordner mit <code>app0</code> und <code>patch0</code>. Beide müssen dieselbe Titel-ID haben. Für Version 1.00 genügt <code>app0</code>. Für das Training brauchst du Update 1.02.
+Wähle für den gemeinsamen Import von Spiel und Update den Ordner mit <code>app0</code> und <code>patch0</code>. Beide müssen dieselbe Titel-ID haben. Für Version 1.00 genügt <code>app0</code>. Für das Training brauchst du Update 1.02. **0.0.2** · Die übergeordneten Ordner dürfen beliebig heißen. Der Launcher sucht in Unterordnern nach `sce_sys/param.sfo` und prüft Region und Version. Nach erfolgreicher Prüfung startet das Spiel aus der lokalen Bibliothek. Du kannst ein separates Duplikat des Quellordners oder Archivs löschen. Behalte den gesamten Ordner Reclassified und eine Sicherungskopie für die Neuinstallation.
 
 ### Ersteinrichtung in neun Schritten
 

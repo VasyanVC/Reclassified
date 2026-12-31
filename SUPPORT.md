@@ -361,7 +361,7 @@ Yes. Give each player a separate profile. You can export one profile without exp
 
 **Data transfers.** The launcher does not send game statistics, saves or profile archives to the author. Local play requires no upload of the game to a project server. See [Updates, downloads and external sites](#updates-downloads-and-external-sites) for details on external requests.
 
-**Game services.** Multiplayer is currently unavailable. It may launch during work on the <picture><img src="docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set. [Multiplayer plan](docs/ROADMAP.md#multiplayer)
+**Game services.** Multiplayer is currently unavailable. Launch is planned for 2027. [🗺️ Development roadmap](docs/ROADMAP.md#multiplayer)
 
 The current build does not connect to official game servers, sign in to an online account or sync <picture><img src="docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. Profile trophies and results reflect local play.
 

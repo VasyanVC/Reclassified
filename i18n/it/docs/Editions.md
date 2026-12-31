@@ -20,6 +20,8 @@ Cerca l’ID del titolo sulla scheda di gioco o nei metadati dell’applicazione
 
 > 💡 **Hai già installato la versione 1.02?** Se importi di nuovo `app0`, l’aggiornamento per lo stesso ID del titolo rimane installato. Per provare la versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo `app0` in quella cartella. Lascia intatta la libreria originale.
 
+> 📂 Nella versione 0.0.2 scegli Cartella nella configurazione del gioco e seleziona la cartella che contiene una sola edizione. Il launcher legge i file `sce_sys/param.sfo` nelle sottocartelle per identificare il gioco, l’aggiornamento, la regione e le versioni. Per la versione 1.00 basta il gioco base.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Parti dalla lista di controllo per la tua versione esatta](Setup.md) · [Perché cambia il runtime](TECHNOLOGY.md#schema-di-avvio)

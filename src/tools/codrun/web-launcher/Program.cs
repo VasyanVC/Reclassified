@@ -1094,7 +1094,7 @@ internal sealed partial class Shell : Form
             if (task?.StartsWith("source-check:", StringComparison.Ordinal) == true)
                 throw new InvalidOperationException("Выберите пакет или папку Black Ops Declassified. Источник не распознан.");
             if (task?.StartsWith("source-archive:", StringComparison.Ordinal) == true)
-                throw new InvalidOperationException("Не удалось открыть архив. Проверьте, что установлен 7-Zip, архив без пароля и содержит файлы одного издания. Подробности в журнале.");
+                throw new InvalidOperationException("Не удалось открыть архив. Выберите архив одного издания без пароля. Подробности в журнале.");
             if (task?.StartsWith("source-install:", StringComparison.Ordinal) == true || task?.StartsWith("source-stage:", StringComparison.Ordinal) == true)
                 throw new InvalidOperationException("Проверьте базовую игру, выбранную версию и наличие лицензии для пакета. Подробности в журнале.");
             if (task?.StartsWith("preset-", StringComparison.Ordinal) == true)

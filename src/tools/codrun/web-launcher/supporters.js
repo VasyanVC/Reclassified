@@ -7,14 +7,14 @@ const $=s=>shadow.querySelector(s), card=$('.card'),full=$('.full'),zoom=$('.zoo
 const langs=['ru','en','de','fr','es','it','pl','ja']
 let lang=0
 const table=[
-'Спасибо за поддержку Reclassified|Подписки|Разовые донаты|Поддержать проект|Все участники|ПРО МУЛЬТИПЛЕЕР|Возможен запуск на этапе Linux и Android или на этапе macOS.|Пример данных|Профиль|На базе Project Nativ|мес.|Закрыть|Уровни подписки|Вариант|Скрыть панель|Развернуть QR-код|Благодарности',
-'Thank you for your support|Subscriptions|One-time donations|Support the project|All supporters|ABOUT MULTIPLAYER|Multiplayer may launch during the Linux and Android phase or the macOS phase.|Sample data|Profile|Built on Project Nativ|mo|Close|Subscription tiers|Design|Hide toolbar|Enlarge QR code|Credits',
-'Danke für eure Unterstützung|Abos|Einmalige Spenden|Projekt unterstützen|Alle Unterstützer|MEHRSPIELER|Start eventuell in der Phase für Linux und Android oder in der macOS-Phase.|Beispieldaten|Profil|Basierend auf Project Nativ|Monat|Schließen|Abo-Stufen|Entwurf|Leiste ausblenden|QR-Code vergrößern|Danksagung',
-'Merci pour votre soutien |Abonnements|Dons ponctuels|Soutenir le projet|Tous les soutiens|MODE MULTIJOUEUR|Lancement possible durant la phase Linux et Android ou la phase macOS.|Exemples|Profil|Basé sur Project Nativ|mois|Fermer|Niveaux d’abonnement|Modèle|Masquer la barre|Agrandir le code QR|Remerciements',
-'Gracias por el apoyo|Suscripciones|Donaciones puntuales|Apoya el proyecto|Ver todos|MODO MULTIJUGADOR|Posible lanzamiento en la fase de Linux y Android o en la de macOS.|Datos de ejemplo|Perfil|Basado en Project Nativ|mes|Cerrar|Niveles de suscripción|Diseño|Ocultar barra|Ampliar código QR|Agradecimientos',
-'Grazie per il sostegno|Abbonamenti|Donazioni singole|Sostieni il progetto|Tutti i sostenitori|MODALITÀ MULTIGIOCATORE|Il lancio potrebbe avvenire nella fase Linux e Android o in quella macOS.|Dati di esempio|Profilo|Basato su Project Nativ|mese|Chiudi|Livelli di abbonamento|Modello|Nascondi barra|Ingrandisci codice QR|Ringraziamenti',
-'Dziękuję za wsparcie|Subskrypcje|Jednorazowe wpłaty|Wesprzyj projekt|Wszyscy wspierający|TRYB WIELOOSOBOWY|Możliwy start na etapie prac nad wersjami na systemy Linux i Android lub na macOS.|Dane przykładowe|Profil|Na bazie Project Nativ|mies.|Zamknij|Poziomy subskrypcji|Wariant|Ukryj pasek|Powiększ kod QR|Podziękowania',
-'ご支援ありがとうございます|月額支援|単発の寄付|プロジェクトを支援|支援者一覧|マルチプレイについて|Linux 版と Android 版の開発中か、macOS への移植中に対応する可能性があります。|サンプルデータ|プロフィール|Project Nativ を使用|月|閉じる|月額プラン|デザイン|バーを隠す|QR コードを拡大|謝辞'
+'Спасибо за поддержку Reclassified|Подписки|Разовые донаты|Поддержать проект|Все участники|ПРО МУЛЬТИПЛЕЕР|Релиз мультиплеера запланирован на 2027 год.|Пример данных|Профиль|На базе Project Nativ|мес.|Закрыть|Уровни подписки|Вариант|Скрыть панель|Развернуть QR-код|Благодарности',
+'Thank you for your support|Subscriptions|One-time donations|Support the project|All supporters|ABOUT MULTIPLAYER|Multiplayer is planned for 2027.|Sample data|Profile|Built on Project Nativ|mo|Close|Subscription tiers|Design|Hide toolbar|Enlarge QR code|Credits',
+'Danke für eure Unterstützung|Abos|Einmalige Spenden|Projekt unterstützen|Alle Unterstützer|MEHRSPIELER|Der Mehrspielermodus ist für 2027 geplant.|Beispieldaten|Profil|Basierend auf Project Nativ|Monat|Schließen|Abo-Stufen|Entwurf|Leiste ausblenden|QR-Code vergrößern|Danksagung',
+'Merci pour votre soutien |Abonnements|Dons ponctuels|Soutenir le projet|Tous les soutiens|MODE MULTIJOUEUR|Le mode multijoueur est prévu pour 2027.|Exemples|Profil|Basé sur Project Nativ|mois|Fermer|Niveaux d’abonnement|Modèle|Masquer la barre|Agrandir le code QR|Remerciements',
+'Gracias por el apoyo|Suscripciones|Donaciones puntuales|Apoya el proyecto|Ver todos|MODO MULTIJUGADOR|El multijugador está previsto para 2027.|Datos de ejemplo|Perfil|Basado en Project Nativ|mes|Cerrar|Niveles de suscripción|Diseño|Ocultar barra|Ampliar código QR|Agradecimientos',
+'Grazie per il sostegno|Abbonamenti|Donazioni singole|Sostieni il progetto|Tutti i sostenitori|MODALITÀ MULTIGIOCATORE|Il multigiocatore è previsto per il 2027.|Dati di esempio|Profilo|Basato su Project Nativ|mese|Chiudi|Livelli di abbonamento|Modello|Nascondi barra|Ingrandisci codice QR|Ringraziamenti',
+'Dziękuję za wsparcie|Subskrypcje|Jednorazowe wpłaty|Wesprzyj projekt|Wszyscy wspierający|TRYB WIELOOSOBOWY|Premiera trybu wieloosobowego jest planowana na 2027 rok.|Dane przykładowe|Profil|Na bazie Project Nativ|mies.|Zamknij|Poziomy subskrypcji|Wariant|Ukryj pasek|Powiększ kod QR|Podziękowania',
+'ご支援ありがとうございます|月額支援|単発の寄付|プロジェクトを支援|支援者一覧|マルチプレイについて|マルチプレイは 2027 年に提供開始予定です。|サンプルデータ|プロフィール|Project Nativ を使用|月|閉じる|月額プラン|デザイン|バーを隠す|QR コードを拡大|謝辞'
 ].map(x=>x.split('|'));
 const titles=['Рядовой|Сержант|Капитан|Генерал|Маршал','Private|Sergeant|Captain|General|Marshal','Soldat|Feldwebel|Hauptmann|General|Marschall','Soldat|Sergent|Capitaine|Général|Maréchal','Soldado|Sargento|Capitán|General|Mariscal','Soldato|Sergente|Capitano|Generale|Maresciallo','Szeregowy|Sierżant|Kapitan|Generał|Marszałek','二等兵|軍曹|大尉|将軍|元帥'].map(x=>x.split('|'))
 const paths={expand:'M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15',close:'M5 5L19 19M5 19L19 5'}
@@ -137,7 +137,7 @@ const corner=document.getElementById('corner-menu')
 const popupStyle=document.createElement('style')
 popupStyle.textContent='#launcher[data-page="play"] #corner-menu{max-height:min(var(--board-limit,100vh),calc(max(475px,min(660px,100dvh - 138px)) - 83px))}'
 document.head.append(popupStyle)
-const shortPlan=["Даты пока нет.", "No date set yet.", "Termin noch offen.", "Date à définir.", "Sin fecha por ahora.", "Data da definire.", "Termin nieustalony.", "開始日は未定です。"]
+const shortPlan=["Планируем релиз в 2027 году.", "Planned for 2027.", "Für 2027 geplant.", "Prévu pour 2027.", "Previsto para 2027.", "Previsto per il 2027.", "Plan na 2027 rok.", "2027 年に提供開始予定。"]
 function place(){
  const rail=document.getElementById('primary-menu').getBoundingClientRect()
  const credit=document.querySelector('.nativ-credit')?.getBoundingClientRect()

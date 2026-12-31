@@ -76,7 +76,7 @@ src にはランチャー、再コンパイラー、ランタイムのソース�
 
 ## PC 版の変更点
 
-[<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。
+[<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは現在利用できません。2027 年に提供を開始する予定です。
 
 ### ランチャーとゲームの準備
 
@@ -129,7 +129,7 @@ src にはランチャー、再コンパイラー、ランタイムのソース�
 | ✅ **[練習とチート](../../docs/guide/ja.md#チートトレーニング進行状況の変化)** | バージョン 1.02 では 8 種類の戦闘用チートが使えます。個別テストで [8 種類のうち 7 種類の効果](docs/Feedback.md#既知の制限と未検証の項目)を確認しました。戦闘中に味方を保護する効果は未確認です。 |
 | ✅ **[プロフィールとトロフィー](docs/Profiles.md#ローカルトロフィー)** | セーブデータ、設定、ローカルでのトロフィー獲得記録はプロフィールごとに保存されます。 |
 
-🌐 [マルチプレイ](docs/ROADMAP.md#マルチプレイ)は <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux 版と <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android 版の開発中か、<picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS 版の開発中に提供を開始する可能性があります。開始日は未定です。<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。
+🌐 [マルチプレイは 2027 年に提供開始予定です。](docs/ROADMAP.md#マルチプレイ)<picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期と公式オンラインサービスは利用できません。
 
 <strong>不具合の報告。</strong><a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a> で内容に合ったフォームを選び、ランチャーのバージョン、タイトル ID、ゲームのバージョン、再現手順を記入してください。ログを共有するときは個人情報を削除し、該当箇所だけを抜粋してください。ログの抜粋が許可されている場合は、個人情報を削除し、該当する行だけを記載してください。
 
@@ -203,7 +203,7 @@ ZIP には <picture><img src="../../docs/marks/dotnet.svg" width="17" height="17
 
 <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> のシステムソフトウェア 3.74 は、ダウンロードを選ぶと <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a> のサイトから自動でインストールされます。未変更の PUP ファイルまたは準備済みの 3.74 のフォルダーも選べます。ランチャーは PUP のサイズと SHA-256 ハッシュ、またはフォルダー内の必須ファイル 3 点を検証します。他のバージョンにはまだ対応していません。
 
-ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。
+ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。バージョン 1.00 には <code>app0</code> だけで十分です。練習にはアップデート 1.02 が必要です。 **0.0.2** · 親フォルダーの名前は自由です。サブフォルダーから `sce_sys/param.sfo` を探し、地域とバージョンを確認します。確認が完了すると、ローカルライブラリからゲームを起動できます。削除できるのは元のフォルダーやアーカイブの外部にある重複コピーだけです。Reclassified フォルダー全体と再インストール用のバックアップは残してください。
 
 ### 9 ステップの初期設定
 

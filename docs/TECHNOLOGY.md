@@ -215,7 +215,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 #### What changed since <picture><img src="marks/playstationvita.svg" width="20" height="20" align="absmiddle" alt=""/></picture>PlayStation Vita
 
-<p><strong>The original.</strong> On <picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
+<p><strong>The original.</strong> On <picture><img src="marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is currently unavailable. Launch is planned for 2027.</p>
 
 <p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file. The first profile comes with display, graphics, sound, controls and HUD settings already in place.</p>
 
@@ -258,7 +258,7 @@ These guides follow <picture><img src="nativ-mini.svg" width="18" height="18" al
 
 [<picture><img src="marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) was released for <picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita in 2012. Its short missions were designed for handheld play. **Operations** contains ten missions, **Time Trials** offers five timed challenges and **Hostiles** tests how long you can withstand successive waves. The original also featured multiplayer.
 
-The current build supports local play. [Multiplayer](ROADMAP.md#multiplayer) may launch in one of two development phases. No date has been confirmed. The project does not currently connect to official game servers, sign in to an online account or sync <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [<picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
+The current build supports local play. [Multiplayer is planned for 2027.](ROADMAP.md#multiplayer) The project does not currently connect to official game servers, sign in to an online account or sync <picture><img src="marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation trophies. See the [original modes](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/) and [<picture><img src="marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita trophy list](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies).
 
 ## Launcher reference
 

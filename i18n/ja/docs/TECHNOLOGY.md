@@ -215,7 +215,7 @@ PC に保存される一覧には、ニックネーム、[定期購読のプラ�
 
 #### PlayStation Vita 版からの変更点
 
-<p><strong>オリジナル版。</strong> <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは今後対応する予定で、現在は利用できません。</p>
+<p><strong>オリジナル版。</strong> <picture><img src="../../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita では、2 本のスティックとタッチスクリーン、背面タッチパッドで操作します。PC 版でもミッションとトロフィーの獲得条件は同じです。マルチプレイは現在利用できません。2027 年に提供を開始する予定です。</p>
 
 <p><strong>ランチャー。</strong> プロフィールごとにセーブデータと設定を分けられます。ガイドの検索、BGM の操作、支援者一覧の閲覧もできます。更新の確認には配信元の設定が必要です。27 種類のアバターから好きなものを選び、プレイ時間を確認できます。プロフィールは設定や進行状況と一緒に ZIP ファイルで移行できます。最初のプロフィールでは、画面、グラフィック、サウンド、操作、HUD があらかじめ設定されています。</p>
 
@@ -258,7 +258,7 @@ PC に保存される一覧には、ニックネーム、[定期購読のプラ�
 
 [<picture><img src="../../../docs/marks/game.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Black Ops Declassified](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) は 2012 年に <picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita 向けに発売されました。短いミッションは携帯機でのプレイを想定したものです。「作戦」には 10 のミッション、「タイムトライアル」には時間を競う 5 つの課題があり、「敵部隊」では次々と押し寄せる敵にどこまで耐えられるかを試します。原作にはマルチプレイもありました。
 
-現在のビルドではローカルプレイが可能です。[マルチプレイ](ROADMAP.md#マルチプレイ)の提供を開始する可能性がある段階は 2 つあり、日程は未定です。現時点では公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation トロフィーの同期は行いません。[原作のモード](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/)と [<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のトロフィー一覧](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies)を参照してください。
+現在のビルドではローカルプレイが可能です。[マルチプレイは 2027 年に提供開始予定です。](ROADMAP.md#マルチプレイ)現時点では公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation トロフィーの同期は行いません。[原作のモード](https://gamerliving.net/review/a-trial-in-fps-on-the-ps-vita-call-of-duty-black-ops-declassified-review/)と [<picture><img src="../../../docs/marks/playstationvita.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Vita のトロフィー一覧](https://www.truetrophies.com/game/call-of-duty-black-ops-declassified/trophies)を参照してください。
 
 ## ランチャーの解説
 

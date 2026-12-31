@@ -20,7 +20,8 @@ internal sealed partial class Shell
         return File.Exists(Path.Combine(legacy, "libgxm_es4.suprx.elf")) ? ("…", legacy) : (null, null);
     }
 
-    private sealed record SetupOrigins(string? game, string? software, string? softwareVersion, string? usGame = null, string? euGame = null, string? jpGame = null);
+    private sealed record SetupOrigins(string? game, string? software, string? softwareVersion, string? usGame = null, string? euGame = null, string? jpGame = null,
+        Dictionary<string, string>? localCopies = null);
     private sealed record FileStorage(string saves, string application, string? gameSource,
         string? game, string? softwareSource, string? software);
 
@@ -53,21 +54,36 @@ internal sealed partial class Shell
         finally { File.Delete(temporary); }
     }
 
+    // A selected path is only a shortcut in the file browser. A receipt belongs to
+    // this library and edition, and is invalidated before any replacement starts.
+    private static void MarkLocalCopy(string library, string id, string? version)
+    {
+        RememberOrigin(library, origin =>
+        {
+            var copies = origin.localCopies ?? new Dictionary<string, string>();
+            if (version == null && !copies.ContainsKey(id)) return origin;
+            var next = new Dictionary<string, string>(copies);
+            if (version == null) next.Remove(id);
+            else next[id] = version;
+            return origin with { localCopies = next };
+        });
+    }
+
     private static string? ExistingSource(string? path, bool allowDirectory = false)
     {
         if (path == null || !Path.IsPathFullyQualified(path)) return null;
         return File.Exists(path) || (allowDirectory && Directory.Exists(path)) ? path : null;
     }
 
-    private static FileStorage StorageLocations(string library, string savePath, string region)
+    private static FileStorage StorageLocations(string library, string savePath, string region, bool revealSources = false)
     {
         var game = Assets(library, region);
         var software = FindSoftwareFolder(library);
         var origin = ReadOrigins(library);
         return new(Path.GetFullPath(savePath), Path.GetFullPath(AppContext.BaseDirectory),
-            ExistingSource(region == JpId ? origin.jpGame : region == EuId ? origin.euGame : region == UsId ? origin.usGame : origin.game, allowDirectory: true),
+            !revealSources ? null : ExistingSource(region == JpId ? origin.jpGame : region == EuId ? origin.euGame : region == UsId ? origin.usGame : origin.game, allowDirectory: true),
             File.Exists(Path.Combine(game, "sce_sys", "param.sfo")) ? game : null,
-            software.version != null && software.version == origin.softwareVersion ? ExistingSource(origin.software) : null,
+            revealSources && software.version != null && software.version == origin.softwareVersion ? ExistingSource(origin.software) : null,
             software.directory);
     }
 
@@ -86,7 +102,7 @@ internal sealed partial class Shell
         var library = state.GetProperty("libraryPath").GetString()!;
         var save = state.GetProperty("savePath").GetString()!;
         var profile = Path.GetDirectoryName(ProfileHudFile(save))!;
-        var paths = StorageLocations(library,save,region);
+        var paths = StorageLocations(library,save,region,revealSources: true);
         var items = new Dictionary<string, StorageItem>();
         void Add(string key, string? path, bool folder = true, string? name = null)
         {
@@ -192,7 +208,7 @@ internal sealed partial class Shell
     private enum DialogLabel
     {
         Folder, Package, Pup, Import, Export, Legacy, PortableFolder, LibraryFolder,
-        Portable, Move, SwitchData, CopyData, MoveData, Browser
+        Portable, Move, SwitchData, CopyData, MoveData, Browser, GameLayout, GameArchive
     }
 
     private static string DialogCopy(DialogLabel label, string? language)
@@ -204,6 +220,24 @@ internal sealed partial class Shell
 
         return label switch
         {
+            DialogLabel.GameArchive => TextFor(
+                "Проверьте архив. Выберите одно издание без пароля. Если архивов несколько, распакуйте внешний и попробуйте снова.",
+                "Choose one edition in an archive without a password. For nested archives, try unpacking the outer archive first.",
+                "Wähle ein Archiv ohne Passwort mit nur einer Ausgabe. Entpacke bei verschachtelten Archiven zuerst das äußere Archiv.",
+                "Choisissez une seule édition dans une archive sans mot de passe. Si les archives sont imbriquées, décompressez d’abord l’archive principale.",
+                "Elige un archivo sin contraseña con una sola edición. Si contiene otros archivos comprimidos, descomprime primero el exterior.",
+                "Scegli un archivio senza password con una sola edizione. Se contiene altri archivi, estrai prima quello esterno.",
+                "Wybierz archiwum bez hasła z jednym wydaniem gry. Jeśli zawiera inne archiwa, najpierw rozpakuj archiwum zewnętrzne.",
+                "パスワードのないアーカイブで 1 つの地域版を選んでください。入れ子の場合は外側のアーカイブを先に展開してください。"),
+            DialogLabel.GameLayout => TextFor(
+                "Выберите папку одного издания. У игры и обновления должен совпадать регион.",
+                "Select one edition. The game and update must be from the same region.",
+                "Wähle eine Ausgabe aus. Spiel und Update müssen aus derselben Region stammen.",
+                "Sélectionnez une seule édition. Le jeu et la mise à jour doivent correspondre à la même région.",
+                "Elige una sola edición. El juego y la actualización deben ser de la misma región.",
+                "Scegli una sola edizione. Il gioco e l’aggiornamento devono essere della stessa regione.",
+                "Wybierz jedno wydanie. Gra i aktualizacja muszą pochodzić z tego samego regionu.",
+                "エディションを 1 つ選択してください。ゲームと更新データの地域は一致している必要があります。"),
             DialogLabel.Folder => TextFor(
                 "Выберите папку с игрой или обновлением",
                 "Choose a game or update folder",

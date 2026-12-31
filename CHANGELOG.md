@@ -9,6 +9,10 @@
 
 ## 0.0.2 · RecompLauncher · Files and build steps
 
+- 📂 In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required.
+- 📦 ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.
+- 🌐 Multiplayer is currently unavailable. Launch is planned for 2027.
+
 Local tests covered all four regional selections, invalid inputs, profile separation and a launch of PCSB00232 with update 1.02. These tests used SDK arguments. Catalog installation has not been tested.
 
 In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.

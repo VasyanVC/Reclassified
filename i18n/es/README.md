@@ -76,7 +76,7 @@ Actualizo a mano la [lista pública de colaboradores](https://gist.github.com/Va
 
 ## Novedades en PC
 
-En [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) juegas con dos palancas, la pantalla táctil y el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos originales. El modo multijugador está previsto, pero aún no está disponible.
+En [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) juegas con dos palancas, la pantalla táctil y el panel táctil trasero. La versión para PC conserva las misiones y los objetivos de los trofeos originales. El multijugador aún no está disponible. Su lanzamiento está previsto para 2027.
 
 ### Lanzador y configuración del juego
 
@@ -129,7 +129,7 @@ El desarrollador informa de los siguientes resultados con la versión actual par
 | ✅ **[Entrenamiento y trucos](../../docs/guide/es.md#trucos-entrenamiento-y-cambios-en-el-progreso)** | La versión 1.02 ofrece ocho modificadores de combate. En pruebas específicas se observaron [siete de los ocho efectos](docs/Feedback.md#límites-conocidos-y-pruebas-pendientes). Falta verificar la protección de los aliados en combate. |
 | ✅ **[Perfiles y trofeos](docs/Profiles.md#trofeos-locales)** | Cada perfil conserva sus propias partidas guardadas, sus ajustes y su registro local de trofeos. |
 
-🌐 El [modo multijugador](docs/ROADMAP.md#multijugador) podría llegar durante la fase de <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android o la de <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. La sincronización de trofeos de <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation y los servicios oficiales en línea no están disponibles.
+🌐 [El multijugador está previsto para 2027.](docs/ROADMAP.md#multijugador) La sincronización de trofeos de <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation y los servicios oficiales en línea no están disponibles.
 
 <strong>Informar de un problema.</strong> Elige el formulario adecuado en <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Indica la versión del lanzador, el ID del título, la versión del juego y los pasos para reproducir el problema. Si el formulario admite extractos del registro, comparte solo las líneas pertinentes sin datos personales.
 
@@ -203,7 +203,7 @@ El lanzador detecta la región y la versión de tu copia y selecciona automátic
 
 Para instalar el software de <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 automáticamente desde <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, elige la opción de descarga. También puedes seleccionar un archivo PUP original o una carpeta del sistema 3.74 ya preparada. El lanzador comprueba el tamaño y el hash SHA-256 del PUP o los tres archivos necesarios de la carpeta. Aún no se admiten otras versiones.
 
-Para importar el juego y la actualización a la vez, selecciona la carpeta que contiene <code>app0</code> y <code>patch0</code>. Ambos deben tener el mismo ID de título. Para la versión 1.00 basta con <code>app0</code>. El entrenamiento requiere la actualización 1.02.
+Para importar el juego y la actualización a la vez, selecciona la carpeta que contiene <code>app0</code> y <code>patch0</code>. Ambos deben tener el mismo ID de título. Para la versión 1.00 basta con <code>app0</code>. El entrenamiento requiere la actualización 1.02. **0.0.2** · Las carpetas superiores pueden tener cualquier nombre. El lanzador busca `sce_sys/param.sfo` en las subcarpetas y comprueba la región y la versión. Tras la verificación, el juego se inicia desde la biblioteca local. Puedes borrar el duplicado externo de la carpeta o del archivo original. Conserva toda la carpeta Reclassified y una copia de seguridad para volver a instalar el juego.
 
 ### Configuración inicial en nueve pasos
 

@@ -46,7 +46,7 @@ def archive_members(path):
                             capture_output=True, encoding="utf-8", check=True, timeout=60)
     if len(result.stdout) > 24 * 1024**2:
         raise ValueError("Too many archive records")
-    members, entries, total = [], set(), 0
+    members, containers, entries, total = [], [], set(), 0
     for block in result.stdout.strip("\n").split("\n\n"):
         pairs = [line.split(" = ", 1) for line in block.splitlines()]
         if any(len(pair) != 2 for pair in pairs):
@@ -71,7 +71,9 @@ def archive_members(path):
             members.append(member.parent.parent)
         elif member.suffix.lower() == ".pkg":
             members.append(member)
-    return list(dict.fromkeys(members)), total
+        elif member.suffix.lower() in {".zip", ".7z", ".rar"}:
+            containers.append(member)
+    return list(dict.fromkeys(members)), containers, total, len(entries)
 
 
 def validate_source(kind, title, version):
@@ -81,31 +83,60 @@ def validate_source(kind, title, version):
         raise ValueError(f"Expected {title} base 1.00 or update 1.02")
 
 
+def unpack_components(path, temp):
+    """Expand only container archives outside Vita components, with one shared budget."""
+    pending = [(path, 0)]
+    count = entries = total = 0
+    while pending:
+        source, depth = pending.pop()
+        count += 1
+        members, containers, size, number = archive_members(source)
+        entries += number
+        total += size
+        if entries > 50000 or total > ARCHIVE_LIMIT:
+            raise ValueError("Combined game archives exceed the import limit")
+        if not members and not containers:
+            raise ValueError("Archive contains no PS Vita packages or game folders")
+        if shutil.disk_usage(temp).free < size + 256 * 1024**2:
+            raise ValueError("Not enough space to unpack the game archive")
+        target = temp / str(count)
+        target.mkdir()
+        subprocess.run([SEVEN_ZIP, "x", "-y", "-aos", "-sccUTF-8", "-p-", f"-o{target}", "--", source],
+                       stdout=subprocess.DEVNULL, check=True, timeout=300)
+        for item in target.rglob("*"):
+            if item.is_symlink() or item.is_junction() or not item.resolve().is_relative_to(target):
+                raise ValueError("Archive tried to create a link outside the import folder")
+        roots = set(members)
+        for member in containers:
+            nested = target.joinpath(*member.parts)
+            if not nested.is_file() or any(parent in roots for parent in member.parents):
+                continue
+            if depth >= 2 or count + len(pending) >= 16:
+                raise ValueError("Too many nested archives. Extract the outer archive first.")
+            pending.append((nested, depth + 1))
+        for member in members:
+            candidate = target.joinpath(*member.parts)
+            if (candidate / "build.psa").is_file() and (candidate / "patch1.psa").is_file():
+                continue  # Ignore an already merged view, as in the folder picker.
+            yield candidate
+
+
 def inspect_archive(path):
     if not SEVEN_ZIP.is_file():
-        raise ValueError("7-Zip is required to open this archive")
-    members, total = archive_members(path)
-    if not members:
-        raise ValueError("Archive contains no PS Vita packages or game folders")
-    if shutil.disk_usage(tempfile.gettempdir()).free < total + 256 * 1024**2:
-        raise ValueError("Not enough space to unpack the game archive")
+        raise ValueError("Missing bundled 7-Zip")
     temp = Path(tempfile.mkdtemp(prefix="reclassified-source-")).resolve()
     try:
-        subprocess.run([SEVEN_ZIP, "x", "-y", "-aos", "-sccUTF-8", "-p-", f"-o{temp}", "--", path],
-                       stdout=subprocess.DEVNULL, check=True, timeout=300)
-        for item in temp.rglob("*"):
-            if item.is_symlink() or item.is_junction() or not item.resolve().is_relative_to(temp):
-                raise ValueError("Archive tried to create a link outside the import folder")
         sources = []
-        for member in members:
-            candidate = temp.joinpath(*member.parts)
+        for candidate in unpack_components(path, temp):
             kind, title, version, _, _ = packs.identity(str(candidate))
-            if kind in {"game", "update"}:
-                # Check the whole selection before advertising or staging its base.
-                validate_source(kind, title, version)
-                sources.append(dict(kind=kind, title=title, version=version, path=str(candidate)))
-        if not sources or len({s['title'] for s in sources}) != 1 or len({s['kind'] for s in sources}) != len(sources):
-            raise ValueError("Choose an archive containing one edition and at most one base game and one update")
+            if kind not in {"game", "update"}:
+                continue
+            validate_source(kind, title, version)
+            if any(s["title"] != title or s["kind"] == kind for s in sources):
+                raise ValueError("Choose one edition and at most one base game and one update")
+            sources.append(dict(kind=kind, title=title, version=version, path=str(candidate)))
+        if not sources:
+            raise ValueError("Archive contains no supported game or update")
         return dict(directory=str(temp), sources=sources)
     except BaseException:
         if temp.parent == Path(tempfile.gettempdir()).resolve() and temp.name.startswith("reclassified-source-"):
@@ -164,6 +195,19 @@ def stage_folder(source, dest, kind, title):
             raise
 
 
+def check_local_tree(root):
+    # The confirmed working copy must not depend on a removable source via links.
+    # Hard links between the library's base and combined view are self-contained.
+    def fail(error):
+        raise error
+
+    for folder, dirs, files in os.walk(root, onerror=fail):
+        for name in ["", *dirs, *files]:
+            item = Path(folder) / name
+            if item.is_symlink() or item.is_junction():
+                raise ValueError("The installed game must use local files")
+
+
 def prepare_region(dest, title):
     hashes = edition_hashes(title)
     if not (dest / "patch0").exists():
@@ -180,6 +224,10 @@ def prepare_region(dest, title):
     if not any((dest / folder / f"audio/vo/vo_ops_{voice}.fsb").is_file() for folder in hashes):
         raise ValueError(f"Missing {title} voice bank ({voice})")
     subprocess.run([sys.executable, "-I", str(HERE / "vitarecomp.py"), "import", title], check=True)
+    for part in hashes:
+        check_local_tree(dest / part)
+    if "patch0" in hashes:
+        check_local_tree(dest / "app0_patched")
     game = vitarecomp.Game(title, "run")
     out = dest / "recomp"
     tools = Path(vitarecomp.RECOMPILER)

@@ -361,7 +361,7 @@ Issues が使える場合は Issues → New issue → Game setup and first launc
 
 <strong>データ転送。</strong>ランチャーはプレイ統計、セーブデータ、プロフィールのアーカイブを作者に送信しません。ローカルプレイのためにゲームをプロジェクトのサーバーにアップロードする必要もありません。外部へのリクエストについては「[更新、ダウンロード、外部サイト](#更新ダウンロード外部サイト)」をご覧ください。
 
-<strong>ゲームのオンラインサービス。</strong>マルチプレイはまだ利用できません。<picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。[マルチプレイの計画](docs/ROADMAP.md#マルチプレイ)
+マルチプレイは現在利用できません。2027 年に提供を開始する予定です。 [🗺️ 開発ロードマップ](docs/ROADMAP.md#マルチプレイ)
 
 現行版では公式ゲームサーバーへの接続、オンラインアカウントへのサインイン、<picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation のトロフィー同期は行いません。プロフィールのトロフィーと成績にはローカルプレイの結果が記録されます。
 

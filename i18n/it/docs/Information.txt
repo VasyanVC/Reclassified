@@ -65,9 +65,9 @@ mancante / L’overlay non si apre / Scatti nel gioco / Segnalare un errore
 
 01  Differenze tra la versione per PC e l’originale per PS Vita
 
-Il gioco originale. Su PlayStation Vita usi le due levette, lo schermo tattile e il touch pad
-posteriore. La versione per PC mantiene le missioni e i requisiti per ottenere i trofei del
-gioco originale. Il multigiocatore è in programma, ma non è ancora disponibile su PC.
+Il gioco originale. Su PlayStation Vita usi le due levette, lo schermo tattile e il touch
+pad posteriore. La versione per PC mantiene le missioni e i requisiti per ottenere i trofei
+del gioco originale. Il multigiocatore non è ancora disponibile. Il lancio è previsto per il 2027.
 
 Launcher. Crea profili con salvataggi e impostazioni separati. Cerca nella guida, gestisci la
 musica di sottofondo e consulta l’elenco dei sostenitori. Per verificare la disponibilità di
@@ -222,9 +222,9 @@ Nella fase successiva prevediamo di lavorare alla versione per macOS e all’int
 Vita Sync. Poi intendiamo portare il gioco sulla prima Nintendo Switch. In seguito potremmo
 valutare una versione per Wii U.
 
-Il multigiocatore non è ancora disponibile. Potrebbe arrivare durante lo sviluppo delle mod e
-delle versioni per Linux e Android oppure nella fase dedicata a macOS. Non è stata fissata una
-data.
+Il multigiocatore non è
+ancora disponibile. Il lancio
+è previsto per il 2027.
 
 In GitHub Releases, scegli Reclassified-0.0.1-Windows-x64.zip nella sezione Assets. Gli
 archivi Source code non contengono il launcher.
@@ -583,12 +583,12 @@ installazioni.
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Puoi scegliere i file in qualsiasi ordine. Se selezioni un PUP, il launcher installa prima il
-software di sistema. Per importare insieme il gioco e l’aggiornamento, seleziona la cartella
-che contiene app0 e patch0. L’ID del titolo deve coincidere. Se importi di nuovo app0,
-l’aggiornamento 1.02 già installato per lo stesso ID del titolo rimane attivo. Per avviare la
-versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo app0 in
-quella cartella.
+Puoi scegliere i file in qualsiasi ordine. Se selezioni un PUP, il launcher installa prima il software di sistema. Per importare insieme
+il gioco e l’aggiornamento, seleziona la cartella che contiene app0 e patch0. Le cartelle superiori possono avere qualsiasi nome. Il launcher cerca
+sce_sys/param.sfo nelle sottocartelle e verifica la regione e la versione (app/PCSB00232 + patch/PCSB00232). L’ID del titolo deve coincidere. Se importi di nuovo app0,
+l’aggiornamento 1.02 già installato per lo stesso ID del titolo rimane attivo. Per avviare la versione 1.00 separatamente, estrai lo ZIP in
+una nuova cartella vuota e importa solo app0 in quella cartella. Una volta completata la verifica, il gioco si avvia dalla libreria
+locale. Puoi eliminare il duplicato esterno della cartella o dell’archivio originale. Conserva l’intera cartella Reclassified e una copia di sicurezza per la reinstallazione.
 
 Vedi anche · Lingua del launcher, lingua del gioco e regione / Importazione di ZIP, 7z, RAR e
 PKG / Download e installazione del software di sistema / Shader
@@ -598,10 +598,10 @@ PKG / Download e installazione del software di sistema / Shader
 In «Configura gioco» scegli l’opzione per i pacchetti. La versione portatile include 7-Zip per
 gli archivi ZIP, 7z e RAR. Puoi selezionare direttamente un file PKG.
 
-Cosa puoi importare insieme. Usa una sola edizione per archivio. Puoi includere il gioco base
-con un aggiornamento, solo il gioco base o solo l’aggiornamento. Il sistema di importazione
-cerca file PKG e cartelle contenenti sce_sys/param.sfo. Se il gioco si trova in uno ZIP
-interno, estrai prima quello ZIP separatamente.
+Importa il gioco base, il relativo aggiornamento o entrambi per la stessa regione.
+Il launcher cerca i file PKG e le cartelle che contengono sce_sys/param.sfo. Gli archivi
+ZIP, 7z e RAR possono essere annidati fino a due livelli. Ogni importazione è
+limitata a 16 archivi, 50.000 voci e 8 GiB di dati estratti in totale.
 
 Estrazione manuale. Apri il tuo archivio in 7-Zip, scegli «Estrai» e seleziona una cartella
 vuota separata. Mantieni la struttura delle cartelle. Se ottieni un file PKG, selezionalo nel
@@ -1708,10 +1708,10 @@ Trasferimenti dati. Il launcher non invia all’autore statistiche di gioco, sal
 archivi dei profili. Per giocare in locale non devi caricare il gioco su un server del
 progetto. La sezione dedicata alla rete elenca le richieste esterne.
 
-Servizi di gioco. Il multigiocatore non è ancora disponibile. Potrebbe arrivare durante lo
-sviluppo delle mod e delle versioni per Linux e Android oppure nella fase dedicata a macOS.
-Non è stata fissata una data. La versione attuale non si collega ai server ufficiali del
-gioco, non accede ad account online e non sincronizza i trofei con PlayStation.
+Servizi di gioco. Il multigiocatore non è ancora disponibile.
+Il lancio è previsto per il 2027. La versione attuale
+non si collega ai server ufficiali del gioco, non accede
+ad account online e non sincronizza i trofei con PlayStation.
 
 Prima di condividere una registrazione, controlla l’intestazione dell’overlay e le notifiche.
 Potrebbero essere visibili il tuo nome giocatore, il tuo avatar e i tuoi trofei. Per segnalare

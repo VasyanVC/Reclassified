@@ -96,7 +96,7 @@ src にはランチャー、再コンパイラー、ランタイムのソース�
 
 <p>次の段階では、<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植と Vita Sync との連携を進める予定です。続いて初代 <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a> への移植を計画しています。その後、<picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U 版を開発する可能性もありますが、まだ未定です。</p>
 
-<p>マルチプレイはまだ利用できません。<picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux 版、<picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android 版、Mod の開発中か、<picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS への移植中に提供を開始する可能性があります。開始日は未定です。</p>
+<p>マルチプレイは現在利用できません。2027 年に提供を開始する予定です。</p>
 
 [開発の各段階](ROADMAP.md#プラットフォーム別の開発順序) · [マルチプレイ](ROADMAP.md#マルチプレイ)
 
@@ -199,6 +199,10 @@ ZIP には <picture><img src="../../../docs/marks/dotnet.svg" width="17" height=
 
 ゲームとアップデートをまとめて取り込むには、<code>app0</code> と <code>patch0</code> が入っているフォルダーを選択します。両方のタイトル ID が一致している必要があります。<code>app0</code> を再度取り込んでも、同じタイトル ID の更新データ 1.02 は残ります。1.00 を別に起動するには、新しい空のフォルダーに ZIP を展開し、そちらで <code>app0</code> だけを取り込んでください。バージョンを変更する前にゲームを終了し、[<picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) フォルダーをバックアップしてください。
 
+> バージョン 0.0.2 ではゲームのセットアップで「フォルダー」を選び、1 つの地域版が入っている親フォルダーを指定します。ランチャーはサブフォルダー内の `sce_sys/param.sfo` を読み取り、本編、更新データ、地域、バージョンを判別します。1.00 では本編だけでプレイできます。確認が完了すると、ローカルライブラリからゲームを起動できます。削除できるのは元のフォルダーやアーカイブの外部にある重複コピーだけです。Reclassified フォルダー全体と再インストール用のバックアップは残してください。
+>
+> `app/PCSB00232` + `patch/PCSB00232`
+
 </details>
 
 <details><summary>バックアップまたは更新データしかない場合</summary>
@@ -244,7 +248,7 @@ Update/PCSE00097/
 
 ローカルプロフィールを作成し、「ゲームの準備」で「フォルダー」または「パッケージ」を選びます。本編と更新データが別々の場合は、どちらを先に選んでも構いません。1 つのアーカイブにまとめる場合も、フォルダーは分けてください。タイトル ID を変更すると、それまでの読み込み元の選択は解除されます。ランチャーは手元のファイルのメタデータを読み取り、タイトル ID とバージョンを確認してから選択を受け付けます。本編は 1.00、任意の更新データは 1.02 を使用してください。この検証に合格しても、実行ファイルやすべてのリソースが一致する保証はありません。
 
-ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。 1 つのアーカイブに入れられるのは、本編とそれに対応する更新データがそれぞれ 1 つまでです。未対応バージョンや別のゲームが含まれていると、ランチャーは選択全体を拒否します。パスの重複や暗号化された項目もインポートできません。アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。
+ポータブル版には ZIP、7z、RAR の展開用に <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> が含まれています。 1 つのアーカイブに入れられるのは、本編とそれに対応する更新データがそれぞれ 1 つまでです。未対応バージョンや別のゲームが含まれていると、ランチャーは選択全体を拒否します。パスの重複や暗号化された項目もインポートできません。**0.0.1** · アーカイブ内のアーカイブは別途展開してください。単体の PKG をアーカイブにまとめる必要はありません。 **0.0.2** · ZIP、7z、RAR は 2 階層まで入れ子にできます。1 回のインポートの上限は、アーカイブ 16 個、合計 50,000 項目、展開後の合計サイズ 8 GiB です。
 
 **<picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR アーカイブを開けない場合**は、手元のファイルを <picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip でテストし、各項目のタイトル ID とバージョンを確認します。現在のランチャーはリンク欄が空の通常の <picture><img src="../../../docs/marks/winrar.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;RAR5 項目にも対応しています。テストに合格してもランチャーが受け付けない場合は、[セットアップの問題を報告](https://github.com/VasyanVC/Reclassified/issues/new?template=setup.yml)してください。<picture><img src="../../../docs/marks/7zip.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;7-Zip のバージョンと展開後のサイズを記載し、ファイル名、パス、ゲームデータは公開しないでください。
 

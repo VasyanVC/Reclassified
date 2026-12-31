@@ -20,6 +20,8 @@ Die Titel-ID findest du auf der Spielkarte oder in den Metadaten der Anwendung. 
 
 > 💡 **Version 1.02 ist schon installiert?** Beim erneuten Import von `app0` bleibt das Update für diese Titel-ID erhalten. Um 1.00 separat zu testen, entpacke die ZIP-Datei in einen neuen, leeren Ordner und importiere dort nur `app0`. Lass deine bisherige Bibliothek unverändert.
 
+> 📂 Wähle in Version 0.0.2 bei der Spieleinrichtung die Option „Ordner“ und gib den übergeordneten Ordner einer Ausgabe an. Der Launcher erkennt Spiel, Update, Region und Versionen anhand von `sce_sys/param.sfo` in den Unterordnern. Für 1.00 reicht das Hauptspiel.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Mit der Checkliste für die genaue Version beginnen](Setup.md) · [Warum die Laufzeitumgebung wechselt](TECHNOLOGY.md#ablaufdiagramm-zum-spielstart)

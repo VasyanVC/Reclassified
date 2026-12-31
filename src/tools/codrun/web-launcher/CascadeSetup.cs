@@ -186,7 +186,7 @@ internal sealed partial class Shell
         var mount = installed is UsId or EuId or JpId ? Assets(library,installed) : Path.Combine(library,"decrypted",TitleId,"recomp","fs","app0");
         CreateMissing(link, Path.GetRelativePath(fs,mount));
     }
-    private sealed record Installation(string game, string firmware, bool prepared, string edition, string version, string[] editions, Dictionary<string,string> versions);
+    private sealed record Installation(string game, string firmware, bool prepared, string edition, string version, string[] editions, Dictionary<string,string> versions, bool localCopy);
     private static string CacheDir(JsonElement state) => state.GetProperty("shaderCachePath").GetString() ?? "";
     private static string SelectedBinary(string id, string version) => Path.Combine(Environment.GetEnvironmentVariable("RECOMP_FROZEN_BUILD") ?? AppContext.BaseDirectory,
         "game_" + Environment.GetEnvironmentVariable("ATIV_CODBOD_BIN") + (version == "1.00" ? $"_{id}_100.exe" : id == UsId ? "_us.exe" : ".exe"));
@@ -283,7 +283,35 @@ internal sealed partial class Shell
         var stamp = Path.Combine(cache, "reclassified-preflight.txt");
         var prepared = ready && installed != null && Directory.Exists(cache) && File.Exists(stamp) && File.Exists(PreparedModules(state)) &&
             File.Exists(Path.Combine(cache,"warm.txt")) && ShaderStampMatches(File.ReadAllText(stamp), ShaderStamp(state,gameVersion));
-        return new(ready ? id + " · " + gameVersion : "", installed ?? "", prepared, ready ? id : "", ready ? gameVersion : "", editions.ToArray(), versions);
+        return new(ready ? id + " · " + gameVersion : "", installed ?? "", prepared, ready ? id : "", ready ? gameVersion : "", editions.ToArray(), versions,
+            ready && installed != null && ReadOrigins(library).localCopies?.GetValueOrDefault(id) == gameVersion);
+    }
+
+    private async Task<SourceChoice> StageSelectedFolder(string root, string? language)
+    {
+        var parts = new List<ArchiveSource>();
+        try
+        {
+            var folders = await Task.Run(() => GameFolderSearch.Find(root));
+            foreach (var folder in folders)
+            {
+                // Use the existing native SFO reader and version checks, never the path as a hint.
+                var source = await CheckFolder(folder);
+                if (parts.Any(p => p.kind == source.kind || p.title != source.title))
+                    throw new InvalidDataException("Ambiguous game selection.");
+                parts.Add(source);
+            }
+        }
+        catch (Exception error) when (error is InvalidDataException or IOException or UnauthorizedAccessException)
+        {
+            throw new InvalidDataException(DialogCopy(DialogLabel.GameLayout, language), error);
+        }
+
+        // Do not change the draft until all components have passed validation.
+        if (parts.Count == 2 && parts[0].kind == "update") parts.Reverse();
+        if (parts.Count == 1 && parts[0].kind == "game" && chosenGame != null)
+            chosenUpdate = chosenUpdateVersion = null;
+        return SelectGameSources(root, parts.ToArray());
     }
 
     private async Task<object?> ChooseSource(string kind, string? uiLocale)
@@ -293,21 +321,7 @@ internal sealed partial class Shell
         {
             using var picker = new FolderBrowserDialog { Description = DialogCopy(DialogLabel.Folder, uiLocale), UseDescriptionForTitle = true };
             if (picker.ShowDialog(this) != DialogResult.OK) return null;
-            var path=picker.SelectedPath;
-            if (!Directory.Exists(Path.Combine(path,"app0"))) return await StageGameSource(path);
-            var sources=new List<ArchiveSource>();
-            foreach (var item in new[]{("app0","game"),("patch0","update")})
-            {
-                var part=Path.Combine(path,item.Item1);
-                if (!Directory.Exists(part)) continue;
-                var result=await Native("source-check:"+part);
-                var match=Regex.Match(result,@"(?m)^(game|update) (PCS[A-Z]\d{5})[ \t]+([0-9.]+)");
-                if (!match.Success || match.Groups[1].Value != item.Item2 ||
-                    sources.Count>0 && sources[0].title != match.Groups[2].Value)
-                    throw new InvalidDataException("Check the edition of app0 and patch0.");
-                sources.Add(new(item.Item2,match.Groups[2].Value,match.Groups[3].Value,part));
-            }
-            return SelectGameSources(path,sources.ToArray());
+            return await StageSelectedFolder(picker.SelectedPath, uiLocale);
         }
         if (kind == "system-folder") return await SelectPreparedSystem(uiLocale);
         if (kind is not ("firmware" or "package")) throw new InvalidOperationException("Неизвестный тип файла.");
@@ -324,7 +338,13 @@ internal sealed partial class Shell
             return new { name = Path.GetFileName(file.FileName), version = chosenFirmwareVersion };
         }
         if (Path.GetExtension(file.FileName).ToLowerInvariant() is ".zip" or ".7z" or ".rar")
-            return await StageArchive(file.FileName);
+        {
+            try { return await StageArchive(file.FileName); }
+            catch (InvalidOperationException error)
+            {
+                throw new InvalidDataException(DialogCopy(DialogLabel.GameArchive, uiLocale), error);
+            }
+        }
         return await StageGameSource(file.FileName);
     }
 
@@ -336,8 +356,8 @@ internal sealed partial class Shell
         var initial = await ProfileState();
         if (initial.GetProperty("active").GetString() != expectedProfile)
             throw new InvalidOperationException("Активный профиль изменился.");
-        var library = chosenFirmware != null || chosenGameOrigin != null
-            ? initial.GetProperty("libraryPath").GetString() : null;
+        var library = initial.GetProperty("libraryPath").GetString()!;
+        var importing = chosenGame != null || chosenUpdate != null;
         if (chosenFirmware != null && Directory.Exists(chosenFirmware))
         {
             var from=chosenFirmware;
@@ -361,6 +381,7 @@ internal sealed partial class Shell
         }
         if (requiresGame && SonyPup.InstalledVersion(initial.GetProperty("libraryPath").GetString()!) == null)
             throw new InvalidOperationException("Сначала установите системное ПО. Затем повторите проверку игры.");
+        if (importing) MarkLocalCopy(library, chosenTitle!, null);
         if (chosenGame != null)
         {
             lastTaskLog = await Native((chosenUpdate == null ? "source-install:" : "source-stage:") + chosenGame);
@@ -404,6 +425,17 @@ internal sealed partial class Shell
                 saved.GetProperty("game_language").GetString() != language ||
                 saved.GetProperty("launcher_language").GetString() != locale)
                 throw new InvalidOperationException("Проверьте файлы выбранного региона, версию игры и наличие базовой среды Reclassified.");
+            if (importing)
+            {
+                var version = state.GetProperty("installation").GetProperty("version").GetString();
+                if (version is "1.00" or "1.02")
+                {
+                    MarkLocalCopy(library, id, version);
+                    state = await ProfileState();
+                    if (state.GetProperty("active").GetString() != expectedProfile)
+                        throw new InvalidOperationException("Активный профиль изменился.");
+                }
+            }
         }
         DiscardSources();
         return state;

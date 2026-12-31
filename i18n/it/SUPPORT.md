@@ -361,7 +361,7 @@ Nella versione 1.02 l’[allenamento offline](docs/Profiles.md#esercitazioni-off
 
 **Trasferimenti dati.** Il launcher non invia all’autore statistiche di gioco, salvataggi o archivi dei profili. Per giocare in locale non devi caricare il gioco su un server del progetto. Per i dettagli sulle richieste esterne consulta [Aggiornamenti, download e siti esterni](#aggiornamenti-download-e-siti-esterni).
 
-**Servizi di gioco.** Il multigiocatore non è attualmente disponibile. Potrebbe arrivare durante lo sviluppo dei porting per <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux e <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android e delle mod, oppure nella fase dedicata a <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Non è stata fissata alcuna data. [Piano per il multigiocatore](docs/ROADMAP.md#multigiocatore)
+**Servizi di gioco.** Il multigiocatore non è ancora disponibile. Il lancio è previsto per il 2027. [🗺️ Piano di sviluppo](docs/ROADMAP.md#multigiocatore)
 
 La build attuale non si collega ai server ufficiali del gioco, non accede ad account online e non sincronizza i trofei di <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. I trofei e i risultati del profilo riflettono le partite in locale.
 

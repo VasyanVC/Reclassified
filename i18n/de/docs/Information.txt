@@ -65,9 +65,9 @@ Fehlerbehebung · „Spielen“ ist deaktiviert / Import fehlgeschlagen / Sprach
 
 01  So unterscheidet sich die PC-Version vom Original für PS Vita
 
-Das Original. Auf der PlayStation Vita spielst du mit zwei Sticks, dem Touchscreen und dem
-rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele
-bei. Ein Mehrspielermodus ist geplant, aber noch nicht verfügbar.
+Das Original. Auf der PlayStation Vita spielst du mit zwei Sticks, dem
+Touchscreen und dem rückseitigen Touchpad. Die PC-Version behält die ursprünglichen Missionen und Trophäenziele
+bei. Der Mehrspielermodus ist noch nicht verfügbar. Der Start ist für 2027 geplant.
 
 Launcher. Erstelle Profile mit eigenen Spielständen und Einstellungen. Durchsuche die Hilfe,
 steuere die Hintergrundmusik und sieh dir die Ehrentafel an. Die Update-Suche ist verfügbar,
@@ -219,9 +219,9 @@ In der nächsten Phase planen wir die Portierung auf macOS und die Integration v
 Danach soll die Portierung auf die ursprüngliche Nintendo Switch folgen. Eine Version für Wii
 U kommt erst anschließend infrage.
 
-Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Entwicklung der Mods und
-der Versionen für Linux und Android oder bei der anschließenden Portierung auf macOS
-erscheinen. Ein Termin steht noch nicht fest.
+Der Mehrspielermodus ist noch
+nicht verfügbar. Der Start
+ist für 2027 geplant.
 
 Wähle unter Assets auf GitHub Releases die Datei Reclassified-0.0.1-Windows-x64.zip. Die
 Archive unter Source code enthalten den Launcher nicht.
@@ -578,12 +578,12 @@ eigenen.
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Du kannst die Dateien in beliebiger Reihenfolge auswählen. Wenn du eine PUP-Datei auswählst,
-installiert der Launcher zuerst die Systemsoftware. Wähle den gemeinsamen Ordner von app0 und
-patch0, um Spiel und Update zusammen zu importieren. Beide müssen dieselbe Titel-ID haben.
-Wenn du app0 erneut importierst, bleibt das Update 1.02 für diese Titel-ID erhalten. Um 1.00
-separat zu starten, entpacke die ZIP-Datei in einen neuen, leeren Ordner und importiere dort
-nur app0.
+Du kannst die Dateien in beliebiger Reihenfolge auswählen. Wenn du eine PUP-Datei auswählst, installiert der Launcher zuerst die Systemsoftware. Wähle
+den gemeinsamen Ordner von app0 und patch0, um Spiel und Update zusammen zu importieren. Die übergeordneten Ordner dürfen beliebig heißen.
+Der Launcher sucht in Unterordnern nach sce_sys/param.sfo und prüft Region und Version (app/PCSB00232 + patch/PCSB00232). Beide müssen dieselbe Titel-ID haben. Wenn
+du app0 erneut importierst, bleibt das Update 1.02 für diese Titel-ID erhalten. Um 1.00 separat zu starten, entpacke die ZIP-Datei
+in einen neuen, leeren Ordner und importiere dort nur app0. Nach erfolgreicher Prüfung startet das Spiel aus der lokalen Bibliothek.
+Du kannst ein separates Duplikat des Quellordners oder Archivs löschen. Behalte den gesamten Ordner Reclassified und eine Sicherungskopie für die Neuinstallation.
 
 Siehe auch · Launcher-Sprache, Spielsprache und Region / ZIP, 7z, RAR und PKG importieren /
 Herunterladen und Installieren von Systemsoftware / Shader
@@ -593,10 +593,10 @@ Herunterladen und Installieren von Systemsoftware / Shader
 Wähle unter „Spiel einrichten“ die Paketoption. Für ZIP-, 7z- und RAR-Archive enthält die
 portable Version 7-Zip. Eine PKG-Datei kannst du direkt auswählen.
 
-Mögliche Kombinationen. Verwende pro Archiv nur eine Edition. Das Archiv darf ein Basisspiel
-und ein Update oder nur eines von beiden enthalten. Der Launcher sucht nach PKG-Dateien und
-nach Ordnern mit sce_sys/param.sfo. Ist das Spiel in einer weiteren ZIP-Datei verpackt,
-entpacke diese zuerst separat.
+Importiere das Hauptspiel, das passende Update oder beides für dieselbe Region.
+Der Launcher findet PKG-Dateien und Ordner mit sce_sys/param.sfo. ZIP-, 7z- und RAR-Archive
+können bis zu zwei Ebenen ineinander verschachtelt sein. Pro Import gelten
+insgesamt 16 Archive, 50.000 Einträge und 8 GiB entpackte Daten als Obergrenzen.
 
 Manuelles Entpacken. Öffne dein eigenes Archiv in 7-Zip, wähle „Entpacken“ und gib einen
 separaten leeren Ordner an. Behalte die Ordnerstruktur bei. Wähle eine entpackte PKG-Datei im
@@ -1708,11 +1708,11 @@ Datenübermittlungen. Der Launcher sendet dem Autor weder Spielstatistiken noch 
 oder Profilarchive. Für lokale Partien ist kein Hochladen des Spiels auf einen Projektserver
 nötig. Im Abschnitt zum Netzwerk findest du die externen Anfragen.
 
-Spieldienste. Der Mehrspielermodus ist noch nicht verfügbar. Er könnte während der Entwicklung
-der Mods und der Versionen für Linux und Android oder bei der anschließenden Portierung auf
-macOS erscheinen. Ein Termin steht noch nicht fest. Die aktuelle Version verbindet sich nicht
-mit den offiziellen Spielservern, meldet dich bei keinem Onlinekonto an und synchronisiert
-keine Trophäen mit PlayStation.
+Spieldienste. Der Mehrspielermodus ist noch nicht verfügbar.
+Der Start ist für 2027 geplant. Die
+aktuelle Version verbindet sich nicht mit den
+offiziellen Spielservern, meldet dich bei keinem Onlinekonto
+an und synchronisiert keine Trophäen mit PlayStation.
 
 Prüfe vor dem Teilen einer Aufnahme die Kopfzeile des Overlays und die Benachrichtigungen.
 Dein Spitzname, dein Avatar und deine Trophäen können dort sichtbar sein. Schneide Aufnahmen

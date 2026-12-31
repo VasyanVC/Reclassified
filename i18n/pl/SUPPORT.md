@@ -361,7 +361,7 @@ Tryb [treningowy offline](docs/Profiles.md#trening-offline-i-lokalne-wyniki) w w
 
 **Przekazywanie danych.** Launcher nie wysyła autorowi statystyk gry, zapisów ani archiwów profili. Gra lokalna nie wymaga przesyłania gry na serwer projektu. Żądania do zewnętrznych serwisów opisano w sekcji „[Aktualizacje, pobieranie i witryny zewnętrzne](#aktualizacje-pobieranie-i-zewnętrzne-strony)”.
 
-**Usługi sieciowe gry.** Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android oraz modyfikacjami albo na etapie prac nad wersją na <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. [Plany dotyczące trybu wieloosobowego](docs/ROADMAP.md#tryb-wieloosobowy)
+**Usługi sieciowe gry.** Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok. [🗺️ Plan rozwoju](docs/ROADMAP.md#tryb-wieloosobowy)
 
 Obecna wersja nie łączy się z oficjalnymi serwerami gry, nie loguje się na konto online ani nie synchronizuje trofeów <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation. Trofea i wyniki w profilu dotyczą gry lokalnej.
 

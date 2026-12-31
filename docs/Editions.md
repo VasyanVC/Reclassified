@@ -20,6 +20,8 @@ Find the title ID on your game card or in the application metadata. Start with y
 
 > 💡 **Already using 1.02?** Importing `app0` again keeps the update for that title ID. To try 1.00 separately, extract the ZIP into a new, empty folder and import only `app0` there. Keep your original library intact.
 
+> 📂 In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required.
+
 [PCSB00232](#pcsb00232) · [PCSE00097](#pcse00097) · [PCSB00213](#pcsb00213) · [PCSG00135](#pcsg00135)
 
 [Start with the exact version checklist](Setup.md) · [Why the runtime changes](TECHNOLOGY.md#launch-diagram)

@@ -361,7 +361,7 @@ Das [Offline-Training](docs/Profiles.md#offline-training-und-lokale-ergebnisse) 
 
 **Datenübermittlungen.** Der Launcher übermittelt dem Autor weder Spielstatistiken noch Spielstände oder Profilarchive. Für lokales Spielen musst du das Spiel auf keinen Projektserver hochladen. Einzelheiten zu externen Anfragen findest du unter „[Updates, Downloads und externe Websites](#updates-downloads-und-externe-websites)“.
 
-**Spieldienste.** Der Mehrspielermodus ist derzeit nicht verfügbar. Er könnte während der Arbeiten an den Portierungen auf <picture><img src="../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux und <picture><img src="../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android und an den Mods oder in der Phase für <picture><img src="../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS verfügbar werden. Ein Termin steht noch nicht fest. [Pläne für den Mehrspielermodus](docs/ROADMAP.md#mehrspielermodus)
+**Spieldienste.** Der Mehrspielermodus ist noch nicht verfügbar. Der Start ist für 2027 geplant. [🗺️ Entwicklungsplan](docs/ROADMAP.md#mehrspielermodus)
 
 Die aktuelle Version verbindet sich weder mit offiziellen Spielservern noch meldet sie sich bei einem Online-Konto an oder synchronisiert <picture><img src="../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation-Trophäen. Die Trophäen und Ergebnisse im Profil stammen aus dem lokalen Spiel.
 

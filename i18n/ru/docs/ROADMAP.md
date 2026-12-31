@@ -46,7 +46,7 @@
 
 ## Мультиплеер
 
-🌐 Мультиплеер пока недоступен. Его запуск возможен на этапе разработки версий для <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux и <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android вместе с модификациями или при переносе на <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. Дата пока не определена. Сборка для <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows поддерживает локальную игру. Сетевые режимы и подбор игроков пока не подтверждены.
+🌐 **Мультиплеер пока недоступен. Релиз запланирован на 2027 год.** Сборка для <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows поддерживает локальную игру. Сетевые режимы и подбор игроков пока не подтверждены.
 
 Мы не обещаем восстановить оригинальные серверы, вход в <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation или синхронизацию трофеев. [Текущие сетевые функции](TECHNOLOGY.md#локальные-данные-и-доступ-к-сети) · [Тренировка без сети](Profiles.md#тренировка-без-сети-и-локальные-рекорды)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Оригинальная Nintendo Switch"]
     S -.-> U["Wii U · Под вопросом"]
-    P -.-> MP["Возможный запуск мультиплеера · даты нет"]
-    M -.-> MP
+    W -.-> MP["Релиз мультиплеера запланирован на 2027 год."]
+
 ```
 
 **На всех этапах** будем оптимизировать производительность, повышать стабильность и совершенствовать лаунчер и его интерфейс.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | Оригинальная <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch | Проверить использование памяти, графику и управление на консоли. |
 | Возможный следующий порт | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | Работы пока не запланированы. |
 
-Пунктиром отмечены два возможных этапа запуска [мультиплеера](#мультиплеер) и предварительные планы по переносу на Wii U. Даты выхода пока не определены.
+🌐 [Релиз мультиплеера запланирован на 2027 год.](#мультиплеер)
 
 ### Что проверим на каждом этапе
 

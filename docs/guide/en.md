@@ -92,7 +92,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 ### How the PC version differs from the PS Vita original
 
-<p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is planned but unavailable.</p>
+<p><strong>The original.</strong> On <a href="https://www.playstation.com/en-ca/legal/ps-vita-system-software-license-agreement/"><picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita</a>, you use two sticks, the touchscreen and the rear touch pad. The PC port keeps the original missions and trophy goals. Multiplayer is currently unavailable. Launch is planned for 2027.</p>
 
 <p><strong>Launcher.</strong> Create profiles with separate saves and settings. Search the guide, control background music and view the supporter board. Update checks require a configured source. Choose from 27 avatars and track play time. You can transfer a profile with its settings and progress in a ZIP file. The first profile comes with display, graphics, sound, controls and HUD settings already in place.</p>
 
@@ -178,7 +178,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>We plan to integrate <picture><img src="../marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Vita Sync while developing the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS port. We then plan to port the game to the original <a href="https://www.nintendo.com/us/gaming-systems/switch/"><picture><img src="../nintendoswitch-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch</a>. A <picture><img src="../wiiu-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Wii U port is a possibility after that.</p>
 
-<p>Multiplayer is currently unavailable. It may launch during work on the <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set.</p>
+<p>Multiplayer is currently unavailable. Launch is planned for 2027.</p>
 
 <p>In <a href="https://github.com/VasyanVC/Reclassified/releases"><picture><img src="../marks/github.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;GitHub Releases</a>, choose <code>Reclassified-0.0.1-Windows-x64.zip</code> under Assets. The Source code archives do not include the launcher.</p>
 
@@ -390,7 +390,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Select files in any order. If you include a PUP, the launcher installs system software first. To import the game and update together, select the folder containing app0 and patch0. Both must have the same title ID. Importing app0 again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only app0 there.</p>
+<p>Select files in any order. If you include a PUP, the launcher installs system software first. To import the game and update together, select the folder containing app0 and patch0. Outer folder names can vary. The launcher finds sce_sys/param.sfo in subfolders and checks the region and version (app/PCSB00232 + patch/PCSB00232). Both must have the same title ID. Importing app0 again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only app0 there. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.</p>
 
 <sub>Related topics · <a href="#launcher-language-game-language-and-region">Launcher language, game language and region</a> · <a href="#importing-zip-7z-rar-and-pkg">Importing ZIP, 7z, RAR and PKG</a> · <a href="#downloading-and-installing-system-software">Downloading and installing system software</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a></sub>
 
@@ -398,7 +398,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>In Game setup, choose the package option. The portable build includes <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> for ZIP, 7z and RAR archives. You can select a PKG file directly.</p>
 
-<p>What can go together. Use one edition per archive. Include one base game and one update, or just one of these. The importer looks for PKG files and folders containing sce_sys/param.sfo. If the game is in a nested <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> file, extract that <a href="https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">ZIP</a> separately first.</p>
+<p>Import the base game, its matching update or both for a single region. The launcher finds PKG files and folders containing sce_sys/param.sfo. ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.</p>
 
 <p>Manual extraction. Open your own archive in <a href="https://www.7-zip.org/"><picture><img src="../marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a>, choose Extract and select a separate empty directory. Preserve the folder structure. Select any resulting PKG in the launcher. For an extracted game choose the folder directly containing sce_sys. Avoid merging directories from different editions.</p>
 
@@ -1074,7 +1074,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>Data transfers. The launcher does not send game statistics, saves or profile archives to the author. Local play requires no upload of the game to a project server. The networking section lists external requests.</p>
 
-<p>Game services. Multiplayer is currently unavailable. It may launch during work on the <picture><img src="../linux-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Linux and <picture><img src="../android-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Android ports and mods, or during the <picture><img src="../macos-mini.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;macOS phase. No date has been set. The current build does not connect to official game servers, sign in to an online account or sync trophies with <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
+<p>Game services. Multiplayer is currently unavailable. Launch is planned for 2027. The current build does not connect to official game servers, sign in to an online account or sync trophies with <a href="https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/"><picture><img src="../marks/playstation.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation</a>.</p>
 
 <p>Check the overlay header and notifications before sharing a recording. Your nickname, avatar and trophies may be visible. Crop bug reports to the relevant area.</p>
 

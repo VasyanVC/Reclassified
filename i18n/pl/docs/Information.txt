@@ -65,9 +65,9 @@ się nie otwiera / Gra się zacina / Zgłaszanie błędu
 
 01  Czym wersja na PC różni się od oryginału na PS Vita
 
-Oryginał. Na PlayStation Vita sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego
-panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb
-wieloosobowy jest w planach i na razie nie jest dostępny.
+Oryginał. Na PlayStation Vita sterujesz za pomocą dwóch drążków, ekranu dotykowego i
+tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania
+trofeów. Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.
 
 Launcher. Twórz profile z osobnymi zapisami gry i ustawieniami. Przeszukuj poradnik, steruj
 muzyką w tle i przeglądaj tablicę wspierających. Sprawdzanie aktualizacji wymaga
@@ -214,9 +214,9 @@ W kolejnym etapie planujemy prace nad wersją na macOS i integracją z Vita Sync
 zamierzamy przenieść grę na pierwszą konsolę Nintendo Switch. Później być może powstanie
 wersja na Wii U.
 
-Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie prac nad wersjami na
-systemy Linux i Android oraz modyfikacjami albo na etapie prac nad wersją na macOS. Termin nie
-został ustalony.
+Tryb wieloosobowy nie jest
+jeszcze dostępny. Jego premierę
+planujemy na 2027 rok.
 
 Na stronie GitHub Releases w sekcji Assets wybierz Reclassified-0.0.1-Windows-x64.zip. Archiwa
 Source code nie zawierają launchera.
@@ -570,11 +570,11 @@ plików z plikami z cudzej instalacji.
 PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 —
 Русский, Polski PCSG00135 — 日本語
 
-Pliki można wybrać w dowolnej kolejności. Jeśli wybierzesz PUP, launcher najpierw zainstaluje
-oprogramowanie systemowe. Aby razem zaimportować grę i aktualizację, wskaż folder zawierający
-app0 i patch0. Identyfikatory gry muszą być takie same. Ponowny import folderu app0 zachowuje
-aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby uruchomić wersję 1.00
-osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0.
+Pliki można wybrać w dowolnej kolejności. Jeśli wybierzesz PUP, launcher najpierw zainstaluje oprogramowanie systemowe. Aby razem zaimportować grę i aktualizację, wskaż
+folder zawierający app0 i patch0. Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki sce_sys/param.sfo i sprawdza region oraz wersję
+(app/PCSB00232 + patch/PCSB00232). Identyfikatory gry muszą być takie same. Ponowny import folderu app0 zachowuje aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby
+uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0. Po pomyślnej weryfikacji gra uruchamia się
+z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
 
 Zobacz też · Język launchera, język gry i region / Import plików ZIP, 7z, RAR i PKG /
 Pobieranie i instalowanie oprogramowania systemowego / Shadery
@@ -584,10 +584,10 @@ Pobieranie i instalowanie oprogramowania systemowego / Shadery
 W sekcji „Przygotowanie gry” wybierz „Pakiet”. Wersja przenośna zawiera program 7-Zip do
 obsługi archiwów ZIP, 7z i RAR. Plik PKG możesz wybrać bezpośrednio.
 
-Co można umieścić w jednym archiwum. W jednym archiwum umieść pliki tylko jednego wydania.
-Może ono zawierać grę podstawową i jedną aktualizację albo tylko jeden z tych elementów.
-Program szuka plików PKG i folderów zawierających sce_sys/param.sfo. Jeśli gra znajduje się w
-zagnieżdżonym archiwum ZIP, najpierw rozpakuj je osobno.
+Zaimportuj grę podstawową, jej aktualizację lub oba składniki dla tego samego
+regionu. Program wyszukuje pliki PKG i foldery zawierające sce_sys/param.sfo. Archiwa ZIP, 7z
+i RAR mogą być zagnieżdżone na dwóch poziomach. Jeden import obejmuje maksymalnie
+16 archiwów, 50 000 wpisów i łącznie 8 GiB danych po rozpakowaniu.
 
 Ręczne rozpakowanie. Otwórz własne archiwum w programie 7-Zip, wybierz „Wypakuj” i wskaż
 osobny, pusty folder. Zachowaj strukturę folderów. Jeśli po rozpakowaniu otrzymasz plik PKG,
@@ -1655,11 +1655,11 @@ Przekazywanie danych. Launcher nie przesyła autorowi statystyk, zapisów gry an
 profili. Aby grać lokalnie, nie musisz wysyłać plików gry na serwer projektu. Listę żądań
 kierowanych do usług zewnętrznych znajdziesz w sekcji poświęconej sieci.
 
-Usługi sieciowe gry. Tryb wieloosobowy nie jest jeszcze dostępny. Może się pojawić w trakcie
-prac nad wersjami na systemy Linux i Android oraz modyfikacjami albo na etapie prac nad wersją
-na macOS. Termin nie został ustalony. Obecna wersja nie obsługuje gry wieloosobowej, połączeń
-z oficjalnymi serwerami gry, logowania do konta online ani synchronizacji trofeów z
-PlayStation.
+Usługi sieciowe gry. Tryb wieloosobowy nie jest
+jeszcze dostępny. Jego premierę planujemy na 2027
+rok. Obecna wersja nie obsługuje gry wieloosobowej,
+połączeń z oficjalnymi serwerami gry, logowania do
+konta online ani synchronizacji trofeów z PlayStation.
 
 Przed udostępnieniem nagrania sprawdź nagłówek nakładki i powiadomienia. Mogą być w nich
 widoczne Twój pseudonim, awatar i trofea. Materiały do zgłoszenia błędu przytnij tak, aby

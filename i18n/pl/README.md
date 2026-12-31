@@ -76,7 +76,7 @@ Ręcznie aktualizuję [publiczną listę wspierających](https://gist.github.com
 
 ## Co zmienia się na PC
 
-Na [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy jest w planach i na razie nie jest dostępny.
+Na [<picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PlayStation Vita](https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-declassified) sterujesz za pomocą dwóch drążków, ekranu dotykowego i tylnego panelu dotykowego. Wersja na PC zachowuje oryginalne misje i warunki zdobywania trofeów. Tryb wieloosobowy nie jest jeszcze dostępny. Jego premierę planujemy na 2027 rok.
 
 ### Launcher i przygotowanie gry
 
@@ -129,7 +129,7 @@ Twórca projektu podaje następujące wyniki dla bieżącej wersji na <picture><
 | ✅ **[Trening i kody](../../docs/guide/pl.md#kody-trening-i-zmiany-w-postępach-gry)** | W wersji 1.02 dostępnych jest osiem modyfikatorów walki. W osobnych testach potwierdzono [siedem z ośmiu efektów](docs/Feedback.md#znane-ograniczenia-i-obszary-wymagające-testów). Ochrona sojuszników w walce wymaga jeszcze sprawdzenia. |
 | ✅ **[Profile i trofea](docs/Profiles.md#lokalne-trofea)** | Każdy profil ma własne zapisy gry, ustawienia i lokalny rejestr trofeów. |
 
-🌐 [Tryb wieloosobowy](docs/ROADMAP.md#tryb-wieloosobowy) może się pojawić w trakcie prac nad wersjami na systemy <picture><img src="../../docs/linux-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Linux i <picture><img src="../../docs/android-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;Android albo na etapie prac nad wersją na <picture><img src="../../docs/macos-mini.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;macOS. Termin nie został ustalony. Synchronizacja trofeów <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation i oficjalne usługi sieciowe są niedostępne.
+🌐 [Premiera trybu wieloosobowego jest planowana na 2027 rok.](docs/ROADMAP.md#tryb-wieloosobowy) Synchronizacja trofeów <picture><img src="../../docs/marks/playstation.svg" width="15" height="15" align="absmiddle" alt=""/></picture>&nbsp;PlayStation i oficjalne usługi sieciowe są niedostępne.
 
 <strong>Zgłaszanie problemów.</strong> Wybierz odpowiedni formularz w serwisie <a href="https://github.com/VasyanVC/Reclassified/issues/new/choose"><picture><img src="../../docs/marks/github.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;GitHub</a>. Podaj wersję programu uruchamiającego, identyfikator tytułu, wersję gry i kroki pozwalające odtworzyć problem. Jeśli formularz dopuszcza fragmenty dziennika, podaj tylko potrzebne wiersze bez danych osobowych.
 
@@ -203,7 +203,7 @@ Launcher rozpoznaje region i wersję twojej kopii gry, a następnie automatyczni
 
 Aby automatycznie zainstalować oprogramowanie <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 ze strony <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, wybierz opcję pobierania. Możesz też wskazać oryginalny plik PUP lub przygotowany folder systemowy 3.74. Program sprawdza rozmiar i sumę SHA-256 pliku PUP albo trzy wymagane pliki w folderze. Inne wersje nie są jeszcze obsługiwane.
 
-Aby zaimportować grę i aktualizację razem, wybierz folder zawierający <code>app0</code> i <code>patch0</code>. Oba muszą mieć ten sam identyfikator gry (Title ID). Do wersji 1.00 wystarczy <code>app0</code>. Trening wymaga aktualizacji 1.02.
+Aby zaimportować grę i aktualizację razem, wybierz folder zawierający <code>app0</code> i <code>patch0</code>. Oba muszą mieć ten sam identyfikator gry (Title ID). Do wersji 1.00 wystarczy <code>app0</code>. Trening wymaga aktualizacji 1.02. **0.0.2** · Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki `sce_sys/param.sfo` i sprawdza region oraz wersję. Po pomyślnej weryfikacji gra uruchamia się z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
 
 ### Pierwsza konfiguracja w dziewięciu krokach
 

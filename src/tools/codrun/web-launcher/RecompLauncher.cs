@@ -14,15 +14,16 @@ internal sealed partial class Shell
         return Path.TrimEndingDirectorySeparator(Path.GetFullPath(path));
     }
 
-    private async Task<ArchiveSource> CheckFolder(string folder, string kind)
+    private async Task<ArchiveSource> CheckFolder(string folder, string? expectedKind = null)
     {
         if (!Directory.Exists(folder))
             throw new DirectoryNotFoundException("RecompLauncher: folder unavailable.");
         var result = await Native("source-check:" + folder);
         var match = Regex.Match(result, @"(?m)^(game|update) (PCS[A-Z]\d{5})[ \t]+([0-9.]+)");
-        if (!match.Success || match.Groups[1].Value != kind ||
+        if (!match.Success || (expectedKind != null && match.Groups[1].Value != expectedKind) ||
             match.Groups[2].Value is not (TitleId or EuId or UsId or JpId))
             throw new InvalidDataException("RecompLauncher: invalid edition.");
+        string kind = match.Groups[1].Value;
         string version = SourceVersion(match.Groups[3].Value);
         if (version != (kind == "game" ? "1.00" : "1.02"))
             throw new InvalidDataException("RecompLauncher: expected base 1.00 or update 1.02.");

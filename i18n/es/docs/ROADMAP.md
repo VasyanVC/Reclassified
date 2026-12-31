@@ -46,7 +46,7 @@ Abre la sección de información del lanzador y elige una categoría o usa los e
 
 ## Multijugador
 
-🌐 El modo multijugador aún no está disponible. Podría llegar durante el desarrollo para <picture><img src="../../../docs/linux-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Linux y <picture><img src="../../../docs/android-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Android y el trabajo en los mods, o durante la fase de <picture><img src="../../../docs/macos-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;macOS. No se ha fijado ninguna fecha. La versión para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows permite jugar en local. No se han confirmado los modos en línea ni los servicios de emparejamiento.
+🌐 **El multijugador aún no está disponible. Su lanzamiento está previsto para 2027.** La versión para <picture><img src="../../../docs/windows-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Windows permite jugar en local. No se han confirmado los modos en línea ni los servicios de emparejamiento.
 
 Este plan no promete restablecer los servidores originales, el inicio de sesión en <picture><img src="../../../docs/marks/playstation.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;PlayStation ni la sincronización de trofeos. [Acceso actual a la red](TECHNOLOGY.md#datos-locales-y-acceso-a-la-red) · [Entrenamiento sin conexión](Profiles.md#práctica-sin-conexión-y-registros-locales)
 
@@ -58,8 +58,8 @@ flowchart TD
     P --> M["macOS · Apple Silicon + Vita Sync"]
     M --> S["Nintendo Switch original"]
     S -.-> U["Wii U · Sin confirmar"]
-    P -.-> MP["Posible estreno del multijugador · sin fecha"]
-    M -.-> MP
+    W -.-> MP["El multijugador está previsto para 2027."]
+
 ```
 
 **En todas las fases** seguiremos optimizando el rendimiento, mejorando la estabilidad y perfeccionando el lanzador y su interfaz.
@@ -71,7 +71,7 @@ flowchart TD
 | 3 | <picture><img src="../../../docs/nintendoswitch-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Nintendo Switch original | Comprobar el uso de memoria, los gráficos y los controles en la consola. |
 | Posible adaptación posterior | <picture><img src="../../../docs/wiiu-mini.svg" width="18" height="18" align="absmiddle" alt=""/></picture>&nbsp;Wii U | No hay trabajo programado. |
 
-Las líneas de puntos indican las dos fases en las que podría llegar el [modo multijugador](#multijugador) y la posible adaptación a la consola. No indican fechas de lanzamiento.
+🌐 [El multijugador está previsto para 2027.](#multijugador)
 
 ### Qué probaremos en cada fase
 
