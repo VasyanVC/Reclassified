@@ -69,10 +69,21 @@ internal sealed partial class Shell
         });
     }
 
-    private static string? ExistingSource(string? path, bool allowDirectory = false)
+    private static string? ExistingSource(string library, string? path, bool allowDirectory = false)
     {
         if (path == null || !Path.IsPathFullyQualified(path)) return null;
-        return File.Exists(path) || (allowDirectory && Directory.Exists(path)) ? path : null;
+        // A one-time Easy Setup import may resume from the library itself. Never
+        // present an installed asset, a parent of the library, or the app as removable.
+        static bool Within(string child, string parent)
+        {
+            var relative = Path.GetRelativePath(parent, child);
+            return !Path.IsPathRooted(relative) && relative != ".."
+                && !relative.StartsWith(".." + Path.DirectorySeparatorChar, StringComparison.Ordinal);
+        }
+        if (!File.Exists(path) && !(allowDirectory && Directory.Exists(path))) return null;
+        var app = AppContext.BaseDirectory;
+        if (Within(path, library) || Within(library, path) || Within(path, app) || Within(app, path)) return null;
+        return path;
     }
 
     private static FileStorage StorageLocations(string library, string savePath, string region, bool revealSources = false)
@@ -81,9 +92,9 @@ internal sealed partial class Shell
         var software = FindSoftwareFolder(library);
         var origin = ReadOrigins(library);
         return new(Path.GetFullPath(savePath), Path.GetFullPath(AppContext.BaseDirectory),
-            !revealSources ? null : ExistingSource(region == JpId ? origin.jpGame : region == EuId ? origin.euGame : region == UsId ? origin.usGame : origin.game, allowDirectory: true),
+            !revealSources ? null : ExistingSource(library, region == JpId ? origin.jpGame : region == EuId ? origin.euGame : region == UsId ? origin.usGame : origin.game, allowDirectory: true),
             File.Exists(Path.Combine(game, "sce_sys", "param.sfo")) ? game : null,
-            revealSources && software.version != null && software.version == origin.softwareVersion ? ExistingSource(origin.software) : null,
+            revealSources && software.version != null && software.version == origin.softwareVersion ? ExistingSource(library, origin.software) : null,
             software.directory);
     }
 
@@ -116,7 +127,7 @@ internal sealed partial class Shell
             catch (Exception e) when (e is IOException or UnauthorizedAccessException) { /* Optional, unavailable entry. */ }
         }
         var source = chosenTitle == region && chosenGameOrigin != null ? chosenGameOrigin : paths.gameSource;
-        Add("gameSource",source,Directory.Exists(source));
+        Add("gameSource",ExistingSource(library, source, true),Directory.Exists(source));
         Add("game",paths.game);
         if (paths.game is string game)
         {
@@ -135,7 +146,7 @@ internal sealed partial class Shell
             Add("meta",Path.Combine(game,"sce_sys","param.sfo"),false);
             Add("module",Path.Combine(game,"sce_module"));
         }
-        Add("softwareSource",chosenFirmware ?? paths.softwareSource,false);
+        Add("softwareSource",ExistingSource(library, chosenFirmware ?? paths.softwareSource),false);
         Add("software",paths.software);
         if (paths.software is string software)
         {

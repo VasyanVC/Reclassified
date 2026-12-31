@@ -8,17 +8,21 @@
 🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · Files and build steps</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
 
 The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
 
 To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
 
-In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+In [RecompLauncher](https://recomplauncher.com/sdk), open **Easy Setup** for Reclassified 0.0.2 and select the base game folder. You can also supply a separate 1.02 update folder for the same region and official PS Vita system software 3.74, either as an original PUP file or a verified system folder.
 
-The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+RecompLauncher imports the selected files once during preparation. Wait for confirmation, then select **Play** to open Reclassified. If you skipped system software, add it in Reclassified. Prepare shaders, then start the game.
 
-Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+You can open Reclassified.exe directly without installing RecompLauncher. For a direct launch or after choosing **Skip Easy Setup**, import the files manually in Game setup. Reclassified never asks you to locate the RecompLauncher installation folder.
+
+**If Play says the game is already running**, close the other Reclassified window and try again. A new library starts at 1.00 without an update. If you already installed 1.02 for this region, importing just the base game again keeps the update.
+
+Keep the entire Reclassified installation, including `Data` for direct launches and `recompdata` for launches through [RecompLauncher](https://recomplauncher.com/sdk). Profiles do not transfer automatically between these folders.
 
 A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
 
@@ -199,7 +203,7 @@ If the edition is already installed, [switch without importing it again](#5-veri
 
 To import the game and update together, select the folder containing <code>app0</code> and <code>patch0</code>. Both must have the same title ID. Importing <code>app0</code> again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only <code>app0</code> there. Before changing versions, close the game and back up your working [<picture><img src="marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md) folder.
 
-> In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.
+> In 0.0.2, choose Folder in Game setup and select a parent folder for one edition. The launcher reads `sce_sys/param.sfo` in subfolders to identify the base game, update, region and versions. For 1.00, only the base game is required. Once the import is confirmed, the game is saved in the library. You no longer need the original copy to play. You can delete the source files or game image outside the installation. Keep a backup for reinstallation. Keep the full installation, including Data for direct launches or recompdata when using RecompLauncher.
 >
 > `app/PCSB00232` + `patch/PCSB00232`
 

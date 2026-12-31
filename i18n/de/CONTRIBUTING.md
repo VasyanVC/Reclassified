@@ -17,11 +17,17 @@ Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src.
 
 Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
 
-Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+Öffne in [RecompLauncher](https://recomplauncher.com/sdk) die Funktion **Easy Setup** für Reclassified 0.0.2 und wähle den Ordner des Hauptspiels. Optional kannst du den separaten Ordner des Updates 1.02 für dieselbe Region und die offizielle PS Vita-Systemsoftware 3.74 als Original-PUP oder geprüften Systemordner angeben.
 
-Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+Warte auf die Bestätigung des Imports. RecompLauncher importiert die ausgewählten Dateien einmalig bei der Vorbereitung. Mit **Play** öffnest du Reclassified. Falls du die Systemsoftware übersprungen hast, füge sie dort hinzu. Bereite die Shader vor und starte das Spiel.
 
-Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+Du kannst Reclassified.exe direkt starten, ohne RecompLauncher zu installieren. Beim direkten Start oder nach Auswahl von **Skip Easy Setup** importierst du die Dateien manuell in der Spieleinrichtung. Den Installationsordner von RecompLauncher musst du in Reclassified nicht auswählen.
+
+Nach bestätigtem Import ist das Spiel in der Bibliothek gespeichert. Zum Spielen brauchst du die Originalkopie nicht mehr. Die Quelldateien oder das Spielabbild außerhalb der Installation kannst du löschen. Behalte eine Sicherung für die Neuinstallation.
+
+Behalte die gesamte Reclassified-Installation samt Daten. Beim direkten Start liegen sie in `Data`, beim Start über [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch zwischen den Ordnern übertragen.
+
+**Nur für Entwickler zum Testen einer lokalen Version.** Aktiviere in RecompLauncher unter Settings → Developers die Option Developer tools. Wähle mit Add a build den Ausgabeordner mit Reclassified.exe und recomplauncher.json.
 
 Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
 

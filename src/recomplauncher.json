@@ -8,20 +8,14 @@
       "id": "game",
       "role": "game",
       "label": "Black Ops Declassified · PS Vita game folder",
-      "help": "Choose the decrypted base game folder containing eboot.bin and sce_sys. In Reclassified, open Game setup, choose RecompLauncher and confirm the files.",
+      "help": "Select the base game folder containing sce_sys/param.sfo. Easy Setup copies the files into the game library. No RecompLauncher installation folder is needed.",
       "formats": [
         {
           "type": "folder"
         }
       ],
       "check": {
-        "file": "eboot.bin",
-        "ids": [
-          "PCSB00232",
-          "PCSB00213",
-          "PCSE00097",
-          "PCSG00135"
-        ]
+        "file": "sce_sys/param.sfo"
       }
     },
     {
@@ -29,20 +23,14 @@
       "role": "update",
       "optional": true,
       "label": "Matching 1.02 update folder",
-      "help": "Use the same region as the base game. Leave this empty for version 1.00.",
+      "help": "Use the same region as the base game. Leave this empty for 1.00 in a new library. An installed 1.02 update is kept.",
       "formats": [
         {
           "type": "folder"
         }
       ],
       "check": {
-        "file": "sce_sys/param.sfo",
-        "ids": [
-          "PCSB00232",
-          "PCSB00213",
-          "PCSE00097",
-          "PCSG00135"
-        ]
+        "file": "sce_sys/param.sfo"
       }
     },
     {
@@ -68,11 +56,21 @@
     "program": [
       "Reclassified.exe"
     ],
-    "opens": "launcher",
+    "opens": "launcher"
+  },
+  "prepare": {
+    "program": [
+      "Reclassified.exe"
+    ],
+    "label": "Importing your PS Vita files",
     "args": [
+      "--rl-prepare",
       "--rl-game={input:game}",
       "--rl-update={input:update}",
       "--rl-system={input:system}"
+    ],
+    "done": [
+      "{data}/Library/easy-setup.txt"
     ]
   },
   "settings": [

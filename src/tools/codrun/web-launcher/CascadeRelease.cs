@@ -20,7 +20,7 @@ internal sealed partial class Shell
         {
             if (action == "release-open") throw new InvalidOperationException("RecompLauncher");
             return new { installed = typeof(Shell).Assembly.GetName().Version!.ToString(3), available = (string?)null, notes = "", installedNotes = "",
-                status = "managed", hasInputs = !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ATIV_RL_GAME")) };
+                status = "managed" };
         }
         if (action == "release-open")
         {

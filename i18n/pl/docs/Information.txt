@@ -573,8 +573,8 @@ PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Espa�
 Pliki można wybrać w dowolnej kolejności. Jeśli wybierzesz PUP, launcher najpierw zainstaluje oprogramowanie systemowe. Aby razem zaimportować grę i aktualizację, wskaż
 folder zawierający app0 i patch0. Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki sce_sys/param.sfo i sprawdza region oraz wersję
 (app/PCSB00232 + patch/PCSB00232). Identyfikatory gry muszą być takie same. Ponowny import folderu app0 zachowuje aktualizację 1.02 zainstalowaną dla danego identyfikatora gry. Aby
-uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0. Po pomyślnej weryfikacji gra uruchamia się
-z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
+uruchomić wersję 1.00 osobno, rozpakuj ZIP do nowego, pustego folderu i zaimportuj tam tylko app0. Po potwierdzeniu importu gra jest zapisana w bibliotece. Do grania nie potrzebujesz już oryginalnej kopii. Możesz usunąć pliki źródłowe lub obraz gry spoza folderu instalacyjnego.
+Zachowaj kopię zapasową na wypadek ponownej instalacji. Zachowaj całą instalację wraz z folderem Data przy uruchomieniu bezpośrednim lub recompdata przy uruchomieniu przez RecompLauncher.
 
 Zobacz też · Język launchera, język gry i region / Import plików ZIP, 7z, RAR i PKG /
 Pobieranie i instalowanie oprogramowania systemowego / Shadery
@@ -2762,9 +2762,12 @@ https://www.zlib.net/
 W folderze src znajduje się kod programu uruchamiającego, rekompilatora i środowiska wykonawczego. Pełna kompilacja wymaga dodatkowych zależności i plików lokalnych. Repozytorium nie zawiera gry, oprogramowania systemowego ani kluczy.
 Do zbudowania wersji testowej 0.0.2 potrzebne jest także oryginalne archiwum ZIP wersji 0.0.1 dla Windows. Zawiera ono zasoby i skompilowane pliki wykonywalne.
 
-W wersji 0.0.2 dodaj rozpakowany folder Reclassified do programu RecompLauncher za pomocą opcji Developer tools → Add a build. Wybierz folder gry oraz opcjonalnie aktualizację 1.02 z tego samego regionu i oficjalne oprogramowanie systemu PS Vita 3.74. W ustawieniach instalacji gry wybierz RecompLauncher i potwierdź wybór. Przygotuj shadery i wybierz opcję Graj.
-Do gry jest wymagane oficjalne oprogramowanie systemowe. Jeśli pominiesz ten krok, dodaj je w Reclassified przed uruchomieniem gry.
-Przy bezpośrednim uruchomieniu dane trafiają do folderu Data, a w RecompLauncher do recompdata. Profile nie są przenoszone automatycznie.
+W programie RecompLauncher otwórz Easy Setup dla Reclassified 0.0.2 i wybierz folder podstawowej wersji gry. Opcjonalnie wskaż oddzielny folder aktualizacji 1.02 dla tego samego regionu oraz oficjalne oprogramowanie systemu PS Vita 3.74 w postaci oryginalnego pliku PUP lub zweryfikowanego folderu systemowego.
+
+Poczekaj na potwierdzenie importu. RecompLauncher importuje wybrane pliki jednorazowo podczas przygotowania. Wybierz Play, aby otworzyć Reclassified. Jeśli pominięto oprogramowanie systemowe, dodaj je w Reclassified. Przygotuj shadery i uruchom grę.
+
+Możesz otworzyć Reclassified.exe bezpośrednio bez instalowania programu RecompLauncher. Po uruchomieniu bezpośrednim lub wybraniu Skip Easy Setup zaimportuj pliki ręcznie w ustawieniach instalacji gry. W Reclassified nie trzeba wskazywać folderu instalacyjnego programu RecompLauncher.
+Zachowaj całą instalację Reclassified wraz z danymi. Przy uruchomieniu bezpośrednim dane trafiają do folderu Data, a przez RecompLauncher do folderu recompdata. Profile nie są automatycznie przenoszone między tymi folderami.
 Obecność w katalogu RecompLauncher nie została jeszcze potwierdzona.
 
 Autorski kod Reclassified i narzędzia automatyzujące pracę nad dokumentacją są udostępniane na licencji GPL-3.0-only. Składniki innych autorów zachowują własne licencje. Nie są przyznawane prawa do gry, oprogramowania systemowego, ilustracji ani znaków towarowych.

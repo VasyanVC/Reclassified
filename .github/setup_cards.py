@@ -11,7 +11,7 @@ with (root / "docs/Compatibility.csv").open(encoding="utf-8-sig", newline="") as
     rows = list(csv.reader(stream))[1:]
 
 sources = {
-    "Folder": "Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID. **0.0.2** · Outer folder names can vary. The launcher finds `sce_sys/param.sfo` in subfolders and checks the region and version. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.",
+    "Folder": "Select the game folder containing `sce_sys` or the parent folder containing `app0`. Include `patch0` only for an update with the same title ID. **0.0.2** · Outer folder names can vary. The launcher finds `sce_sys/param.sfo` in subfolders and checks the region and version. Once the import is confirmed, the game is saved in the library. You no longer need the original copy to play. You can delete the source files or game image outside the installation. Keep a backup for reinstallation. Keep the full installation, including Data for direct launches or recompdata when using RecompLauncher.",
     "PKG": "Select Package to import a supported PKG file. You can select the base and matching update in either order. The launcher installs the base before the update. There is no need to wrap the PKG in a ZIP.",
     "Archive": "The portable build includes 7-Zip for ZIP, 7z and RAR archives. Each archive must contain a single edition, with no more than 50,000 entries and a total uncompressed size of up to 8 GiB. Reserve the unpacked size plus 256 MiB on the temporary drive in addition to library space. **0.0.1** · Extract nested archives separately before importing. Extraction times out after five minutes. **0.0.2** · ZIP, 7z and RAR archives can be nested two levels deep. The entire import is limited to 16 archives, 50,000 entries and 8 GiB of unpacked data.",
 }
@@ -208,7 +208,7 @@ def guide():
         '**Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>',
         '🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)',
         '',
-        'Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.',
+        'Keep the entire Reclassified installation, including `Data` for direct launches and `recompdata` for launches through [RecompLauncher](https://recomplauncher.com/sdk). Profiles do not transfer automatically between these folders.',
         '',
         # Direct links to the same five topics in the launcher's Information panel.
         '<details>',

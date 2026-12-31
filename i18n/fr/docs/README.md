@@ -8,17 +8,21 @@
 🛠️ [Code source et compilation](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · Fichiers et étapes de compilation</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · Fichiers et étapes de compilation</summary>
 
 Le dossier src contient les sources du lanceur, du recompilateur et de l’environnement d’exécution. Une compilation complète nécessite d’autres dépendances et des fichiers locaux. Le jeu, le micrologiciel et les clés sont exclus du dépôt.
 
 Pour compiler la préversion 0.0.2, il faut aussi le ZIP Windows d’origine de la version 0.0.1. Il fournit les ressources et les exécutables précompilés.
 
-Dans la version 0.0.2, ajoutez le dossier Reclassified décompressé à [RecompLauncher](https://recomplauncher.com/sdk) via Developer tools → Add a build. Sélectionnez le dossier du jeu et, si nécessaire, la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita. Dans la configuration du jeu, choisissez RecompLauncher et confirmez. Préparez les shaders et sélectionnez Jouer.
+Dans [RecompLauncher](https://recomplauncher.com/sdk), ouvrez **Easy Setup** pour Reclassified 0.0.2 et sélectionnez le dossier du jeu de base. Vous pouvez aussi fournir un dossier séparé pour la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita, sous forme de fichier PUP d’origine ou de dossier système vérifié.
 
-Le logiciel système officiel est indispensable pour jouer. Si vous ignorez cette étape, ajoutez-le dans Reclassified avant de lancer le jeu.
+Attendez la confirmation de l’importation. RecompLauncher importe les fichiers sélectionnés une seule fois pendant la préparation. Cliquez sur **Play** pour ouvrir Reclassified. Si vous avez omis le logiciel système, ajoutez-le dans Reclassified. Préparez les shaders, puis lancez le jeu.
 
-Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+Vous pouvez ouvrir Reclassified.exe directement sans installer RecompLauncher. En cas de lancement direct ou si vous avez choisi **Skip Easy Setup**, importez les fichiers manuellement dans la configuration du jeu. Reclassified ne vous demande pas de sélectionner le dossier d’installation de RecompLauncher.
+
+Une fois l’importation confirmée, le jeu est enregistré dans la bibliothèque. Vous pouvez jouer sans la copie d’origine. Vous pouvez supprimer les fichiers sources ou l’image du jeu situés hors de l’installation. Gardez une sauvegarde pour la réinstallation.
+
+Conservez toute l’installation de Reclassified, y compris les données. Elles se trouvent dans `Data` en cas de lancement direct et dans `recompdata` pour les lancements via [RecompLauncher](https://recomplauncher.com/sdk). Les profils ne sont pas transférés automatiquement entre ces dossiers.
 
 L’ajout au catalogue de [RecompLauncher](https://recomplauncher.com/sdk) reste à confirmer.
 

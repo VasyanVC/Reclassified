@@ -8,17 +8,21 @@
 🛠️ [Código fuente y compilación](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · Archivos y pasos de compilación</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · Archivos y pasos de compilación</summary>
 
 El código fuente del lanzador, el recompilador y el entorno de ejecución está en src. La compilación completa requiere otras dependencias y archivos locales. El repositorio no incluye el juego, el firmware ni las claves.
 
 Para compilar la versión preliminar 0.0.2 también necesitas el ZIP original de Windows de la versión 0.0.1. Contiene los recursos y los ejecutables precompilados.
 
-En la versión 0.0.2, añade la carpeta Reclassified descomprimida a [RecompLauncher](https://recomplauncher.com/sdk) desde Developer tools → Add a build. Elige la carpeta del juego y, si lo deseas, la actualización 1.02 de la misma región y el software del sistema oficial 3.74 de PS Vita. En la configuración del juego, elige RecompLauncher y confirma la selección. Prepara los sombreadores y pulsa Jugar.
+En [RecompLauncher](https://recomplauncher.com/sdk), abre **Easy Setup** para Reclassified 0.0.2 y selecciona la carpeta del juego base. También puedes indicar una carpeta aparte con la actualización 1.02 de la misma región y el software oficial del sistema PS Vita 3.74, ya sea un archivo PUP original o una carpeta del sistema verificada.
 
-El software del sistema oficial es necesario para jugar. Si omites este paso, añádelo en Reclassified antes de iniciar el juego.
+Espera la confirmación de la importación. RecompLauncher importa los archivos seleccionados una sola vez durante la preparación. Pulsa **Play** para abrir Reclassified. Si omitiste el software del sistema, añádelo en Reclassified. Prepara los sombreadores e inicia el juego.
 
-El inicio directo usa `Data` y [RecompLauncher](https://recomplauncher.com/sdk) usa `recompdata`. Los perfiles no se transfieren automáticamente.
+Puedes abrir Reclassified.exe directamente sin instalar RecompLauncher. Si inicias el programa directamente o eliges **Skip Easy Setup**, importa los archivos a mano en la configuración del juego. En Reclassified no tienes que seleccionar la carpeta de instalación de RecompLauncher.
+
+**Si al pulsar Play aparece un aviso de que el juego ya está en ejecución**, cierra la otra ventana de Reclassified y vuelve a intentarlo. En una biblioteca nueva se instala la versión 1.00 si no añades ninguna actualización. Si ya tienes instalada la actualización 1.02 para esta región, se conservará al volver a importar solo el juego base.
+
+Conserva toda la instalación de Reclassified, incluidos los datos. El inicio directo usa `Data` y el inicio desde [RecompLauncher](https://recomplauncher.com/sdk) usa `recompdata`. Los perfiles no se transfieren automáticamente entre estas carpetas.
 
 La inclusión en el catálogo de [RecompLauncher](https://recomplauncher.com/sdk) está pendiente de confirmación.
 
@@ -199,7 +203,7 @@ Si la edición ya está instalada, [cambia a ella sin volver a importarla](#5-ve
 
 Para importar el juego y la actualización a la vez, selecciona la carpeta que contiene <code>app0</code> y <code>patch0</code>. Ambos deben tener el mismo ID de título. Al volver a importar <code>app0</code> se conserva la actualización 1.02 ya instalada para ese ID de título. Para ejecutar la versión 1.00 por separado, extrae el ZIP en una carpeta nueva y vacía e importa allí solo <code>app0</code>. Antes de cambiar de versión, cierra el juego y haz una copia de seguridad de la carpeta [<picture><img src="../../../docs/marks/reclassified.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Reclassified](../README.md).
 
-> En la versión 0.0.2, elige Carpeta en la configuración del juego y selecciona la carpeta que contiene una sola edición. El lanzador lee los archivos `sce_sys/param.sfo` de las subcarpetas para identificar el juego, la actualización, la región y las versiones. Para la versión 1.00 basta con el juego base. Tras la verificación, el juego se inicia desde la biblioteca local. Puedes borrar el duplicado externo de la carpeta o del archivo original. Conserva toda la carpeta Reclassified y una copia de seguridad para volver a instalar el juego.
+> En la versión 0.0.2, elige Carpeta en la configuración del juego y selecciona la carpeta que contiene una sola edición. El lanzador lee los archivos `sce_sys/param.sfo` de las subcarpetas para identificar el juego, la actualización, la región y las versiones. Para la versión 1.00 basta con el juego base. Una vez confirmada la importación, el juego queda guardado en la biblioteca. Ya no necesitas la copia original para jugar. Puedes borrar los archivos de origen o la imagen del juego que estén fuera de la instalación. Guarda una copia de seguridad para reinstalar el juego. Conserva la instalación completa, incluida la carpeta Data para el inicio directo o recompdata si usas RecompLauncher.
 >
 > `app/PCSB00232` + `patch/PCSB00232`
 

@@ -383,6 +383,22 @@ for code in languages:
             if filename == 'Compatibility.csv' and a[:2] != b[:2]:
                 errors.append((code, filename, n, 'different title or version'))
     txt = localized(code, 'docs/Information.txt').read_text(encoding='utf8')
+    # Check the player workflow separately from registering a local developer build.
+    player_pages = [localized(code, name) for name in (
+        'README.md', 'CHANGELOG.md', 'CONTRIBUTING.md', 'SUPPORT.md', 'docs/README.md',
+        'docs/Information.md', 'docs/Installation.md', 'docs/ROADMAP.md', 'docs/TECHNOLOGY.md')]
+    player_pages.append(guides / (code + '.md'))
+    for page in player_pages + [localized(code, 'docs/Information.txt')]:
+        body = docs[page] if page in docs else txt
+        # Skip Easy Setup alone does not describe the import path.
+        required = ('0.0.2', 'Skip Easy Setup', 'Reclassified.exe', 'Play', '1.02', '3.74',
+                    'PUP', 'Data', 'recompdata')
+        if ('Easy Setup' not in body.replace('Skip Easy Setup', '') or
+                not all(token in body for token in required)):
+            errors.append((code, page.name, 'check setup, optional inputs and data locations'))
+        development = page == localized(code, 'CONTRIBUTING.md')
+        if ('Add a build' in body) != development or ('Developer tools' in body) != development:
+            errors.append((code, page.name, 'reserve local build registration for contributors'))
     # Keep the homepage price snapshot and the project guide in sync.
     def tier_rows(article):
         table = docs[localized(code, article)]

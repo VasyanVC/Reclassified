@@ -42,7 +42,14 @@ jobs:
           $spec = Get-Content -Raw recomplauncher.json | ConvertFrom-Json
           if ($spec.format -ne 1 -or $spec.start.program[0] -ne 'Reclassified.exe') { throw 'Unexpected entry point' }
           if (($spec.inputs.id -join ',') -ne 'game,update,system') { throw 'Unexpected input list' }
-          if ($spec.inputs[0].check.ids.Count -ne 4) { throw 'Check the title IDs' }
+          foreach ($media in $spec.inputs[0..1]) {
+            if ($media.check.file -ne 'sce_sys/param.sfo') { throw 'Expected a Vita metadata file' }
+          }
+          if ($spec.prepare.program[0] -ne 'Reclassified.exe' -or $spec.prepare.done[0] -ne '{data}/Library/easy-setup.txt') { throw 'Check the Easy Setup step' }
+          if ($spec.prepare.args -notcontains '--rl-prepare' -or ($spec.start.args -join ' ') -match '\{input:') { throw 'Only prepare may require original media' }
+          foreach ($key in $spec.inputs.id) {
+            if ($spec.prepare.args -notcontains ('--rl-' + $key + '={input:' + $key + '}')) { throw 'Missing setup input' }
+          }
       - name: Compile the Windows bootstrap
         run: gcc -Wall -O2 -municode -mwindows -DRECLASSIFIED_SDK portable/portable.c -o "$env:RUNNER_TEMP/Reclassified.exe"
       - name: Build the desktop shell

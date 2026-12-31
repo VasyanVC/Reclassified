@@ -47,15 +47,28 @@ What this command builds
   The editable web entry point for this build is web/index.html.in. The
   auxiliary web generators use additional local inputs.
 
-RecompLauncher (development)
-----------------------------
-Use Developer tools → Add a build with the output folder containing
-Reclassified.exe and recomplauncher.json. See https://recomplauncher.com/sdk
-Select your own extracted game folder. Optionally select the matching 1.02
-update and unmodified official PS Vita system software 3.74. The system
-software is required before play and can also be supplied in Reclassified.
-Confirm the staged selection in Game setup → RecompLauncher. Prepare shaders,
-then choose Play. Skip Easy Setup to select packaged files in Reclassified.
+Playing the 0.0.2 preview
+-------------------------
+Direct launch works without RecompLauncher. Open Reclassified.exe and use
+Game setup to import your files manually. The same controls are available
+if you choose Skip Easy Setup in RecompLauncher.
+
+If you use RecompLauncher, open Easy Setup for this build. Choose the folder
+of your extracted base game. You can also select a separate 1.02 update
+folder for the same region and official PS Vita system software 3.74
+(an unmodified PUP or a verified system folder). Preparation imports the
+selected files once. Changing the inputs can trigger a new import.
+
+Wait for confirmation, then select Play in RecompLauncher to open Reclassified.
+You do not need to locate the RecompLauncher installation in Reclassified.
+If you skipped system software, supply it in Reclassified before playing.
+Prepare shaders, then start the game. If Play reports another running copy,
+close the other Reclassified window and try again. A new library with no
+update starts at 1.00. Omitting the update on a later import keeps any
+installed 1.02 update for the same title ID.
+
+Manual import and storage
+-------------------------
 The launcher's manual Folder picker also accepts a shared parent with
 app/<title ID> and patch/<title ID>, or app0 and patch0. You can select
 a single base folder for 1.00. These paths are examples. The manual picker
@@ -65,14 +78,33 @@ If there is more than one base or update, select a more specific folder.
 Package accepts PKG, ZIP, 7z and RAR. An archive may contain two more
 levels of archives. All levels share one budget of 16 archives, 50,000
 entries and 8 GiB unpacked. Large or deeper sets can be extracted manually.
-Use the separate game and update folders in SDK Easy Setup.
-Choose one edition at a time.
-The launcher rejects region mismatches. Direct starts use Data. Managed
-starts use recompdata. Keep backups before switching between them.
-Wait for confirmation of a local copy. Playback then uses the installed
-library. Only remove redundant external copies. Keep the whole install and
-an independent backup in case you need to import the game again.
-A local SDK build does not imply a listing in the RecompLauncher catalog.
+Choose one edition at a time. The launcher rejects region mismatches.
+
+After a confirmed import, you can play from the local library without the
+original game folder or image. Only the external source files or game image
+can be removed. Keep an independent backup for reinstallation. Keep the entire
+Reclassified installation, including Data for direct launches and recompdata
+for launches through RecompLauncher. Profiles do not transfer automatically.
+
+Registering a local build for development
+-----------------------------------------
+For developers testing the build locally, open Settings → Developers in
+RecompLauncher and enable Developer tools. Choose Add a build and select
+the output folder containing Reclassified.exe and recomplauncher.json.
+This registers the local build in your library. A public catalog listing
+has not been confirmed. See https://recomplauncher.com/sdk
+
+Check the SDK flow with the Windows client. In Developer tools the profile
+should report level 3 (prepare). Easy Setup reads the base and optional
+update from separate folders containing sce_sys/param.sfo. The importer
+checks title IDs and versions before staging the files. A successful step
+writes recompdata/Library/easy-setup.txt. With no system software, the
+receipt remains pending until Game setup finishes in Reclassified.
+
+Use disposable copies for testing. After setup, disconnect the input folder
+and restart the client. Check that Play still opens Reclassified, the right
+region is selected and no original media paths occur in the start command.
+Keep the entire recompdata folder, including its library and profiles.
 
 Source map and independent checks
 ---------------------------------

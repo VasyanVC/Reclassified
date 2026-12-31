@@ -12,17 +12,19 @@
 🛠️ [Quellcode und Build-Anleitung](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · Dateien und Build-Schritte</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · Dateien und Build-Schritte</summary>
 
 Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src. Ein vollständiger Build benötigt weitere Abhängigkeiten und lokale Dateien. Spiel, Firmware und Schlüssel sind nicht enthalten.
 
 Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
 
-Füge in Version 0.0.2 den entpackten Ordner Reclassified in [RecompLauncher](https://recomplauncher.com/sdk) über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
+Öffne in [RecompLauncher](https://recomplauncher.com/sdk) die Funktion **Easy Setup** für Reclassified 0.0.2 und wähle den Ordner des Hauptspiels. Optional kannst du den separaten Ordner des Updates 1.02 für dieselbe Region und die offizielle PS Vita-Systemsoftware 3.74 als Original-PUP oder geprüften Systemordner angeben.
 
-Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
+Warte auf die Bestätigung des Imports. RecompLauncher importiert die ausgewählten Dateien einmalig bei der Vorbereitung. Mit **Play** öffnest du Reclassified. Falls du die Systemsoftware übersprungen hast, füge sie dort hinzu. Bereite die Shader vor und starte das Spiel.
 
-Beim direkten Start liegen die Daten in `Data`, bei [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch übertragen.
+Du kannst Reclassified.exe direkt starten, ohne RecompLauncher zu installieren. Beim direkten Start oder nach Auswahl von **Skip Easy Setup** importierst du die Dateien manuell in der Spieleinrichtung. Den Installationsordner von RecompLauncher musst du in Reclassified nicht auswählen.
+
+Behalte die gesamte Reclassified-Installation samt Daten. Beim direkten Start liegen sie in `Data`, beim Start über [RecompLauncher](https://recomplauncher.com/sdk) in `recompdata`. Profile werden nicht automatisch zwischen den Ordnern übertragen.
 
 Ein Eintrag im Katalog von [RecompLauncher](https://recomplauncher.com/sdk) ist noch nicht bestätigt.
 
@@ -203,7 +205,7 @@ Der Launcher ermittelt die Region und Version deiner Kopie und wählt automatisc
 
 Wähle für <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/playstationvita.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;PS Vita</a> 3.74 den Download zur automatischen Installation von <a href="https://www.playstation.com/en-us/support/hardware/psvita/system-software/"><picture><img src="../../docs/marks/sony.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;Sony</a>, eine unveränderte PUP-Datei oder einen vorbereiteten Systemordner für 3.74. Der Launcher prüft Größe und SHA-256-Prüfsumme der PUP-Datei oder drei erforderliche Dateien im Ordner. Andere Versionen werden noch nicht unterstützt.
 
-Wähle für den gemeinsamen Import von Spiel und Update den Ordner mit <code>app0</code> und <code>patch0</code>. Beide müssen dieselbe Titel-ID haben. Für Version 1.00 genügt <code>app0</code>. Für das Training brauchst du Update 1.02. **0.0.2** · Die übergeordneten Ordner dürfen beliebig heißen. Der Launcher sucht in Unterordnern nach `sce_sys/param.sfo` und prüft Region und Version. Nach erfolgreicher Prüfung startet das Spiel aus der lokalen Bibliothek. Du kannst ein separates Duplikat des Quellordners oder Archivs löschen. Behalte den gesamten Ordner Reclassified und eine Sicherungskopie für die Neuinstallation.
+Wähle für den gemeinsamen Import von Spiel und Update den Ordner mit <code>app0</code> und <code>patch0</code>. Beide müssen dieselbe Titel-ID haben. Für Version 1.00 genügt <code>app0</code>. Für das Training brauchst du Update 1.02. **0.0.2** · Die übergeordneten Ordner dürfen beliebig heißen. Der Launcher sucht in Unterordnern nach `sce_sys/param.sfo` und prüft Region und Version. Nach bestätigtem Import ist das Spiel in der Bibliothek gespeichert. Zum Spielen brauchst du die Originalkopie nicht mehr. Die Quelldateien oder das Spielabbild außerhalb der Installation kannst du löschen. Behalte eine Sicherung für die Neuinstallation. Behalte die gesamte Installation einschließlich Data beim direkten Start oder recompdata beim Start über RecompLauncher.
 
 ### Ersteinrichtung in neun Schritten
 

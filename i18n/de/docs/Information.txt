@@ -582,8 +582,8 @@ Du kannst die Dateien in beliebiger Reihenfolge auswählen. Wenn du eine PUP-Dat
 den gemeinsamen Ordner von app0 und patch0, um Spiel und Update zusammen zu importieren. Die übergeordneten Ordner dürfen beliebig heißen.
 Der Launcher sucht in Unterordnern nach sce_sys/param.sfo und prüft Region und Version (app/PCSB00232 + patch/PCSB00232). Beide müssen dieselbe Titel-ID haben. Wenn
 du app0 erneut importierst, bleibt das Update 1.02 für diese Titel-ID erhalten. Um 1.00 separat zu starten, entpacke die ZIP-Datei
-in einen neuen, leeren Ordner und importiere dort nur app0. Nach erfolgreicher Prüfung startet das Spiel aus der lokalen Bibliothek.
-Du kannst ein separates Duplikat des Quellordners oder Archivs löschen. Behalte den gesamten Ordner Reclassified und eine Sicherungskopie für die Neuinstallation.
+in einen neuen, leeren Ordner und importiere dort nur app0. Nach bestätigtem Import ist das Spiel in der Bibliothek gespeichert. Zum Spielen brauchst du die Originalkopie nicht mehr. Die Quelldateien oder das Spielabbild außerhalb der Installation
+kannst du löschen. Behalte eine Sicherung für die Neuinstallation. Behalte die gesamte Installation einschließlich Data beim direkten Start oder recompdata beim Start über RecompLauncher.
 
 Siehe auch · Launcher-Sprache, Spielsprache und Region / ZIP, 7z, RAR und PKG importieren /
 Herunterladen und Installieren von Systemsoftware / Shader
@@ -2849,9 +2849,12 @@ https://www.zlib.net/
 Der Quellcode für Launcher, Rekompilierer und Laufzeitumgebung steht unter src. Ein vollständiger Build benötigt weitere Abhängigkeiten und lokale Dateien. Spiel, Firmware und Schlüssel sind nicht enthalten.
 Für die lokale Vorschau von 0.0.2 wird auch das ursprüngliche Windows-ZIP-Archiv von 0.0.1 benötigt. Es enthält Ressourcen und vorkompilierte Programme.
 
-Füge in Version 0.0.2 den entpackten Ordner Reclassified in RecompLauncher über Developer tools → Add a build hinzu. Wähle den Spielordner und bei Bedarf das Update 1.02 für dieselbe Region sowie die offizielle PS Vita-Systemsoftware 3.74. Wähle bei der Spieleinrichtung RecompLauncher und bestätige die Auswahl. Bereite die Shader vor und wähle Spielen.
-Zum Spielen ist die offizielle Systemsoftware erforderlich. Wenn du diesen Schritt überspringst, füge sie vor dem Spielstart in Reclassified hinzu.
-Beim direkten Start liegen die Daten in Data, bei RecompLauncher in recompdata. Profile werden nicht automatisch übertragen.
+Öffne in RecompLauncher die Funktion Easy Setup für Reclassified 0.0.2 und wähle den Ordner des Hauptspiels. Optional kannst du den separaten Ordner des Updates 1.02 für dieselbe Region und die offizielle PS Vita-Systemsoftware 3.74 als Original-PUP oder geprüften Systemordner angeben.
+
+Warte auf die Bestätigung des Imports. RecompLauncher importiert die ausgewählten Dateien einmalig bei der Vorbereitung. Mit Play öffnest du Reclassified. Falls du die Systemsoftware übersprungen hast, füge sie dort hinzu. Bereite die Shader vor und starte das Spiel.
+
+Du kannst Reclassified.exe direkt starten, ohne RecompLauncher zu installieren. Beim direkten Start oder nach Auswahl von Skip Easy Setup importierst du die Dateien manuell in der Spieleinrichtung. Den Installationsordner von RecompLauncher musst du in Reclassified nicht auswählen.
+Behalte die gesamte Reclassified-Installation samt Daten. Beim direkten Start liegen sie in Data, beim Start über RecompLauncher in recompdata. Profile werden nicht automatisch zwischen den Ordnern übertragen.
 Ein Eintrag im Katalog von RecompLauncher ist noch nicht bestätigt.
 
 Der eigene Code von Reclassified und die Automatisierung der Dokumentation stehen unter GPL-3.0-only. Für Fremdkomponenten gelten eigene Lizenzen. Rechte am Spiel, an Firmware, Grafiken oder Marken werden nicht eingeräumt.

@@ -7,7 +7,7 @@
 **La version 0.0.2 est en développement. La dernière version disponible pour Windows x64 est la 0.0.1.**<br>
 🛠️ [Code source et compilation](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
-Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+Conservez toute l’installation de Reclassified, y compris les données. Elles se trouvent dans `Data` en cas de lancement direct et dans `recompdata` pour les lancements via [RecompLauncher](https://recomplauncher.com/sdk). Les profils ne sont pas transférés automatiquement entre ces dossiers.
 
 <details>
 <summary><picture><img src="../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Rubriques associées du lanceur</strong></summary>

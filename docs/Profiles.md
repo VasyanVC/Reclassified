@@ -7,7 +7,7 @@
 **Version 0.0.2 is in development. The latest Windows x64 download is 0.0.1.**<br>
 🛠️ [Source and build instructions](../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
-Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+Keep the entire Reclassified installation, including `Data` for direct launches and `recompdata` for launches through [RecompLauncher](https://recomplauncher.com/sdk). Profiles do not transfer automatically between these folders.
 
 <details>
 <summary><picture><img src="marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Related topics in the launcher</strong></summary>

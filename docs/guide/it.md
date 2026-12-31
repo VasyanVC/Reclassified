@@ -8,17 +8,19 @@
 🛠️ [Codice sorgente e compilazione](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · File e istruzioni di compilazione</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · File e istruzioni di compilazione</summary>
 
 La cartella src contiene i sorgenti del launcher, del ricompilatore e dell’ambiente di esecuzione. Per una compilazione completa servono altre dipendenze e file locali. Il repository non include il gioco, il firmware né le chiavi.
 
 Per compilare la versione preliminare 0.0.2 serve anche lo ZIP originale per Windows della versione 0.0.1, che fornisce risorse ed eseguibili precompilati.
 
-Nella versione 0.0.2 aggiungi la cartella Reclassified estratta a [RecompLauncher](https://recomplauncher.com/sdk) tramite Developer tools → Add a build. Scegli la cartella del gioco e, se necessario, l’aggiornamento 1.02 della stessa regione e il software di sistema ufficiale 3.74 per PS Vita. Nella configurazione del gioco seleziona RecompLauncher e conferma. Prepara gli shader e seleziona Gioca.
+In [RecompLauncher](https://recomplauncher.com/sdk) apri **Easy Setup** per Reclassified 0.0.2 e scegli la cartella del gioco base. Puoi anche indicare una cartella separata per l’aggiornamento 1.02 della stessa regione e il software di sistema ufficiale 3.74 per PS Vita, come file PUP originale o cartella di sistema verificata.
 
-Per giocare serve il software di sistema ufficiale. Se salti questo passaggio, aggiungilo in Reclassified prima di avviare il gioco.
+Attendi la conferma dell’importazione. RecompLauncher importa i file selezionati una sola volta durante la preparazione. Seleziona **Play** per aprire Reclassified. Se hai saltato il software di sistema, aggiungilo in Reclassified. Prepara gli shader e avvia il gioco.
 
-L’avvio diretto usa `Data`, mentre [RecompLauncher](https://recomplauncher.com/sdk) usa `recompdata`. I profili non vengono trasferiti automaticamente.
+Puoi aprire Reclassified.exe direttamente senza installare RecompLauncher. Se avvii il programma direttamente o scegli **Skip Easy Setup**, importa i file manualmente nella configurazione del gioco. Non devi selezionare la cartella di installazione di RecompLauncher in Reclassified.
+
+Conserva l’intera installazione di Reclassified, inclusi i dati. L’avvio diretto usa `Data`, mentre l’avvio tramite [RecompLauncher](https://recomplauncher.com/sdk) usa `recompdata`. I profili non vengono trasferiti automaticamente tra le due cartelle.
 
 L’inserimento nel catalogo di [RecompLauncher](https://recomplauncher.com/sdk) è ancora da confermare.
 
@@ -390,7 +392,7 @@ Il codice originale di Reclassified e gli strumenti di automazione della documen
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Puoi scegliere i file in qualsiasi ordine. Se selezioni un PUP, il launcher installa prima il software di sistema. Per importare insieme il gioco e l’aggiornamento, seleziona la cartella che contiene app0 e patch0. Le cartelle superiori possono avere qualsiasi nome. Il launcher cerca sce_sys/param.sfo nelle sottocartelle e verifica la regione e la versione (app/PCSB00232 + patch/PCSB00232). L’ID del titolo deve coincidere. Se importi di nuovo app0, l’aggiornamento 1.02 già installato per lo stesso ID del titolo rimane attivo. Per avviare la versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo app0 in quella cartella. Una volta completata la verifica, il gioco si avvia dalla libreria locale. Puoi eliminare il duplicato esterno della cartella o dell’archivio originale. Conserva l’intera cartella Reclassified e una copia di sicurezza per la reinstallazione.</p>
+<p>Puoi scegliere i file in qualsiasi ordine. Se selezioni un PUP, il launcher installa prima il software di sistema. Per importare insieme il gioco e l’aggiornamento, seleziona la cartella che contiene app0 e patch0. Le cartelle superiori possono avere qualsiasi nome. Il launcher cerca sce_sys/param.sfo nelle sottocartelle e verifica la regione e la versione (app/PCSB00232 + patch/PCSB00232). L’ID del titolo deve coincidere. Se importi di nuovo app0, l’aggiornamento 1.02 già installato per lo stesso ID del titolo rimane attivo. Per avviare la versione 1.00 separatamente, estrai lo ZIP in una nuova cartella vuota e importa solo app0 in quella cartella. Dopo la conferma dell’importazione, il gioco è salvato nella libreria. La copia originale non serve più per giocare. Puoi eliminare i file di origine o l’immagine del gioco che si trovano fuori dalla cartella di installazione. Conserva un backup per la reinstallazione. Conserva l’intera installazione, inclusa la cartella Data per l’avvio diretto o recompdata con RecompLauncher.</p>
 
 <sub>Argomenti correlati · <a href="#lingua-del-launcher-lingua-del-gioco-e-regione">Lingua del launcher, lingua del gioco e regione</a> · <a href="#importazione-di-zip-7z-rar-e-pkg">Importazione di ZIP, 7z, RAR e PKG</a> · <a href="#download-e-installazione-del-software-di-sistema">Download e installazione del software di sistema</a> · <a href="#shader-cache-e-preparazione-allavvio">Shader</a></sub>
 

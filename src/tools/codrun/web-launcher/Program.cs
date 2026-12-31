@@ -18,18 +18,26 @@ internal static class Program
         // A double-click on the packaged shell uses the same environment as the desktop entry.
         if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ATIV_ROOT")))
         {
-            var wrapper = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../tools/codrun/launch-game.cmd"));
+            var wrapper = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../Reclassified.exe"));
+            if (!File.Exists(wrapper))
+                wrapper = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../tools/codrun/launch-game.cmd"));
             if (File.Exists(wrapper))
             {
                 using var start = Process.Start(new ProcessStartInfo(wrapper) { UseShellExecute=true, WindowStyle=ProcessWindowStyle.Hidden });
                 return start == null ? 72 : 0;
             }
         }
-        var fixture = Environment.GetEnvironmentVariable("ATIV_WEB_QA") == "1" ? Environment.GetEnvironmentVariable("ATIV_CODBOD_PROFILE_STORE") : null;
+        // Managed and standalone runs use distinct stores. A running desktop
+        // preview must not swallow a Play request from the host.
+        var fixture = (Environment.GetEnvironmentVariable("ATIV_WEB_QA") == "1" ||
+            Environment.GetEnvironmentVariable("RECOMPLAUNCHER") == "1") ? Environment.GetEnvironmentVariable("ATIV_CODBOD_PROFILE_STORE") : null;
         var scope = fixture is null ? "Desktop" : Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(fixture)));
         using var instance = new Mutex(true, "Local\\Reclassified." + scope, out bool first);
+        var prepare = Environment.GetEnvironmentVariable("RECOMPLAUNCHER") == "1"
+            && Environment.GetEnvironmentVariable("ATIV_RL_PREPARE") == "1";
         if (!first)
         {
+            if (prepare) { Console.WriteLine("Close Reclassified before running Easy Setup."); return 75; }
             using var self = Process.GetCurrentProcess();
             foreach (var other in Process.GetProcessesByName(self.ProcessName))
             {
@@ -46,6 +54,7 @@ internal static class Program
         }
         ApplicationConfiguration.Initialize();
         using var window = new Shell();
+        if (prepare) return Task.Run(window.PrepareEasySetup).GetAwaiter().GetResult();
         Application.Run(window);
         return window.ExitCode;
     }

@@ -7,7 +7,7 @@
 **Wersja 0.0.2 jest w przygotowaniu. Najnowsza dostępna wersja dla Windows x64 to 0.0.1.**<br>
 🛠️ [Kod źródłowy i kompilacja](../../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
-Przy bezpośrednim uruchomieniu dane trafiają do folderu `Data`, a w [RecompLauncher](https://recomplauncher.com/sdk) do `recompdata`. Profile nie są przenoszone automatycznie.
+Zachowaj całą instalację Reclassified wraz z danymi. Przy uruchomieniu bezpośrednim dane trafiają do folderu `Data`, a przez [RecompLauncher](https://recomplauncher.com/sdk) do folderu `recompdata`. Profile nie są automatycznie przenoszone między tymi folderami.
 
 <details>
 <summary><picture><img src="../../../docs/marks/reclassified.svg" width="16" height="16" align="absmiddle" alt=""/></picture>&nbsp;<strong>Powiązane tematy w launcherze</strong></summary>
@@ -40,7 +40,7 @@ Do zwykłej gry wystarczy wersja 1.00. Trening offline wymaga aktualizacji 1.02 
 
 ## Metody importu
 
-- **Folder** — wybierz folder gry z katalogiem `sce_sys` lub folder nadrzędny zawierający `app0`. Dodaj `patch0` tylko wtedy, gdy aktualizacja ma ten sam identyfikator tytułu. **0.0.2** · Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki `sce_sys/param.sfo` i sprawdza region oraz wersję. Po pomyślnej weryfikacji gra uruchamia się z lokalnej biblioteki. Możesz usunąć zewnętrzny duplikat folderu źródłowego lub archiwum. Zachowaj cały folder Reclassified i kopię zapasową na wypadek ponownej instalacji.
+- **Folder** — wybierz folder gry z katalogiem `sce_sys` lub folder nadrzędny zawierający `app0`. Dodaj `patch0` tylko wtedy, gdy aktualizacja ma ten sam identyfikator tytułu. **0.0.2** · Nazwy folderów nadrzędnych są dowolne. Program wyszukuje w podfolderach pliki `sce_sys/param.sfo` i sprawdza region oraz wersję. Po potwierdzeniu importu gra jest zapisana w bibliotece. Do grania nie potrzebujesz już oryginalnej kopii. Możesz usunąć pliki źródłowe lub obraz gry spoza folderu instalacyjnego. Zachowaj kopię zapasową na wypadek ponownej instalacji. Zachowaj całą instalację wraz z folderem Data przy uruchomieniu bezpośrednim lub recompdata przy uruchomieniu przez RecompLauncher.
 - **PKG** — wybierz „Pakiet”, aby zaimportować obsługiwany plik PKG. Grę podstawową i pasującą do niej aktualizację możesz wskazać w dowolnej kolejności. Launcher najpierw zainstaluje grę, a potem aktualizację. Pliku PKG nie trzeba pakować do archiwum ZIP.
 - **Archiwum** — W sekcji „Przygotowanie gry” wybierz „Pakiet”. Wersja przenośna zawiera program <a href="https://www.7-zip.org/"><picture><img src="../../../docs/marks/7zip.svg" width="17" height="17" align="absmiddle" alt=""/></picture>&nbsp;7-Zip</a> do obsługi archiwów ZIP, 7z i RAR. Plik PKG możesz wybrać bezpośrednio. Każde archiwum może zawierać tylko jedno wydanie, maksymalnie 50 000 wpisów i łącznie do 8 GiB danych po rozpakowaniu. Oprócz miejsca na bibliotekę zarezerwuj na dysku z plikami tymczasowymi miejsce na rozpakowane dane i dodatkowe 256 MiB. **0.0.1** · Przed importem rozpakuj osobno archiwa zagnieżdżone. Limit czasu rozpakowywania wynosi pięć minut. **0.0.2** · Archiwa ZIP, 7z i RAR mogą być zagnieżdżone na dwóch poziomach. Jeden import obejmuje maksymalnie 16 archiwów, 50 000 wpisów i łącznie 8 GiB danych po rozpakowaniu.
 

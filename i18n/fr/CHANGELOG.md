@@ -10,16 +10,20 @@
 ## 0.0.2 · RecompLauncher · Fichiers et étapes de compilation
 
 - 📂 Dans la version 0.0.2, choisissez Dossier dans la configuration du jeu et sélectionnez le dossier parent d’une seule édition. Le lanceur lit les fichiers `sce_sys/param.sfo` des sous-dossiers pour identifier le jeu, la mise à jour, la région et les versions. Pour la version 1.00, le jeu de base suffit.
-- 📦 Les archives ZIP, 7z et RAR peuvent être imbriquées sur deux niveaux. Chaque import est limité à 16 archives, 50 000 entrées et 8 Gio de données décompressées au total. Une fois la vérification terminée avec succès, le jeu démarre depuis la bibliothèque locale. Vous pouvez supprimer le doublon externe du dossier ou de l’archive d’origine. Conservez tout le dossier Reclassified et une sauvegarde pour la réinstallation.
+- 📦 Les archives ZIP, 7z et RAR peuvent être imbriquées sur deux niveaux. Chaque import est limité à 16 archives, 50 000 entrées et 8 Gio de données décompressées au total.
 - 🌐 Le mode multijoueur est indisponible pour le moment. Son lancement est prévu pour 2027.
 
 Les tests locaux avec les paramètres du SDK ont couvert les quatre régions, les entrées incorrectes, la séparation des profils et le lancement de PCSB00232 avec la mise à jour 1.02. L’installation depuis le catalogue reste à tester.
 
-Dans la version 0.0.2, ajoutez le dossier Reclassified décompressé à [RecompLauncher](https://recomplauncher.com/sdk) via Developer tools → Add a build. Sélectionnez le dossier du jeu et, si nécessaire, la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita. Dans la configuration du jeu, choisissez RecompLauncher et confirmez. Préparez les shaders et sélectionnez Jouer.
+Dans [RecompLauncher](https://recomplauncher.com/sdk), ouvrez **Easy Setup** pour Reclassified 0.0.2 et sélectionnez le dossier du jeu de base. Vous pouvez aussi fournir un dossier séparé pour la mise à jour 1.02 de la même région et le logiciel système officiel 3.74 de la PS Vita, sous forme de fichier PUP d’origine ou de dossier système vérifié.
 
-Le logiciel système officiel est indispensable pour jouer. Si vous ignorez cette étape, ajoutez-le dans Reclassified avant de lancer le jeu.
+Attendez la confirmation de l’importation. RecompLauncher importe les fichiers sélectionnés une seule fois pendant la préparation. Cliquez sur **Play** pour ouvrir Reclassified. Si vous avez omis le logiciel système, ajoutez-le dans Reclassified. Préparez les shaders, puis lancez le jeu.
 
-Le lancement direct utilise `Data` et [RecompLauncher](https://recomplauncher.com/sdk) utilise `recompdata`. Les profils ne sont pas transférés automatiquement.
+Vous pouvez ouvrir Reclassified.exe directement sans installer RecompLauncher. En cas de lancement direct ou si vous avez choisi **Skip Easy Setup**, importez les fichiers manuellement dans la configuration du jeu. Reclassified ne vous demande pas de sélectionner le dossier d’installation de RecompLauncher.
+
+Une fois l’importation confirmée, le jeu est enregistré dans la bibliothèque. Vous pouvez jouer sans la copie d’origine. Vous pouvez supprimer les fichiers sources ou l’image du jeu situés hors de l’installation. Gardez une sauvegarde pour la réinstallation.
+
+Conservez toute l’installation de Reclassified, y compris les données. Elles se trouvent dans `Data` en cas de lancement direct et dans `recompdata` pour les lancements via [RecompLauncher](https://recomplauncher.com/sdk). Les profils ne sont pas transférés automatiquement entre ces dossiers.
 
 L’ajout au catalogue de [RecompLauncher](https://recomplauncher.com/sdk) reste à confirmer.
 

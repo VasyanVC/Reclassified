@@ -186,7 +186,7 @@ internal sealed partial class Shell
         var mount = installed is UsId or EuId or JpId ? Assets(library,installed) : Path.Combine(library,"decrypted",TitleId,"recomp","fs","app0");
         CreateMissing(link, Path.GetRelativePath(fs,mount));
     }
-    private sealed record Installation(string game, string firmware, bool prepared, string edition, string version, string[] editions, Dictionary<string,string> versions, bool localCopy);
+    private sealed record Installation(string game, string firmware, bool prepared, string edition, string version, string[] editions, Dictionary<string,string> versions, bool localCopy, bool managed, bool pendingImport);
     private static string CacheDir(JsonElement state) => state.GetProperty("shaderCachePath").GetString() ?? "";
     private static string SelectedBinary(string id, string version) => Path.Combine(Environment.GetEnvironmentVariable("RECOMP_FROZEN_BUILD") ?? AppContext.BaseDirectory,
         "game_" + Environment.GetEnvironmentVariable("ATIV_CODBOD_BIN") + (version == "1.00" ? $"_{id}_100.exe" : id == UsId ? "_us.exe" : ".exe"));
@@ -284,7 +284,7 @@ internal sealed partial class Shell
         var prepared = ready && installed != null && Directory.Exists(cache) && File.Exists(stamp) && File.Exists(PreparedModules(state)) &&
             File.Exists(Path.Combine(cache,"warm.txt")) && ShaderStampMatches(File.ReadAllText(stamp), ShaderStamp(state,gameVersion));
         return new(ready ? id + " · " + gameVersion : "", installed ?? "", prepared, ready ? id : "", ready ? gameVersion : "", editions.ToArray(), versions,
-            ready && installed != null && ReadOrigins(library).localCopies?.GetValueOrDefault(id) == gameVersion);
+            ready && installed != null && ReadOrigins(library).localCopies?.GetValueOrDefault(id) == gameVersion, ManagedByRL, PendingEasySetup() != null);
     }
 
     private async Task<SourceChoice> StageSelectedFolder(string root, string? language)
@@ -431,6 +431,8 @@ internal sealed partial class Shell
                 if (version is "1.00" or "1.02")
                 {
                     MarkLocalCopy(library, id, version);
+                    if (PendingEasySetup() != null)
+                        SaveEasyReceipt(id, version == "1.02", false);
                     state = await ProfileState();
                     if (state.GetProperty("active").GetString() != expectedProfile)
                         throw new InvalidOperationException("Активный профиль изменился.");

@@ -5,7 +5,7 @@
 #include <wchar.h>
 #ifdef RECLASSIFIED_SDK
 #include <shellapi.h>
-static int managed;
+static int managed, preparing;
 #endif
 #include <strsafe.h>
 static wchar_t base[1024], path[1200], app[1200], cmd[1250], envPath[4096];
@@ -105,7 +105,11 @@ int WINAPI wWinMain(HINSTANCE current,HINSTANCE prev,LPWSTR args,int show) {
         // Only these literal input paths reach the native picker. Never run a command from a path.
         for(int i=1;i<count;i++) {
             const wchar_t *arg=argv[i];
-            if (prefix(arg,L"--rl-game=")) env(L"ATIV_RL_GAME",arg+10);
+            if (!wcscmp(arg,L"--rl-prepare")) {
+                preparing=1;
+                env(L"ATIV_RL_PREPARE",L"1");
+            }
+            else if (prefix(arg,L"--rl-game=")) env(L"ATIV_RL_GAME",arg+10);
             else if (prefix(arg,L"--rl-update=")) env(L"ATIV_RL_UPDATE",arg+12);
             else if (prefix(arg,L"--rl-system=")) env(L"ATIV_RL_SYSTEM",arg+12);
             else if (!wcscmp(arg,L"--rl-quiet-menu")) env(L"ATIV_RL_QUIET_MENU",L"1");
@@ -125,7 +129,20 @@ int WINAPI wWinMain(HINSTANCE current,HINSTANCE prev,LPWSTR args,int show) {
     StringCchCopyW(app,1200,local(L"App\\Bin\\LauncherShell.exe"));
     StringCchPrintfW(cmd,1250,L"\"%ls\"",app);
     STARTUPINFOW si={0}; si.cb=sizeof(si); PROCESS_INFORMATION pi={0};
-    if(!CreateProcessW(app,cmd,NULL,NULL,FALSE,0,NULL,NULL,&si,&pi)) fail(L"Cannot start LauncherShell.exe.");
+    BOOL inherit=FALSE;
+#ifdef RECLASSIFIED_SDK
+    if (preparing) {
+        // Preserve the host's progress pipe only for the headless setup step.
+        si.hStdOutput=GetStdHandle(STD_OUTPUT_HANDLE);
+        si.hStdError=GetStdHandle(STD_ERROR_HANDLE);
+        si.hStdInput=GetStdHandle(STD_INPUT_HANDLE);
+        if (si.hStdOutput && si.hStdOutput!=INVALID_HANDLE_VALUE) {
+            si.dwFlags|=STARTF_USESTDHANDLES;
+            inherit=TRUE;
+        }
+    }
+#endif
+    if(!CreateProcessW(app,cmd,NULL,NULL,inherit,0,NULL,NULL,&si,&pi)) fail(L"Cannot start LauncherShell.exe.");
     CloseHandle(pi.hThread);
     DWORD code=1;
     if(WaitForSingleObject(pi.hProcess,INFINITE)==WAIT_OBJECT_0) GetExitCodeProcess(pi.hProcess,&code);

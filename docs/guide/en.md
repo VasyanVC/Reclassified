@@ -8,17 +8,19 @@
 🛠️ [Source and build instructions](../../src/BUILD.txt) · [src](https://github.com/VasyanVC/Reclassified/tree/main/src) · [GPL-3.0-only](../../LICENSE) · [Releases](https://github.com/VasyanVC/Reclassified/releases)
 
 <details>
-<summary>🔧 0.0.2 · RecompLauncher · Files and build steps</summary>
+<summary>🔧 0.0.2 · RecompLauncher Easy Setup · Files and build steps</summary>
 
 The launcher, recompiler and runtime sources are in src. A full build requires separate dependencies and local inputs. The repository excludes the game, firmware and keys.
 
 To build the 0.0.2 desktop preview, you also need the original Windows ZIP for 0.0.1. It supplies resources and precompiled players.
 
-In 0.0.2, add the extracted Reclassified folder to [RecompLauncher](https://recomplauncher.com/sdk) under Developer tools → Add a build. Choose your game folder and, optionally, the matching regional 1.02 update and official PS Vita system software 3.74. In Game setup, select RecompLauncher and confirm. Prepare shaders and select Play.
+In [RecompLauncher](https://recomplauncher.com/sdk), open **Easy Setup** for Reclassified 0.0.2 and select the base game folder. You can also supply a separate 1.02 update folder for the same region and official PS Vita system software 3.74, either as an original PUP file or a verified system folder.
 
-The game requires official system software. If you skip that input here, provide it in Reclassified before playing.
+RecompLauncher imports the selected files once during preparation. Wait for confirmation, then select **Play** to open Reclassified. If you skipped system software, add it in Reclassified. Prepare shaders, then start the game.
 
-Direct launches use `Data`. [RecompLauncher](https://recomplauncher.com/sdk) uses `recompdata`. Profiles do not transfer automatically between them.
+You can open Reclassified.exe directly without installing RecompLauncher. For a direct launch or after choosing **Skip Easy Setup**, import the files manually in Game setup. Reclassified never asks you to locate the RecompLauncher installation folder.
+
+Keep the entire Reclassified installation, including `Data` for direct launches and `recompdata` for launches through [RecompLauncher](https://recomplauncher.com/sdk). Profiles do not transfer automatically between these folders.
 
 A [RecompLauncher](https://recomplauncher.com/sdk) catalog listing has yet to be confirmed.
 
@@ -390,7 +392,7 @@ Original Reclassified code and documentation automation are licensed under [GPL-
 
 <p>PCSE00097 — English PCSB00213 — English, Deutsch, Français, Italiano, Español PCSB00232 — Русский, Polski PCSG00135 — 日本語</p>
 
-<p>Select files in any order. If you include a PUP, the launcher installs system software first. To import the game and update together, select the folder containing app0 and patch0. Outer folder names can vary. The launcher finds sce_sys/param.sfo in subfolders and checks the region and version (app/PCSB00232 + patch/PCSB00232). Both must have the same title ID. Importing app0 again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only app0 there. Once verification succeeds, the game runs from the local library. You can delete a separate duplicate of the original folder or archive. Keep the entire Reclassified folder and a backup for reinstallation.</p>
+<p>Select files in any order. If you include a PUP, the launcher installs system software first. To import the game and update together, select the folder containing app0 and patch0. Outer folder names can vary. The launcher finds sce_sys/param.sfo in subfolders and checks the region and version (app/PCSB00232 + patch/PCSB00232). Both must have the same title ID. Importing app0 again keeps an installed 1.02 update for that title ID. To run 1.00 separately, extract the ZIP into a new, empty folder and import only app0 there. Once the import is confirmed, the game is saved in the library. You no longer need the original copy to play. You can delete the source files or game image outside the installation. Keep a backup for reinstallation. Keep the full installation, including Data for direct launches or recompdata when using RecompLauncher.</p>
 
 <sub>Related topics · <a href="#launcher-language-game-language-and-region">Launcher language, game language and region</a> · <a href="#importing-zip-7z-rar-and-pkg">Importing ZIP, 7z, RAR and PKG</a> · <a href="#downloading-and-installing-system-software">Downloading and installing system software</a> · <a href="#shaders-cache-and-launch-readiness">Shaders</a></sub>
 
